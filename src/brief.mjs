@@ -24,14 +24,15 @@ export function checkText(text, source) {
   for (const n of text.match(/\d+(?:[.,:]\d+)*/g) || []) if (!norm(source).includes(norm(n))) bad.push(n);
   return bad;
 }
-const tidy = t => String(t || '').replace(/\s*[([](?:items?\s*)?\d+(?:\s*,\s*\d+)*[)\]]/gi, '').replace(/\s*\bids?\s*:.*$/is, '').replace(/\s+([.,])/g, '$1').trim();
+const tidy = t => String(t || '').replace(/\s*[([](?:items?\s*)?\d+(?:\s*,\s*\d+)*[)\]]/gi, '').replace(/\s*[([]?\s*\bids?\b["']?\s*:.*$/is, '').replace(/\s+([.,])/g, '$1').trim();
 export function parseBrief(raw, stories) {
   const m = String(raw).match(/\{[\s\S]*\}/); if (!m) throw new Error('no JSON in the reply');
   const j = JSON.parse(m[0]), by = new Map(stories.map(s => [s.id, s])), text = s => `${s.title} ${s.about || ''} ${s.source} ${s.gist || ''}`, dropped = [];
-  const points = (Array.isArray(j.points) ? j.points : []).slice(0, 6).map(p => ({ topic: ['Transfers', 'Club', 'Manager', 'Other'].includes(p.topic) ? p.topic : 'Club', text: tidy(p.text), from: [...new Set(p.ids || [])].map(i => by.get(+i)).filter(Boolean).slice(0, 4) }))
+  const points = (Array.isArray(j.points) ? j.points : []).slice(0, 6).map(p => ({ topic: ['Transfers', 'Club', 'Manager', 'Other'].includes(p.topic) ? p.topic : 'Club', text: tidy(p.text), from: [...new Set([].concat(p.ids || []).length ? [].concat(p.ids) : String(p.text || '').match(/\bids?\b["']?\s*:(.*)$/is)?.[1].match(/\d+/g) || [])].map(i => by.get(+i)).filter(Boolean).slice(0, 4) }))
     // The AI sometimes cites the wrong item. Look for one story that holds every name and number in the point.
-    .map(p => { if (!p.text || !checkText(p.text, p.from.map(text).join(' ')).length) return p; const fit = stories.filter(s => !checkText(p.text, text(s)).length && checkText(p.text, '').length); return fit.length ? { ...p, from: fit.slice(0, 3) } : p; })
-    .filter(p => { const bad = /\b(?:suspen\w+|bans?|banned|injur\w+|ruled out|doubtful)\b/i.test(p.text) ? ['injury talk'] : !p.text || p.text.length > 330 || !p.from.length ? ['empty'] : checkText(p.text, p.from.map(text).join(' ')); if (bad.length) dropped.push(p.text.slice(0, 60) + ' [' + bad.join(', ') + ']'); return !bad.length; });
+    .map(p => { if (!p.text || !checkText(p.text, p.from.map(text).join(' ')).length) return p; const words = norm(p.text).split(' ').filter(w => w.length > 3 && !COMMON.has(w)), like = s => { const t = ' ' + norm(text(s)) + ' '; return words.filter(w => t.includes(' ' + w)).length / words.length; };
+      const fit = stories.filter(s => checkText(p.text, '').length && !checkText(p.text, text(s)).length && like(s) >= 0.4).sort((a, b) => like(b) - like(a)); return fit.length ? { ...p, from: fit.slice(0, 2) } : p; })
+    .filter(p => { const bad = /\b(?:suspen\w+|bans?|banned|injur\w+|ruled out|doubtful)\b/i.test(p.text) ? ['injury talk'] : /\b(?:little|no) (?:new |further )?news\b|\bquiet\b/i.test(p.text) ? ['no news'] : !p.text || p.text.length > 330 || !p.from.length ? ['empty'] : checkText(p.text, p.from.map(text).join(' ')); if (bad.length) dropped.push(p.text.slice(0, 60) + ' [' + bad.join(', ') + ']'); return !bad.length; });
   if (points.length < 2) throw new Error('too few points passed the checks: ' + dropped.join(' | '));
   const overall = tidy(j.overall);
   return { overall: overall && overall.length < 240 && !checkText(overall, stories.map(text).join(' ')).length ? overall : null, points: points.map(p => ({ ...p, from: p.from.map(({ title, url, source }) => ({ title: title.slice(0, 160), url, source })) })), dropped };
@@ -42,7 +43,7 @@ async function token(f) {
   const r = await f(u + '&audience=leeds-tracker', { headers: { authorization: 'Bearer ' + t } }); if (!r.ok) throw new Error('GitHub token ' + r.status); return (await r.json()).value;
 }
 export async function writeBrief(state, data, { f = fetch, now = Date.now(), log = console.log, gist } = {}) {
-  const stories = briefInput(data, now, gist), key = 'v6|' + stories.map(s => s.title).join('|');
+  const stories = briefInput(data, now, gist), key = 'v7|' + stories.map(s => s.title).join('|');
   if (stories.length < 4) return;
   if (state.brief?.key === key && now - new Date(state.brief.at) < 12 * 36e5) return;
   const t = await token(f); if (!t) return log('  AI summary: skipped, it only runs on GitHub');
