@@ -11,7 +11,7 @@ It checks the news at start-up and every 3 hours while it is running.
 ## Put it online (GitHub and Cloudflare, no Supabase)
 1. Put this folder in a GitHub repository.
 2. Under **Actions**, run "Update Leeds news" once. After that it runs about every 3 hours and saves `public/data.json`.
-3. In Cloudflare, create a Pages project from the repository. Leave the build command empty and set the output folder to `public`.
+3. In Cloudflare, open Workers & Pages, create an application and import this repository. Leave the build command empty and the deploy command as `npx wrangler deploy`. `wrangler.jsonc` does the rest.
 
 Each saved update makes Cloudflare publish the new version. Special interest ticks are kept in each visitor's own browser.
 

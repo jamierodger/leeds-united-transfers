@@ -1,0 +1,7 @@
+{
+  // Tells Cloudflare to publish the public folder as a website. There is no server code.
+  "$schema": "https://unpkg.com/wrangler@latest/config-schema.json",
+  "name": "leeds-united-transfers",
+  "compatibility_date": "2026-12-01",
+  "assets": { "directory": "./public" }
+}
