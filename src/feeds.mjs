@@ -73,9 +73,11 @@ export async function readFeed(src, f = fetch, { seen = new Set(), now = Date.no
 
 // For a site with no feed: find recently changed articles in its sitemap, then read each new one's headline and date.
 const meta = (h, k) => { for (const [t] of h.matchAll(/<meta\b[^>]*>/gi)) if (new RegExp(`(?:property|name)=["']${k}["']`, 'i').test(t)) return clean(t.match(/content="([^"]*)"|content='([^']*)'/i)?.slice(1).find(x => x !== undefined)); return ''; };
+// A plain date shown on the page, such as "23 Dec 26".
+const printed = h => { const m = h.match(/>\s*(\d{1,2}) (Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Oct|Nov|Dec) (\d{2})\s*</); return m ? `${m[1]} ${m[2]} 20${m[3]} 12:00 UTC` : null; };
 export function parseArticle(html, url) {
   const title = (meta(html, 'og:title') || clean(tag(html, 'h1')) || clean(tag(html, 'title'))).replace(/\s*[|–-]\s*Leeds United(?: F\.?C\.?)?\s*$/i, '');
-  const date = new Date(meta(html, 'article:published_time') || html.match(/\\?"datePublished\\?"\s*:\s*\\?"([^"\\]+)/)?.[1] || NaN);
+  const date = new Date(meta(html, 'article:published_time') || html.match(/\\?"datePublished\\?"\s*:\s*\\?"([^"\\]+)/)?.[1] || printed(html) || NaN);
   return { title, url, date, desc: meta(html, 'og:description') || meta(html, 'description'), body: '', tags: [] };
 }
 export async function readSitemap(xml, f, seen, now) {

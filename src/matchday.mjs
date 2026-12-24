@@ -7,7 +7,7 @@ import { readWikiSquad } from './squad.mjs';
 const DAY = 864e5, FIXTURES = 'https://www.leedsunited.com/en/matches/mens/fixtures';
 const clubs = JSON.parse(readFileSync(new URL('../config/opponents.json', import.meta.url)));
 export const clubInfo = name => { const k = Object.keys(clubs).find(c => c !== '_help' && norm(name).includes(norm(c))); return k ? clubs[k] : { bbc: norm(name).replace(/ /g, '-'), wiki: name + ' F.C.' }; };
-const RULES = 5; // raise this when the reading rules change, so pages are read again
+const RULES = 6; // raise this when the reading rules change, so pages are read again
 const MONTHS = ['jan', 'feb', 'mar', 'apr', 'may', 'jun', 'jul', 'aug', 'sep', 'oct', 'nov', 'dec'];
 
 export function parseFixtures(html) {
@@ -27,7 +27,8 @@ export const letters = s => s.replace(/&([a-z])(uml|acute|grave|circ|tilde|cedil
 export function articleOf(html) {
   const h = letters(html), title = clean(h.match(/<meta[^>]*og:title[^>]*content="([^"]*)"/i)?.[1] || h.match(/<meta[^>]*content="([^"]*)"[^>]*og:title/i)?.[1] || h.match(/<h1[^>]*>([\s\S]*?)<\/h1>/i)?.[1] || '');
   const paras = [...h.replace(/<(script|style|svg|nav|footer|header|aside)[\s\S]*?<\/\1>/gi, ' ').matchAll(/<(p|li|h[234])(?:\s[^>]*)?>([\s\S]*?)<\/\1>/gi)].map(m => clean(m[2])).filter(x => x.length > 25);
-  return { title, paras };
+  const d = h.match(/>\s*(\d{1,2}) (Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Oct|Nov|Dec) (\d{2})\s*</);
+  return { title, paras, date: d ? new Date(`${d[1]} ${d[2]} 20${d[3]} 12:00 UTC`).toISOString() : null };
 }
 const SUSPENDED = /\bsuspen(?:ded|sion)|\bbanned\b|\bban\b|fifth (?:yellow|booking)|sent off/i;
 const OUT = /\bruled out|\bruling [\p{L} ]{0,40}out|\bsidelined|\bwithout\b|\bunavailable|won.t (?:be (?:available|involved|fit)|make it|feature|play)|(?:not|isn.t) (?:be )?(?:available|ready)|\bwill (?:also )?miss|\b(?:is|are|remains?|still) (?:out|missing|absent|injured)\b|\bout (?:for|until|with|injured)|already missing|\bsurgery|\boperation|long[- ]term|(?:same|current) injur|will not (?:feature|play|be)|injur(?:ed|ies)[^.]{0,40}(?:with|:)/iu;
@@ -84,7 +85,7 @@ export async function updateMatchday(state, items, { f = fetch, now = Date.now()
       if (!M.read[key]) try {
         const a = articleOf(await readPage(c.url, f)), text = a.paras.join(' ');
         if (side !== 'leeds' && c.official && !/\bLeeds\b/.test(text)) { M.read[key] = { at: now, players: [] }; continue; }
-        M.read[key] = { at: now, side, title: c.title || a.title.replace(/\s*[-|]\s*(?:Leeds United|Aston Villa).*$/, ''), url: c.url, source: c.source, official: !!c.official, date: c.date || new Date(now).toISOString(), players: readStatus(a.paras, squad, !!c.official) };
+        M.read[key] = { at: now, side, title: c.title || a.title.replace(/\s*[-|]\s*(?:Leeds United|Aston Villa).*$/, ''), url: c.url, source: c.source, official: !!c.official, date: a.date || c.date || new Date(now).toISOString(), players: readStatus(a.paras, squad, !!c.official) };
         log(`  Team news (${side}): ${M.read[key].players.map(p => p.name + ' ' + p.status).join(', ') || 'nobody listed'} [${c.source}]`);
       } catch (e) { log(`  Team news: ${c.source} ${e.message}`); if (/answered 4|automatically/.test(e.message)) M.read[key] = { at: now, players: [] }; continue; }
       if (M.read[key].players.length) got++;

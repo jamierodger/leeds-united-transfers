@@ -1,8 +1,8 @@
 <!DOCTYPE html>
-<html lang="en-GB"><head><meta charset="utf-8"><title>Leeds News</title>
-<meta name="claude:search" content="A Leeds United transfer rumour tracker styled as a phone app in blue, white and yellow. Players linked with joining or leaving appear as football shirts, each with a credibility score, trend, age, position and the reports behind the link. Has tabs for transfers, the current squad with loans and recent changes, the visitor's own picks and club news, plus a list of news sources.">
+<html lang="en-GB"><head><meta charset="utf-8"><title>Leeds Tracker</title>
+<meta name="claude:search" content="A Leeds United transfer rumour tracker styled as a phone app in blue, white and yellow. Players linked with joining or leaving appear as football shirts, each with a credibility score, trend, age, position and the reports behind the link. Opens on a Today screen with the next match, team news for both sides, fixtures and a short summary. Has tabs for transfers, the current squad with loans and recent changes, the visitor's own picks and club news, plus a list of news sources.">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<meta name="theme-color" content="#1b46b5"><meta name="apple-mobile-web-app-title" content="Leeds News"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="theme-color" content="#1b46b5"><meta name="apple-mobile-web-app-title" content="Leeds Tracker"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
 <link rel="manifest" href="manifest.webmanifest"><link rel="icon" href="icon-192.png"><link rel="apple-touch-icon" href="icon-180.png">
 <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@75..125,400..900&display=swap" rel="stylesheet">
 <style>
@@ -18,8 +18,8 @@ a{color:var(--link)}button,input,select{font:inherit;color:inherit}button{cursor
 </style></head><body>
 <style>
 .hero{position:relative;display:block;background:var(--blue);color:#fff;padding:calc(18px + var(--st)) 20px 20px;overflow:hidden;text-decoration:none}
-.bar{display:flex;align-items:center;gap:12px;font-size:14px}.bar img{border-radius:12px;box-shadow:0 0 0 2px #fff}.bar b{font-size:clamp(24px,7.2vw,30px);font-weight:850;font-stretch:108%;line-height:1;white-space:nowrap}.bar span{margin-left:auto;text-align:right;line-height:1.25}
-.lead{display:grid;grid-template-columns:minmax(0,1fr) 190px;gap:8px;align-items:center;margin-top:14px;color:#fff;text-decoration:none}.lead h1{font-size:27px;font-stretch:96%}.lead svg{width:216px;height:227px;margin-right:-26px}
+.bar{display:flex;align-items:center;gap:12px;font-size:14px}.bar img{border-radius:12px;box-shadow:0 0 0 2px #fff}.bar b{font-size:clamp(22px,6.6vw,30px);font-weight:850;font-stretch:108%;line-height:1;white-space:nowrap}.bar span{margin-left:auto;text-align:right;line-height:1.25}
+.lead{margin-top:0!important;display:grid;grid-template-columns:minmax(0,1fr) 190px;gap:8px;align-items:center;margin-top:14px;color:#fff;text-decoration:none}.lead h1{font-size:27px;font-stretch:96%}.lead svg{width:216px;height:227px;margin-right:-26px}
 .cred{display:inline-flex;align-items:center;gap:10px;margin:12px 0;font-size:14px;line-height:1.2}.cred b{background:#fff;color:var(--navy);font-size:27px;font-weight:900;font-stretch:90%;line-height:1;padding:7px 9px}
 .go{display:inline-block;white-space:nowrap;background:var(--yel);color:#0f1f4d;font-weight:750;font-size:15px;padding:10px 14px}
 .seg{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));border:2px solid var(--blue)}.seg button,.chips button{min-height:44px;border:0;background:var(--bg);color:var(--link);font-size:15px;font-weight:700}
@@ -30,11 +30,22 @@ a{color:var(--link)}button,input,select{font:inherit;color:inherit}button{cursor
 .row strong{display:block;font-size:18px;font-weight:800;line-height:1.2}.row span{display:block}.mv{font-size:15px}
 .sc{text-align:center;font-size:13px;line-height:1.2;color:var(--soft)}.sc b{display:inline-block;min-width:44px;background:var(--blue);color:#fff;font-size:21px;font-weight:850;line-height:1;padding:7px 6px;margin-bottom:3px}
 .star{width:44px;height:44px;padding:9px;border:0;background:none}.star svg{display:block;width:26px;height:26px;fill:none;stroke:var(--link);stroke-width:1.8;stroke-linejoin:round}.star[aria-pressed=true] svg{fill:var(--yel)}
-nav a{padding:0 2px;text-align:center}nav{position:fixed;z-index:2;bottom:0;left:50%;width:min(100%,560px);transform:translateX(-50%);display:grid;grid-template-columns:repeat(4,minmax(0,1fr));background:var(--bg);border-top:1px solid var(--line);padding-bottom:var(--sb);font-size:14px}
+nav a{padding:0 2px;text-align:center}nav{position:fixed;z-index:2;bottom:0;left:50%;width:min(100%,560px);transform:translateX(-50%);display:grid;grid-template-columns:repeat(5,minmax(0,1fr));background:var(--bg);border-top:1px solid var(--line);padding-bottom:var(--sb);font-size:14px}
 nav a{height:64px;display:flex;align-items:center;justify-content:center;border-top:5px solid transparent;color:var(--soft);font-weight:600;text-decoration:none}nav a[aria-current]{border-color:var(--yel);color:var(--link);font-weight:800}
 </style>
 <main>
-<section id="v-transfers"><div class="hero"><div class="bar"><img src="icon-192.png" alt="" width="52" height="52"><b>Leeds News</b><span id="upd"></span></div><div id="lead"><h1 tabindex="-1" style="margin:24px 0">Loading the latest links</h1></div></div>
+<style>
+#v-today .hero{padding-bottom:24px}.vs{margin-top:26px}.vs h1{font-size:36px}.vs p{font-size:17px}.cd{display:inline-block;margin-top:14px;background:var(--yel);color:#0f1f4d;font-weight:800;padding:9px 14px}
+.blk{padding:26px 20px 0}.blk h2{font-size:24px;font-weight:850;font-stretch:104%;line-height:1.1}.blk h3{font-size:19px;font-weight:800;margin:18px 0 2px}
+.sum li{padding:13px 0;border-bottom:1px solid var(--line)}.sum b{display:block;color:var(--link);font-size:14px}.ov{font-size:19px;font-weight:700;line-height:1.3;margin:10px 0 4px}
+.tn li{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:10px;align-items:center;padding:9px 0;border-bottom:1px solid var(--line)}.tn strong{font-weight:750}.st{font-size:14px;font-weight:750;padding:5px 9px;min-width:104px;text-align:center;background:var(--navy);color:#fff}.st.doubt{background:var(--yel);color:#0f1f4d}.st.back{background:none;color:inherit;box-shadow:inset 0 0 0 2px var(--link)}
+.fx li{display:grid;grid-template-columns:92px minmax(0,1fr);gap:12px;padding:11px 0;border-bottom:1px solid var(--line)}.fx strong{display:block;font-weight:800;font-size:17px;line-height:1.25}
+</style>
+<section id="v-today"><div class="hero"><div class="bar"><img src="icon-192.png" alt="" width="52" height="52"><b>Leeds Tracker</b><span id="upd"></span></div><div class="vs" id="next"><h1 tabindex="-1">Loading today’s news</h1></div></div>
+<div class="blk"><h2>Today’s summary</h2><div id="brief"></div></div>
+<div class="blk" id="tnews"></div>
+<div class="blk" style="padding-bottom:20px"><h2>Fixtures</h2><ul class="fx" id="fx"></ul><p style="margin-top:20px"><a href="#sources">Sources and how the scores work</a></p></div></section>
+<section id="v-transfers" hidden><div class="hero"><div id="lead"><h1 tabindex="-1">Transfers</h1></div></div>
 <div class="pad" style="padding-bottom:6px"><div class="seg" id="flt" role="group" aria-label="Show"><button data-f="all" aria-pressed="true">All</button><button data-f="in" aria-pressed="false">Incoming</button><button data-f="out" aria-pressed="false">Outgoing</button></div>
 <div class="find"><input id="q" type="search" placeholder="Player or club" aria-label="Search player or club"><select id="sort" aria-label="Sort by"><option value="heat">Hottest</option><option value="cred">Most credible</option><option value="last">Newest</option></select></div></div>
 <div id="list" style="padding:0 12px 0 20px"></div><p class="pad"><a href="#sources">Sources and how the scores work</a></p></section>
@@ -63,15 +74,16 @@ nav a{height:64px;display:flex;align-items:center;justify-content:center;border-
 </style>
 <section id="v-news" hidden><div class="hero"><h1 tabindex="-1">Club news</h1><svg aria-hidden="true" viewBox="0 0 390 120" preserveAspectRatio="xMaxYMax meet" overflow="visible"><path d="M-400 120V70H0L70 40H250L310 66V120Z" fill="#fff"/><path d="M-400 78H0L72 48H248L310 74V84H-400Z" fill="#ffd21f"/><path d="M-400 94H310M-400 106H310" stroke="#1b46b5" stroke-width="3"/><path d="M344 120V22M330 120L340 22M358 120L348 22" stroke="#fff" stroke-width="3"/><path d="M344 0L366 16L344 32L322 16Z" fill="#ffd21f"/></svg></div>
 <div class="chips" id="cats" role="group" aria-label="News topic"></div><div class="nl" id="news" style="padding:0 20px"></div><p class="pad"><a href="#sources">Sources and how the scores work</a></p></section>
-<section id="v-sources" class="pad body" hidden style="padding-top:calc(18px + var(--st))"><a href="#transfers" style="min-height:44px;display:flex;align-items:center;font-weight:700">Back to transfers</a>
+<section id="v-sources" class="pad body" hidden style="padding-top:calc(18px + var(--st))"><a href="#today" data-back style="min-height:44px;display:flex;align-items:center;font-weight:700">Back</a>
 <h1 tabindex="-1">Sources and scores</h1>
 <p>Credibility, out of 100, shows how well sourced a link is, not the chance of it happening. When a site repeats someone else’s story, the original outlet is scored, so ten copies of one claim still count as one source.</p><p>Ratings start as an editorial judgement, then move by up to 15 points as links are proved right or wrong. New outlets are added at a low rating once they have been credited a few times.</p>
+<p>The summary on the Today screen is written by AI from the stories the tracker has found. Names and numbers that are not in those stories are rejected, but it can still get things wrong, so check the linked story. Injuries and fixtures are never written by AI: they come from the clubs’ own sites, with other outlets only filling gaps.</p>
 <div id="home"><h2>Put this on your phone</h2><p style="margin-top:6px">iPhone: open this page in Safari, tap Share, then Add to Home Screen.</p><p>Android: open the Chrome menu, then Add to Home screen.</p></div>
 <div id="local" hidden><button id="gob" class="like" style="width:100%">Check for news now</button></div>
 <div><h2>Where the news comes from</h2><ul class="rep" id="src"></ul></div>
 <p class="soft">Unofficial fan project, not connected with Leeds United. Headlines link to the original publisher. Player details come from <a href="https://en.wikipedia.org">Wikipedia</a> (CC BY-SA) and can lag behind.</p></section>
 </main>
-<nav aria-label="Main"><a href="#transfers">Transfers</a><a href="#squad">Squad</a><a href="#interest">My picks</a><a href="#news">Club news</a></nav>
+<nav aria-label="Main"><a href="#today">Today</a><a href="#transfers">Transfers</a><a href="#squad">Squad</a><a href="#interest">Picks</a><a href="#news">News</a></nav>
 <script>{
 const $=i=>document.getElementById(i),E=s=>String(s??'').replace(/[&<>"']/g,c=>'&#'+c.charCodeAt()+';'),U=u=>/^https?:\/\//.test(u)?E(u):'#';
 const TR={new:'New story',hotter:'Getting hotter',steady:'Steady',colder:'Cooling off',quiet:'Gone quiet'},TZ={timeZone:'Europe/London'};
@@ -109,15 +121,24 @@ $('squad').innerHTML=[['GK','Goalkeepers'],['DF','Defenders'],['MF','Midfielders
 const news=()=>{const c={'All':'All','Ownership and money':'Ownership','Stadium':'Stadium','Manager and staff':'Manager','Injuries and team news':'Team news','Transfer talk':'Transfer talk','Women and academy':'Women and academy','Matches':'Matches','Other club news':'Other'};
 $('cats').innerHTML=Object.entries(c).map(([k,t])=>`<button data-c="${k}" aria-pressed="${k===cat}">${t}</button>`).join('');
 $('news').innerHTML=D.news.filter(n=>cat==='All'||n.category===cat).map(n=>`<a href="${U(n.url)}"><b>${c[n.category]||'Other'}</b><strong>${E(n.title)}</strong><span class="soft">${E(n.source)}${n.origin!==n.source?', crediting '+E(n.origin):''}, ${day(n.date)}</span></a>`).join('')||'<p style="padding:24px 0">No stories on this topic yet. They appear here when a source reports one.</p>'};
-const draw=()=>{const old=Date.now()-new Date(D.updated)>12*36e5,t=[...D.players].sort((x,y)=>y.heat*y.cred.score-x.heat*x.cred.score)[0];
+const long=d=>new Date(d).toLocaleDateString('en-GB',{weekday:'long',day:'numeric',month:'long',...TZ}),short=d=>new Date(d).toLocaleDateString('en-GB',{weekday:'short',day:'numeric',month:'short',...TZ}),ymd=d=>new Date(d).toLocaleDateString('en-CA',TZ);
+const ST={suspended:'Suspended',out:'Out',doubt:'Doubtful',back:'Could return'};
+const today=()=>{const m=D.matchday,now=Date.now(),fx=(m?.fixtures||[]).filter(x=>now-new Date(x.date)<2.5*36e5),n=fx[0];
+if(n){const d=Math.round((new Date(ymd(n.date))-new Date(ymd(now)))/864e5);$('next').innerHTML=`<p>Next match, ${E(n.comp)}</p><h1 tabindex="-1">${E(n.home?'Leeds v '+n.opponent:n.opponent+' v Leeds')}</h1><p style="margin-top:8px">${long(n.date)}${n.tbc?', time to be confirmed':', '+time(n.date)}</p><p>${E(n.venue)}</p><span class="cd">${now>new Date(n.date)?'Under way':d<1?'Today':d===1?'Tomorrow':d+' days to go'}</span>`}else $('next').innerHTML='<h1 tabindex="-1">Today at Leeds</h1><p style="margin-top:8px">The next fixture has not been found yet.</p>';
+$('fx').innerHTML=fx.map(x=>`<li><span>${short(x.date)}<br>${x.tbc?'Time tbc':time(x.date)}</span><span><strong>${E(x.opponent)} (${x.home?'H':'A'})</strong><span class="soft">${E(x.comp)}, ${E(x.venue.split(',')[0])}</span></span></li>`).join('')||'<li>No fixtures found yet.</li>';
+const b=D.brief;$('brief').innerHTML=b&&now-new Date(b.at)<30*36e5?`${b.overall?`<p class="ov">${E(b.overall)}</p>`:''}<ul class="sum">${b.points.map(p=>`<li><b>${E(p.topic)}</b>${E(p.text)}<span class="soft" style="display:block;margin-top:3px">Read: ${[...new Map(p.from.map(f=>[f.source,f])).values()].map(f=>`<a href="${U(f.url)}">${E(f.source)}</a>`).join(', ')}</span></li>`).join('')}</ul><p class="soft" style="margin-top:10px">Written by AI from ${b.stories} stories, ${day(b.at)} at ${time(b.at)}. It can make mistakes, so check the story.</p>`:'<p style="margin-top:8px">No summary yet today. Read the stories in <a href="#news">News</a>.</p>';
+const side=(t,s)=>{const g={};for(const p of s.players)(g[p.source]??=[]).push(p);const src=[...new Map(s.players.map(p=>[p.url,p])).values()].sort((a,b)=>b.official-a.official);
+return `<h3>${E(t)}</h3>${s.players.length?`<ul class="tn">${s.players.map(p=>`<li><span><strong>${E(p.name)}</strong>${p.why?`<span class="soft" style="display:block">${E(p.why.charAt(0).toUpperCase()+p.why.slice(1))}</span>`:''}${p.official?'':`<span class="soft" style="display:block">Reported by ${E(p.source)}, not confirmed by the club</span>`}</span><span class="st ${p.status}">${ST[p.status]}</span></li>`).join('')}</ul><p class="soft" style="margin-top:8px">${src.map(p=>`<a href="${U(p.url)}">${E(p.source)}</a>, ${day(p.date)}`).join('. ')}</p>`:'<p class="soft" style="margin-top:4px">Nothing yet. Clubs usually give team news a day or two before the match.</p>'}`};
+$('tnews').innerHTML=n?`<h2>Team news</h2><p class="soft" style="margin-top:4px">From the managers’ press conferences where the clubs publish them</p>${side('Leeds United',m.leeds)}${side(n.opponent,m.them)}`:''};
+const draw=()=>{today();const old=Date.now()-new Date(D.updated)>12*36e5,t=[...D.players].sort((x,y)=>y.heat*y.cred.score-x.heat*x.cred.score)[0];
 $('upd').innerHTML=(D.seeded?'Starter data':'Checked')+'<br>'+(old?day(D.updated)+', ':'')+time(D.updated);
 $('lead').innerHTML=t?`<a class="lead" href="#player-${E(t.id)}"><div><h1 tabindex="-1">${E(t.name)} is the one to watch</h1>${badge(t)}<br><span class="go">See the story</span></div>${shirt(t,1)}</a>`:'<h1 tabindex="-1" style="margin:24px 0 8px">No transfer links yet</h1><p>They appear here after the next news check.</p>';
 $('src').innerHTML=[...D.sources].sort((a,b)=>!!a.found-!!b.found).map(s=>`<li>${s.site?`<a href="${U(s.site)}">${E(s.name)}</a>`:`<b style="font-weight:650">${E(s.name)}</b>`} <b>${Math.round((s.rating??s.reliability)*100)}</b><span class="soft">${s.found?`Found by the tracker, credited in ${s.seen} stories. `:s.note?E(s.note)+'. ':''}${s.judged?`Right on ${s.right} of ${s.judged} settled links${s.change?`, rating ${s.change>0?'up':'down'} ${Math.abs(s.change)}`:''}. `:''}${s.found?'':!s.auto?'Not read directly':s.status==='ok'?'Working, '+day(s.lastOk):s.status==='failed'?'Last check failed: '+E(s.error):'Not tried yet'}</span></li>`).join('');list();news();squad()};
-const route=first=>{if(!D)return;const h=location.hash.slice(1),pl=h.startsWith('player-'),n=pl?'player':['squad','interest','news','sources'].includes(h)?h:'transfers';
-if(view)pos[view]=scrollY;if(pl)player(h.slice(7));if(n==='interest')picks();if(n==='transfers')list();
+const route=first=>{if(!D)return;const h=location.hash.slice(1),pl=h.startsWith('player-'),n=pl?'player':['transfers','squad','interest','news','sources'].includes(h)?h:'today';
+if(view)pos[view]=scrollY;if(pl)player(h.slice(7));if(n==='interest')picks();if(n==='today')today();if(n==='transfers')list();
 for(const s of document.querySelectorAll('main>section'))s.hidden=s.id!=='v-'+n;for(const a of document.querySelectorAll('nav a'))a.hash==='#'+n?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current');
 view=n;scrollTo(0,pl||n==='sources'?0:pos[n]||0);if(first!==true)$('v-'+n).querySelector('h1')?.focus({preventScroll:true})};
-const load=async()=>{try{const r=await fetch('data.json',{cache:'no-store'});if(!r.ok)throw 0;D=await r.json();draw();route(true)}catch{if(!D)$('lead').innerHTML='<h1 style="margin:24px 0 8px">The news did not load</h1><p>Check your connection, then open the app again.</p>'}};
+const load=async()=>{try{const r=await fetch('data.json',{cache:'no-store'});if(!r.ok)throw 0;D=await r.json();draw();route(true)}catch{if(!D)$('next').innerHTML='<h1>The news did not load</h1><p style="margin-top:8px">Check your connection, then open the app again.</p>'}};
 let came=false;addEventListener('hashchange',()=>{came=true;route()});
 document.addEventListener('click',e=>{if(e.target.closest('[data-back]')&&came){e.preventDefault();history.back();return}
 const b=e.target.closest('button');if(!b||!D)return;const d=b.dataset;

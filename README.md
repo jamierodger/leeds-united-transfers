@@ -1,4 +1,4 @@
-# Leeds News
+# Leeds Tracker
 
 Reads Leeds United news feeds, works out who is linked with whom, and scores each link. No packages to install and no database.
 
@@ -32,6 +32,15 @@ Every run compares the official squad page, finished deals in the news, and Wiki
 - A club announcement counts straight away. Otherwise two trusted outlets (rated 80 or more) must each report the move as done.
 - That change stands even if the official page is slow. If the page still disagrees after about a month, it is undone.
 - Shirt numbers, positions and loan clubs come from Wikipedia. One edit there can never add a player.
+
+## Match day
+- **Fixtures** come from the official Leeds site.
+- **Team news** for Leeds and the next opponent is read from each club's own site first (the manager's press conference), then BBC Sport and Sports Mole for gaps. It is read with fixed rules in `src/matchday.mjs`, never by AI. Opponents' news pages are in `config/opponents.json`.
+
+## AI summary
+- Written by Cloudflare Workers AI (free allowance) through `worker/index.js`. Only this repository's main workflow can use that route, using a short-lived signed token from GitHub, so there is no key to look after.
+- Points that contain a name or number missing from the stories they cite are thrown away. If the AI fails, the app simply shows no summary.
+- Sites that tell AI tools to stay out only have their headline passed on, never the article.
 
 ## What it learns
 - **Ratings:** when a link ends in a move, or goes quiet for 60 days, each outlet that reported it is marked right or wrong. Ratings move slowly, by 15 points at most.
