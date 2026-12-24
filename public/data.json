@@ -581,7 +581,7 @@
   }
  ],
  "moves": [],
- "updated": "2026-12-24T22:20:17.121Z",
+ "updated": "2026-12-24T22:53:18.342Z",
  "seeded": false,
  "players": [
   {
@@ -611,7 +611,7 @@
      "Someone involved has denied or played it down"
     ]
    },
-   "heat": 1.5,
+   "heat": 1.49,
    "trend": "new",
    "days": [
     0,
@@ -675,7 +675,7 @@
      "4 original sources, strongest: MOT Leeds News"
     ]
    },
-   "heat": 1.5,
+   "heat": 1.49,
    "trend": "hotter",
    "days": [
     0,
@@ -760,7 +760,7 @@
      "Repeated on 4 days over 62 days"
     ]
    },
-   "heat": 1.45,
+   "heat": 1.44,
    "trend": "hotter",
    "days": [
     0,
@@ -842,7 +842,7 @@
      "1 original source, strongest: Sky Sports"
     ]
    },
-   "heat": 1.43,
+   "heat": 1.42,
    "trend": "new",
    "days": [
     0,
@@ -905,7 +905,7 @@
      "3 original sources, strongest: Daily Mail"
     ]
    },
-   "heat": 1.15,
+   "heat": 1.14,
    "trend": "steady",
    "days": [
     0,
@@ -1027,7 +1027,7 @@
      "1 original source, strongest: Tuttosport"
     ]
    },
-   "heat": 0.65,
+   "heat": 0.64,
    "trend": "new",
    "days": [
     0,
@@ -3089,7 +3089,7 @@
    "auto": true,
    "status": "ok",
    "count": 20,
-   "lastOk": "2026-12-24T22:20:17.121Z",
+   "lastOk": "2026-12-24T22:53:18.342Z",
    "rating": 1,
    "change": 0,
    "judged": 0,
@@ -3104,7 +3104,7 @@
    "auto": true,
    "status": "ok",
    "count": 20,
-   "lastOk": "2026-12-24T22:20:17.121Z",
+   "lastOk": "2026-12-24T22:53:18.342Z",
    "rating": 0.85,
    "change": 0,
    "judged": 0,
@@ -3134,7 +3134,7 @@
    "auto": true,
    "status": "ok",
    "count": 10,
-   "lastOk": "2026-12-24T22:20:17.121Z",
+   "lastOk": "2026-12-24T22:53:18.342Z",
    "rating": 0.5,
    "change": 0,
    "judged": 0,
@@ -3149,7 +3149,7 @@
    "auto": true,
    "status": "ok",
    "count": 94,
-   "lastOk": "2026-12-24T22:20:17.121Z",
+   "lastOk": "2026-12-24T22:53:18.342Z",
    "rating": 0.3,
    "change": 0,
    "judged": 0,
@@ -3164,7 +3164,7 @@
    "auto": true,
    "status": "ok",
    "count": 109,
-   "lastOk": "2026-12-24T22:20:17.121Z",
+   "lastOk": "2026-12-24T22:53:18.342Z",
    "rating": 0.35,
    "change": 0,
    "judged": 0,
@@ -3179,7 +3179,7 @@
    "auto": true,
    "status": "ok",
    "count": 15,
-   "lastOk": "2026-12-24T22:20:17.121Z",
+   "lastOk": "2026-12-24T22:53:18.342Z",
    "rating": 0.9,
    "change": 0,
    "judged": 0,
@@ -3194,7 +3194,7 @@
    "auto": true,
    "status": "ok",
    "count": 5,
-   "lastOk": "2026-12-24T22:20:17.121Z",
+   "lastOk": "2026-12-24T22:53:18.342Z",
    "rating": 0.88,
    "change": 0,
    "judged": 0,
@@ -3209,7 +3209,7 @@
    "auto": true,
    "status": "ok",
    "count": 20,
-   "lastOk": "2026-12-24T22:20:17.121Z",
+   "lastOk": "2026-12-24T22:53:18.342Z",
    "rating": 0.85,
    "change": 0,
    "judged": 0,
@@ -3224,7 +3224,7 @@
    "auto": true,
    "status": "ok",
    "count": 25,
-   "lastOk": "2026-12-24T22:20:17.121Z",
+   "lastOk": "2026-12-24T22:53:18.342Z",
    "rating": 0.6,
    "change": 0,
    "judged": 0,
@@ -3278,5 +3278,369 @@
    "judged": 0,
    "right": 0
   }
- ]
+ ],
+ "matchday": {
+  "next": {
+   "opponent": "Aston Villa",
+   "home": false,
+   "venue": "Villa Park, Birmingham",
+   "comp": "Premier League",
+   "date": "2026-12-26T12:30:00.000Z",
+   "tbc": false
+  },
+  "fixtures": [
+   {
+    "opponent": "Aston Villa",
+    "home": false,
+    "venue": "Villa Park, Birmingham",
+    "comp": "Premier League",
+    "date": "2026-12-26T12:30:00.000Z",
+    "tbc": false
+   },
+   {
+    "opponent": "Hull City",
+    "home": false,
+    "venue": "MKM Stadium, Hull",
+    "comp": "Premier League",
+    "date": "2026-12-29T19:30:00.000Z",
+    "tbc": false
+   },
+   {
+    "opponent": "Everton",
+    "home": true,
+    "venue": "Elland Road, Leeds, West Yorkshire",
+    "comp": "Premier League",
+    "date": "2027-01-01T20:00:00.000Z",
+    "tbc": false
+   },
+   {
+    "opponent": "Manchester City",
+    "home": true,
+    "venue": "Elland Road, Leeds, West Yorkshire",
+    "comp": "Premier League",
+    "date": "2027-01-06T20:15:00.000Z",
+    "tbc": false
+   },
+   {
+    "opponent": "Crystal Palace",
+    "home": true,
+    "venue": "Elland Road, Leeds, West Yorkshire",
+    "comp": "Emirates FA Cup",
+    "date": "2027-01-09T17:45:00.000Z",
+    "tbc": false
+   },
+   {
+    "opponent": "Tottenham Hotspur",
+    "home": false,
+    "venue": "Tottenham Hotspur Stadium, London",
+    "comp": "Premier League",
+    "date": "2027-01-17T16:30:00.000Z",
+    "tbc": false
+   },
+   {
+    "opponent": "Chelsea",
+    "home": true,
+    "venue": "Elland Road, Leeds, West Yorkshire",
+    "comp": "Premier League",
+    "date": "2027-01-25T20:00:00.000Z",
+    "tbc": false
+   },
+   {
+    "opponent": "Coventry",
+    "home": false,
+    "venue": "Coventry Building Society Arena, Coventry, West Midlands",
+    "comp": "Premier League",
+    "date": "2027-01-31T14:00:00.000Z",
+    "tbc": false
+   }
+  ],
+  "leeds": {
+   "players": [
+    {
+     "name": "Daniel James",
+     "status": "suspended",
+     "why": null,
+     "source": "Sports Mole",
+     "official": false,
+     "url": "https://www.sportsmole.co.uk/football/leeds-united/predicted-lineups/james-starts-in-double-change-how-leeds-could-line-up-against-villa_611732.html",
+     "date": "2026-12-24T11:25:46.000Z"
+    },
+    {
+     "name": "Dominic Calvert-Lewin",
+     "status": "suspended",
+     "why": null,
+     "source": "Sports Mole",
+     "official": false,
+     "url": "https://www.sportsmole.co.uk/football/leeds-united/predicted-lineups/james-starts-in-double-change-how-leeds-could-line-up-against-villa_611732.html",
+     "date": "2026-12-24T11:25:46.000Z"
+    },
+    {
+     "name": "Ethan Ampadu",
+     "status": "suspended",
+     "why": null,
+     "source": "Leeds United (official)",
+     "official": true,
+     "url": "https://www.leedsunited.com/en/news/daniel-farke-reveals-fresh-injury-doubts-along-with-possible-good-news-for-aston-villa-clash",
+     "date": "2026-12-24T13:15:59.325Z"
+    },
+    {
+     "name": "Harry Wilson",
+     "status": "suspended",
+     "why": null,
+     "source": "Sports Mole",
+     "official": false,
+     "url": "https://www.sportsmole.co.uk/football/leeds-united/predicted-lineups/james-starts-in-double-change-how-leeds-could-line-up-against-villa_611732.html",
+     "date": "2026-12-24T11:25:46.000Z"
+    },
+    {
+     "name": "Sean Longstaff",
+     "status": "suspended",
+     "why": null,
+     "source": "Sports Mole",
+     "official": false,
+     "url": "https://www.sportsmole.co.uk/football/leeds-united/predicted-lineups/james-starts-in-double-change-how-leeds-could-line-up-against-villa_611732.html",
+     "date": "2026-12-24T11:25:46.000Z"
+    },
+    {
+     "name": "Brenden Aaronson",
+     "status": "out",
+     "why": "foot",
+     "source": "Leeds United (official)",
+     "official": true,
+     "url": "https://www.leedsunited.com/en/news/daniel-farke-reveals-fresh-injury-doubts-along-with-possible-good-news-for-aston-villa-clash",
+     "date": "2026-12-24T13:15:59.325Z"
+    },
+    {
+     "name": "Anton Stach",
+     "status": "doubt",
+     "why": "knock",
+     "source": "Leeds United (official)",
+     "official": true,
+     "url": "https://www.leedsunited.com/en/news/daniel-farke-reveals-fresh-injury-doubts-along-with-possible-good-news-for-aston-villa-clash",
+     "date": "2026-12-24T13:15:59.325Z"
+    },
+    {
+     "name": "Gabriel Gudmundsson",
+     "status": "doubt",
+     "why": "adductor",
+     "source": "Leeds United (official)",
+     "official": true,
+     "url": "https://www.leedsunited.com/en/news/daniel-farke-reveals-fresh-injury-doubts-along-with-possible-good-news-for-aston-villa-clash",
+     "date": "2026-12-24T13:15:59.325Z"
+    },
+    {
+     "name": "Jayden Bogle",
+     "status": "doubt",
+     "why": null,
+     "source": "Leeds United (official)",
+     "official": true,
+     "url": "https://www.leedsunited.com/en/news/aston-villa-vs-leeds-united-team-news-key-stats-and-everything-you-need-to-know",
+     "date": "2026-12-24T13:15:14.716Z"
+    },
+    {
+     "name": "Jean-Mattéo Bahoya",
+     "status": "doubt",
+     "why": "groin",
+     "source": "Leeds United (official)",
+     "official": true,
+     "url": "https://www.leedsunited.com/en/news/daniel-farke-reveals-fresh-injury-doubts-along-with-possible-good-news-for-aston-villa-clash",
+     "date": "2026-12-24T13:15:59.325Z"
+    },
+    {
+     "name": "Melvin Bard",
+     "status": "doubt",
+     "why": "adductor",
+     "source": "Sports Mole",
+     "official": false,
+     "url": "https://www.sportsmole.co.uk/football/leeds-united/predicted-lineups/james-starts-in-double-change-how-leeds-could-line-up-against-villa_611732.html",
+     "date": "2026-12-24T11:25:46.000Z"
+    },
+    {
+     "name": "Noah Okafor",
+     "status": "back",
+     "why": "groin",
+     "source": "Leeds United (official)",
+     "official": true,
+     "url": "https://www.leedsunited.com/en/news/daniel-farke-reveals-fresh-injury-doubts-along-with-possible-good-news-for-aston-villa-clash",
+     "date": "2026-12-24T13:15:59.325Z"
+    }
+   ],
+   "from": [
+    {
+     "title": "Daniel Farke reveals fresh injury doubts along with possible good news for Aston Villa clash",
+     "url": "https://www.leedsunited.com/en/news/daniel-farke-reveals-fresh-injury-doubts-along-with-possible-good-news-for-aston-villa-clash",
+     "source": "Leeds United (official)",
+     "date": "2026-12-24T13:15:59.325Z",
+     "official": true
+    },
+    {
+     "title": "Aston Villa vs Leeds United: Team news, key stats and everything you need to know",
+     "url": "https://www.leedsunited.com/en/news/aston-villa-vs-leeds-united-team-news-key-stats-and-everything-you-need-to-know",
+     "source": "Leeds United (official)",
+     "date": "2026-12-24T13:15:14.716Z",
+     "official": true
+    },
+    {
+     "title": "Leeds predicted lineup vs. Aston Villa: Daniel James starts in double change",
+     "url": "https://www.sportsmole.co.uk/football/leeds-united/predicted-lineups/james-starts-in-double-change-how-leeds-could-line-up-against-villa_611732.html",
+     "source": "Sports Mole",
+     "date": "2026-12-24T11:25:46.000Z",
+     "official": false
+    },
+    {
+     "title": "What Daniel Farke said on Leeds United injury news, Ilia Gruev and contract",
+     "url": "https://www.leeds-live.co.uk/sport/leeds-united/daniel-farke-live-leeds-united-35092476",
+     "source": "Leeds Live",
+     "date": "2026-12-23T14:03:26.000Z",
+     "official": false
+    }
+   ]
+  },
+  "them": {
+   "players": [
+    {
+     "name": "João Gomes",
+     "status": "suspended",
+     "why": null,
+     "source": "Aston Villa (official)",
+     "official": true,
+     "url": "https://www.avfc.co.uk/news/2026/december/24/prematch-team-news-for-leeds-encounter/",
+     "date": "2026-12-24T22:53:18.342Z"
+    },
+    {
+     "name": "Amadou Onana",
+     "status": "out",
+     "why": null,
+     "source": "Aston Villa (official)",
+     "official": true,
+     "url": "https://www.avfc.co.uk/news/2026/december/24/prematch-team-news-for-leeds-encounter/",
+     "date": "2026-12-24T22:53:18.342Z"
+    },
+    {
+     "name": "Leon Goretzka",
+     "status": "out",
+     "why": null,
+     "source": "Aston Villa (official)",
+     "official": true,
+     "url": "https://www.avfc.co.uk/news/2026/december/24/prematch-team-news-for-leeds-encounter/",
+     "date": "2026-12-24T22:53:18.342Z"
+    },
+    {
+     "name": "Victor Lindelöf",
+     "status": "out",
+     "why": null,
+     "source": "Aston Villa (official)",
+     "official": true,
+     "url": "https://www.avfc.co.uk/news/2026/december/24/prematch-team-news-for-leeds-encounter/",
+     "date": "2026-12-24T22:53:18.342Z"
+    },
+    {
+     "name": "Alysson",
+     "status": "doubt",
+     "why": "adductor",
+     "source": "Sports Mole",
+     "official": false,
+     "url": "https://www.sportsmole.co.uk/football/leeds-united/predicted-lineups/james-starts-in-double-change-how-leeds-could-line-up-against-villa_611732.html",
+     "date": "2026-12-24T11:25:46.000Z"
+    }
+   ],
+   "from": [
+    {
+     "title": "Team news for Leeds encounter",
+     "url": "https://www.avfc.co.uk/news/2026/december/24/prematch-team-news-for-leeds-encounter/",
+     "source": "Aston Villa (official)",
+     "date": "2026-12-24T22:53:18.342Z",
+     "official": true
+    },
+    {
+     "title": "Leeds predicted lineup vs. Aston Villa: Daniel James starts in double change",
+     "url": "https://www.sportsmole.co.uk/football/leeds-united/predicted-lineups/james-starts-in-double-change-how-leeds-could-line-up-against-villa_611732.html",
+     "source": "Sports Mole",
+     "date": "2026-12-24T11:25:46.000Z",
+     "official": false
+    },
+    {
+     "title": "Alysson outshines Estevao as Villa's £10m Brazilian find impresses again",
+     "url": "https://www.bbc.co.uk/sport/football/articles/ck0jjpj3d238o?at_medium=RSS&at_campaign=rss",
+     "source": "BBC Sport",
+     "date": "2026-12-22T00:07:19.000Z",
+     "official": false
+    }
+   ]
+  },
+  "checked": "2026-12-24T22:53:18.342Z"
+ },
+ "brief": {
+  "at": "2026-12-24T22:53:37.421Z",
+  "overall": "Leeds face Aston Villa on Boxing Day with several key players suspended.",
+  "points": [
+   {
+    "topic": "Match",
+    "text": "Leeds face Aston Villa on Boxing Day at 12:30pm at Villa Park.",
+    "from": [
+     {
+      "title": "Next match: Aston Villa v Leeds, Saturday 26 December at 12:30, Villa Park, Birmingham, Premier League",
+      "url": "https://www.leedsunited.com/en/matches/mens/fixtures",
+      "source": "Leeds United (official)"
+     }
+    ]
+   },
+   {
+    "topic": "Team news",
+    "text": "Daniel James, Dominic Calvert-Lewin, Ethan Ampadu, Harry Wilson, Sean Longstaff and Brenden Aaronson are suspended.",
+    "from": [
+     {
+      "title": "Leeds team news: Daniel James suspended; Dominic Calvert-Lewin suspended; Ethan Ampadu suspended; Harry Wilson suspended; Sean Longstaff suspended; Brenden Aaro",
+      "url": "https://www.leedsunited.com/en/news/daniel-farke-reveals-fresh-injury-doubts-along-with-possible-good-news-for-aston-villa-clash",
+      "source": "Leeds United (official)"
+     }
+    ]
+   },
+   {
+    "topic": "Team news",
+    "text": "Anton Stach, Gabriel Gudmundsson, Jayden Bogle, Jean-Mattéo Bahoya and Melvin Bard are doubtful.",
+    "from": [
+     {
+      "title": "Leeds team news: Daniel James suspended; Dominic Calvert-Lewin suspended; Ethan Ampadu suspended; Harry Wilson suspended; Sean Longstaff suspended; Brenden Aaro",
+      "url": "https://www.leedsunited.com/en/news/daniel-farke-reveals-fresh-injury-doubts-along-with-possible-good-news-for-aston-villa-clash",
+      "source": "Leeds United (official)"
+     }
+    ]
+   },
+   {
+    "topic": "Team news",
+    "text": "Aston Villa have João Gomes suspended while Amadou Onana, Leon Goretzka and Victor Lindelöf are out.",
+    "from": [
+     {
+      "title": "Aston Villa team news: João Gomes suspended; Amadou Onana out; Leon Goretzka out; Victor Lindelöf out; Alysson doubtful (adductor)",
+      "url": "https://www.avfc.co.uk/news/2026/december/24/prematch-team-news-for-leeds-encounter/",
+      "source": "Aston Villa (official)"
+     }
+    ]
+   },
+   {
+    "topic": "Transfers",
+    "text": "A report suggests a multi-million budget is available for a January attacker.",
+    "from": [
+     {
+      "title": "Multi-million Leeds budget revealed for January as attacker named - report",
+      "url": "https://motleedsnews.com/transfers/leeds-united-transfer-budget-revealed-for-january-as-attacker-named",
+      "source": "MOT Leeds News"
+     }
+    ]
+   },
+   {
+    "topic": "Club",
+    "text": "Sources say the 49ers and board possess something incredibly hard to find.",
+    "from": [
+     {
+      "title": "'Amazed' - Sources at Leeds say 49ers & board have something that's incredibly hard to find - report",
+      "url": "https://motleedsnews.com/finance/49ers-and-leeds-united-board-have-something-amazing-thats-incredibly-hard-to-find",
+      "source": "MOT Leeds News"
+     }
+    ]
+   }
+  ],
+  "stories": 36
+ }
 }
