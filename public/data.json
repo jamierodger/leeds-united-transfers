@@ -581,7 +581,7 @@
   }
  ],
  "moves": [],
- "updated": "2026-12-24T22:53:18.342Z",
+ "updated": "2026-12-24T22:57:49.763Z",
  "seeded": false,
  "players": [
   {
@@ -3089,7 +3089,7 @@
    "auto": true,
    "status": "ok",
    "count": 20,
-   "lastOk": "2026-12-24T22:53:18.342Z",
+   "lastOk": "2026-12-24T22:57:49.763Z",
    "rating": 1,
    "change": 0,
    "judged": 0,
@@ -3104,7 +3104,7 @@
    "auto": true,
    "status": "ok",
    "count": 20,
-   "lastOk": "2026-12-24T22:53:18.342Z",
+   "lastOk": "2026-12-24T22:57:49.763Z",
    "rating": 0.85,
    "change": 0,
    "judged": 0,
@@ -3134,7 +3134,7 @@
    "auto": true,
    "status": "ok",
    "count": 10,
-   "lastOk": "2026-12-24T22:53:18.342Z",
+   "lastOk": "2026-12-24T22:57:49.763Z",
    "rating": 0.5,
    "change": 0,
    "judged": 0,
@@ -3149,7 +3149,7 @@
    "auto": true,
    "status": "ok",
    "count": 94,
-   "lastOk": "2026-12-24T22:53:18.342Z",
+   "lastOk": "2026-12-24T22:57:49.763Z",
    "rating": 0.3,
    "change": 0,
    "judged": 0,
@@ -3164,7 +3164,7 @@
    "auto": true,
    "status": "ok",
    "count": 109,
-   "lastOk": "2026-12-24T22:53:18.342Z",
+   "lastOk": "2026-12-24T22:57:49.763Z",
    "rating": 0.35,
    "change": 0,
    "judged": 0,
@@ -3179,7 +3179,7 @@
    "auto": true,
    "status": "ok",
    "count": 15,
-   "lastOk": "2026-12-24T22:53:18.342Z",
+   "lastOk": "2026-12-24T22:57:49.763Z",
    "rating": 0.9,
    "change": 0,
    "judged": 0,
@@ -3194,7 +3194,7 @@
    "auto": true,
    "status": "ok",
    "count": 5,
-   "lastOk": "2026-12-24T22:53:18.342Z",
+   "lastOk": "2026-12-24T22:57:49.763Z",
    "rating": 0.88,
    "change": 0,
    "judged": 0,
@@ -3209,7 +3209,7 @@
    "auto": true,
    "status": "ok",
    "count": 20,
-   "lastOk": "2026-12-24T22:53:18.342Z",
+   "lastOk": "2026-12-24T22:57:49.763Z",
    "rating": 0.85,
    "change": 0,
    "judged": 0,
@@ -3224,7 +3224,7 @@
    "auto": true,
    "status": "ok",
    "count": 25,
-   "lastOk": "2026-12-24T22:53:18.342Z",
+   "lastOk": "2026-12-24T22:57:49.763Z",
    "rating": 0.6,
    "change": 0,
    "judged": 0,
@@ -3357,24 +3357,6 @@
   "leeds": {
    "players": [
     {
-     "name": "Daniel James",
-     "status": "suspended",
-     "why": null,
-     "source": "Sports Mole",
-     "official": false,
-     "url": "https://www.sportsmole.co.uk/football/leeds-united/predicted-lineups/james-starts-in-double-change-how-leeds-could-line-up-against-villa_611732.html",
-     "date": "2026-12-24T11:25:46.000Z"
-    },
-    {
-     "name": "Dominic Calvert-Lewin",
-     "status": "suspended",
-     "why": null,
-     "source": "Sports Mole",
-     "official": false,
-     "url": "https://www.sportsmole.co.uk/football/leeds-united/predicted-lineups/james-starts-in-double-change-how-leeds-could-line-up-against-villa_611732.html",
-     "date": "2026-12-24T11:25:46.000Z"
-    },
-    {
      "name": "Ethan Ampadu",
      "status": "suspended",
      "why": null,
@@ -3382,24 +3364,6 @@
      "official": true,
      "url": "https://www.leedsunited.com/en/news/daniel-farke-reveals-fresh-injury-doubts-along-with-possible-good-news-for-aston-villa-clash",
      "date": "2026-12-24T13:15:59.325Z"
-    },
-    {
-     "name": "Harry Wilson",
-     "status": "suspended",
-     "why": null,
-     "source": "Sports Mole",
-     "official": false,
-     "url": "https://www.sportsmole.co.uk/football/leeds-united/predicted-lineups/james-starts-in-double-change-how-leeds-could-line-up-against-villa_611732.html",
-     "date": "2026-12-24T11:25:46.000Z"
-    },
-    {
-     "name": "Sean Longstaff",
-     "status": "suspended",
-     "why": null,
-     "source": "Sports Mole",
-     "official": false,
-     "url": "https://www.sportsmole.co.uk/football/leeds-united/predicted-lineups/james-starts-in-double-change-how-leeds-could-line-up-against-villa_611732.html",
-     "date": "2026-12-24T11:25:46.000Z"
     },
     {
      "name": "Brenden Aaronson",
@@ -3420,6 +3384,24 @@
      "date": "2026-12-24T13:15:59.325Z"
     },
     {
+     "name": "Daniel James",
+     "status": "doubt",
+     "why": "foot",
+     "source": "Leeds United (official)",
+     "official": true,
+     "url": "https://www.leedsunited.com/en/news/daniel-farkes-team-news-after-tricky-week-at-thorp-arch-as-harry-wilson-eyes-another-reunion",
+     "date": "2026-12-18T15:38:11.272Z"
+    },
+    {
+     "name": "Dominic Calvert-Lewin",
+     "status": "doubt",
+     "why": "foot",
+     "source": "Leeds United (official)",
+     "official": true,
+     "url": "https://www.leedsunited.com/en/news/daniel-farkes-team-news-after-tricky-week-at-thorp-arch-as-harry-wilson-eyes-another-reunion",
+     "date": "2026-12-18T15:38:11.272Z"
+    },
+    {
      "name": "Gabriel Gudmundsson",
      "status": "doubt",
      "why": "adductor",
@@ -3429,13 +3411,13 @@
      "date": "2026-12-24T13:15:59.325Z"
     },
     {
-     "name": "Jayden Bogle",
+     "name": "James Justin",
      "status": "doubt",
-     "why": null,
+     "why": "foot",
      "source": "Leeds United (official)",
      "official": true,
-     "url": "https://www.leedsunited.com/en/news/aston-villa-vs-leeds-united-team-news-key-stats-and-everything-you-need-to-know",
-     "date": "2026-12-24T13:15:14.716Z"
+     "url": "https://www.leedsunited.com/en/news/daniel-farkes-team-news-after-tricky-week-at-thorp-arch-as-harry-wilson-eyes-another-reunion",
+     "date": "2026-12-18T15:38:11.272Z"
     },
     {
      "name": "Jean-Mattéo Bahoya",
@@ -3447,17 +3429,8 @@
      "date": "2026-12-24T13:15:59.325Z"
     },
     {
-     "name": "Melvin Bard",
-     "status": "doubt",
-     "why": "adductor",
-     "source": "Sports Mole",
-     "official": false,
-     "url": "https://www.sportsmole.co.uk/football/leeds-united/predicted-lineups/james-starts-in-double-change-how-leeds-could-line-up-against-villa_611732.html",
-     "date": "2026-12-24T11:25:46.000Z"
-    },
-    {
      "name": "Noah Okafor",
-     "status": "back",
+     "status": "doubt",
      "why": "groin",
      "source": "Leeds United (official)",
      "official": true,
@@ -3474,10 +3447,10 @@
      "official": true
     },
     {
-     "title": "Aston Villa vs Leeds United: Team news, key stats and everything you need to know",
-     "url": "https://www.leedsunited.com/en/news/aston-villa-vs-leeds-united-team-news-key-stats-and-everything-you-need-to-know",
+     "title": "Daniel Farke issues Anton Stach update and team news after 'tricky' week for key trio",
+     "url": "https://www.leedsunited.com/en/news/daniel-farkes-team-news-after-tricky-week-at-thorp-arch-as-harry-wilson-eyes-another-reunion",
      "source": "Leeds United (official)",
-     "date": "2026-12-24T13:15:14.716Z",
+     "date": "2026-12-18T15:38:11.272Z",
      "official": true
     },
     {
@@ -3505,7 +3478,7 @@
      "source": "Aston Villa (official)",
      "official": true,
      "url": "https://www.avfc.co.uk/news/2026/december/24/prematch-team-news-for-leeds-encounter/",
-     "date": "2026-12-24T22:53:18.342Z"
+     "date": "2026-12-24T22:57:49.763Z"
     },
     {
      "name": "Amadou Onana",
@@ -3514,7 +3487,7 @@
      "source": "Aston Villa (official)",
      "official": true,
      "url": "https://www.avfc.co.uk/news/2026/december/24/prematch-team-news-for-leeds-encounter/",
-     "date": "2026-12-24T22:53:18.342Z"
+     "date": "2026-12-24T22:57:49.763Z"
     },
     {
      "name": "Leon Goretzka",
@@ -3523,25 +3496,16 @@
      "source": "Aston Villa (official)",
      "official": true,
      "url": "https://www.avfc.co.uk/news/2026/december/24/prematch-team-news-for-leeds-encounter/",
-     "date": "2026-12-24T22:53:18.342Z"
+     "date": "2026-12-24T22:57:49.763Z"
     },
     {
      "name": "Victor Lindelöf",
      "status": "out",
-     "why": null,
+     "why": "thigh",
      "source": "Aston Villa (official)",
      "official": true,
      "url": "https://www.avfc.co.uk/news/2026/december/24/prematch-team-news-for-leeds-encounter/",
-     "date": "2026-12-24T22:53:18.342Z"
-    },
-    {
-     "name": "Alysson",
-     "status": "doubt",
-     "why": "adductor",
-     "source": "Sports Mole",
-     "official": false,
-     "url": "https://www.sportsmole.co.uk/football/leeds-united/predicted-lineups/james-starts-in-double-change-how-leeds-could-line-up-against-villa_611732.html",
-     "date": "2026-12-24T11:25:46.000Z"
+     "date": "2026-12-24T22:57:49.763Z"
     }
    ],
    "from": [
@@ -3549,93 +3513,54 @@
      "title": "Team news for Leeds encounter",
      "url": "https://www.avfc.co.uk/news/2026/december/24/prematch-team-news-for-leeds-encounter/",
      "source": "Aston Villa (official)",
-     "date": "2026-12-24T22:53:18.342Z",
+     "date": "2026-12-24T22:57:49.763Z",
      "official": true
     },
     {
-     "title": "Leeds predicted lineup vs. Aston Villa: Daniel James starts in double change",
-     "url": "https://www.sportsmole.co.uk/football/leeds-united/predicted-lineups/james-starts-in-double-change-how-leeds-could-line-up-against-villa_611732.html",
+     "title": "Aston Villa predicted lineup vs. Leeds: Joao Gomes replacement decided",
+     "url": "https://www.sportsmole.co.uk/football/aston-villa/predicted-lineups/who-replaces-suspended-gomes-predicted-villa-xi-vs-leeds_611731.html",
      "source": "Sports Mole",
-     "date": "2026-12-24T11:25:46.000Z",
+     "date": "2026-12-24T11:14:00.000Z",
      "official": false
     },
     {
-     "title": "Alysson outshines Estevao as Villa's £10m Brazilian find impresses again",
-     "url": "https://www.bbc.co.uk/sport/football/articles/ck0jjpj3d238o?at_medium=RSS&at_campaign=rss",
-     "source": "BBC Sport",
-     "date": "2026-12-22T00:07:19.000Z",
+     "title": "Aston Villa vs Leeds United - prediction, team news, lineups",
+     "url": "https://www.sportsmole.co.uk/football/aston-villa/preview/aston-villa-vs-leeds-prediction-team-news-lineups_611728.html",
+     "source": "Sports Mole",
+     "date": "2026-12-24T11:00:00.000Z",
      "official": false
     }
    ]
   },
-  "checked": "2026-12-24T22:53:18.342Z"
+  "checked": "2026-12-24T22:57:49.763Z"
  },
  "brief": {
-  "at": "2026-12-24T22:53:37.421Z",
-  "overall": "Leeds face Aston Villa on Boxing Day with several key players suspended.",
+  "at": "2026-12-24T22:58:13.882Z",
+  "overall": "Leeds United sit fifth in the Premier League and are pushing for European football.",
   "points": [
    {
-    "topic": "Match",
-    "text": "Leeds face Aston Villa on Boxing Day at 12:30pm at Villa Park.",
+    "topic": "Club",
+    "text": "Leeds United are reportedly enjoying a very different Christmas this season, sitting fifth in the Premier League. (2, 9)",
     "from": [
      {
-      "title": "Next match: Aston Villa v Leeds, Saturday 26 December at 12:30, Villa Park, Birmingham, Premier League",
-      "url": "https://www.leedsunited.com/en/matches/mens/fixtures",
-      "source": "Leeds United (official)"
-     }
-    ]
-   },
-   {
-    "topic": "Team news",
-    "text": "Daniel James, Dominic Calvert-Lewin, Ethan Ampadu, Harry Wilson, Sean Longstaff and Brenden Aaronson are suspended.",
-    "from": [
+      "title": "View: Why Leeds fans are experiencing a very different kind of Christmas this season",
+      "url": "https://motleedsnews.com/match/how-daniel-farke-is-delivering-leeds-united-fans-a-very-different-kind-of-christmas",
+      "source": "MOT Leeds News"
+     },
      {
-      "title": "Leeds team news: Daniel James suspended; Dominic Calvert-Lewin suspended; Ethan Ampadu suspended; Harry Wilson suspended; Sean Longstaff suspended; Brenden Aaro",
-      "url": "https://www.leedsunited.com/en/news/daniel-farke-reveals-fresh-injury-doubts-along-with-possible-good-news-for-aston-villa-clash",
-      "source": "Leeds United (official)"
-     }
-    ]
-   },
-   {
-    "topic": "Team news",
-    "text": "Anton Stach, Gabriel Gudmundsson, Jayden Bogle, Jean-Mattéo Bahoya and Melvin Bard are doubtful.",
-    "from": [
-     {
-      "title": "Leeds team news: Daniel James suspended; Dominic Calvert-Lewin suspended; Ethan Ampadu suspended; Harry Wilson suspended; Sean Longstaff suspended; Brenden Aaro",
-      "url": "https://www.leedsunited.com/en/news/daniel-farke-reveals-fresh-injury-doubts-along-with-possible-good-news-for-aston-villa-clash",
-      "source": "Leeds United (official)"
-     }
-    ]
-   },
-   {
-    "topic": "Team news",
-    "text": "Aston Villa have João Gomes suspended while Amadou Onana, Leon Goretzka and Victor Lindelöf are out.",
-    "from": [
-     {
-      "title": "Aston Villa team news: João Gomes suspended; Amadou Onana out; Leon Goretzka out; Victor Lindelöf out; Alysson doubtful (adductor)",
-      "url": "https://www.avfc.co.uk/news/2026/december/24/prematch-team-news-for-leeds-encounter/",
-      "source": "Aston Villa (official)"
-     }
-    ]
-   },
-   {
-    "topic": "Transfers",
-    "text": "A report suggests a multi-million budget is available for a January attacker.",
-    "from": [
-     {
-      "title": "Multi-million Leeds budget revealed for January as attacker named - report",
-      "url": "https://motleedsnews.com/transfers/leeds-united-transfer-budget-revealed-for-january-as-attacker-named",
+      "title": "'Amazed' - Sources at Leeds say 49ers & board have something that's incredibly hard to find - report",
+      "url": "https://motleedsnews.com/finance/49ers-and-leeds-united-board-have-something-amazing-thats-incredibly-hard-to-find",
       "source": "MOT Leeds News"
      }
     ]
    },
    {
     "topic": "Club",
-    "text": "Sources say the 49ers and board possess something incredibly hard to find.",
+    "text": "Leeds United are reportedly working on a redevelopment and expansion project at Elland Road. (1)",
     "from": [
      {
-      "title": "'Amazed' - Sources at Leeds say 49ers & board have something that's incredibly hard to find - report",
-      "url": "https://motleedsnews.com/finance/49ers-and-leeds-united-board-have-something-amazing-thats-incredibly-hard-to-find",
+      "title": "Opinion: Leeds United 2026 awards - 30-yard stunner wins best goal, star finally gets more credit",
+      "url": "https://motleedsnews.com/match/leeds-united-2026-awards-30-yard-stunner-wins-best-goal-star-finally-gets-credit",
       "source": "MOT Leeds News"
      }
     ]
