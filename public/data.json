@@ -581,7 +581,7 @@
   }
  ],
  "moves": [],
- "updated": "2026-12-24T23:08:17.378Z",
+ "updated": "2026-12-24T23:09:43.972Z",
  "seeded": false,
  "players": [
   {
@@ -842,7 +842,7 @@
      "1 original source, strongest: Sky Sports"
     ]
    },
-   "heat": 1.42,
+   "heat": 1.41,
    "trend": "new",
    "days": [
     0,
@@ -1195,7 +1195,7 @@
      "1 original source, strongest: TEAMtalk"
     ]
    },
-   "heat": 0.53,
+   "heat": 0.52,
    "trend": "new",
    "days": [
     0,
@@ -3089,7 +3089,7 @@
    "auto": true,
    "status": "ok",
    "count": 0,
-   "lastOk": "2026-12-24T23:08:17.378Z",
+   "lastOk": "2026-12-24T23:09:43.972Z",
    "rating": 1,
    "change": 0,
    "judged": 0,
@@ -3104,7 +3104,7 @@
    "auto": true,
    "status": "ok",
    "count": 20,
-   "lastOk": "2026-12-24T23:08:17.378Z",
+   "lastOk": "2026-12-24T23:09:43.972Z",
    "rating": 0.85,
    "change": 0,
    "judged": 0,
@@ -3134,7 +3134,7 @@
    "auto": true,
    "status": "ok",
    "count": 10,
-   "lastOk": "2026-12-24T23:08:17.378Z",
+   "lastOk": "2026-12-24T23:09:43.972Z",
    "rating": 0.5,
    "change": 0,
    "judged": 0,
@@ -3149,7 +3149,7 @@
    "auto": true,
    "status": "ok",
    "count": 94,
-   "lastOk": "2026-12-24T23:08:17.378Z",
+   "lastOk": "2026-12-24T23:09:43.972Z",
    "rating": 0.3,
    "change": 0,
    "judged": 0,
@@ -3164,7 +3164,7 @@
    "auto": true,
    "status": "ok",
    "count": 112,
-   "lastOk": "2026-12-24T23:08:17.378Z",
+   "lastOk": "2026-12-24T23:09:43.972Z",
    "rating": 0.35,
    "change": 0,
    "judged": 0,
@@ -3179,7 +3179,7 @@
    "auto": true,
    "status": "ok",
    "count": 15,
-   "lastOk": "2026-12-24T23:08:17.378Z",
+   "lastOk": "2026-12-24T23:09:43.972Z",
    "rating": 0.9,
    "change": 0,
    "judged": 0,
@@ -3194,7 +3194,7 @@
    "auto": true,
    "status": "ok",
    "count": 5,
-   "lastOk": "2026-12-24T23:08:17.378Z",
+   "lastOk": "2026-12-24T23:09:43.972Z",
    "rating": 0.88,
    "change": 0,
    "judged": 0,
@@ -3209,7 +3209,7 @@
    "auto": true,
    "status": "ok",
    "count": 20,
-   "lastOk": "2026-12-24T23:08:17.378Z",
+   "lastOk": "2026-12-24T23:09:43.972Z",
    "rating": 0.85,
    "change": 0,
    "judged": 0,
@@ -3224,7 +3224,7 @@
    "auto": true,
    "status": "ok",
    "count": 25,
-   "lastOk": "2026-12-24T23:08:17.378Z",
+   "lastOk": "2026-12-24T23:09:43.972Z",
    "rating": 0.6,
    "change": 0,
    "judged": 0,
@@ -3491,15 +3491,26 @@
     }
    ]
   },
-  "checked": "2026-12-24T23:08:17.378Z"
+  "checked": "2026-12-24T23:09:43.972Z"
  },
  "brief": {
-  "at": "2026-12-24T23:08:19.260Z",
-  "overall": "Leeds United are enjoying a strong Premier League campaign as they look toward the January transfer window and European football.",
+  "at": "2026-12-24T23:09:46.637Z",
+  "overall": "Leeds United are enjoying a strong Premier League campaign while navigating several transfer reports ahead of the January window.",
   "points": [
    {
     "topic": "Transfers",
-    "text": "Getafe president has discussed the possibility of signing Mateo Joseph, though some sources have played down the move. (",
+    "text": "Reports suggest Leeds United are pursuing Stuttgart's Bilal El Khannouss to bolster their attacking options in January.",
+    "from": [
+     {
+      "title": "Leeds in talks to sign 'Unbelievable' forward in January - report",
+      "url": "https://motleedsnews.com/transfers/leeds-united-in-bilal-el-khannouss-talks-as-49ers-question-emerges",
+      "source": "MOT Leeds News"
+     }
+    ]
+   },
+   {
+    "topic": "Transfers",
+    "text": "Getafe president Angel Torres has discussed the possibility of signing Mateo Joseph, though some sources have played down the move.",
     "from": [
      {
       "title": "Top-flight club's president responds to question about move for Leeds player",
@@ -3515,44 +3526,23 @@
    },
    {
     "topic": "Transfers",
-    "text": "Leeds may receive a capital gain from the sale of Lucas Perri, who is currently on loan at Torino. (",
-    "from": [
-     {
-      "title": "Leeds United in line for unexpected capital gain – Transfer cash boost for Whites",
-      "url": "https://sportwitness.co.uk/leeds-united-in-line-for-unexpected-capital-gain-transfer-cash-boost-for-whites/",
-      "source": "Sport Witness"
-     }
-    ]
-   },
-   {
-    "topic": "Transfers",
-    "text": "The club is reportedly keeping tabs on Conor Gallagher ahead of the January window. (",
-    "from": [
-     {
-      "title": "Leeds kept updated about 'priceless' midfielder with representatives on alert - report",
-      "url": "https://motleedsnews.com/transfers/conor-gallagher-representatives-on-alert-as-contact-made-with-leeds-united",
-      "source": "MOT Leeds News"
-     }
-    ]
-   },
-   {
-    "topic": "Manager",
-    "text": "There is currently little news regarding a new contract for manager Daniel Farke. (",
+    "text": "Leeds United may sign Mo Missanga from Oxford United during the January transfer window.",
     "from": [
      {
       "title": "Multi-million Leeds budget revealed for January as attacker named - report",
       "url": "https://motleedsnews.com/transfers/leeds-united-transfer-budget-revealed-for-january-as-attacker-named",
       "source": "MOT Leeds News"
-     },
+     }
+    ]
+   },
+   {
+    "topic": "Transfers",
+    "text": "Lucas Perri may leave the club for Torino following a successful loan spell in Italy.",
+    "from": [
      {
-      "title": "Leeds in talks to sign 'Unbelievable' forward in January - report",
-      "url": "https://motleedsnews.com/transfers/leeds-united-in-bilal-el-khannouss-talks-as-49ers-question-emerges",
-      "source": "MOT Leeds News"
-     },
-     {
-      "title": "View: Leeds player would be crazy to consider Chelsea move in January after Rory Jennings claim",
-      "url": "https://motleedsnews.com/transfers/why-leeds-and-ethan-ampadu-would-be-crazy-to-entertain-chelsea-fans-interest-this-january",
-      "source": "MOT Leeds News"
+      "title": "Leeds United in line for unexpected capital gain – Transfer cash boost for Whites",
+      "url": "https://sportwitness.co.uk/leeds-united-in-line-for-unexpected-capital-gain-transfer-cash-boost-for-whites/",
+      "source": "Sport Witness"
      }
     ]
    }
