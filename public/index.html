@@ -1,8 +1,8 @@
 <!DOCTYPE html>
-<html lang="en-GB"><head><meta charset="utf-8"><title>Leeds transfer tracker</title>
+<html lang="en-GB"><head><meta charset="utf-8"><title>Leeds News</title>
 <meta name="claude:search" content="A Leeds United transfer rumour tracker styled as a phone app in blue, white and yellow. Players linked with joining or leaving appear as football shirts, each with a credibility score, trend, age, position and the reports behind the link. Has tabs for transfers, the current squad with loans and recent changes, the visitor's own picks and club news, plus a list of news sources.">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<meta name="theme-color" content="#1b46b5"><meta name="apple-mobile-web-app-title" content="Leeds Tracker"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="theme-color" content="#1b46b5"><meta name="apple-mobile-web-app-title" content="Leeds News"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
 <link rel="manifest" href="manifest.webmanifest"><link rel="icon" href="icon-192.png"><link rel="apple-touch-icon" href="icon-180.png">
 <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@75..125,400..900&display=swap" rel="stylesheet">
 <style>
@@ -18,10 +18,10 @@ a{color:var(--link)}button,input,select{font:inherit;color:inherit}button{cursor
 </style></head><body>
 <style>
 .hero{position:relative;display:block;background:var(--blue);color:#fff;padding:calc(18px + var(--st)) 20px 20px;overflow:hidden;text-decoration:none}
-.bar{display:flex;justify-content:space-between;align-items:center;font-size:14px;min-height:28px}
-.lead{display:grid;grid-template-columns:minmax(0,1fr) 190px;gap:8px;align-items:center;margin-top:14px;color:#fff;text-decoration:none}.lead h1{font-size:31px;font-stretch:96%}.lead svg{width:216px;height:227px;margin-right:-26px}
+.bar{display:flex;align-items:center;gap:12px;font-size:14px}.bar img{border-radius:12px;box-shadow:0 0 0 2px #fff}.bar b{font-size:clamp(24px,7.2vw,30px);font-weight:850;font-stretch:108%;line-height:1;white-space:nowrap}.bar span{margin-left:auto;text-align:right;line-height:1.25}
+.lead{display:grid;grid-template-columns:minmax(0,1fr) 190px;gap:8px;align-items:center;margin-top:14px;color:#fff;text-decoration:none}.lead h1{font-size:27px;font-stretch:96%}.lead svg{width:216px;height:227px;margin-right:-26px}
 .cred{display:inline-flex;align-items:center;gap:10px;margin:12px 0;font-size:14px;line-height:1.2}.cred b{background:#fff;color:var(--navy);font-size:27px;font-weight:900;font-stretch:90%;line-height:1;padding:7px 9px}
-.go{display:inline-block;background:var(--yel);color:#0f1f4d;font-weight:750;font-size:15px;padding:10px 14px}
+.go{display:inline-block;white-space:nowrap;background:var(--yel);color:#0f1f4d;font-weight:750;font-size:15px;padding:10px 14px}
 .seg{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));border:2px solid var(--blue)}.seg button,.chips button{min-height:44px;border:0;background:var(--bg);color:var(--link);font-size:15px;font-weight:700}
 .seg button[aria-pressed=true],.chips button[aria-pressed=true]{background:var(--blue);color:#fff}
 .find{display:grid;grid-template-columns:minmax(0,1fr) 150px;gap:8px;margin:10px 0 0}.find>*{height:44px;width:100%;padding:0 10px;border:1px solid var(--soft);border-radius:0;background:var(--bg);font-size:16px}
@@ -34,7 +34,7 @@ nav a{padding:0 2px;text-align:center}nav{position:fixed;z-index:2;bottom:0;left
 nav a{height:64px;display:flex;align-items:center;justify-content:center;border-top:5px solid transparent;color:var(--soft);font-weight:600;text-decoration:none}nav a[aria-current]{border-color:var(--yel);color:var(--link);font-weight:800}
 </style>
 <main>
-<section id="v-transfers"><div class="hero"><div class="bar"><b>Leeds transfer tracker</b><span id="upd"></span></div><div id="lead"><h1 tabindex="-1" style="margin:24px 0">Loading the latest links</h1></div></div>
+<section id="v-transfers"><div class="hero"><div class="bar"><img src="icon-192.png" alt="" width="52" height="52"><b>Leeds News</b><span id="upd"></span></div><div id="lead"><h1 tabindex="-1" style="margin:24px 0">Loading the latest links</h1></div></div>
 <div class="pad" style="padding-bottom:6px"><div class="seg" id="flt" role="group" aria-label="Show"><button data-f="all" aria-pressed="true">All</button><button data-f="in" aria-pressed="false">Incoming</button><button data-f="out" aria-pressed="false">Outgoing</button></div>
 <div class="find"><input id="q" type="search" placeholder="Player or club" aria-label="Search player or club"><select id="sort" aria-label="Sort by"><option value="heat">Hottest</option><option value="cred">Most credible</option><option value="last">Newest</option></select></div></div>
 <div id="list" style="padding:0 12px 0 20px"></div><p class="pad"><a href="#sources">Sources and how the scores work</a></p></section>
@@ -110,7 +110,7 @@ const news=()=>{const c={'All':'All','Ownership and money':'Ownership','Stadium'
 $('cats').innerHTML=Object.entries(c).map(([k,t])=>`<button data-c="${k}" aria-pressed="${k===cat}">${t}</button>`).join('');
 $('news').innerHTML=D.news.filter(n=>cat==='All'||n.category===cat).map(n=>`<a href="${U(n.url)}"><b>${c[n.category]||'Other'}</b><strong>${E(n.title)}</strong><span class="soft">${E(n.source)}${n.origin!==n.source?', crediting '+E(n.origin):''}, ${day(n.date)}</span></a>`).join('')||'<p style="padding:24px 0">No stories on this topic yet. They appear here when a source reports one.</p>'};
 const draw=()=>{const old=Date.now()-new Date(D.updated)>12*36e5,t=[...D.players].sort((x,y)=>y.heat*y.cred.score-x.heat*x.cred.score)[0];
-$('upd').textContent=(D.seeded?'Starter data ':'Checked ')+(old?day(D.updated)+', ':'')+time(D.updated);
+$('upd').innerHTML=(D.seeded?'Starter data':'Checked')+'<br>'+(old?day(D.updated)+', ':'')+time(D.updated);
 $('lead').innerHTML=t?`<a class="lead" href="#player-${E(t.id)}"><div><h1 tabindex="-1">${E(t.name)} is the one to watch</h1>${badge(t)}<br><span class="go">See the story</span></div>${shirt(t,1)}</a>`:'<h1 tabindex="-1" style="margin:24px 0 8px">No transfer links yet</h1><p>They appear here after the next news check.</p>';
 $('src').innerHTML=[...D.sources].sort((a,b)=>!!a.found-!!b.found).map(s=>`<li>${s.site?`<a href="${U(s.site)}">${E(s.name)}</a>`:`<b style="font-weight:650">${E(s.name)}</b>`} <b>${Math.round((s.rating??s.reliability)*100)}</b><span class="soft">${s.found?`Found by the tracker, credited in ${s.seen} stories. `:s.note?E(s.note)+'. ':''}${s.judged?`Right on ${s.right} of ${s.judged} settled links${s.change?`, rating ${s.change>0?'up':'down'} ${Math.abs(s.change)}`:''}. `:''}${s.found?'':!s.auto?'Not read directly':s.status==='ok'?'Working, '+day(s.lastOk):s.status==='failed'?'Last check failed: '+E(s.error):'Not tried yet'}</span></li>`).join('');list();news();squad()};
 const route=first=>{if(!D)return;const h=location.hash.slice(1),pl=h.startsWith('player-'),n=pl?'player':['squad','interest','news','sources'].includes(h)?h:'transfers';

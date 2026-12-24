@@ -1,4 +1,4 @@
-# Leeds transfer tracker
+# Leeds News
 
 Reads Leeds United news feeds, works out who is linked with whom, and scores each link. No packages to install and no database.
 
