@@ -1,0 +1,93 @@
+// Reads RSS/Atom feeds. Checks each site's robots.txt first and only keeps headline-level data.
+export const UA = process.env.TRACKER_UA || 'LeedsTransferTracker/0.1 (personal fan project; RSS reader)';
+const ENT = { amp: '&', lt: '<', gt: '>', quot: '"', apos: "'", nbsp: ' ', rsquo: '’', lsquo: '‘', rdquo: '”', ldquo: '“', ndash: '–', mdash: '—', hellip: '…', pound: '£', euro: '€' };
+const decodeOnce = s => s.replace(/&(#x?[0-9a-f]+|\w+);/gi, (m, e) => {
+  if (e[0] !== '#') return ENT[e] ?? m;
+  const n = /^#x/i.test(e) ? parseInt(e.slice(2), 16) : parseInt(e.slice(1), 10);
+  return n > 0 && n <= 0x10ffff ? String.fromCodePoint(n) : m;
+});
+export const clean = s => decodeOnce(decodeOnce(String(s || '').replace(/<!\[CDATA\[([\s\S]*?)\]\]>/g, '$1')))
+  .replace(/<(script|style)[\s\S]*?<\/\1>/gi, ' ').replace(/<\/(p|h\d|li|div)>/gi, '. ').replace(/<[^>]+>/g, ' ')
+  .replace(/\s+/g, ' ').replace(/([.!?])\s*\.(?=\s|$)/g, '$1').trim();
+const tag = (x, n) => x.match(new RegExp(`<${n}(?:\\s[^>]*)?>([\\s\\S]*?)</${n}>`, 'i'))?.[1] ?? '';
+export const safeUrl = u => { try { const x = new URL(u); return /^https?:$/.test(x.protocol) ? x.href : null; } catch { return null; } };
+
+export function parseFeed(xml) {
+  if (!/<(rss|feed|rdf:RDF)[\s>]/i.test(xml)) throw new Error('Not a news feed');
+  return [...xml.matchAll(/<(item|entry)(?:\s[^>]*)?>([\s\S]*?)<\/\1>/gi)].map(([, , x]) => {
+    const link = clean(tag(x, 'link')) || clean(x.match(/<link[^>]+href=["']([^"']+)/i)?.[1]);
+    return {
+      title: clean(tag(x, 'title')), url: safeUrl(link),
+      date: new Date(clean(tag(x, 'pubDate') || tag(x, 'published') || tag(x, 'updated') || tag(x, 'dc:date'))),
+      desc: clean(tag(x, 'description') || tag(x, 'summary')),
+      body: clean(tag(x, 'content:encoded')).slice(0, 5000),
+      tags: [...x.matchAll(/<category[^>]*>([\s\S]*?)<\/category>/gi)].map(m => clean(m[1])).concat(clean(tag(x, 'media:keywords')).split(',')).map(s => s.trim()).filter(Boolean)
+    };
+  }).filter(i => i.title && i.url && !isNaN(i.date));
+}
+
+// Minimal robots.txt check: longest matching rule for User-agent: * wins.
+export function robotsAllows(txt, path) {
+  let agents = [], inRules = false; const rules = [];
+  for (const raw of txt.split(/\r?\n/)) {
+    const m = raw.replace(/#.*/, '').match(/^\s*([\w-]+)\s*:\s*(.*?)\s*$/); if (!m) continue;
+    const k = m[1].toLowerCase(), v = m[2];
+    if (k === 'user-agent') { if (inRules) { agents = []; inRules = false; } agents.push(v.toLowerCase()); }
+    else if (k === 'allow' || k === 'disallow') { inRules = true; if (agents.includes('*') && v) rules.push([k === 'allow', v]); }
+  }
+  let best = [true, ''];
+  for (const [ok, p] of rules) {
+    const re = new RegExp('^' + p.replace(/[.+?^{}()|[\]\\]/g, '\\$&').replace(/\*/g, '.*').replace(/\$(?!$)/g, '\\$'));
+    if (re.test(path) && (p.length > best[1].length || (p.length === best[1].length && ok))) best = [ok, p];
+  }
+  return best[0];
+}
+const get = (u, f) => f(u, { headers: { 'user-agent': UA, accept: 'application/rss+xml, application/atom+xml, application/xml, text/xml, text/plain;q=.8' }, signal: AbortSignal.timeout(20000) });
+async function checkRobots(u, f) {
+  const r = await get(u.origin + '/robots.txt', f).catch(() => null);
+  if (r?.ok && !robotsAllows(await r.text(), u.pathname + u.search)) throw new Error('Site asks not to be read automatically');
+}
+export async function readPage(url, f = fetch) {
+  await checkRobots(new URL(url), f);
+  const r = await get(url, f); if (!r.ok) throw new Error(`Site answered ${r.status}`);
+  return r.text();
+}
+export async function readFeed(src, f = fetch, { seen = new Set(), now = Date.now() } = {}) {
+  await checkRobots(new URL(src.feed), f);
+  const res = await get(src.feed, f);
+  if (!res.ok) throw new Error(`Site answered ${res.status}`);
+  const text = await res.text();
+  return src.type === 'sitemap' ? readSitemap(text, f, seen, now) : parseFeed(text);
+}
+
+// For a site with no feed: find recently changed articles in its sitemap, then read each new one's headline and date.
+const meta = (h, k) => { for (const [t] of h.matchAll(/<meta\b[^>]*>/gi)) if (new RegExp(`(?:property|name)=["']${k}["']`, 'i').test(t)) return clean(t.match(/content="([^"]*)"|content='([^']*)'/i)?.slice(1).find(x => x !== undefined)); return ''; };
+export function parseArticle(html, url) {
+  const title = (meta(html, 'og:title') || clean(tag(html, 'h1')) || clean(tag(html, 'title'))).replace(/\s*[|–-]\s*Leeds United(?: F\.?C\.?)?\s*$/i, '');
+  const date = new Date(meta(html, 'article:published_time') || html.match(/\\?"datePublished\\?"\s*:\s*\\?"([^"\\]+)/)?.[1] || NaN);
+  return { title, url, date, desc: meta(html, 'og:description') || meta(html, 'description'), body: '', tags: [] };
+}
+export async function readSitemap(xml, f, seen, now) {
+  if (!/<urlset[\s>]/i.test(xml)) throw new Error('Not a sitemap');
+  const list = [...xml.matchAll(/<url>([\s\S]*?)<\/url>/gi)].map(([, x]) => ({ url: safeUrl(clean(tag(x, 'loc'))), mod: new Date(clean(tag(x, 'lastmod'))) }))
+    .filter(x => x.url && /\/en\/news\/[^/]+\/?$/.test(x.url) && now - x.mod < 14 * 864e5 && !seen.has(x.url)).sort((a, b) => b.mod - a.mod).slice(0, 20);
+  const out = []; let failed = 0;
+  for (const x of list) {
+    const r = await get(x.url, f).catch(() => null); if (!r?.ok) { failed++; continue; }
+    const a = parseArticle(await r.text(), x.url); if (!a.title) { failed++; continue; }
+    if (isNaN(a.date)) a.date = x.mod; // the page gave no publish date, so use when it last changed
+    out.push(a);
+  }
+  if (list.length && failed === list.length) throw new Error('Articles could not be read');
+  return out;
+}
+
+// If a feed has moved, look for the new address on the site's own page (same site only).
+export async function findFeed(src, f = fetch) {
+  const html = await readPage(src.site, f), host = new URL(src.site).hostname.replace(/^www\./, '');
+  for (const [t] of html.matchAll(/<link\b[^>]*>/gi)) {
+    if (!/application\/(?:rss|atom)\+xml/i.test(t) || /comments/i.test(t)) continue;
+    const u = safeUrl(new URL(clean(t.match(/href=["']([^"']+)/i)?.[1]), src.site)); if (u && new URL(u).hostname.endsWith(host) && u !== src.feed) return u;
+  }
+  return null;
+}

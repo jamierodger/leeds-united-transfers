@@ -1,0 +1,965 @@
+{
+ "seeded": true,
+ "updated": "2026-12-24T20:40:00Z",
+ "reports": [
+  {
+   "title": "Leeds United in line for unexpected capital gain – Transfer cash boost for Whites",
+   "url": "https://sportwitness.co.uk/leeds-united-in-line-for-unexpected-capital-gain-transfer-cash-boost-for-whites/",
+   "source": "Sport Witness",
+   "origin": "Tuttosport",
+   "date": "2026-12-23T16:27:55.000Z",
+   "category": "Transfer talk",
+   "opinion": false,
+   "players": [
+    {
+     "id": "lucas-perri",
+     "dir": "out",
+     "club": "Torino",
+     "stage": "Interest",
+     "denied": false
+    }
+   ]
+  },
+  {
+   "title": "President quizzed about signing Leeds United and Aston Villa players – Confirms working on PL deal",
+   "url": "https://sportwitness.co.uk/president-quizzed-about-signing-leeds-united-and-aston-villa-players-confirms-working-on-pl-deal/",
+   "source": "Sport Witness",
+   "origin": "Marca",
+   "date": "2026-12-23T11:23:04.000Z",
+   "category": "Transfer talk",
+   "opinion": false,
+   "players": [
+    {
+     "id": "mateo-joseph",
+     "dir": "out",
+     "club": "Getafe",
+     "stage": "Interest",
+     "denied": true
+    }
+   ]
+  },
+  {
+   "title": "Player keen on leaving Leeds United – Whites renewal makes loan easier",
+   "url": "https://sportwitness.co.uk/player-keen-on-leaving-leeds-united-whites-renewal-gives-hope-to-club-for-january-deal/",
+   "source": "Sport Witness",
+   "origin": "Bild",
+   "date": "2026-12-22T11:37:12.000Z",
+   "category": "Transfer talk",
+   "opinion": false,
+   "players": [
+    {
+     "id": "lukas-nmecha",
+     "dir": "out",
+     "club": "FC Köln",
+     "stage": "Interest",
+     "denied": false
+    }
+   ]
+  },
+  {
+   "title": "Fulham have 'sounded out' return – Cottagers can beat Leeds United and Bournemouth",
+   "url": "https://sportwitness.co.uk/fulham-have-sounded-out-return-cottagers-can-beat-leeds-united-and-bournemouth/",
+   "source": "Sport Witness",
+   "origin": "Foot En France",
+   "date": "2026-12-19T11:10:29.000Z",
+   "category": "Transfer talk",
+   "opinion": false,
+   "players": [
+    {
+     "id": "mika-biereth",
+     "dir": "in",
+     "club": "Monaco",
+     "stage": "Interest",
+     "denied": false
+    }
+   ]
+  },
+  {
+   "title": "Bundesliga club determined over January signing as Leeds United player targeted",
+   "url": "https://sportwitness.co.uk/bundesliga-club-determined-over-january-signing-as-leeds-united-player-targeted/",
+   "source": "Sport Witness",
+   "origin": "Bild",
+   "date": "2026-12-16T11:06:04.000Z",
+   "category": "Transfer talk",
+   "opinion": false,
+   "players": [
+    {
+     "id": "lukas-nmecha",
+     "dir": "out",
+     "club": "FC Köln",
+     "stage": "Interest",
+     "denied": false
+    }
+   ]
+  },
+  {
+   "title": "Regrets, they've got a few – Signing Sunderland target instead of Leeds United player seen as calamitous",
+   "url": "https://sportwitness.co.uk/regrets-theyve-got-a-few-signing-sunderland-target-instead-of-leeds-united-player-seen-as-calamitous/",
+   "source": "Sport Witness",
+   "origin": "Tuttomercatoweb",
+   "date": "2026-12-15T16:27:32.000Z",
+   "category": "Transfer talk",
+   "opinion": false,
+   "players": []
+  },
+  {
+   "title": "Player's friend confirms interest from Leeds United, Qatar and Saudi Arabia",
+   "url": "https://sportwitness.co.uk/players-friend-confirms-interest-from-leeds-united-qatar-and-saudi-arabia/",
+   "source": "Sport Witness",
+   "origin": "Footy-Africa",
+   "date": "2026-12-15T15:32:08.000Z",
+   "category": "Transfer talk",
+   "opinion": false,
+   "players": [
+    {
+     "id": "zaidu-sanusi",
+     "dir": "in",
+     "club": "FC Porto",
+     "stage": "Interest",
+     "denied": false
+    }
+   ]
+  },
+  {
+   "title": "Leeds United's transfer gamble looks to have backfired – Waited too long",
+   "url": "https://sportwitness.co.uk/leeds-uniteds-transfer-gamble-looks-to-have-backfired-waited-too-long/",
+   "source": "Sport Witness",
+   "origin": "Record",
+   "date": "2026-12-15T10:36:58.000Z",
+   "category": "Transfer talk",
+   "opinion": false,
+   "players": [
+    {
+     "id": "zaidu-sanusi",
+     "dir": "in",
+     "club": "FC Porto",
+     "stage": "Interest",
+     "denied": false
+    }
+   ]
+  },
+  {
+   "title": "'Emergency brake' can be pulled so player escapes Leeds United in January",
+   "url": "https://sportwitness.co.uk/emergency-brake-can-be-pulled-so-player-escapes-leeds-united-in-january/",
+   "source": "Sport Witness",
+   "origin": "Bild",
+   "date": "2026-12-10T09:15:39.000Z",
+   "category": "Transfer talk",
+   "opinion": false,
+   "players": [
+    {
+     "id": "jean-matteo-bahoya",
+     "dir": "out",
+     "club": "Eintracht Frankfurt",
+     "stage": "Interest",
+     "denied": false
+    }
+   ]
+  },
+  {
+   "title": "Multi-million Leeds budget revealed for January as attacker named - report",
+   "url": "https://motleedsnews.com/transfers/leeds-united-transfer-budget-revealed-for-january-as-attacker-named",
+   "source": "MOT Leeds News",
+   "origin": "Daily Mail",
+   "date": "2026-12-24T11:00:30.000Z",
+   "category": "Transfer talk",
+   "opinion": false,
+   "players": [
+    {
+     "id": "mo-missanga",
+     "dir": "in",
+     "club": "Oxford United",
+     "stage": "Interest",
+     "denied": false
+    }
+   ]
+  },
+  {
+   "title": "'Amazed' - Sources at Leeds say 49ers & board have something that's incredibly hard to find - report",
+   "url": "https://motleedsnews.com/finance/49ers-and-leeds-united-board-have-something-amazing-thats-incredibly-hard-to-find",
+   "source": "MOT Leeds News",
+   "origin": "The Athletic",
+   "date": "2026-12-24T09:00:00.000Z",
+   "category": "Ownership and money",
+   "opinion": false,
+   "players": []
+  },
+  {
+   "title": "Beren Cross shares latest on Daniel Farke contract at Leeds as sources speak out",
+   "url": "https://motleedsnews.com/next-manager/daniel-farke-contract-latest-revealed-at-leeds-united-just-before-christmas",
+   "source": "MOT Leeds News",
+   "origin": "The Athletic",
+   "date": "2026-12-24T07:30:00.000Z",
+   "category": "Manager and staff",
+   "opinion": false,
+   "players": []
+  },
+  {
+   "title": "Top-flight club's president responds to question about move for Leeds player",
+   "url": "https://motleedsnews.com/transfers/leeds-united-transfer-latest-as-club-president-responds-to-mateo-joseph-question",
+   "source": "MOT Leeds News",
+   "origin": "Marca",
+   "date": "2026-12-24T07:00:00.000Z",
+   "category": "Transfer talk",
+   "opinion": false,
+   "players": [
+    {
+     "id": "mateo-joseph",
+     "dir": "out",
+     "club": "Getafe",
+     "stage": "Interest",
+     "denied": true
+    }
+   ]
+  },
+  {
+   "title": "Verdict: Transfer update has given Leeds fans more hope that 'special' ace will return in 2027",
+   "url": "https://motleedsnews.com/transfers/why-leeds-united-fans-may-have-been-given-more-hope-for-georginio-rutter-return-in-2027",
+   "source": "MOT Leeds News",
+   "origin": "Sky Sports",
+   "date": "2026-12-23T17:00:00.000Z",
+   "category": "Transfer talk",
+   "opinion": true,
+   "players": [
+    {
+     "id": "georginio-rutter",
+     "dir": "in",
+     "club": "Brighton",
+     "stage": "Interest",
+     "denied": false
+    }
+   ]
+  },
+  {
+   "title": "Leeds in talks to sign 'Unbelievable' forward in January - report",
+   "url": "https://motleedsnews.com/transfers/leeds-united-in-bilal-el-khannouss-talks-as-49ers-question-emerges",
+   "source": "MOT Leeds News",
+   "origin": "Sebastien Vidal",
+   "date": "2026-12-23T16:00:00.000Z",
+   "category": "Transfer talk",
+   "opinion": false,
+   "players": [
+    {
+     "id": "bilal-el-khannouss",
+     "dir": "in",
+     "club": "VfB Stuttgart",
+     "stage": "Talks",
+     "denied": false
+    }
+   ]
+  },
+  {
+   "title": "Leeds kept updated about 'priceless' midfielder with representatives on alert - report",
+   "url": "https://motleedsnews.com/transfers/conor-gallagher-representatives-on-alert-as-contact-made-with-leeds-united",
+   "source": "MOT Leeds News",
+   "origin": "TEAMtalk",
+   "date": "2026-12-23T14:03:22.000Z",
+   "category": "Transfer talk",
+   "opinion": false,
+   "players": [
+    {
+     "id": "conor-gallagher",
+     "dir": "in",
+     "club": "Tottenham",
+     "stage": "Talks",
+     "denied": false
+    }
+   ]
+  },
+  {
+   "title": "Daniel Farke shares mixed Leeds team news v Aston Villa as two new stars 'very doubtful'",
+   "url": "https://motleedsnews.com/injuries/daniel-farke-shares-immediate-noah-okafor-injury-update-ahead-of-aston-villa-vs-leeds",
+   "source": "MOT Leeds News",
+   "origin": "MOT Leeds News",
+   "date": "2026-12-23T13:41:12.000Z",
+   "category": "Injuries and team news",
+   "opinion": false,
+   "players": []
+  },
+  {
+   "title": "View: Leeds player would be crazy to consider Chelsea move in January after Rory Jennings claim",
+   "url": "https://motleedsnews.com/transfers/why-leeds-and-ethan-ampadu-would-be-crazy-to-entertain-chelsea-fans-interest-this-january",
+   "source": "MOT Leeds News",
+   "origin": "talkSPORT",
+   "date": "2026-12-23T13:00:00.000Z",
+   "category": "Transfer talk",
+   "opinion": true,
+   "players": [
+    {
+     "id": "ethan-ampadu",
+     "dir": "out",
+     "club": "Chelsea",
+     "stage": "Interest",
+     "denied": false
+    }
+   ]
+  },
+  {
+   "title": "Premier League transfer news: What every club plans to do in 2027 January window",
+   "url": "https://www.skysports.com/football/news/13626605/premier-league-transfer-news-what-every-club-plans-to-do-in-2027-january-window",
+   "source": "Sky Sports",
+   "origin": "Sky Sports",
+   "date": "2026-12-22T13:51:00.000Z",
+   "category": "Transfer talk",
+   "opinion": false,
+   "players": [
+    {
+     "id": "ilia-gruev",
+     "dir": "out",
+     "club": null,
+     "stage": "Interest",
+     "denied": false
+    }
+   ]
+  },
+  {
+   "title": "‘Finished’ £25m Elland Road player could leave in January",
+   "url": "https://www.sportsmole.co.uk/football/leeds-united/transfer-talk/news/finished-elland-roads-gbp25m-leeds-star-could-leave-in-january_610196.html",
+   "source": "Sports Mole",
+   "origin": "Sports Mole",
+   "date": "2026-11-30T12:00:00.000Z",
+   "category": "Transfer talk",
+   "opinion": false,
+   "players": [
+    {
+     "id": "daniel-james",
+     "dir": "out",
+     "club": null,
+     "stage": "Interest",
+     "denied": false
+    },
+    {
+     "id": "camilo-duran",
+     "dir": "in",
+     "club": "Celtic",
+     "stage": "Interest",
+     "denied": false
+    }
+   ]
+  },
+  {
+   "title": "Lukas Nmecha has 'opportunities to leave' Elland Road in January",
+   "url": "https://www.sportsmole.co.uk/football/leeds-united/transfer-talk/news/january-switch-nmecha-has-opportunities-to-leave-leeds_607346.html",
+   "source": "Sports Mole",
+   "origin": "Bild",
+   "date": "2026-10-21T12:00:00.000Z",
+   "category": "Transfer talk",
+   "opinion": false,
+   "players": [
+    {
+     "id": "lukas-nmecha",
+     "dir": "out",
+     "club": "FC Köln",
+     "stage": "Interest",
+     "denied": false
+    }
+   ]
+  },
+  {
+   "title": "Whites' Dan James stance 'revealed' ahead of January window",
+   "url": "https://www.sportsmole.co.uk/football/leeds-united/transfer-talk/news/down-the-order-leeds-james-stance-revealed-ahead-of-january_605961.html",
+   "source": "Sports Mole",
+   "origin": "Football Insider",
+   "date": "2026-09-29T12:00:00.000Z",
+   "category": "Transfer talk",
+   "opinion": false,
+   "players": [
+    {
+     "id": "daniel-james",
+     "dir": "out",
+     "club": null,
+     "stage": "Interest",
+     "denied": false
+    }
+   ]
+  },
+  {
+   "title": "January 2027 Transfer Targets: All 20 Premier League Clubs",
+   "url": "https://www.nufcblog.com/post/premier-league-january-transfer-targets-2027",
+   "source": "NUFC Blog",
+   "origin": "NUFC Blog",
+   "date": "2026-12-24T09:00:00.000Z",
+   "category": "Transfer talk",
+   "opinion": false,
+   "players": [
+    {
+     "id": "dion-beljo",
+     "dir": "in",
+     "club": "Dinamo Zagreb",
+     "stage": "Interest",
+     "denied": false
+    },
+    {
+     "id": "prosper-peter",
+     "dir": "in",
+     "club": "Angers",
+     "stage": "Interest",
+     "denied": false
+    }
+   ]
+  }
+ ],
+ "players": {
+  "lukas-nmecha": {
+   "name": "Lukas Nmecha",
+   "dob": "1998-12-14",
+   "pos": "forward",
+   "known": true
+  },
+  "daniel-james": {
+   "name": "Daniel James",
+   "dob": "1997-11-10",
+   "pos": "winger",
+   "known": true
+  },
+  "ilia-gruev": {
+   "name": "Ilia Gruev",
+   "dob": "2000-05-06",
+   "pos": "midfielder",
+   "known": true
+  },
+  "mateo-joseph": {
+   "name": "Mateo Joseph",
+   "dob": "2003-10-19",
+   "pos": "forward",
+   "known": true
+  },
+  "ethan-ampadu": {
+   "name": "Ethan Ampadu",
+   "dob": "2000-09-14",
+   "pos": "midfielder, defender",
+   "known": true
+  },
+  "lucas-perri": {
+   "name": "Lucas Perri",
+   "dob": "1997-12-10",
+   "pos": "goalkeeper",
+   "known": true
+  },
+  "jean-matteo-bahoya": {
+   "name": "Jean-Mattéo Bahoya",
+   "dob": "2005-05-07",
+   "pos": "winger",
+   "known": true
+  },
+  "georginio-rutter": {
+   "name": "Georginio Rutter",
+   "dob": "2002-04-20",
+   "pos": "forward"
+  },
+  "bilal-el-khannouss": {
+   "name": "Bilal El Khannouss",
+   "dob": "2004-05-10",
+   "pos": "attacking midfielder"
+  },
+  "conor-gallagher": {
+   "name": "Conor Gallagher",
+   "dob": "2000-02-06",
+   "pos": "midfielder"
+  },
+  "zaidu-sanusi": {
+   "name": "Zaidu Sanusi",
+   "dob": "1997-06-13",
+   "pos": "left-back"
+  },
+  "mika-biereth": {
+   "name": "Mika Biereth",
+   "dob": "2003-02-08",
+   "pos": "forward"
+  },
+  "mo-missanga": {
+   "name": "Mo Missanga",
+   "dob": null,
+   "pos": null
+  },
+  "camilo-duran": {
+   "name": "Camilo Duran",
+   "dob": null,
+   "pos": "forward"
+  },
+  "dion-beljo": {
+   "name": "Dion Beljo",
+   "dob": "2002-03-01",
+   "pos": "forward"
+  },
+  "prosper-peter": {
+   "name": "Prosper Peter",
+   "dob": null,
+   "pos": "forward"
+  }
+ },
+ "lookups": {},
+ "sources": [
+  {
+   "id": "official",
+   "name": "Leeds United (official)",
+   "site": "https://www.leedsunited.com/en/news",
+   "note": "No RSS feed, so new articles are found through its sitemap. Only this source can confirm a deal",
+   "reliability": 1,
+   "auto": true,
+   "status": "ok",
+   "lastOk": "2026-12-24T20:40:00Z"
+  },
+  {
+   "id": "sky",
+   "name": "Sky Sports",
+   "site": "https://www.skysports.com/leeds-united",
+   "note": "Leeds United feed",
+   "reliability": 0.85,
+   "auto": true,
+   "status": "ok",
+   "lastOk": "2026-12-24T20:40:00Z"
+  },
+  {
+   "id": "square-ball",
+   "name": "The Square Ball",
+   "site": "https://www.thesquareball.net",
+   "note": "Fan media; strong on club and ownership",
+   "reliability": 0.75,
+   "auto": true,
+   "status": "ok",
+   "lastOk": "2026-12-24T20:40:00Z"
+  },
+  {
+   "id": "sport-witness",
+   "name": "Sport Witness",
+   "site": "https://sportwitness.co.uk/category/leeds-united/",
+   "note": "Translates the foreign press and names its source",
+   "reliability": 0.5,
+   "auto": true,
+   "status": "ok",
+   "lastOk": "2026-12-24T20:40:00Z"
+  },
+  {
+   "id": "mot",
+   "name": "MOT Leeds News",
+   "site": "https://motleedsnews.com",
+   "note": "High volume; mostly repeats others, so the original source is scored",
+   "reliability": 0.3,
+   "auto": true,
+   "status": "ok",
+   "lastOk": "2026-12-24T20:40:00Z"
+  },
+  {
+   "id": "sports-mole",
+   "name": "Sports Mole",
+   "site": "https://www.sportsmole.co.uk/football/leeds-united/",
+   "note": "Feed covers all football, so it is filtered for Leeds",
+   "reliability": 0.35,
+   "auto": true,
+   "status": "ok",
+   "lastOk": "2026-12-24T20:40:00Z"
+  },
+  {
+   "id": "bbc",
+   "name": "BBC Sport",
+   "site": "https://www.bbc.co.uk/sport/football/teams/leeds-united",
+   "note": "",
+   "reliability": 0.9,
+   "auto": true,
+   "status": "untested"
+  },
+  {
+   "id": "yep",
+   "name": "Yorkshire Evening Post",
+   "site": "https://www.yorkshireeveningpost.co.uk/sport/football/leeds-united",
+   "note": "Graham Smyth",
+   "reliability": 0.88,
+   "auto": true,
+   "status": "untested"
+  },
+  {
+   "id": "guardian",
+   "name": "The Guardian",
+   "site": "https://www.theguardian.com/football/leedsunited",
+   "note": "",
+   "reliability": 0.85,
+   "auto": true,
+   "status": "untested"
+  },
+  {
+   "id": "leeds-live",
+   "name": "Leeds Live",
+   "site": "https://www.leeds-live.co.uk/all-about/leeds-united-fc",
+   "note": "",
+   "reliability": 0.6,
+   "auto": true,
+   "status": "untested"
+  },
+  {
+   "id": "athletic",
+   "name": "The Athletic",
+   "reliability": 0.9,
+   "site": "https://www.nytimes.com/athletic/football/team/leeds-united/",
+   "note": "Paywalled, no feed found. Scored when other sites credit it. Beren Cross",
+   "auto": false
+  },
+  {
+   "id": "newsnow",
+   "name": "NewsNow Leeds United",
+   "reliability": 0.3,
+   "site": "https://www.newsnow.co.uk/h/Sport/Football/Premier+League/Leeds+United/Transfer+News",
+   "note": "An aggregator, not a source. Good for a manual sweep",
+   "auto": false
+  },
+  {
+   "id": "teamtalk",
+   "name": "TEAMtalk",
+   "reliability": 0.35,
+   "site": "https://www.teamtalk.com/leeds-united",
+   "note": "Feed address did not load",
+   "auto": false
+  },
+  {
+   "id": "waccoe",
+   "name": "WACCOE",
+   "reliability": 0.1,
+   "site": "https://www.waccoe.com",
+   "note": "Fan forum. Fun, but posts are not evidence",
+   "auto": false
+  }
+ ],
+ "book": {
+  "james trafford": {
+   "name": "James Trafford",
+   "no": 1,
+   "pos": "GK",
+   "status": "here",
+   "club": null,
+   "until": null,
+   "loanFrom": null,
+   "since": 1798144800000
+  },
+  "jayden bogle": {
+   "name": "Jayden Bogle",
+   "no": 2,
+   "pos": "DF",
+   "status": "here",
+   "club": null,
+   "until": null,
+   "loanFrom": null,
+   "since": 1798144800000
+  },
+  "gabriel gudmundsson": {
+   "name": "Gabriel Gudmundsson",
+   "no": 3,
+   "pos": "DF",
+   "status": "here",
+   "club": null,
+   "until": null,
+   "loanFrom": null,
+   "since": 1798144800000
+  },
+  "ethan ampadu": {
+   "name": "Ethan Ampadu",
+   "no": 4,
+   "pos": "MF",
+   "status": "here",
+   "club": null,
+   "until": null,
+   "loanFrom": null,
+   "since": 1798144800000
+  },
+  "tarik muharemovic": {
+   "name": "Tarik Muharemović",
+   "no": 5,
+   "pos": "DF",
+   "status": "here",
+   "club": null,
+   "until": null,
+   "loanFrom": null,
+   "since": 1798144800000
+  },
+  "joe rodon": {
+   "name": "Joe Rodon",
+   "no": 6,
+   "pos": "DF",
+   "status": "here",
+   "club": null,
+   "until": null,
+   "loanFrom": null,
+   "since": 1798144800000
+  },
+  "daniel james": {
+   "name": "Daniel James",
+   "no": 7,
+   "pos": "FW",
+   "status": "here",
+   "club": null,
+   "until": null,
+   "loanFrom": null,
+   "since": 1798144800000
+  },
+  "sean longstaff": {
+   "name": "Sean Longstaff",
+   "no": 8,
+   "pos": "MF",
+   "status": "here",
+   "club": null,
+   "until": null,
+   "loanFrom": null,
+   "since": 1798144800000
+  },
+  "dominic calvert lewin": {
+   "name": "Dominic Calvert-Lewin",
+   "no": 9,
+   "pos": "FW",
+   "status": "here",
+   "club": null,
+   "until": null,
+   "loanFrom": null,
+   "since": 1798144800000
+  },
+  "harry wilson": {
+   "name": "Harry Wilson",
+   "no": 10,
+   "pos": "FW",
+   "status": "here",
+   "club": null,
+   "until": null,
+   "loanFrom": null,
+   "since": 1798144800000
+  },
+  "brenden aaronson": {
+   "name": "Brenden Aaronson",
+   "no": 11,
+   "pos": "FW",
+   "status": "here",
+   "club": null,
+   "until": null,
+   "loanFrom": null,
+   "since": 1798144800000
+  },
+  "lukas nmecha": {
+   "name": "Lukas Nmecha",
+   "no": 14,
+   "pos": "FW",
+   "status": "here",
+   "club": null,
+   "until": null,
+   "loanFrom": null,
+   "since": 1798144800000
+  },
+  "jaka bijol": {
+   "name": "Jaka Bijol",
+   "no": 15,
+   "pos": "DF",
+   "status": "here",
+   "club": null,
+   "until": null,
+   "loanFrom": null,
+   "since": 1798144800000
+  },
+  "michael zetterer": {
+   "name": "Michael Zetterer",
+   "no": 16,
+   "pos": "GK",
+   "status": "here",
+   "club": null,
+   "until": null,
+   "loanFrom": null,
+   "since": 1798144800000
+  },
+  "anton stach": {
+   "name": "Anton Stach",
+   "no": 18,
+   "pos": "MF",
+   "status": "here",
+   "club": null,
+   "until": null,
+   "loanFrom": null,
+   "since": 1798144800000
+  },
+  "noah okafor": {
+   "name": "Noah Okafor",
+   "no": 19,
+   "pos": "FW",
+   "status": "here",
+   "club": null,
+   "until": null,
+   "loanFrom": null,
+   "since": 1798144800000
+  },
+  "alex cairns": {
+   "name": "Alex Cairns",
+   "no": 21,
+   "pos": "GK",
+   "status": "here",
+   "club": null,
+   "until": null,
+   "loanFrom": null,
+   "since": 1798144800000
+  },
+  "ao tanaka": {
+   "name": "Ao Tanaka",
+   "no": 22,
+   "pos": "MF",
+   "status": "here",
+   "club": null,
+   "until": null,
+   "loanFrom": null,
+   "since": 1798144800000
+  },
+  "jean matteo bahoya": {
+   "name": "Jean-Mattéo Bahoya",
+   "no": 23,
+   "pos": "FW",
+   "status": "here",
+   "club": null,
+   "until": null,
+   "loanFrom": "Eintracht Frankfurt",
+   "since": 1798144800000
+  },
+  "james justin": {
+   "name": "James Justin",
+   "no": 24,
+   "pos": "DF",
+   "status": "here",
+   "club": null,
+   "until": null,
+   "loanFrom": null,
+   "since": 1798144800000
+  },
+  "melvin bard": {
+   "name": "Melvin Bard",
+   "no": 26,
+   "pos": "DF",
+   "status": "here",
+   "club": null,
+   "until": null,
+   "loanFrom": "Nice",
+   "since": 1798144800000
+  },
+  "nico elvedi": {
+   "name": "Nico Elvedi",
+   "no": 30,
+   "pos": "DF",
+   "status": "here",
+   "club": null,
+   "until": null,
+   "loanFrom": null,
+   "since": 1798144800000
+  },
+  "ilia gruev": {
+   "name": "Ilia Gruev",
+   "no": 44,
+   "pos": "MF",
+   "status": "here",
+   "club": null,
+   "until": null,
+   "loanFrom": null,
+   "since": 1798144800000
+  },
+  "rhys chadwick": {
+   "name": "Rhys Chadwick",
+   "no": 47,
+   "pos": "MF",
+   "status": "here",
+   "club": null,
+   "until": null,
+   "loanFrom": null,
+   "since": 1798144800000
+  },
+  "rory mahady": {
+   "name": "Rory Mahady",
+   "no": 48,
+   "pos": "GK",
+   "status": "here",
+   "club": null,
+   "until": null,
+   "loanFrom": null,
+   "since": 1798144800000
+  },
+  "alfie cresswell": {
+   "name": "Alfie Cresswell",
+   "no": 50,
+   "pos": "DF",
+   "status": "here",
+   "club": null,
+   "until": null,
+   "loanFrom": null,
+   "since": 1798144800000
+  },
+  "jayden lienou": {
+   "name": "Jayden Lienou",
+   "no": 65,
+   "pos": "DF",
+   "status": "here",
+   "club": null,
+   "until": null,
+   "loanFrom": null,
+   "since": 1798144800000
+  },
+  "callum mills": {
+   "name": "Callum Mills",
+   "no": 72,
+   "pos": "MF",
+   "status": "here",
+   "club": null,
+   "until": null,
+   "loanFrom": null,
+   "since": 1798144800000
+  },
+  "mateo joseph": {
+   "name": "Mateo Joseph",
+   "no": null,
+   "pos": "FW",
+   "status": "here",
+   "club": null,
+   "until": null,
+   "loanFrom": null,
+   "since": 1798144800000
+  },
+  "lucas perri": {
+   "name": "Lucas Perri",
+   "no": null,
+   "pos": "GK",
+   "status": "loan-out",
+   "club": "Torino",
+   "until": "30 June 2027",
+   "loanFrom": null,
+   "since": 1798144800000
+  },
+  "wilfried gnonto": {
+   "name": "Wilfried Gnonto",
+   "no": null,
+   "pos": "FW",
+   "status": "loan-out",
+   "club": "Fiorentina",
+   "until": "30 June 2027",
+   "loanFrom": null,
+   "since": 1798144800000
+  },
+  "sebastiaan bornauw": {
+   "name": "Sebastiaan Bornauw",
+   "no": null,
+   "pos": "DF",
+   "status": "loan-out",
+   "club": "Hamburg",
+   "until": "30 June 2027",
+   "loanFrom": null,
+   "since": 1798144800000
+  },
+  "joel piroe": {
+   "name": "Joël Piroe",
+   "no": null,
+   "pos": "FW",
+   "status": "loan-out",
+   "club": "West Ham",
+   "until": "30 June 2027",
+   "loanFrom": null,
+   "since": 1798144800000
+  },
+  "largie ramazani": {
+   "name": "Largie Ramazani",
+   "no": null,
+   "pos": "FW",
+   "status": "loan-out",
+   "club": "Burnley",
+   "until": "30 June 2027",
+   "loanFrom": null,
+   "since": 1798144800000
+  }
+ },
+ "moves": []
+}

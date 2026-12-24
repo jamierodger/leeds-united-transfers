@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en-GB"><head><meta charset="utf-8"><title>Leeds transfer tracker</title>
+<meta name="claude:search" content="A Leeds United transfer rumour tracker styled as a phone app in blue, white and yellow. Players linked with joining or leaving appear as football shirts, each with a credibility score, trend, age, position and the reports behind the link. Has tabs for transfers, the current squad with loans and recent changes, the visitor's own picks and club news, plus a list of news sources.">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#1b46b5"><meta name="apple-mobile-web-app-title" content="Leeds Tracker"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<link rel="manifest" href="manifest.webmanifest"><link rel="icon" href="icon-192.png"><link rel="apple-touch-icon" href="icon-180.png">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@75..125,400..900&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#0c1a40);--ink:light-dark(#0f1f4d,#f3f6ff);--soft:light-dark(#4a5880,#b4c1e8);--line:light-dark(#d5dcef,#2c4180);--link:light-dark(#1b46b5,#a9c1ff);--blue:#1b46b5;--navy:#0f2f8a;--yel:#ffd21f;--st:env(safe-area-inset-top,0px);--sb:env(safe-area-inset-bottom,0px)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}html{background:var(--bg)}
+body{margin:0 auto;max-width:560px;min-height:100vh;background:var(--bg);color:var(--ink);font:16px/1.4 Archivo,Arial,sans-serif;overflow-x:clip;padding-bottom:calc(65px + var(--sb))}
+h1,h2,h3,p,ul{margin:0}h1{font-weight:850;font-stretch:108%;line-height:1.03;font-size:38px;text-wrap:balance;outline:0}h2{font-size:19px;font-weight:800}ul{list-style:none;padding:0}
+a{color:var(--link)}button,input,select{font:inherit;color:inherit}button{cursor:pointer}[hidden]{display:none!important}
+:focus-visible{outline:3px solid var(--yel);outline-offset:2px;box-shadow:0 0 0 6px #0f1f4d}
+.soft{color:var(--soft);font-size:14px}.pad{padding:18px 20px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style></head><body>
+<style>
+.hero{position:relative;display:block;background:var(--blue);color:#fff;padding:calc(18px + var(--st)) 20px 20px;overflow:hidden;text-decoration:none}
+.bar{display:flex;justify-content:space-between;align-items:center;font-size:14px;min-height:28px}
+.lead{display:grid;grid-template-columns:minmax(0,1fr) 190px;gap:8px;align-items:center;margin-top:14px;color:#fff;text-decoration:none}.lead h1{font-size:31px;font-stretch:96%}.lead svg{width:216px;height:227px;margin-right:-26px}
+.cred{display:inline-flex;align-items:center;gap:10px;margin:12px 0;font-size:14px;line-height:1.2}.cred b{background:#fff;color:var(--navy);font-size:27px;font-weight:900;font-stretch:90%;line-height:1;padding:7px 9px}
+.go{display:inline-block;background:var(--yel);color:#0f1f4d;font-weight:750;font-size:15px;padding:10px 14px}
+.seg{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));border:2px solid var(--blue)}.seg button,.chips button{min-height:44px;border:0;background:var(--bg);color:var(--link);font-size:15px;font-weight:700}
+.seg button[aria-pressed=true],.chips button[aria-pressed=true]{background:var(--blue);color:#fff}
+.find{display:grid;grid-template-columns:minmax(0,1fr) 150px;gap:8px;margin:10px 0 0}.find>*{height:44px;width:100%;padding:0 10px;border:1px solid var(--soft);border-radius:0;background:var(--bg);font-size:16px}
+.row{display:grid;grid-template-columns:minmax(0,1fr) 44px;align-items:center;border-bottom:1px solid var(--line)}
+.row>a{display:grid;grid-template-columns:58px minmax(0,1fr) auto;gap:12px;align-items:center;padding:10px 0;color:inherit;text-decoration:none}.row svg.sh{width:58px;height:61px}
+.row strong{display:block;font-size:18px;font-weight:800;line-height:1.2}.row span{display:block}.mv{font-size:15px}
+.sc{text-align:center;font-size:13px;line-height:1.2;color:var(--soft)}.sc b{display:inline-block;min-width:44px;background:var(--blue);color:#fff;font-size:21px;font-weight:850;line-height:1;padding:7px 6px;margin-bottom:3px}
+.star{width:44px;height:44px;padding:9px;border:0;background:none}.star svg{display:block;width:26px;height:26px;fill:none;stroke:var(--link);stroke-width:1.8;stroke-linejoin:round}.star[aria-pressed=true] svg{fill:var(--yel)}
+nav a{padding:0 2px;text-align:center}nav{position:fixed;z-index:2;bottom:0;left:50%;width:min(100%,560px);transform:translateX(-50%);display:grid;grid-template-columns:repeat(4,minmax(0,1fr));background:var(--bg);border-top:1px solid var(--line);padding-bottom:var(--sb);font-size:14px}
+nav a{height:64px;display:flex;align-items:center;justify-content:center;border-top:5px solid transparent;color:var(--soft);font-weight:600;text-decoration:none}nav a[aria-current]{border-color:var(--yel);color:var(--link);font-weight:800}
+</style>
+<main>
+<section id="v-transfers"><div class="hero"><div class="bar"><b>Leeds transfer tracker</b><span id="upd"></span></div><div id="lead"><h1 tabindex="-1" style="margin:24px 0">Loading the latest links</h1></div></div>
+<div class="pad" style="padding-bottom:6px"><div class="seg" id="flt" role="group" aria-label="Show"><button data-f="all" aria-pressed="true">All</button><button data-f="in" aria-pressed="false">Incoming</button><button data-f="out" aria-pressed="false">Outgoing</button></div>
+<div class="find"><input id="q" type="search" placeholder="Player or club" aria-label="Search player or club"><select id="sort" aria-label="Sort by"><option value="heat">Hottest</option><option value="cred">Most credible</option><option value="last">Newest</option></select></div></div>
+<div id="list" style="padding:0 12px 0 20px"></div><p class="pad"><a href="#sources">Sources and how the scores work</a></p></section>
+<style>
+#v-player .hero{height:calc(312px + var(--st));padding-bottom:0}#v-player .hero a{color:#fff;font-weight:700;display:inline-flex;align-items:center;min-height:44px;margin-top:-8px}#v-player .hero svg{position:absolute;left:50%;top:calc(52px + var(--st));width:300px;height:315px;margin-left:-150px}
+.body{display:grid;gap:18px}.body h1{font-size:33px}.like{min-height:48px;border:2px solid var(--blue);background:var(--bg);font-weight:750}.like[aria-pressed=true]{background:var(--yel);color:#0f1f4d}
+.score{display:grid;grid-template-columns:auto minmax(0,1fr);gap:14px;align-items:center}.score>b{background:var(--blue);color:#fff;font-size:42px;font-weight:900;font-stretch:90%;line-height:1;padding:12px 14px}
+.days{display:grid;grid-template-columns:repeat(14,minmax(0,1fr));gap:4px;align-items:end;height:40px;margin-top:10px}.days i{background:var(--line);height:4px}.days i.y{background:var(--link)}.ends{display:flex;justify-content:space-between;margin-top:4px}
+.rep li{border-bottom:1px solid var(--line);padding:12px 0}.rep a{font-weight:650}.rep .soft{display:block;margin-top:2px}
+</style>
+<section id="v-player" hidden></section>
+<style>
+#v-squad h2{margin:26px 0 4px}.pl{display:grid;grid-template-columns:58px minmax(0,1fr);gap:12px;align-items:center;padding:9px 0;border-bottom:1px solid var(--line);color:inherit;text-decoration:none}.pl svg{width:58px;height:61px}.pl strong{display:block;font-size:18px;font-weight:800;line-height:1.2}.pl span{display:block}.pl em{font-style:normal;font-weight:650;color:var(--link);font-size:14px}
+.mvs li{padding:11px 0;border-bottom:1px solid var(--line)}.mvs b{font-weight:750}
+</style>
+<section id="v-squad" hidden><div class="hero"><h1 tabindex="-1" style="margin-top:12px">Squad</h1><p id="sqn" style="margin-top:8px"></p></div><div style="padding:0 20px 20px"><h2>Latest changes</h2><ul class="mvs" id="moves"></ul><div id="squad"></div></div></section>
+<style>
+#v-interest{background:var(--yel);color:#0f1f4d;min-height:calc(100vh - 65px - var(--sb));padding:calc(28px + var(--st)) 20px 24px}
+.cards{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin-top:18px}.cards a{background:var(--blue);color:#fff;text-decoration:none;padding:12px;display:flex;flex-direction:column}.cards svg{width:126px;max-width:100%;height:132px;align-self:center}.cards strong{font-size:17px;line-height:1.15;margin-top:8px}.cards span{font-size:14px}.cards .t{color:var(--yel);font-weight:700}.cards .cred{margin:8px 0 4px}.cards .cred b{font-size:20px;padding:5px 7px}
+</style>
+<section id="v-interest" hidden><h1 tabindex="-1">My picks</h1><p style="margin-top:8px">Your special interest players, saved on this phone</p><div id="picks"></div></section>
+<style>
+#v-news .hero{height:calc(190px + var(--st))}#v-news .hero svg{position:absolute;left:0;bottom:-1px;width:100%;height:120px}#v-news h1{margin-top:12px}
+.chips{display:flex;gap:8px;overflow-x:auto;padding:14px 20px 8px;scrollbar-width:none}.chips button{flex:none;border:2px solid var(--blue);padding:0 14px}
+.nl a{display:block;padding:14px 0;border-bottom:1px solid var(--line);color:inherit;text-decoration:none}.nl b{display:block;color:var(--link);font-size:14px}.nl strong{display:block;margin:2px 0 4px;font-size:17px;line-height:1.25;font-weight:750}
+</style>
+<section id="v-news" hidden><div class="hero"><h1 tabindex="-1">Club news</h1><svg aria-hidden="true" viewBox="0 0 390 120" preserveAspectRatio="xMidYMax slice"><path d="M-200 120V70H0L70 40H250L310 66V120Z" fill="#fff"/><path d="M-200 78H0L72 48H248L310 74V84H-200Z" fill="#ffd21f"/><path d="M-200 94H310M-200 106H310" stroke="#1b46b5" stroke-width="3"/><path d="M344 120V22M330 120L340 22M358 120L348 22" stroke="#fff" stroke-width="3"/><path d="M344 0L366 16L344 32L322 16Z" fill="#ffd21f"/></svg></div>
+<div class="chips" id="cats" role="group" aria-label="News topic"></div><div class="nl" id="news" style="padding:0 20px"></div><p class="pad"><a href="#sources">Sources and how the scores work</a></p></section>
+<section id="v-sources" class="pad body" hidden style="padding-top:calc(18px + var(--st))"><a href="#transfers" style="min-height:44px;display:flex;align-items:center;font-weight:700">Back to transfers</a>
+<h1 tabindex="-1">Sources and scores</h1>
+<p>Credibility, out of 100, shows how well sourced a link is, not the chance of it happening. When a site repeats someone else’s story, the original outlet is scored, so ten copies of one claim still count as one source.</p><p>Ratings start as an editorial judgement, then move by up to 15 points as links are proved right or wrong. New outlets are added at a low rating once they have been credited a few times.</p>
+<div id="home"><h2>Put this on your phone</h2><p style="margin-top:6px">iPhone: open this page in Safari, tap Share, then Add to Home Screen.</p><p>Android: open the Chrome menu, then Add to Home screen.</p></div>
+<div id="local" hidden><button id="gob" class="like" style="width:100%">Check for news now</button></div>
+<div><h2>Where the news comes from</h2><ul class="rep" id="src"></ul></div>
+<p class="soft">Unofficial fan project, not connected with Leeds United. Headlines link to the original publisher. Player details come from <a href="https://en.wikipedia.org">Wikipedia</a> (CC BY-SA) and can lag behind.</p></section>
+</main>
+<nav aria-label="Main"><a href="#transfers">Transfers</a><a href="#squad">Squad</a><a href="#interest">My picks</a><a href="#news">Club news</a></nav>
+<script>{
+const $=i=>document.getElementById(i),E=s=>String(s??'').replace(/[&<>"']/g,c=>'&#'+c.charCodeAt()+';'),U=u=>/^https?:\/\//.test(u)?E(u):'#';
+const TR={new:'New story',hotter:'Getting hotter',steady:'Steady',colder:'Cooling off',quiet:'Gone quiet'},TZ={timeZone:'Europe/London'};
+const day=d=>new Date(d).toLocaleDateString('en-GB',{day:'numeric',month:'short',...TZ}),time=d=>new Date(d).toLocaleTimeString('en-GB',{hour:'2-digit',minute:'2-digit',...TZ});
+let watch;try{watch=new Set(JSON.parse(localStorage.getItem('lufc-watch')||'[]'))}catch{watch=new Set()}
+const keep=()=>{try{localStorage.setItem('lufc-watch',JSON.stringify([...watch]))}catch{}};
+let D,f='all',cat='All',view='',pos={};
+const back=n=>(n.split(' ').slice(1).join(' ')||n).toUpperCase(),plain=s=>s.charAt(0).toUpperCase()+s.slice(1);
+// The back of a shirt. White is incoming, yellow is outgoing. The number is the real squad number, if there is one.
+const shirt=(p,big)=>{const n=back(p.name),z=Math.min(20,190/n.length);return `<svg class="sh" ${big?`role="img" aria-label="${p.dir==='in'?'White':'Yellow'} shirt, ${E(p.name)}${p.no?', number '+p.no:''}"`:'aria-hidden="true"'} viewBox="0 0 200 210"><path d="M62 18L22 38L4 92L38 105L46 86V204H154V86L162 105L196 92L178 38L138 18Q100 38 62 18Z" fill="${p.dir==='in'?'#fff':'#ffd21f'}"${big?'':' stroke="#1b46b5" stroke-width="6" stroke-linejoin="round"'}/>${big?`<path d="M62 18Q100 38 138 18L131 14Q100 29 69 14Z" fill="${p.dir==='in'?'#ffd21f':'#fff'}"/><path d="M6 86L40 99L38 105L4 92ZM194 86L160 99L162 105L196 92ZM46 196H154V204H46Z" fill="${p.dir==='in'?'#ffd21f':'#0f2f8a'}"/><text x="100" y="${p.no?68:78}" text-anchor="middle" font-size="${z}" font-weight="800" fill="#0f2f8a" style="font-stretch:92%">${E(n)}</text>`:''}${p.no?`<text x="100" y="${big?155:150}" text-anchor="middle" font-size="${big?90:86}" font-weight="900" fill="#0f2f8a" style="font-stretch:84%">${p.no}</text>`:''}</svg>`};
+const mv=p=>p.done?did(p.done):(p.dir==='out'?'Out':'In')+(p.clubs.length?(p.dir==='out'?' to ':' from ')+p.clubs.join(' or '):', club not named')+(p.cred.why.some(w=>/denied/.test(w))?', denied':'');
+const star=p=>`<button class="star" data-w="${E(p.id)}" aria-pressed="${watch.has(p.id)}" aria-label="Special interest in ${E(p.name)}"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M12 3l2.7 5.8 6.3.8-4.6 4.3 1.2 6.2L12 17l-5.6 3.1 1.2-6.2L3 9.600l6.300-.8z"/></svg></button>`;
+const badge=p=>`<span class="cred"><b>${p.cred.score}</b><span>${E(p.cred.label)}<br>out of 100</span></span>`;
+const meta=p=>[p.age,p.pos&&(p.age!=null?p.pos:plain(p.pos))].filter(x=>x!=null&&x!=='').join(', ');
+const list=()=>{const q=$('q').value.trim().toLowerCase(),s=$('sort').value;
+$('list').innerHTML=D.players.filter(p=>(f==='all'||f===p.dir)&&(p.name+' '+p.clubs.join(' ')).toLowerCase().includes(q)).sort((x,y)=>s==='cred'?y.cred.score-x.cred.score:s==='last'?y.last.localeCompare(x.last):y.heat-x.heat).map(p=>`<div class="row"><a href="#player-${E(p.id)}">${shirt(p)}<span><strong>${E(p.name)}</strong><span class="mv">${E(mv(p))}</span><span class="soft">${meta(p)?E(meta(p))+'. ':''}${TR[p.trend]}</span></span><span class="sc"><b>${p.cred.score}</b><br>${E(p.cred.label)}</span></a>${star(p)}</div>`).join('')||'<p style="padding:24px 0">No links match. Try another name or filter.</p>'};
+const picks=()=>{const a=D.players.filter(p=>watch.has(p.id));$('picks').innerHTML=a.length?`<div class="cards">${a.map(p=>`<a href="#player-${E(p.id)}">${shirt(p,1)}<strong>${E(p.name)}</strong><span>${E(mv(p))}</span>${badge(p)}<span class="t">${TR[p.trend]}</span></a>`).join('')}</div>`:'<p style="margin-top:24px;font-weight:650">Nobody here yet. Tap the star next to a player on the Transfers screen to follow them.</p>'};
+const player=id=>{const p=D.players.find(x=>x.id===id),v=$('v-player');if(!p){v.innerHTML='<div class="pad body"><h1 tabindex="-1">Player not found</h1><p>This link may have dropped off after 120 days without news.</p><a href="#transfers">See current transfers</a></div>';return}
+const on=watch.has(id),s=p.stats,facts=[p.age!=null&&p.age+' years old',p.pos].filter(Boolean).join(', '),T=+new Date(D.updated);
+v.innerHTML=`<div class="hero"><a href="#transfers" data-back>Back</a>${shirt(p,1)}</div><div class="pad body"><div><h1 tabindex="-1">${E(p.name)}</h1><p style="margin-top:4px;font-size:17px;font-weight:650">${E(mv(p))}</p><p class="soft" style="font-size:15px">${E(plain(facts)||'Age and position not found yet')}</p>${s&&s.apps!=null?`<p class="soft" style="font-size:15px">${s.apps} league games, ${s.goals??0} goals for ${E(s.club)}</p>`:''}</div>
+<button class="like" data-w="${E(id)}" aria-pressed="${on}">${on?'Special interest is on':'Add special interest'}</button>
+<div class="score"><b>${p.cred.score}</b><div><h2>${E(p.cred.label)}</h2><p class="soft">Credibility, out of 100</p></div></div><ul style="margin-top:-8px;font-size:15px">${p.cred.why.map(w=>`<li>${E(w)}</li>`).join('')}<li>Stage: ${E(p.stage.toLowerCase())}</li></ul>
+<div><h2>${TR[p.trend]}</h2><div class="days" role="img" aria-label="Reports per day over the last 14 days: ${p.days.join(', ')}">${p.days.map(n=>`<i${n?` class="y" style="height:${Math.max(40,n/Math.max(...p.days)*100)}%"`:''}></i>`).join('')}</div><div class="ends soft"><span>${day(T-13*864e5)}</span><span>${day(T)}</span></div></div>
+<div><h2>Reports</h2><ul class="rep">${p.reports.map(r=>`<li><a href="${U(r.url)}">${E(r.title)}</a><span class="soft">${E(r.source)}${r.origin!==r.source?', crediting '+E(r.origin):''}, ${day(r.date)}</span></li>`).join('')}</ul></div>
+<div><h2>More on ${E(p.name)}</h2><ul class="rep"><li><a href="https://www.transfermarkt.co.uk/schnellsuche/ergebnis/schnellsuche?query=${encodeURIComponent(p.name)}">Value on Transfermarkt</a></li><li><a href="https://www.google.com/search?q=${encodeURIComponent('FotMob '+p.name)}">Find on FotMob</a></li>${p.wiki?`<li><a href="${U(p.wiki)}">Wikipedia</a></li>`:''}</ul></div></div>`};
+const MV={joined:['Joined',' from '],left:['Left',' for '],loaned:['Went on loan',' to '],returned:['Returned from loan',' at ']};
+const did=m=>MV[m.type][0]+(m.club?MV[m.type][1]+m.club:'');
+const squad=()=>{const S=D.squad||[],h=S.filter(p=>!p.out),l=S.filter(p=>p.out);$('sqn').textContent=`${h.length} players at the club, ${l.length} out on loan`;
+$('moves').innerHTML=(D.moves||[]).map(m=>`<li><b>${E(m.name)}</b> ${E(did(m).charAt(0).toLowerCase()+did(m).slice(1))}<span class="soft" style="display:block">${day(m.date)}, confirmed by ${E(m.by.join(' and '))}</span></li>`).join('')||'<li class="soft">No changes since tracking began. Signings, sales and loans show up here.</li>';
+const one=p=>{const s=p.stats,t=[p.age!=null&&p.age+' years old',s&&s.apps!=null&&/^Leeds/i.test(s.club)&&`${s.apps} league games, ${s.goals??0} goals`].filter(Boolean).join('. '),x=`${shirt({name:p.name,no:p.no,dir:p.out?'out':'in'})}<span><strong>${E(p.name)}</strong>${p.out?`<span class="mv">${p.club?'At '+E(p.club):'Out on loan'}${p.until?' until '+E(p.until):''}</span>`:p.loanFrom?`<span class="mv">On loan from ${E(p.loanFrom)}</span>`:''}${t?`<span class="soft">${E(t)}</span>`:''}${p.link?'<em>See transfer link</em>':''}</span>`;return p.link?`<a class="pl" href="#player-${E(p.link)}">${x}</a>`:`<div class="pl">${x}</div>`};
+$('squad').innerHTML=[['GK','Goalkeepers'],['DF','Defenders'],['MF','Midfielders'],['FW','Forwards'],[null,'Position to be confirmed']].map(([c,n])=>{const a=h.filter(p=>c?p.pos===c:!['GK','DF','MF','FW'].includes(p.pos));return a.length?`<h2>${n}</h2>${a.map(one).join('')}`:''}).join('')+(l.length?`<h2>Out on loan</h2>${l.map(one).join('')}`:'')};
+const news=()=>{const c={'All':'All','Ownership and money':'Ownership','Stadium':'Stadium','Manager and staff':'Manager','Injuries and team news':'Team news','Transfer talk':'Transfer talk','Women and academy':'Women and academy','Matches':'Matches','Other club news':'Other'};
+$('cats').innerHTML=Object.entries(c).map(([k,t])=>`<button data-c="${k}" aria-pressed="${k===cat}">${t}</button>`).join('');
+$('news').innerHTML=D.news.filter(n=>cat==='All'||n.category===cat).map(n=>`<a href="${U(n.url)}"><b>${c[n.category]||'Other'}</b><strong>${E(n.title)}</strong><span class="soft">${E(n.source)}${n.origin!==n.source?', crediting '+E(n.origin):''}, ${day(n.date)}</span></a>`).join('')||'<p style="padding:24px 0">No stories on this topic yet. They appear here when a source reports one.</p>'};
+const draw=()=>{const old=Date.now()-new Date(D.updated)>12*36e5,t=[...D.players].sort((x,y)=>y.heat*y.cred.score-x.heat*x.cred.score)[0];
+$('upd').textContent=(D.seeded?'Starter data ':'Checked ')+(old?day(D.updated)+', ':'')+time(D.updated);
+$('lead').innerHTML=t?`<a class="lead" href="#player-${E(t.id)}"><div><h1 tabindex="-1">${E(t.name)} is the one to watch</h1>${badge(t)}<br><span class="go">See the story</span></div>${shirt(t,1)}</a>`:'<h1 tabindex="-1" style="margin:24px 0 8px">No transfer links yet</h1><p>They appear here after the next news check.</p>';
+$('src').innerHTML=[...D.sources].sort((a,b)=>!!a.found-!!b.found).map(s=>`<li>${s.site?`<a href="${U(s.site)}">${E(s.name)}</a>`:`<b style="font-weight:650">${E(s.name)}</b>`} <b>${Math.round((s.rating??s.reliability)*100)}</b><span class="soft">${s.found?`Found by the tracker, credited in ${s.seen} stories. `:s.note?E(s.note)+'. ':''}${s.judged?`Right on ${s.right} of ${s.judged} settled links${s.change?`, rating ${s.change>0?'up':'down'} ${Math.abs(s.change)}`:''}. `:''}${s.found?'':!s.auto?'Not read directly':s.status==='ok'?'Working, '+day(s.lastOk):s.status==='failed'?'Last check failed: '+E(s.error):'Not tried yet'}</span></li>`).join('');list();news();squad()};
+const route=first=>{if(!D)return;const h=location.hash.slice(1),pl=h.startsWith('player-'),n=pl?'player':['squad','interest','news','sources'].includes(h)?h:'transfers';
+if(view)pos[view]=scrollY;if(pl)player(h.slice(7));if(n==='interest')picks();if(n==='transfers')list();
+for(const s of document.querySelectorAll('main>section'))s.hidden=s.id!=='v-'+n;for(const a of document.querySelectorAll('nav a'))a.hash==='#'+n?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current');
+view=n;scrollTo(0,pl||n==='sources'?0:pos[n]||0);if(first!==true)$('v-'+n).querySelector('h1')?.focus({preventScroll:true})};
+const load=async()=>{try{const r=await fetch('data.json',{cache:'no-store'});if(!r.ok)throw 0;D=await r.json();draw();route(true)}catch{if(!D)$('lead').innerHTML='<h1 style="margin:24px 0 8px">The news did not load</h1><p>Check your connection, then open the app again.</p>'}};
+let came=false;addEventListener('hashchange',()=>{came=true;route()});
+document.addEventListener('click',e=>{if(e.target.closest('[data-back]')&&came){e.preventDefault();history.back();return}
+const b=e.target.closest('button');if(!b||!D)return;const d=b.dataset;
+if(d.f){f=d.f;for(const x of $('flt').children)x.setAttribute('aria-pressed',x===b);list()}
+if(d.c){cat=d.c;const x=$('cats').scrollLeft;news();$('cats').scrollLeft=x;$('cats').querySelector(`[data-c="${cat}"]`).focus({preventScroll:true})}
+if(d.w){const on=!watch.has(d.w);on?watch.add(d.w):watch.delete(d.w);keep();b.setAttribute('aria-pressed',on);if(b.className==='like')b.textContent=on?'Special interest is on':'Add special interest'}});
+$('q').addEventListener('input',()=>D&&list());$('sort').addEventListener('change',()=>D&&list());
+document.addEventListener('visibilitychange',()=>{if(!document.hidden&&D&&Date.now()-new Date(D.updated)>3*36e5)load()});
+if(matchMedia('(display-mode: standalone)').matches||navigator.standalone)$('home').hidden=true;
+if(['localhost','127.0.0.1'].includes(location.hostname)){$('local').hidden=false;$('gob').onclick=async()=>{const b=$('gob');b.disabled=true;b.textContent='Checking, about a minute';try{const r=await fetch('/refresh',{method:'POST',headers:{'x-tracker':'1'}});if(!r.ok)throw 0;await load();b.textContent='Check for news now'}catch{b.textContent='Check failed. Try again'}b.disabled=false}}
+if('serviceWorker' in navigator&&!/claude/.test(location.hostname)&&window===window.top)navigator.serviceWorker.register('sw.js').catch(()=>{});
+load()}</script></body></html>

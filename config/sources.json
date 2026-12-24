@@ -1,0 +1,48 @@
+{
+  "_help": "reliability is 0-1 and is an editorial judgement: change it to suit. 'feeds' are read every run. 'cited' are outlets that other sites credit. 'links' are places to read by hand.",
+  "feeds": [
+    {"id": "official", "name": "Leeds United (official)", "reliability": 1, "site": "https://www.leedsunited.com/en/news", "note": "No RSS feed, so new articles are found through its sitemap. Only this source can confirm a deal", "leedsOnly": true, "type": "sitemap", "feed": "https://www.leedsunited.com/sitemaps/sitemap/0.xml", "checked": true},
+    {"id": "sky", "name": "Sky Sports", "reliability": 0.85, "leedsOnly": true, "feed": "https://www.skysports.com/rss/11715", "site": "https://www.skysports.com/leeds-united", "checked": true, "note": "Leeds United feed"},
+    {"id": "square-ball", "name": "The Square Ball", "reliability": 0.75, "leedsOnly": true, "feed": "https://www.thesquareball.net/feed/", "site": "https://www.thesquareball.net", "checked": true, "note": "Fan media; strong on club and ownership"},
+    {"id": "sport-witness", "name": "Sport Witness", "reliability": 0.5, "leedsOnly": true, "feed": "https://sportwitness.co.uk/category/leeds-united/feed/", "site": "https://sportwitness.co.uk/category/leeds-united/", "checked": true, "note": "Translates the foreign press and names its source"},
+    {"id": "mot", "name": "MOT Leeds News", "reliability": 0.3, "leedsOnly": true, "feed": "https://motleedsnews.com/feed/", "site": "https://motleedsnews.com", "checked": true, "note": "High volume; mostly repeats others, so the original source is scored"},
+    {"id": "sports-mole", "name": "Sports Mole", "reliability": 0.35, "leedsOnly": false, "feed": "https://www.sportsmole.co.uk/football/leeds-united.xml", "site": "https://www.sportsmole.co.uk/football/leeds-united/", "checked": true, "note": "Feed covers all football, so it is filtered for Leeds"},
+    {"id": "bbc", "name": "BBC Sport", "reliability": 0.9, "leedsOnly": true, "feed": "https://feeds.bbci.co.uk/sport/football/teams/leeds-united/rss.xml", "site": "https://www.bbc.co.uk/sport/football/teams/leeds-united", "checked": false},
+    {"id": "yep", "name": "Yorkshire Evening Post", "reliability": 0.88, "leedsOnly": true, "feed": "https://www.yorkshireeveningpost.co.uk/sport/football/leeds-united/rss", "site": "https://www.yorkshireeveningpost.co.uk/sport/football/leeds-united", "checked": false, "note": "Graham Smyth"},
+    {"id": "guardian", "name": "The Guardian", "reliability": 0.85, "leedsOnly": true, "feed": "https://www.theguardian.com/football/leedsunited/rss", "site": "https://www.theguardian.com/football/leedsunited", "checked": false},
+    {"id": "leeds-live", "name": "Leeds Live", "reliability": 0.6, "leedsOnly": true, "feed": "https://www.leeds-live.co.uk/all-about/leeds-united-fc/?service=rss", "site": "https://www.leeds-live.co.uk/all-about/leeds-united-fc", "checked": false}
+  ],
+  "links": [
+    {"id": "athletic", "name": "The Athletic", "reliability": 0.9, "site": "https://www.nytimes.com/athletic/football/team/leeds-united/", "note": "Paywalled, no feed found. Scored when other sites credit it. Beren Cross"},
+    {"id": "newsnow", "name": "NewsNow Leeds United", "reliability": 0.3, "site": "https://www.newsnow.co.uk/h/Sport/Football/Premier+League/Leeds+United/Transfer+News", "note": "An aggregator, not a source. Good for a manual sweep"},
+    {"id": "teamtalk", "name": "TEAMtalk", "reliability": 0.35, "site": "https://www.teamtalk.com/leeds-united", "note": "Feed address did not load"},
+    {"id": "waccoe", "name": "WACCOE", "reliability": 0.1, "site": "https://www.waccoe.com", "note": "Fan forum. Fun, but posts are not evidence"}
+  ],
+  "cited": [
+    {"name": "Leeds United (official)", "match": "leedsunited\\.com|club (?:statement|website)", "reliability": 1},
+    {"name": "David Ornstein", "match": "Ornstein", "reliability": 0.95},
+    {"name": "The Athletic", "match": "The Athletic|Beren Cross", "reliability": 0.9},
+    {"name": "BBC Sport", "match": "BBC", "reliability": 0.9},
+    {"name": "Yorkshire Evening Post", "match": "Yorkshire Evening Post|\\bYEP\\b|Graham Smyth", "reliability": 0.88},
+    {"name": "Fabrizio Romano", "match": "Fabrizio Romano", "reliability": 0.88},
+    {"name": "Sky Sports", "match": "Sky Sports|Sky Germany|Sky Deutschland", "reliability": 0.85},
+    {"name": "The Guardian", "match": "The Guardian", "reliability": 0.85},
+    {"name": "L'Equipe", "match": "L.[EÉ]quipe", "reliability": 0.8},
+    {"name": "Kicker", "match": "\\bKicker\\b", "reliability": 0.8},
+    {"name": "The Times", "match": "The Times", "reliability": 0.8},
+    {"name": "The Telegraph", "match": "Telegraph", "reliability": 0.8},
+    {"name": "Bild", "match": "\\bB(?:ild|ILD)\\b", "reliability": 0.7},
+    {"name": "Gazzetta dello Sport", "match": "Gazzetta dello Sport", "reliability": 0.65},
+    {"name": "Leeds Live", "match": "Leeds Live", "reliability": 0.6},
+    {"name": "Record", "match": "Portuguese (?:newspaper|outlet) Record|\\bA? ?Record (?:report|claim|say|state)", "reliability": 0.6},
+    {"name": "Marca", "match": "\\bM(?:arca|ARCA)\\b", "reliability": 0.6},
+    {"name": "Foot Mercato", "match": "Foot ?Mercato", "reliability": 0.6},
+    {"name": "Daily Mail", "match": "Daily Mail|Mail Sport", "reliability": 0.55},
+    {"name": "Tuttosport", "match": "Tutto ?[Ss]port", "reliability": 0.5},
+    {"name": "Tuttomercatoweb", "match": "Tutto ?[Mm]ercato ?[Ww]eb", "reliability": 0.5},
+    {"name": "talkSPORT", "match": "talkSPORT", "reliability": 0.5},
+    {"name": "TEAMtalk", "match": "TEAMtalk", "reliability": 0.35},
+    {"name": "GiveMeSport", "match": "Give ?Me ?Sport", "reliability": 0.35},
+    {"name": "Football Insider", "match": "Football Insider", "reliability": 0.3}
+  ]
+}

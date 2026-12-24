@@ -1,1 +1,50 @@
-# leeds-united-transfers
+# Leeds transfer tracker
+
+Reads Leeds United news feeds, works out who is linked with whom, and scores each link. No packages to install and no database.
+
+## Run it on your computer
+1. Install Node.js 20 or later.
+2. In this folder run `npm start`, then open http://localhost:4919
+
+It checks the news at start-up and every 3 hours while it is running.
+
+## Put it online (GitHub and Cloudflare, no Supabase)
+1. Put this folder in a GitHub repository.
+2. Under **Actions**, run "Update Leeds news" once. After that it runs about every 3 hours and saves `public/data.json`.
+3. In Cloudflare, create a Pages project from the repository. Leave the build command empty and set the output folder to `public`.
+
+Each saved update makes Cloudflare publish the new version. Special interest ticks are kept in each visitor's own browser.
+
+## Put it on a phone
+Open the online address on the phone.
+- iPhone: in Safari, tap Share, then Add to Home Screen.
+- Android: in Chrome, open the menu, then Add to Home screen or Install app.
+
+It opens full screen with its own icon, and shows the last news it loaded when there is no signal.
+
+## Change it
+- `config/sources.json`: feeds and reliability ratings
+- `config/squad.json`: the squad on 24 December 2026, used once as a starting point. After that the tracker keeps its own record in `data/state.json`
+- `src/score.mjs`: credibility and heat
+
+## How the squad updates itself
+Every run compares the official squad page, finished deals in the news, and Wikipedia's squad section.
+- A club announcement counts straight away. Otherwise two trusted outlets (rated 80 or more) must each report the move as done.
+- That change stands even if the official page is slow. If the page still disagrees after about a month, it is undone.
+- Shirt numbers, positions and loan clubs come from Wikipedia. One edit there can never add a player.
+
+## What it learns
+- **Ratings:** when a link ends in a move, or goes quiet for 60 days, each outlet that reported it is marked right or wrong. Ratings move slowly, by 15 points at most.
+- **New outlets:** names that other sites credit are noted, and used (at a low rating) after three stories on two or more days.
+- **Moved feeds:** if a feed address stops working, it looks for the new one on the same site.
+- It does not start reading brand new websites by itself. Add those to `config/sources.json`.
+
+## How credibility works
+Each original outlet counts once, however many sites repeat it. More independent outlets raise the score. Reports spread over a week or more, or an advanced stage, add a little; a denial cuts it. Only the club's own announcement counts as confirmed. It rates sourcing, not the odds of a deal.
+
+## Good to know
+- Player matching is rule-based, so it will sometimes miss or misread a story.
+- The app obeys each site's robots.txt and stores headlines and links, not articles.
+- The official club site has no feed, so its sitemap is used to find new articles. A signing or exit announced there is marked "Confirmed".
+- FotMob's terms ban automated use, so ages, positions and league records come from Wikipedia.
+- Transfermarkt has said its data is copyrighted and that it blocks bots, so the app links to it and does not copy values.
