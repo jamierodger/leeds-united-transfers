@@ -26,6 +26,7 @@ const RULES = [
 ];
 export function categorise(item) {
   const t = item.title;
+  if (/\bwomen/i.test(t) || /\bwomen/i.test(item.url)) return 'Women and academy';
   if (isTransferStory(item) || (/\btransfer window\b/i.test(t))) return 'Transfer talk';
   return RULES.find(([, re]) => re.test(t))?.[0] ?? (/\/finance\//.test(item.url) ? 'Ownership and money' : 'Other club news');
 }
