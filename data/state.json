@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T23:05:38.931Z",
+ "updated": "2026-12-24T23:07:17.291Z",
  "reports": [
   {
    "title": "Leeds United in line for unexpected capital gain – Transfer cash boost for Whites",
@@ -4181,8 +4181,8 @@
    "reliability": 1,
    "auto": true,
    "status": "ok",
-   "count": 14,
-   "lastOk": "2026-12-24T23:05:38.931Z",
+   "count": 0,
+   "lastOk": "2026-12-24T23:07:17.291Z",
    "rating": 1,
    "change": 0,
    "judged": 0,
@@ -4197,7 +4197,7 @@
    "auto": true,
    "status": "ok",
    "count": 20,
-   "lastOk": "2026-12-24T23:05:38.931Z",
+   "lastOk": "2026-12-24T23:07:17.291Z",
    "rating": 0.85,
    "change": 0,
    "judged": 0,
@@ -4227,7 +4227,7 @@
    "auto": true,
    "status": "ok",
    "count": 10,
-   "lastOk": "2026-12-24T23:05:38.931Z",
+   "lastOk": "2026-12-24T23:07:17.291Z",
    "rating": 0.5,
    "change": 0,
    "judged": 0,
@@ -4242,7 +4242,7 @@
    "auto": true,
    "status": "ok",
    "count": 94,
-   "lastOk": "2026-12-24T23:05:38.931Z",
+   "lastOk": "2026-12-24T23:07:17.291Z",
    "rating": 0.3,
    "change": 0,
    "judged": 0,
@@ -4257,7 +4257,7 @@
    "auto": true,
    "status": "ok",
    "count": 112,
-   "lastOk": "2026-12-24T23:05:38.931Z",
+   "lastOk": "2026-12-24T23:07:17.291Z",
    "rating": 0.35,
    "change": 0,
    "judged": 0,
@@ -4272,7 +4272,7 @@
    "auto": true,
    "status": "ok",
    "count": 15,
-   "lastOk": "2026-12-24T23:05:38.931Z",
+   "lastOk": "2026-12-24T23:07:17.291Z",
    "rating": 0.9,
    "change": 0,
    "judged": 0,
@@ -4287,7 +4287,7 @@
    "auto": true,
    "status": "ok",
    "count": 5,
-   "lastOk": "2026-12-24T23:05:38.931Z",
+   "lastOk": "2026-12-24T23:07:17.291Z",
    "rating": 0.88,
    "change": 0,
    "judged": 0,
@@ -4302,7 +4302,7 @@
    "auto": true,
    "status": "ok",
    "count": 20,
-   "lastOk": "2026-12-24T23:05:38.931Z",
+   "lastOk": "2026-12-24T23:07:17.291Z",
    "rating": 0.85,
    "change": 0,
    "judged": 0,
@@ -4317,7 +4317,7 @@
    "auto": true,
    "status": "ok",
    "count": 25,
-   "lastOk": "2026-12-24T23:05:38.931Z",
+   "lastOk": "2026-12-24T23:07:17.291Z",
    "rating": 0.6,
    "change": 0,
    "judged": 0,
@@ -4873,7 +4873,7 @@
  "matchday": {
   "read": {
    "leeds|https://www.leedsunited.com/en/news/watch-daniel-farkes-pre-aston-villa-press-conference-now": {
-    "at": 1798153538931,
+    "at": 1798153637291,
     "side": "leeds",
     "title": "\"We're on a good path\" Daniel Farke previews Boxing day clash with Villa",
     "url": "https://www.leedsunited.com/en/news/watch-daniel-farkes-pre-aston-villa-press-conference-now",
@@ -4883,7 +4883,7 @@
     "players": []
    },
    "leeds|https://www.leedsunited.com/en/news/daniel-farke-reveals-fresh-injury-doubts-along-with-possible-good-news-for-aston-villa-clash": {
-    "at": 1798153538931,
+    "at": 1798153637291,
     "side": "leeds",
     "title": "Daniel Farke reveals fresh injury doubts along with possible good news for Aston Villa clash",
     "url": "https://www.leedsunited.com/en/news/daniel-farke-reveals-fresh-injury-doubts-along-with-possible-good-news-for-aston-villa-clash",
@@ -4908,7 +4908,7 @@
      },
      {
       "name": "Anton Stach",
-      "status": "back",
+      "status": "doubt",
       "why": "knock"
      },
      {
@@ -4924,7 +4924,7 @@
     ]
    },
    "leeds|https://www.leedsunited.com/en/news/aston-villa-vs-leeds-united-team-news-key-stats-and-everything-you-need-to-know": {
-    "at": 1798153538931,
+    "at": 1798153637291,
     "side": "leeds",
     "title": "Aston Villa vs Leeds United: Team news, key stats and everything you need to know",
     "url": "https://www.leedsunited.com/en/news/aston-villa-vs-leeds-united-team-news-key-stats-and-everything-you-need-to-know",
@@ -4934,11 +4934,11 @@
     "players": []
    },
    "leeds|https://www.yorkshireeveningpost.co.uk/sport/football/leeds-united/leeds-united-fans-jury-aston-villa-predictions-team-news-9526477": {
-    "at": 1798153538931,
+    "at": 1798153637291,
     "players": []
    },
    "leeds|https://www.sportsmole.co.uk/football/leeds-united/predicted-lineups/james-starts-in-double-change-how-leeds-could-line-up-against-villa_611732.html": {
-    "at": 1798153538931,
+    "at": 1798153637291,
     "side": "leeds",
     "title": "Leeds predicted lineup vs. Aston Villa: Daniel James starts in double change",
     "url": "https://www.sportsmole.co.uk/football/leeds-united/predicted-lineups/james-starts-in-double-change-how-leeds-could-line-up-against-villa_611732.html",
@@ -4959,11 +4959,11 @@
     ]
    },
    "leeds|https://www.yorkshireeveningpost.co.uk/sport/football/leeds-united/leeds-united-predicted-xi-aston-villa-premier-league-9525250": {
-    "at": 1798153538931,
+    "at": 1798153637291,
     "players": []
    },
    "leeds|https://www.skysports.com/football/live-blog/11715/13353569/leeds-united-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts": {
-    "at": 1798153538931,
+    "at": 1798153637291,
     "side": "leeds",
     "title": "Leeds latest: Gudmundsson and Stach big doubts for Villa trip",
     "url": "https://www.skysports.com/football/live-blog/11715/13353569/leeds-united-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
@@ -4973,7 +4973,7 @@
     "players": []
    },
    "leeds|https://www.leeds-live.co.uk/sport/leeds-united/daniel-farke-live-leeds-united-35092476": {
-    "at": 1798153538931,
+    "at": 1798153637291,
     "side": "leeds",
     "title": "What Daniel Farke said on Leeds United injury news, Ilia Gruev and contract",
     "url": "https://www.leeds-live.co.uk/sport/leeds-united/daniel-farke-live-leeds-united-35092476",
@@ -4989,13 +4989,13 @@
     ]
    },
    "them|https://www.avfc.co.uk/news/2026/december/24/prematch-team-news-for-leeds-encounter/": {
-    "at": 1798153538931,
+    "at": 1798153637291,
     "side": "them",
     "title": "Team news for Leeds encounter",
     "url": "https://www.avfc.co.uk/news/2026/december/24/prematch-team-news-for-leeds-encounter/",
     "source": "Aston Villa (official)",
     "official": true,
-    "date": "2026-12-24T23:05:38.931Z",
+    "date": "2026-12-24T23:07:17.291Z",
     "players": [
      {
       "name": "Victor Lindelöf",
@@ -5020,17 +5020,17 @@
     ]
    },
    "them|https://www.avfc.co.uk/news/2026/december/24/prematch-emery-on-boxing-day-bout-against-leeds/": {
-    "at": 1798153538931,
+    "at": 1798153637291,
     "side": "them",
     "title": "Unai Emery on Boxing Day bout against Leeeds",
     "url": "https://www.avfc.co.uk/news/2026/december/24/prematch-emery-on-boxing-day-bout-against-leeds/",
     "source": "Aston Villa (official)",
     "official": true,
-    "date": "2026-12-24T23:05:38.931Z",
+    "date": "2026-12-24T23:07:17.291Z",
     "players": []
    },
    "them|https://www.bbc.co.uk/sport/football/articles/cmdxxr2yzkj9o?at_medium=RSS&at_campaign=rss": {
-    "at": 1798153538931,
+    "at": 1798153637291,
     "side": "them",
     "title": "Watkins has 'no interest' in Premier League return",
     "url": "https://www.bbc.co.uk/sport/football/articles/cmdxxr2yzkj9o?at_medium=RSS&at_campaign=rss",
@@ -5040,7 +5040,7 @@
     "players": []
    },
    "them|https://www.bbc.co.uk/sport/football/videos/cqgmmgyp78dko?at_medium=RSS&at_campaign=rss": {
-    "at": 1798153538931,
+    "at": 1798153637291,
     "side": "them",
     "title": "'Felt like the ref was on Chelsea's side' - Villa fan",
     "url": "https://www.bbc.co.uk/sport/football/videos/cqgmmgyp78dko?at_medium=RSS&at_campaign=rss",
@@ -5050,7 +5050,7 @@
     "players": []
    },
    "them|https://www.bbc.co.uk/sport/football/articles/ck0jjpj3d238o?at_medium=RSS&at_campaign=rss": {
-    "at": 1798153538931,
+    "at": 1798153637291,
     "side": "them",
     "title": "Alysson outshines Estevao as Villa's £10m Brazilian find impresses again",
     "url": "https://www.bbc.co.uk/sport/football/articles/ck0jjpj3d238o?at_medium=RSS&at_campaign=rss",
@@ -5060,7 +5060,7 @@
     "players": []
    },
    "them|https://www.sportsmole.co.uk/football/aston-villa/predicted-lineups/who-replaces-suspended-gomes-predicted-villa-xi-vs-leeds_611731.html": {
-    "at": 1798153538931,
+    "at": 1798153637291,
     "side": "them",
     "title": "Aston Villa predicted lineup vs. Leeds: Joao Gomes replacement decided",
     "url": "https://www.sportsmole.co.uk/football/aston-villa/predicted-lineups/who-replaces-suspended-gomes-predicted-villa-xi-vs-leeds_611731.html",
@@ -5076,7 +5076,7 @@
     ]
    },
    "them|https://www.sportsmole.co.uk/football/aston-villa/preview/aston-villa-vs-leeds-prediction-team-news-lineups_611728.html": {
-    "at": 1798153538931,
+    "at": 1798153637291,
     "side": "them",
     "title": "Aston Villa vs Leeds United - prediction, team news, lineups",
     "url": "https://www.sportsmole.co.uk/football/aston-villa/preview/aston-villa-vs-leeds-prediction-team-news-lineups_611728.html",
@@ -5283,7 +5283,7 @@
     "tbc": false
    }
   ],
-  "fixturesAt": 1798153538931,
+  "fixturesAt": 1798153637291,
   "lastMatch": 1797699300000,
   "next": "2026-12-26T12:30:00.000ZAston Villa",
   "squad": [
@@ -5317,53 +5317,90 @@
    "George Hemmings"
   ],
   "squadOf": "Aston Villa",
-  "rules": 6
+  "rules": 7
  },
  "brief": {
-  "key": "v4|Opinion: Leeds United 2026 awards - 30-yard stunner wins best goal, star finally gets more credit|View: Why Leeds fans are experiencing a very different kind of Christmas this season|Inside Leeds United's festive schedule - Farke lays bare Christmas reality for staff and players|Jayden Bogle’s Aston Villa assessment and insight on team’s mentality|Viduka, Roofe, Stach… Leeds' best goals against Aston Villa!|Watching Leeds United in McDonalds at 4am - meet the Malaysia fans going the extra mile|Five Leeds United and Hull City players risk Premier League ban ahead of MKM Stadium clash|Multi-million Leeds budget revealed for January as attacker named - report|'Amazed' - Sources at Leeds say 49ers & board have something that's incredibly hard to find - report|January 2027 Transfer Targets: All 20 Premier League Clubs|Beren Cross shares latest on Daniel Farke contract at Leeds as sources speak out|What happened last time Leeds United were in Premier League top five on Christmas Day|Top-flight club's president responds to question about move for Leeds player|‘What a lovely, lovely man’ - James Trafford waxes lyrical about unsung Leeds United teammate|'For some reason...' - Dean Saunders: Chelsea need to examine Leeds star|Verdict: Transfer update has given Leeds fans more hope that 'special' ace will return in 2027|Leeds United in line for unexpected capital gain – Transfer cash boost for Whites|VOTE: Best Premier League goal of 2026|Leeds in talks to sign 'Unbelievable' forward in January - report|Leeds kept updated about 'priceless' midfielder with representatives on alert - report|FPL: Defender repaying managers with consistent returns|Information for supporters travelling to Villa Park|View: Leeds player would be crazy to consider Chelsea move in January after Rory Jennings claim|Nico Elvedi shares what he really thinks about Leeds fans|Richards & Shearer bite back as Gary Lineker singles out Leeds star in latest segment|Daniel Farke to learn January transfer priority as Leeds United fans make feelings known|President quizzed about signing Leeds United and Aston Villa players – Confirms working on PL deal|Officials announced for Aston Villa trip|Richard Keys & Andy Gray love Leeds figure after stories they heard - 'The man was getting sacked'|Local rivals give second opportunity to Leeds gem linked with Thorp Arch exit today - report|Supercomputer updates final Leeds position after Fulham victory|Leeds fixture changes announced as they continue bid to qualify for Champions League|'Feel a bit cheated' - Pat Nevin explains why he was infuriated by Leeds & Fulham players|Leeds United regular starter on cusp of ban with three-game tightrope to walk|Gary Neville names mistake he thinks has been made with ‘Outstanding’ Leeds ace|Leeds United midfielder permitted to speak to rival clubs next week amid January transfer window",
-  "at": "2026-12-24T23:05:58.886Z",
-  "overall": "Leeds United are enjoying a successful season sitting fifth in the Premier League as they approach the Christmas period.",
+  "key": "v5|Multi-million Leeds budget revealed for January as attacker named - report|January 2027 Transfer Targets: All 20 Premier League Clubs|Top-flight club's president responds to question about move for Leeds player|President quizzed about signing Leeds United and Aston Villa players – Confirms working on PL deal|Verdict: Transfer update has given Leeds fans more hope that 'special' ace will return in 2027|Leeds United in line for unexpected capital gain – Transfer cash boost for Whites|Leeds in talks to sign 'Unbelievable' forward in January - report|Leeds kept updated about 'priceless' midfielder with representatives on alert - report|View: Leeds player would be crazy to consider Chelsea move in January after Rory Jennings claim|Opinion: Leeds United 2026 awards - 30-yard stunner wins best goal, star finally gets more credit|View: Why Leeds fans are experiencing a very different kind of Christmas this season|Inside Leeds United's festive schedule - Farke lays bare Christmas reality for staff and players|Jayden Bogle’s Aston Villa assessment and insight on team’s mentality|Viduka, Roofe, Stach… Leeds' best goals against Aston Villa!|Watching Leeds United in McDonalds at 4am - meet the Malaysia fans going the extra mile|Five Leeds United and Hull City players risk Premier League ban ahead of MKM Stadium clash|'Amazed' - Sources at Leeds say 49ers & board have something that's incredibly hard to find - report|Beren Cross shares latest on Daniel Farke contract at Leeds as sources speak out|What happened last time Leeds United were in Premier League top five on Christmas Day|‘What a lovely, lovely man’ - James Trafford waxes lyrical about unsung Leeds United teammate|'For some reason...' - Dean Saunders: Chelsea need to examine Leeds star|VOTE: Best Premier League goal of 2026|FPL: Defender repaying managers with consistent returns|Information for supporters travelling to Villa Park|Nico Elvedi shares what he really thinks about Leeds fans|Richards & Shearer bite back as Gary Lineker singles out Leeds star in latest segment|Daniel Farke to learn January transfer priority as Leeds United fans make feelings known|Officials announced for Aston Villa trip|Richard Keys & Andy Gray love Leeds figure after stories they heard - 'The man was getting sacked'|Local rivals give second opportunity to Leeds gem linked with Thorp Arch exit today - report|Supercomputer updates final Leeds position after Fulham victory|Leeds fixture changes announced as they continue bid to qualify for Champions League|'Feel a bit cheated' - Pat Nevin explains why he was infuriated by Leeds & Fulham players|Leeds United regular starter on cusp of ban with three-game tightrope to walk|Gary Neville names mistake he thinks has been made with ‘Outstanding’ Leeds ace|Leeds United midfielder permitted to speak to rival clubs next week amid January transfer window",
+  "at": "2026-12-24T23:07:22.923Z",
+  "overall": "Leeds United are enjoying a strong Premier League campaign as they look toward the January transfer window and European football.",
   "points": [
    {
-    "topic": "Manager",
-    "text": "Daniel Farke has transitioned the team to a full-time wing-back approach and is currently leading the side from fifth place.",
+    "topic": "Transfers",
+    "text": "Reports suggest Leeds are pursuing Stuttgart's Bilal El Khannouss and could sign Mo Missanga from Oxford United. The club is also linked with Tottenham's Conor Gallagher and Angers' Prosper Peter. ids:",
     "from": [
      {
-      "title": "Opinion: Leeds United 2026 awards - 30-yard stunner wins best goal, star finally gets more credit",
-      "url": "https://motleedsnews.com/match/leeds-united-2026-awards-30-yard-stunner-wins-best-goal-star-finally-gets-credit",
+      "title": "Multi-million Leeds budget revealed for January as attacker named - report",
+      "url": "https://motleedsnews.com/transfers/leeds-united-transfer-budget-revealed-for-january-as-attacker-named",
       "source": "MOT Leeds News"
      },
      {
-      "title": "View: Why Leeds fans are experiencing a very different kind of Christmas this season",
-      "url": "https://motleedsnews.com/match/how-daniel-farke-is-delivering-leeds-united-fans-a-very-different-kind-of-christmas",
+      "title": "January 2027 Transfer Targets: All 20 Premier League Clubs",
+      "url": "https://www.nufcblog.com/post/premier-league-january-transfer-targets-2027",
+      "source": "NUFC Blog"
+     },
+     {
+      "title": "Leeds in talks to sign 'Unbelievable' forward in January - report",
+      "url": "https://motleedsnews.com/transfers/leeds-united-in-bilal-el-khannouss-talks-as-49ers-question-emerges",
       "source": "MOT Leeds News"
      },
+     {
+      "title": "Leeds kept updated about 'priceless' midfielder with representatives on alert - report",
+      "url": "https://motleedsnews.com/transfers/conor-gallagher-representatives-on-alert-as-contact-made-with-leeds-united",
+      "source": "MOT Leeds News"
+     }
+    ]
+   },
+   {
+    "topic": "Transfers",
+    "text": "Getafe president has discussed the possibility of signing Mateo Joseph, though some sources have played down the move. ids:",
+    "from": [
+     {
+      "title": "Top-flight club's president responds to question about move for Leeds player",
+      "url": "https://motleedsnews.com/transfers/leeds-united-transfer-latest-as-club-president-responds-to-mateo-joseph-question",
+      "source": "MOT Leeds News"
+     },
+     {
+      "title": "President quizzed about signing Leeds United and Aston Villa players – Confirms working on PL deal",
+      "url": "https://sportwitness.co.uk/president-quizzed-about-signing-leeds-united-and-aston-villa-players-confirms-working-on-pl-deal/",
+      "source": "Sport Witness"
+     }
+    ]
+   },
+   {
+    "topic": "Transfers",
+    "text": "Lucas Perri may leave Leeds for Torino, which could provide the club with a capital gain. ids:",
+    "from": [
+     {
+      "title": "Leeds United in line for unexpected capital gain – Transfer cash boost for Whites",
+      "url": "https://sportwitness.co.uk/leeds-united-in-line-for-unexpected-capital-gain-transfer-cash-boost-for-whites/",
+      "source": "Sport Witness"
+     }
+    ]
+   },
+   {
+    "topic": "Transfers",
+    "text": "Ethan Ampadu has been linked with a move to Chelsea, while Isaac Bridge may join Sheffield Wednesday. ids:",
+    "from": [
+     {
+      "title": "View: Leeds player would be crazy to consider Chelsea move in January after Rory Jennings claim",
+      "url": "https://motleedsnews.com/transfers/why-leeds-and-ethan-ampadu-would-be-crazy-to-entertain-chelsea-fans-interest-this-january",
+      "source": "MOT Leeds News"
+     },
+     {
+      "title": "Local rivals give second opportunity to Leeds gem linked with Thorp Arch exit today - report",
+      "url": "https://motleedsnews.com/match/leeds-talent-gets-second-opportunity-at-sheffield-wednesday-amid-potential-thorp-arch-exit",
+      "source": "MOT Leeds News"
+     }
+    ]
+   },
+   {
+    "topic": "Manager",
+    "text": "There is quiet around the situation regarding Daniel Farke's new contract at the club. ids:",
+    "from": [
      {
       "title": "Beren Cross shares latest on Daniel Farke contract at Leeds as sources speak out",
       "url": "https://motleedsnews.com/next-manager/daniel-farke-contract-latest-revealed-at-leeds-united-just-before-christmas",
       "source": "MOT Leeds News"
-     }
-    ]
-   },
-   {
-    "topic": "Club",
-    "text": "Work has begun on the redevelopment and expansion project at Elland Road.",
-    "from": [
-     {
-      "title": "Opinion: Leeds United 2026 awards - 30-yard stunner wins best goal, star finally gets more credit",
-      "url": "https://motleedsnews.com/match/leeds-united-2026-awards-30-yard-stunner-wins-best-goal-star-finally-gets-credit",
-      "source": "MOT Leeds News"
-     }
-    ]
-   },
-   {
-    "topic": "Other",
-    "text": "A handful of players from both Leeds United and Hull City risk missing next week's Premier League meeting.",
-    "from": [
-     {
-      "title": "Five Leeds United and Hull City players risk Premier League ban ahead of MKM Stadium clash",
-      "url": "https://www.yorkshireeveningpost.co.uk/sport/football/leeds-united/leeds-united-hull-ban-risks-premier-league-9523992",
-      "source": "Yorkshire Evening Post"
      }
     ]
    }
