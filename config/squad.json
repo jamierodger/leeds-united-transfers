@@ -34,6 +34,7 @@
     { "number": null, "name": "Mateo Joseph", "position": "Forward" }
   ],
   "onLoan": [
+    { "name": "Sam Chambers", "position": "Midfielder", "club": "Northampton Town" },
     { "name": "Lucas Perri", "position": "Goalkeeper", "club": "Torino", "until": "30 June 2027" },
     { "name": "Wilfried Gnonto", "position": "Forward", "club": "Fiorentina", "until": "30 June 2027" },
     { "name": "Sebastiaan Bornauw", "position": "Defender", "club": "Hamburg", "until": "30 June 2027" },

@@ -3850,6 +3850,16 @@
    "onWiki": true,
    "page": "Largie Ramazani",
    "id": "largie-ramazani"
+  },
+  "sam chambers": {
+   "name": "Sam Chambers",
+   "no": null,
+   "pos": "MF",
+   "status": "loan-out",
+   "club": "Northampton Town",
+   "until": null,
+   "loanFrom": null,
+   "since": 1798149602135
   }
  },
  "moves": [],
@@ -3877,5 +3887,5 @@
    "active": false
   }
  },
- "detailsAt": 1798149550890
+ "detailsAt": 0
 }
