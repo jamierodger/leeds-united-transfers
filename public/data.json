@@ -581,7 +581,7 @@
   }
  ],
  "moves": [],
- "updated": "2026-12-24T23:07:17.291Z",
+ "updated": "2026-12-24T23:08:17.378Z",
  "seeded": false,
  "players": [
   {
@@ -3089,7 +3089,7 @@
    "auto": true,
    "status": "ok",
    "count": 0,
-   "lastOk": "2026-12-24T23:07:17.291Z",
+   "lastOk": "2026-12-24T23:08:17.378Z",
    "rating": 1,
    "change": 0,
    "judged": 0,
@@ -3104,7 +3104,7 @@
    "auto": true,
    "status": "ok",
    "count": 20,
-   "lastOk": "2026-12-24T23:07:17.291Z",
+   "lastOk": "2026-12-24T23:08:17.378Z",
    "rating": 0.85,
    "change": 0,
    "judged": 0,
@@ -3134,7 +3134,7 @@
    "auto": true,
    "status": "ok",
    "count": 10,
-   "lastOk": "2026-12-24T23:07:17.291Z",
+   "lastOk": "2026-12-24T23:08:17.378Z",
    "rating": 0.5,
    "change": 0,
    "judged": 0,
@@ -3149,7 +3149,7 @@
    "auto": true,
    "status": "ok",
    "count": 94,
-   "lastOk": "2026-12-24T23:07:17.291Z",
+   "lastOk": "2026-12-24T23:08:17.378Z",
    "rating": 0.3,
    "change": 0,
    "judged": 0,
@@ -3164,7 +3164,7 @@
    "auto": true,
    "status": "ok",
    "count": 112,
-   "lastOk": "2026-12-24T23:07:17.291Z",
+   "lastOk": "2026-12-24T23:08:17.378Z",
    "rating": 0.35,
    "change": 0,
    "judged": 0,
@@ -3179,7 +3179,7 @@
    "auto": true,
    "status": "ok",
    "count": 15,
-   "lastOk": "2026-12-24T23:07:17.291Z",
+   "lastOk": "2026-12-24T23:08:17.378Z",
    "rating": 0.9,
    "change": 0,
    "judged": 0,
@@ -3194,7 +3194,7 @@
    "auto": true,
    "status": "ok",
    "count": 5,
-   "lastOk": "2026-12-24T23:07:17.291Z",
+   "lastOk": "2026-12-24T23:08:17.378Z",
    "rating": 0.88,
    "change": 0,
    "judged": 0,
@@ -3209,7 +3209,7 @@
    "auto": true,
    "status": "ok",
    "count": 20,
-   "lastOk": "2026-12-24T23:07:17.291Z",
+   "lastOk": "2026-12-24T23:08:17.378Z",
    "rating": 0.85,
    "change": 0,
    "judged": 0,
@@ -3224,7 +3224,7 @@
    "auto": true,
    "status": "ok",
    "count": 25,
-   "lastOk": "2026-12-24T23:07:17.291Z",
+   "lastOk": "2026-12-24T23:08:17.378Z",
    "rating": 0.6,
    "change": 0,
    "judged": 0,
@@ -3491,41 +3491,15 @@
     }
    ]
   },
-  "checked": "2026-12-24T23:07:17.291Z"
+  "checked": "2026-12-24T23:08:17.378Z"
  },
  "brief": {
-  "at": "2026-12-24T23:07:22.923Z",
+  "at": "2026-12-24T23:08:19.260Z",
   "overall": "Leeds United are enjoying a strong Premier League campaign as they look toward the January transfer window and European football.",
   "points": [
    {
     "topic": "Transfers",
-    "text": "Reports suggest Leeds are pursuing Stuttgart's Bilal El Khannouss and could sign Mo Missanga from Oxford United. The club is also linked with Tottenham's Conor Gallagher and Angers' Prosper Peter. ids:",
-    "from": [
-     {
-      "title": "Multi-million Leeds budget revealed for January as attacker named - report",
-      "url": "https://motleedsnews.com/transfers/leeds-united-transfer-budget-revealed-for-january-as-attacker-named",
-      "source": "MOT Leeds News"
-     },
-     {
-      "title": "January 2027 Transfer Targets: All 20 Premier League Clubs",
-      "url": "https://www.nufcblog.com/post/premier-league-january-transfer-targets-2027",
-      "source": "NUFC Blog"
-     },
-     {
-      "title": "Leeds in talks to sign 'Unbelievable' forward in January - report",
-      "url": "https://motleedsnews.com/transfers/leeds-united-in-bilal-el-khannouss-talks-as-49ers-question-emerges",
-      "source": "MOT Leeds News"
-     },
-     {
-      "title": "Leeds kept updated about 'priceless' midfielder with representatives on alert - report",
-      "url": "https://motleedsnews.com/transfers/conor-gallagher-representatives-on-alert-as-contact-made-with-leeds-united",
-      "source": "MOT Leeds News"
-     }
-    ]
-   },
-   {
-    "topic": "Transfers",
-    "text": "Getafe president has discussed the possibility of signing Mateo Joseph, though some sources have played down the move. ids:",
+    "text": "Getafe president has discussed the possibility of signing Mateo Joseph, though some sources have played down the move. (",
     "from": [
      {
       "title": "Top-flight club's president responds to question about move for Leeds player",
@@ -3541,7 +3515,7 @@
    },
    {
     "topic": "Transfers",
-    "text": "Lucas Perri may leave Leeds for Torino, which could provide the club with a capital gain. ids:",
+    "text": "Leeds may receive a capital gain from the sale of Lucas Perri, who is currently on loan at Torino. (",
     "from": [
      {
       "title": "Leeds United in line for unexpected capital gain – Transfer cash boost for Whites",
@@ -3552,27 +3526,32 @@
    },
    {
     "topic": "Transfers",
-    "text": "Ethan Ampadu has been linked with a move to Chelsea, while Isaac Bridge may join Sheffield Wednesday. ids:",
+    "text": "The club is reportedly keeping tabs on Conor Gallagher ahead of the January window. (",
     "from": [
      {
-      "title": "View: Leeds player would be crazy to consider Chelsea move in January after Rory Jennings claim",
-      "url": "https://motleedsnews.com/transfers/why-leeds-and-ethan-ampadu-would-be-crazy-to-entertain-chelsea-fans-interest-this-january",
-      "source": "MOT Leeds News"
-     },
-     {
-      "title": "Local rivals give second opportunity to Leeds gem linked with Thorp Arch exit today - report",
-      "url": "https://motleedsnews.com/match/leeds-talent-gets-second-opportunity-at-sheffield-wednesday-amid-potential-thorp-arch-exit",
+      "title": "Leeds kept updated about 'priceless' midfielder with representatives on alert - report",
+      "url": "https://motleedsnews.com/transfers/conor-gallagher-representatives-on-alert-as-contact-made-with-leeds-united",
       "source": "MOT Leeds News"
      }
     ]
    },
    {
     "topic": "Manager",
-    "text": "There is quiet around the situation regarding Daniel Farke's new contract at the club. ids:",
+    "text": "There is currently little news regarding a new contract for manager Daniel Farke. (",
     "from": [
      {
-      "title": "Beren Cross shares latest on Daniel Farke contract at Leeds as sources speak out",
-      "url": "https://motleedsnews.com/next-manager/daniel-farke-contract-latest-revealed-at-leeds-united-just-before-christmas",
+      "title": "Multi-million Leeds budget revealed for January as attacker named - report",
+      "url": "https://motleedsnews.com/transfers/leeds-united-transfer-budget-revealed-for-january-as-attacker-named",
+      "source": "MOT Leeds News"
+     },
+     {
+      "title": "Leeds in talks to sign 'Unbelievable' forward in January - report",
+      "url": "https://motleedsnews.com/transfers/leeds-united-in-bilal-el-khannouss-talks-as-49ers-question-emerges",
+      "source": "MOT Leeds News"
+     },
+     {
+      "title": "View: Leeds player would be crazy to consider Chelsea move in January after Rory Jennings claim",
+      "url": "https://motleedsnews.com/transfers/why-leeds-and-ethan-ampadu-would-be-crazy-to-entertain-chelsea-fans-interest-this-january",
       "source": "MOT Leeds News"
      }
     ]
