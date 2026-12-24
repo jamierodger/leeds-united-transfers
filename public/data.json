@@ -529,6 +529,23 @@
    "link": "mateo-joseph"
   },
   {
+   "name": "Sam Chambers",
+   "no": null,
+   "pos": "MF",
+   "out": true,
+   "club": "Northampton Town",
+   "until": "30 June 2027",
+   "loanFrom": null,
+   "age": 19,
+   "stats": {
+    "club": "Northampton Town",
+    "apps": 3,
+    "goals": 0
+   },
+   "wiki": "https://en.wikipedia.org/wiki/Sam_Chambers",
+   "link": null
+  },
+  {
    "name": "Sebastiaan Bornauw",
    "no": null,
    "pos": "DF",
@@ -564,7 +581,7 @@
   }
  ],
  "moves": [],
- "updated": "2026-12-24T21:59:10.890Z",
+ "updated": "2026-12-24T22:00:18.876Z",
  "seeded": false,
  "players": [
   {
@@ -954,7 +971,7 @@
      "1 original source, strongest: Daily Mail"
     ]
    },
-   "heat": 0.82,
+   "heat": 0.81,
    "trend": "new",
    "days": [
     0,
@@ -2662,12 +2679,36 @@
    "category": "Women and academy"
   },
   {
+   "title": "Drew Greene speaks after double sends Whites six points clear",
+   "url": "https://www.leedsunited.com/en/news/drew-greene-speaks-after-double-sends-whites-six-points-clear",
+   "source": "Leeds United (official)",
+   "origin": "Leeds United (official)",
+   "date": "2026-12-20T16:29:06.033Z",
+   "category": "Other club news"
+  },
+  {
+   "title": "Women enjoy routine win over Blackburn to close out 2026",
+   "url": "https://www.leedsunited.com/en/news/women-enjoy-routine-win-over-blackburn-to-close-out-2026",
+   "source": "Leeds United (official)",
+   "origin": "Leeds United (official)",
+   "date": "2026-12-20T16:09:52.275Z",
+   "category": "Women and academy"
+  },
+  {
    "title": "View: Leeds ace shows what a class act he is with gesture he made after win vs Fulham",
    "url": "https://motleedsnews.com/match/joe-rodon-shows-his-class-after-what-he-was-spotted-doing-for-leeds-united-supporter-after-fulham-win",
    "source": "MOT Leeds News",
    "origin": "MOT Leeds News",
    "date": "2026-12-20T15:51:42.000Z",
    "category": "Matches"
+  },
+  {
+   "title": "Final Women's side of 2026 named for Blackburn clash",
+   "url": "https://www.leedsunited.com/en/news/final-womens-side-of-2026-named-for-blackburn-clash",
+   "source": "Leeds United (official)",
+   "origin": "Leeds United (official)",
+   "date": "2026-12-20T13:37:34.068Z",
+   "category": "Women and academy"
   },
   {
    "title": "View: Leeds have the recipe for success to help achieve outstanding milestone",
@@ -2686,12 +2727,28 @@
    "category": "Other club news"
   },
   {
+   "title": "Ampadu meets award winner, Trafford's VAR decision, Bassey's James mission and off-camera Fulham moments",
+   "url": "https://www.leedsunited.com/en/news/ampadu-meets-award-winner-traffords-var-decision-basseys-james-mission-and-off-camera-fulham-moments",
+   "source": "Leeds United (official)",
+   "origin": "Leeds United (official)",
+   "date": "2026-12-20T12:00:12.982Z",
+   "category": "Other club news"
+  },
+  {
    "title": "Dominic Calvert-Lewin achieves 34-year best in Leeds win vs Fulham",
    "url": "https://motleedsnews.com/match/dominic-calvert-lewin-achieves-34-year-best-in-leeds-win-vs-fulham",
    "source": "MOT Leeds News",
    "origin": "MOT Leeds News",
    "date": "2026-12-20T12:00:00.000Z",
    "category": "Matches"
+  },
+  {
+   "title": "U18s beaten on the road at Forest",
+   "url": "https://www.leedsunited.com/en/news/u18s-beaten-on-the-road-at-forest",
+   "source": "Leeds United (official)",
+   "origin": "Leeds United (official)",
+   "date": "2026-12-20T11:43:14.693Z",
+   "category": "Women and academy"
   },
   {
    "title": "View: Daniel Farke will have to get creative in Leeds clash vs Villa after what happened y'day",
@@ -2707,6 +2764,14 @@
    "source": "MOT Leeds News",
    "origin": "MOT Leeds News",
    "date": "2026-12-20T10:18:35.000Z",
+   "category": "Matches"
+  },
+  {
+   "title": "Mistakes, rows and an unruly house guest can't spoil Whites' Christmas - Graham Smyth's Fulham Verdict",
+   "url": "https://www.leedsunited.com/en/news/mistakes-rows-and-an-unruly-house-guest-cant-spoil-whites-christmas-graham-smyths-fulham-verdict",
+   "source": "Leeds United (official)",
+   "origin": "Yorkshire Evening Post",
+   "date": "2026-12-20T09:00:10.871Z",
    "category": "Matches"
   },
   {
@@ -2758,6 +2823,38 @@
    "category": "Other club news"
   },
   {
+   "title": "Daniel Farke's 'fear' during Leeds win over Fulham and Nico Elvedi decision",
+   "url": "https://www.leedsunited.com/en/news/daniel-farkes-fear-during-leeds-win-over-fulham-and-nico-elvedi-decision",
+   "source": "Leeds United (official)",
+   "origin": "Leeds United (official)",
+   "date": "2026-12-20T01:45:45.612Z",
+   "category": "Other club news"
+  },
+  {
+   "title": "\"Something special is happening\" James reflects on Fulham win",
+   "url": "https://www.leedsunited.com/en/news/something-special-is-happening-james-reflects-on-fulham-win-at-elland-road",
+   "source": "Leeds United (official)",
+   "origin": "Leeds United (official)",
+   "date": "2026-12-20T01:42:36.833Z",
+   "category": "Other club news"
+  },
+  {
+   "title": "Farke praises side after \"hard fought\" win over Fulham",
+   "url": "https://www.leedsunited.com/en/news/farke-praises-side-after-hard-fought-win-over-fulham",
+   "source": "Leeds United (official)",
+   "origin": "Leeds United (official)",
+   "date": "2026-12-20T01:35:42.122Z",
+   "category": "Other club news"
+  },
+  {
+   "title": "Three points gift wrapped! Watch Leeds United's 3-0 win over Fulham",
+   "url": "https://www.leedsunited.com/en/news/three-points-gift-wrapped-watch-leeds-uniteds-3-0-win-over-fulham",
+   "source": "Leeds United (official)",
+   "origin": "Leeds United (official)",
+   "date": "2026-12-20T01:31:12.209Z",
+   "category": "Matches"
+  },
+  {
    "title": "'He is absolutely flying' - Dion on 'incredible' Calvert-Lewin",
    "url": "https://www.bbc.co.uk/sport/football/videos/cm4gngv3dw14o?at_medium=RSS&at_campaign=rss",
    "source": "BBC Sport",
@@ -2806,6 +2903,14 @@
    "category": "Matches"
   },
   {
+   "title": "‘Absolutely delighted’ - Daniel James on what goal against Fulham means to him",
+   "url": "https://www.leedsunited.com/en/news/absolutely-delighted-daniel-james-on-what-goal-against-fulham-means-to-him",
+   "source": "Leeds United (official)",
+   "origin": "Leeds United (official)",
+   "date": "2026-12-19T20:01:05.366Z",
+   "category": "Other club news"
+  },
+  {
    "title": "Keith Hackett Exclusive: FA may launch Fulham investigation after Leeds win today",
    "url": "https://motleedsnews.com/match/keith-hackett-fa-investigation-needed-on-what-happened-after-leeds-united-win-vs-fulham",
    "source": "MOT Leeds News",
@@ -2828,6 +2933,14 @@
    "origin": "talkSPORT",
    "date": "2026-12-19T18:44:00.000Z",
    "category": "Matches"
+  },
+  {
+   "title": "‘Something we talked about’ - Calvert-Lewin on training ground routines paying off",
+   "url": "https://www.leedsunited.com/en/news/something-we-talked-about-calvert-lewin-on-training-ground-routines-paying-off",
+   "source": "Leeds United (official)",
+   "origin": "Leeds United (official)",
+   "date": "2026-12-19T18:08:55.011Z",
+   "category": "Injuries and team news"
   },
   {
    "title": "What Daniel Farke said on Leeds United win, penalty, red card and Dan James",
@@ -2894,6 +3007,14 @@
    "category": "Matches"
   },
   {
+   "title": "Full-time report as Leeds United ease clear of 10-man Fulham in Elland Road rout",
+   "url": "https://www.leedsunited.com/en/news/full-time-report-as-leeds-united-ease-clear-of-10-man-fulham-in-elland-road-rout",
+   "source": "Leeds United (official)",
+   "origin": "Leeds United (official)",
+   "date": "2026-12-19T17:11:50.790Z",
+   "category": "Other club news"
+  },
+  {
    "title": "Verdict: Farke fave disastrous, 8/10 teammate stands out - Leeds player ratings vs Fulham",
    "url": "https://motleedsnews.com/match/leeds-united-player-ratings-vs-fulham-nico-elvedi-disastrous-810-teammate-stands-out",
    "source": "MOT Leeds News",
@@ -2926,6 +3047,22 @@
    "category": "Matches"
   },
   {
+   "title": "Harry Wilson on 'difficult' reunion and another chance to show Elland Road confidence",
+   "url": "https://www.leedsunited.com/en/news/harry-wilson-on-difficult-reunion-and-another-chance-to-show-elland-road-confidence",
+   "source": "Leeds United (official)",
+   "origin": "Leeds United (official)",
+   "date": "2026-12-19T14:05:25.984Z",
+   "category": "Other club news"
+  },
+  {
+   "title": "Daniel Farke names starting XI for final home clash of 2026",
+   "url": "https://www.leedsunited.com/en/news/daniel-farke-names-starting-xi-for-final-home-clash-of-2026",
+   "source": "Leeds United (official)",
+   "origin": "Leeds United (official)",
+   "date": "2026-12-19T13:45:13.026Z",
+   "category": "Other club news"
+  },
+  {
    "title": "Leeds star on verge of satisfying milestone in Leeds vs Fulham",
    "url": "https://motleedsnews.com/match/jayden-bogle-on-verge-of-satisfying-milestone-ahead-of-leeds-united-vs-fulham",
    "source": "MOT Leeds News",
@@ -2934,131 +3071,11 @@
    "category": "Matches"
   },
   {
-   "title": "Opinion: Elland Road truly is a fortress as Leeds rub shoulders with Arsenal & Bayern",
-   "url": "https://motleedsnews.com/match/how-leeds-united-are-rubbing-shoulders-with-arsenal-and-bayern-munich-in-telling-stat",
-   "source": "MOT Leeds News",
-   "origin": "MOT Leeds News",
-   "date": "2026-12-19T12:45:00.000Z",
-   "category": "Other club news"
-  },
-  {
-   "title": "View: Leeds star has perfect chance to kickstart career vs Fulham today",
-   "url": "https://motleedsnews.com/match/how-harry-wilson-has-perfect-chance-to-kickstart-leeds-united-career-vs-fulham",
-   "source": "MOT Leeds News",
-   "origin": "MOT Leeds News",
-   "date": "2026-12-19T12:15:00.000Z",
-   "category": "Matches"
-  },
-  {
-   "title": "Verdict: ‘Excellent’ defender's fitness is vital for Leeds vs Fulham amid new stat reveal",
-   "url": "https://motleedsnews.com/match/why-leeds-united-desperately-need-james-justin-fit-for-fulham-amid-impressive-reveal",
-   "source": "MOT Leeds News",
-   "origin": "MOT Leeds News",
-   "date": "2026-12-19T11:45:00.000Z",
-   "category": "Injuries and team news"
-  },
-  {
-   "title": "Alan Shearer shares what he fancies seeing in Leeds clash vs Fulham today",
-   "url": "https://motleedsnews.com/match/alan-shearer-makes-dominic-calvert-lewin-prediction-ahead-of-leeds-clash-vs-fulham",
-   "source": "MOT Leeds News",
-   "origin": "MOT Leeds News",
-   "date": "2026-12-19T11:15:00.000Z",
-   "category": "Matches"
-  },
-  {
-   "title": "Adam Pope shares Leeds transfer prediction for January as 'concerns' raised",
-   "url": "https://motleedsnews.com/transfers/adam-pope-shares-leeds-united-transfer-prediction-for-january-as-concern-raised",
-   "source": "MOT Leeds News",
-   "origin": "BBC Sport",
-   "date": "2026-12-19T08:00:00.000Z",
-   "category": "Transfer talk"
-  },
-  {
-   "title": "Leeds vs Fulham injury and suspension latest as Okafor one of eight definitely out",
-   "url": "https://motleedsnews.com/injuries/leeds-vs-fulham-injury-and-suspension-latest-as-noah-okafor-one-of-eight-definitely-out",
-   "source": "MOT Leeds News",
-   "origin": "MOT Leeds News",
-   "date": "2026-12-19T07:00:00.000Z",
-   "category": "Injuries and team news"
-  },
-  {
-   "title": "Premier League news: Pochettino denies United must spend big and backs Rashford",
-   "url": "https://www.theguardian.com/football/2026/dec/18/premier-league-news-manchester-united-city",
-   "source": "The Guardian",
-   "origin": "The Guardian",
-   "date": "2026-12-18T22:42:02.000Z",
-   "category": "Other club news"
-  },
-  {
-   "title": "Leeds United lick their lips as Alvaro Arbeloa update drops ahead of Fulham clash - report",
-   "url": "https://motleedsnews.com/next-manager/leeds-united-lick-their-lips-as-alvaro-arbeloa-update-drops-ahead-of-fulham-clash",
-   "source": "MOT Leeds News",
-   "origin": "MOT Leeds News",
-   "date": "2026-12-18T19:00:00.000Z",
-   "category": "Other club news"
-  },
-  {
-   "title": "'That's on me' - Mark Goldbridge holds up hands over Leeds oversight",
-   "url": "https://motleedsnews.com/match/mark-goldbridge-holds-up-hands-over-leeds-united-oversight-thats-on-me",
-   "source": "MOT Leeds News",
-   "origin": "MOT Leeds News",
-   "date": "2026-12-18T18:00:00.000Z",
-   "category": "Other club news"
-  },
-  {
-   "title": "Farke rubbishes nonsensical Leeds transfer suggestion for January",
-   "url": "https://motleedsnews.com/transfers/daniel-farke-shares-insight-into-his-leeds-squad-building-methods-before-january-it-makes-no-sense",
-   "source": "MOT Leeds News",
-   "origin": "BBC Sport",
-   "date": "2026-12-18T16:00:00.000Z",
-   "category": "Transfer talk"
-  },
-  {
-   "title": "Jack Harrison seems to take swipe at Leeds fans after what happened to him at Elland Rd",
-   "url": "https://motleedsnews.com/transfers/jack-harrison-takes-aim-at-leeds-united-fans-as-new-england-revolution-on-verge-of-history",
-   "source": "MOT Leeds News",
-   "origin": "MOT Leeds News",
-   "date": "2026-12-18T13:00:00.000Z",
-   "category": "Transfer talk"
-  },
-  {
-   "title": "Premier League: 10 things to look out for this weekend",
-   "url": "https://www.theguardian.com/football/2026/dec/18/premier-league-10-things-to-look-out-for-this-weekend",
-   "source": "The Guardian",
-   "origin": "The Guardian",
-   "date": "2026-12-18T00:01:51.000Z",
-   "category": "Other club news"
-  },
-  {
-   "title": "When is the EFL Cup semi-final draw?",
-   "url": "https://www.bbc.co.uk/sport/football/articles/c1kx39230dzo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Sport",
-   "origin": "BBC Sport",
-   "date": "2026-12-17T16:45:05.000Z",
-   "category": "Other club news"
-  },
-  {
-   "title": "Regrets, they've got a few – Signing Sunderland target instead of Leeds United player seen as calamitous",
-   "url": "https://sportwitness.co.uk/regrets-theyve-got-a-few-signing-sunderland-target-instead-of-leeds-united-player-seen-as-calamitous/",
-   "source": "Sport Witness",
-   "origin": "Tuttomercatoweb",
-   "date": "2026-12-15T16:27:32.000Z",
-   "category": "Transfer talk"
-  },
-  {
-   "title": "Premier League: 10 talking points from the weekend’s action",
-   "url": "https://www.theguardian.com/football/2026/dec/14/premier-league-10-talking-points-from-the-weekends-action",
-   "source": "The Guardian",
-   "origin": "The Guardian",
-   "date": "2026-12-14T08:00:28.000Z",
-   "category": "Other club news"
-  },
-  {
-   "title": "Leeds fan ‘gutted’ they didn’t win against Liverpool",
-   "url": "https://www.bbc.co.uk/sport/videos/cwr5g914e23yo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Sport",
-   "origin": "BBC Sport",
-   "date": "2026-12-12T19:56:06.000Z",
+   "title": "Leeds United chasing history! The OPTA stats behind #LEEFUL",
+   "url": "https://www.leedsunited.com/en/news/leeds-united-chasing-history-the-opta-stats-behind-leeds-united-vs-fulham",
+   "source": "Leeds United (official)",
+   "origin": "Leeds United (official)",
+   "date": "2026-12-19T12:49:36.221Z",
    "category": "Other club news"
   }
  ],
@@ -3072,7 +3089,7 @@
    "auto": true,
    "status": "ok",
    "count": 20,
-   "lastOk": "2026-12-24T21:59:10.890Z",
+   "lastOk": "2026-12-24T22:00:18.876Z",
    "rating": 1,
    "change": 0,
    "judged": 0,
@@ -3087,7 +3104,7 @@
    "auto": true,
    "status": "ok",
    "count": 20,
-   "lastOk": "2026-12-24T21:59:10.890Z",
+   "lastOk": "2026-12-24T22:00:18.876Z",
    "rating": 0.85,
    "change": 0,
    "judged": 0,
@@ -3117,7 +3134,7 @@
    "auto": true,
    "status": "ok",
    "count": 10,
-   "lastOk": "2026-12-24T21:59:10.890Z",
+   "lastOk": "2026-12-24T22:00:18.876Z",
    "rating": 0.5,
    "change": 0,
    "judged": 0,
@@ -3132,7 +3149,7 @@
    "auto": true,
    "status": "ok",
    "count": 94,
-   "lastOk": "2026-12-24T21:59:10.890Z",
+   "lastOk": "2026-12-24T22:00:18.876Z",
    "rating": 0.3,
    "change": 0,
    "judged": 0,
@@ -3146,8 +3163,8 @@
    "reliability": 0.35,
    "auto": true,
    "status": "ok",
-   "count": 107,
-   "lastOk": "2026-12-24T21:59:10.890Z",
+   "count": 109,
+   "lastOk": "2026-12-24T22:00:18.876Z",
    "rating": 0.35,
    "change": 0,
    "judged": 0,
@@ -3162,7 +3179,7 @@
    "auto": true,
    "status": "ok",
    "count": 15,
-   "lastOk": "2026-12-24T21:59:10.890Z",
+   "lastOk": "2026-12-24T22:00:18.876Z",
    "rating": 0.9,
    "change": 0,
    "judged": 0,
@@ -3177,7 +3194,7 @@
    "auto": true,
    "status": "ok",
    "count": 5,
-   "lastOk": "2026-12-24T21:59:10.890Z",
+   "lastOk": "2026-12-24T22:00:18.876Z",
    "rating": 0.88,
    "change": 0,
    "judged": 0,
@@ -3192,7 +3209,7 @@
    "auto": true,
    "status": "ok",
    "count": 20,
-   "lastOk": "2026-12-24T21:59:10.890Z",
+   "lastOk": "2026-12-24T22:00:18.876Z",
    "rating": 0.85,
    "change": 0,
    "judged": 0,
@@ -3207,7 +3224,7 @@
    "auto": true,
    "status": "ok",
    "count": 25,
-   "lastOk": "2026-12-24T21:59:10.890Z",
+   "lastOk": "2026-12-24T22:00:18.876Z",
    "rating": 0.6,
    "change": 0,
    "judged": 0,
