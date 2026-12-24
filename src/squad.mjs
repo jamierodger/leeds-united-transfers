@@ -8,10 +8,10 @@ const POS = { goalkeeper: 'GK', defender: 'DF', midfielder: 'MF', forward: 'FW' 
 export const key = n => norm(alias(n));
 
 export function parseWikiSquad(text) {
-  const rows = []; let mode = null;
+  const rows = []; let mode = null, seen = false;
   for (const raw of text.split('\n')) {
     const h = raw.match(/^(={2,5})\s*(.*?)\s*\1\s*$/);
-    if (h) { mode = /on loan/i.test(h[2]) ? (mode ? 'loan-out' : null) : /(?:first[- ]team|current) squad|^players$/i.test(h[2]) ? 'here' : null; continue; }
+    if (h) { mode = /on loan/i.test(h[2]) ? (seen ? 'loan-out' : null) : /(?:first[- ]team|current) squad|^players$/i.test(h[2]) ? 'here' : null; seen ||= mode === 'here'; continue; }
     if (!mode || !/\{\{\s*(?:fs|football squad) player/i.test(raw)) continue;
     const page = raw.match(/\|\s*name\s*=\s*[^[\n]*\[\[([^\]|#]+)/i)?.[1].trim() || null;
     const line = raw.replace(/<ref[^>]*\/>|<ref[\s\S]*?<\/ref>|<!--.*?-->/g, '').replace(/\[\[(?:[^\]|]*\|)?([^\]]*)\]\]/g, '$1').replace(/'{2,}/g, '');
@@ -25,6 +25,7 @@ export function parseWikiSquad(text) {
 export async function readWikiSquad(f = fetch) {
   const q = await wikiApi({ titles: squad.wikipedia }, f), rows = parseWikiSquad(q.pages?.[0]?.revisions?.[0]?.slots?.main?.content || '');
   if (rows.filter(x => x.status === 'here').length < 18) throw new Error('squad section not recognised');
+  if (!rows.some(x => x.status === 'loan-out')) rows.note = 'loan section not found. Headings and rows: ' + (q.pages?.[0]?.revisions?.[0]?.slots?.main?.content || '').split('\n').filter(l => /^={2,5}.*(?:loan|squad|player|under|academy)/i.test(l) || (/loan/i.test(l) && /\{\{\s*(?:fs|football)/i.test(l))).slice(0, 14).join(' ¦ ').slice(0, 1500);
   return rows;
 }
 const starter = now => Object.fromEntries([...squad.squad.map(p => ({ ...p, status: 'here' })), ...squad.onLoan.map(p => ({ ...p, status: 'loan-out' }))]
@@ -67,6 +68,7 @@ export function updateSquad(state, { page = null, wiki = null, now = Date.now(),
     }
   }
   // 3. Wikipedia fills in numbers, positions and loan clubs. On its own it can end a loan, but never adds a player.
+  const loans = W && [...W.values()].some(w => w.status === 'loan-out'); // no loan section found means unreadable, not empty
   if (W) {
     const used = new Set();
     for (const [k, w] of W) { const e = book[k]; if (!e) continue; e.onWiki = true; if (w.page) e.page = w.page; if (w.pos) e.pos = w.pos;
@@ -74,7 +76,7 @@ export function updateSquad(state, { page = null, wiki = null, now = Date.now(),
       if (w.status === 'loan-out' && e.status === 'loan-out') { e.club = w.club || e.club; e.until = w.until || e.until; } }
     for (const [k, e] of Object.entries(book)) {
       if (e.status === 'here' && used.has(e.no) && W.get(k)?.no !== e.no) e.no = null; // number has passed to someone else
-      if (e.status !== 'loan-out' || W.get(k)?.status === 'loan-out' || fresh(e)) { delete e.gap; continue; }
+      if (!loans || e.status !== 'loan-out' || W.get(k)?.status === 'loan-out' || fresh(e)) { delete e.gap; continue; }
       e.gap ??= now; if (now - e.gap >= 2 * DAY) W.has(k) ? change(k, e.name, 'returned', 'here', ['Wikipedia']) : change(k, e.name, 'left', 'left', ['Wikipedia']);
     }
   }

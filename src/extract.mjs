@@ -113,7 +113,7 @@ export function stage(item, near, src, done) {
   return STAGES.find(([, r]) => r.test(t))?.[0] ?? 'Interest';
 }
 export const isDenied = (item, near) => /\b(?:den(?:y|ies|ied)|not for sale|no interest|not interested|no (?:plans|intention) to|rejects? (?:claims|reports|links)|plays? down|won.t (?:sign|sell|leave))\b/i.test([item.title, item.desc, ...near.slice(0, 5)].join(' '));
-export const isOpinion = item => /^\W*(?:view|opinion|verdict)\b|\b(?:pundit|laugh|reacts?|adamant|predict(?:s|ion)?|warning|would be crazy|tongue-in-cheek|really thinks|swipe|fans will)\b/i.test(item.title);
+export const isOpinion = item => /^\W*(?:view|opinion|verdict)\b|^\p{Lu}[\p{L}'’-]+ \p{Lu}[\p{L}'’-]+: ['‘"“]|\b(?:pundit|laugh|reacts?|adamant|predict(?:s|ion)?|warning|would be crazy|tongue-in-cheek|really thinks|swipe|fans will)\b/iu.test(item.title);
 export function originOf(item, src) {
   for (const text of [item.title, item.desc, item.body.slice(0, 1800)]) {
     const hit = cited.map(c => ({ c, i: text.search(c.re) })).filter(x => x.i >= 0).sort((a, b) => a.i - b.i)[0];

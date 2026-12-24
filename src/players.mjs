@@ -10,11 +10,14 @@ export function parseInfobox(text) {
   const num = s => { const m = strip(s || '').match(/\d+/); return m ? +m[0] : null; };
   let i = 0; while (strip(raw['clubs' + (i + 1)] || '')) i++;
   const tidy = s => s.replace(/\b(?:A?\.?F\.?C\.?)$/i, '').trim();
+  // The infobox can list a loan after the parent club, so use the row for the current club when there is one.
+  const name = n => tidy(strip(raw['clubs' + n]).replace(/^→\s*/, '').replace(/\s*\(loan\)/i, '')), now = tidy(loan ? loan[1] : cur), last = i;
+  if (now) for (let n = last; n; n--) if (norm(name(n)) === norm(now)) { i = n; break; }
   return {
     dob: d ? `${d[1]}-${d[2].padStart(2, '0')}-${d[3].padStart(2, '0')}` : null,
     pos: strip(raw.position || '').split(/,|\//).slice(0, 2).map(s => s.trim().toLowerCase()).filter(Boolean).join(', ') || null,
-    club: tidy(loan ? loan[1] : cur) || null, parent: loan ? tidy(loan[2]) : null,
-    stats: i ? { club: tidy(strip(raw['clubs' + i]).replace(/^→\s*/, '').replace(/\s*\(loan\)/i, '')), apps: num(raw['caps' + i]), goals: num(raw['goals' + i]) } : null
+    club: now || (i ? name(i) : null), parent: loan ? tidy(loan[2]) : null,
+    stats: i ? { club: name(i), apps: num(raw['caps' + i]), goals: num(raw['goals' + i]) } : null
   };
 }
 export const ageOn = (dob, now) => { if (!dob) return null; const [y, m, d] = dob.split('-').map(Number), n = new Date(now); return n.getUTCFullYear() - y - (n.getUTCMonth() + 1 < m || (n.getUTCMonth() + 1 === m && n.getUTCDate() < d) ? 1 : 0); };

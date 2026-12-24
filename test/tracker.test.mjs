@@ -94,6 +94,7 @@ test('squad: page and Wikipedia changes', () => {
 });
 test('Wikipedia squad section', () => {
   const r = parseWikiSquad("==Players==\n===First-team squad===\n{{Fs start}}\n{{Fs player|no=1|nat=ENG|pos=GK|name=[[James Trafford]]}}\n{{Fs player|no=23|nat=FRA|pos=FW|name=[[Jean-Mattéo Bahoya]]|other=on loan from [[Eintracht Frankfurt]]}}\n===Out on loan===\n{{Fs player|no=29|nat=ITA|pos=FW|name=[[Wilfried Gnonto]]|other=at [[ACF Fiorentina|Fiorentina]] until 30 June 2027}}\n===Under-21s===\n{{Fs player|no=90|pos=GK|name=Someone Else}}");
+  assert.equal(parseWikiSquad('===First-team squad===\n{{Fs player|no=1|pos=GK|name=[[A B]]}}\n===Captains===\ntext\n====Out on loan====\n{{Fs player|no=9|pos=FW|name=[[C D]]|other=at [[Torino FC|Torino]]}}').at(-1).club, 'Torino');
   assert.deepEqual(r.map(x => [x.name, x.no, x.status, x.club, x.loanFrom, x.until]), [['James Trafford', 1, 'here', null, null, null], ['Jean-Mattéo Bahoya', 23, 'here', null, 'Eintracht Frankfurt', null], ['Wilfried Gnonto', 29, 'loan-out', 'Fiorentina', null, '30 June 2027']]);
 });
 test('ratings learn from results, slowly and once per story', () => {
@@ -133,4 +134,13 @@ test('Wikipedia: waits when told to, and reads many pages at once', async () => 
   assert.deepEqual([n, waits, q.pages.length], [2, [7000], 0]);
   const got = await lookupPages(['Harry Wilson (footballer)', 'Nobody'], async () => Response.json({ query: { redirects: [{ from: 'Harry Wilson (footballer)', to: 'Harry Wilson (footballer, born 1997)' }], pages: [{ title: 'Harry Wilson (footballer, born 1997)', revisions: [{ slots: { main: { content: box('1997|3|22', 'Leeds United F.C.|Leeds United') } } }] }, { title: 'Nobody', missing: true }] } }), now);
   assert.equal(got.get('Harry Wilson (footballer)').name, 'Harry Wilson'); assert.equal(got.has('Nobody'), false);
+});
+
+test('league record comes from the current club, not an old loan', () => {
+  const b = parseInfobox("{{Infobox football biography\n| birth_date = {{birth date and age|df=y|1997|11|10}}\n| currentclub = [[Leeds United F.C.|Leeds United]]\n| clubs1 = [[Leeds United F.C.|Leeds United]]\n| caps1 = 130\n| goals1 = 20\n| clubs2 = → [[Fulham F.C.|Fulham]] (loan)\n| caps2 = 20\n| goals2 = 2\n}}"); assert.deepEqual([b.stats.club, b.stats.apps], ['Leeds United', 130]);
+  assert.ok(isOpinion({ title: "Adam Pope: 'Mad' £120m Tottenham offer could make Leeds consider selling" })); assert.ok(!isOpinion({ title: 'Leeds attacker wanted on loan ASAP in January - report' }));
+});
+test('an unreadable loan section never removes loaned players', () => {
+  const s = { reports: [], players: {} }, wiki = squad.squad.map(p => ({ name: p.name, no: p.number, status: 'here' }));
+  for (const d of [0, 1, 3, 9]) updateSquad(s, { page: here(), wiki, now: now + d * D }); assert.ok(inSquad('Lucas Perri')); assert.equal(s.moves.length, 0);
 });

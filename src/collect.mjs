@@ -30,7 +30,7 @@ export async function run(state, { f = fetch, now = Date.now(), log = console.lo
     if (names.length < 18) throw new Error(`only ${names.length} players found`); // page changed or half loaded
     page = names; log(`✓ Official squad: ${names.length} players`);
   } catch (e) { log(`✗ Official squad: ${e.message}. Keeping the last record`); }
-  try { wikiSquad = await readWikiSquad(f); log(`✓ Wikipedia squad: ${wikiSquad.length} players`); } catch (e) { log(`✗ Wikipedia squad: ${e.message}`); }
+  try { wikiSquad = await readWikiSquad(f); log(`✓ Wikipedia squad: ${wikiSquad.filter(x => x.status === 'here').length} players, ${wikiSquad.filter(x => x.status === 'loan-out').length} out on loan${wikiSquad.note ? '. ' + wikiSquad.note : ''}`); } catch (e) { log(`✗ Wikipedia squad: ${e.message}`); }
   updateSquad(state, { page, wiki: wikiSquad, now, log });
   learnResults(state, now); useFoundOutlets(state, now);
   // Refresh the whole squad and everyone being talked about in one or two requests, once a day.
@@ -80,7 +80,7 @@ export async function run(state, { f = fetch, now = Date.now(), log = console.lo
         const mention = clubFor(it, c.near), club = own || done === 'out' ? mention : (info.club && !leeds(info.club) ? info.club : mention);
         if (!players.some(p => p.id === id)) players.push({ id, dir: done || (own ? 'out' : 'in'), club, stage: stage(it, c.near, s, done), denied: !done && isDenied(it, c.near), ...(done && { done, loan: /\bloan\b/i.test(it.title) }) });
       }
-      if (later && age < 5 * DAY) continue;
+      if (later && age < 21 * DAY) continue;
       // If two players share a story, the club a signing comes from is not where ours is going.
       for (const p of players) if (p.dir === 'out' && players.some(q => q.dir === 'in' && q.club === p.club)) p.club = null;
       const origin = originOf(it, s); if (origin === s.name) spotOutlets(state, it, now);

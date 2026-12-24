@@ -41,7 +41,7 @@ export function build(state, now) {
     }
     for (const r of reps) if (r.club) tally[r.club] = (tally[r.club] || 0) + weight(r);
     const order = ['Confirmed', 'Reported done', 'Medical', 'Deal agreed', 'Bid', 'Contract talks', 'Talks', 'Interest'], recent = reps.filter(r => new Date(reps[0].date) - new Date(r.date) < 14 * DAY);
-    return { id, name: info.name, done, dir: reps[0].dir, no: reps[0].dir === 'out' ? squadNo(info.name) : null, clubs: Object.entries(tally).sort((a, b) => b[1] - a[1]).slice(0, 2).map(x => x[0]),
+    return { id, name: info.name, done, dir: reps[0].dir, no: reps[0].dir === 'out' ? squadNo(info.name) : null, clubs: reps[0].dir === 'in' && info.club && !/^Leeds/i.test(info.club) ? [info.club] : Object.entries(tally).sort((a, b) => b[1] - a[1]).slice(0, 2).map(x => x[0]),
       age: ageOn(info.dob, now), pos: info.pos || null, stats: info.stats || null, wiki: info.wiki || null, verified: !!info.wiki || !!info.known,
       stage: order.find(s => recent.some(r => r.stage === s)), cred: credibility(reps), ...heat(reps, now), first: reps.at(-1).date, last: reps[0].date,
       reports: reps.map(({ title, url, source, origin, date }) => ({ title, url, source, origin, date })) };
