@@ -1,5 +1,5 @@
 // Reads RSS/Atom feeds. Checks each site's robots.txt first and only keeps headline-level data.
-export const UA = process.env.TRACKER_UA || 'LeedsTransferTracker/0.1 (personal fan project; RSS reader)';
+export const UA = process.env.TRACKER_UA || 'LeedsTransferTracker/0.2 (+https://github.com/jamierodger/leeds-united-transfers; non-commercial fan project)';
 const ENT = { amp: '&', lt: '<', gt: '>', quot: '"', apos: "'", nbsp: ' ', rsquo: '’', lsquo: '‘', rdquo: '”', ldquo: '“', ndash: '–', mdash: '—', hellip: '…', pound: '£', euro: '€' };
 const decodeOnce = s => s.replace(/&(#x?[0-9a-f]+|\w+);/gi, (m, e) => {
   if (e[0] !== '#') return ENT[e] ?? m;

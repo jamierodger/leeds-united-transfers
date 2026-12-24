@@ -18,20 +18,37 @@ export function parseInfobox(text) {
   };
 }
 export const ageOn = (dob, now) => { if (!dob) return null; const [y, m, d] = dob.split('-').map(Number), n = new Date(now); return n.getUTCFullYear() - y - (n.getUTCMonth() + 1 < m || (n.getUTCMonth() + 1 === m && n.getUTCDate() < d) ? 1 : 0); };
+// One polite request to Wikipedia. If it says to slow down, wait once as long as it asks, then give up until the next run.
+export async function wikiApi(params, f = fetch, wait = ms => new Promise(r => setTimeout(r, ms))) {
+  const u = 'https://en.wikipedia.org/w/api.php?' + new URLSearchParams({ action: 'query', format: 'json', formatversion: '2', maxlag: '5', redirects: '1', prop: 'revisions', rvprop: 'content', rvslots: 'main', ...params });
+  for (let go = 0; ; go++) {
+    const r = await f(u, { headers: { 'user-agent': UA, 'accept-encoding': 'gzip' }, signal: AbortSignal.timeout(30000) });
+    if (r.ok) { const j = await r.json(); if (!j.error) return j.query || {}; if (j.error.code !== 'maxlag' || go) throw new Error('Wikipedia: ' + j.error.code); }
+    else if ((r.status !== 429 && r.status !== 503) || go) throw new Error('Wikipedia answered ' + r.status);
+    await wait(Math.min(60, +r.headers.get('retry-after') || 20) * 1000);
+  }
+}
+const fromPage = (p, now) => {
+  const box = parseInfobox(p.revisions?.[0]?.slots?.main?.content || ''), age = box && ageOn(box.dob, now);
+  return !box || age === null || age < 15 || age > 38 ? null : { name: p.title.replace(/\s*\(.*\)$/, ''), wiki: 'https://en.wikipedia.org/wiki/' + encodeURIComponent(p.title.replace(/ /g, '_')), ...box };
+};
+// Many known pages in one request. Returns page name -> player.
+export async function lookupPages(titles, f = fetch, now = Date.now()) {
+  const out = new Map(), list = [...new Set(titles)];
+  for (let i = 0; i < list.length; i += 40) {
+    const q = await wikiApi({ titles: list.slice(i, i + 40).join('|'), rvsection: '0' }, f), back = new Map();
+    for (const x of [...(q.normalized || []), ...(q.redirects || [])]) back.set(x.to, [...(back.get(x.to) || []), x.from]);
+    for (const p of q.pages || []) { const d = fromPage(p, now); if (!d) continue; const names = [p.title]; for (let n = 0; n < names.length && n < 9; n++) names.push(...(back.get(names[n]) || [])); for (const n of names) out.set(n, d); }
+  }
+  return out;
+}
 export async function lookup(name, f = fetch, now = Date.now(), leedsPlayer = false) {
-  const u = 'https://en.wikipedia.org/w/api.php?' + new URLSearchParams({ action: 'query', format: 'json', formatversion: '2', generator: 'search', gsrsearch: `${name} footballer`, gsrlimit: '6', prop: 'revisions', rvprop: 'content', rvslots: 'main', rvsection: '0', redirects: '1' });
-  const r = await f(u, { headers: { 'user-agent': UA }, signal: AbortSignal.timeout(20000) });
-  if (!r.ok) throw new Error('Wikipedia answered ' + r.status);
-  const j = await r.json(); if (j.error) throw new Error('Wikipedia: ' + j.error.code);
+  const q = await wikiApi({ generator: 'search', gsrsearch: `${name} footballer`, gsrlimit: '6', rvsection: '0' }, f);
   const want = norm(name).split(' '), found = [];
-  for (const p of (j.query?.pages || []).sort((a, b) => a.index - b.index)) {
-    const title = p.title.replace(/\s*\(.*\)$/, ''), t = norm(title).split(' ');
-    const same = t.at(-1) === want.at(-1) && (t[0].startsWith(want[0].slice(0, 3)) || want[0].startsWith(t[0].slice(0, 3)));
-    if (!same) continue;
-    const box = parseInfobox(p.revisions?.[0]?.slots?.main?.content || '');
-    if (!box) continue;
-    const age = ageOn(box.dob, now); if (age === null || age < 15 || age > 38) continue;
-    found.push({ name: title, wiki: 'https://en.wikipedia.org/wiki/' + encodeURIComponent(p.title.replace(/ /g, '_')), ...box });
+  for (const p of (q.pages || []).sort((a, b) => a.index - b.index)) {
+    const t = norm(p.title.replace(/\s*\(.*\)$/, '')).split(' ');
+    if (t.at(-1) !== want.at(-1) || !(t[0].startsWith(want[0].slice(0, 3)) || want[0].startsWith(t[0].slice(0, 3)))) continue;
+    const d = fromPage(p, now); if (d) found.push(d);
   }
   // Several footballers can share a name, so for our own players prefer the one listed at Leeds.
   if (leedsPlayer) return found.find(p => /^Leeds United/i.test(p.club || '') || /^Leeds United/i.test(p.parent || '')) ?? (found.length === 1 ? found[0] : null);

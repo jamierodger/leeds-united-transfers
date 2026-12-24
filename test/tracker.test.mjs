@@ -1,7 +1,7 @@
 import test from 'node:test'; import assert from 'node:assert/strict';
 import { parseFeed, robotsAllows } from '../src/feeds.mjs';
-import { categorise, namesIn, inSquad, squad, squadNo, doneDir, reliability } from '../src/extract.mjs';
-import { parseInfobox, ageOn } from '../src/players.mjs';
+import { categorise, namesIn, isTransferStory, subjects, isOpinion, inSquad, squad, squadNo, doneDir, reliability } from '../src/extract.mjs';
+import { parseInfobox, ageOn, wikiApi, lookupPages } from '../src/players.mjs';
 import { credibility, heat, build } from '../src/score.mjs';
 import { updateSquad, parseWikiSquad } from '../src/squad.mjs';
 import { learnResults, spotOutlets, useFoundOutlets } from '../src/learn.mjs';
@@ -13,7 +13,7 @@ const box = (dob, club, extra = '') => `{{Infobox football biography\n| birth_da
 const wiki = { 'Lukas Nmecha': box('1998|12|14', 'Leeds United F.C.|Leeds United'), 'Bilal El Khannouss': box('2004|5|10', 'VfB Stuttgart') };
 const fake = feeds => async u => {
   if (u.includes('robots.txt')) return new Response('', { status: 404 });
-  if (u.includes('wikipedia')) { const n = new URL(u).searchParams.get('gsrsearch').replace(' footballer', ''); const c = wiki[n]; return Response.json(c ? { query: { pages: [{ index: 1, title: n, revisions: [{ slots: { main: { content: c } } }] }] } } : {}); }
+  if (u.includes('wikipedia')) { if (!u.includes('gsrsearch')) return Response.json({ query: { pages: [] } }); const n = new URL(u).searchParams.get('gsrsearch').replace(' footballer', ''); const c = wiki[n]; return Response.json(c ? { query: { pages: [{ index: 1, title: n, revisions: [{ slots: { main: { content: c } } }] }] } } : {}); }
   const k = Object.keys(feeds).find(x => u.includes(x)); return k ? new Response(rss(feeds[k])) : new Response('', { status: 503 });
 };
 test('feed parsing decodes text and drops unsafe links', () => {
@@ -61,8 +61,8 @@ test('official site: sitemap to confirmed signing, women and contract news kept 
   const base = fake({}); let reads = 0;
   const f = async u => u.endsWith('/0.xml') ? new Response(map) : pages[u] ? (reads++, new Response(pages[u])) : base(u);
   const s = await run({}, { f, now, log() {}, pause: 0 }), d = build(s, now), P = Object.fromEntries(d.players.map(p => [p.name, p]));
-  assert.equal(P['Bilal El Khannouss'].cred.label, 'Confirmed'); assert.equal(P['Lukas Nmecha'].stage, 'Contract talks');
-  assert.equal(d.players.length, 2); assert.equal(d.news[0].category, 'Women and academy');
+  assert.equal(P['Bilal El Khannouss'].cred.label, 'Confirmed'); assert.ok(!P['Lukas Nmecha']);
+  assert.equal(d.players.length, 1); assert.ok(d.news.some(n => n.category === 'Women and academy'));
   await run(s, { f, now, log() {}, pause: 0 }); assert.equal(reads, 3);
 });
 
@@ -112,4 +112,25 @@ test('whole run: two trusted reports add a signing, and a moved feed is found', 
   const base = fake({ 'skysports.com/rss': X }), f = async u => u === 'https://www.theguardian.com/football/leedsunited/rss' ? new Response('', { status: 404 }) : u === 'https://www.theguardian.com/football/leedsunited' ? new Response('<link rel="alternate" type="application/rss+xml" href="/new/rss">') : u === 'https://www.theguardian.com/new/rss' ? new Response(rss(X.replace('x.co/1', 'y.co/2'))) : base(u);
   const s = await run({}, { f, now, log() {}, pause: 0 }), d = build(s, now);
   assert.equal(d.moves[0].type, 'joined'); assert.deepEqual(d.moves[0].by.sort(), ['Sky Sports', 'The Guardian']); assert.ok(d.squad.some(p => p.name === 'Bilal El Khannouss')); assert.equal(d.players[0].done.type, 'joined'); assert.ok(s.feeds.guardian.endsWith('/new/rss'));
+});
+
+test('real headlines from 24 December: match talk is not transfer talk', () => {
+  const M = 'https://motleedsnews.com/', no = [['View: Leeds regular will be treading on eggshells vs Aston Villa after recent scenes', M + 'match/why-sean-longstaff-will-be-treading-on-eggshells'], ['Nico Elvedi shares what he really thinks about Leeds fans', M + 'match/nico-elvedi-shares'], ['Joe Cole shares what puzzle Leeds star had to solve', M + 'injuries/why-dominic-calvert-lewin'],
+    ['Calvert-Lewin grabs late winner to deny Ipswich', 'https://g.co/football/2026/dec/05/leeds-ipswich-premier-league-match-report'], ['Tarik Muharemovic: ‘Dad is at every Leeds game. I sometimes hear him shouting from the stands’', 'https://g.co/football/2026/nov/27/tarik-muharemovic-leeds-bosnia-dad-parents'], ['What Daniel Farke said on Leeds United injury news, Ilia Gruev and contract', 'https://l.co/sport/x-1']];
+  const yes = [['Leeds attacker wanted on loan ASAP in January - report', M + 'transfers/lukas-nmecha-wanted'], ['Player keen on leaving Leeds United – Whites renewal makes loan easier', 'https://sportwitness.co.uk/player-keen'], ["'Emergency brake' can be pulled so player escapes Leeds United in January", 'https://sportwitness.co.uk/emergency-brake'], ['Player’s friend confirms interest from Leeds United, Qatar and Saudi Arabia', 'https://sportwitness.co.uk/players-friend'], ['Leeds United midfielder permitted to speak to rival clubs next week amid January transfer window', 'https://l.co/a']];
+  for (const [title, url] of no) assert.equal(isTransferStory({ title, url }), false, title); for (const [title, url] of yes) assert.equal(isTransferStory({ title, url }), true, title);
+  assert.equal(categorise({ title: 'Five players risk ban ahead of MKM Stadium clash', url: 'https://y.co/1' }), 'Other club news');
+  assert.ok(isOpinion({ title: 'Jones can only laugh at Neville’s tongue-in-cheek Man United transfer hint' }));
+  assert.deepEqual(namesIn('Whereas Muharemovic was good. Should Nico Elvedi start?'), ['Nico Elvedi']);
+});
+test('the player named in the address beats others mentioned in the text', () => {
+  const it = { title: 'Leeds attacker wanted on loan ASAP in January - report', url: 'https://m.co/transfers/lukas-nmecha-wanted-as-soon-as-possible', desc: '', tags: [], body: 'Lukas Nmecha could leave on loan. Dominic Calvert-Lewin has kept him out. Calvert-Lewin signed a deal. Calvert-Lewin again.' };
+  assert.deepEqual(subjects(it).map(x => x.name), ['Lukas Nmecha']);
+  assert.deepEqual(subjects({ ...it, title: 'New list reveal shows where Leeds are getting things right', url: 'https://m.co/transfers/leeds-uniteds-transfer-business-validated' }), []);
+});
+test('Wikipedia: waits when told to, and reads many pages at once', async () => {
+  let n = 0; const waits = [], q = await wikiApi({}, async () => n++ ? Response.json({ query: { pages: [] } }) : new Response('', { status: 429, headers: { 'retry-after': '7' } }), async ms => waits.push(ms));
+  assert.deepEqual([n, waits, q.pages.length], [2, [7000], 0]);
+  const got = await lookupPages(['Harry Wilson (footballer)', 'Nobody'], async () => Response.json({ query: { redirects: [{ from: 'Harry Wilson (footballer)', to: 'Harry Wilson (footballer, born 1997)' }], pages: [{ title: 'Harry Wilson (footballer, born 1997)', revisions: [{ slots: { main: { content: box('1997|3|22', 'Leeds United F.C.|Leeds United') } } }] }, { title: 'Nobody', missing: true }] } }), now);
+  assert.equal(got.get('Harry Wilson (footballer)').name, 'Harry Wilson'); assert.equal(got.has('Nobody'), false);
 });

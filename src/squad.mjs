@@ -2,7 +2,7 @@
 //   1. the official squad page, 2. completed deals in the news, 3. Wikipedia's squad section.
 // A move counts at once if the club announces it, or if two trusted outlets independently report it as done.
 import { norm, squad, alias, baseReliability, setBook } from './extract.mjs';
-import { UA } from './feeds.mjs';
+import { wikiApi } from './players.mjs';
 const DAY = 864e5, OFFICIAL = 'Leeds United (official)', TRUST = 0.8;
 const POS = { goalkeeper: 'GK', defender: 'DF', midfielder: 'MF', forward: 'FW' };
 export const key = n => norm(alias(n));
@@ -13,19 +13,17 @@ export function parseWikiSquad(text) {
     const h = raw.match(/^(={2,5})\s*(.*?)\s*\1\s*$/);
     if (h) { mode = /on loan/i.test(h[2]) ? (mode ? 'loan-out' : null) : /(?:first[- ]team|current) squad|^players$/i.test(h[2]) ? 'here' : null; continue; }
     if (!mode || !/\{\{\s*(?:fs|football squad) player/i.test(raw)) continue;
+    const page = raw.match(/\|\s*name\s*=\s*[^[\n]*\[\[([^\]|#]+)/i)?.[1].trim() || null;
     const line = raw.replace(/<ref[^>]*\/>|<ref[\s\S]*?<\/ref>|<!--.*?-->/g, '').replace(/\[\[(?:[^\]|]*\|)?([^\]]*)\]\]/g, '$1').replace(/'{2,}/g, '');
     const g = k => line.match(new RegExp(`\\|\\s*${k}\\s*=\\s*([^|}]*)`, 'i'))?.[1].trim() || '';
     const name = g('name'), other = g('other'); if (!name) continue;
     const at = other.match(/\bat ([\p{L}\d.&' -]+?)(?: until (.+?))?\)?$/u), from = other.match(/on loan from ([\p{L}\d.&' -]+)/iu);
-    rows.push({ name, no: /^\d+$/.test(g('no')) ? +g('no') : null, pos: /^(?:GK|DF|MF|FW)$/i.test(g('pos')) ? g('pos').toUpperCase() : null, status: mode, club: mode === 'loan-out' ? at?.[1].trim() || null : null, until: at?.[2]?.trim() || null, loanFrom: mode === 'here' ? from?.[1].trim() || null : null });
+    rows.push({ name, page, no: /^\d+$/.test(g('no')) ? +g('no') : null, pos: /^(?:GK|DF|MF|FW)$/i.test(g('pos')) ? g('pos').toUpperCase() : null, status: mode, club: mode === 'loan-out' ? at?.[1].trim() || null : null, until: at?.[2]?.trim() || null, loanFrom: mode === 'here' ? from?.[1].trim() || null : null });
   }
   return rows;
 }
 export async function readWikiSquad(f = fetch) {
-  const u = 'https://en.wikipedia.org/w/api.php?' + new URLSearchParams({ action: 'query', format: 'json', formatversion: '2', titles: squad.wikipedia, prop: 'revisions', rvprop: 'content', rvslots: 'main', redirects: '1' });
-  const r = await f(u, { headers: { 'user-agent': UA }, signal: AbortSignal.timeout(20000) });
-  if (!r.ok) throw new Error('Wikipedia answered ' + r.status);
-  const rows = parseWikiSquad((await r.json()).query?.pages?.[0]?.revisions?.[0]?.slots?.main?.content || '');
+  const q = await wikiApi({ titles: squad.wikipedia }, f), rows = parseWikiSquad(q.pages?.[0]?.revisions?.[0]?.slots?.main?.content || '');
   if (rows.filter(x => x.status === 'here').length < 18) throw new Error('squad section not recognised');
   return rows;
 }
@@ -71,7 +69,7 @@ export function updateSquad(state, { page = null, wiki = null, now = Date.now(),
   // 3. Wikipedia fills in numbers, positions and loan clubs. On its own it can end a loan, but never adds a player.
   if (W) {
     const used = new Set();
-    for (const [k, w] of W) { const e = book[k]; if (!e) continue; e.onWiki = true; if (w.pos) e.pos = w.pos;
+    for (const [k, w] of W) { const e = book[k]; if (!e) continue; e.onWiki = true; if (w.page) e.page = w.page; if (w.pos) e.pos = w.pos;
       if (w.status === 'here' && e.status === 'here') { if (w.no) { e.no = w.no; used.add(w.no); } if (w.loanFrom) e.loanFrom = w.loanFrom; }
       if (w.status === 'loan-out' && e.status === 'loan-out') { e.club = w.club || e.club; e.until = w.until || e.until; } }
     for (const [k, e] of Object.entries(book)) {
