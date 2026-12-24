@@ -7,7 +7,7 @@ import { readWikiSquad } from './squad.mjs';
 const DAY = 864e5, FIXTURES = 'https://www.leedsunited.com/en/matches/mens/fixtures';
 const clubs = JSON.parse(readFileSync(new URL('../config/opponents.json', import.meta.url)));
 export const clubInfo = name => { const k = Object.keys(clubs).find(c => c !== '_help' && norm(name).includes(norm(c))); return k ? clubs[k] : { bbc: norm(name).replace(/ /g, '-'), wiki: name + ' F.C.' }; };
-const RULES = 4; // raise this when the reading rules change, so pages are read again
+const RULES = 5; // raise this when the reading rules change, so pages are read again
 const MONTHS = ['jan', 'feb', 'mar', 'apr', 'may', 'jun', 'jul', 'aug', 'sep', 'oct', 'nov', 'dec'];
 
 export function parseFixtures(html) {
@@ -58,10 +58,10 @@ export function readStatus(paras, squad, official = true) {
       const near = here.length === 1 || [...N.matchAll(/suspen\w+|banned|\bban\b/g)].some(m => gap(p, m) < ALONE && here.every(q => q === p || gap(q, m) > gap(p, m)));
       const many = here.length > 1 && !official, ctx = WHY.test(text) || CONTEXT.test(text);
       const w = N.indexOf('without '), gone = OUT.test(own) && (official || ctx) && (OUT.test(own.replace(/\bwithout\b/gi, '')) || (w >= 0 && box(p)[0] > w && box(p)[0] - w < 70));
-      const st = SUSPENDED.test(own) && near ? 'suspended' : many ? null : SUSPENDED.test(own) && here.length > 1 ? null : gone ? 'out' : DOUBT.test(own) && ctx ? 'doubt' : BACK.test(own) && ctx ? 'back'
+      const st = SUSPENDED.test(own) && near ? 'suspended' : many ? null : SUSPENDED.test(own) && here.length > 1 ? null : gone ? 'out' : BACK.test(own) && ctx ? 'back' : DOUBT.test(own) && ctx ? 'doubt'
         : here.length === 1 && official && ctx ? (BACK.test(text) && !OUT.test(text) ? 'back' : OUT.test(text) ? 'out' : DOUBT.test(text) ? 'doubt' : null) : null;
-      const why = own.match(WHY)?.[1] || (here.length === 1 ? text.match(WHY)?.[1] : null), e = out.get(n) ?? { name: n, status: null, why: null };
-      const rank = { suspended: 4, out: 3, doubt: 2, back: 1 };
+      const why = here.length === 1 ? (own.match(WHY)?.[1] || text.match(WHY)?.[1]) : null, e = out.get(n) ?? { name: n, status: null, why: null };
+      const rank = { suspended: 4, out: 3, back: 2, doubt: 1 }; // back in training outranks "has had a groin problem"
       if (st && (!e.status || rank[st] > rank[e.status])) e.status = st;
       e.why ??= why?.toLowerCase() || null; out.set(n, e);
     }
@@ -119,6 +119,8 @@ export function matchdayView(state, now) {
   const up = M.fixtures.filter(x => now - new Date(x.date) < 2.5 * 36e5), since = Math.max(now - 7 * DAY, M.lastMatch || 0);
   const side = s => {
     const reads = Object.values(M.read || {}).filter(r => r.side === s && r.players?.length && new Date(r.date) > since).sort((a, b) => b.official - a.official || b.date.localeCompare(a.date)), out = new Map();
+    // A club's newest team news replaces its earlier articles, which may be about a previous match.
+    const top = reads.find(r => r.official && r.players.length > 1); if (top) for (let i = reads.length; i--;) if (new Date(reads[i].date) < +new Date(top.date) - 12 * 36e5) reads.splice(i, 1);
     for (const r of reads) for (const p of r.players) if (!out.has(p.name)) out.set(p.name, { ...p, source: r.source, official: r.official, url: r.url, date: r.date }); else out.get(p.name).why ??= p.why;
     const rank = { suspended: 0, out: 1, doubt: 2, back: 3 };
     return { players: [...out.values()].sort((a, b) => rank[a.status] - rank[b.status] || a.name.localeCompare(b.name)), from: reads.map(({ title, url, source, date, official }) => ({ title, url, source, date, official })) };
