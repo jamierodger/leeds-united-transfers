@@ -7,7 +7,7 @@ import { readWikiSquad } from './squad.mjs';
 const DAY = 864e5, FIXTURES = 'https://www.leedsunited.com/en/matches/mens/fixtures';
 const clubs = JSON.parse(readFileSync(new URL('../config/opponents.json', import.meta.url)));
 export const clubInfo = name => { const k = Object.keys(clubs).find(c => c !== '_help' && norm(name).includes(norm(c))); return k ? clubs[k] : { bbc: norm(name).replace(/ /g, '-'), wiki: name + ' F.C.' }; };
-const RULES = 6; // raise this when the reading rules change, so pages are read again
+const RULES = 7; // raise this when the reading rules change, so pages are read again
 const MONTHS = ['jan', 'feb', 'mar', 'apr', 'may', 'jun', 'jul', 'aug', 'sep', 'oct', 'nov', 'dec'];
 
 export function parseFixtures(html) {
@@ -34,6 +34,8 @@ const SUSPENDED = /\bsuspen(?:ded|sion)|\bbanned\b|\bban\b|fifth (?:yellow|booki
 const OUT = /\bruled out|\bruling [\p{L} ]{0,40}out|\bsidelined|\bwithout\b|\bunavailable|won.t (?:be (?:available|involved|fit)|make it|feature|play)|(?:not|isn.t) (?:be )?(?:available|ready)|\bwill (?:also )?miss|\b(?:is|are|remains?|still) (?:out|missing|absent|injured)\b|\bout (?:for|until|with|injured)|already missing|\bsurgery|\boperation|long[- ]term|(?:same|current) injur|will not (?:feature|play|be)|injur(?:ed|ies)[^.]{0,40}(?:with|:)/iu;
 const DOUBT = /\bdoubt|n.t look (?:too |so )?(?:good|great)|\bstruggl|touch and go|\bassess|question marks?|late (?:call|decision|test|fitness)|wait and see|50.50|hope(?:s|d|ful|fully)?\b[^.]{0,60}(?:available|back|involved|ready|fit)|\bknock\b|(?:groin|adductor|hamstring|knee|ankle|calf|muscle|muscular|back|hip|foot|fitness|injury) (?:problem|issue|concern)s?|too early to say/i;
 const BACK = /(?:back|return(?:ed|s|ing)?|join(?:ed|s)?|part|involved|train(?:ed|ing)) (?:in|to|with|of|into) (?:\w+ )?(?:training|team|group|squad|contention|session)|available again|\bis (?:fit|available|back)\b|could (?:return|be (?:in|back))|(?:nearing|close to|set for) (?:a |his )?return|\bfit again/i;
+// Plainly bad news: "it doesn't look too good that he is available" must not be read as "is available".
+const BAD = /\bdoubtful|n.t look|not look(?:ing)? (?:too |so |very )?good|\bstruggl|touch and go/i;
 const WHY = /\b(hamstring|groin|adductor|knee|ankle|calf|thigh|foot|ribs?|shoulder|hip|achilles|muscle|muscular|illness|ill|virus|concussion|toe|wrist|quad|hernia|metatarsal|cruciate|acl|elbow|jaw|heel|abdominal|hand|broken \w+|knock|surgery)\b/i;
 const last = n => { const w = norm(n).split(' '); return w.length > 1 ? w.slice(1).join(' ') : w[0]; };
 const has = (t, s) => ` ${norm(t)} `.includes(` ${s} `);
@@ -59,15 +61,15 @@ export function readStatus(paras, squad, official = true) {
       const near = here.length === 1 || [...N.matchAll(/suspen\w+|banned|\bban\b/g)].some(m => gap(p, m) < ALONE && here.every(q => q === p || gap(q, m) > gap(p, m)));
       const many = here.length > 1 && !official, ctx = WHY.test(text) || CONTEXT.test(text);
       const w = N.indexOf('without '), gone = OUT.test(own) && (official || ctx) && (OUT.test(own.replace(/\bwithout\b/gi, '')) || (w >= 0 && box(p)[0] > w && box(p)[0] - w < 70));
-      const st = SUSPENDED.test(own) && near ? 'suspended' : many ? null : SUSPENDED.test(own) && here.length > 1 ? null : gone ? 'out' : BACK.test(own) && ctx ? 'back' : DOUBT.test(own) && ctx ? 'doubt'
-        : here.length === 1 && official && ctx ? (BACK.test(text) && !OUT.test(text) ? 'back' : OUT.test(text) ? 'out' : DOUBT.test(text) ? 'doubt' : null) : null;
+      const st = SUSPENDED.test(own) && near ? 'suspended' : many ? null : SUSPENDED.test(own) && here.length > 1 ? null : gone ? 'out' : BAD.test(own) && ctx ? 'bad' : BACK.test(own) && ctx ? 'back' : DOUBT.test(own) && ctx ? 'doubt'
+        : here.length === 1 && official && ctx ? (BACK.test(text) && !OUT.test(text) && !BAD.test(text) ? 'back' : OUT.test(text) ? 'out' : DOUBT.test(text) ? 'doubt' : null) : null;
       const why = here.length === 1 ? (own.match(WHY)?.[1] || text.match(WHY)?.[1]) : null, e = out.get(n) ?? { name: n, status: null, why: null };
-      const rank = { suspended: 4, out: 3, back: 2, doubt: 1 }; // back in training outranks "has had a groin problem"
+      const rank = { suspended: 4, out: 3, bad: 2.5, back: 2, doubt: 1 }; // back in training outranks "has had a groin problem"
       if (st && (!e.status || rank[st] > rank[e.status])) e.status = st;
       e.why ??= why?.toLowerCase() || null; out.set(n, e);
     }
   });
-  return [...out.values()].filter(e => e.status).map(e => ({ ...e, why: e.status === 'suspended' ? null : e.why }));
+  return [...out.values()].filter(e => e.status).map(e => ({ ...e, status: e.status === 'bad' ? 'doubt' : e.status, why: e.status === 'suspended' ? null : e.why }));
 }
 const NEWSY = /injur|team[- ]?news|squad update|fitness|doubt|press[- ]?conf|pre-?match|previews?\b|predicted|absence|availab|every word|key lines/i;
 const NOT = /women|u-?(?:18|21|23)s?\b|under-|academy|youth|fpl|ticket|guide|how-?to-?watch|how to watch|opposite|quiz|gallery|kit|interview|highlights/i;
