@@ -20,7 +20,7 @@ export default {
     const body = await req.text(); if (body.length > 40000) return new Response('Too long', { status: 413 });
     const { messages, backup } = JSON.parse(body);
     try {
-      const r = await env.AI.run(MODELS[backup ? 1 : 0], { messages, max_tokens: 4000, temperature: 0.2 });
+      const r = await env.AI.run(MODELS[backup ? 1 : 0], { messages, max_tokens: 9000, temperature: 0.2, chat_template_kwargs: { enable_thinking: !backup } });
       return Response.json({ text: r.choices?.[0]?.message?.content ?? r.response ?? '' });
     } catch (e) { return new Response(String(e?.message || e).slice(0, 200), { status: 502 }); }
   }

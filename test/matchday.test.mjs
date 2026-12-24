@@ -1,6 +1,7 @@
 import test from 'node:test'; import assert from 'node:assert/strict';
 import { parseFixtures, articleOf, readStatus, matchdayView, clubInfo } from '../src/matchday.mjs';
 import { parseBrief, checkText, briefInput } from '../src/brief.mjs';
+import { aiWelcome } from '../src/feeds.mjs';
 import { allowed } from '../worker/index.js';
 const card = (ha, o, v, c, t, d) => `<div data-testid="fixture-card-slotted"><img alt="x"/><span>${ha === 'H' ? 'Home' : 'Away'}</span><span>${ha}</span><h5>${o}</h5><span>${v}</span><span>${c}</span><div><span>${t}</span> <!-- -->/<!-- --> <span>${d}</span></div></div>`;
 test('fixtures: order, venue and UTC times', () => {
@@ -32,4 +33,13 @@ test('AI route: only this repository’s main branch gets in', async () => {
   const make = async (c = {}) => { const d = enc({ alg: 'RS256', kid: 'k' }) + '.' + enc({ iss: 'https://token.actions.githubusercontent.com', aud: 'leeds-tracker', repository: 'jamierodger/leeds-united-transfers', ref: 'refs/heads/main', exp: now / 1000 + 300, nbf: now / 1000 - 5, ...c }); return d + '.' + Buffer.from(await crypto.subtle.sign('RSASSA-PKCS1-v1_5', privateKey, new TextEncoder().encode(d))).toString('base64url'); };
   assert.equal(await allowed(await make(), get, now), true); for (const c of [{ repository: 'someone/else' }, { ref: 'refs/heads/x' }, { exp: now / 1000 - 1 }, { aud: 'x' }]) assert.equal(await allowed(await make(c), get, now), false);
   assert.equal(await allowed((await make()).slice(0, -6) + 'AAAAAA', get, now), false); assert.equal(await allowed('', get, now), false);
+});
+
+test('other outlets: a list of names is not a list of absences', () => {
+  const squad = ['Ethan Ampadu', 'Daniel James', 'Dominic Calvert-Lewin', 'Harry Wilson', 'Jayden Bogle'];
+  const t = ['Daniel James could replace the suspended Ethan Ampadu, with Harry Wilson and Dominic Calvert-Lewin also in attack.', 'Jayden Bogle has caused teams problems all season and will want to return to form.'];
+  assert.deepEqual(readStatus(t, squad, false).map(p => p.name + ' ' + p.status), ['Ethan Ampadu suspended']); assert.deepEqual(readStatus(t, squad, true).map(p => p.name + ' ' + p.status), ['Ethan Ampadu suspended']);
+});
+test('sites that turn AI away are respected', () => {
+  assert.equal(aiWelcome('User-agent: *\nAllow: /\n\nUser-agent: GPTBot\nUser-agent: CCBot\nDisallow: /'), false); assert.equal(aiWelcome('User-agent: *\nDisallow: /admin'), true); assert.equal(aiWelcome('User-agent: GPTBot\nDisallow: /private\nUser-agent: X\nDisallow: /'), true);
 });

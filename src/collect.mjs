@@ -12,7 +12,8 @@ const STATE = new URL('../data/state.json', import.meta.url), OUT = new URL('../
 const save = async (u, d) => { const t = new URL(u.href + '.tmp'); await writeFile(t, JSON.stringify(d, null, 1)); await rename(t, u); };
 const leeds = c => /^Leeds United/i.test(c || '');
 
-export async function run(state, { f = fetch, now = Date.now(), log = console.log, pause = 1500 } = {}) {
+export async function run(state, { f = fetch, now = Date.now(), log = console.log, pause = 1500, gist: opts_gist } = {}) {
+  const gist = opts_gist ?? new Map();
   state.reports ??= []; state.players ??= {}; state.lookups ??= {}; const health = {};
   const urls = new Set(state.reports.map(r => r.url)); let budget = 25, added = 0;
   const wiki = async name => {
@@ -64,7 +65,7 @@ export async function run(state, { f = fetch, now = Date.now(), log = console.lo
   for (const { s, items, error } of results) {
     const old = state.sources?.find(x => x.id === s.id);
     health[s.id] = error ? { status: 'failed', error, lastOk: old?.lastOk || null } : { status: 'ok', count: items.length, lastOk: new Date(now).toISOString() };
-    log(error ? `✗ ${s.name}: ${error}` : `✓ ${s.name}: ${items.length} items`);
+    log(error ? `✗ ${s.name}: ${error}` : `✓ ${s.name}: ${items.length} items${items[0]?.ai === false ? ' (headlines only for the AI)' : ''}`);
     for (const it of items || []) {
       const age = now - it.date; if (urls.has(it.url) || age > 45 * DAY || age < -DAY || !aboutLeeds(it, s)) continue;
       const players = []; let later = false;
@@ -93,6 +94,8 @@ export async function run(state, { f = fetch, now = Date.now(), log = console.lo
   // Second pass, so deals reported in this run change the squad straight away.
   updateSquad(state, { page, wiki: wikiSquad, now, log }); learnResults(state, now); useFoundOutlets(state, now);
   for (const e of Object.values(state.book)) if (e.status !== 'left') e.id = state.lookups[key(e.name)]?.id || e.id;
+  // A few lines of each story for the AI summary, only from sites that allow AI. Held in memory, never saved.
+  for (const { items } of results) for (const i of items || []) if (i.ai) gist.set(i.url, (i.body || i.desc).slice(0, 420));
   await updateMatchday(state, results.flatMap(r => (r.items || []).map(i => ({ ...i, source: r.s.name }))), { f, now, log });
   state.reports = state.reports.filter(r => now - new Date(r.date) < 120 * DAY);
   state.sources = [...sources.feeds.map(s => ({ id: s.id, name: s.name, site: s.site, note: s.note || '', reliability: s.reliability, auto: true, ...health[s.id], ...sourceNotes(state, s.name) })), ...sources.links.map(s => ({ ...s, auto: false, ...sourceNotes(state, s.name) })),
@@ -104,9 +107,9 @@ export async function run(state, { f = fetch, now = Date.now(), log = console.lo
 }
 export async function collect(opts) {
   const state = JSON.parse(await readFile(STATE, 'utf8').catch(e => { if (e.code === 'ENOENT') return '{}'; throw e; }));
-  await run(state, opts);
+  const gist = new Map(); await run(state, { ...opts, gist });
   const view = () => ({ ...build(state, Date.now()), matchday: matchdayView(state, Date.now()), brief: state.brief ? { at: state.brief.at, overall: state.brief.overall, points: state.brief.points, stories: state.brief.stories } : null });
-  await writeBrief(state, view()).catch(e => console.log('✗ AI summary: ' + e.message));
+  await writeBrief(state, view(), { gist }).catch(e => console.log('✗ AI summary: ' + e.message));
   await save(STATE, state); await save(OUT, view());
   return state;
 }

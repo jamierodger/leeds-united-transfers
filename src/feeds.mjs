@@ -44,8 +44,19 @@ export function robotsAllows(txt, path) {
 }
 const get = (u, f) => f(u, { headers: { 'user-agent': UA, accept: 'application/rss+xml, application/atom+xml, application/xml, text/xml, text/plain;q=.8' }, signal: AbortSignal.timeout(20000) });
 async function checkRobots(u, f) {
-  const r = await get(u.origin + '/robots.txt', f).catch(() => null);
-  if (r?.ok && !robotsAllows(await r.text(), u.pathname + u.search)) throw new Error('Site asks not to be read automatically');
+  const r = await get(u.origin + '/robots.txt', f).catch(() => null), txt = r?.ok ? await r.text() : '';
+  if (txt && !robotsAllows(txt, u.pathname + u.search)) throw new Error('Site asks not to be read automatically');
+  return aiWelcome(txt);
+}
+// Many sites tell AI tools to stay out. Their articles are never sent to the AI summary: only the headline that the app shows anyway.
+export function aiWelcome(txt) {
+  let on = false, last = false; const block = /^(?:gptbot|claudebot|anthropic-ai|claude-web|ccbot|google-extended|applebot-extended|perplexitybot|bytespider|cohere-ai|meta-externalagent)$/i;
+  for (const raw of txt.split(/\r?\n/)) {
+    const m = raw.replace(/#.*/, '').match(/^\s*([\w-]+)\s*:\s*(.*?)\s*$/); if (!m) continue; const k = m[1].toLowerCase();
+    if (k === 'content-signal' && /ai-(?:input|train)\s*=\s*no/i.test(m[2])) return false;
+    if (k === 'user-agent') { if (!last) on = false; if (block.test(m[2])) on = true; last = true; } else { last = false; if (k === 'disallow' && on && m[2] === '/') return false; }
+  }
+  return true;
 }
 export async function readPage(url, f = fetch) {
   await checkRobots(new URL(url), f);
@@ -53,11 +64,11 @@ export async function readPage(url, f = fetch) {
   return r.text();
 }
 export async function readFeed(src, f = fetch, { seen = new Set(), now = Date.now() } = {}) {
-  await checkRobots(new URL(src.feed), f);
+  const ai = await checkRobots(new URL(src.feed), f);
   const res = await get(src.feed, f);
   if (!res.ok) throw new Error(`Site answered ${res.status}`);
   const text = await res.text();
-  return src.type === 'sitemap' ? readSitemap(text, f, seen, now) : parseFeed(text);
+  const items = src.type === 'sitemap' ? await readSitemap(text, f, seen, now) : parseFeed(text); for (const i of items) i.ai = ai; return items;
 }
 
 // For a site with no feed: find recently changed articles in its sitemap, then read each new one's headline and date.
