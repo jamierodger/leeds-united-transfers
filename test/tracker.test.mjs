@@ -138,6 +138,7 @@ test('Wikipedia: waits when told to, and reads many pages at once', async () => 
 
 test('league record comes from the current club, not an old loan', () => {
   const b = parseInfobox("{{Infobox football biography\n| birth_date = {{birth date and age|df=y|1997|11|10}}\n| currentclub = [[Leeds United F.C.|Leeds United]]\n| clubs1 = [[Leeds United F.C.|Leeds United]]\n| caps1 = 130\n| goals1 = 20\n| clubs2 = → [[Fulham F.C.|Fulham]] (loan)\n| caps2 = 20\n| goals2 = 2\n}}"); assert.deepEqual([b.stats.club, b.stats.apps], ['Leeds United', 130]);
+  assert.equal(parseInfobox('{{Infobox football biography\n| years1 = 2021–\n| clubs1 = [[Leeds United F.C.|Leeds United]]\n| caps1 = 131\n| goals1 = 29\n| years2 = 2022–2023\n| clubs2 = → [[Fulham]] (loan)\n| caps2 = 20\n}}').stats.apps, 131);
   assert.ok(isOpinion({ title: "Adam Pope: 'Mad' £120m Tottenham offer could make Leeds consider selling" })); assert.ok(!isOpinion({ title: 'Leeds attacker wanted on loan ASAP in January - report' }));
 });
 test('an unreadable loan section never removes loaned players', () => {

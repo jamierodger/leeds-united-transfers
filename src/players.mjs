@@ -11,7 +11,10 @@ export function parseInfobox(text) {
   let i = 0; while (strip(raw['clubs' + (i + 1)] || '')) i++;
   const tidy = s => s.replace(/\b(?:A?\.?F\.?C\.?)$/i, '').trim();
   // The infobox can list a loan after the parent club, so use the row for the current club when there is one.
-  const name = n => tidy(strip(raw['clubs' + n]).replace(/^→\s*/, '').replace(/\s*\(loan\)/i, '')), now = tidy(loan ? loan[1] : cur), last = i;
+  const name = n => tidy(strip(raw['clubs' + n]).replace(/^→\s*/, '').replace(/\s*\(loan\)/i, '')), last = i;
+  let now = tidy(loan ? loan[1] : cur);
+  // No club given: use the row whose years are still open, such as "2021–".
+  if (!now) for (let n = last; n; n--) if (/(?:–|-|&ndash;|present)$/i.test(strip(raw['years' + n] || ''))) { now = name(n); break; }
   if (now) for (let n = last; n; n--) if (norm(name(n)) === norm(now)) { i = n; break; }
   return {
     dob: d ? `${d[1]}-${d[2].padStart(2, '0')}-${d[3].padStart(2, '0')}` : null,

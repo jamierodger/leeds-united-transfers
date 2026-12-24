@@ -70,6 +70,7 @@ export function updateSquad(state, { page = null, wiki = null, now = Date.now(),
   // 3. Wikipedia fills in numbers, positions and loan clubs. On its own it can end a loan, but never adds a player.
   const loans = W && [...W.values()].some(w => w.status === 'loan-out'); // no loan section found means unreadable, not empty
   if (W) {
+    const extra = [...W].filter(([k, w]) => !book[k]).map(([, w]) => w.name + (w.club ? ' at ' + w.club : '')); if (extra.length) log('  On Wikipedia only, not added: ' + extra.join(', '));
     const used = new Set();
     for (const [k, w] of W) { const e = book[k]; if (!e) continue; e.onWiki = true; if (w.page) e.page = w.page; if (w.pos) e.pos = w.pos;
       if (w.status === 'here' && e.status === 'here') { if (w.no) { e.no = w.no; used.add(w.no); } if (w.loanFrom) e.loanFrom = w.loanFrom; }
