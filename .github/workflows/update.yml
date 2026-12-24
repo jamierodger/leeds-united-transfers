@@ -5,6 +5,7 @@ on:
   workflow_dispatch:          # adds a "Run workflow" button
 permissions:
   contents: write
+  id-token: write   # lets the workflow prove who it is to the AI route
 concurrency: update-news
 jobs:
   update:

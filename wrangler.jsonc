@@ -1,7 +1,9 @@
 {
-  // Tells Cloudflare to publish the public folder as a website. There is no server code.
+  // Publishes the public folder as a website. worker/index.js adds one private route for the AI summary.
   "$schema": "https://unpkg.com/wrangler@latest/config-schema.json",
   "name": "leeds-united-transfers",
+  "main": "worker/index.js",
   "compatibility_date": "2026-12-01",
-  "assets": { "directory": "./public" }
+  "assets": { "directory": "./public", "binding": "ASSETS", "run_worker_first": ["/ai/*"] },
+  "ai": { "binding": "AI" }
 }

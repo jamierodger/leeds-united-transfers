@@ -22,9 +22,9 @@ export function parseWikiSquad(text) {
   }
   return rows;
 }
-export async function readWikiSquad(f = fetch) {
-  const q = await wikiApi({ titles: squad.wikipedia }, f), rows = parseWikiSquad(q.pages?.[0]?.revisions?.[0]?.slots?.main?.content || '');
-  if (rows.filter(x => x.status === 'here').length < 18) throw new Error('squad section not recognised');
+export async function readWikiSquad(f = fetch, page = squad.wikipedia) {
+  const q = await wikiApi({ titles: page }, f), rows = parseWikiSquad(q.pages?.[0]?.revisions?.[0]?.slots?.main?.content || '');
+  if (rows.filter(x => x.status === 'here').length < 14) throw new Error('squad section not recognised');
   if (!rows.some(x => x.status === 'loan-out')) rows.note = 'loan section not found. Headings and rows: ' + (q.pages?.[0]?.revisions?.[0]?.slots?.main?.content || '').split('\n').filter(l => /^={2,5}.*(?:loan|squad|player|under|academy)/i.test(l) || (/loan/i.test(l) && /\{\{\s*(?:fs|football)/i.test(l))).slice(0, 14).join(' ¦ ').slice(0, 1500);
   return rows;
 }

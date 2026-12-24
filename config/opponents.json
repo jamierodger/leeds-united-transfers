@@ -1,0 +1,22 @@
+{
+  "_help": "Where to find team news for each opponent. 'news' is the club's own news page, 'bbc' is its BBC feed name, 'wiki' is its Wikipedia page (for the squad list).",
+  "Arsenal": { "news": "https://www.arsenal.com/news", "bbc": "arsenal", "wiki": "Arsenal F.C." },
+  "Aston Villa": { "news": "https://www.avfc.co.uk/news", "bbc": "aston-villa", "wiki": "Aston Villa F.C." },
+  "Bournemouth": { "news": "https://www.afcb.co.uk/news", "bbc": "afc-bournemouth", "wiki": "AFC Bournemouth" },
+  "Brentford": { "news": "https://www.brentfordfc.com/en/news", "bbc": "brentford", "wiki": "Brentford F.C." },
+  "Brighton": { "news": "https://www.brightonandhovealbion.com/news", "bbc": "brighton-and-hove-albion", "wiki": "Brighton & Hove Albion F.C." },
+  "Chelsea": { "news": "https://www.chelseafc.com/en/news", "bbc": "chelsea", "wiki": "Chelsea F.C." },
+  "Coventry": { "news": "https://www.ccfc.co.uk/news", "bbc": "coventry-city", "wiki": "Coventry City F.C." },
+  "Crystal Palace": { "news": "https://www.cpfc.co.uk/news", "bbc": "crystal-palace", "wiki": "Crystal Palace F.C." },
+  "Everton": { "news": "https://www.evertonfc.com/news", "bbc": "everton", "wiki": "Everton F.C." },
+  "Fulham": { "news": "https://www.fulhamfc.com/news", "bbc": "fulham", "wiki": "Fulham F.C." },
+  "Hull": { "news": "https://www.wearehullcity.co.uk/news", "bbc": "hull-city", "wiki": "Hull City A.F.C." },
+  "Ipswich": { "news": "https://www.itfc.co.uk/news", "bbc": "ipswich-town", "wiki": "Ipswich Town F.C." },
+  "Liverpool": { "news": "https://www.liverpoolfc.com/news", "bbc": "liverpool", "wiki": "Liverpool F.C." },
+  "Manchester City": { "news": "https://www.mancity.com/news", "bbc": "manchester-city", "wiki": "Manchester City F.C." },
+  "Manchester United": { "news": "https://www.manutd.com/en/news", "bbc": "manchester-united", "wiki": "Manchester United F.C." },
+  "Newcastle": { "news": "https://www.newcastleunited.com/en/news", "bbc": "newcastle-united", "wiki": "Newcastle United F.C." },
+  "Nottingham Forest": { "news": "https://www.nottinghamforest.co.uk/news", "bbc": "nottingham-forest", "wiki": "Nottingham Forest F.C." },
+  "Sunderland": { "news": "https://www.safc.com/news", "bbc": "sunderland", "wiki": "Sunderland A.F.C." },
+  "Tottenham": { "news": "https://www.tottenhamhotspur.com/news", "bbc": "tottenham-hotspur", "wiki": "Tottenham Hotspur F.C." }
+}

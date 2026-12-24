@@ -1,0 +1,35 @@
+import test from 'node:test'; import assert from 'node:assert/strict';
+import { parseFixtures, articleOf, readStatus, matchdayView, clubInfo } from '../src/matchday.mjs';
+import { parseBrief, checkText, briefInput } from '../src/brief.mjs';
+import { allowed } from '../worker/index.js';
+const card = (ha, o, v, c, t, d) => `<div data-testid="fixture-card-slotted"><img alt="x"/><span>${ha === 'H' ? 'Home' : 'Away'}</span><span>${ha}</span><h5>${o}</h5><span>${v}</span><span>${c}</span><div><span>${t}</span> <!-- -->/<!-- --> <span>${d}</span></div></div>`;
+test('fixtures: order, venue and UTC times', () => {
+  const f = parseFixtures(card('H', 'Nottingham Forest', 'Elland Road, Leeds', 'Premier League', '14:00', '10th Apr 2027') + card('A', 'Aston Villa', 'Villa Park, Birmingham', 'Premier League', '12:30', '26th Dec 2026'));
+  assert.deepEqual([f[0].opponent, f[0].home, f[0].date, f[0].comp], ['Aston Villa', false, '2026-12-26T12:30:00.000Z', 'Premier League']); assert.equal(f[1].home, true);
+  assert.equal(clubInfo('Hull City').bbc, 'hull-city'); assert.equal(clubInfo('Tottenham Hotspur').wiki, 'Tottenham Hotspur F.C.');
+});
+test('team news: who is out, doubtful, suspended or returning', () => {
+  const squad = ['Ethan Ampadu', 'Gabriel Gudmundsson', 'Anton Stach', 'Jean-Mattéo Bahoya', 'Noah Okafor', 'Brenden Aaronson', 'Daniel James', 'James Justin'];
+  const r = Object.fromEntries(readStatus(['The boss will be without his suspended captain Ethan Ampadu and there are fresh question marks over three others.', 'The squad is already missing Brenden Aaronson following his foot surgery.', '"Gudmundsson has an adductor problem. He is still struggling. It doesn’t look too good for him."', '"Stach took a knock on the ribs. It doesn’t look too good."', '"Bahoya had groin problems. We hope to have him available."', '"Okafor joined team training for the first time. He could be in the squad."', 'Daniel James scored twice and was a joy to watch.'], squad).map(p => [p.name, p.status + (p.why ? ':' + p.why : '')]));
+  assert.deepEqual(r, { 'Ethan Ampadu': 'suspended', 'Brenden Aaronson': 'out:foot', 'Gabriel Gudmundsson': 'doubt:adductor', 'Anton Stach': 'doubt:knock', 'Jean-Mattéo Bahoya': 'doubt:groin', 'Noah Okafor': 'back' });
+  const v = readStatus(articleOf('<p>Victor Lindel&ouml;f is nearing a return but won&rsquo;t be available for the Boxing Day game.</p><p>They will, however, continue to be without Amadou Onana and Leon Goretzka, while Jo&atilde;o Gomes is suspended.</p>').paras, ['Victor Lindelöf', 'Amadou Onana', 'Leon Goretzka', 'João Gomes', 'John McGinn']);
+  assert.deepEqual(v.map(p => p.name + ' ' + p.status), ['Victor Lindelöf out', 'Amadou Onana out', 'Leon Goretzka out', 'João Gomes suspended']);
+});
+test('team news: the club beats other outlets, and old news drops off', () => {
+  const now = Date.parse('2026-12-24T20:00:00Z'), r = (o, h, s) => ({ side: 'leeds', official: o, source: o ? 'Club' : 'Site', url: 'https://a.co', title: 't', date: new Date(now - h * 36e5).toISOString(), players: [{ name: 'A', status: s, why: null }] });
+  const st = x => ({ matchday: { fixtures: [{ opponent: 'Aston Villa', date: '2026-12-26T12:30:00Z' }], read: x } });
+  assert.equal(matchdayView(st({ a: r(true, 30, 'doubt'), b: r(false, 1, 'out') }), now).leeds.players[0].status, 'doubt'); assert.equal(matchdayView(st({ a: r(true, 300, 'out') }), now).leeds.players.length, 0);
+});
+test('AI summary: made-up names and numbers are thrown away', () => {
+  const S = [{ id: 1, title: 'Lukas Nmecha wanted by Köln', source: 'Bild', url: 'https://a.co/1' }, { id: 2, title: 'Leeds fined £20,000', source: 'BBC', url: 'https://a.co/2' }, { id: 3, title: 'Farke contract talks', source: 'BBC', url: 'https://a.co/3' }];
+  const b = parseBrief('```json\n' + JSON.stringify({ overall: 'Transfer talk leads the day.', points: [{ topic: 'Transfers', text: 'Reports say Köln want Lukas Nmecha.', ids: [1] }, { topic: 'Transfers', text: 'Leeds could sell Nmecha to Bayern Munich.', ids: [1] }, { topic: 'Club', text: 'Leeds were fined £50,000.', ids: [2] }, { topic: 'Club', text: 'Contract talks with Farke are under way.', ids: [3, 99] }, { topic: 'Club', text: 'No source here.', ids: [42] }] }) + '\n```', S);
+  assert.deepEqual(b.points.map(p => p.from[0].url), ['https://a.co/1', 'https://a.co/3']); assert.equal(b.dropped.length, 3); assert.throws(() => parseBrief('sorry', S));
+  assert.deepEqual(checkText('Leeds face Aston Villa at 12:30.', 'Aston Villa v Leeds, 12:30'), []);
+});
+test('AI route: only this repository’s main branch gets in', async () => {
+  const { publicKey, privateKey } = await crypto.subtle.generateKey({ name: 'RSASSA-PKCS1-v1_5', modulusLength: 2048, publicExponent: new Uint8Array([1, 0, 1]), hash: 'SHA-256' }, true, ['sign', 'verify']);
+  const jwk = { ...await crypto.subtle.exportKey('jwk', publicKey), kid: 'k' }, enc = x => Buffer.from(typeof x === 'string' ? x : JSON.stringify(x)).toString('base64url'), now = Date.now(), get = async () => Response.json({ keys: [jwk] });
+  const make = async (c = {}) => { const d = enc({ alg: 'RS256', kid: 'k' }) + '.' + enc({ iss: 'https://token.actions.githubusercontent.com', aud: 'leeds-tracker', repository: 'jamierodger/leeds-united-transfers', ref: 'refs/heads/main', exp: now / 1000 + 300, nbf: now / 1000 - 5, ...c }); return d + '.' + Buffer.from(await crypto.subtle.sign('RSASSA-PKCS1-v1_5', privateKey, new TextEncoder().encode(d))).toString('base64url'); };
+  assert.equal(await allowed(await make(), get, now), true); for (const c of [{ repository: 'someone/else' }, { ref: 'refs/heads/x' }, { exp: now / 1000 - 1 }, { aud: 'x' }]) assert.equal(await allowed(await make(c), get, now), false);
+  assert.equal(await allowed((await make()).slice(0, -6) + 'AAAAAA', get, now), false); assert.equal(await allowed('', get, now), false);
+});

@@ -4,6 +4,8 @@ import { readFeed, readPage, findFeed } from './feeds.mjs';
 import { sources, squad, norm, slug, aboutLeeds, categorise, subjects, clubFor, stage, isDenied, isOpinion, originOf, inSquad, squadFrom, bookEntry, doneDir, isTransferStory, wantedByLeeds } from './extract.mjs';
 import { lookup, lookupPages } from './players.mjs';
 import { build } from './score.mjs';
+import { updateMatchday, matchdayView } from './matchday.mjs';
+import { writeBrief } from './brief.mjs';
 import { updateSquad, readWikiSquad, key } from './squad.mjs';
 import { learnResults, spotOutlets, useFoundOutlets, sourceNotes } from './learn.mjs';
 const STATE = new URL('../data/state.json', import.meta.url), OUT = new URL('../public/data.json', import.meta.url), DAY = 864e5;
@@ -91,6 +93,7 @@ export async function run(state, { f = fetch, now = Date.now(), log = console.lo
   // Second pass, so deals reported in this run change the squad straight away.
   updateSquad(state, { page, wiki: wikiSquad, now, log }); learnResults(state, now); useFoundOutlets(state, now);
   for (const e of Object.values(state.book)) if (e.status !== 'left') e.id = state.lookups[key(e.name)]?.id || e.id;
+  await updateMatchday(state, results.flatMap(r => (r.items || []).map(i => ({ ...i, source: r.s.name }))), { f, now, log });
   state.reports = state.reports.filter(r => now - new Date(r.date) < 120 * DAY);
   state.sources = [...sources.feeds.map(s => ({ id: s.id, name: s.name, site: s.site, note: s.note || '', reliability: s.reliability, auto: true, ...health[s.id], ...sourceNotes(state, s.name) })), ...sources.links.map(s => ({ ...s, auto: false, ...sourceNotes(state, s.name) })),
     ...Object.values(state.found).filter(e => e.active).map(e => ({ id: slug(e.name), name: e.name, found: true, seen: e.seen, auto: false, ...sourceNotes(state, e.name) }))];
@@ -101,7 +104,10 @@ export async function run(state, { f = fetch, now = Date.now(), log = console.lo
 }
 export async function collect(opts) {
   const state = JSON.parse(await readFile(STATE, 'utf8').catch(e => { if (e.code === 'ENOENT') return '{}'; throw e; }));
-  await run(state, opts); await save(STATE, state); await save(OUT, build(state, Date.now()));
+  await run(state, opts);
+  const view = () => ({ ...build(state, Date.now()), matchday: matchdayView(state, Date.now()), brief: state.brief ? { at: state.brief.at, overall: state.brief.overall, points: state.brief.points, stories: state.brief.stories } : null });
+  await writeBrief(state, view()).catch(e => console.log('✗ AI summary: ' + e.message));
+  await save(STATE, state); await save(OUT, view());
   return state;
 }
 if (import.meta.url === pathToFileURL(process.argv[1] || '').href) {
