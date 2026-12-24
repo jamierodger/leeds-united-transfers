@@ -2,7 +2,7 @@
 import http from 'node:http';
 import { readFile } from 'node:fs/promises';
 import { collect } from './collect.mjs';
-const PORT = process.env.PORT || 4919, TYPES = { '/index.html': 'text/html', '/data.json': 'application/json', '/manifest.webmanifest': 'application/manifest+json', '/sw.js': 'text/javascript', '/icon-180.png': 'image/png', '/icon-192.png': 'image/png', '/icon-512.png': 'image/png' };
+const PORT = process.env.PORT || 4919, TYPES = { '/index.html': 'text/html', '/data.json': 'application/json', '/manifest.webmanifest': 'application/manifest+json', '/sw.js': 'text/javascript', '/icon-180.png': 'image/png', '/icon-192.png': 'image/png', '/icon-512.png': 'image/png', '/icon-maskable.png': 'image/png' };
 let busy = null; const go = () => busy ??= collect().catch(e => console.error(e)).finally(() => { busy = null; });
 http.createServer(async (q, r) => {
   const p = new URL(q.url, 'http://x').pathname.replace(/^\/$/, '/index.html');
