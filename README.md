@@ -39,6 +39,8 @@ Every run compares the official squad page, finished deals in the news, and Wiki
 
 ## League table and odds
 - **Table**: worked out in `src/league.mjs` from every result on Wikipedia's season page (CC BY-SA), then checked against Football-Data.co.uk. European and relegation places come from the same Wikipedia page.
+- **Form, season chart and comparison**: worked out from the same results. Past meetings come from Football-Data.co.uk league files back to 2020, read once.
+- **Loans, confirmed deals and cup results**: `src/season.mjs` reads Leeds' season page on Wikipedia. Deals the tracker confirms itself are added until that page catches up.
 - **Game week**: openfootball (public domain). Leeds' own kick-off times come from the club.
 - **Odds**: Football-Data.co.uk's published odds file. No betting site is read. The percentages are the average price with the bookmakers' margin taken out.
 

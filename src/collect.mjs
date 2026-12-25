@@ -6,6 +6,7 @@ import { lookup, lookupPages } from './players.mjs';
 import { build } from './score.mjs';
 import { updateMatchday, matchdayView } from './matchday.mjs';
 import { updateLeague, leagueView } from './league.mjs';
+import { updateSeason, seasonView, loansOut } from './season.mjs';
 import { writeBrief } from './brief.mjs';
 import { updateSquad, readWikiSquad, key } from './squad.mjs';
 import { learnResults, spotOutlets, useFoundOutlets, sourceNotes } from './learn.mjs';
@@ -37,15 +38,19 @@ export async function run(state, { f = fetch, now = Date.now(), log = console.lo
   try { wikiSquad = await readWikiSquad(f); log(`✓ Wikipedia squad: ${wikiSquad.filter(x => x.status === 'here').length} players, ${wikiSquad.filter(x => x.status === 'loan-out').length} out on loan${wikiSquad.note ? '. ' + wikiSquad.note : ''}`); } catch (e) { log(`✗ Wikipedia squad: ${e.message}`); }
   updateSquad(state, { page, wiki: wikiSquad, now, log });
   learnResults(state, now); useFoundOutlets(state, now);
+  await updateSeason(state, { f, now, log });
   // Refresh the whole squad and everyone being talked about in one or two requests, once a day.
   const live = new Set(state.reports.filter(r => now - new Date(r.date) < 30 * DAY).flatMap(r => r.players.map(p => p.id)));
-  if (now - (state.detailsAt || 0) > 20 * 36e5) try {
+  const lent = loansOut(state, now).filter(d => d.page);
+  if (now - (state.detailsAt || 0) > 20 * 36e5 || lent.some(d => !state.lookups[norm(d.name)])) try {
     const want = new Map(); // page -> name we know the player by
     for (const e of Object.values(state.book)) if (e.status !== 'left' && e.page) want.set(e.page, e.name);
+    for (const d of lent) want.set(d.page, d.name);
     for (const id of live) { const p = state.players[id]; if (p?.wiki) want.set(decodeURIComponent(p.wiki.split('/wiki/')[1]).replace(/_/g, ' '), p.name); }
     if (want.size) {
       const got = await lookupPages([...want.keys()], f, now);
       for (const [page, name] of want) { const d = got.get(page); if (d) { const id = slug(d.name); state.players[id] = d; state.lookups[norm(name)] = state.lookups[norm(d.name)] = { at: now, id }; } }
+      for (const d of lent) state.lookups[norm(d.name)] ??= { at: now, id: null }; // no page: do not ask every run
       state.detailsAt = now; log(`✓ Player details: ${got.size ? [...want.keys()].filter(p => got.has(p)).length : 0} of ${want.size}`);
     }
   } catch (e) { log(`✗ Player details: ${e.message}`); }
@@ -110,7 +115,7 @@ export async function run(state, { f = fetch, now = Date.now(), log = console.lo
 export async function collect(opts) {
   const state = JSON.parse(await readFile(STATE, 'utf8').catch(e => { if (e.code === 'ENOENT') return '{}'; throw e; }));
   const gist = new Map(); await run(state, { ...opts, gist });
-  const view = () => ({ ...build(state, Date.now()), matchday: matchdayView(state, Date.now()), league: leagueView(state, Date.now()), brief: state.brief ? { at: state.brief.at, overall: state.brief.overall, points: state.brief.points, stories: state.brief.stories } : null });
+  const view = () => ({ ...build(state, Date.now()), matchday: matchdayView(state, Date.now()), league: leagueView(state, Date.now()), season: seasonView(state, Date.now()), brief: state.brief ? { at: state.brief.at, overall: state.brief.overall, points: state.brief.points, stories: state.brief.stories } : null });
   await writeBrief(state, view(), { gist }).catch(e => console.log('✗ AI summary: ' + e.message));
   await save(STATE, state); await save(OUT, view());
   return state;
