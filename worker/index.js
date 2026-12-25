@@ -1,4 +1,5 @@
-// Serves the website, plus one private route that lets this repository's own GitHub workflow use Cloudflare's AI.
+// Serves the website, plus one private route that lets this repository's own GitHub workflow use Cloudflare's AI,
+// and a timer that starts that workflow. The timer needs a secret called GITHUB_KEY, set in Cloudflare, never here.
 const ISS = 'https://token.actions.githubusercontent.com', REPO = 'jamierodger/leeds-united-transfers';
 const MODELS = ['@cf/google/gemma-4-26b-a4b-it', '@cf/zai-org/glm-4.7-flash'];
 const bytes = s => Uint8Array.from(atob(s.replace(/-/g, '+').replace(/_/g, '/')), c => c.charCodeAt(0)), json = s => JSON.parse(new TextDecoder().decode(bytes(s)));
@@ -11,7 +12,17 @@ export async function allowed(jwt, get = fetch, now = Date.now()) {
     return await crypto.subtle.verify('RSASSA-PKCS1-v1_5', k, bytes(s), new TextEncoder().encode(h + '.' + p));
   } catch { return false; }
 }
+// Starts the news update on GitHub, unless one ran in the last 45 minutes.
+export async function tick(env, get = fetch, now = Date.now()) {
+  if (!env.GITHUB_KEY) return 'No GITHUB_KEY secret yet, so nothing was started';
+  const last = await env.ASSETS.fetch('https://assets.local/data.json').then(r => r.json()).then(d => Date.parse(d.updated)).catch(() => 0);
+  if (now - last < 45 * 60000) return 'Checked recently, so nothing was started';
+  const r = await get(`https://api.github.com/repos/${REPO}/actions/workflows/update.yml/dispatches`, { method: 'POST', body: JSON.stringify({ ref: 'main' }), headers: { authorization: 'Bearer ' + env.GITHUB_KEY.trim(), accept: 'application/vnd.github+json', 'content-type': 'application/json', 'user-agent': 'leeds-tracker-timer' } });
+  if (!r.ok) throw new Error(`GitHub answered ${r.status}${r.status === 401 ? ': the key is wrong or has expired' : r.status === 403 || r.status === 404 ? ': the key cannot run actions on this repository' : ''}`);
+  return 'Update started';
+}
 export default {
+  async scheduled(event, env) { console.log(await tick(env)); },
   async fetch(req, env) {
     const path = new URL(req.url).pathname;
     if (path !== '/ai/brief') return env.ASSETS.fetch(req);

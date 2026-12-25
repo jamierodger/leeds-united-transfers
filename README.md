@@ -33,6 +33,9 @@ Every run compares the official squad page, finished deals in the news, and Wiki
 - That change stands even if the official page is slow. If the page still disagrees after about a month, it is undone.
 - Shirt numbers, positions and loan clubs come from Wikipedia. One edit there can never add a player.
 
+## The timer
+GitHub delays or skips many timed runs, so Cloudflare starts the update instead (`tick` in `worker/index.js`, times in `wrangler.jsonc`). It needs a GitHub fine-grained key, limited to this repository with **Actions: read and write**, saved in Cloudflare as a secret called `GITHUB_KEY`. Renew it before it expires. GitHub's own timer stays on as a backup.
+
 ## Match day
 - **Fixtures** come from the official Leeds site.
 - **Team news** for Leeds and the next opponent is read from each club's own site first (the manager's press conference), then BBC Sport and Sports Mole for gaps. It is read with fixed rules in `src/matchday.mjs`, never by AI. Opponents' news pages are in `config/opponents.json`.

@@ -5,5 +5,8 @@
   "main": "worker/index.js",
   "compatibility_date": "2026-12-01",
   "assets": { "directory": "./public", "binding": "ASSETS", "run_worker_first": ["/ai/*"] },
-  "ai": { "binding": "AI" }
+  "ai": { "binding": "AI" },
+  // The timer (UTC). It tries twice an hour, and skips if the news was checked in the last 45 minutes.
+  "triggers": { "crons": ["10,40 * * * *"] },
+  "observability": { "enabled": true }
 }
