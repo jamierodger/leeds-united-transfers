@@ -581,7 +581,7 @@
   }
  ],
  "moves": [],
- "updated": "2026-12-24T23:09:43.972Z",
+ "updated": "2026-12-25T00:14:19.725Z",
  "seeded": false,
  "players": [
   {
@@ -611,7 +611,7 @@
      "Someone involved has denied or played it down"
     ]
    },
-   "heat": 1.49,
+   "heat": 1.47,
    "trend": "new",
    "days": [
     0,
@@ -675,7 +675,7 @@
      "4 original sources, strongest: MOT Leeds News"
     ]
    },
-   "heat": 1.49,
+   "heat": 1.47,
    "trend": "hotter",
    "days": [
     0,
@@ -760,7 +760,7 @@
      "Repeated on 4 days over 62 days"
     ]
    },
-   "heat": 1.44,
+   "heat": 1.42,
    "trend": "hotter",
    "days": [
     0,
@@ -842,7 +842,7 @@
      "1 original source, strongest: Sky Sports"
     ]
    },
-   "heat": 1.41,
+   "heat": 1.4,
    "trend": "new",
    "days": [
     0,
@@ -905,7 +905,7 @@
      "3 original sources, strongest: Daily Mail"
     ]
    },
-   "heat": 1.14,
+   "heat": 1.13,
    "trend": "steady",
    "days": [
     0,
@@ -971,7 +971,7 @@
      "1 original source, strongest: Daily Mail"
     ]
    },
-   "heat": 0.81,
+   "heat": 0.8,
    "trend": "new",
    "days": [
     0,
@@ -1027,7 +1027,7 @@
      "1 original source, strongest: Tuttosport"
     ]
    },
-   "heat": 0.64,
+   "heat": 0.63,
    "trend": "new",
    "days": [
     0,
@@ -1083,7 +1083,7 @@
      "1 original source, strongest: NUFC Blog"
     ]
    },
-   "heat": 0.57,
+   "heat": 0.56,
    "trend": "new",
    "days": [
     0,
@@ -1139,7 +1139,7 @@
      "1 original source, strongest: NUFC Blog"
     ]
    },
-   "heat": 0.57,
+   "heat": 0.56,
    "trend": "new",
    "days": [
     0,
@@ -1309,7 +1309,7 @@
      "Repeated on 3 days over 84 days"
     ]
    },
-   "heat": 0.44,
+   "heat": 0.43,
    "trend": "hotter",
    "days": [
     0,
@@ -1442,7 +1442,7 @@
      "1 original source, strongest: MOT Leeds News"
     ]
    },
-   "heat": 0.4,
+   "heat": 0.39,
    "trend": "new",
    "days": [
     0,
@@ -1499,7 +1499,7 @@
      "Opinion pieces only, so scored low"
     ]
    },
-   "heat": 0.39,
+   "heat": 0.38,
    "trend": "new",
    "days": [
     0,
@@ -1556,7 +1556,7 @@
      "Opinion pieces only, so scored low"
     ]
    },
-   "heat": 0.3,
+   "heat": 0.29,
    "trend": "colder",
    "days": [
     0,
@@ -1643,62 +1643,6 @@
    ]
   },
   {
-   "id": "mika-biereth",
-   "name": "Mika Biereth",
-   "done": null,
-   "dir": "in",
-   "no": null,
-   "clubs": [
-    "Monaco"
-   ],
-   "age": 23,
-   "pos": "striker",
-   "stats": {
-    "club": "Monaco",
-    "apps": 51,
-    "goals": 15
-   },
-   "wiki": "https://en.wikipedia.org/wiki/Mika_Biereth",
-   "verified": true,
-   "stage": "Interest",
-   "cred": {
-    "score": 16,
-    "label": "Long shot",
-    "why": [
-     "1 original source, strongest: Foot En France"
-    ]
-   },
-   "heat": 0.18,
-   "trend": "colder",
-   "days": [
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    1,
-    0,
-    0,
-    0,
-    0,
-    0
-   ],
-   "first": "2026-12-19T11:10:29.000Z",
-   "last": "2026-12-19T11:10:29.000Z",
-   "reports": [
-    {
-     "title": "Fulham have 'sounded out' return – Cottagers can beat Leeds United and Bournemouth",
-     "url": "https://sportwitness.co.uk/fulham-have-sounded-out-return-cottagers-can-beat-leeds-united-and-bournemouth/",
-     "source": "Sport Witness",
-     "origin": "Foot En France",
-     "date": "2026-12-19T11:10:29.000Z"
-    }
-   ]
-  },
-  {
    "id": "zaidu-sanusi",
    "name": "Zaidu Sanusi",
    "done": null,
@@ -1754,6 +1698,62 @@
      "source": "Sport Witness",
      "origin": "Record",
      "date": "2026-12-15T10:36:58.000Z"
+    }
+   ]
+  },
+  {
+   "id": "mika-biereth",
+   "name": "Mika Biereth",
+   "done": null,
+   "dir": "in",
+   "no": null,
+   "clubs": [
+    "Monaco"
+   ],
+   "age": 23,
+   "pos": "striker",
+   "stats": {
+    "club": "Monaco",
+    "apps": 51,
+    "goals": 15
+   },
+   "wiki": "https://en.wikipedia.org/wiki/Mika_Biereth",
+   "verified": true,
+   "stage": "Interest",
+   "cred": {
+    "score": 16,
+    "label": "Long shot",
+    "why": [
+     "1 original source, strongest: Foot En France"
+    ]
+   },
+   "heat": 0.17,
+   "trend": "colder",
+   "days": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "first": "2026-12-19T11:10:29.000Z",
+   "last": "2026-12-19T11:10:29.000Z",
+   "reports": [
+    {
+     "title": "Fulham have 'sounded out' return – Cottagers can beat Leeds United and Bournemouth",
+     "url": "https://sportwitness.co.uk/fulham-have-sounded-out-return-cottagers-can-beat-leeds-united-and-bournemouth/",
+     "source": "Sport Witness",
+     "origin": "Foot En France",
+     "date": "2026-12-19T11:10:29.000Z"
     }
    ]
   },
@@ -3089,7 +3089,7 @@
    "auto": true,
    "status": "ok",
    "count": 0,
-   "lastOk": "2026-12-24T23:09:43.972Z",
+   "lastOk": "2026-12-25T00:14:19.725Z",
    "rating": 1,
    "change": 0,
    "judged": 0,
@@ -3104,7 +3104,7 @@
    "auto": true,
    "status": "ok",
    "count": 20,
-   "lastOk": "2026-12-24T23:09:43.972Z",
+   "lastOk": "2026-12-25T00:14:19.725Z",
    "rating": 0.85,
    "change": 0,
    "judged": 0,
@@ -3134,7 +3134,7 @@
    "auto": true,
    "status": "ok",
    "count": 10,
-   "lastOk": "2026-12-24T23:09:43.972Z",
+   "lastOk": "2026-12-25T00:14:19.725Z",
    "rating": 0.5,
    "change": 0,
    "judged": 0,
@@ -3149,7 +3149,7 @@
    "auto": true,
    "status": "ok",
    "count": 94,
-   "lastOk": "2026-12-24T23:09:43.972Z",
+   "lastOk": "2026-12-25T00:14:19.725Z",
    "rating": 0.3,
    "change": 0,
    "judged": 0,
@@ -3163,8 +3163,8 @@
    "reliability": 0.35,
    "auto": true,
    "status": "ok",
-   "count": 112,
-   "lastOk": "2026-12-24T23:09:43.972Z",
+   "count": 113,
+   "lastOk": "2026-12-25T00:14:19.725Z",
    "rating": 0.35,
    "change": 0,
    "judged": 0,
@@ -3179,7 +3179,7 @@
    "auto": true,
    "status": "ok",
    "count": 15,
-   "lastOk": "2026-12-24T23:09:43.972Z",
+   "lastOk": "2026-12-25T00:14:19.725Z",
    "rating": 0.9,
    "change": 0,
    "judged": 0,
@@ -3194,7 +3194,7 @@
    "auto": true,
    "status": "ok",
    "count": 5,
-   "lastOk": "2026-12-24T23:09:43.972Z",
+   "lastOk": "2026-12-25T00:14:19.725Z",
    "rating": 0.88,
    "change": 0,
    "judged": 0,
@@ -3209,7 +3209,7 @@
    "auto": true,
    "status": "ok",
    "count": 20,
-   "lastOk": "2026-12-24T23:09:43.972Z",
+   "lastOk": "2026-12-25T00:14:19.725Z",
    "rating": 0.85,
    "change": 0,
    "judged": 0,
@@ -3224,7 +3224,7 @@
    "auto": true,
    "status": "ok",
    "count": 25,
-   "lastOk": "2026-12-24T23:09:43.972Z",
+   "lastOk": "2026-12-25T00:14:19.725Z",
    "rating": 0.6,
    "change": 0,
    "judged": 0,
@@ -3491,7 +3491,419 @@
     }
    ]
   },
-  "checked": "2026-12-24T23:09:43.972Z"
+  "checked": "2026-12-25T00:14:19.725Z"
+ },
+ "league": {
+  "us": "LEE",
+  "them": "AVL",
+  "table": [
+   {
+    "pos": 1,
+    "code": "ARS",
+    "name": "Arsenal",
+    "p": 16,
+    "w": 11,
+    "d": 4,
+    "l": 1,
+    "f": 28,
+    "a": 14,
+    "pts": 37,
+    "gd": 14,
+    "zone": "cl"
+   },
+   {
+    "pos": 2,
+    "code": "MCI",
+    "name": "Man City",
+    "p": 16,
+    "w": 9,
+    "d": 4,
+    "l": 3,
+    "f": 32,
+    "a": 21,
+    "pts": 31,
+    "gd": 11,
+    "zone": "cl"
+   },
+   {
+    "pos": 3,
+    "code": "BHA",
+    "name": "Brighton",
+    "p": 16,
+    "w": 9,
+    "d": 3,
+    "l": 4,
+    "f": 32,
+    "a": 11,
+    "pts": 30,
+    "gd": 21,
+    "zone": "cl"
+   },
+   {
+    "pos": 4,
+    "code": "LIV",
+    "name": "Liverpool",
+    "p": 16,
+    "w": 8,
+    "d": 5,
+    "l": 3,
+    "f": 23,
+    "a": 16,
+    "pts": 29,
+    "gd": 7,
+    "zone": "cl"
+   },
+   {
+    "pos": 5,
+    "code": "LEE",
+    "name": "Leeds",
+    "p": 16,
+    "w": 7,
+    "d": 6,
+    "l": 3,
+    "f": 22,
+    "a": 12,
+    "pts": 27,
+    "gd": 10,
+    "zone": "el"
+   },
+   {
+    "pos": 6,
+    "code": "BRE",
+    "name": "Brentford",
+    "p": 16,
+    "w": 6,
+    "d": 7,
+    "l": 3,
+    "f": 29,
+    "a": 17,
+    "pts": 25,
+    "gd": 12,
+    "zone": null
+   },
+   {
+    "pos": 7,
+    "code": "AVL",
+    "name": "Aston Villa",
+    "p": 16,
+    "w": 6,
+    "d": 7,
+    "l": 3,
+    "f": 29,
+    "a": 23,
+    "pts": 25,
+    "gd": 6,
+    "zone": null
+   },
+   {
+    "pos": 8,
+    "code": "NEW",
+    "name": "Newcastle",
+    "p": 16,
+    "w": 7,
+    "d": 4,
+    "l": 5,
+    "f": 25,
+    "a": 21,
+    "pts": 25,
+    "gd": 4,
+    "zone": null
+   },
+   {
+    "pos": 9,
+    "code": "HUL",
+    "name": "Hull",
+    "p": 16,
+    "w": 6,
+    "d": 6,
+    "l": 4,
+    "f": 22,
+    "a": 16,
+    "pts": 24,
+    "gd": 6,
+    "zone": null
+   },
+   {
+    "pos": 10,
+    "code": "CHE",
+    "name": "Chelsea",
+    "p": 16,
+    "w": 7,
+    "d": 2,
+    "l": 7,
+    "f": 30,
+    "a": 29,
+    "pts": 23,
+    "gd": 1,
+    "zone": null
+   },
+   {
+    "pos": 11,
+    "code": "BOU",
+    "name": "Bournemouth",
+    "p": 16,
+    "w": 6,
+    "d": 5,
+    "l": 5,
+    "f": 22,
+    "a": 22,
+    "pts": 23,
+    "gd": 0,
+    "zone": null
+   },
+   {
+    "pos": 12,
+    "code": "TOT",
+    "name": "Tottenham",
+    "p": 16,
+    "w": 5,
+    "d": 5,
+    "l": 6,
+    "f": 17,
+    "a": 17,
+    "pts": 20,
+    "gd": 0,
+    "zone": null
+   },
+   {
+    "pos": 13,
+    "code": "NFO",
+    "name": "Nott’m Forest",
+    "p": 16,
+    "w": 4,
+    "d": 6,
+    "l": 6,
+    "f": 17,
+    "a": 21,
+    "pts": 18,
+    "gd": -4,
+    "zone": null
+   },
+   {
+    "pos": 14,
+    "code": "EVE",
+    "name": "Everton",
+    "p": 16,
+    "w": 4,
+    "d": 6,
+    "l": 6,
+    "f": 18,
+    "a": 23,
+    "pts": 18,
+    "gd": -5,
+    "zone": null
+   },
+   {
+    "pos": 15,
+    "code": "COV",
+    "name": "Coventry",
+    "p": 16,
+    "w": 5,
+    "d": 1,
+    "l": 10,
+    "f": 17,
+    "a": 34,
+    "pts": 16,
+    "gd": -17,
+    "zone": null
+   },
+   {
+    "pos": 16,
+    "code": "SUN",
+    "name": "Sunderland",
+    "p": 16,
+    "w": 3,
+    "d": 5,
+    "l": 8,
+    "f": 14,
+    "a": 25,
+    "pts": 14,
+    "gd": -11,
+    "zone": null
+   },
+   {
+    "pos": 17,
+    "code": "FUL",
+    "name": "Fulham",
+    "p": 16,
+    "w": 2,
+    "d": 7,
+    "l": 7,
+    "f": 15,
+    "a": 23,
+    "pts": 13,
+    "gd": -8,
+    "zone": null
+   },
+   {
+    "pos": 18,
+    "code": "CRY",
+    "name": "Crystal Palace",
+    "p": 16,
+    "w": 3,
+    "d": 3,
+    "l": 10,
+    "f": 22,
+    "a": 38,
+    "pts": 12,
+    "gd": -16,
+    "zone": "down"
+   },
+   {
+    "pos": 19,
+    "code": "IPS",
+    "name": "Ipswich",
+    "p": 16,
+    "w": 3,
+    "d": 3,
+    "l": 10,
+    "f": 18,
+    "a": 35,
+    "pts": 12,
+    "gd": -17,
+    "zone": "down"
+   },
+   {
+    "pos": 20,
+    "code": "MUN",
+    "name": "Man Utd",
+    "p": 16,
+    "w": 2,
+    "d": 5,
+    "l": 9,
+    "f": 21,
+    "a": 35,
+    "pts": 11,
+    "gd": -14,
+    "zone": "down"
+   }
+  ],
+  "at": "2026-12-25T00:14:19.725Z",
+  "week": {
+   "no": 17,
+   "matches": [
+    {
+     "date": "2026-12-26T12:30:00.000Z",
+     "home": "Aston Villa",
+     "away": "Leeds",
+     "us": true,
+     "score": null
+    },
+    {
+     "date": "2026-12-26T15:00:00.000Z",
+     "home": "Everton",
+     "away": "Sunderland",
+     "us": false,
+     "score": null
+    },
+    {
+     "date": "2026-12-26T15:00:00.000Z",
+     "home": "Fulham",
+     "away": "Brighton",
+     "us": false,
+     "score": null
+    },
+    {
+     "date": "2026-12-26T15:00:00.000Z",
+     "home": "Ipswich",
+     "away": "Brentford",
+     "us": false,
+     "score": null
+    },
+    {
+     "date": "2026-12-26T15:00:00.000Z",
+     "home": "Tottenham",
+     "away": "Bournemouth",
+     "us": false,
+     "score": null
+    },
+    {
+     "date": "2026-12-26T17:30:00.000Z",
+     "home": "Hull",
+     "away": "Liverpool",
+     "us": false,
+     "score": null
+    },
+    {
+     "date": "2026-12-26T20:00:00.000Z",
+     "home": "Newcastle",
+     "away": "Man City",
+     "us": false,
+     "score": null
+    },
+    {
+     "date": "2026-12-27T14:00:00.000Z",
+     "home": "Coventry",
+     "away": "Chelsea",
+     "us": false,
+     "score": null
+    },
+    {
+     "date": "2026-12-27T16:30:00.000Z",
+     "home": "Man Utd",
+     "away": "Nott’m Forest",
+     "us": false,
+     "score": null
+    },
+    {
+     "date": "2026-12-27T19:00:00.000Z",
+     "home": "Crystal Palace",
+     "away": "Arsenal",
+     "us": false,
+     "score": null
+    }
+   ]
+  },
+  "odds": {
+   "books": [
+    {
+     "name": "Bet365",
+     "odds": [
+      2.15,
+      3.5,
+      3.25
+     ]
+    },
+    {
+     "name": "Paddy Power",
+     "odds": [
+      2.15,
+      3.4,
+      3.2
+     ]
+    },
+    {
+     "name": "Sky Bet",
+     "odds": [
+      2.15,
+      3.4,
+      3.2
+     ]
+    },
+    {
+     "name": "Betfred",
+     "odds": [
+      2.2,
+      3.5,
+      3.2
+     ]
+    },
+    {
+     "name": "BetVictor",
+     "odds": [
+      2.15,
+      3.4,
+      3.2
+     ]
+    }
+   ],
+   "chance": [
+    44,
+    27,
+    29
+   ],
+   "at": "2026-12-25T00:14:19.725Z"
+  }
  },
  "brief": {
   "at": "2026-12-24T23:09:46.637Z",

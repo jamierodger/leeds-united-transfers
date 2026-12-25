@@ -37,6 +37,12 @@ Every run compares the official squad page, finished deals in the news, and Wiki
 - **Fixtures** come from the official Leeds site.
 - **Team news** for Leeds and the next opponent is read from each club's own site first (the manager's press conference), then BBC Sport and Sports Mole for gaps. It is read with fixed rules in `src/matchday.mjs`, never by AI. Opponents' news pages are in `config/opponents.json`.
 
+## League table, odds and prediction
+- **Table**: worked out in `src/league.mjs` from every result on Wikipedia's season page (CC BY-SA), then checked against Football-Data.co.uk. European and relegation places come from the same Wikipedia page.
+- **Game week**: openfootball (public domain). Leeds' own kick-off times come from the club.
+- **Odds**: Football-Data.co.uk's published odds file. No betting site is read. The percentages are the average price with the bookmakers' margin taken out.
+- **AI prediction**: Onside Arena's free widget, shown as they publish it.
+
 ## AI summary
 - Written by Cloudflare Workers AI (free allowance) through `worker/index.js`. Only this repository's main workflow can use that route, using a short-lived signed token from GitHub, so there is no key to look after.
 - Points that contain a name or number missing from the stories they cite are thrown away. If the AI fails, the app simply shows no summary.

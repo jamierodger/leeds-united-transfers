@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T23:09:43.972Z",
+ "updated": "2026-12-25T00:14:19.725Z",
  "reports": [
   {
    "title": "Leeds United in line for unexpected capital gain – Transfer cash boost for Whites",
@@ -4182,7 +4182,7 @@
    "auto": true,
    "status": "ok",
    "count": 0,
-   "lastOk": "2026-12-24T23:09:43.972Z",
+   "lastOk": "2026-12-25T00:14:19.725Z",
    "rating": 1,
    "change": 0,
    "judged": 0,
@@ -4197,7 +4197,7 @@
    "auto": true,
    "status": "ok",
    "count": 20,
-   "lastOk": "2026-12-24T23:09:43.972Z",
+   "lastOk": "2026-12-25T00:14:19.725Z",
    "rating": 0.85,
    "change": 0,
    "judged": 0,
@@ -4227,7 +4227,7 @@
    "auto": true,
    "status": "ok",
    "count": 10,
-   "lastOk": "2026-12-24T23:09:43.972Z",
+   "lastOk": "2026-12-25T00:14:19.725Z",
    "rating": 0.5,
    "change": 0,
    "judged": 0,
@@ -4242,7 +4242,7 @@
    "auto": true,
    "status": "ok",
    "count": 94,
-   "lastOk": "2026-12-24T23:09:43.972Z",
+   "lastOk": "2026-12-25T00:14:19.725Z",
    "rating": 0.3,
    "change": 0,
    "judged": 0,
@@ -4256,8 +4256,8 @@
    "reliability": 0.35,
    "auto": true,
    "status": "ok",
-   "count": 112,
-   "lastOk": "2026-12-24T23:09:43.972Z",
+   "count": 113,
+   "lastOk": "2026-12-25T00:14:19.725Z",
    "rating": 0.35,
    "change": 0,
    "judged": 0,
@@ -4272,7 +4272,7 @@
    "auto": true,
    "status": "ok",
    "count": 15,
-   "lastOk": "2026-12-24T23:09:43.972Z",
+   "lastOk": "2026-12-25T00:14:19.725Z",
    "rating": 0.9,
    "change": 0,
    "judged": 0,
@@ -4287,7 +4287,7 @@
    "auto": true,
    "status": "ok",
    "count": 5,
-   "lastOk": "2026-12-24T23:09:43.972Z",
+   "lastOk": "2026-12-25T00:14:19.725Z",
    "rating": 0.88,
    "change": 0,
    "judged": 0,
@@ -4302,7 +4302,7 @@
    "auto": true,
    "status": "ok",
    "count": 20,
-   "lastOk": "2026-12-24T23:09:43.972Z",
+   "lastOk": "2026-12-25T00:14:19.725Z",
    "rating": 0.85,
    "change": 0,
    "judged": 0,
@@ -4317,7 +4317,7 @@
    "auto": true,
    "status": "ok",
    "count": 25,
-   "lastOk": "2026-12-24T23:09:43.972Z",
+   "lastOk": "2026-12-25T00:14:19.725Z",
    "rating": 0.6,
    "change": 0,
    "judged": 0,
@@ -5283,7 +5283,7 @@
     "tbc": false
    }
   ],
-  "fixturesAt": 1798153783972,
+  "fixturesAt": 1798157659725,
   "lastMatch": 1797699300000,
   "next": "2026-12-26T12:30:00.000ZAston Villa",
   "squad": [
@@ -5375,5 +5375,3469 @@
    }
   ],
   "stories": 36
+ },
+ "league": {
+  "season": "2026-27",
+  "names": {
+   "ARS": "Arsenal",
+   "AVL": "Aston Villa",
+   "BOU": "Bournemouth",
+   "BRE": "Brentford",
+   "BHA": "Brighton & Hove Albion",
+   "CHE": "Chelsea",
+   "COV": "Coventry City",
+   "CRY": "Crystal Palace",
+   "EVE": "Everton",
+   "FUL": "Fulham",
+   "HUL": "Hull City",
+   "IPS": "Ipswich Town",
+   "LEE": "Leeds United",
+   "LIV": "Liverpool",
+   "MCI": "Manchester City",
+   "MUN": "Manchester United",
+   "NEW": "Newcastle United",
+   "NFO": "Nottingham Forest",
+   "SUN": "Sunderland",
+   "TOT": "Tottenham Hotspur"
+  },
+  "results": {
+   "ARS_BOU": [
+    4,
+    1
+   ],
+   "ARS_CHE": [
+    2,
+    1
+   ],
+   "ARS_COV": [
+    3,
+    0
+   ],
+   "ARS_EVE": [
+    2,
+    0
+   ],
+   "ARS_HUL": [
+    1,
+    0
+   ],
+   "ARS_LEE": [
+    2,
+    1
+   ],
+   "ARS_MCI": [
+    2,
+    2
+   ],
+   "ARS_MUN": [
+    3,
+    2
+   ],
+   "AVL_ARS": [
+    0,
+    1
+   ],
+   "AVL_BRE": [
+    2,
+    2
+   ],
+   "AVL_CRY": [
+    3,
+    3
+   ],
+   "AVL_EVE": [
+    2,
+    1
+   ],
+   "AVL_FUL": [
+    1,
+    1
+   ],
+   "AVL_MCI": [
+    2,
+    1
+   ],
+   "AVL_NFO": [
+    1,
+    2
+   ],
+   "AVL_SUN": [
+    0,
+    0
+   ],
+   "BOU_BRE": [
+    2,
+    2
+   ],
+   "BOU_BHA": [
+    0,
+    0
+   ],
+   "BOU_COV": [
+    1,
+    1
+   ],
+   "BOU_EVE": [
+    1,
+    1
+   ],
+   "BOU_HUL": [
+    0,
+    2
+   ],
+   "BOU_LEE": [
+    2,
+    0
+   ],
+   "BOU_LIV": [
+    0,
+    1
+   ],
+   "BOU_NFO": [
+    2,
+    0
+   ],
+   "BOU_SUN": [
+    2,
+    0
+   ],
+   "BRE_ARS": [
+    1,
+    1
+   ],
+   "BRE_CHE": [
+    3,
+    0
+   ],
+   "BRE_EVE": [
+    4,
+    0
+   ],
+   "BRE_LIV": [
+    1,
+    2
+   ],
+   "BRE_MCI": [
+    1,
+    1
+   ],
+   "BRE_NEW": [
+    1,
+    4
+   ],
+   "BRE_NFO": [
+    2,
+    0
+   ],
+   "BRE_SUN": [
+    1,
+    1
+   ],
+   "BRE_TOT": [
+    3,
+    0
+   ],
+   "BHA_ARS": [
+    3,
+    0
+   ],
+   "BHA_AVL": [
+    4,
+    0
+   ],
+   "BHA_BRE": [
+    2,
+    0
+   ],
+   "BHA_CRY": [
+    5,
+    0
+   ],
+   "BHA_EVE": [
+    2,
+    1
+   ],
+   "BHA_IPS": [
+    4,
+    0
+   ],
+   "BHA_LEE": [
+    1,
+    1
+   ],
+   "BHA_NEW": [
+    0,
+    1
+   ],
+   "CHE_AVL": [
+    0,
+    2
+   ],
+   "CHE_BOU": [
+    5,
+    1
+   ],
+   "CHE_BHA": [
+    4,
+    3
+   ],
+   "CHE_CRY": [
+    2,
+    1
+   ],
+   "CHE_HUL": [
+    2,
+    2
+   ],
+   "CHE_LEE": [
+    1,
+    4
+   ],
+   "CHE_LIV": [
+    3,
+    0
+   ],
+   "CHE_MUN": [
+    2,
+    0
+   ],
+   "CHE_TOT": [
+    0,
+    2
+   ],
+   "COV_AVL": [
+    0,
+    6
+   ],
+   "COV_BHA": [
+    0,
+    5
+   ],
+   "COV_CRY": [
+    3,
+    2
+   ],
+   "COV_FUL": [
+    0,
+    1
+   ],
+   "COV_HUL": [
+    0,
+    1
+   ],
+   "COV_IPS": [
+    2,
+    0
+   ],
+   "COV_NEW": [
+    4,
+    1
+   ],
+   "COV_SUN": [
+    3,
+    1
+   ],
+   "CRY_HUL": [
+    2,
+    3
+   ],
+   "CRY_IPS": [
+    2,
+    3
+   ],
+   "CRY_LIV": [
+    1,
+    3
+   ],
+   "CRY_MCI": [
+    1,
+    4
+   ],
+   "CRY_MUN": [
+    2,
+    1
+   ],
+   "CRY_NEW": [
+    0,
+    2
+   ],
+   "CRY_NFO": [
+    3,
+    1
+   ],
+   "EVE_CHE": [
+    0,
+    2
+   ],
+   "EVE_COV": [
+    3,
+    1
+   ],
+   "EVE_CRY": [
+    2,
+    0
+   ],
+   "EVE_FUL": [
+    2,
+    2
+   ],
+   "EVE_IPS": [
+    1,
+    0
+   ],
+   "EVE_LIV": [
+    1,
+    1
+   ],
+   "EVE_MUN": [
+    2,
+    2
+   ],
+   "FUL_BOU": [
+    1,
+    2
+   ],
+   "FUL_BRE": [
+    0,
+    2
+   ],
+   "FUL_CHE": [
+    2,
+    3
+   ],
+   "FUL_CRY": [
+    2,
+    3
+   ],
+   "FUL_HUL": [
+    1,
+    0
+   ],
+   "FUL_MUN": [
+    1,
+    1
+   ],
+   "FUL_NEW": [
+    1,
+    1
+   ],
+   "HUL_AVL": [
+    0,
+    0
+   ],
+   "HUL_BRE": [
+    1,
+    1
+   ],
+   "HUL_BHA": [
+    2,
+    0
+   ],
+   "HUL_EVE": [
+    2,
+    2
+   ],
+   "HUL_IPS": [
+    2,
+    2
+   ],
+   "HUL_MUN": [
+    2,
+    0
+   ],
+   "HUL_NFO": [
+    1,
+    1
+   ],
+   "HUL_TOT": [
+    2,
+    0
+   ],
+   "IPS_AVL": [
+    2,
+    2
+   ],
+   "IPS_BOU": [
+    1,
+    2
+   ],
+   "IPS_FUL": [
+    2,
+    1
+   ],
+   "IPS_LIV": [
+    0,
+    2
+   ],
+   "IPS_NEW": [
+    0,
+    3
+   ],
+   "IPS_NFO": [
+    1,
+    1
+   ],
+   "IPS_SUN": [
+    2,
+    1
+   ],
+   "LEE_BRE": [
+    1,
+    1
+   ],
+   "LEE_COV": [
+    3,
+    0
+   ],
+   "LEE_CRY": [
+    0,
+    0
+   ],
+   "LEE_FUL": [
+    3,
+    0
+   ],
+   "LEE_IPS": [
+    2,
+    1
+   ],
+   "LEE_MUN": [
+    1,
+    1
+   ],
+   "LEE_NEW": [
+    4,
+    1
+   ],
+   "LEE_TOT": [
+    1,
+    0
+   ],
+   "LIV_ARS": [
+    0,
+    1
+   ],
+   "LIV_BHA": [
+    2,
+    0
+   ],
+   "LIV_FUL": [
+    0,
+    0
+   ],
+   "LIV_LEE": [
+    0,
+    0
+   ],
+   "LIV_MCI": [
+    0,
+    3
+   ],
+   "LIV_MUN": [
+    4,
+    0
+   ],
+   "LIV_NFO": [
+    2,
+    2
+   ],
+   "LIV_SUN": [
+    2,
+    1
+   ],
+   "LIV_TOT": [
+    2,
+    1
+   ],
+   "MCI_BOU": [
+    2,
+    1
+   ],
+   "MCI_BHA": [
+    0,
+    1
+   ],
+   "MCI_CHE": [
+    3,
+    3
+   ],
+   "MCI_COV": [
+    1,
+    0
+   ],
+   "MCI_FUL": [
+    1,
+    1
+   ],
+   "MCI_HUL": [
+    2,
+    1
+   ],
+   "MCI_IPS": [
+    3,
+    2
+   ],
+   "MCI_LEE": [
+    2,
+    0
+   ],
+   "MCI_SUN": [
+    5,
+    3
+   ],
+   "MUN_AVL": [
+    4,
+    4
+   ],
+   "MUN_BOU": [
+    0,
+    3
+   ],
+   "MUN_BRE": [
+    0,
+    4
+   ],
+   "MUN_COV": [
+    3,
+    1
+   ],
+   "MUN_IPS": [
+    5,
+    2
+   ],
+   "MUN_MCI": [
+    0,
+    1
+   ],
+   "MUN_TOT": [
+    1,
+    1
+   ],
+   "NEW_ARS": [
+    2,
+    2
+   ],
+   "NEW_AVL": [
+    0,
+    1
+   ],
+   "NEW_BOU": [
+    2,
+    2
+   ],
+   "NEW_EVE": [
+    0,
+    1
+   ],
+   "NEW_HUL": [
+    2,
+    1
+   ],
+   "NEW_LIV": [
+    2,
+    2
+   ],
+   "NEW_MUN": [
+    2,
+    1
+   ],
+   "NEW_SUN": [
+    0,
+    1
+   ],
+   "NFO_ARS": [
+    0,
+    1
+   ],
+   "NFO_BHA": [
+    0,
+    0
+   ],
+   "NFO_CHE": [
+    3,
+    2
+   ],
+   "NFO_COV": [
+    0,
+    1
+   ],
+   "NFO_EVE": [
+    2,
+    1
+   ],
+   "NFO_LEE": [
+    0,
+    1
+   ],
+   "NFO_MCI": [
+    3,
+    1
+   ],
+   "NFO_TOT": [
+    0,
+    0
+   ],
+   "SUN_ARS": [
+    0,
+    2
+   ],
+   "SUN_BHA": [
+    0,
+    2
+   ],
+   "SUN_CHE": [
+    1,
+    0
+   ],
+   "SUN_CRY": [
+    2,
+    2
+   ],
+   "SUN_FUL": [
+    1,
+    0
+   ],
+   "SUN_LEE": [
+    0,
+    0
+   ],
+   "SUN_NFO": [
+    2,
+    2
+   ],
+   "SUN_TOT": [
+    0,
+    2
+   ],
+   "TOT_ARS": [
+    1,
+    1
+   ],
+   "TOT_AVL": [
+    2,
+    3
+   ],
+   "TOT_COV": [
+    3,
+    1
+   ],
+   "TOT_CRY": [
+    2,
+    0
+   ],
+   "TOT_EVE": [
+    0,
+    0
+   ],
+   "TOT_FUL": [
+    1,
+    1
+   ],
+   "TOT_IPS": [
+    2,
+    0
+   ],
+   "TOT_NEW": [
+    0,
+    2
+   ]
+  },
+  "adjust": {},
+  "zones": {
+   "1": "cl",
+   "2": "cl",
+   "3": "cl",
+   "4": "cl",
+   "5": "el",
+   "18": "down",
+   "19": "down",
+   "20": "down"
+  },
+  "at": 1798157659725,
+  "fixtures": [
+   {
+    "week": 1,
+    "home": "ARS",
+    "away": "COV",
+    "date": "2026-08-21T19:00:00.000Z"
+   },
+   {
+    "week": 1,
+    "home": "HUL",
+    "away": "MUN",
+    "date": "2026-08-22T11:30:00.000Z"
+   },
+   {
+    "week": 1,
+    "home": "IPS",
+    "away": "SUN",
+    "date": "2026-08-22T14:00:00.000Z"
+   },
+   {
+    "week": 1,
+    "home": "NFO",
+    "away": "LEE",
+    "date": "2026-08-22T14:00:00.000Z"
+   },
+   {
+    "week": 1,
+    "home": "EVE",
+    "away": "CRY",
+    "date": "2026-08-22T14:00:00.000Z"
+   },
+   {
+    "week": 1,
+    "home": "BRE",
+    "away": "TOT",
+    "date": "2026-08-22T16:30:00.000Z"
+   },
+   {
+    "week": 1,
+    "home": "MCI",
+    "away": "BOU",
+    "date": "2026-08-23T13:00:00.000Z"
+   },
+   {
+    "week": 1,
+    "home": "BHA",
+    "away": "AVL",
+    "date": "2026-08-23T13:00:00.000Z"
+   },
+   {
+    "week": 1,
+    "home": "NEW",
+    "away": "LIV",
+    "date": "2026-08-23T15:30:00.000Z"
+   },
+   {
+    "week": 1,
+    "home": "FUL",
+    "away": "CHE",
+    "date": "2026-08-24T19:00:00.000Z"
+   },
+   {
+    "week": 2,
+    "home": "CRY",
+    "away": "MCI",
+    "date": "2026-08-28T19:00:00.000Z"
+   },
+   {
+    "week": 2,
+    "home": "LIV",
+    "away": "NFO",
+    "date": "2026-08-29T11:30:00.000Z"
+   },
+   {
+    "week": 2,
+    "home": "BOU",
+    "away": "EVE",
+    "date": "2026-08-29T14:00:00.000Z"
+   },
+   {
+    "week": 2,
+    "home": "COV",
+    "away": "HUL",
+    "date": "2026-08-29T14:00:00.000Z"
+   },
+   {
+    "week": 2,
+    "home": "TOT",
+    "away": "NEW",
+    "date": "2026-08-29T16:30:00.000Z"
+   },
+   {
+    "week": 2,
+    "home": "SUN",
+    "away": "FUL",
+    "date": "2026-08-30T13:00:00.000Z"
+   },
+   {
+    "week": 2,
+    "home": "CHE",
+    "away": "BHA",
+    "date": "2026-08-30T13:00:00.000Z"
+   },
+   {
+    "week": 2,
+    "home": "LEE",
+    "away": "BRE",
+    "date": "2026-08-30T13:00:00.000Z"
+   },
+   {
+    "week": 2,
+    "home": "MUN",
+    "away": "IPS",
+    "date": "2026-08-30T15:30:00.000Z"
+   },
+   {
+    "week": 2,
+    "home": "AVL",
+    "away": "ARS",
+    "date": "2026-08-31T19:00:00.000Z"
+   },
+   {
+    "week": 3,
+    "home": "IPS",
+    "away": "LIV",
+    "date": "2026-09-04T19:00:00.000Z"
+   },
+   {
+    "week": 3,
+    "home": "NEW",
+    "away": "BOU",
+    "date": "2026-09-05T11:30:00.000Z"
+   },
+   {
+    "week": 3,
+    "home": "NFO",
+    "away": "TOT",
+    "date": "2026-09-05T14:00:00.000Z"
+   },
+   {
+    "week": 3,
+    "home": "MCI",
+    "away": "COV",
+    "date": "2026-09-05T14:00:00.000Z"
+   },
+   {
+    "week": 3,
+    "home": "BHA",
+    "away": "LEE",
+    "date": "2026-09-05T14:00:00.000Z"
+   },
+   {
+    "week": 3,
+    "home": "BRE",
+    "away": "SUN",
+    "date": "2026-09-05T14:00:00.000Z"
+   },
+   {
+    "week": 3,
+    "home": "FUL",
+    "away": "CRY",
+    "date": "2026-09-05T14:00:00.000Z"
+   },
+   {
+    "week": 3,
+    "home": "HUL",
+    "away": "AVL",
+    "date": "2026-09-05T16:30:00.000Z"
+   },
+   {
+    "week": 3,
+    "home": "EVE",
+    "away": "MUN",
+    "date": "2026-09-06T13:00:00.000Z"
+   },
+   {
+    "week": 3,
+    "home": "ARS",
+    "away": "CHE",
+    "date": "2026-09-06T15:30:00.000Z"
+   },
+   {
+    "week": 4,
+    "home": "CRY",
+    "away": "IPS",
+    "date": "2026-09-12T14:00:00.000Z"
+   },
+   {
+    "week": 4,
+    "home": "LIV",
+    "away": "FUL",
+    "date": "2026-09-12T14:00:00.000Z"
+   },
+   {
+    "week": 4,
+    "home": "AVL",
+    "away": "NFO",
+    "date": "2026-09-12T14:00:00.000Z"
+   },
+   {
+    "week": 4,
+    "home": "BOU",
+    "away": "BRE",
+    "date": "2026-09-12T14:00:00.000Z"
+   },
+   {
+    "week": 4,
+    "home": "CHE",
+    "away": "HUL",
+    "date": "2026-09-12T14:00:00.000Z"
+   },
+   {
+    "week": 4,
+    "home": "TOT",
+    "away": "EVE",
+    "date": "2026-09-12T16:30:00.000Z"
+   },
+   {
+    "week": 4,
+    "home": "SUN",
+    "away": "ARS",
+    "date": "2026-09-12T19:00:00.000Z"
+   },
+   {
+    "week": 4,
+    "home": "COV",
+    "away": "BHA",
+    "date": "2026-09-13T13:00:00.000Z"
+   },
+   {
+    "week": 4,
+    "home": "MUN",
+    "away": "MCI",
+    "date": "2026-09-13T15:30:00.000Z"
+   },
+   {
+    "week": 4,
+    "home": "LEE",
+    "away": "NEW",
+    "date": "2026-09-14T19:00:00.000Z"
+   },
+   {
+    "week": 5,
+    "home": "BRE",
+    "away": "CHE",
+    "date": "2026-09-18T19:00:00.000Z"
+   },
+   {
+    "week": 5,
+    "home": "TOT",
+    "away": "AVL",
+    "date": "2026-09-19T11:30:00.000Z"
+   },
+   {
+    "week": 5,
+    "home": "EVE",
+    "away": "IPS",
+    "date": "2026-09-19T14:00:00.000Z"
+   },
+   {
+    "week": 5,
+    "home": "BHA",
+    "away": "ARS",
+    "date": "2026-09-19T14:00:00.000Z"
+   },
+   {
+    "week": 5,
+    "home": "NEW",
+    "away": "HUL",
+    "date": "2026-09-19T14:00:00.000Z"
+   },
+   {
+    "week": 5,
+    "home": "NFO",
+    "away": "COV",
+    "date": "2026-09-19T16:30:00.000Z"
+   },
+   {
+    "week": 5,
+    "home": "BOU",
+    "away": "LIV",
+    "date": "2026-09-20T13:00:00.000Z"
+   },
+   {
+    "week": 5,
+    "home": "LEE",
+    "away": "CRY",
+    "date": "2026-09-20T13:00:00.000Z"
+   },
+   {
+    "week": 5,
+    "home": "MCI",
+    "away": "SUN",
+    "date": "2026-09-20T13:00:00.000Z"
+   },
+   {
+    "week": 5,
+    "home": "FUL",
+    "away": "MUN",
+    "date": "2026-09-20T15:30:00.000Z"
+   },
+   {
+    "week": 6,
+    "home": "ARS",
+    "away": "LEE",
+    "date": "2026-10-10T11:30:00.000Z"
+   },
+   {
+    "week": 6,
+    "home": "SUN",
+    "away": "BHA",
+    "date": "2026-10-10T14:00:00.000Z"
+   },
+   {
+    "week": 6,
+    "home": "CHE",
+    "away": "BOU",
+    "date": "2026-10-10T14:00:00.000Z"
+   },
+   {
+    "week": 6,
+    "home": "IPS",
+    "away": "FUL",
+    "date": "2026-10-10T14:00:00.000Z"
+   },
+   {
+    "week": 6,
+    "home": "AVL",
+    "away": "BRE",
+    "date": "2026-10-10T14:00:00.000Z"
+   },
+   {
+    "week": 6,
+    "home": "MUN",
+    "away": "TOT",
+    "date": "2026-10-10T16:30:00.000Z"
+   },
+   {
+    "week": 6,
+    "home": "HUL",
+    "away": "EVE",
+    "date": "2026-10-11T13:00:00.000Z"
+   },
+   {
+    "week": 6,
+    "home": "CRY",
+    "away": "NFO",
+    "date": "2026-10-11T13:00:00.000Z"
+   },
+   {
+    "week": 6,
+    "home": "LIV",
+    "away": "MCI",
+    "date": "2026-10-11T15:30:00.000Z"
+   },
+   {
+    "week": 6,
+    "home": "COV",
+    "away": "NEW",
+    "date": "2026-10-12T19:00:00.000Z"
+   },
+   {
+    "week": 7,
+    "home": "EVE",
+    "away": "CHE",
+    "date": "2026-10-17T11:30:00.000Z"
+   },
+   {
+    "week": 7,
+    "home": "FUL",
+    "away": "HUL",
+    "date": "2026-10-17T14:00:00.000Z"
+   },
+   {
+    "week": 7,
+    "home": "MCI",
+    "away": "IPS",
+    "date": "2026-10-17T14:00:00.000Z"
+   },
+   {
+    "week": 7,
+    "home": "BRE",
+    "away": "LIV",
+    "date": "2026-10-17T14:00:00.000Z"
+   },
+   {
+    "week": 7,
+    "home": "NEW",
+    "away": "AVL",
+    "date": "2026-10-17T16:30:00.000Z"
+   },
+   {
+    "week": 7,
+    "home": "BOU",
+    "away": "SUN",
+    "date": "2026-10-18T13:00:00.000Z"
+   },
+   {
+    "week": 7,
+    "home": "LEE",
+    "away": "MUN",
+    "date": "2026-10-18T13:00:00.000Z"
+   },
+   {
+    "week": 7,
+    "home": "BHA",
+    "away": "CRY",
+    "date": "2026-10-18T13:00:00.000Z"
+   },
+   {
+    "week": 7,
+    "home": "NFO",
+    "away": "ARS",
+    "date": "2026-10-18T15:30:00.000Z"
+   },
+   {
+    "week": 7,
+    "home": "TOT",
+    "away": "COV",
+    "date": "2026-10-19T19:00:00.000Z"
+   },
+   {
+    "week": 8,
+    "home": "IPS",
+    "away": "NFO",
+    "date": "2026-10-23T19:00:00.000Z"
+   },
+   {
+    "week": 8,
+    "home": "AVL",
+    "away": "MCI",
+    "date": "2026-10-24T11:30:00.000Z"
+   },
+   {
+    "week": 8,
+    "home": "ARS",
+    "away": "EVE",
+    "date": "2026-10-24T14:00:00.000Z"
+   },
+   {
+    "week": 8,
+    "home": "COV",
+    "away": "FUL",
+    "date": "2026-10-24T14:00:00.000Z"
+   },
+   {
+    "week": 8,
+    "home": "CHE",
+    "away": "TOT",
+    "date": "2026-10-24T16:30:00.000Z"
+   },
+   {
+    "week": 8,
+    "home": "LIV",
+    "away": "BHA",
+    "date": "2026-10-25T14:00:00.000Z"
+   },
+   {
+    "week": 8,
+    "home": "CRY",
+    "away": "NEW",
+    "date": "2026-10-25T14:00:00.000Z"
+   },
+   {
+    "week": 8,
+    "home": "MUN",
+    "away": "BOU",
+    "date": "2026-10-25T14:00:00.000Z"
+   },
+   {
+    "week": 8,
+    "home": "HUL",
+    "away": "BRE",
+    "date": "2026-10-25T14:00:00.000Z"
+   },
+   {
+    "week": 8,
+    "home": "SUN",
+    "away": "LEE",
+    "date": "2026-10-25T16:30:00.000Z"
+   },
+   {
+    "week": 9,
+    "home": "CHE",
+    "away": "MUN",
+    "date": "2026-10-31T12:30:00.000Z"
+   },
+   {
+    "week": 9,
+    "home": "MCI",
+    "away": "BHA",
+    "date": "2026-10-31T15:00:00.000Z"
+   },
+   {
+    "week": 9,
+    "home": "BOU",
+    "away": "LEE",
+    "date": "2026-10-31T15:00:00.000Z"
+   },
+   {
+    "week": 9,
+    "home": "COV",
+    "away": "SUN",
+    "date": "2026-10-31T15:00:00.000Z"
+   },
+   {
+    "week": 9,
+    "home": "HUL",
+    "away": "IPS",
+    "date": "2026-10-31T15:00:00.000Z"
+   },
+   {
+    "week": 9,
+    "home": "BRE",
+    "away": "NFO",
+    "date": "2026-10-31T15:00:00.000Z"
+   },
+   {
+    "week": 9,
+    "home": "TOT",
+    "away": "CRY",
+    "date": "2026-10-31T17:30:00.000Z"
+   },
+   {
+    "week": 9,
+    "home": "AVL",
+    "away": "FUL",
+    "date": "2026-10-31T20:00:00.000Z"
+   },
+   {
+    "week": 9,
+    "home": "LIV",
+    "away": "ARS",
+    "date": "2026-11-01T16:30:00.000Z"
+   },
+   {
+    "week": 9,
+    "home": "NEW",
+    "away": "EVE",
+    "date": "2026-11-02T20:00:00.000Z"
+   },
+   {
+    "week": 10,
+    "home": "ARS",
+    "away": "HUL",
+    "date": "2026-11-07T15:00:00.000Z"
+   },
+   {
+    "week": 10,
+    "home": "NFO",
+    "away": "MCI",
+    "date": "2026-11-07T15:00:00.000Z"
+   },
+   {
+    "week": 10,
+    "home": "LEE",
+    "away": "TOT",
+    "date": "2026-11-07T15:00:00.000Z"
+   },
+   {
+    "week": 10,
+    "home": "FUL",
+    "away": "NEW",
+    "date": "2026-11-07T15:00:00.000Z"
+   },
+   {
+    "week": 10,
+    "home": "EVE",
+    "away": "COV",
+    "date": "2026-11-07T15:00:00.000Z"
+   },
+   {
+    "week": 10,
+    "home": "CRY",
+    "away": "LIV",
+    "date": "2026-11-07T15:00:00.000Z"
+   },
+   {
+    "week": 10,
+    "home": "SUN",
+    "away": "CHE",
+    "date": "2026-11-07T15:00:00.000Z"
+   },
+   {
+    "week": 10,
+    "home": "IPS",
+    "away": "BOU",
+    "date": "2026-11-07T15:00:00.000Z"
+   },
+   {
+    "week": 10,
+    "home": "BHA",
+    "away": "BRE",
+    "date": "2026-11-07T15:00:00.000Z"
+   },
+   {
+    "week": 10,
+    "home": "MUN",
+    "away": "AVL",
+    "date": "2026-11-07T15:00:00.000Z"
+   },
+   {
+    "week": 11,
+    "home": "CHE",
+    "away": "LEE",
+    "date": "2026-11-21T15:00:00.000Z"
+   },
+   {
+    "week": 11,
+    "home": "MCI",
+    "away": "FUL",
+    "date": "2026-11-21T15:00:00.000Z"
+   },
+   {
+    "week": 11,
+    "home": "AVL",
+    "away": "SUN",
+    "date": "2026-11-21T15:00:00.000Z"
+   },
+   {
+    "week": 11,
+    "home": "LIV",
+    "away": "MUN",
+    "date": "2026-11-21T15:00:00.000Z"
+   },
+   {
+    "week": 11,
+    "home": "HUL",
+    "away": "BHA",
+    "date": "2026-11-21T15:00:00.000Z"
+   },
+   {
+    "week": 11,
+    "home": "BOU",
+    "away": "NFO",
+    "date": "2026-11-21T15:00:00.000Z"
+   },
+   {
+    "week": 11,
+    "home": "TOT",
+    "away": "IPS",
+    "date": "2026-11-21T15:00:00.000Z"
+   },
+   {
+    "week": 11,
+    "home": "BRE",
+    "away": "EVE",
+    "date": "2026-11-21T15:00:00.000Z"
+   },
+   {
+    "week": 11,
+    "home": "COV",
+    "away": "CRY",
+    "date": "2026-11-21T15:00:00.000Z"
+   },
+   {
+    "week": 11,
+    "home": "NEW",
+    "away": "ARS",
+    "date": "2026-11-21T15:00:00.000Z"
+   },
+   {
+    "week": 12,
+    "home": "LEE",
+    "away": "COV",
+    "date": "2026-11-28T15:00:00.000Z"
+   },
+   {
+    "week": 12,
+    "home": "IPS",
+    "away": "AVL",
+    "date": "2026-11-28T15:00:00.000Z"
+   },
+   {
+    "week": 12,
+    "home": "ARS",
+    "away": "MCI",
+    "date": "2026-11-28T15:00:00.000Z"
+   },
+   {
+    "week": 12,
+    "home": "MUN",
+    "away": "BRE",
+    "date": "2026-11-28T15:00:00.000Z"
+   },
+   {
+    "week": 12,
+    "home": "EVE",
+    "away": "LIV",
+    "date": "2026-11-28T15:00:00.000Z"
+   },
+   {
+    "week": 12,
+    "home": "FUL",
+    "away": "BOU",
+    "date": "2026-11-28T15:00:00.000Z"
+   },
+   {
+    "week": 12,
+    "home": "NFO",
+    "away": "CHE",
+    "date": "2026-11-28T15:00:00.000Z"
+   },
+   {
+    "week": 12,
+    "home": "BHA",
+    "away": "NEW",
+    "date": "2026-11-28T15:00:00.000Z"
+   },
+   {
+    "week": 12,
+    "home": "SUN",
+    "away": "TOT",
+    "date": "2026-11-28T15:00:00.000Z"
+   },
+   {
+    "week": 12,
+    "home": "CRY",
+    "away": "HUL",
+    "date": "2026-11-28T15:00:00.000Z"
+   },
+   {
+    "week": 13,
+    "home": "TOT",
+    "away": "FUL",
+    "date": "2026-12-02T20:00:00.000Z"
+   },
+   {
+    "week": 13,
+    "home": "LIV",
+    "away": "SUN",
+    "date": "2026-12-02T20:00:00.000Z"
+   },
+   {
+    "week": 13,
+    "home": "HUL",
+    "away": "NFO",
+    "date": "2026-12-02T20:00:00.000Z"
+   },
+   {
+    "week": 13,
+    "home": "CHE",
+    "away": "CRY",
+    "date": "2026-12-02T20:00:00.000Z"
+   },
+   {
+    "week": 13,
+    "home": "AVL",
+    "away": "EVE",
+    "date": "2026-12-02T20:00:00.000Z"
+   },
+   {
+    "week": 13,
+    "home": "BRE",
+    "away": "ARS",
+    "date": "2026-12-02T20:00:00.000Z"
+   },
+   {
+    "week": 13,
+    "home": "COV",
+    "away": "IPS",
+    "date": "2026-12-02T20:00:00.000Z"
+   },
+   {
+    "week": 13,
+    "home": "MCI",
+    "away": "LEE",
+    "date": "2026-12-02T20:00:00.000Z"
+   },
+   {
+    "week": 13,
+    "home": "NEW",
+    "away": "MUN",
+    "date": "2026-12-02T20:00:00.000Z"
+   },
+   {
+    "week": 13,
+    "home": "BOU",
+    "away": "BHA",
+    "date": "2026-12-02T20:00:00.000Z"
+   },
+   {
+    "week": 14,
+    "home": "TOT",
+    "away": "ARS",
+    "date": "2026-12-05T15:00:00.000Z"
+   },
+   {
+    "week": 14,
+    "home": "MUN",
+    "away": "COV",
+    "date": "2026-12-05T15:00:00.000Z"
+   },
+   {
+    "week": 14,
+    "home": "LEE",
+    "away": "IPS",
+    "date": "2026-12-05T15:00:00.000Z"
+   },
+   {
+    "week": 14,
+    "home": "NEW",
+    "away": "SUN",
+    "date": "2026-12-05T15:00:00.000Z"
+   },
+   {
+    "week": 14,
+    "home": "CHE",
+    "away": "LIV",
+    "date": "2026-12-05T15:00:00.000Z"
+   },
+   {
+    "week": 14,
+    "home": "BRE",
+    "away": "MCI",
+    "date": "2026-12-05T15:00:00.000Z"
+   },
+   {
+    "week": 14,
+    "home": "BOU",
+    "away": "HUL",
+    "date": "2026-12-05T15:00:00.000Z"
+   },
+   {
+    "week": 14,
+    "home": "AVL",
+    "away": "CRY",
+    "date": "2026-12-05T15:00:00.000Z"
+   },
+   {
+    "week": 14,
+    "home": "NFO",
+    "away": "BHA",
+    "date": "2026-12-05T15:00:00.000Z"
+   },
+   {
+    "week": 14,
+    "home": "EVE",
+    "away": "FUL",
+    "date": "2026-12-05T15:00:00.000Z"
+   },
+   {
+    "week": 15,
+    "home": "SUN",
+    "away": "NFO",
+    "date": "2026-12-12T15:00:00.000Z"
+   },
+   {
+    "week": 15,
+    "home": "CRY",
+    "away": "MUN",
+    "date": "2026-12-12T15:00:00.000Z"
+   },
+   {
+    "week": 15,
+    "home": "HUL",
+    "away": "TOT",
+    "date": "2026-12-12T15:00:00.000Z"
+   },
+   {
+    "week": 15,
+    "home": "BHA",
+    "away": "EVE",
+    "date": "2026-12-12T15:00:00.000Z"
+   },
+   {
+    "week": 15,
+    "home": "IPS",
+    "away": "NEW",
+    "date": "2026-12-12T15:00:00.000Z"
+   },
+   {
+    "week": 15,
+    "home": "COV",
+    "away": "AVL",
+    "date": "2026-12-12T15:00:00.000Z"
+   },
+   {
+    "week": 15,
+    "home": "ARS",
+    "away": "BOU",
+    "date": "2026-12-12T15:00:00.000Z"
+   },
+   {
+    "week": 15,
+    "home": "MCI",
+    "away": "CHE",
+    "date": "2026-12-12T15:00:00.000Z"
+   },
+   {
+    "week": 15,
+    "home": "LIV",
+    "away": "LEE",
+    "date": "2026-12-12T15:00:00.000Z"
+   },
+   {
+    "week": 15,
+    "home": "FUL",
+    "away": "BRE",
+    "date": "2026-12-12T15:00:00.000Z"
+   },
+   {
+    "week": 16,
+    "home": "LEE",
+    "away": "FUL",
+    "date": "2026-12-19T15:00:00.000Z"
+   },
+   {
+    "week": 16,
+    "home": "BHA",
+    "away": "IPS",
+    "date": "2026-12-19T15:00:00.000Z"
+   },
+   {
+    "week": 16,
+    "home": "NFO",
+    "away": "EVE",
+    "date": "2026-12-19T15:00:00.000Z"
+   },
+   {
+    "week": 16,
+    "home": "BRE",
+    "away": "NEW",
+    "date": "2026-12-19T15:00:00.000Z"
+   },
+   {
+    "week": 16,
+    "home": "MCI",
+    "away": "HUL",
+    "date": "2026-12-19T15:00:00.000Z"
+   },
+   {
+    "week": 16,
+    "home": "SUN",
+    "away": "CRY",
+    "date": "2026-12-19T15:00:00.000Z"
+   },
+   {
+    "week": 16,
+    "home": "BOU",
+    "away": "COV",
+    "date": "2026-12-19T15:00:00.000Z"
+   },
+   {
+    "week": 16,
+    "home": "ARS",
+    "away": "MUN",
+    "date": "2026-12-19T15:00:00.000Z"
+   },
+   {
+    "week": 16,
+    "home": "LIV",
+    "away": "TOT",
+    "date": "2026-12-19T15:00:00.000Z"
+   },
+   {
+    "week": 16,
+    "home": "CHE",
+    "away": "AVL",
+    "date": "2026-12-19T15:00:00.000Z"
+   },
+   {
+    "week": 17,
+    "home": "AVL",
+    "away": "LEE",
+    "date": "2026-12-26T12:30:00.000Z"
+   },
+   {
+    "week": 17,
+    "home": "EVE",
+    "away": "SUN",
+    "date": "2026-12-26T15:00:00.000Z"
+   },
+   {
+    "week": 17,
+    "home": "FUL",
+    "away": "BHA",
+    "date": "2026-12-26T15:00:00.000Z"
+   },
+   {
+    "week": 17,
+    "home": "TOT",
+    "away": "BOU",
+    "date": "2026-12-26T15:00:00.000Z"
+   },
+   {
+    "week": 17,
+    "home": "IPS",
+    "away": "BRE",
+    "date": "2026-12-26T15:00:00.000Z"
+   },
+   {
+    "week": 17,
+    "home": "HUL",
+    "away": "LIV",
+    "date": "2026-12-26T17:30:00.000Z"
+   },
+   {
+    "week": 17,
+    "home": "NEW",
+    "away": "MCI",
+    "date": "2026-12-26T20:00:00.000Z"
+   },
+   {
+    "week": 17,
+    "home": "COV",
+    "away": "CHE",
+    "date": "2026-12-27T14:00:00.000Z"
+   },
+   {
+    "week": 17,
+    "home": "MUN",
+    "away": "NFO",
+    "date": "2026-12-27T16:30:00.000Z"
+   },
+   {
+    "week": 17,
+    "home": "CRY",
+    "away": "ARS",
+    "date": "2026-12-27T19:00:00.000Z"
+   },
+   {
+    "week": 18,
+    "home": "HUL",
+    "away": "LEE",
+    "date": "2026-12-29T19:30:00.000Z"
+   },
+   {
+    "week": 18,
+    "home": "TOT",
+    "away": "BHA",
+    "date": "2026-12-29T19:30:00.000Z"
+   },
+   {
+    "week": 18,
+    "home": "EVE",
+    "away": "MCI",
+    "date": "2026-12-29T20:15:00.000Z"
+   },
+   {
+    "week": 18,
+    "home": "FUL",
+    "away": "ARS",
+    "date": "2026-12-30T19:30:00.000Z"
+   },
+   {
+    "week": 18,
+    "home": "COV",
+    "away": "BRE",
+    "date": "2026-12-30T19:30:00.000Z"
+   },
+   {
+    "week": 18,
+    "home": "NEW",
+    "away": "NFO",
+    "date": "2026-12-30T19:30:00.000Z"
+   },
+   {
+    "week": 18,
+    "home": "MUN",
+    "away": "SUN",
+    "date": "2026-12-30T19:30:00.000Z"
+   },
+   {
+    "week": 18,
+    "home": "CRY",
+    "away": "BOU",
+    "date": "2026-12-30T19:30:00.000Z"
+   },
+   {
+    "week": 18,
+    "home": "AVL",
+    "away": "LIV",
+    "date": "2026-12-30T20:15:00.000Z"
+   },
+   {
+    "week": 18,
+    "home": "IPS",
+    "away": "CHE",
+    "date": "2026-12-30T20:15:00.000Z"
+   },
+   {
+    "week": 19,
+    "home": "LEE",
+    "away": "EVE",
+    "date": "2027-01-01T20:00:00.000Z"
+   },
+   {
+    "week": 19,
+    "home": "BHA",
+    "away": "MUN",
+    "date": "2027-01-02T12:30:00.000Z"
+   },
+   {
+    "week": 19,
+    "home": "BRE",
+    "away": "CRY",
+    "date": "2027-01-02T15:00:00.000Z"
+   },
+   {
+    "week": 19,
+    "home": "ARS",
+    "away": "IPS",
+    "date": "2027-01-02T15:00:00.000Z"
+   },
+   {
+    "week": 19,
+    "home": "SUN",
+    "away": "HUL",
+    "date": "2027-01-02T15:00:00.000Z"
+   },
+   {
+    "week": 19,
+    "home": "LIV",
+    "away": "COV",
+    "date": "2027-01-02T15:00:00.000Z"
+   },
+   {
+    "week": 19,
+    "home": "NFO",
+    "away": "FUL",
+    "date": "2027-01-02T15:00:00.000Z"
+   },
+   {
+    "week": 19,
+    "home": "BOU",
+    "away": "AVL",
+    "date": "2027-01-02T17:30:00.000Z"
+   },
+   {
+    "week": 19,
+    "home": "CHE",
+    "away": "NEW",
+    "date": "2027-01-03T14:00:00.000Z"
+   },
+   {
+    "week": 19,
+    "home": "MCI",
+    "away": "TOT",
+    "date": "2027-01-03T16:30:00.000Z"
+   },
+   {
+    "week": 20,
+    "home": "ARS",
+    "away": "BRE",
+    "date": "2027-01-05T19:30:00.000Z"
+   },
+   {
+    "week": 20,
+    "home": "BHA",
+    "away": "BOU",
+    "date": "2027-01-05T19:30:00.000Z"
+   },
+   {
+    "week": 20,
+    "home": "NFO",
+    "away": "HUL",
+    "date": "2027-01-05T19:30:00.000Z"
+   },
+   {
+    "week": 20,
+    "home": "EVE",
+    "away": "AVL",
+    "date": "2027-01-05T19:30:00.000Z"
+   },
+   {
+    "week": 20,
+    "home": "SUN",
+    "away": "LIV",
+    "date": "2027-01-05T20:15:00.000Z"
+   },
+   {
+    "week": 20,
+    "home": "FUL",
+    "away": "TOT",
+    "date": "2027-01-06T19:30:00.000Z"
+   },
+   {
+    "week": 20,
+    "home": "CRY",
+    "away": "CHE",
+    "date": "2027-01-06T19:30:00.000Z"
+   },
+   {
+    "week": 20,
+    "home": "IPS",
+    "away": "COV",
+    "date": "2027-01-06T19:30:00.000Z"
+   },
+   {
+    "week": 20,
+    "home": "LEE",
+    "away": "MCI",
+    "date": "2027-01-06T20:15:00.000Z"
+   },
+   {
+    "week": 20,
+    "home": "MUN",
+    "away": "NEW",
+    "date": "2027-01-07T20:00:00.000Z"
+   },
+   {
+    "week": 21,
+    "home": "BOU",
+    "away": "IPS",
+    "date": "2027-01-16T15:00:00.000Z"
+   },
+   {
+    "week": 21,
+    "home": "MCI",
+    "away": "NFO",
+    "date": "2027-01-16T15:00:00.000Z"
+   },
+   {
+    "week": 21,
+    "home": "CHE",
+    "away": "SUN",
+    "date": "2027-01-16T15:00:00.000Z"
+   },
+   {
+    "week": 21,
+    "home": "BRE",
+    "away": "BHA",
+    "date": "2027-01-16T15:00:00.000Z"
+   },
+   {
+    "week": 21,
+    "home": "AVL",
+    "away": "MUN",
+    "date": "2027-01-16T15:00:00.000Z"
+   },
+   {
+    "week": 21,
+    "home": "TOT",
+    "away": "LEE",
+    "date": "2027-01-17T16:30:00.000Z"
+   },
+   {
+    "week": 21,
+    "home": "COV",
+    "away": "EVE",
+    "date": "2027-01-16T15:00:00.000Z"
+   },
+   {
+    "week": 21,
+    "home": "LIV",
+    "away": "CRY",
+    "date": "2027-01-16T15:00:00.000Z"
+   },
+   {
+    "week": 21,
+    "home": "HUL",
+    "away": "ARS",
+    "date": "2027-01-16T15:00:00.000Z"
+   },
+   {
+    "week": 21,
+    "home": "NEW",
+    "away": "FUL",
+    "date": "2027-01-16T15:00:00.000Z"
+   },
+   {
+    "week": 22,
+    "home": "IPS",
+    "away": "HUL",
+    "date": "2027-01-23T15:00:00.000Z"
+   },
+   {
+    "week": 22,
+    "home": "EVE",
+    "away": "BRE",
+    "date": "2027-01-23T15:00:00.000Z"
+   },
+   {
+    "week": 22,
+    "home": "SUN",
+    "away": "COV",
+    "date": "2027-01-23T15:00:00.000Z"
+   },
+   {
+    "week": 22,
+    "home": "NFO",
+    "away": "BOU",
+    "date": "2027-01-23T15:00:00.000Z"
+   },
+   {
+    "week": 22,
+    "home": "ARS",
+    "away": "NEW",
+    "date": "2027-01-23T15:00:00.000Z"
+   },
+   {
+    "week": 22,
+    "home": "LEE",
+    "away": "CHE",
+    "date": "2027-01-25T20:00:00.000Z"
+   },
+   {
+    "week": 22,
+    "home": "FUL",
+    "away": "AVL",
+    "date": "2027-01-23T15:00:00.000Z"
+   },
+   {
+    "week": 22,
+    "home": "MUN",
+    "away": "LIV",
+    "date": "2027-01-23T15:00:00.000Z"
+   },
+   {
+    "week": 22,
+    "home": "BHA",
+    "away": "MCI",
+    "date": "2027-01-23T15:00:00.000Z"
+   },
+   {
+    "week": 22,
+    "home": "CRY",
+    "away": "TOT",
+    "date": "2027-01-23T15:00:00.000Z"
+   },
+   {
+    "week": 23,
+    "home": "TOT",
+    "away": "SUN",
+    "date": "2027-01-30T15:00:00.000Z"
+   },
+   {
+    "week": 23,
+    "home": "BRE",
+    "away": "MUN",
+    "date": "2027-01-30T15:00:00.000Z"
+   },
+   {
+    "week": 23,
+    "home": "NEW",
+    "away": "BHA",
+    "date": "2027-01-30T15:00:00.000Z"
+   },
+   {
+    "week": 23,
+    "home": "HUL",
+    "away": "CRY",
+    "date": "2027-01-30T15:00:00.000Z"
+   },
+   {
+    "week": 23,
+    "home": "COV",
+    "away": "LEE",
+    "date": "2027-01-31T14:00:00.000Z"
+   },
+   {
+    "week": 23,
+    "home": "BOU",
+    "away": "FUL",
+    "date": "2027-01-30T15:00:00.000Z"
+   },
+   {
+    "week": 23,
+    "home": "CHE",
+    "away": "NFO",
+    "date": "2027-01-30T15:00:00.000Z"
+   },
+   {
+    "week": 23,
+    "home": "LIV",
+    "away": "EVE",
+    "date": "2027-01-30T15:00:00.000Z"
+   },
+   {
+    "week": 23,
+    "home": "MCI",
+    "away": "ARS",
+    "date": "2027-01-30T15:00:00.000Z"
+   },
+   {
+    "week": 23,
+    "home": "AVL",
+    "away": "IPS",
+    "date": "2027-01-30T15:00:00.000Z"
+   },
+   {
+    "week": 24,
+    "home": "ARS",
+    "away": "LIV",
+    "date": "2027-02-06T15:00:00.000Z"
+   },
+   {
+    "week": 24,
+    "home": "BHA",
+    "away": "HUL",
+    "date": "2027-02-06T15:00:00.000Z"
+   },
+   {
+    "week": 24,
+    "home": "SUN",
+    "away": "AVL",
+    "date": "2027-02-06T15:00:00.000Z"
+   },
+   {
+    "week": 24,
+    "home": "CRY",
+    "away": "COV",
+    "date": "2027-02-06T15:00:00.000Z"
+   },
+   {
+    "week": 24,
+    "home": "IPS",
+    "away": "TOT",
+    "date": "2027-02-06T15:00:00.000Z"
+   },
+   {
+    "week": 24,
+    "home": "EVE",
+    "away": "NEW",
+    "date": "2027-02-06T15:00:00.000Z"
+   },
+   {
+    "week": 24,
+    "home": "FUL",
+    "away": "MCI",
+    "date": "2027-02-06T15:00:00.000Z"
+   },
+   {
+    "week": 24,
+    "home": "LEE",
+    "away": "BOU",
+    "date": "2027-02-05T20:00:00.000Z"
+   },
+   {
+    "week": 24,
+    "home": "MUN",
+    "away": "CHE",
+    "date": "2027-02-06T15:00:00.000Z"
+   },
+   {
+    "week": 24,
+    "home": "NFO",
+    "away": "BRE",
+    "date": "2027-02-06T15:00:00.000Z"
+   },
+   {
+    "week": 25,
+    "home": "EVE",
+    "away": "LEE",
+    "date": "2027-02-10T19:30:00.000Z"
+   },
+   {
+    "week": 25,
+    "home": "COV",
+    "away": "LIV",
+    "date": "2027-02-10T20:00:00.000Z"
+   },
+   {
+    "week": 25,
+    "home": "HUL",
+    "away": "SUN",
+    "date": "2027-02-10T20:00:00.000Z"
+   },
+   {
+    "week": 25,
+    "home": "AVL",
+    "away": "BOU",
+    "date": "2027-02-10T20:00:00.000Z"
+   },
+   {
+    "week": 25,
+    "home": "CRY",
+    "away": "BRE",
+    "date": "2027-02-10T20:00:00.000Z"
+   },
+   {
+    "week": 25,
+    "home": "NEW",
+    "away": "CHE",
+    "date": "2027-02-10T20:00:00.000Z"
+   },
+   {
+    "week": 25,
+    "home": "FUL",
+    "away": "NFO",
+    "date": "2027-02-10T20:00:00.000Z"
+   },
+   {
+    "week": 25,
+    "home": "TOT",
+    "away": "MCI",
+    "date": "2027-02-10T20:00:00.000Z"
+   },
+   {
+    "week": 25,
+    "home": "MUN",
+    "away": "BHA",
+    "date": "2027-02-10T20:00:00.000Z"
+   },
+   {
+    "week": 25,
+    "home": "IPS",
+    "away": "ARS",
+    "date": "2027-02-10T20:00:00.000Z"
+   },
+   {
+    "week": 26,
+    "home": "MCI",
+    "away": "NEW",
+    "date": "2027-02-20T15:00:00.000Z"
+   },
+   {
+    "week": 26,
+    "home": "BOU",
+    "away": "CRY",
+    "date": "2027-02-20T15:00:00.000Z"
+   },
+   {
+    "week": 26,
+    "home": "BRE",
+    "away": "COV",
+    "date": "2027-02-20T15:00:00.000Z"
+   },
+   {
+    "week": 26,
+    "home": "CHE",
+    "away": "IPS",
+    "date": "2027-02-20T15:00:00.000Z"
+   },
+   {
+    "week": 26,
+    "home": "LIV",
+    "away": "HUL",
+    "date": "2027-02-20T15:00:00.000Z"
+   },
+   {
+    "week": 26,
+    "home": "ARS",
+    "away": "FUL",
+    "date": "2027-02-20T15:00:00.000Z"
+   },
+   {
+    "week": 26,
+    "home": "NFO",
+    "away": "MUN",
+    "date": "2027-02-20T15:00:00.000Z"
+   },
+   {
+    "week": 26,
+    "home": "BHA",
+    "away": "TOT",
+    "date": "2027-02-20T15:00:00.000Z"
+   },
+   {
+    "week": 26,
+    "home": "SUN",
+    "away": "EVE",
+    "date": "2027-02-20T15:00:00.000Z"
+   },
+   {
+    "week": 26,
+    "home": "LEE",
+    "away": "AVL",
+    "date": "2027-02-20T15:00:00.000Z"
+   },
+   {
+    "week": 27,
+    "home": "CRY",
+    "away": "SUN",
+    "date": "2027-02-27T15:00:00.000Z"
+   },
+   {
+    "week": 27,
+    "home": "MUN",
+    "away": "ARS",
+    "date": "2027-02-27T15:00:00.000Z"
+   },
+   {
+    "week": 27,
+    "home": "IPS",
+    "away": "BHA",
+    "date": "2027-02-27T15:00:00.000Z"
+   },
+   {
+    "week": 27,
+    "home": "COV",
+    "away": "BOU",
+    "date": "2027-02-27T15:00:00.000Z"
+   },
+   {
+    "week": 27,
+    "home": "EVE",
+    "away": "NFO",
+    "date": "2027-02-27T15:00:00.000Z"
+   },
+   {
+    "week": 27,
+    "home": "FUL",
+    "away": "LEE",
+    "date": "2027-02-26T20:00:00.000Z"
+   },
+   {
+    "week": 27,
+    "home": "AVL",
+    "away": "CHE",
+    "date": "2027-02-27T15:00:00.000Z"
+   },
+   {
+    "week": 27,
+    "home": "TOT",
+    "away": "LIV",
+    "date": "2027-02-27T15:00:00.000Z"
+   },
+   {
+    "week": 27,
+    "home": "NEW",
+    "away": "BRE",
+    "date": "2027-02-27T15:00:00.000Z"
+   },
+   {
+    "week": 27,
+    "home": "HUL",
+    "away": "MCI",
+    "date": "2027-02-27T15:00:00.000Z"
+   },
+   {
+    "week": 28,
+    "home": "NFO",
+    "away": "NEW",
+    "date": "2027-03-03T20:00:00.000Z"
+   },
+   {
+    "week": 28,
+    "home": "BOU",
+    "away": "TOT",
+    "date": "2027-03-03T20:00:00.000Z"
+   },
+   {
+    "week": 28,
+    "home": "MCI",
+    "away": "EVE",
+    "date": "2027-03-03T20:00:00.000Z"
+   },
+   {
+    "week": 28,
+    "home": "ARS",
+    "away": "CRY",
+    "date": "2027-03-03T20:00:00.000Z"
+   },
+   {
+    "week": 28,
+    "home": "LEE",
+    "away": "HUL",
+    "date": "2027-03-03T20:00:00.000Z"
+   },
+   {
+    "week": 28,
+    "home": "SUN",
+    "away": "MUN",
+    "date": "2027-03-03T20:00:00.000Z"
+   },
+   {
+    "week": 28,
+    "home": "LIV",
+    "away": "AVL",
+    "date": "2027-03-03T20:00:00.000Z"
+   },
+   {
+    "week": 28,
+    "home": "BHA",
+    "away": "FUL",
+    "date": "2027-03-03T20:00:00.000Z"
+   },
+   {
+    "week": 28,
+    "home": "BRE",
+    "away": "IPS",
+    "date": "2027-03-03T20:00:00.000Z"
+   },
+   {
+    "week": 28,
+    "home": "CHE",
+    "away": "COV",
+    "date": "2027-03-03T20:00:00.000Z"
+   },
+   {
+    "week": 29,
+    "home": "LEE",
+    "away": "BHA",
+    "date": "2027-03-13T15:00:00.000Z"
+   },
+   {
+    "week": 29,
+    "home": "TOT",
+    "away": "NFO",
+    "date": "2027-03-13T15:00:00.000Z"
+   },
+   {
+    "week": 29,
+    "home": "CRY",
+    "away": "FUL",
+    "date": "2027-03-13T15:00:00.000Z"
+   },
+   {
+    "week": 29,
+    "home": "LIV",
+    "away": "IPS",
+    "date": "2027-03-13T15:00:00.000Z"
+   },
+   {
+    "week": 29,
+    "home": "COV",
+    "away": "MCI",
+    "date": "2027-03-13T15:00:00.000Z"
+   },
+   {
+    "week": 29,
+    "home": "BOU",
+    "away": "NEW",
+    "date": "2027-03-13T15:00:00.000Z"
+   },
+   {
+    "week": 29,
+    "home": "CHE",
+    "away": "ARS",
+    "date": "2027-03-13T15:00:00.000Z"
+   },
+   {
+    "week": 29,
+    "home": "AVL",
+    "away": "HUL",
+    "date": "2027-03-13T15:00:00.000Z"
+   },
+   {
+    "week": 29,
+    "home": "MUN",
+    "away": "EVE",
+    "date": "2027-03-13T15:00:00.000Z"
+   },
+   {
+    "week": 29,
+    "home": "SUN",
+    "away": "BRE",
+    "date": "2027-03-13T15:00:00.000Z"
+   },
+   {
+    "week": 30,
+    "home": "BRE",
+    "away": "BOU",
+    "date": "2027-03-20T15:00:00.000Z"
+   },
+   {
+    "week": 30,
+    "home": "BHA",
+    "away": "COV",
+    "date": "2027-03-20T15:00:00.000Z"
+   },
+   {
+    "week": 30,
+    "home": "MCI",
+    "away": "MUN",
+    "date": "2027-03-20T15:00:00.000Z"
+   },
+   {
+    "week": 30,
+    "home": "IPS",
+    "away": "CRY",
+    "date": "2027-03-20T15:00:00.000Z"
+   },
+   {
+    "week": 30,
+    "home": "ARS",
+    "away": "SUN",
+    "date": "2027-03-20T15:00:00.000Z"
+   },
+   {
+    "week": 30,
+    "home": "FUL",
+    "away": "LIV",
+    "date": "2027-03-20T15:00:00.000Z"
+   },
+   {
+    "week": 30,
+    "home": "HUL",
+    "away": "CHE",
+    "date": "2027-03-20T15:00:00.000Z"
+   },
+   {
+    "week": 30,
+    "home": "NFO",
+    "away": "AVL",
+    "date": "2027-03-20T15:00:00.000Z"
+   },
+   {
+    "week": 30,
+    "home": "EVE",
+    "away": "TOT",
+    "date": "2027-03-20T15:00:00.000Z"
+   },
+   {
+    "week": 30,
+    "home": "NEW",
+    "away": "LEE",
+    "date": "2027-03-20T15:00:00.000Z"
+   },
+   {
+    "week": 31,
+    "home": "SUN",
+    "away": "IPS",
+    "date": "2027-04-10T14:00:00.000Z"
+   },
+   {
+    "week": 31,
+    "home": "LEE",
+    "away": "NFO",
+    "date": "2027-04-10T14:00:00.000Z"
+   },
+   {
+    "week": 31,
+    "home": "MUN",
+    "away": "HUL",
+    "date": "2027-04-10T14:00:00.000Z"
+   },
+   {
+    "week": 31,
+    "home": "CHE",
+    "away": "FUL",
+    "date": "2027-04-10T14:00:00.000Z"
+   },
+   {
+    "week": 31,
+    "home": "LIV",
+    "away": "NEW",
+    "date": "2027-04-10T14:00:00.000Z"
+   },
+   {
+    "week": 31,
+    "home": "COV",
+    "away": "ARS",
+    "date": "2027-04-10T14:00:00.000Z"
+   },
+   {
+    "week": 31,
+    "home": "BOU",
+    "away": "MCI",
+    "date": "2027-04-10T14:00:00.000Z"
+   },
+   {
+    "week": 31,
+    "home": "CRY",
+    "away": "EVE",
+    "date": "2027-04-10T14:00:00.000Z"
+   },
+   {
+    "week": 31,
+    "home": "TOT",
+    "away": "BRE",
+    "date": "2027-04-10T14:00:00.000Z"
+   },
+   {
+    "week": 31,
+    "home": "AVL",
+    "away": "BHA",
+    "date": "2027-04-10T14:00:00.000Z"
+   },
+   {
+    "week": 32,
+    "home": "BHA",
+    "away": "CHE",
+    "date": "2027-04-17T14:00:00.000Z"
+   },
+   {
+    "week": 32,
+    "home": "FUL",
+    "away": "SUN",
+    "date": "2027-04-17T14:00:00.000Z"
+   },
+   {
+    "week": 32,
+    "home": "BRE",
+    "away": "LEE",
+    "date": "2027-04-17T14:00:00.000Z"
+   },
+   {
+    "week": 32,
+    "home": "NFO",
+    "away": "LIV",
+    "date": "2027-04-17T14:00:00.000Z"
+   },
+   {
+    "week": 32,
+    "home": "HUL",
+    "away": "COV",
+    "date": "2027-04-17T14:00:00.000Z"
+   },
+   {
+    "week": 32,
+    "home": "ARS",
+    "away": "AVL",
+    "date": "2027-04-17T14:00:00.000Z"
+   },
+   {
+    "week": 32,
+    "home": "IPS",
+    "away": "MUN",
+    "date": "2027-04-17T14:00:00.000Z"
+   },
+   {
+    "week": 32,
+    "home": "MCI",
+    "away": "CRY",
+    "date": "2027-04-17T14:00:00.000Z"
+   },
+   {
+    "week": 32,
+    "home": "NEW",
+    "away": "TOT",
+    "date": "2027-04-17T14:00:00.000Z"
+   },
+   {
+    "week": 32,
+    "home": "EVE",
+    "away": "BOU",
+    "date": "2027-04-17T14:00:00.000Z"
+   },
+   {
+    "week": 33,
+    "home": "CHE",
+    "away": "MCI",
+    "date": "2027-04-24T14:00:00.000Z"
+   },
+   {
+    "week": 33,
+    "home": "BOU",
+    "away": "ARS",
+    "date": "2027-04-24T14:00:00.000Z"
+   },
+   {
+    "week": 33,
+    "home": "TOT",
+    "away": "HUL",
+    "date": "2027-04-24T14:00:00.000Z"
+   },
+   {
+    "week": 33,
+    "home": "MUN",
+    "away": "CRY",
+    "date": "2027-04-24T14:00:00.000Z"
+   },
+   {
+    "week": 33,
+    "home": "EVE",
+    "away": "BHA",
+    "date": "2027-04-24T14:00:00.000Z"
+   },
+   {
+    "week": 33,
+    "home": "NFO",
+    "away": "SUN",
+    "date": "2027-04-24T14:00:00.000Z"
+   },
+   {
+    "week": 33,
+    "home": "NEW",
+    "away": "IPS",
+    "date": "2027-04-24T14:00:00.000Z"
+   },
+   {
+    "week": 33,
+    "home": "AVL",
+    "away": "COV",
+    "date": "2027-04-24T14:00:00.000Z"
+   },
+   {
+    "week": 33,
+    "home": "BRE",
+    "away": "FUL",
+    "date": "2027-04-24T14:00:00.000Z"
+   },
+   {
+    "week": 33,
+    "home": "LEE",
+    "away": "LIV",
+    "date": "2027-04-24T14:00:00.000Z"
+   },
+   {
+    "week": 34,
+    "home": "SUN",
+    "away": "NEW",
+    "date": "2027-05-01T14:00:00.000Z"
+   },
+   {
+    "week": 34,
+    "home": "BHA",
+    "away": "NFO",
+    "date": "2027-05-01T14:00:00.000Z"
+   },
+   {
+    "week": 34,
+    "home": "COV",
+    "away": "MUN",
+    "date": "2027-05-01T14:00:00.000Z"
+   },
+   {
+    "week": 34,
+    "home": "HUL",
+    "away": "BOU",
+    "date": "2027-05-01T14:00:00.000Z"
+   },
+   {
+    "week": 34,
+    "home": "MCI",
+    "away": "BRE",
+    "date": "2027-05-01T14:00:00.000Z"
+   },
+   {
+    "week": 34,
+    "home": "FUL",
+    "away": "EVE",
+    "date": "2027-05-01T14:00:00.000Z"
+   },
+   {
+    "week": 34,
+    "home": "LIV",
+    "away": "CHE",
+    "date": "2027-05-01T14:00:00.000Z"
+   },
+   {
+    "week": 34,
+    "home": "ARS",
+    "away": "TOT",
+    "date": "2027-05-01T14:00:00.000Z"
+   },
+   {
+    "week": 34,
+    "home": "CRY",
+    "away": "AVL",
+    "date": "2027-05-01T14:00:00.000Z"
+   },
+   {
+    "week": 34,
+    "home": "IPS",
+    "away": "LEE",
+    "date": "2027-05-01T14:00:00.000Z"
+   },
+   {
+    "week": 35,
+    "home": "MCI",
+    "away": "LIV",
+    "date": "2027-05-08T14:00:00.000Z"
+   },
+   {
+    "week": 35,
+    "home": "LEE",
+    "away": "ARS",
+    "date": "2027-05-08T14:00:00.000Z"
+   },
+   {
+    "week": 35,
+    "home": "FUL",
+    "away": "IPS",
+    "date": "2027-05-08T14:00:00.000Z"
+   },
+   {
+    "week": 35,
+    "home": "NFO",
+    "away": "CRY",
+    "date": "2027-05-08T14:00:00.000Z"
+   },
+   {
+    "week": 35,
+    "home": "BRE",
+    "away": "AVL",
+    "date": "2027-05-08T14:00:00.000Z"
+   },
+   {
+    "week": 35,
+    "home": "NEW",
+    "away": "COV",
+    "date": "2027-05-08T14:00:00.000Z"
+   },
+   {
+    "week": 35,
+    "home": "BHA",
+    "away": "SUN",
+    "date": "2027-05-08T14:00:00.000Z"
+   },
+   {
+    "week": 35,
+    "home": "TOT",
+    "away": "CHE",
+    "date": "2027-05-08T14:00:00.000Z"
+   },
+   {
+    "week": 35,
+    "home": "EVE",
+    "away": "HUL",
+    "date": "2027-05-08T14:00:00.000Z"
+   },
+   {
+    "week": 35,
+    "home": "BOU",
+    "away": "MUN",
+    "date": "2027-05-08T14:00:00.000Z"
+   },
+   {
+    "week": 36,
+    "home": "HUL",
+    "away": "FUL",
+    "date": "2027-05-15T14:00:00.000Z"
+   },
+   {
+    "week": 36,
+    "home": "MUN",
+    "away": "LEE",
+    "date": "2027-05-15T14:00:00.000Z"
+   },
+   {
+    "week": 36,
+    "home": "CRY",
+    "away": "BHA",
+    "date": "2027-05-15T14:00:00.000Z"
+   },
+   {
+    "week": 36,
+    "home": "AVL",
+    "away": "NEW",
+    "date": "2027-05-15T14:00:00.000Z"
+   },
+   {
+    "week": 36,
+    "home": "CHE",
+    "away": "EVE",
+    "date": "2027-05-15T14:00:00.000Z"
+   },
+   {
+    "week": 36,
+    "home": "COV",
+    "away": "TOT",
+    "date": "2027-05-15T14:00:00.000Z"
+   },
+   {
+    "week": 36,
+    "home": "SUN",
+    "away": "BOU",
+    "date": "2027-05-15T14:00:00.000Z"
+   },
+   {
+    "week": 36,
+    "home": "LIV",
+    "away": "BRE",
+    "date": "2027-05-15T14:00:00.000Z"
+   },
+   {
+    "week": 36,
+    "home": "IPS",
+    "away": "MCI",
+    "date": "2027-05-15T14:00:00.000Z"
+   },
+   {
+    "week": 36,
+    "home": "ARS",
+    "away": "NFO",
+    "date": "2027-05-15T14:00:00.000Z"
+   },
+   {
+    "week": 37,
+    "home": "BRE",
+    "away": "HUL",
+    "date": "2027-05-23T14:00:00.000Z"
+   },
+   {
+    "week": 37,
+    "home": "NEW",
+    "away": "CRY",
+    "date": "2027-05-23T14:00:00.000Z"
+   },
+   {
+    "week": 37,
+    "home": "TOT",
+    "away": "MUN",
+    "date": "2027-05-23T14:00:00.000Z"
+   },
+   {
+    "week": 37,
+    "home": "LEE",
+    "away": "SUN",
+    "date": "2027-05-23T14:00:00.000Z"
+   },
+   {
+    "week": 37,
+    "home": "BHA",
+    "away": "LIV",
+    "date": "2027-05-23T14:00:00.000Z"
+   },
+   {
+    "week": 37,
+    "home": "NFO",
+    "away": "IPS",
+    "date": "2027-05-23T14:00:00.000Z"
+   },
+   {
+    "week": 37,
+    "home": "BOU",
+    "away": "CHE",
+    "date": "2027-05-23T14:00:00.000Z"
+   },
+   {
+    "week": 37,
+    "home": "FUL",
+    "away": "COV",
+    "date": "2027-05-23T14:00:00.000Z"
+   },
+   {
+    "week": 37,
+    "home": "EVE",
+    "away": "ARS",
+    "date": "2027-05-23T14:00:00.000Z"
+   },
+   {
+    "week": 37,
+    "home": "MCI",
+    "away": "AVL",
+    "date": "2027-05-23T14:00:00.000Z"
+   },
+   {
+    "week": 38,
+    "home": "IPS",
+    "away": "EVE",
+    "date": "2027-05-30T15:00:00.000Z"
+   },
+   {
+    "week": 38,
+    "home": "ARS",
+    "away": "BHA",
+    "date": "2027-05-30T15:00:00.000Z"
+   },
+   {
+    "week": 38,
+    "home": "LIV",
+    "away": "BOU",
+    "date": "2027-05-30T15:00:00.000Z"
+   },
+   {
+    "week": 38,
+    "home": "COV",
+    "away": "NFO",
+    "date": "2027-05-30T15:00:00.000Z"
+   },
+   {
+    "week": 38,
+    "home": "AVL",
+    "away": "TOT",
+    "date": "2027-05-30T15:00:00.000Z"
+   },
+   {
+    "week": 38,
+    "home": "HUL",
+    "away": "NEW",
+    "date": "2027-05-30T15:00:00.000Z"
+   },
+   {
+    "week": 38,
+    "home": "MUN",
+    "away": "FUL",
+    "date": "2027-05-30T15:00:00.000Z"
+   },
+   {
+    "week": 38,
+    "home": "SUN",
+    "away": "MCI",
+    "date": "2027-05-30T15:00:00.000Z"
+   },
+   {
+    "week": 38,
+    "home": "CHE",
+    "away": "BRE",
+    "date": "2027-05-30T15:00:00.000Z"
+   },
+   {
+    "week": 38,
+    "home": "CRY",
+    "away": "LEE",
+    "date": "2027-05-30T15:00:00.000Z"
+   }
+  ],
+  "odds": {
+   "AVL_LEE": {
+    "books": [
+     {
+      "name": "Bet365",
+      "odds": [
+       2.15,
+       3.5,
+       3.25
+      ]
+     },
+     {
+      "name": "Paddy Power",
+      "odds": [
+       2.15,
+       3.4,
+       3.2
+      ]
+     },
+     {
+      "name": "Sky Bet",
+      "odds": [
+       2.15,
+       3.4,
+       3.2
+      ]
+     },
+     {
+      "name": "Betfred",
+      "odds": [
+       2.2,
+       3.5,
+       3.2
+      ]
+     },
+     {
+      "name": "BetVictor",
+      "odds": [
+       2.15,
+       3.4,
+       3.2
+      ]
+     }
+    ],
+    "chance": [
+     44,
+     27,
+     29
+    ],
+    "date": "2026-12-26T12:30:00.000Z"
+   },
+   "EVE_SUN": {
+    "books": [
+     {
+      "name": "Bet365",
+      "odds": [
+       1.85,
+       3.5,
+       4.33
+      ]
+     },
+     {
+      "name": "Paddy Power",
+      "odds": [
+       1.85,
+       3.4,
+       4.33
+      ]
+     },
+     {
+      "name": "Sky Bet",
+      "odds": [
+       1.85,
+       3.3,
+       4.33
+      ]
+     },
+     {
+      "name": "Betfred",
+      "odds": [
+       1.9,
+       3.4,
+       4.33
+      ]
+     },
+     {
+      "name": "BetVictor",
+      "odds": [
+       1.83,
+       3.4,
+       4.2
+      ]
+     }
+    ],
+    "chance": [
+     51,
+     27,
+     22
+    ],
+    "date": "2026-12-26T15:00:00.000Z"
+   },
+   "FUL_BHA": {
+    "books": [
+     {
+      "name": "Bet365",
+      "odds": [
+       3.9,
+       3.7,
+       1.91
+      ]
+     },
+     {
+      "name": "Paddy Power",
+      "odds": [
+       4,
+       3.6,
+       1.85
+      ]
+     },
+     {
+      "name": "Sky Bet",
+      "odds": [
+       4,
+       3.6,
+       1.83
+      ]
+     },
+     {
+      "name": "Betfred",
+      "odds": [
+       3.75,
+       3.75,
+       1.9
+      ]
+     },
+     {
+      "name": "BetVictor",
+      "odds": [
+       3.8,
+       3.6,
+       1.87
+      ]
+     }
+    ],
+    "chance": [
+     24,
+     26,
+     50
+    ],
+    "date": "2026-12-26T15:00:00.000Z"
+   },
+   "IPS_BRE": {
+    "books": [
+     {
+      "name": "Bet365",
+      "odds": [
+       4.75,
+       4.1,
+       1.65
+      ]
+     },
+     {
+      "name": "Paddy Power",
+      "odds": [
+       4.5,
+       4,
+       1.67
+      ]
+     },
+     {
+      "name": "Sky Bet",
+      "odds": [
+       4.5,
+       4,
+       1.67
+      ]
+     },
+     {
+      "name": "Betfred",
+      "odds": [
+       4.6,
+       4,
+       1.7
+      ]
+     },
+     {
+      "name": "BetVictor",
+      "odds": [
+       4.5,
+       4,
+       1.67
+      ]
+     }
+    ],
+    "chance": [
+     21,
+     23,
+     56
+    ],
+    "date": "2026-12-26T15:00:00.000Z"
+   },
+   "TOT_BOU": {
+    "books": [
+     {
+      "name": "Bet365",
+      "odds": [
+       2.25,
+       3.6,
+       3
+      ]
+     },
+     {
+      "name": "Paddy Power",
+      "odds": [
+       2.2,
+       3.4,
+       3
+      ]
+     },
+     {
+      "name": "Sky Bet",
+      "odds": [
+       2.2,
+       3.4,
+       3
+      ]
+     },
+     {
+      "name": "Betfred",
+      "odds": [
+       2.25,
+       3.5,
+       3.1
+      ]
+     },
+     {
+      "name": "BetVictor",
+      "odds": [
+       2.2,
+       3.5,
+       3
+      ]
+     }
+    ],
+    "chance": [
+     42,
+     27,
+     31
+    ],
+    "date": "2026-12-26T15:00:00.000Z"
+   },
+   "HUL_LIV": {
+    "books": [
+     {
+      "name": "Bet365",
+      "odds": [
+       5.5,
+       4.5,
+       1.57
+      ]
+     },
+     {
+      "name": "Paddy Power",
+      "odds": [
+       5.5,
+       4.4,
+       1.5
+      ]
+     },
+     {
+      "name": "Sky Bet",
+      "odds": [
+       5.5,
+       4.33,
+       1.53
+      ]
+     },
+     {
+      "name": "Betfred",
+      "odds": [
+       5.5,
+       4.5,
+       1.53
+      ]
+     },
+     {
+      "name": "BetVictor",
+      "odds": [
+       5.5,
+       4.33,
+       1.5
+      ]
+     }
+    ],
+    "chance": [
+     17,
+     21,
+     62
+    ],
+    "date": "2026-12-26T17:30:00.000Z"
+   },
+   "NEW_MCI": {
+    "books": [
+     {
+      "name": "Bet365",
+      "odds": [
+       3.9,
+       3.9,
+       1.85
+      ]
+     },
+     {
+      "name": "Paddy Power",
+      "odds": [
+       3.8,
+       4,
+       1.8
+      ]
+     },
+     {
+      "name": "Sky Bet",
+      "odds": [
+       3.8,
+       3.9,
+       1.8
+      ]
+     },
+     {
+      "name": "Betfred",
+      "odds": [
+       3.75,
+       4,
+       1.83
+      ]
+     },
+     {
+      "name": "BetVictor",
+      "odds": [
+       3.7,
+       3.9,
+       1.83
+      ]
+     }
+    ],
+    "chance": [
+     25,
+     24,
+     51
+    ],
+    "date": "2026-12-26T20:00:00.000Z"
+   },
+   "COV_CHE": {
+    "books": [
+     {
+      "name": "Bet365",
+      "odds": [
+       4.5,
+       4.5,
+       1.65
+      ]
+     },
+     {
+      "name": "Paddy Power",
+      "odds": [
+       4.75,
+       4.2,
+       1.62
+      ]
+     },
+     {
+      "name": "Sky Bet",
+      "odds": [
+       4.6,
+       4.2,
+       1.62
+      ]
+     },
+     {
+      "name": "Betfred",
+      "odds": [
+       4.6,
+       4.33,
+       1.67
+      ]
+     },
+     {
+      "name": "BetVictor",
+      "odds": [
+       4.6,
+       4.2,
+       1.62
+      ]
+     }
+    ],
+    "chance": [
+     20,
+     22,
+     58
+    ],
+    "date": "2026-12-27T14:00:00.000Z"
+   },
+   "MUN_NFO": {
+    "books": [
+     {
+      "name": "Bet365",
+      "odds": [
+       1.95,
+       3.8,
+       3.6
+      ]
+     },
+     {
+      "name": "Paddy Power",
+      "odds": [
+       1.95,
+       3.6,
+       3.5
+      ]
+     },
+     {
+      "name": "Sky Bet",
+      "odds": [
+       2,
+       3.6,
+       3.4
+      ]
+     },
+     {
+      "name": "Betfred",
+      "odds": [
+       2.05,
+       3.6,
+       3.4
+      ]
+     },
+     {
+      "name": "BetVictor",
+      "odds": [
+       1.95,
+       3.7,
+       3.4
+      ]
+     }
+    ],
+    "chance": [
+     47,
+     25,
+     28
+    ],
+    "date": "2026-12-27T16:30:00.000Z"
+   },
+   "CRY_ARS": {
+    "books": [
+     {
+      "name": "Bet365",
+      "odds": [
+       7,
+       4.75,
+       1.44
+      ]
+     },
+     {
+      "name": "Paddy Power",
+      "odds": [
+       7,
+       4.75,
+       1.4
+      ]
+     },
+     {
+      "name": "Sky Bet",
+      "odds": [
+       7,
+       4.75,
+       1.4
+      ]
+     },
+     {
+      "name": "Betfred",
+      "odds": [
+       6.5,
+       4.6,
+       1.44
+      ]
+     },
+     {
+      "name": "BetVictor",
+      "odds": [
+       7,
+       4.6,
+       1.4
+      ]
+     }
+    ],
+    "chance": [
+     14,
+     20,
+     66
+    ],
+    "date": "2026-12-27T19:00:00.000Z"
+   }
+  },
+  "oddsAt": 1798157659725
  }
 }
