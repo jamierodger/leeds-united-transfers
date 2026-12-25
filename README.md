@@ -40,6 +40,14 @@ GitHub delays or skips many timed runs, so Cloudflare starts the update instead 
 - **Fixtures** come from the official Leeds site.
 - **Team news** for Leeds and the next opponent is read from each club's own site first (the manager's press conference), then BBC Sport and Sports Mole for gaps. It is read with fixed rules in `src/matchday.mjs`, never by AI. Opponents' news pages are in `config/opponents.json`.
 
+- **TV**: channels from Live Football On TV's Leeds page, read every six hours.
+- **Referee**: the Premier League's weekly list, then the club's own article. His Leeds record comes from Football-Data.co.uk's results files.
+- **Fan votes**: `worker/votes.js` keeps one small counter per match in a Cloudflare Durable Object (free plan). It stores a random device number and the vote, nothing else. Predictions shut at kick-off; man of the match opens 1 hour 45 minutes after it.
+
+## Transfer window and track record
+
+Window dates are in `config/windows.json`: add the next window there when the Premier League confirms it. Outlets are marked right when a linked move happens, and wrong if it has not happened when the window shuts or after 60 quiet days.
+
 ## League table and odds
 - **Table**: worked out in `src/league.mjs` from every result on Wikipedia's season page (CC BY-SA), then checked against Football-Data.co.uk. European and relegation places come from the same Wikipedia page.
 - **Form, season chart and comparison**: worked out from the same results. Past meetings come from Football-Data.co.uk league files back to 2020, read once.

@@ -1,5 +1,7 @@
-// Serves the website, plus one private route that lets this repository's own GitHub workflow use Cloudflare's AI,
+// Serves the website, fan votes (votes.js), plus one private route that lets this repository's own GitHub workflow use Cloudflare's AI,
 // and a timer that starts that workflow. The timer needs a secret called GITHUB_KEY, set in Cloudflare, never here.
+import { vote } from './votes.js';
+export { Votes } from './votes.js';
 const ISS = 'https://token.actions.githubusercontent.com', REPO = 'jamierodger/leeds-united-transfers';
 const MODELS = ['@cf/google/gemma-4-26b-a4b-it', '@cf/zai-org/glm-4.7-flash'];
 const bytes = s => Uint8Array.from(atob(s.replace(/-/g, '+').replace(/_/g, '/')), c => c.charCodeAt(0)), json = s => JSON.parse(new TextDecoder().decode(bytes(s)));
@@ -25,6 +27,7 @@ export default {
   async scheduled(event, env) { console.log(await tick(env)); },
   async fetch(req, env) {
     const path = new URL(req.url).pathname;
+    if (path.startsWith('/votes/')) return vote(req, env).catch(e => { console.log('Votes: ' + e.message); return Response.json({ error: 'Voting is not working right now' }, { status: 503 }); });
     if (path !== '/ai/brief') return env.ASSETS.fetch(req);
     if (req.method !== 'POST') return new Response('Not found', { status: 404 });
     if (!await allowed((req.headers.get('authorization') || '').replace(/^Bearer /, ''))) return new Response('Not allowed', { status: 403 });

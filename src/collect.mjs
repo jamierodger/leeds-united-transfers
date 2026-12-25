@@ -7,6 +7,8 @@ import { build } from './score.mjs';
 import { updateMatchday, matchdayView } from './matchday.mjs';
 import { updateLeague, leagueView } from './league.mjs';
 import { updateSeason, seasonView, loansOut } from './season.mjs';
+import { updateDetails, addDetails } from './details.mjs';
+import { windowView, recordView } from './window.mjs';
 import { writeBrief } from './brief.mjs';
 import { updateSquad, readWikiSquad, key } from './squad.mjs';
 import { learnResults, spotOutlets, useFoundOutlets, sourceNotes } from './learn.mjs';
@@ -111,6 +113,7 @@ export async function run(state, { f = fetch, now = Date.now(), log = console.lo
   for (const { items } of results) for (const i of items || []) if (i.ai) gist.set(i.url, (i.body || i.desc).slice(0, 700));
   await updateMatchday(state, results.flatMap(r => (r.items || []).map(i => ({ ...i, source: r.s.name }))), { f, now, log });
   await updateLeague(state, { f, now, log }).catch(e => log('✗ League: ' + e.message));
+  await updateDetails(state, { f, now, log }).catch(e => log('✗ Match details: ' + e.message));
   state.reports = state.reports.filter(r => now - new Date(r.date) < 120 * DAY);
   state.sources = [...sources.feeds.map(s => ({ id: s.id, name: s.name, site: s.site, note: s.note || '', reliability: s.reliability, auto: true, ...health[s.id], ...sourceNotes(state, s.name) })), ...sources.links.map(s => ({ ...s, auto: false, ...sourceNotes(state, s.name) })),
     ...Object.values(state.found).filter(e => e.active).map(e => ({ id: slug(e.name), name: e.name, found: true, seen: e.seen, auto: false, ...sourceNotes(state, e.name) }))];
@@ -122,7 +125,7 @@ export async function run(state, { f = fetch, now = Date.now(), log = console.lo
 export async function collect(opts) {
   const state = JSON.parse(await readFile(STATE, 'utf8').catch(e => { if (e.code === 'ENOENT') return '{}'; throw e; }));
   const gist = new Map(); await run(state, { ...opts, gist });
-  const view = () => ({ ...build(state, Date.now()), matchday: matchdayView(state, Date.now()), league: leagueView(state, Date.now()), season: seasonView(state, Date.now()), brief: state.brief ? { at: state.brief.at, overall: state.brief.overall, points: state.brief.points, stories: state.brief.stories } : null });
+  const view = () => { const now = Date.now(), league = leagueView(state, now), season = seasonView(state, now); return { ...build(state, now), matchday: addDetails(state, matchdayView(state, now), league, now), league, season, window: windowView(season.deals, season.loans, now), record: recordView(state), brief: state.brief ? { at: state.brief.at, overall: state.brief.overall, points: state.brief.points, stories: state.brief.stories } : null }; };
   await writeBrief(state, view(), { gist }).catch(e => console.log('✗ AI summary: ' + e.message));
   await save(STATE, state); await save(OUT, view());
   return state;

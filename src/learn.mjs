@@ -1,22 +1,26 @@
 // Learning from each run: (1) how often each outlet turns out right, (2) outlets it had not heard of before.
+import { counts, lastClosed } from './window.mjs';
 import { norm, slug, reliability, baseReliability, setLearned, setFound, isKnownOutlet, looksLikeOutlet } from './extract.mjs';
 const DAY = 864e5, EXPECT = { Medical: 0.9, 'Deal agreed': 0.9, Bid: 0.5, Talks: 0.4 }; // how often a claim at this stage should come true
 const TYPE = { joined: 'in', left: 'out', loaned: 'out' };
 
 // Compare every settled story with what each outlet claimed. Ratings move slowly, and never by more than 15 points.
 export function learnResults(state, now) {
-  const T = state.track ??= {}, S = state.settled ??= {}, by = {};
-  for (const r of state.reports) for (const p of r.players) if (!p.done && !r.opinion && r.origin !== 'Leeds United (official)') (by[p.id + '|' + p.dir] ??= []).push({ ...r, ...p });
+  const T = state.track ??= {}, S = state.settled ??= {}, V = state.verdicts ??= [], by = {}, shutAt = +new Date(lastClosed(now)?.closes ?? NaN);
+  for (const r of state.reports) for (const p of r.players) if (counts(r, p)) (by[p.id + '|' + p.dir] ??= []).push({ ...r, ...p });
   for (const [k, reps] of Object.entries(by)) {
     const [id, dir] = k.split('|'), name = norm(state.players[id]?.name ?? id), last = Math.max(...reps.map(r => +new Date(r.date)));
-    const move = (state.moves || []).find(m => TYPE[m.type] === dir && norm(m.name) === name && new Date(m.date) >= last - 3 * DAY), quiet = now - last > 60 * DAY;
-    if (!move && !quiet) continue;
+    const move = (state.moves || []).find(m => TYPE[m.type] === dir && norm(m.name) === name && new Date(m.date) >= last - 3 * DAY), quiet = now - last > 60 * DAY,
+      // Once a window shuts, links made before then are settled. Outgoing ones wait longer, as some leagues abroad shut later.
+      shut = shutAt && last < shutAt && now > shutAt + (dir === 'in' ? 3 : 14) * DAY && !reps.some(r => /\bsummer\b|next season|end of the season|pre-?contract/i.test(r.title));
+    if (!move && !quiet && !shut) continue;
     const best = {};
-    for (const r of reps) { if (move && new Date(r.date) > new Date(move.date) - DAY / 2) continue; const e = EXPECT[r.stage] ?? 0.2; if (!best[r.origin] || e > best[r.origin].e) best[r.origin] = { e, club: r.club }; }
+    for (const r of reps) { if (move && new Date(r.date) > new Date(move.date) - DAY / 2) continue; const e = EXPECT[r.stage] ?? 0.2; if (!best[r.origin] || e > best[r.origin].e) best[r.origin] = { e, club: r.club, url: r.url }; }
     for (const [o, b] of Object.entries(best)) {
       const s = o + '|' + k; if (S[s]) continue; S[s] = now;
       const right = !!move && !(dir === 'out' && move.club && b.club && norm(move.club) !== norm(b.club)), t = T[o] ??= { n: 0, right: 0, delta: 0 };
       t.n++; if (right) t.right++; t.delta += (right ? 1 : 0) - b.e;
+      V.unshift({ outlet: o, player: state.players[id]?.name ?? id, dir, club: b.club || null, url: b.url, right, at: new Date(now).toISOString(), ...(move && { went: move.club || null }) }); V.length = Math.min(V.length, 200);
     }
   }
   for (const [k, t] of Object.entries(S)) if (now - t > 200 * DAY) delete S[k];

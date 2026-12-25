@@ -68,7 +68,7 @@ export async function updateLeague(state, { f = fetch, now = Date.now(), log = (
   if (!L.names) return;
   await step('Results check', async () => {
     const rows = parseCsv(await readPage(`https://www.football-data.co.uk/mmz4281/${S.short}/E0.csv`, f)); let added = 0, fixed = 0; L.played ??= {};
-    for (const r of rows) { const h = codeOf(r.HomeTeam, L.names), a = codeOf(r.AwayTeam, L.names); if (!h || !a || !/^\d+$/.test(r.FTHG) || !/^\d+$/.test(r.FTAG)) continue; const k = h + '_' + a, v = [+r.FTHG, +r.FTAG], w = L.results[k]; if (!w) added++; else if (w[0] !== v[0] || w[1] !== v[1]) fixed++; L.results[k] = v; if (r.Date) L.played[k] = ukTime(isoDay(r.Date), r.Time); }
+    for (const r of rows) { const h = codeOf(r.HomeTeam, L.names), a = codeOf(r.AwayTeam, L.names); if (!h || !a || !/^\d+$/.test(r.FTHG) || !/^\d+$/.test(r.FTAG)) continue; const k = h + '_' + a, v = [+r.FTHG, +r.FTAG], w = L.results[k]; if (!w) added++; else if (w[0] !== v[0] || w[1] !== v[1]) fixed++; L.results[k] = v; if (r.Referee) (L.refs ??= {})[k] = r.Referee; if (r.Date) L.played[k] = ukTime(isoDay(r.Date), r.Time); }
     return `${rows.length} compared, ${added} added, ${fixed} corrected`;
   });
   await step('Game weeks', async () => {
@@ -81,10 +81,11 @@ export async function updateLeague(state, { f = fetch, now = Date.now(), log = (
     return `${Object.keys(L.odds).length} matches`;
   });
   // Past league meetings with this season's clubs. Finished seasons never change, so each file is read once.
-  L.past ??= { done: [], games: [] }; const y = +S.dash.slice(0, 4), us0 = codeOf('Leeds United', L.names), todo = [1, 2, 3, 4, 5, 6].flatMap(n => ['E0', 'E1'].map(d => `${String(y - n).slice(2)}${String(y - n + 1).slice(2)}/${d}`)).filter(k => !L.past.done.includes(k));
+  if (L.past?.v !== 2) L.past = { v: 2, done: [], games: [] }; // version 2 also keeps the referee
+  const y = +S.dash.slice(0, 4), us0 = codeOf('Leeds United', L.names), todo = [1, 2, 3, 4, 5, 6].flatMap(n => ['E0', 'E1'].map(d => `${String(y - n).slice(2)}${String(y - n + 1).slice(2)}/${d}`)).filter(k => !L.past.done.includes(k));
   if (todo.length) await step('Past meetings', async () => {
     for (const k of todo) { const rows = parseCsv(await readPage(`https://www.football-data.co.uk/mmz4281/${k}.csv`, f), k.slice(5)); if (rows.length < 300) throw new Error(`${k} looks incomplete`);
-      for (const r of rows) { const h = codeOf(r.HomeTeam, L.names), a = codeOf(r.AwayTeam, L.names); if (!h || !a || (h !== us0 && a !== us0) || !/^\d+$/.test(r.FTHG)) continue; const home = h === us0; L.past.games.push({ opp: home ? a : h, date: ukTime(isoDay(r.Date), r.Time), home, us: +(home ? r.FTHG : r.FTAG), them: +(home ? r.FTAG : r.FTHG), comp: k.endsWith('E0') ? 'Premier League' : 'Championship' }); }
+      for (const r of rows) { const h = codeOf(r.HomeTeam, L.names), a = codeOf(r.AwayTeam, L.names); if (!h || !a || (h !== us0 && a !== us0) || !/^\d+$/.test(r.FTHG)) continue; const home = h === us0; L.past.games.push({ opp: home ? a : h, date: ukTime(isoDay(r.Date), r.Time), home, us: +(home ? r.FTHG : r.FTAG), them: +(home ? r.FTAG : r.FTHG), comp: k.endsWith('E0') ? 'Premier League' : 'Championship', ref: r.Referee || null }); }
       L.past.done.push(k); }
     return `${L.past.games.length} games`;
   });
