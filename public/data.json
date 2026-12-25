@@ -581,7 +581,7 @@
   }
  ],
  "moves": [],
- "updated": "2026-12-25T21:10:27.146Z",
+ "updated": "2026-12-25T21:39:08.207Z",
  "seeded": false,
  "players": [
   {
@@ -3187,7 +3187,7 @@
    "auto": true,
    "status": "ok",
    "count": 0,
-   "lastOk": "2026-12-25T21:10:27.146Z",
+   "lastOk": "2026-12-25T21:39:08.207Z",
    "rating": 1,
    "change": 0,
    "judged": 0,
@@ -3202,7 +3202,7 @@
    "auto": true,
    "status": "ok",
    "count": 20,
-   "lastOk": "2026-12-25T21:10:27.146Z",
+   "lastOk": "2026-12-25T21:39:08.207Z",
    "rating": 0.85,
    "change": 0,
    "judged": 0,
@@ -3232,7 +3232,7 @@
    "auto": true,
    "status": "ok",
    "count": 10,
-   "lastOk": "2026-12-25T21:10:27.146Z",
+   "lastOk": "2026-12-25T21:39:08.207Z",
    "rating": 0.5,
    "change": 0,
    "judged": 0,
@@ -3247,7 +3247,7 @@
    "auto": true,
    "status": "ok",
    "count": 94,
-   "lastOk": "2026-12-25T21:10:27.146Z",
+   "lastOk": "2026-12-25T21:39:08.207Z",
    "rating": 0.3,
    "change": 0,
    "judged": 0,
@@ -3262,7 +3262,7 @@
    "auto": true,
    "status": "ok",
    "count": 97,
-   "lastOk": "2026-12-25T21:10:27.146Z",
+   "lastOk": "2026-12-25T21:39:08.207Z",
    "rating": 0.35,
    "change": 0,
    "judged": 0,
@@ -3277,7 +3277,7 @@
    "auto": true,
    "status": "ok",
    "count": 15,
-   "lastOk": "2026-12-25T21:10:27.146Z",
+   "lastOk": "2026-12-25T21:39:08.207Z",
    "rating": 0.9,
    "change": 0,
    "judged": 0,
@@ -3292,7 +3292,7 @@
    "auto": true,
    "status": "ok",
    "count": 4,
-   "lastOk": "2026-12-25T21:10:27.146Z",
+   "lastOk": "2026-12-25T21:39:08.207Z",
    "rating": 0.88,
    "change": 0,
    "judged": 0,
@@ -3307,7 +3307,7 @@
    "auto": true,
    "status": "ok",
    "count": 20,
-   "lastOk": "2026-12-25T21:10:27.146Z",
+   "lastOk": "2026-12-25T21:39:08.207Z",
    "rating": 0.85,
    "change": 0,
    "judged": 0,
@@ -3322,7 +3322,7 @@
    "auto": true,
    "status": "ok",
    "count": 25,
-   "lastOk": "2026-12-25T21:10:27.146Z",
+   "lastOk": "2026-12-25T21:39:08.207Z",
    "rating": 0.6,
    "change": 0,
    "judged": 0,
@@ -3384,7 +3384,8 @@
    "venue": "Villa Park, Birmingham",
    "comp": "Premier League",
    "date": "2026-12-26T12:30:00.000Z",
-   "tbc": false
+   "tbc": false,
+   "id": "2026-12-26-aston-villa"
   },
   "fixtures": [
    {
@@ -3393,7 +3394,8 @@
     "venue": "Villa Park, Birmingham",
     "comp": "Premier League",
     "date": "2026-12-26T12:30:00.000Z",
-    "tbc": false
+    "tbc": false,
+    "id": "2026-12-26-aston-villa"
    },
    {
     "opponent": "Hull City",
@@ -3401,7 +3403,8 @@
     "venue": "MKM Stadium, Hull",
     "comp": "Premier League",
     "date": "2026-12-29T19:30:00.000Z",
-    "tbc": false
+    "tbc": false,
+    "id": "2026-12-29-hull-city"
    },
    {
     "opponent": "Everton",
@@ -3409,7 +3412,8 @@
     "venue": "Elland Road, Leeds, West Yorkshire",
     "comp": "Premier League",
     "date": "2027-01-01T20:00:00.000Z",
-    "tbc": false
+    "tbc": false,
+    "id": "2027-01-01-everton"
    },
    {
     "opponent": "Manchester City",
@@ -3417,7 +3421,8 @@
     "venue": "Elland Road, Leeds, West Yorkshire",
     "comp": "Premier League",
     "date": "2027-01-06T20:15:00.000Z",
-    "tbc": false
+    "tbc": false,
+    "id": "2027-01-06-manchester-city"
    },
    {
     "opponent": "Crystal Palace",
@@ -3425,7 +3430,8 @@
     "venue": "Elland Road, Leeds, West Yorkshire",
     "comp": "Emirates FA Cup",
     "date": "2027-01-09T17:45:00.000Z",
-    "tbc": false
+    "tbc": false,
+    "id": "2027-01-09-crystal-palace"
    },
    {
     "opponent": "Tottenham Hotspur",
@@ -3433,7 +3439,8 @@
     "venue": "Tottenham Hotspur Stadium, London",
     "comp": "Premier League",
     "date": "2027-01-17T16:30:00.000Z",
-    "tbc": false
+    "tbc": false,
+    "id": "2027-01-17-tottenham-hotspur"
    },
    {
     "opponent": "Chelsea",
@@ -3441,7 +3448,8 @@
     "venue": "Elland Road, Leeds, West Yorkshire",
     "comp": "Premier League",
     "date": "2027-01-25T20:00:00.000Z",
-    "tbc": false
+    "tbc": false,
+    "id": "2027-01-25-chelsea"
    },
    {
     "opponent": "Coventry",
@@ -3449,7 +3457,8 @@
     "venue": "Coventry Building Society Arena, Coventry, West Midlands",
     "comp": "Premier League",
     "date": "2027-01-31T14:00:00.000Z",
-    "tbc": false
+    "tbc": false,
+    "id": "2027-01-31-coventry"
    }
   ],
   "leeds": {
@@ -3589,7 +3598,29 @@
     }
    ]
   },
-  "checked": "2026-12-25T21:10:27.146Z"
+  "checked": "2026-12-25T21:39:08.207Z",
+  "tvAt": null,
+  "officials": {
+   "referee": "Robert Jones",
+   "var": "Paul Tierney",
+   "by": "Leeds United (official)",
+   "url": "https://www.leedsunited.com/en/news/officials-announced-for-aston-villa-trip",
+   "leeds": {
+    "p": 6,
+    "w": 2,
+    "d": 1,
+    "l": 3
+   }
+  },
+  "last": {
+   "id": "2026-12-19-fulham",
+   "opponent": "Fulham",
+   "home": true,
+   "date": "2026-12-19T15:00:00.000Z",
+   "comp": "Premier League",
+   "us": 3,
+   "them": 0
+  }
  },
  "league": {
   "preview": {
@@ -4454,7 +4485,7 @@
     ]
    }
   ],
-  "at": "2026-12-25T21:10:27.146Z",
+  "at": "2026-12-25T21:39:08.207Z",
   "week": {
    "no": 17,
    "matches": [
@@ -4578,7 +4609,7 @@
     27,
     29
    ],
-   "at": "2026-12-25T21:10:27.146Z"
+   "at": "2026-12-25T21:39:08.207Z"
   }
  },
  "season": {
@@ -5118,7 +5149,154 @@
     "until": "8 January 2027"
    }
   ],
-  "at": "2026-12-25T21:10:27.146Z"
+  "at": "2026-12-25T21:39:08.207Z"
+ },
+ "window": {
+  "name": "January 2027",
+  "opens": "2027-01-01T00:00:00Z",
+  "closes": "2027-02-01T23:00:00Z",
+  "deals": [],
+  "spent": {
+   "n": 0,
+   "sum": 0,
+   "hidden": 0
+  },
+  "got": {
+   "n": 0,
+   "sum": 0,
+   "hidden": 0
+  },
+  "prev": {
+   "name": "Summer 2026",
+   "spent": {
+    "n": 8,
+    "sum": 87500000,
+    "hidden": 1
+   },
+   "got": {
+    "n": 22,
+    "sum": 23500000,
+    "hidden": 1
+   }
+  },
+  "ending": [
+   {
+    "name": "Coban Bird",
+    "club": "Hebburn Town",
+    "until": "27 December 2026"
+   },
+   {
+    "name": "Reuben Lopata-White",
+    "club": "Altrincham",
+    "until": "2 January 2027"
+   },
+   {
+    "name": "Luke Matykiewicz",
+    "club": "Dorking Wanderers",
+    "until": "8 January 2027"
+   },
+   {
+    "name": "Jacob Render",
+    "club": "Darlington",
+    "until": "16 January 2027"
+   }
+  ]
+ },
+ "record": {
+  "outlets": [
+   {
+    "name": "MOT Leeds News",
+    "right": 0,
+    "judged": 0,
+    "open": 5,
+    "rating": 30
+   },
+   {
+    "name": "Daily Mail",
+    "right": 0,
+    "judged": 0,
+    "open": 3,
+    "rating": 55
+   },
+   {
+    "name": "Sky Sports",
+    "right": 0,
+    "judged": 0,
+    "open": 2,
+    "rating": 85
+   },
+   {
+    "name": "Bild",
+    "right": 0,
+    "judged": 0,
+    "open": 2,
+    "rating": 70
+   },
+   {
+    "name": "TEAMtalk",
+    "right": 0,
+    "judged": 0,
+    "open": 2,
+    "rating": 35
+   },
+   {
+    "name": "Sports Mole",
+    "right": 0,
+    "judged": 0,
+    "open": 2,
+    "rating": 35
+   },
+   {
+    "name": "NUFC Blog",
+    "right": 0,
+    "judged": 0,
+    "open": 2,
+    "rating": 25
+   },
+   {
+    "name": "Record",
+    "right": 0,
+    "judged": 0,
+    "open": 1,
+    "rating": 60
+   },
+   {
+    "name": "Tuttosport",
+    "right": 0,
+    "judged": 0,
+    "open": 1,
+    "rating": 50
+   },
+   {
+    "name": "Football Insider",
+    "right": 0,
+    "judged": 0,
+    "open": 1,
+    "rating": 30
+   },
+   {
+    "name": "Foot En France",
+    "right": 0,
+    "judged": 0,
+    "open": 1,
+    "rating": 25
+   },
+   {
+    "name": "Footy-Africa",
+    "right": 0,
+    "judged": 0,
+    "open": 1,
+    "rating": 25
+   },
+   {
+    "name": "Sebastien Vidal",
+    "right": 0,
+    "judged": 0,
+    "open": 1,
+    "rating": 25
+   }
+  ],
+  "verdicts": []
  },
  "brief": {
   "at": "2026-12-25T20:13:57.424Z",

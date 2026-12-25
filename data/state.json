@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T21:10:27.146Z",
+ "updated": "2026-12-25T21:39:08.207Z",
  "reports": [
   {
    "title": "Leeds United in line for unexpected capital gain – Transfer cash boost for Whites",
@@ -4465,7 +4465,7 @@
    "auto": true,
    "status": "ok",
    "count": 0,
-   "lastOk": "2026-12-25T21:10:27.146Z",
+   "lastOk": "2026-12-25T21:39:08.207Z",
    "rating": 1,
    "change": 0,
    "judged": 0,
@@ -4480,7 +4480,7 @@
    "auto": true,
    "status": "ok",
    "count": 20,
-   "lastOk": "2026-12-25T21:10:27.146Z",
+   "lastOk": "2026-12-25T21:39:08.207Z",
    "rating": 0.85,
    "change": 0,
    "judged": 0,
@@ -4510,7 +4510,7 @@
    "auto": true,
    "status": "ok",
    "count": 10,
-   "lastOk": "2026-12-25T21:10:27.146Z",
+   "lastOk": "2026-12-25T21:39:08.207Z",
    "rating": 0.5,
    "change": 0,
    "judged": 0,
@@ -4525,7 +4525,7 @@
    "auto": true,
    "status": "ok",
    "count": 94,
-   "lastOk": "2026-12-25T21:10:27.146Z",
+   "lastOk": "2026-12-25T21:39:08.207Z",
    "rating": 0.3,
    "change": 0,
    "judged": 0,
@@ -4540,7 +4540,7 @@
    "auto": true,
    "status": "ok",
    "count": 97,
-   "lastOk": "2026-12-25T21:10:27.146Z",
+   "lastOk": "2026-12-25T21:39:08.207Z",
    "rating": 0.35,
    "change": 0,
    "judged": 0,
@@ -4555,7 +4555,7 @@
    "auto": true,
    "status": "ok",
    "count": 15,
-   "lastOk": "2026-12-25T21:10:27.146Z",
+   "lastOk": "2026-12-25T21:39:08.207Z",
    "rating": 0.9,
    "change": 0,
    "judged": 0,
@@ -4570,7 +4570,7 @@
    "auto": true,
    "status": "ok",
    "count": 4,
-   "lastOk": "2026-12-25T21:10:27.146Z",
+   "lastOk": "2026-12-25T21:39:08.207Z",
    "rating": 0.88,
    "change": 0,
    "judged": 0,
@@ -4585,7 +4585,7 @@
    "auto": true,
    "status": "ok",
    "count": 20,
-   "lastOk": "2026-12-25T21:10:27.146Z",
+   "lastOk": "2026-12-25T21:39:08.207Z",
    "rating": 0.85,
    "change": 0,
    "judged": 0,
@@ -4600,7 +4600,7 @@
    "auto": true,
    "status": "ok",
    "count": 25,
-   "lastOk": "2026-12-25T21:10:27.146Z",
+   "lastOk": "2026-12-25T21:39:08.207Z",
    "rating": 0.6,
    "change": 0,
    "judged": 0,
@@ -5590,7 +5590,7 @@
     "tbc": false
    }
   ],
-  "fixturesAt": 1798233027146,
+  "fixturesAt": 1798234748207,
   "lastMatch": 1797699300000,
   "next": "2026-12-26T12:30:00.000ZAston Villa",
   "squad": [
@@ -6366,7 +6366,7 @@
    "19": "down",
    "20": "down"
   },
-  "at": 1798233027146,
+  "at": 1798234748207,
   "fixtures": [
    {
     "week": 1,
@@ -9151,7 +9151,7 @@
     "date": "2026-12-27T19:00:00.000Z"
    }
   },
-  "oddsAt": 1798233027146,
+  "oddsAt": 1798234748207,
   "played": {
    "ARS_COV": "2026-08-21T19:00:00.000Z",
    "HUL_MUN": "2026-08-22T11:30:00.000Z",
@@ -9315,6 +9315,7 @@
    "CHE_AVL": "2026-12-21T20:00:00.000Z"
   },
   "past": {
+   "v": 2,
    "done": [
     "2526/E0",
     "2526/E1",
@@ -9336,7 +9337,8 @@
      "home": true,
      "us": 1,
      "them": 0,
-     "comp": "Premier League"
+     "comp": "Premier League",
+     "ref": "C Kavanagh"
     },
     {
      "opp": "ARS",
@@ -9344,7 +9346,8 @@
      "home": false,
      "us": 0,
      "them": 5,
-     "comp": "Premier League"
+     "comp": "Premier League",
+     "ref": "J Gillett"
     },
     {
      "opp": "NEW",
@@ -9352,7 +9355,8 @@
      "home": true,
      "us": 0,
      "them": 0,
-     "comp": "Premier League"
+     "comp": "Premier League",
+     "ref": "P Bankes"
     },
     {
      "opp": "FUL",
@@ -9360,7 +9364,8 @@
      "home": false,
      "us": 0,
      "them": 1,
-     "comp": "Premier League"
+     "comp": "Premier League",
+     "ref": "C Pawson"
     },
     {
      "opp": "BOU",
@@ -9368,7 +9373,8 @@
      "home": true,
      "us": 2,
      "them": 2,
-     "comp": "Premier League"
+     "comp": "Premier League",
+     "ref": "M Oliver"
     },
     {
      "opp": "TOT",
@@ -9376,7 +9382,8 @@
      "home": true,
      "us": 1,
      "them": 2,
-     "comp": "Premier League"
+     "comp": "Premier League",
+     "ref": "T Bramall"
     },
     {
      "opp": "BHA",
@@ -9384,7 +9391,8 @@
      "home": false,
      "us": 0,
      "them": 3,
-     "comp": "Premier League"
+     "comp": "Premier League",
+     "ref": "M Oliver"
     },
     {
      "opp": "NFO",
@@ -9392,7 +9400,8 @@
      "home": false,
      "us": 1,
      "them": 3,
-     "comp": "Premier League"
+     "comp": "Premier League",
+     "ref": "J Gillett"
     },
     {
      "opp": "AVL",
@@ -9400,7 +9409,8 @@
      "home": true,
      "us": 1,
      "them": 2,
-     "comp": "Premier League"
+     "comp": "Premier League",
+     "ref": "R Jones"
     },
     {
      "opp": "MCI",
@@ -9408,7 +9418,8 @@
      "home": false,
      "us": 2,
      "them": 3,
-     "comp": "Premier League"
+     "comp": "Premier League",
+     "ref": "P Bankes"
     },
     {
      "opp": "CHE",
@@ -9416,7 +9427,8 @@
      "home": true,
      "us": 3,
      "them": 1,
-     "comp": "Premier League"
+     "comp": "Premier League",
+     "ref": "D England"
     },
     {
      "opp": "LIV",
@@ -9424,7 +9436,8 @@
      "home": true,
      "us": 3,
      "them": 3,
-     "comp": "Premier League"
+     "comp": "Premier League",
+     "ref": "A Taylor"
     },
     {
      "opp": "BRE",
@@ -9432,7 +9445,8 @@
      "home": false,
      "us": 1,
      "them": 1,
-     "comp": "Premier League"
+     "comp": "Premier League",
+     "ref": "J Brooks"
     },
     {
      "opp": "CRY",
@@ -9440,7 +9454,8 @@
      "home": true,
      "us": 4,
      "them": 1,
-     "comp": "Premier League"
+     "comp": "Premier League",
+     "ref": "T Bramall"
     },
     {
      "opp": "SUN",
@@ -9448,7 +9463,8 @@
      "home": false,
      "us": 1,
      "them": 1,
-     "comp": "Premier League"
+     "comp": "Premier League",
+     "ref": "T Harrington"
     },
     {
      "opp": "LIV",
@@ -9456,7 +9472,8 @@
      "home": false,
      "us": 0,
      "them": 0,
-     "comp": "Premier League"
+     "comp": "Premier League",
+     "ref": "C Kavanagh"
     },
     {
      "opp": "MUN",
@@ -9464,7 +9481,8 @@
      "home": true,
      "us": 1,
      "them": 1,
-     "comp": "Premier League"
+     "comp": "Premier League",
+     "ref": "J Gillett"
     },
     {
      "opp": "NEW",
@@ -9472,7 +9490,8 @@
      "home": false,
      "us": 3,
      "them": 4,
-     "comp": "Premier League"
+     "comp": "Premier League",
+     "ref": "M Salisbury"
     },
     {
      "opp": "FUL",
@@ -9480,7 +9499,8 @@
      "home": true,
      "us": 1,
      "them": 0,
-     "comp": "Premier League"
+     "comp": "Premier League",
+     "ref": "C Kavanagh"
     },
     {
      "opp": "EVE",
@@ -9488,7 +9508,8 @@
      "home": false,
      "us": 1,
      "them": 1,
-     "comp": "Premier League"
+     "comp": "Premier League",
+     "ref": "S Hooper"
     },
     {
      "opp": "ARS",
@@ -9496,7 +9517,8 @@
      "home": true,
      "us": 0,
      "them": 4,
-     "comp": "Premier League"
+     "comp": "Premier League",
+     "ref": "S Attwell"
     },
     {
      "opp": "NFO",
@@ -9504,7 +9526,8 @@
      "home": true,
      "us": 3,
      "them": 1,
-     "comp": "Premier League"
+     "comp": "Premier League",
+     "ref": "P Bankes"
     },
     {
      "opp": "CHE",
@@ -9512,7 +9535,8 @@
      "home": false,
      "us": 2,
      "them": 2,
-     "comp": "Premier League"
+     "comp": "Premier League",
+     "ref": "R Jones"
     },
     {
      "opp": "AVL",
@@ -9520,7 +9544,8 @@
      "home": false,
      "us": 1,
      "them": 1,
-     "comp": "Premier League"
+     "comp": "Premier League",
+     "ref": "M Oliver"
     },
     {
      "opp": "MCI",
@@ -9528,7 +9553,8 @@
      "home": true,
      "us": 0,
      "them": 1,
-     "comp": "Premier League"
+     "comp": "Premier League",
+     "ref": "P Bankes"
     },
     {
      "opp": "SUN",
@@ -9536,7 +9562,8 @@
      "home": true,
      "us": 0,
      "them": 1,
-     "comp": "Premier League"
+     "comp": "Premier League",
+     "ref": "S Attwell"
     },
     {
      "opp": "CRY",
@@ -9544,7 +9571,8 @@
      "home": false,
      "us": 0,
      "them": 0,
-     "comp": "Premier League"
+     "comp": "Premier League",
+     "ref": "T Bramall"
     },
     {
      "opp": "BRE",
@@ -9552,7 +9580,8 @@
      "home": true,
      "us": 0,
      "them": 0,
-     "comp": "Premier League"
+     "comp": "Premier League",
+     "ref": "J Gillett"
     },
     {
      "opp": "MUN",
@@ -9560,7 +9589,8 @@
      "home": false,
      "us": 2,
      "them": 1,
-     "comp": "Premier League"
+     "comp": "Premier League",
+     "ref": "P Tierney"
     },
     {
      "opp": "BOU",
@@ -9568,7 +9598,8 @@
      "home": false,
      "us": 2,
      "them": 2,
-     "comp": "Premier League"
+     "comp": "Premier League",
+     "ref": "M Salisbury"
     },
     {
      "opp": "TOT",
@@ -9576,7 +9607,8 @@
      "home": false,
      "us": 1,
      "them": 1,
-     "comp": "Premier League"
+     "comp": "Premier League",
+     "ref": "J Gillett"
     },
     {
      "opp": "BHA",
@@ -9584,7 +9616,8 @@
      "home": true,
      "us": 1,
      "them": 0,
-     "comp": "Premier League"
+     "comp": "Premier League",
+     "ref": "M Oliver"
     },
     {
      "opp": "HUL",
@@ -9592,7 +9625,8 @@
      "home": true,
      "us": 2,
      "them": 0,
-     "comp": "Championship"
+     "comp": "Championship",
+     "ref": "G Ward"
     },
     {
      "opp": "COV",
@@ -9600,7 +9634,8 @@
      "home": true,
      "us": 3,
      "them": 0,
-     "comp": "Championship"
+     "comp": "Championship",
+     "ref": "G Ward"
     },
     {
      "opp": "SUN",
@@ -9608,7 +9643,8 @@
      "home": false,
      "us": 2,
      "them": 2,
-     "comp": "Championship"
+     "comp": "Championship",
+     "ref": "T Robinson"
     },
     {
      "opp": "HUL",
@@ -9616,7 +9652,8 @@
      "home": false,
      "us": 3,
      "them": 3,
-     "comp": "Championship"
+     "comp": "Championship",
+     "ref": "A Backhouse"
     },
     {
      "opp": "COV",
@@ -9624,7 +9661,8 @@
      "home": false,
      "us": 2,
      "them": 0,
-     "comp": "Championship"
+     "comp": "Championship",
+     "ref": "D Whitestone"
     },
     {
      "opp": "SUN",
@@ -9632,7 +9670,8 @@
      "home": true,
      "us": 2,
      "them": 1,
-     "comp": "Championship"
+     "comp": "Championship",
+     "ref": "S Attwell"
     },
     {
      "opp": "IPS",
@@ -9640,7 +9679,8 @@
      "home": false,
      "us": 4,
      "them": 3,
-     "comp": "Championship"
+     "comp": "Championship",
+     "ref": "R Madley"
     },
     {
      "opp": "HUL",
@@ -9648,7 +9688,8 @@
      "home": false,
      "us": 0,
      "them": 0,
-     "comp": "Championship"
+     "comp": "Championship",
+     "ref": "S Martin"
     },
     {
      "opp": "SUN",
@@ -9656,7 +9697,8 @@
      "home": false,
      "us": 0,
      "them": 1,
-     "comp": "Championship"
+     "comp": "Championship",
+     "ref": "D Whitestone"
     },
     {
      "opp": "COV",
@@ -9664,7 +9706,8 @@
      "home": true,
      "us": 1,
      "them": 1,
-     "comp": "Championship"
+     "comp": "Championship",
+     "ref": "G Eltringham"
     },
     {
      "opp": "IPS",
@@ -9672,7 +9715,8 @@
      "home": true,
      "us": 4,
      "them": 0,
-     "comp": "Championship"
+     "comp": "Championship",
+     "ref": "S Martin"
     },
     {
      "opp": "HUL",
@@ -9680,7 +9724,8 @@
      "home": true,
      "us": 3,
      "them": 1,
-     "comp": "Championship"
+     "comp": "Championship",
+     "ref": "J Smith"
     },
     {
      "opp": "COV",
@@ -9688,7 +9733,8 @@
      "home": false,
      "us": 1,
      "them": 2,
-     "comp": "Championship"
+     "comp": "Championship",
+     "ref": "T Nield"
     },
     {
      "opp": "SUN",
@@ -9696,7 +9742,8 @@
      "home": true,
      "us": 0,
      "them": 0,
-     "comp": "Championship"
+     "comp": "Championship",
+     "ref": "T Robinson"
     },
     {
      "opp": "CHE",
@@ -9704,7 +9751,8 @@
      "home": true,
      "us": 3,
      "them": 0,
-     "comp": "Premier League"
+     "comp": "Premier League",
+     "ref": "S Attwell"
     },
     {
      "opp": "BHA",
@@ -9712,7 +9760,8 @@
      "home": false,
      "us": 0,
      "them": 1,
-     "comp": "Premier League"
+     "comp": "Premier League",
+     "ref": "M Salisbury"
     },
     {
      "opp": "EVE",
@@ -9720,7 +9769,8 @@
      "home": true,
      "us": 1,
      "them": 1,
-     "comp": "Premier League"
+     "comp": "Premier League",
+     "ref": "D England"
     },
     {
      "opp": "BRE",
@@ -9728,7 +9778,8 @@
      "home": false,
      "us": 2,
      "them": 5,
-     "comp": "Premier League"
+     "comp": "Premier League",
+     "ref": "R Jones"
     },
     {
      "opp": "AVL",
@@ -9736,7 +9787,8 @@
      "home": true,
      "us": 0,
      "them": 0,
-     "comp": "Premier League"
+     "comp": "Premier League",
+     "ref": "S Attwell"
     },
     {
      "opp": "CRY",
@@ -9744,7 +9796,8 @@
      "home": false,
      "us": 1,
      "them": 2,
-     "comp": "Premier League"
+     "comp": "Premier League",
+     "ref": "P Tierney"
     },
     {
      "opp": "ARS",
@@ -9752,7 +9805,8 @@
      "home": true,
      "us": 0,
      "them": 1,
-     "comp": "Premier League"
+     "comp": "Premier League",
+     "ref": "C Kavanagh"
     },
     {
      "opp": "FUL",
@@ -9760,7 +9814,8 @@
      "home": true,
      "us": 2,
      "them": 3,
-     "comp": "Premier League"
+     "comp": "Premier League",
+     "ref": "A Taylor"
     },
     {
      "opp": "LIV",
@@ -9768,7 +9823,8 @@
      "home": false,
      "us": 2,
      "them": 1,
-     "comp": "Premier League"
+     "comp": "Premier League",
+     "ref": "M Oliver"
     },
     {
      "opp": "BOU",
@@ -9776,7 +9832,8 @@
      "home": true,
      "us": 4,
      "them": 3,
-     "comp": "Premier League"
+     "comp": "Premier League",
+     "ref": "T Harrington"
     },
     {
      "opp": "TOT",
@@ -9784,7 +9841,8 @@
      "home": false,
      "us": 3,
      "them": 4,
-     "comp": "Premier League"
+     "comp": "Premier League",
+     "ref": "M Salisbury"
     },
     {
      "opp": "MCI",
@@ -9792,7 +9850,8 @@
      "home": true,
      "us": 1,
      "them": 3,
-     "comp": "Premier League"
+     "comp": "Premier League",
+     "ref": "S Attwell"
     },
     {
      "opp": "NEW",
@@ -9800,7 +9859,8 @@
      "home": false,
      "us": 0,
      "them": 0,
-     "comp": "Premier League"
+     "comp": "Premier League",
+     "ref": "S Hooper"
     },
     {
      "opp": "AVL",
@@ -9808,7 +9868,8 @@
      "home": false,
      "us": 1,
      "them": 2,
-     "comp": "Premier League"
+     "comp": "Premier League",
+     "ref": "M Oliver"
     },
     {
      "opp": "BRE",
@@ -9816,7 +9877,8 @@
      "home": true,
      "us": 0,
      "them": 0,
-     "comp": "Premier League"
+     "comp": "Premier League",
+     "ref": "P Bankes"
     },
     {
      "opp": "NFO",
@@ -9824,7 +9886,8 @@
      "home": false,
      "us": 0,
      "them": 1,
-     "comp": "Premier League"
+     "comp": "Premier League",
+     "ref": "R Jones"
     },
     {
      "opp": "MUN",
@@ -9832,7 +9895,8 @@
      "home": false,
      "us": 2,
      "them": 2,
-     "comp": "Premier League"
+     "comp": "Premier League",
+     "ref": "S Hooper"
     },
     {
      "opp": "MUN",
@@ -9840,7 +9904,8 @@
      "home": true,
      "us": 0,
      "them": 2,
-     "comp": "Premier League"
+     "comp": "Premier League",
+     "ref": "P Tierney"
     },
     {
      "opp": "EVE",
@@ -9848,7 +9913,8 @@
      "home": false,
      "us": 0,
      "them": 1,
-     "comp": "Premier League"
+     "comp": "Premier League",
+     "ref": "A Madley"
     },
     {
      "opp": "CHE",
@@ -9856,7 +9922,8 @@
      "home": false,
      "us": 0,
      "them": 1,
-     "comp": "Premier League"
+     "comp": "Premier League",
+     "ref": "M Oliver"
     },
     {
      "opp": "BHA",
@@ -9864,7 +9931,8 @@
      "home": true,
      "us": 2,
      "them": 2,
-     "comp": "Premier League"
+     "comp": "Premier League",
+     "ref": "P Tierney"
     },
     {
      "opp": "ARS",
@@ -9872,7 +9940,8 @@
      "home": false,
      "us": 1,
      "them": 4,
-     "comp": "Premier League"
+     "comp": "Premier League",
+     "ref": "D England"
     },
     {
      "opp": "NFO",
@@ -9880,7 +9949,8 @@
      "home": true,
      "us": 2,
      "them": 1,
-     "comp": "Premier League"
+     "comp": "Premier League",
+     "ref": "R Jones"
     },
     {
      "opp": "CRY",
@@ -9888,7 +9958,8 @@
      "home": true,
      "us": 1,
      "them": 5,
-     "comp": "Premier League"
+     "comp": "Premier League",
+     "ref": "S Hooper"
     },
     {
      "opp": "LIV",
@@ -9896,7 +9967,8 @@
      "home": true,
      "us": 1,
      "them": 6,
-     "comp": "Premier League"
+     "comp": "Premier League",
+     "ref": "C Pawson"
     },
     {
      "opp": "FUL",
@@ -9904,7 +9976,8 @@
      "home": false,
      "us": 1,
      "them": 2,
-     "comp": "Premier League"
+     "comp": "Premier League",
+     "ref": "P Bankes"
     },
     {
      "opp": "BOU",
@@ -9912,7 +9985,8 @@
      "home": false,
      "us": 1,
      "them": 4,
-     "comp": "Premier League"
+     "comp": "Premier League",
+     "ref": "C Kavanagh"
     },
     {
      "opp": "MCI",
@@ -9920,7 +9994,8 @@
      "home": false,
      "us": 1,
      "them": 2,
-     "comp": "Premier League"
+     "comp": "Premier League",
+     "ref": "A Madley"
     },
     {
      "opp": "NEW",
@@ -9928,7 +10003,8 @@
      "home": true,
      "us": 2,
      "them": 2,
-     "comp": "Premier League"
+     "comp": "Premier League",
+     "ref": "S Hooper"
     },
     {
      "opp": "TOT",
@@ -9936,7 +10012,8 @@
      "home": true,
      "us": 1,
      "them": 4,
-     "comp": "Premier League"
+     "comp": "Premier League",
+     "ref": "A Taylor"
     },
     {
      "opp": "MUN",
@@ -9944,7 +10021,8 @@
      "home": false,
      "us": 1,
      "them": 5,
-     "comp": "Premier League"
+     "comp": "Premier League",
+     "ref": "P Tierney"
     },
     {
      "opp": "EVE",
@@ -9952,7 +10030,8 @@
      "home": true,
      "us": 2,
      "them": 2,
-     "comp": "Premier League"
+     "comp": "Premier League",
+     "ref": "D England"
     },
     {
      "opp": "LIV",
@@ -9960,7 +10039,8 @@
      "home": true,
      "us": 0,
      "them": 3,
-     "comp": "Premier League"
+     "comp": "Premier League",
+     "ref": "C Pawson"
     },
     {
      "opp": "NEW",
@@ -9968,7 +10048,8 @@
      "home": false,
      "us": 1,
      "them": 1,
-     "comp": "Premier League"
+     "comp": "Premier League",
+     "ref": "M Dean"
     },
     {
      "opp": "TOT",
@@ -9976,7 +10057,8 @@
      "home": false,
      "us": 1,
      "them": 2,
-     "comp": "Premier League"
+     "comp": "Premier League",
+     "ref": "A Marriner"
     },
     {
      "opp": "BHA",
@@ -9984,7 +10066,8 @@
      "home": false,
      "us": 0,
      "them": 0,
-     "comp": "Premier League"
+     "comp": "Premier League",
+     "ref": "C Pawson"
     },
     {
      "opp": "CRY",
@@ -9992,7 +10075,8 @@
      "home": true,
      "us": 1,
      "them": 0,
-     "comp": "Premier League"
+     "comp": "Premier League",
+     "ref": "K Friend"
     },
     {
      "opp": "BRE",
@@ -10000,7 +10084,8 @@
      "home": true,
      "us": 2,
      "them": 2,
-     "comp": "Premier League"
+     "comp": "Premier League",
+     "ref": "D Coote"
     },
     {
      "opp": "CHE",
@@ -10008,7 +10093,8 @@
      "home": false,
      "us": 2,
      "them": 3,
-     "comp": "Premier League"
+     "comp": "Premier League",
+     "ref": "C Kavanagh"
     },
     {
      "opp": "MCI",
@@ -10016,7 +10102,8 @@
      "home": false,
      "us": 0,
      "them": 7,
-     "comp": "Premier League"
+     "comp": "Premier League",
+     "ref": "P Tierney"
     },
     {
      "opp": "ARS",
@@ -10024,7 +10111,8 @@
      "home": true,
      "us": 1,
      "them": 4,
-     "comp": "Premier League"
+     "comp": "Premier League",
+     "ref": "A Marriner"
     },
     {
      "opp": "NEW",
@@ -10032,7 +10120,8 @@
      "home": true,
      "us": 0,
      "them": 1,
-     "comp": "Premier League"
+     "comp": "Premier League",
+     "ref": "C Kavanagh"
     },
     {
      "opp": "AVL",
@@ -10040,7 +10129,8 @@
      "home": false,
      "us": 3,
      "them": 3,
-     "comp": "Premier League"
+     "comp": "Premier League",
+     "ref": "J Gillett"
     },
     {
      "opp": "EVE",
@@ -10048,7 +10138,8 @@
      "home": false,
      "us": 0,
      "them": 3,
-     "comp": "Premier League"
+     "comp": "Premier League",
+     "ref": "G Scott"
     },
     {
      "opp": "MUN",
@@ -10056,7 +10147,8 @@
      "home": true,
      "us": 2,
      "them": 4,
-     "comp": "Premier League"
+     "comp": "Premier League",
+     "ref": "P Tierney"
     },
     {
      "opp": "LIV",
@@ -10064,7 +10156,8 @@
      "home": false,
      "us": 0,
      "them": 6,
-     "comp": "Premier League"
+     "comp": "Premier League",
+     "ref": "M Oliver"
     },
     {
      "opp": "TOT",
@@ -10072,7 +10165,8 @@
      "home": true,
      "us": 0,
      "them": 4,
-     "comp": "Premier League"
+     "comp": "Premier League",
+     "ref": "C Pawson"
     },
     {
      "opp": "AVL",
@@ -10080,7 +10174,8 @@
      "home": true,
      "us": 0,
      "them": 3,
-     "comp": "Premier League"
+     "comp": "Premier League",
+     "ref": "S Hooper"
     },
     {
      "opp": "CRY",
@@ -10088,7 +10183,8 @@
      "home": false,
      "us": 0,
      "them": 0,
-     "comp": "Premier League"
+     "comp": "Premier League",
+     "ref": "D England"
     },
     {
      "opp": "MCI",
@@ -10096,7 +10192,8 @@
      "home": true,
      "us": 0,
      "them": 4,
-     "comp": "Premier League"
+     "comp": "Premier League",
+     "ref": "P Tierney"
     },
     {
      "opp": "ARS",
@@ -10104,7 +10201,8 @@
      "home": false,
      "us": 1,
      "them": 2,
-     "comp": "Premier League"
+     "comp": "Premier League",
+     "ref": "C Kavanagh"
     },
     {
      "opp": "CHE",
@@ -10112,7 +10210,8 @@
      "home": true,
      "us": 0,
      "them": 3,
-     "comp": "Premier League"
+     "comp": "Premier League",
+     "ref": "A Taylor"
     },
     {
      "opp": "BHA",
@@ -10120,7 +10219,8 @@
      "home": true,
      "us": 1,
      "them": 1,
-     "comp": "Premier League"
+     "comp": "Premier League",
+     "ref": "M Dean"
     },
     {
      "opp": "BRE",
@@ -10128,7 +10228,8 @@
      "home": false,
      "us": 2,
      "them": 1,
-     "comp": "Premier League"
+     "comp": "Premier League",
+     "ref": "P Tierney"
     },
     {
      "opp": "LIV",
@@ -10136,7 +10237,8 @@
      "home": false,
      "us": 3,
      "them": 4,
-     "comp": "Premier League"
+     "comp": "Premier League",
+     "ref": "M Oliver"
     },
     {
      "opp": "FUL",
@@ -10144,7 +10246,8 @@
      "home": true,
      "us": 4,
      "them": 3,
-     "comp": "Premier League"
+     "comp": "Premier League",
+     "ref": "A Taylor"
     },
     {
      "opp": "MCI",
@@ -10152,7 +10255,8 @@
      "home": true,
      "us": 1,
      "them": 1,
-     "comp": "Premier League"
+     "comp": "Premier League",
+     "ref": "M Dean"
     },
     {
      "opp": "AVL",
@@ -10160,7 +10264,8 @@
      "home": false,
      "us": 3,
      "them": 0,
-     "comp": "Premier League"
+     "comp": "Premier League",
+     "ref": "P Tierney"
     },
     {
      "opp": "CRY",
@@ -10168,7 +10273,8 @@
      "home": false,
      "us": 1,
      "them": 4,
-     "comp": "Premier League"
+     "comp": "Premier League",
+     "ref": "C Kavanagh"
     },
     {
      "opp": "ARS",
@@ -10176,7 +10282,8 @@
      "home": true,
      "us": 0,
      "them": 0,
-     "comp": "Premier League"
+     "comp": "Premier League",
+     "ref": "A Taylor"
     },
     {
      "opp": "EVE",
@@ -10184,7 +10291,8 @@
      "home": false,
      "us": 1,
      "them": 0,
-     "comp": "Premier League"
+     "comp": "Premier League",
+     "ref": "C Kavanagh"
     },
     {
      "opp": "CHE",
@@ -10192,7 +10300,8 @@
      "home": false,
      "us": 1,
      "them": 3,
-     "comp": "Premier League"
+     "comp": "Premier League",
+     "ref": "K Friend"
     },
     {
      "opp": "NEW",
@@ -10200,7 +10309,8 @@
      "home": true,
      "us": 5,
      "them": 2,
-     "comp": "Premier League"
+     "comp": "Premier League",
+     "ref": "S Hooper"
     },
     {
      "opp": "MUN",
@@ -10208,7 +10318,8 @@
      "home": false,
      "us": 2,
      "them": 6,
-     "comp": "Premier League"
+     "comp": "Premier League",
+     "ref": "A Taylor"
     },
     {
      "opp": "TOT",
@@ -10216,7 +10327,8 @@
      "home": false,
      "us": 0,
      "them": 3,
-     "comp": "Premier League"
+     "comp": "Premier League",
+     "ref": "D Coote"
     },
     {
      "opp": "BHA",
@@ -10224,7 +10336,8 @@
      "home": true,
      "us": 0,
      "them": 1,
-     "comp": "Premier League"
+     "comp": "Premier League",
+     "ref": "K Friend"
     },
     {
      "opp": "NEW",
@@ -10232,7 +10345,8 @@
      "home": false,
      "us": 2,
      "them": 1,
-     "comp": "Premier League"
+     "comp": "Premier League",
+     "ref": "A Taylor"
     },
     {
      "opp": "EVE",
@@ -10240,7 +10354,8 @@
      "home": true,
      "us": 1,
      "them": 2,
-     "comp": "Premier League"
+     "comp": "Premier League",
+     "ref": "M Oliver"
     },
     {
      "opp": "CRY",
@@ -10248,7 +10363,8 @@
      "home": true,
      "us": 2,
      "them": 0,
-     "comp": "Premier League"
+     "comp": "Premier League",
+     "ref": "A Marriner"
     },
     {
      "opp": "ARS",
@@ -10256,7 +10372,8 @@
      "home": false,
      "us": 2,
      "them": 4,
-     "comp": "Premier League"
+     "comp": "Premier League",
+     "ref": "S Attwell"
     },
     {
      "opp": "AVL",
@@ -10264,7 +10381,8 @@
      "home": true,
      "us": 0,
      "them": 1,
-     "comp": "Premier League"
+     "comp": "Premier League",
+     "ref": "P Bankes"
     },
     {
      "opp": "CHE",
@@ -10272,7 +10390,8 @@
      "home": true,
      "us": 0,
      "them": 0,
-     "comp": "Premier League"
+     "comp": "Premier League",
+     "ref": "K Friend"
     },
     {
      "opp": "FUL",
@@ -10280,7 +10399,8 @@
      "home": false,
      "us": 2,
      "them": 1,
-     "comp": "Premier League"
+     "comp": "Premier League",
+     "ref": "D Coote"
     },
     {
      "opp": "MCI",
@@ -10288,7 +10408,8 @@
      "home": false,
      "us": 2,
      "them": 1,
-     "comp": "Premier League"
+     "comp": "Premier League",
+     "ref": "A Marriner"
     },
     {
      "opp": "LIV",
@@ -10296,7 +10417,8 @@
      "home": true,
      "us": 1,
      "them": 1,
-     "comp": "Premier League"
+     "comp": "Premier League",
+     "ref": "A Taylor"
     },
     {
      "opp": "MUN",
@@ -10304,7 +10426,8 @@
      "home": true,
      "us": 0,
      "them": 0,
-     "comp": "Premier League"
+     "comp": "Premier League",
+     "ref": "C Pawson"
     },
     {
      "opp": "BHA",
@@ -10312,7 +10435,8 @@
      "home": false,
      "us": 0,
      "them": 2,
-     "comp": "Premier League"
+     "comp": "Premier League",
+     "ref": "C Kavanagh"
     },
     {
      "opp": "TOT",
@@ -10320,9 +10444,172 @@
      "home": true,
      "us": 3,
      "them": 1,
-     "comp": "Premier League"
+     "comp": "Premier League",
+     "ref": "M Oliver"
     }
    ]
+  },
+  "refs": {
+   "ARS_COV": "T Bramall",
+   "HUL_MUN": "D England",
+   "EVE_CRY": "P Tierney",
+   "IPS_SUN": "F Hallam",
+   "NFO_LEE": "R Jones",
+   "BRE_TOT": "M Oliver",
+   "BHA_AVL": "P Bankes",
+   "MCI_BOU": "J Gillett",
+   "NEW_LIV": "S Attwell",
+   "FUL_CHE": "J Brooks",
+   "CRY_MCI": "A Madley",
+   "LIV_NFO": "S Barrott",
+   "BOU_EVE": "C Kavanagh",
+   "COV_HUL": "J Smith",
+   "TOT_NEW": "P Bankes",
+   "CHE_BHA": "M Oliver",
+   "LEE_BRE": "T Harrington",
+   "SUN_FUL": "M Salisbury",
+   "MUN_IPS": "C Pawson",
+   "AVL_ARS": "J Gillett",
+   "IPS_LIV": "D England",
+   "NEW_BOU": "R Jones",
+   "BRE_SUN": "T Bramall",
+   "BHA_LEE": "S Attwell",
+   "FUL_CRY": "S Barrott",
+   "MCI_COV": "P Tierney",
+   "NFO_TOT": "C Pawson",
+   "HUL_AVL": "M Oliver",
+   "EVE_MUN": "J Brooks",
+   "ARS_CHE": "C Kavanagh",
+   "AVL_NFO": "A Madley",
+   "BOU_BRE": "J Gillett",
+   "CHE_HUL": "F Hallam",
+   "CRY_IPS": "C Kavanagh",
+   "LIV_FUL": "T Bramall",
+   "TOT_EVE": "D England",
+   "SUN_ARS": "J Brooks",
+   "COV_BHA": "T Harrington",
+   "MUN_MCI": "M Oliver",
+   "LEE_NEW": "M Salisbury",
+   "BRE_CHE": "A Madley",
+   "TOT_AVL": "S Barrott",
+   "BHA_ARS": "D England",
+   "EVE_IPS": "S Attwell",
+   "NEW_HUL": "T Harrington",
+   "NFO_COV": "J Gillett",
+   "BOU_LIV": "M Oliver",
+   "LEE_CRY": "A Herczeg",
+   "MCI_SUN": "R Jones",
+   "FUL_MUN": "P Bankes",
+   "ARS_LEE": "P Tierney",
+   "AVL_BRE": "C Pawson",
+   "CHE_BOU": "S Barrott",
+   "IPS_FUL": "L Smith",
+   "SUN_BHA": "T Bramall",
+   "MUN_TOT": "S Attwell",
+   "CRY_NFO": "P Bankes",
+   "HUL_EVE": "M Salisbury",
+   "LIV_MCI": "C Kavanagh",
+   "COV_NEW": "J Brooks",
+   "EVE_CHE": "P Tierney",
+   "BRE_LIV": "J Brooks",
+   "FUL_HUL": "C Kavanagh",
+   "MCI_IPS": "F Hallam",
+   "NEW_AVL": "J Gillett",
+   "BOU_SUN": "C Pawson",
+   "BHA_CRY": "R Jones",
+   "LEE_MUN": "D England",
+   "NFO_ARS": "M Oliver",
+   "TOT_COV": "A Madley",
+   "IPS_NFO": "T Bramall",
+   "AVL_MCI": "P Bankes",
+   "ARS_EVE": "T Harrington",
+   "COV_FUL": "A Herczeg",
+   "CHE_TOT": "C Kavanagh",
+   "CRY_NEW": "P Tierney",
+   "HUL_BRE": "R Jones",
+   "LIV_BHA": "S Barrott",
+   "MUN_BOU": "J Gillett",
+   "SUN_LEE": "S Attwell",
+   "CHE_MUN": "P Bankes",
+   "BOU_LEE": "M Salisbury",
+   "BRE_NFO": "D England",
+   "COV_SUN": "S Hooper",
+   "HUL_IPS": "T Kirk",
+   "MCI_BHA": "C Pawson",
+   "TOT_CRY": "M Oliver",
+   "AVL_FUL": "S Barrott",
+   "LIV_ARS": "A Madley",
+   "NEW_EVE": "J Brooks",
+   "EVE_COV": "S Attwell",
+   "LEE_TOT": "J Brooks",
+   "ARS_HUL": "F Hallam",
+   "FUL_NEW": "R Jones",
+   "NFO_MCI": "S Barrott",
+   "BHA_BRE": "M Oliver",
+   "CRY_LIV": "T Harrington",
+   "IPS_BOU": "S Hooper",
+   "SUN_CHE": "J Gillett",
+   "MUN_AVL": "C Kavanagh",
+   "MCI_FUL": "T Bramall",
+   "AVL_SUN": "A Madley",
+   "BOU_NFO": "A Herczeg",
+   "CHE_LEE": "M Oliver",
+   "COV_CRY": "D England",
+   "TOT_IPS": "R Jones",
+   "NEW_ARS": "C Kavanagh",
+   "HUL_BHA": "P Bankes",
+   "LIV_MUN": "S Barrott",
+   "BRE_EVE": "C Pawson",
+   "NFO_CHE": "A Madley",
+   "LEE_COV": "P Tierney",
+   "MUN_BRE": "R Jones",
+   "IPS_AVL": "M Salisbury",
+   "EVE_LIV": "M Oliver",
+   "BHA_NEW": "S Hooper",
+   "CRY_HUL": "J Gillett",
+   "FUL_BOU": "S Attwell",
+   "SUN_TOT": "P Bankes",
+   "ARS_MCI": "J Brooks",
+   "COV_IPS": "A Kitchen",
+   "CHE_CRY": "T Kirk",
+   "HUL_NFO": "C Pawson",
+   "LIV_SUN": "L Smith",
+   "MCI_LEE": "C Kavanagh",
+   "AVL_EVE": "T Bramall",
+   "BOU_BHA": "T Harrington",
+   "BRE_ARS": "S Barrott",
+   "NEW_MUN": "D England",
+   "TOT_FUL": "P Tierney",
+   "CHE_LIV": "S Hooper",
+   "AVL_CRY": "S Attwell",
+   "BOU_HUL": "J Brooks",
+   "LEE_IPS": "J Smith",
+   "MUN_COV": "A Madley",
+   "NFO_BHA": "C Kavanagh",
+   "BRE_MCI": "J Gillett",
+   "EVE_FUL": "S Barrott",
+   "NEW_SUN": "P Tierney",
+   "TOT_ARS": "M Oliver",
+   "FUL_BRE": "C Kavanagh",
+   "IPS_NEW": "P Bankes",
+   "LIV_LEE": "S Attwell",
+   "MCI_CHE": "S Barrott",
+   "ARS_BOU": "A Madley",
+   "BHA_EVE": "D England",
+   "SUN_NFO": "R Jones",
+   "COV_AVL": "J Gillett",
+   "CRY_MUN": "S Hooper",
+   "HUL_TOT": "T Harrington",
+   "BRE_NEW": "T Bramall",
+   "BOU_COV": "C Pawson",
+   "LEE_FUL": "P Bankes",
+   "MCI_HUL": "S Hooper",
+   "LIV_TOT": "C Kavanagh",
+   "BHA_IPS": "A Herczeg",
+   "NFO_EVE": "S Barrott",
+   "SUN_CRY": "A Madley",
+   "ARS_MUN": "J Gillett",
+   "CHE_AVL": "J Brooks"
   }
  },
  "season": {
@@ -10747,7 +11034,17 @@
     "r": "L"
    }
   ],
-  "at": 1798233027146
+  "at": 1798234748207
  },
- "rivalsFixed": true
+ "rivalsFixed": true,
+ "verdicts": [],
+ "tv": {},
+ "officials": {
+  "id": "2026-12-26-aston-villa",
+  "referee": "Robert Jones",
+  "var": "Paul Tierney",
+  "by": "Leeds United (official)",
+  "url": "https://www.leedsunited.com/en/news/officials-announced-for-aston-villa-trip",
+  "at": 1798234748207
+ }
 }
