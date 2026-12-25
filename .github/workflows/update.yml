@@ -1,7 +1,7 @@
 name: Update Leeds news
 on:
   schedule:
-    - cron: '17 * * * *'   # every hour; GitHub may start it late
+    - cron: '7,27,47 * * * *'   # aims for hourly. GitHub drops many timed runs, so it gets three chances
   workflow_dispatch:          # adds a "Run workflow" button
 permissions:
   contents: write
@@ -13,11 +13,20 @@ jobs:
     timeout-minutes: 10
     steps:
       - uses: actions/checkout@v4
-      - uses: actions/setup-node@v4
+      - name: Skip if the last check was under 40 minutes ago
+        id: due
+        run: |
+          last=$(date -d "$(jq -r .updated public/data.json)" +%s || echo 0)
+          if [ "$GITHUB_EVENT_NAME" = schedule ] && [ $(( $(date +%s) - last )) -lt 2400 ]; then echo "go=no"; else echo "go=yes"; fi >> "$GITHUB_OUTPUT"
+      - if: steps.due.outputs.go == 'yes'
+        uses: actions/setup-node@v4
         with: { node-version: 22 }
-      - run: node --test
-      - run: node src/collect.mjs
+      - if: steps.due.outputs.go == 'yes'
+        run: node --test
+      - if: steps.due.outputs.go == 'yes'
+        run: node src/collect.mjs
       - name: Save the results
+        if: steps.due.outputs.go == 'yes'
         run: |
           git config user.name "news-bot"
           git config user.email "actions@users.noreply.github.com"

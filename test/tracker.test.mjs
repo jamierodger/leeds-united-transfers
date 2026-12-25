@@ -1,6 +1,6 @@
 import test from 'node:test'; import assert from 'node:assert/strict';
 import { parseFeed, robotsAllows } from '../src/feeds.mjs';
-import { categorise, namesIn, isTransferStory, subjects, isOpinion, inSquad, squad, squadNo, doneDir, reliability } from '../src/extract.mjs';
+import { isContract, categorise, namesIn, isTransferStory, subjects, isOpinion, inSquad, squad, squadNo, doneDir, reliability } from '../src/extract.mjs';
 import { parseInfobox, ageOn, wikiApi, lookupPages } from '../src/players.mjs';
 import { credibility, heat, build } from '../src/score.mjs';
 import { updateSquad, parseWikiSquad } from '../src/squad.mjs';
@@ -144,4 +144,10 @@ test('league record comes from the current club, not an old loan', () => {
 test('an unreadable loan section never removes loaned players', () => {
   const s = { reports: [], players: {} }, wiki = squad.squad.map(p => ({ name: p.name, no: p.number, status: 'here' }));
   for (const d of [0, 1, 3, 9]) updateSquad(s, { page: here(), wiki, now: now + d * D }); assert.ok(inSquad('Lucas Perri')); assert.equal(s.moves.length, 0);
+});
+test('contract stories are tagged, match reports and squad clichés are not', () => {
+  const c = (title, url = 'https://a.co/x') => isContract({ title, url });
+  for (const t of ['Beren Cross shares latest on Daniel Farke contract at Leeds', 'Leeds player free to talk to clubs abroad in January', 'Midfielder permitted to speak to rival clubs next week', 'Bogle signs new deal', 'Player keen on leaving Leeds United – Whites renewal makes loan easier']) assert.ok(c(t), t);
+  assert.ok(c('Big update', 'https://m.co/next-manager/daniel-farke-contract-latest'));
+  for (const t of ['Leeds punish 10-man Fulham to extend unbeaten home run', 'Leeds in talks to sign forward', 'Farke talks to the press']) assert.ok(!c(t), t);
 });

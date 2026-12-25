@@ -24,6 +24,9 @@ const RULES = [
   ['Women and academy', /\bwomen\b|under-?(?:18|21)s?|\bU(?:18|21)s?\b|academy/i],
   ['Matches', /\bvs?\b|match|ratings|\d-\d|preview|prediction|boxing day|verdict/i]
 ];
+// Contract stories: new deals, renewals, expiries and players free to talk to other clubs. A tag, so they keep their main topic too.
+const CONTRACT = /\bcontract(?:s|ual)?\b|\bnew (?:deal|terms)\b|\brenewals?\b|\bextends? (?:his|her)? ?(?:stay|deal)\b|\bpre-?contract\b|\bfree agents?\b|\bout of contract\b|\b(?:speak|talk) to (?:\w+ )?clubs\b|\bcommits? (?:his )?future\b/i;
+export const isContract = r => CONTRACT.test(r.title) || /-contract(?:-|$|\/)/.test(r.url);
 export function categorise(item) {
   const t = item.title;
   if (/\bwomen/i.test(t) || /\bwomen/i.test(item.url)) return 'Women and academy';
