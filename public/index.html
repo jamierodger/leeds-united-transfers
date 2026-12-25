@@ -95,6 +95,13 @@ table{width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums}th{f
 <div id="local" hidden><button id="gob" class="like" style="width:100%">Check for news now</button></div>
 <div><h2>Where the news comes from</h2><ul class="rep" id="src"></ul></div>
 <p class="soft">Unofficial fan project, not connected with Leeds United. Headlines link to the original publisher. Player details come from <a href="https://en.wikipedia.org">Wikipedia</a> (CC BY-SA) and can lag behind.</p></section>
+<style>
+/* Section headings: a blue band across the screen. Smaller headings inside a section: a pale band with blue text. */
+main .blk>h2,main #squadlist>h2,main .body>div>h2{background:var(--blue);color:#fff;border-left:8px solid var(--yel);margin:0 -20px 14px;padding:11px 20px 11px 12px;font-size:20px;font-weight:850;font-stretch:104%;line-height:1.2}
+main .blk h3,main #squadlist>h3{background:light-dark(#e4ebff,#1c3069);color:var(--link);margin:18px -20px 4px;padding:9px 20px;font-size:17px;font-weight:800;line-height:1.25}
+main #squadlist>h2{margin-top:26px}main #squadlist>h2:first-child{margin-top:18px}main #squadlist>h2+h3,main .blk>h2+h3{margin-top:-14px}
+main .body{gap:26px}
+</style>
 </main>
 <nav aria-label="Main"><a href="#news">News</a><a href="#match">Match day</a><a href="#table">Table</a><a href="#in">Transfers in</a><a href="#out">Transfers out</a><a href="#squad">Squad</a></nav>
 <script>{
