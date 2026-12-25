@@ -1,6 +1,6 @@
 import test from 'node:test'; import assert from 'node:assert/strict';
 import { parseFixtures, articleOf, readStatus, matchdayView, clubInfo } from '../src/matchday.mjs';
-import { parseBrief, checkText, briefInput } from '../src/brief.mjs';
+import { parseBrief, checkText, briefInput, applyChecks, checkPrompt, prompt } from '../src/brief.mjs';
 import { aiWelcome } from '../src/feeds.mjs';
 import { allowed } from '../worker/index.js';
 const card = (ha, o, v, c, t, d) => `<div data-testid="fixture-card-slotted"><img alt="x"/><span>${ha === 'H' ? 'Home' : 'Away'}</span><span>${ha}</span><h5>${o}</h5><span>${v}</span><span>${c}</span><div><span>${t}</span> <!-- -->/<!-- --> <span>${d}</span></div></div>`;
@@ -42,4 +42,14 @@ test('other outlets: a list of names is not a list of absences', () => {
 });
 test('sites that turn AI away are respected', () => {
   assert.equal(aiWelcome('User-agent: *\nAllow: /\n\nUser-agent: GPTBot\nUser-agent: CCBot\nDisallow: /'), false); assert.equal(aiWelcome('User-agent: *\nDisallow: /admin'), true); assert.equal(aiWelcome('User-agent: GPTBot\nDisallow: /private\nUser-agent: X\nDisallow: /'), true);
+});
+
+test('AI summary: no opinion pieces, no match opponents as buyers, and a second check', () => {
+  const now = Date.parse('2026-12-25T20:00:00Z'), rep = (title, url) => ({ title, url, source: 'MOT Leeds News', date: '2026-12-25T19:00:00Z' });
+  const gruev = { name: 'Ilia Gruev', dir: 'out', clubs: ['Aston Villa'], firm: [], cred: { label: 'Credible', why: [] }, reports: [rep('Verdict: Leeds ace to force contract talks with another display vs Aston Villa', 'https://a.co/v'), rep('Gruev free to talk to clubs abroad in January before Aston Villa trip', 'https://a.co/g')] };
+  const S = briefInput({ news: [], players: [gruev] }, now); assert.deepEqual(S.map(s => s.url), ['https://a.co/g']); assert.match(S[0].about, /do not name one/); assert.match(prompt(S, ['Aston Villa'])[1].content, /about a match/);
+  const both = [...S, { id: 2, title: 'Farke contract latest', source: 'BBC', url: 'https://a.co/f' }];
+  const b = parseBrief(JSON.stringify({ points: [{ topic: 'Transfers', text: 'Reports indicate Ilia Gruev may leave Leeds United for Aston Villa.', ids: [1] }, { topic: 'Transfers', text: 'Ilia Gruev can talk to clubs abroad in January.', ids: [1] }, { topic: 'Manager', text: 'There is a Farke contract update.', ids: [2] }] }), both, ['Aston Villa']);
+  assert.deepEqual(b.points.map(p => p.text), ['Ilia Gruev can talk to clubs abroad in January.', 'There is a Farke contract update.']); assert.match(b.dropped[0], /match opponent/);
+  const c = applyChecks('{"checks":[{"point":1,"ok":true},{"point":2,"ok":false,"why":"guessed"}]}', b.points); assert.equal(c.points.length, 1); assert.match(c.failed[0], /guessed/); assert.throws(() => applyChecks('{"checks":[{"point":1,"ok":true}]}', b.points)); assert.match(checkPrompt(b.points)[1].content, /Point 2/);
 });

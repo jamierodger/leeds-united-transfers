@@ -43,7 +43,8 @@ export function build(state, now) {
     const order = ['Confirmed', 'Reported done', 'Medical', 'Deal agreed', 'Bid', 'Contract talks', 'Talks', 'Interest'], recent = reps.filter(r => new Date(reps[0].date) - new Date(r.date) < 14 * DAY);
     return { id, name: info.name, done, dir: reps[0].dir, no: reps[0].dir === 'out' ? squadNo(info.name) : null, clubs: reps[0].dir === 'in' && info.club && !/^Leeds/i.test(info.club) ? [info.club] : Object.entries(tally).sort((a, b) => b[1] - a[1]).slice(0, 2).map(x => x[0]),
       age: ageOn(info.dob, now), pos: info.pos || null, stats: info.stats || null, wiki: info.wiki || null, verified: !!info.wiki || !!info.known,
-      stage: order.find(s => recent.some(r => r.stage === s)), cred: credibility(reps), ...heat(reps, now), first: reps.at(-1).date, last: reps[0].date,
+      stage: order.find(s => (recent.some(r => !r.opinion) ? recent.filter(r => !r.opinion) : recent).some(r => r.stage === s)),
+      firm: reps[0].dir === 'in' && info.club && !/^Leeds/i.test(info.club) ? [info.club] : [...new Set(reps.filter(r => r.club && !r.opinion).map(r => r.club))].slice(0, 3), cred: credibility(reps), ...heat(reps, now), first: reps.at(-1).date, last: reps[0].date,
       reports: reps.map(({ title, url, source, origin, date }) => ({ title, url, source, origin, date })) };
   }).filter(Boolean).sort((a, b) => b.heat - a.heat);
   const news = state.reports.filter(r => !r.players.length || isContract(r)).sort((a, b) => b.date.localeCompare(a.date)).slice(0, 150).map(({ title, url, source, origin, date, category, players }) => ({ title, url, source, origin, date, category, ...(isContract({ title, url }) && { contract: true }), ...(players.length && { who: players.map(p => p.id) }) }));

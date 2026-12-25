@@ -1,6 +1,6 @@
 import test from 'node:test'; import assert from 'node:assert/strict';
 import { parseFeed, robotsAllows } from '../src/feeds.mjs';
-import { isContract, categorise, namesIn, isTransferStory, subjects, isOpinion, inSquad, squad, squadNo, doneDir, reliability } from '../src/extract.mjs';
+import { clubFor, isContract, categorise, namesIn, isTransferStory, subjects, isOpinion, inSquad, squad, squadNo, doneDir, reliability } from '../src/extract.mjs';
 import { parseInfobox, ageOn, wikiApi, lookupPages } from '../src/players.mjs';
 import { credibility, heat, build } from '../src/score.mjs';
 import { updateSquad, parseWikiSquad } from '../src/squad.mjs';
@@ -150,4 +150,12 @@ test('contract stories are tagged, match reports and squad clichés are not', ()
   for (const t of ['Beren Cross shares latest on Daniel Farke contract at Leeds', 'Leeds player free to talk to clubs abroad in January', 'Midfielder permitted to speak to rival clubs next week', 'Bogle signs new deal', 'Player keen on leaving Leeds United – Whites renewal makes loan easier']) assert.ok(c(t), t);
   assert.ok(c('Big update', 'https://m.co/next-manager/daniel-farke-contract-latest'));
   for (const t of ['Leeds punish 10-man Fulham to extend unbeaten home run', 'Leeds in talks to sign forward', 'Farke talks to the press']) assert.ok(!c(t), t);
+});
+
+test('a match opponent is not a buying club, and real links still count', () => {
+  const o = { rivals: ['Aston Villa', 'Fulham'], own: true }, c = (title, near = [], x = o) => clubFor({ title }, near, x);
+  assert.equal(c('Verdict: Leeds ace to force contract talks with another Stoichkov-like display vs Aston Villa', ['Ilia Gruev will hope to start when Leeds take on Villa on Boxing Day, with his future still open.', 'A big display at Villa Park could earn him a new deal and end talk of a move.']), null);
+  assert.equal(c('Aston Villa want Ilia Gruev in January'), 'Aston Villa'); assert.equal(c('Gruev linked with a move to Aston Villa'), 'Aston Villa');
+  assert.equal(c('Sheffield United eye another Leeds player to reunite with Phillips & Bamford - report'), 'Sheffield United'); assert.equal(c('Leeds beat Sunderland as James scores twice'), null);
+  assert.equal(c('What Leeds United need to know about Ramazani deal', ['Burnley hold an option to buy Ramazani in the summer.']), 'Burnley');
 });

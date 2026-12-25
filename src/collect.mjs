@@ -14,6 +14,11 @@ const STATE = new URL('../data/state.json', import.meta.url), OUT = new URL('../
 const save = async (u, d) => { const t = new URL(u.href + '.tmp'); await writeFile(t, JSON.stringify(d, null, 1)); await rename(t, u); };
 const leeds = c => /^Leeds United/i.test(c || '');
 
+// Teams Leeds play within a week of a story.
+export function rivalsAt(state, date) {
+  const L = state.league, us = L?.names && Object.keys(L.names).find(c => /^Leeds/.test(L.names[c])), soon = d => Math.abs(new Date(d) - date) < 7 * 864e5;
+  return [...new Set([...(L?.fixtures || []).filter(x => (x.home === us || x.away === us) && soon(x.date)).map(x => L.names[x.home === us ? x.away : x.home]), ...(state.matchday?.fixtures || []).filter(x => soon(x.date)).map(x => x.opponent)])];
+}
 export async function run(state, { f = fetch, now = Date.now(), log = console.log, pause = 1500, gist: opts_gist } = {}) {
   const gist = opts_gist ?? new Map();
   state.reports ??= []; state.players ??= {}; state.lookups ??= {}; const health = {};
@@ -86,7 +91,7 @@ export async function run(state, { f = fetch, now = Date.now(), log = console.lo
         if (s.id === 'official' && !done) continue; // the club's own site reports finished deals, not links
         if (!own && !done && !wantedByLeeds([it.title, ...c.near])) continue;
         if (inSquad(info.name)) info.known = true;
-        const mention = clubFor(it, c.near), club = own || done === 'out' ? mention : (info.club && !leeds(info.club) ? info.club : mention);
+        const mention = clubFor(it, c.near, { rivals: rivalsAt(state, it.date), own }), club = own || done === 'out' ? mention : (info.club && !leeds(info.club) ? info.club : mention);
         if (!players.some(p => p.id === id)) players.push({ id, dir: done || (own ? 'out' : 'in'), club, stage: stage(it, c.near, s, done), denied: !done && isDenied(it, c.near), ...(done && { done, loan: /\bloan\b/i.test(it.title) }) });
       }
       if (later && age < 21 * DAY) continue;
@@ -97,11 +102,13 @@ export async function run(state, { f = fetch, now = Date.now(), log = console.lo
       urls.add(it.url); added++;
     }
   }
+  // Repairs older records made before match opponents were ruled out as buying clubs.
+  if (!state.rivalsFixed && state.league?.fixtures) { for (const r of state.reports) { const near = rivalsAt(state, new Date(r.date)); for (const p of r.players) if (p.dir === 'out' && p.club && near.some(x => norm(x).includes(norm(p.club)) || norm(p.club).includes(norm(x)))) p.club = clubFor({ title: r.title }, [], { rivals: near, own: true }); } state.rivalsFixed = true; }
   // Second pass, so deals reported in this run change the squad straight away.
   updateSquad(state, { page, wiki: wikiSquad, now, log }); learnResults(state, now); useFoundOutlets(state, now);
   for (const e of Object.values(state.book)) if (e.status !== 'left') e.id = state.lookups[key(e.name)]?.id || e.id;
   // A few lines of each story for the AI summary, only from sites that allow AI. Held in memory, never saved.
-  for (const { items } of results) for (const i of items || []) if (i.ai) gist.set(i.url, (i.body || i.desc).slice(0, 420));
+  for (const { items } of results) for (const i of items || []) if (i.ai) gist.set(i.url, (i.body || i.desc).slice(0, 700));
   await updateMatchday(state, results.flatMap(r => (r.items || []).map(i => ({ ...i, source: r.s.name }))), { f, now, log });
   await updateLeague(state, { f, now, log }).catch(e => log('✗ League: ' + e.message));
   state.reports = state.reports.filter(r => now - new Date(r.date) < 120 * DAY);

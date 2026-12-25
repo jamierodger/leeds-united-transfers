@@ -49,6 +49,8 @@ GitHub delays or skips many timed runs, so Cloudflare starts the update instead 
 
 ## AI summary
 - Written by Cloudflare Workers AI (free allowance) through `worker/index.js`. Only this repository's main workflow can use that route, using a short-lived signed token from GitHub, so there is no key to look after.
+- Opinion pieces are left out, and a team Leeds are playing is never treated as a buying club unless a story says it wants the player.
+- A second model checks every point against its own stories. Anything it does not agree with is removed.
 - Points that contain a name or number missing from the stories they cite are thrown away. If the AI fails, the app simply shows no summary.
 - Sites that tell AI tools to stay out only have their headline passed on, never the article.
 

@@ -89,9 +89,21 @@ export function subjects(item, known = []) {
 }
 // For someone who is not ours, the text must tie them to Leeds as a possible signing.
 export const wantedByLeeds = near => near.some(x => /\b(?:Leeds|Whites|Farke|Elland Road)\b.{0,90}\b(?:sign|target|interest|want|keen|talks|enquir|pursu|ey(?:e|ing)|link|bid|approach|contact|monitor|track|return|consider|list|offer)|\b(?:sign|target|interest|link|move|talks|bid|join|return)\w*\b.{0,70}\b(?:Leeds|Whites|Elland Road)\b/i.test(x));
-export function clubFor(item, near) {
-  const tally = new Map(), add = (text, w) => { const t = text.replace(/\b(?:vs?|against|win over|defeat (?:to|by))\.? [\p{Lu}][\p{L} ]+/gu, ' ');
-    for (const c of clubs) for (const r of c.res) { const n = (t.match(r) || []).length; if (n) tally.set(c.name, (tally.get(c.name) || 0) + n * w); } };
+// A club only counts when the words around it are about a move, not about a match.
+const PLAYED = /(?:\b(?:vs?|versus|against|fac(?:e|es|ed|ing)|beat(?:s|ing)?|play(?:s|ed|ing)?|host(?:s|ed|ing)?|take(?:s)? on|taking on|clash with|(?:trip|travel(?:s|ling)?|visit|journey|defeat|loss|lost) to|(?:win|victory) (?:over|at|against)|defeat (?:by|at)|draw (?:with|at)|(?:game|match|display|tie|fixture) (?:at|with|v))\.?)\s+(?:the\s+|\p{Lu}[\p{L}’']+\s+)?$/iu;
+const VENUE = /^\s*(?:Park|Road|Stadium|game|match|clash|tie|trip|fixture|test|defeat|win)\b/i;
+const MOVE = /\b(?:join|sign|mov(?:e|ing)|switch|transfer|interest|want|keen|ey(?:e|ing)|target|bid|offer|approach|pursu|link|talks|admir|monitor|track|loan|swap|suitor|consider|future|leav|sell|sale|buy|clause|return|option)/i;
+const TO_THEM = /(?:\bjoin(?:s|ing|ed)?|\bsign(?:s|ed|ing)? for|\b(?:move|switch|transfer|loan|exit|sold|sale|return|moving) to|\b(?:bids?|offers?|interest|approach|enquiry|call) from|\b(?:wanted|targeted|pursued|chased|tracked|monitored|signed|approached|eyed) by|\blinked with(?: an? (?:\p{L}+ )?(?:move|switch) to)?)\s+(?:the\s+|\p{Lu}[\p{L}’']+\s+)?$/iu;
+const THEY_WANT = /^\s+(?:(?:are|have|is|has|were|remain) )?(?:want|keen|ey(?:e|ing)|interested|target|plot|prepar|bid|consider|hold(?:ing)? talks|track|monitor|pursu|hop(?:e|ing) to sign|ready to (?:sign|bid)|made (?:an? )?(?:bid|offer|approach))/i;
+// rivals: teams Leeds have just played or are about to play. They are named in nearly every story, so they need clear proof.
+export function clubFor(item, near, { rivals = [], own = false } = {}) {
+  const tally = new Map(), add = (text, w) => {
+    for (const c of clubs) { const rival = rivals.some(r => norm(r).includes(norm(c.name)) || norm(c.name).includes(norm(r)));
+      for (const r of c.res) for (const m of text.matchAll(new RegExp(r.source, r.flags.includes('g') ? r.flags : r.flags + 'g'))) {
+        const a = text.slice(Math.max(0, m.index - 80), m.index), b = text.slice(m.index + m[0].length, m.index + m[0].length + 80);
+        if (PLAYED.test(a) || VENUE.test(b)) continue;
+        if (rival ? !(TO_THEM.test(a) || THEY_WANT.test(b)) : own && !MOVE.test(a + ' ' + b)) continue;
+        tally.set(c.name, (tally.get(c.name) || 0) + w); } } };
   add(item.title, 3); near.slice(0, 6).forEach(x => add(x, 1));
   return [...tally].sort((a, b) => b[1] - a[1])[0]?.[0] ?? null;
 }
