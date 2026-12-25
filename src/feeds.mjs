@@ -42,7 +42,8 @@ export function robotsAllows(txt, path) {
   }
   return best[0];
 }
-const get = (u, f) => f(u, { headers: { 'user-agent': UA, accept: 'application/rss+xml, application/atom+xml, application/xml, text/xml, text/plain;q=.8' }, signal: AbortSignal.timeout(20000) });
+const PAGE = 'text/html, application/xhtml+xml, application/xml;q=.9, */*;q=.8';
+const get = (u, f, accept) => f(u, { headers: { 'user-agent': UA, accept: accept || 'application/rss+xml, application/atom+xml, application/xml, text/xml, text/plain;q=.8' }, signal: AbortSignal.timeout(20000) });
 async function checkRobots(u, f) {
   const r = await get(u.origin + '/robots.txt', f).catch(() => null), txt = r?.ok ? await r.text() : '';
   if (txt && !robotsAllows(txt, u.pathname + u.search)) throw new Error('Site asks not to be read automatically');
@@ -60,7 +61,7 @@ export function aiWelcome(txt) {
 }
 export async function readPage(url, f = fetch) {
   await checkRobots(new URL(url), f);
-  const r = await get(url, f); if (!r.ok) throw new Error(`Site answered ${r.status}`);
+  const r = await get(url, f, PAGE); if (!r.ok) throw new Error(`Site answered ${r.status}`);
   return r.text();
 }
 export async function readFeed(src, f = fetch, { seen = new Set(), now = Date.now() } = {}) {

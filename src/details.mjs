@@ -53,7 +53,7 @@ export async function updateDetails(state, { f = fetch, now = Date.now(), log = 
       if (all[O.ref]) got = { ...all[O.ref], by: 'Premier League', url: O.page };
     }
   } catch (e) { log(`✗ Match officials (Premier League): ${e.message}`); }
-  if (!got) for (const r of (state.reports || []).filter(r => r.source === 'Leeds United (official)' && /official|referee/i.test(r.title) && new Date(next.date) - new Date(r.date) < 8 * DAY && new Date(r.date) < new Date(next.date)).sort((a, b) => b.date.localeCompare(a.date)).slice(0, 2)) try {
+  if (!got && O.by !== 'Premier League') for (const r of (state.reports || []).filter(r => r.source === 'Leeds United (official)' && /official|referee/i.test(r.title) && new Date(next.date) - new Date(r.date) < 8 * DAY && new Date(r.date) < new Date(next.date)).sort((a, b) => b.date.localeCompare(a.date)).slice(0, 2)) try {
     const text = articleOf(await readPage(r.url, f)).paras.join(' '); if (!norm(text).includes(norm(next.opponent).split(' ')[0])) continue;
     const o = clubOfficials(text); if (o) { got = { ...o, by: r.source, url: r.url }; break; }
   } catch (e) { log(`✗ Match officials (club): ${e.message}`); }
