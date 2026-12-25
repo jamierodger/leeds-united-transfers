@@ -581,7 +581,7 @@
   }
  ],
  "moves": [],
- "updated": "2026-12-25T13:49:22.790Z",
+ "updated": "2026-12-25T14:34:22.487Z",
  "seeded": false,
  "players": [
   {
@@ -611,7 +611,7 @@
      "Someone involved has denied or played it down"
     ]
    },
-   "heat": 1.29,
+   "heat": 1.28,
    "trend": "new",
    "days": [
     0,
@@ -675,7 +675,7 @@
      "4 original sources, strongest: MOT Leeds News"
     ]
    },
-   "heat": 1.29,
+   "heat": 1.28,
    "trend": "colder",
    "days": [
     0,
@@ -760,7 +760,7 @@
      "Repeated on 4 days over 62 days"
     ]
    },
-   "heat": 1.25,
+   "heat": 1.24,
    "trend": "colder",
    "days": [
     0,
@@ -842,8 +842,8 @@
      "1 original source, strongest: Sky Sports"
     ]
    },
-   "heat": 1.23,
-   "trend": "new",
+   "heat": 1.22,
+   "trend": "steady",
    "days": [
     0,
     0,
@@ -855,8 +855,8 @@
     0,
     0,
     0,
-    0,
-    2,
+    1,
+    1,
     0,
     0
    ],
@@ -906,7 +906,7 @@
      "Repeated on 3 days over 25 days"
     ]
    },
-   "heat": 1.03,
+   "heat": 1.02,
    "trend": "hotter",
    "days": [
     0,
@@ -963,8 +963,8 @@
    "pos": "attacking midfielder",
    "stats": {
     "club": "VfB Stuttgart",
-    "apps": 8,
-    "goals": 2
+    "apps": 14,
+    "goals": 3
    },
    "wiki": "https://en.wikipedia.org/wiki/Bilal_El_Khannouss",
    "verified": true,
@@ -976,7 +976,7 @@
      "3 original sources, strongest: Daily Mail"
     ]
    },
-   "heat": 0.99,
+   "heat": 0.98,
    "trend": "steady",
    "days": [
     0,
@@ -1042,7 +1042,7 @@
      "1 original source, strongest: Daily Mail"
     ]
    },
-   "heat": 0.7,
+   "heat": 0.69,
    "trend": "new",
    "days": [
     0,
@@ -1098,7 +1098,7 @@
      "1 original source, strongest: Tuttosport"
     ]
    },
-   "heat": 0.56,
+   "heat": 0.55,
    "trend": "new",
    "days": [
     0,
@@ -1266,7 +1266,7 @@
      "1 original source, strongest: TEAMtalk"
     ]
    },
-   "heat": 0.46,
+   "heat": 0.45,
    "trend": "new",
    "days": [
     0,
@@ -1280,8 +1280,8 @@
     0,
     0,
     0,
-    0,
     1,
+    0,
     0
    ],
    "first": "2026-12-23T14:03:22.000Z",
@@ -1425,63 +1425,6 @@
    ]
   },
   {
-   "id": "ethan-ampadu",
-   "name": "Ethan Ampadu",
-   "done": null,
-   "dir": "out",
-   "no": 4,
-   "clubs": [
-    "Chelsea"
-   ],
-   "age": 26,
-   "pos": "defensive midfielder",
-   "stats": {
-    "club": "Leeds United",
-    "apps": 120,
-    "goals": 1
-   },
-   "wiki": "https://en.wikipedia.org/wiki/Ethan_Ampadu",
-   "verified": true,
-   "stage": "Interest",
-   "cred": {
-    "score": 10,
-    "label": "Long shot",
-    "why": [
-     "1 original source, strongest: talkSPORT",
-     "Opinion pieces only, so scored low"
-    ]
-   },
-   "heat": 0.34,
-   "trend": "new",
-   "days": [
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    1,
-    0,
-    0
-   ],
-   "first": "2026-12-23T13:00:00.000Z",
-   "last": "2026-12-23T13:00:00.000Z",
-   "reports": [
-    {
-     "title": "View: Leeds player would be crazy to consider Chelsea move in January after Rory Jennings claim",
-     "url": "https://motleedsnews.com/transfers/why-leeds-and-ethan-ampadu-would-be-crazy-to-entertain-chelsea-fans-interest-this-january",
-     "source": "MOT Leeds News",
-     "origin": "talkSPORT",
-     "date": "2026-12-23T13:00:00.000Z"
-    }
-   ]
-  },
-  {
    "id": "largie-ramazani",
    "name": "Largie Ramazani",
    "done": null,
@@ -1534,6 +1477,63 @@
      "source": "MOT Leeds News",
      "origin": "MOT Leeds News",
      "date": "2026-12-22T12:00:00.000Z"
+    }
+   ]
+  },
+  {
+   "id": "ethan-ampadu",
+   "name": "Ethan Ampadu",
+   "done": null,
+   "dir": "out",
+   "no": 4,
+   "clubs": [
+    "Chelsea"
+   ],
+   "age": 26,
+   "pos": "defensive midfielder",
+   "stats": {
+    "club": "Leeds United",
+    "apps": 120,
+    "goals": 1
+   },
+   "wiki": "https://en.wikipedia.org/wiki/Ethan_Ampadu",
+   "verified": true,
+   "stage": "Interest",
+   "cred": {
+    "score": 10,
+    "label": "Long shot",
+    "why": [
+     "1 original source, strongest: talkSPORT",
+     "Opinion pieces only, so scored low"
+    ]
+   },
+   "heat": 0.33,
+   "trend": "new",
+   "days": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0
+   ],
+   "first": "2026-12-23T13:00:00.000Z",
+   "last": "2026-12-23T13:00:00.000Z",
+   "reports": [
+    {
+     "title": "View: Leeds player would be crazy to consider Chelsea move in January after Rory Jennings claim",
+     "url": "https://motleedsnews.com/transfers/why-leeds-and-ethan-ampadu-would-be-crazy-to-entertain-chelsea-fans-interest-this-january",
+     "source": "MOT Leeds News",
+     "origin": "talkSPORT",
+     "date": "2026-12-23T13:00:00.000Z"
     }
    ]
   },
@@ -1651,65 +1651,6 @@
    ]
   },
   {
-   "id": "zaidu-sanusi",
-   "name": "Zaidu Sanusi",
-   "done": null,
-   "dir": "in",
-   "no": null,
-   "clubs": [
-    "FC Porto"
-   ],
-   "age": 29,
-   "pos": "left-back",
-   "stats": null,
-   "wiki": "https://en.wikipedia.org/wiki/Zaidu_Sanusi",
-   "verified": true,
-   "stage": "Interest",
-   "cred": {
-    "score": 49,
-    "label": "Credible",
-    "why": [
-     "2 original sources, strongest: Record"
-    ]
-   },
-   "heat": 0.16,
-   "trend": "colder",
-   "days": [
-    0,
-    0,
-    0,
-    1,
-    1,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0
-   ],
-   "first": "2026-12-15T10:36:58.000Z",
-   "last": "2026-12-15T15:32:08.000Z",
-   "reports": [
-    {
-     "title": "Player's friend confirms interest from Leeds United, Qatar and Saudi Arabia",
-     "url": "https://sportwitness.co.uk/players-friend-confirms-interest-from-leeds-united-qatar-and-saudi-arabia/",
-     "source": "Sport Witness",
-     "origin": "Footy-Africa",
-     "date": "2026-12-15T15:32:08.000Z"
-    },
-    {
-     "title": "Leeds United's transfer gamble looks to have backfired – Waited too long",
-     "url": "https://sportwitness.co.uk/leeds-uniteds-transfer-gamble-looks-to-have-backfired-waited-too-long/",
-     "source": "Sport Witness",
-     "origin": "Record",
-     "date": "2026-12-15T10:36:58.000Z"
-    }
-   ]
-  },
-  {
    "id": "mika-biereth",
    "name": "Mika Biereth",
    "done": null,
@@ -1766,6 +1707,65 @@
    ]
   },
   {
+   "id": "zaidu-sanusi",
+   "name": "Zaidu Sanusi",
+   "done": null,
+   "dir": "in",
+   "no": null,
+   "clubs": [
+    "FC Porto"
+   ],
+   "age": 29,
+   "pos": "left-back",
+   "stats": null,
+   "wiki": "https://en.wikipedia.org/wiki/Zaidu_Sanusi",
+   "verified": true,
+   "stage": "Interest",
+   "cred": {
+    "score": 49,
+    "label": "Credible",
+    "why": [
+     "2 original sources, strongest: Record"
+    ]
+   },
+   "heat": 0.15,
+   "trend": "colder",
+   "days": [
+    0,
+    0,
+    0,
+    1,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "first": "2026-12-15T10:36:58.000Z",
+   "last": "2026-12-15T15:32:08.000Z",
+   "reports": [
+    {
+     "title": "Player's friend confirms interest from Leeds United, Qatar and Saudi Arabia",
+     "url": "https://sportwitness.co.uk/players-friend-confirms-interest-from-leeds-united-qatar-and-saudi-arabia/",
+     "source": "Sport Witness",
+     "origin": "Footy-Africa",
+     "date": "2026-12-15T15:32:08.000Z"
+    },
+    {
+     "title": "Leeds United's transfer gamble looks to have backfired – Waited too long",
+     "url": "https://sportwitness.co.uk/leeds-uniteds-transfer-gamble-looks-to-have-backfired-waited-too-long/",
+     "source": "Sport Witness",
+     "origin": "Record",
+     "date": "2026-12-15T10:36:58.000Z"
+    }
+   ]
+  },
+  {
    "id": "wilson-isidor",
    "name": "Wilson Isidor",
    "done": null,
@@ -1791,7 +1791,7 @@
      "1 original source, strongest: MOT Leeds News"
     ]
    },
-   "heat": 0.1,
+   "heat": 0.09,
    "trend": "colder",
    "days": [
     0,
@@ -3111,8 +3111,8 @@
    "reliability": 1,
    "auto": true,
    "status": "ok",
-   "count": 1,
-   "lastOk": "2026-12-25T13:49:22.790Z",
+   "count": 0,
+   "lastOk": "2026-12-25T14:34:22.487Z",
    "rating": 1,
    "change": 0,
    "judged": 0,
@@ -3127,7 +3127,7 @@
    "auto": true,
    "status": "ok",
    "count": 20,
-   "lastOk": "2026-12-25T13:49:22.790Z",
+   "lastOk": "2026-12-25T14:34:22.487Z",
    "rating": 0.85,
    "change": 0,
    "judged": 0,
@@ -3157,7 +3157,7 @@
    "auto": true,
    "status": "ok",
    "count": 10,
-   "lastOk": "2026-12-25T13:49:22.790Z",
+   "lastOk": "2026-12-25T14:34:22.487Z",
    "rating": 0.5,
    "change": 0,
    "judged": 0,
@@ -3172,7 +3172,7 @@
    "auto": true,
    "status": "ok",
    "count": 94,
-   "lastOk": "2026-12-25T13:49:22.790Z",
+   "lastOk": "2026-12-25T14:34:22.487Z",
    "rating": 0.3,
    "change": 0,
    "judged": 0,
@@ -3186,8 +3186,8 @@
    "reliability": 0.35,
    "auto": true,
    "status": "ok",
-   "count": 108,
-   "lastOk": "2026-12-25T13:49:22.790Z",
+   "count": 105,
+   "lastOk": "2026-12-25T14:34:22.487Z",
    "rating": 0.35,
    "change": 0,
    "judged": 0,
@@ -3202,7 +3202,7 @@
    "auto": true,
    "status": "ok",
    "count": 15,
-   "lastOk": "2026-12-25T13:49:22.790Z",
+   "lastOk": "2026-12-25T14:34:22.487Z",
    "rating": 0.9,
    "change": 0,
    "judged": 0,
@@ -3216,8 +3216,8 @@
    "reliability": 0.88,
    "auto": true,
    "status": "ok",
-   "count": 5,
-   "lastOk": "2026-12-25T13:49:22.790Z",
+   "count": 4,
+   "lastOk": "2026-12-25T14:34:22.487Z",
    "rating": 0.88,
    "change": 0,
    "judged": 0,
@@ -3232,7 +3232,7 @@
    "auto": true,
    "status": "ok",
    "count": 20,
-   "lastOk": "2026-12-25T13:49:22.790Z",
+   "lastOk": "2026-12-25T14:34:22.487Z",
    "rating": 0.85,
    "change": 0,
    "judged": 0,
@@ -3247,7 +3247,7 @@
    "auto": true,
    "status": "ok",
    "count": 25,
-   "lastOk": "2026-12-25T13:49:22.790Z",
+   "lastOk": "2026-12-25T14:34:22.487Z",
    "rating": 0.6,
    "change": 0,
    "judged": 0,
@@ -3514,9 +3514,447 @@
     }
    ]
   },
-  "checked": "2026-12-25T13:49:22.790Z"
+  "checked": "2026-12-25T14:34:22.487Z"
  },
  "league": {
+  "preview": {
+   "them": {
+    "code": "AVL",
+    "name": "Aston Villa",
+    "pos": 7,
+    "form": [
+     "D",
+     "W",
+     "D",
+     "W",
+     "W"
+    ],
+    "venue": "home",
+    "rec": {
+     "p": 8,
+     "w": 2,
+     "d": 4,
+     "l": 2,
+     "f": 11,
+     "a": 11
+    }
+   },
+   "us": {
+    "code": "LEE",
+    "name": "Leeds",
+    "pos": 5,
+    "form": [
+     "W",
+     "L",
+     "W",
+     "D",
+     "W"
+    ],
+    "venue": "away",
+    "rec": {
+     "p": 8,
+     "w": 2,
+     "d": 3,
+     "l": 3,
+     "f": 7,
+     "a": 8
+    }
+   },
+   "meetings": [
+    {
+     "date": "2026-02-21T15:00:00.000Z",
+     "home": false,
+     "us": 1,
+     "them": 1,
+     "r": "D",
+     "comp": "Premier League"
+    },
+    {
+     "date": "2025-11-23T14:00:00.000Z",
+     "home": true,
+     "us": 1,
+     "them": 2,
+     "r": "L",
+     "comp": "Premier League"
+    },
+    {
+     "date": "2023-01-13T20:00:00.000Z",
+     "home": false,
+     "us": 1,
+     "them": 2,
+     "r": "L",
+     "comp": "Premier League"
+    },
+    {
+     "date": "2022-10-02T15:30:00.000Z",
+     "home": true,
+     "us": 0,
+     "them": 0,
+     "r": "D",
+     "comp": "Premier League"
+    },
+    {
+     "date": "2022-03-10T19:45:00.000Z",
+     "home": true,
+     "us": 0,
+     "them": 3,
+     "r": "L",
+     "comp": "Premier League"
+    },
+    {
+     "date": "2022-02-09T20:00:00.000Z",
+     "home": false,
+     "us": 3,
+     "them": 3,
+     "r": "D",
+     "comp": "Premier League"
+    }
+   ]
+  },
+  "results": [
+   {
+    "opponent": "Fulham",
+    "date": "2026-12-19T15:00:00.000Z",
+    "home": true,
+    "us": 3,
+    "them": 0,
+    "r": "W",
+    "comp": "Premier League"
+   },
+   {
+    "opponent": "Liverpool",
+    "date": "2026-12-12T15:00:00.000Z",
+    "home": false,
+    "us": 0,
+    "them": 0,
+    "r": "D",
+    "comp": "Premier League"
+   },
+   {
+    "opponent": "Ipswich",
+    "date": "2026-12-05T15:00:00.000Z",
+    "home": true,
+    "us": 2,
+    "them": 1,
+    "r": "W",
+    "comp": "Premier League"
+   },
+   {
+    "opponent": "Man City",
+    "date": "2026-12-02T19:30:00.000Z",
+    "home": false,
+    "us": 0,
+    "them": 2,
+    "r": "L",
+    "comp": "Premier League"
+   },
+   {
+    "opponent": "Coventry",
+    "date": "2026-11-28T15:00:00.000Z",
+    "home": true,
+    "us": 3,
+    "them": 0,
+    "r": "W",
+    "comp": "Premier League"
+   },
+   {
+    "opponent": "Chelsea",
+    "date": "2026-11-21T15:00:00.000Z",
+    "home": false,
+    "us": 4,
+    "them": 1,
+    "r": "W",
+    "comp": "Premier League"
+   },
+   {
+    "opponent": "Tottenham",
+    "date": "2026-11-07T12:30:00.000Z",
+    "home": true,
+    "us": 1,
+    "them": 0,
+    "r": "W",
+    "comp": "Premier League"
+   },
+   {
+    "opponent": "Bournemouth",
+    "date": "2026-10-31T15:00:00.000Z",
+    "home": false,
+    "us": 0,
+    "them": 2,
+    "r": "L",
+    "comp": "Premier League"
+   },
+   {
+    "opponent": "Sunderland",
+    "date": "2026-10-25T16:30:00.000Z",
+    "home": false,
+    "us": 0,
+    "them": 0,
+    "r": "D",
+    "comp": "Premier League"
+   },
+   {
+    "opponent": "Man Utd",
+    "date": "2026-10-18T13:00:00.000Z",
+    "home": true,
+    "us": 1,
+    "them": 1,
+    "r": "D",
+    "comp": "Premier League"
+   },
+   {
+    "opponent": "Arsenal",
+    "date": "2026-10-10T11:30:00.000Z",
+    "home": false,
+    "us": 1,
+    "them": 2,
+    "r": "L",
+    "comp": "Premier League"
+   },
+   {
+    "opponent": "Crystal Palace",
+    "date": "2026-09-20T13:00:00.000Z",
+    "home": true,
+    "us": 0,
+    "them": 0,
+    "r": "D",
+    "comp": "Premier League"
+   },
+   {
+    "opponent": "Newcastle",
+    "date": "2026-09-14T19:00:00.000Z",
+    "home": true,
+    "us": 4,
+    "them": 1,
+    "r": "W",
+    "comp": "Premier League"
+   },
+   {
+    "comp": "EFL Cup",
+    "round": "Third round",
+    "date": "2026-09-09T12:00:00.000Z",
+    "home": false,
+    "opponent": "Chelsea",
+    "us": 3,
+    "them": 6,
+    "r": "L"
+   },
+   {
+    "opponent": "Brighton",
+    "date": "2026-09-05T14:00:00.000Z",
+    "home": false,
+    "us": 1,
+    "them": 1,
+    "r": "D",
+    "comp": "Premier League"
+   },
+   {
+    "opponent": "Brentford",
+    "date": "2026-08-30T13:00:00.000Z",
+    "home": true,
+    "us": 1,
+    "them": 1,
+    "r": "D",
+    "comp": "Premier League"
+   },
+   {
+    "comp": "EFL Cup",
+    "round": "Second round",
+    "date": "2026-08-25T12:00:00.000Z",
+    "home": false,
+    "opponent": "Nott’m Forest",
+    "us": 2,
+    "them": 0,
+    "r": "W"
+   },
+   {
+    "opponent": "Nott’m Forest",
+    "date": "2026-08-22T14:00:00.000Z",
+    "home": false,
+    "us": 1,
+    "them": 0,
+    "r": "W",
+    "comp": "Premier League"
+   }
+  ],
+  "journey": [
+   {
+    "week": 1,
+    "pos": 9,
+    "pts": 3,
+    "opp": "Nott’m Forest",
+    "home": false,
+    "s": [
+     1,
+     0
+    ]
+   },
+   {
+    "week": 2,
+    "pos": 8,
+    "pts": 4,
+    "opp": "Brentford",
+    "home": true,
+    "s": [
+     1,
+     1
+    ]
+   },
+   {
+    "week": 3,
+    "pos": 9,
+    "pts": 5,
+    "opp": "Brighton",
+    "home": false,
+    "s": [
+     1,
+     1
+    ]
+   },
+   {
+    "week": 4,
+    "pos": 3,
+    "pts": 8,
+    "opp": "Newcastle",
+    "home": true,
+    "s": [
+     4,
+     1
+    ]
+   },
+   {
+    "week": 5,
+    "pos": 5,
+    "pts": 9,
+    "opp": "Crystal Palace",
+    "home": true,
+    "s": [
+     0,
+     0
+    ]
+   },
+   {
+    "week": 6,
+    "pos": 7,
+    "pts": 9,
+    "opp": "Arsenal",
+    "home": false,
+    "s": [
+     1,
+     2
+    ]
+   },
+   {
+    "week": 7,
+    "pos": 7,
+    "pts": 10,
+    "opp": "Man Utd",
+    "home": true,
+    "s": [
+     1,
+     1
+    ]
+   },
+   {
+    "week": 8,
+    "pos": 7,
+    "pts": 11,
+    "opp": "Sunderland",
+    "home": false,
+    "s": [
+     0,
+     0
+    ]
+   },
+   {
+    "week": 9,
+    "pos": 12,
+    "pts": 11,
+    "opp": "Bournemouth",
+    "home": false,
+    "s": [
+     0,
+     2
+    ]
+   },
+   {
+    "week": 10,
+    "pos": 9,
+    "pts": 14,
+    "opp": "Tottenham",
+    "home": true,
+    "s": [
+     1,
+     0
+    ]
+   },
+   {
+    "week": 11,
+    "pos": 7,
+    "pts": 17,
+    "opp": "Chelsea",
+    "home": false,
+    "s": [
+     4,
+     1
+    ]
+   },
+   {
+    "week": 12,
+    "pos": 7,
+    "pts": 20,
+    "opp": "Coventry",
+    "home": true,
+    "s": [
+     3,
+     0
+    ]
+   },
+   {
+    "week": 13,
+    "pos": 7,
+    "pts": 20,
+    "opp": "Man City",
+    "home": false,
+    "s": [
+     0,
+     2
+    ]
+   },
+   {
+    "week": 14,
+    "pos": 5,
+    "pts": 23,
+    "opp": "Ipswich",
+    "home": true,
+    "s": [
+     2,
+     1
+    ]
+   },
+   {
+    "week": 15,
+    "pos": 7,
+    "pts": 24,
+    "opp": "Liverpool",
+    "home": false,
+    "s": [
+     0,
+     0
+    ]
+   },
+   {
+    "week": 16,
+    "pos": 5,
+    "pts": 27,
+    "opp": "Fulham",
+    "home": true,
+    "s": [
+     3,
+     0
+    ]
+   }
+  ],
   "us": "LEE",
   "them": "AVL",
   "table": [
@@ -3532,7 +3970,14 @@
     "a": 14,
     "pts": 37,
     "gd": 14,
-    "zone": "cl"
+    "zone": "cl",
+    "form": [
+     "D",
+     "D",
+     "D",
+     "W",
+     "W"
+    ]
    },
    {
     "pos": 2,
@@ -3546,7 +3991,14 @@
     "a": 21,
     "pts": 31,
     "gd": 11,
-    "zone": "cl"
+    "zone": "cl",
+    "form": [
+     "D",
+     "W",
+     "D",
+     "D",
+     "W"
+    ]
    },
    {
     "pos": 3,
@@ -3560,7 +4012,14 @@
     "a": 11,
     "pts": 30,
     "gd": 21,
-    "zone": "cl"
+    "zone": "cl",
+    "form": [
+     "L",
+     "D",
+     "D",
+     "W",
+     "W"
+    ]
    },
    {
     "pos": 4,
@@ -3574,7 +4033,14 @@
     "a": 16,
     "pts": 29,
     "gd": 7,
-    "zone": "cl"
+    "zone": "cl",
+    "form": [
+     "D",
+     "W",
+     "L",
+     "D",
+     "W"
+    ]
    },
    {
     "pos": 5,
@@ -3588,7 +4054,14 @@
     "a": 12,
     "pts": 27,
     "gd": 10,
-    "zone": "el"
+    "zone": "el",
+    "form": [
+     "W",
+     "L",
+     "W",
+     "D",
+     "W"
+    ]
    },
    {
     "pos": 6,
@@ -3602,7 +4075,14 @@
     "a": 17,
     "pts": 25,
     "gd": 12,
-    "zone": null
+    "zone": null,
+    "form": [
+     "W",
+     "D",
+     "D",
+     "W",
+     "L"
+    ]
    },
    {
     "pos": 7,
@@ -3616,7 +4096,14 @@
     "a": 23,
     "pts": 25,
     "gd": 6,
-    "zone": null
+    "zone": null,
+    "form": [
+     "D",
+     "W",
+     "D",
+     "W",
+     "W"
+    ]
    },
    {
     "pos": 8,
@@ -3630,7 +4117,14 @@
     "a": 21,
     "pts": 25,
     "gd": 4,
-    "zone": null
+    "zone": null,
+    "form": [
+     "W",
+     "W",
+     "L",
+     "W",
+     "W"
+    ]
    },
    {
     "pos": 9,
@@ -3644,7 +4138,14 @@
     "a": 16,
     "pts": 24,
     "gd": 6,
-    "zone": null
+    "zone": null,
+    "form": [
+     "W",
+     "D",
+     "W",
+     "W",
+     "L"
+    ]
    },
    {
     "pos": 10,
@@ -3658,7 +4159,14 @@
     "a": 29,
     "pts": 23,
     "gd": 1,
-    "zone": null
+    "zone": null,
+    "form": [
+     "L",
+     "W",
+     "W",
+     "D",
+     "L"
+    ]
    },
    {
     "pos": 11,
@@ -3672,7 +4180,14 @@
     "a": 22,
     "pts": 23,
     "gd": 0,
-    "zone": null
+    "zone": null,
+    "form": [
+     "W",
+     "D",
+     "L",
+     "L",
+     "D"
+    ]
    },
    {
     "pos": 12,
@@ -3686,7 +4201,14 @@
     "a": 17,
     "pts": 20,
     "gd": 0,
-    "zone": null
+    "zone": null,
+    "form": [
+     "W",
+     "D",
+     "D",
+     "L",
+     "L"
+    ]
    },
    {
     "pos": 13,
@@ -3700,7 +4222,14 @@
     "a": 21,
     "pts": 18,
     "gd": -4,
-    "zone": null
+    "zone": null,
+    "form": [
+     "W",
+     "D",
+     "D",
+     "D",
+     "W"
+    ]
    },
    {
     "pos": 14,
@@ -3714,7 +4243,14 @@
     "a": 23,
     "pts": 18,
     "gd": -5,
-    "zone": null
+    "zone": null,
+    "form": [
+     "D",
+     "L",
+     "D",
+     "L",
+     "L"
+    ]
    },
    {
     "pos": 15,
@@ -3728,7 +4264,14 @@
     "a": 34,
     "pts": 16,
     "gd": -17,
-    "zone": null
+    "zone": null,
+    "form": [
+     "L",
+     "W",
+     "L",
+     "L",
+     "D"
+    ]
    },
    {
     "pos": 16,
@@ -3742,7 +4285,14 @@
     "a": 25,
     "pts": 14,
     "gd": -11,
-    "zone": null
+    "zone": null,
+    "form": [
+     "L",
+     "L",
+     "W",
+     "D",
+     "D"
+    ]
    },
    {
     "pos": 17,
@@ -3756,7 +4306,14 @@
     "a": 23,
     "pts": 13,
     "gd": -8,
-    "zone": null
+    "zone": null,
+    "form": [
+     "L",
+     "D",
+     "D",
+     "L",
+     "L"
+    ]
    },
    {
     "pos": 18,
@@ -3770,7 +4327,14 @@
     "a": 38,
     "pts": 12,
     "gd": -16,
-    "zone": "down"
+    "zone": "down",
+    "form": [
+     "L",
+     "L",
+     "D",
+     "W",
+     "D"
+    ]
    },
    {
     "pos": 19,
@@ -3784,7 +4348,14 @@
     "a": 35,
     "pts": 12,
     "gd": -17,
-    "zone": "down"
+    "zone": "down",
+    "form": [
+     "D",
+     "L",
+     "L",
+     "L",
+     "L"
+    ]
    },
    {
     "pos": 20,
@@ -3798,10 +4369,17 @@
     "a": 35,
     "pts": 11,
     "gd": -14,
-    "zone": "down"
+    "zone": "down",
+    "form": [
+     "L",
+     "L",
+     "W",
+     "L",
+     "L"
+    ]
    }
   ],
-  "at": "2026-12-25T13:49:22.790Z",
+  "at": "2026-12-25T14:34:22.487Z",
   "week": {
    "no": 17,
    "matches": [
@@ -3925,16 +4503,555 @@
     27,
     29
    ],
-   "at": "2026-12-25T13:49:22.790Z"
+   "at": "2026-12-25T14:34:22.487Z"
   }
  },
+ "season": {
+  "deals": [
+   {
+    "name": "Luke Matykiewicz",
+    "pos": "DF",
+    "type": "loan-out",
+    "club": "Dorking Wanderers",
+    "fee": null,
+    "date": "2026-12-11T12:00:00.000Z",
+    "until": "8 January 2027",
+    "url": "https://www.leedsunited.com/en/news/luke-matykiewicz-joins-dorking-wanderers-on-loan",
+    "by": "Wikipedia"
+   },
+   {
+    "name": "Josh McDonald",
+    "pos": "FW",
+    "type": "loan-out",
+    "club": "Scarborough Athletic",
+    "fee": null,
+    "date": "2026-11-06T12:00:00.000Z",
+    "until": "6 December 2026",
+    "url": "https://www.leedsunited.com/en/news/josh-mcdonald-heads-to-scarborough-athletic-on-loan",
+    "by": "Wikipedia"
+   },
+   {
+    "name": "Coban Bird",
+    "pos": "DF",
+    "type": "loan-out",
+    "club": "Hebburn Town",
+    "fee": null,
+    "date": "2026-10-29T12:00:00.000Z",
+    "until": "27 December 2026",
+    "url": "https://www.leedsunited.com/en/news/coban-bird-heads-to-hebburn-town-on-loan",
+    "by": "Wikipedia"
+   },
+   {
+    "name": "Luke Matykiewicz",
+    "pos": "DF",
+    "type": "loan-out",
+    "club": "Emley",
+    "fee": null,
+    "date": "2026-10-29T12:00:00.000Z",
+    "until": "29 November 2026",
+    "url": "https://www.leedsunited.com/en/news/luke-matykiewicz-makes-emley-loan-switch",
+    "by": "Wikipedia"
+   },
+   {
+    "name": "Luke Matykiewicz",
+    "pos": "DF",
+    "type": "loan-out",
+    "club": "Ilkeston Town",
+    "fee": null,
+    "date": "2026-09-25T12:00:00.000Z",
+    "until": "23 October 2026",
+    "url": "https://www.leedsunited.com/en/news/luke-matykiewicz-heads-to-ilkeston-town-on-loan",
+    "by": "Wikipedia"
+   },
+   {
+    "name": "Jacob Render",
+    "pos": "FW",
+    "type": "loan-out",
+    "club": "Darlington",
+    "fee": null,
+    "date": "2026-09-19T12:00:00.000Z",
+    "until": "16 January 2027",
+    "url": "https://www.leedsunited.com/en/news/jacob-render-heads-to-darlington-on-loan",
+    "by": "Wikipedia"
+   },
+   {
+    "name": "Jean-Mattéo Bahoya",
+    "pos": "FW",
+    "type": "loan-in",
+    "club": "Eintracht Frankfurt",
+    "fee": null,
+    "date": "2026-09-02T12:00:00.000Z",
+    "until": "30 June 2027",
+    "url": "https://www.leedsunited.com/en/news/jean-matteo-bahoya-becomes-our-final-summer-signing",
+    "by": "Wikipedia"
+   },
+   {
+    "name": "Melvin Bard",
+    "pos": "DF",
+    "type": "loan-in",
+    "club": "Nice",
+    "fee": null,
+    "date": "2026-09-01T12:00:00.000Z",
+    "until": "30 June 2027",
+    "url": "https://www.leedsunited.com/en/news/melvin-bard-signs-for-leeds-united",
+    "by": "Wikipedia"
+   },
+   {
+    "name": "Sam Chambers",
+    "pos": "MF",
+    "type": "loan-out",
+    "club": "Northampton Town",
+    "fee": null,
+    "date": "2026-09-01T12:00:00.000Z",
+    "until": "30 June 2027",
+    "url": "https://www.leedsunited.com/en/news/sam-chambers-joins-northampton-town-on-loan",
+    "by": "Wikipedia"
+   },
+   {
+    "name": "Wilfried Gnonto",
+    "pos": "FW",
+    "type": "loan-out",
+    "club": "Fiorentina",
+    "fee": null,
+    "date": "2026-09-01T12:00:00.000Z",
+    "until": "30 June 2027",
+    "url": "https://www.leedsunited.com/en/news/wilfried-gnonto-joins-acf-fiorentina-on-loan",
+    "by": "Wikipedia"
+   },
+   {
+    "name": "Largie Ramazani",
+    "pos": "FW",
+    "type": "loan-out",
+    "club": "Burnley",
+    "fee": null,
+    "date": "2026-09-01T12:00:00.000Z",
+    "until": "30 June 2027",
+    "url": "https://www.leedsunited.com/en/news/largie-ramazani-joins-burnley-on-loan",
+    "by": "Wikipedia"
+   },
+   {
+    "name": "Michael Zetterer",
+    "pos": "GK",
+    "type": "in",
+    "club": "Eintracht Frankfurt",
+    "fee": "Undisclosed",
+    "date": "2026-08-29T12:00:00.000Z",
+    "until": null,
+    "url": "https://www.leedsunited.com/en/news/michael-zetterer-joins-leeds-united",
+    "by": "Wikipedia"
+   },
+   {
+    "name": "Lucas Perri",
+    "pos": "GK",
+    "type": "loan-out",
+    "club": "Torino",
+    "fee": null,
+    "date": "2026-08-29T12:00:00.000Z",
+    "until": "30 June 2027",
+    "url": "https://www.leedsunited.com/en/news/lucas-perri-joins-torino-on-loan",
+    "by": "Wikipedia"
+   },
+   {
+    "name": "Coban Bird",
+    "pos": "DF",
+    "type": "loan-out",
+    "club": "Emley",
+    "fee": null,
+    "date": "2026-08-28T12:00:00.000Z",
+    "until": "29 October 2026",
+    "url": "https://www.leedsunited.com/en/news/coban-bird-heads-to-emley-afc-on-loan",
+    "by": "Wikipedia"
+   },
+   {
+    "name": "Ditmir Hodja",
+    "pos": "FW",
+    "type": "in",
+    "club": "Rabotnicki",
+    "fee": "Free",
+    "date": "2026-08-21T12:00:00.000Z",
+    "until": null,
+    "url": "https://www.leedsunited.com/en/news/ditmir-hodja-joins-leeds-united",
+    "by": "Wikipedia"
+   },
+   {
+    "name": "Nico Elvedi",
+    "pos": "DF",
+    "type": "in",
+    "club": "Borussia Mönchengladbach",
+    "fee": "£8,500,000",
+    "date": "2026-08-19T12:00:00.000Z",
+    "until": null,
+    "url": "https://www.leedsunited.com/en/news/leeds-united-sign-nico-elvedi",
+    "by": "Wikipedia"
+   },
+   {
+    "name": "Joël Piroe",
+    "pos": "FW",
+    "type": "loan-out",
+    "club": "West Ham United",
+    "fee": null,
+    "date": "2026-08-19T12:00:00.000Z",
+    "until": "30 June 2027",
+    "url": "https://www.leedsunited.com/en/news/joel-piroe-joins-west-ham-united-on-loan",
+    "by": "Wikipedia"
+   },
+   {
+    "name": "Sebastiaan Bornauw",
+    "pos": "DF",
+    "type": "loan-out",
+    "club": "Hamburg",
+    "fee": null,
+    "date": "2026-08-19T12:00:00.000Z",
+    "until": "30 June 2027",
+    "url": "https://www.leedsunited.com/en/news/sebastiaan-bornauw-joins-hamburg-sv-on-loan",
+    "by": "Wikipedia"
+   },
+   {
+    "name": "Joe Gelhardt",
+    "pos": "FW",
+    "type": "out",
+    "club": "Hull City",
+    "fee": "£6,500,000",
+    "date": "2026-08-15T12:00:00.000Z",
+    "until": null,
+    "url": "https://www.leedsunited.com/en/news/joe-gelhardt-completes-permanent-move-to-hull-city",
+    "by": "Wikipedia"
+   },
+   {
+    "name": "Reuben Lopata-White",
+    "pos": "DF",
+    "type": "loan-out",
+    "club": "Altrincham",
+    "fee": null,
+    "date": "2026-08-14T12:00:00.000Z",
+    "until": "2 January 2027",
+    "url": "https://www.leedsunited.com/en/news/reuben-lopata-white-joins-altrincham-on-loan",
+    "by": "Wikipedia"
+   },
+   {
+    "name": "James Trafford",
+    "pos": "GK",
+    "type": "in",
+    "club": "Manchester City",
+    "fee": "£45,000,000",
+    "date": "2026-08-06T12:00:00.000Z",
+    "until": null,
+    "url": "https://www.leedsunited.com/en/news/james-trafford-signs-for-leeds-united",
+    "by": "Wikipedia"
+   },
+   {
+    "name": "Charlie Crew",
+    "pos": "MF",
+    "type": "loan-out",
+    "club": "Walsall",
+    "fee": null,
+    "date": "2026-08-05T12:00:00.000Z",
+    "until": "30 June 2027",
+    "url": "https://www.leedsunited.com/en/news/charlie-crew-joins-walsall-on-loan",
+    "by": "Wikipedia"
+   },
+   {
+    "name": "Jack Harrison",
+    "pos": "MF",
+    "type": "out",
+    "club": "New England Revolution",
+    "fee": "Undisclosed",
+    "date": "2026-07-26T12:00:00.000Z",
+    "until": null,
+    "url": "https://www.leedsunited.com/en/news/jack-harrison-completes-move-to-new-england-revolution",
+    "by": "Wikipedia"
+   },
+   {
+    "name": "Maximilian Wöber",
+    "pos": "DF",
+    "type": "out",
+    "club": null,
+    "fee": "Released",
+    "date": "2026-07-22T12:00:00.000Z",
+    "until": null,
+    "url": "https://www.leedsunited.com/en/news/max-woeber-leaves-leeds-united",
+    "by": "Wikipedia"
+   },
+   {
+    "name": "Tarik Muharemović",
+    "pos": "DF",
+    "type": "in",
+    "club": "Sassuolo",
+    "fee": "£34,000,000",
+    "date": "2026-07-17T12:00:00.000Z",
+    "until": null,
+    "url": "https://www.leedsunited.com/en/news/tarik-muharemovic-signs-for-leeds-united",
+    "by": "Wikipedia"
+   },
+   {
+    "name": "Isaac Schmidt",
+    "pos": "DF",
+    "type": "out",
+    "club": "Young Boys",
+    "fee": "£2,000,000",
+    "date": "2026-07-16T12:00:00.000Z",
+    "until": null,
+    "url": "https://www.leedsunited.com/en/news/isaac-schmidt-completes-move-to-bsc-young-boys",
+    "by": "Wikipedia"
+   },
+   {
+    "name": "Harry Wilson",
+    "pos": "FW",
+    "type": "in",
+    "club": "Fulham",
+    "fee": "Free",
+    "date": "2026-07-08T12:00:00.000Z",
+    "until": null,
+    "url": "https://www.leedsunited.com/en/news/harry-wilson-becomes-our-first-summer-signing",
+    "by": "Wikipedia"
+   },
+   {
+    "name": "Harry Gray",
+    "pos": "FW",
+    "type": "loan-out",
+    "club": "Sheffield Wednesday",
+    "fee": null,
+    "date": "2026-07-07T12:00:00.000Z",
+    "until": "30 June 2027",
+    "url": "https://www.leedsunited.com/en/news/harry-gray-joins-sheffield-wednesday-on-loan",
+    "by": "Wikipedia"
+   },
+   {
+    "name": "Devon Brockie",
+    "pos": "MF",
+    "type": "out",
+    "club": null,
+    "fee": "Released",
+    "date": "2026-06-30T12:00:00.000Z",
+    "until": null,
+    "url": "https://www.leedsunited.com/en/news/leeds-united-2026-27-retained-list",
+    "by": "Wikipedia"
+   },
+   {
+    "name": "Sam Byram",
+    "pos": "DF",
+    "type": "out",
+    "club": null,
+    "fee": "Released",
+    "date": "2026-06-30T12:00:00.000Z",
+    "until": null,
+    "url": "https://www.leedsunited.com/en/news/leeds-united-2026-27-retained-list",
+    "by": "Wikipedia"
+   },
+   {
+    "name": "Karl Darlow",
+    "pos": "GK",
+    "type": "out",
+    "club": "Manchester United",
+    "fee": "Free",
+    "date": "2026-06-30T12:00:00.000Z",
+    "until": null,
+    "url": "https://www.leedsunited.com/en/news/karl-darlow-to-leave-leeds-united",
+    "by": "Wikipedia"
+   },
+   {
+    "name": "Connor Douglas",
+    "pos": "MF",
+    "type": "out",
+    "club": null,
+    "fee": "Released",
+    "date": "2026-06-30T12:00:00.000Z",
+    "until": null,
+    "url": "https://www.leedsunited.com/en/news/leeds-united-2026-27-retained-list",
+    "by": "Wikipedia"
+   },
+   {
+    "name": "Illan Meslier",
+    "pos": "GK",
+    "type": "out",
+    "club": null,
+    "fee": "Released",
+    "date": "2026-06-30T12:00:00.000Z",
+    "until": null,
+    "url": "https://www.leedsunited.com/en/news/illan-meslier-to-leave-leeds-united",
+    "by": "Wikipedia"
+   },
+   {
+    "name": "Lewis Pirie",
+    "pos": "FW",
+    "type": "out",
+    "club": null,
+    "fee": "Released",
+    "date": "2026-06-30T12:00:00.000Z",
+    "until": null,
+    "url": "https://www.leedsunited.com/en/news/leeds-united-2026-27-retained-list",
+    "by": "Wikipedia"
+   },
+   {
+    "name": "Pascal Struijk",
+    "pos": "DF",
+    "type": "out",
+    "club": "Brighton & Hove Albion",
+    "fee": "£15,000,000",
+    "date": "2026-06-30T12:00:00.000Z",
+    "until": null,
+    "url": "https://www.leedsunited.com/en/news/pascal-struijk-joins-brighton-and-hove-albion",
+    "by": "Wikipedia"
+   },
+   {
+    "name": "Marley Wilson",
+    "pos": "FW",
+    "type": "out",
+    "club": null,
+    "fee": "Released",
+    "date": "2026-06-30T12:00:00.000Z",
+    "until": null,
+    "url": "https://www.leedsunited.com/en/news/leeds-united-2026-27-retained-list",
+    "by": "Wikipedia"
+   }
+  ],
+  "loans": [
+   {
+    "name": "Harry Gray",
+    "pos": "FW",
+    "club": "Sheffield Wednesday",
+    "until": "30 June 2027",
+    "id": "harry-gray",
+    "age": 18,
+    "stats": {
+     "club": "Sheffield Wednesday",
+     "apps": 14,
+     "goals": 1
+    },
+    "wiki": "https://en.wikipedia.org/wiki/Harry_Gray_(footballer%2C_born_2008)"
+   },
+   {
+    "name": "Charlie Crew",
+    "pos": "MF",
+    "club": "Walsall",
+    "until": "30 June 2027",
+    "id": "charlie-crew",
+    "age": 20,
+    "stats": {
+     "club": "Walsall",
+     "apps": 15,
+     "goals": 1
+    },
+    "wiki": "https://en.wikipedia.org/wiki/Charlie_Crew"
+   },
+   {
+    "name": "Reuben Lopata-White",
+    "pos": "DF",
+    "club": "Altrincham",
+    "until": "2 January 2027"
+   },
+   {
+    "name": "Joël Piroe",
+    "pos": "FW",
+    "club": "West Ham United",
+    "until": "30 June 2027",
+    "id": "joel-piroe",
+    "age": 27,
+    "stats": {
+     "club": "West Ham United",
+     "apps": 20,
+     "goals": 4
+    },
+    "wiki": "https://en.wikipedia.org/wiki/Jo%C3%ABl_Piroe"
+   },
+   {
+    "name": "Sebastiaan Bornauw",
+    "pos": "DF",
+    "club": "Hamburg",
+    "until": "30 June 2027",
+    "id": "sebastiaan-bornauw",
+    "age": 27,
+    "stats": {
+     "club": "Hamburger SV",
+     "apps": 10,
+     "goals": 1
+    },
+    "wiki": "https://en.wikipedia.org/wiki/Sebastiaan_Bornauw"
+   },
+   {
+    "name": "Lucas Perri",
+    "pos": "GK",
+    "club": "Torino",
+    "until": "30 June 2027",
+    "id": "lucas-perri",
+    "age": 29,
+    "stats": {
+     "club": "Torino",
+     "apps": 13,
+     "goals": 0
+    },
+    "wiki": "https://en.wikipedia.org/wiki/Lucas_Perri"
+   },
+   {
+    "name": "Sam Chambers",
+    "pos": "MF",
+    "club": "Northampton Town",
+    "until": "30 June 2027",
+    "id": "sam-chambers",
+    "age": 19,
+    "stats": {
+     "club": "Northampton Town",
+     "apps": 3,
+     "goals": 0
+    },
+    "wiki": "https://en.wikipedia.org/wiki/Sam_Chambers"
+   },
+   {
+    "name": "Wilfried Gnonto",
+    "pos": "FW",
+    "club": "Fiorentina",
+    "until": "30 June 2027",
+    "id": "wilfried-gnonto",
+    "age": 23,
+    "stats": {
+     "club": "Fiorentina",
+     "apps": 10,
+     "goals": 0
+    },
+    "wiki": "https://en.wikipedia.org/wiki/Wilfried_Gnonto"
+   },
+   {
+    "name": "Largie Ramazani",
+    "pos": "FW",
+    "club": "Burnley",
+    "until": "30 June 2027",
+    "id": "largie-ramazani",
+    "age": 25,
+    "stats": {
+     "club": "Burnley",
+     "apps": 19,
+     "goals": 6
+    },
+    "wiki": "https://en.wikipedia.org/wiki/Largie_Ramazani"
+   },
+   {
+    "name": "Jacob Render",
+    "pos": "FW",
+    "club": "Darlington",
+    "until": "16 January 2027"
+   },
+   {
+    "name": "Coban Bird",
+    "pos": "DF",
+    "club": "Hebburn Town",
+    "until": "27 December 2026"
+   },
+   {
+    "name": "Luke Matykiewicz",
+    "pos": "DF",
+    "club": "Dorking Wanderers",
+    "until": "8 January 2027"
+   }
+  ],
+  "at": "2026-12-25T14:34:22.487Z"
+ },
  "brief": {
-  "at": "2026-12-25T13:49:28.593Z",
-  "overall": "Leeds United are enjoying a strong season in fifth place as transfer activity and club developments continue.",
+  "at": "2026-12-25T14:34:38.697Z",
+  "overall": "Leeds United are enjoying a strong season in fifth place with several transfer links emerging for the January window.",
   "points": [
    {
     "topic": "Transfers",
-    "text": "Reports suggest Leeds are in the race to sign Celtic striker Camilo Duran. The club is also reportedly pursuing Stuttgart's Bilal El Khannouss to add quality to the midfield.",
+    "text": "Reports suggest Leeds are in the race to sign Celtic striker Camilo Duran. The club is also reportedly pursuing Stuttgart's Bilal El Khannouss to bolster the midfield.",
     "from": [
      {
       "title": "‘Decisive’ conditions for Leeds to seal record-breaking deal for £30m striker - report",
@@ -3950,7 +5067,7 @@
    },
    {
     "topic": "Transfers",
-    "text": "Conor Gallagher is being monitored as a potential January addition, while Mo Missanga has been named as a possible target.",
+    "text": "There are reports that Mo Missanga could join Leeds in January. Additionally, Prosper Peter has been named as a potential target for 2027.",
     "from": [
      {
       "title": "Multi-million Leeds budget revealed for January as attacker named - report",
@@ -3958,19 +5075,24 @@
       "source": "MOT Leeds News"
      },
      {
-      "title": "Leeds kept updated about 'priceless' midfielder with representatives on alert - report",
-      "url": "https://motleedsnews.com/transfers/conor-gallagher-representatives-on-alert-as-contact-made-with-leeds-united",
-      "source": "MOT Leeds News"
+      "title": "January 2027 Transfer Targets: All 20 Premier League Clubs",
+      "url": "https://www.nufcblog.com/post/premier-league-january-transfer-targets-2027",
+      "source": "NUFC Blog"
      }
     ]
    },
    {
     "topic": "Transfers",
-    "text": "Mateo Joseph has been linked with a move to Getafe, though reports suggest this has been played down.",
+    "text": "Mateo Joseph has been linked with a move to Getafe. Meanwhile, Georginio Rutter has been reported as a potential target for a return.",
     "from": [
      {
       "title": "Top-flight club's president responds to question about move for Leeds player",
       "url": "https://motleedsnews.com/transfers/leeds-united-transfer-latest-as-club-president-responds-to-mateo-joseph-question",
+      "source": "MOT Leeds News"
+     },
+     {
+      "title": "Verdict: Transfer update has given Leeds fans more hope that 'special' ace will return in 2027",
+      "url": "https://motleedsnews.com/transfers/why-leeds-united-fans-may-have-been-given-more-hope-for-georginio-rutter-return-in-2027",
       "source": "MOT Leeds News"
      }
     ]
@@ -3987,17 +5109,28 @@
     ]
    },
    {
-    "topic": "Club",
-    "text": "The 49ers Enterprises are working to unlock the club's potential as they head towards 2027.",
+    "topic": "Manager",
+    "text": "There is currently little information available regarding a new contract for Daniel Farke.",
     "from": [
      {
-      "title": "'Amazed' - Sources at Leeds say 49ers & board have something that's incredibly hard to find - report",
-      "url": "https://motleedsnews.com/finance/49ers-and-leeds-united-board-have-something-amazing-thats-incredibly-hard-to-find",
+      "title": "Beren Cross shares latest on Daniel Farke contract at Leeds as sources speak out",
+      "url": "https://motleedsnews.com/next-manager/daniel-farke-contract-latest-revealed-at-leeds-united-just-before-christmas",
+      "source": "MOT Leeds News"
+     }
+    ]
+   },
+   {
+    "topic": "Club",
+    "text": "Work has begun on the redevelopment and expansion project at Elland Road.",
+    "from": [
+     {
+      "title": "Opinion: Leeds United 2026 awards - 30-yard stunner wins best goal, star finally gets more credit",
+      "url": "https://motleedsnews.com/match/leeds-united-2026-awards-30-yard-stunner-wins-best-goal-star-finally-gets-credit",
       "source": "MOT Leeds News"
      }
     ]
    }
   ],
-  "stories": 30
+  "stories": 29
  }
 }

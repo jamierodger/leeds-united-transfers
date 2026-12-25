@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T13:49:22.790Z",
+ "updated": "2026-12-25T14:34:22.487Z",
  "reports": [
   {
    "title": "Leeds United in line for unexpected capital gain – Transfer cash boost for Whites",
@@ -3654,8 +3654,8 @@
    "parent": null,
    "stats": {
     "club": "VfB Stuttgart",
-    "apps": 8,
-    "goals": 2
+    "apps": 14,
+    "goals": 3
    }
   },
   "conor-gallagher": {
@@ -4100,135 +4100,161 @@
     "apps": 3,
     "goals": 0
    }
+  },
+  "harry-gray": {
+   "name": "Harry Gray",
+   "wiki": "https://en.wikipedia.org/wiki/Harry_Gray_(footballer%2C_born_2008)",
+   "dob": "2008-10-08",
+   "pos": "forward",
+   "club": "Sheffield Wednesday",
+   "parent": null,
+   "stats": {
+    "club": "Sheffield Wednesday",
+    "apps": 14,
+    "goals": 1
+   }
+  },
+  "charlie-crew": {
+   "name": "Charlie Crew",
+   "wiki": "https://en.wikipedia.org/wiki/Charlie_Crew",
+   "dob": "2006-06-15",
+   "pos": "defensive midfielder",
+   "club": "Walsall",
+   "parent": null,
+   "stats": {
+    "club": "Walsall",
+    "apps": 15,
+    "goals": 1
+   }
   }
  },
  "lookups": {
   "james trafford": {
-   "at": 1798149618876,
+   "at": 1798209262487,
    "id": "james-trafford"
   },
   "jayden bogle": {
-   "at": 1798149618876,
+   "at": 1798209262487,
    "id": "jayden-bogle"
   },
   "gabriel gudmundsson": {
-   "at": 1798149618876,
+   "at": 1798209262487,
    "id": "gabriel-gudmundsson"
   },
   "ethan ampadu": {
-   "at": 1798149618876,
+   "at": 1798209262487,
    "id": "ethan-ampadu"
   },
   "tarik muharemovic": {
-   "at": 1798149618876,
+   "at": 1798209262487,
    "id": "tarik-muharemovic"
   },
   "joe rodon": {
-   "at": 1798149618876,
+   "at": 1798209262487,
    "id": "joe-rodon"
   },
   "daniel james": {
-   "at": 1798149618876,
+   "at": 1798209262487,
    "id": "daniel-james"
   },
   "sean longstaff": {
-   "at": 1798149618876,
+   "at": 1798209262487,
    "id": "sean-longstaff"
   },
   "dominic calvert lewin": {
-   "at": 1798149618876,
+   "at": 1798209262487,
    "id": "dominic-calvert-lewin"
   },
   "harry wilson": {
-   "at": 1798149618876,
+   "at": 1798209262487,
    "id": "harry-wilson"
   },
   "brenden aaronson": {
-   "at": 1798149618876,
+   "at": 1798209262487,
    "id": "brenden-aaronson"
   },
   "lukas nmecha": {
-   "at": 1798149618876,
+   "at": 1798209262487,
    "id": "lukas-nmecha"
   },
   "jaka bijol": {
-   "at": 1798149618876,
+   "at": 1798209262487,
    "id": "jaka-bijol"
   },
   "michael zetterer": {
-   "at": 1798149618876,
+   "at": 1798209262487,
    "id": "michael-zetterer"
   },
   "anton stach": {
-   "at": 1798149618876,
+   "at": 1798209262487,
    "id": "anton-stach"
   },
   "noah okafor": {
-   "at": 1798149618876,
+   "at": 1798209262487,
    "id": "noah-okafor"
   },
   "alex cairns": {
-   "at": 1798149618876,
+   "at": 1798209262487,
    "id": "alex-cairns"
   },
   "ao tanaka": {
-   "at": 1798149618876,
+   "at": 1798209262487,
    "id": "ao-tanaka"
   },
   "jean matteo bahoya": {
-   "at": 1798149618876,
+   "at": 1798209262487,
    "id": "jean-matteo-bahoya"
   },
   "james justin": {
-   "at": 1798149618876,
+   "at": 1798209262487,
    "id": "james-justin"
   },
   "melvin bard": {
-   "at": 1798149618876,
+   "at": 1798209262487,
    "id": "melvin-bard"
   },
   "nico elvedi": {
-   "at": 1798149618876,
+   "at": 1798209262487,
    "id": "nico-elvedi"
   },
   "ilia gruev": {
-   "at": 1798149618876,
+   "at": 1798209262487,
    "id": "ilia-gruev"
   },
   "jayden lienou": {
-   "at": 1798149618876,
+   "at": 1798209262487,
    "id": "jayden-lienou"
   },
   "lucas perri": {
-   "at": 1798149618876,
+   "at": 1798209262487,
    "id": "lucas-perri"
   },
   "wilfried gnonto": {
-   "at": 1798149618876,
+   "at": 1798209262487,
    "id": "wilfried-gnonto"
   },
   "sebastiaan bornauw": {
-   "at": 1798149618876,
+   "at": 1798209262487,
    "id": "sebastiaan-bornauw"
   },
   "joel piroe": {
-   "at": 1798149618876,
+   "at": 1798209262487,
    "id": "joel-piroe"
   },
   "largie ramazani": {
-   "at": 1798149618876,
+   "at": 1798209262487,
    "id": "largie-ramazani"
   },
   "mateo joseph": {
-   "at": 1798149618876,
+   "at": 1798209262487,
    "id": "mateo-joseph"
   },
   "mika biereth": {
-   "at": 1798149618876,
+   "at": 1798209262487,
    "id": "mika-biereth"
   },
   "zaidu sanusi": {
-   "at": 1798149618876,
+   "at": 1798209262487,
    "id": "zaidu-sanusi"
   },
   "mo missanga": {
@@ -4236,19 +4262,19 @@
    "id": null
   },
   "georginio rutter": {
-   "at": 1798149618876,
+   "at": 1798209262487,
    "id": "georginio-rutter"
   },
   "bilal el khannouss": {
-   "at": 1798149618876,
+   "at": 1798209262487,
    "id": "bilal-el-khannouss"
   },
   "conor gallagher": {
-   "at": 1798149618876,
+   "at": 1798209262487,
    "id": "conor-gallagher"
   },
   "camilo duran": {
-   "at": 1798149618876,
+   "at": 1798209262487,
    "id": "camilo-duran"
   },
   "dion beljo": {
@@ -4256,7 +4282,7 @@
    "id": "dion-drena-beljo"
   },
   "prosper peter": {
-   "at": 1798149618876,
+   "at": 1798209262487,
    "id": "prosper-peter"
   },
   "adam pope": {
@@ -4280,19 +4306,19 @@
    "id": null
   },
   "wilson isidor": {
-   "at": 1798149618876,
+   "at": 1798209262487,
    "id": "wilson-isidor"
   },
   "jack rudoni": {
-   "at": 1798149618876,
+   "at": 1798209262487,
    "id": "jack-rudoni"
   },
   "sam chambers": {
-   "at": 1798149618876,
+   "at": 1798209262487,
    "id": "sam-chambers"
   },
   "dion drena beljo": {
-   "at": 1798149618876,
+   "at": 1798209262487,
    "id": "dion-drena-beljo"
   },
   "rewatch raphinha": {
@@ -4318,6 +4344,14 @@
   "luke matykiewicz": {
    "at": 1798153538931,
    "id": null
+  },
+  "harry gray": {
+   "at": 1798209262487,
+   "id": "harry-gray"
+  },
+  "charlie crew": {
+   "at": 1798209262487,
+   "id": "charlie-crew"
   }
  },
  "sources": [
@@ -4329,8 +4363,8 @@
    "reliability": 1,
    "auto": true,
    "status": "ok",
-   "count": 1,
-   "lastOk": "2026-12-25T13:49:22.790Z",
+   "count": 0,
+   "lastOk": "2026-12-25T14:34:22.487Z",
    "rating": 1,
    "change": 0,
    "judged": 0,
@@ -4345,7 +4379,7 @@
    "auto": true,
    "status": "ok",
    "count": 20,
-   "lastOk": "2026-12-25T13:49:22.790Z",
+   "lastOk": "2026-12-25T14:34:22.487Z",
    "rating": 0.85,
    "change": 0,
    "judged": 0,
@@ -4375,7 +4409,7 @@
    "auto": true,
    "status": "ok",
    "count": 10,
-   "lastOk": "2026-12-25T13:49:22.790Z",
+   "lastOk": "2026-12-25T14:34:22.487Z",
    "rating": 0.5,
    "change": 0,
    "judged": 0,
@@ -4390,7 +4424,7 @@
    "auto": true,
    "status": "ok",
    "count": 94,
-   "lastOk": "2026-12-25T13:49:22.790Z",
+   "lastOk": "2026-12-25T14:34:22.487Z",
    "rating": 0.3,
    "change": 0,
    "judged": 0,
@@ -4404,8 +4438,8 @@
    "reliability": 0.35,
    "auto": true,
    "status": "ok",
-   "count": 108,
-   "lastOk": "2026-12-25T13:49:22.790Z",
+   "count": 105,
+   "lastOk": "2026-12-25T14:34:22.487Z",
    "rating": 0.35,
    "change": 0,
    "judged": 0,
@@ -4420,7 +4454,7 @@
    "auto": true,
    "status": "ok",
    "count": 15,
-   "lastOk": "2026-12-25T13:49:22.790Z",
+   "lastOk": "2026-12-25T14:34:22.487Z",
    "rating": 0.9,
    "change": 0,
    "judged": 0,
@@ -4434,8 +4468,8 @@
    "reliability": 0.88,
    "auto": true,
    "status": "ok",
-   "count": 5,
-   "lastOk": "2026-12-25T13:49:22.790Z",
+   "count": 4,
+   "lastOk": "2026-12-25T14:34:22.487Z",
    "rating": 0.88,
    "change": 0,
    "judged": 0,
@@ -4450,7 +4484,7 @@
    "auto": true,
    "status": "ok",
    "count": 20,
-   "lastOk": "2026-12-25T13:49:22.790Z",
+   "lastOk": "2026-12-25T14:34:22.487Z",
    "rating": 0.85,
    "change": 0,
    "judged": 0,
@@ -4465,7 +4499,7 @@
    "auto": true,
    "status": "ok",
    "count": 25,
-   "lastOk": "2026-12-25T13:49:22.790Z",
+   "lastOk": "2026-12-25T14:34:22.487Z",
    "rating": 0.6,
    "change": 0,
    "judged": 0,
@@ -5027,7 +5061,7 @@
    "active": false
   }
  },
- "detailsAt": 1798149618876,
+ "detailsAt": 1798209262487,
  "matchday": {
   "read": {
    "leeds|https://www.leedsunited.com/en/news/watch-daniel-farkes-pre-aston-villa-press-conference-now": {
@@ -5455,7 +5489,7 @@
     "tbc": false
    }
   ],
-  "fixturesAt": 1798206562790,
+  "fixturesAt": 1798209262487,
   "lastMatch": 1797699300000,
   "next": "2026-12-26T12:30:00.000ZAston Villa",
   "squad": [
@@ -5492,13 +5526,13 @@
   "rules": 7
  },
  "brief": {
-  "key": "v7|‘Decisive’ conditions for Leeds to seal record-breaking deal for £30m striker - report|Multi-million Leeds budget revealed for January as attacker named - report|January 2027 Transfer Targets: All 20 Premier League Clubs|Top-flight club's president responds to question about move for Leeds player|Verdict: Transfer update has given Leeds fans more hope that 'special' ace will return in 2027|Leeds United in line for unexpected capital gain – Transfer cash boost for Whites|Leeds in talks to sign 'Unbelievable' forward in January - report|Leeds kept updated about 'priceless' midfielder with representatives on alert - report|Merry Christmas from Santa Cairns and everyone at Leeds United!|View: 5 strangest things to happen in Leeds' history, including Don Revie dark arts|Leeds United man earning trust of manager and fans – ‘Grit and personality’ can hand Whites money|I was wrong about Dominic Calvert-Lewin theory in 2026 - and I am very happy about it|‘That’s why we’re everyone’s second team’: Premier League fans assess the season so far|Leeds fans' Christmas list - Proven striker to join in early January & Elland Rd record preserved|Leeds United’s dream January transfer window as Daniel Farke gets his wish|‘Christmas is never cancelled’: How Leeds United stars are spending Christmas Day with Aston Villa in sight|Leeds United's five best games of 2026 including 45-year first and greatest 'limbs' moment ever|Opinion: Leeds United 2026 awards - 30-yard stunner wins best goal, star finally gets more credit|View: Why Leeds fans are experiencing a very different kind of Christmas this season|Inside Leeds United's festive schedule - Farke lays bare Christmas reality for staff and players|Jayden Bogle’s Aston Villa assessment and insight on team’s mentality|Viduka, Roofe, Stach… Leeds' best goals against Aston Villa!|Watching Leeds United in McDonalds at 4am - meet the Malaysia fans going the extra mile|Five Leeds United and Hull City players risk Premier League ban ahead of MKM Stadium clash|'Amazed' - Sources at Leeds say 49ers & board have something that's incredibly hard to find - report|Beren Cross shares latest on Daniel Farke contract at Leeds as sources speak out|What happened last time Leeds United were in Premier League top five on Christmas Day|‘What a lovely, lovely man’ - James Trafford waxes lyrical about unsung Leeds United teammate|'For some reason...' - Dean Saunders: Chelsea need to examine Leeds star|VOTE: Best Premier League goal of 2026",
-  "at": "2026-12-25T13:49:28.593Z",
-  "overall": "Leeds United are enjoying a strong season in fifth place as transfer activity and club developments continue.",
+  "key": "v7|‘Decisive’ conditions for Leeds to seal record-breaking deal for £30m striker - report|Multi-million Leeds budget revealed for January as attacker named - report|January 2027 Transfer Targets: All 20 Premier League Clubs|Top-flight club's president responds to question about move for Leeds player|Verdict: Transfer update has given Leeds fans more hope that 'special' ace will return in 2027|Leeds United in line for unexpected capital gain – Transfer cash boost for Whites|Leeds in talks to sign 'Unbelievable' forward in January - report|Merry Christmas from Santa Cairns and everyone at Leeds United!|View: 5 strangest things to happen in Leeds' history, including Don Revie dark arts|Leeds United man earning trust of manager and fans – ‘Grit and personality’ can hand Whites money|I was wrong about Dominic Calvert-Lewin theory in 2026 - and I am very happy about it|‘That’s why we’re everyone’s second team’: Premier League fans assess the season so far|Leeds fans' Christmas list - Proven striker to join in early January & Elland Rd record preserved|Leeds United’s dream January transfer window as Daniel Farke gets his wish|‘Christmas is never cancelled’: How Leeds United stars are spending Christmas Day with Aston Villa in sight|Leeds United's five best games of 2026 including 45-year first and greatest 'limbs' moment ever|Opinion: Leeds United 2026 awards - 30-yard stunner wins best goal, star finally gets more credit|View: Why Leeds fans are experiencing a very different kind of Christmas this season|Inside Leeds United's festive schedule - Farke lays bare Christmas reality for staff and players|Jayden Bogle’s Aston Villa assessment and insight on team’s mentality|Viduka, Roofe, Stach… Leeds' best goals against Aston Villa!|Watching Leeds United in McDonalds at 4am - meet the Malaysia fans going the extra mile|Five Leeds United and Hull City players risk Premier League ban ahead of MKM Stadium clash|'Amazed' - Sources at Leeds say 49ers & board have something that's incredibly hard to find - report|Beren Cross shares latest on Daniel Farke contract at Leeds as sources speak out|What happened last time Leeds United were in Premier League top five on Christmas Day|‘What a lovely, lovely man’ - James Trafford waxes lyrical about unsung Leeds United teammate|'For some reason...' - Dean Saunders: Chelsea need to examine Leeds star|VOTE: Best Premier League goal of 2026",
+  "at": "2026-12-25T14:34:38.697Z",
+  "overall": "Leeds United are enjoying a strong season in fifth place with several transfer links emerging for the January window.",
   "points": [
    {
     "topic": "Transfers",
-    "text": "Reports suggest Leeds are in the race to sign Celtic striker Camilo Duran. The club is also reportedly pursuing Stuttgart's Bilal El Khannouss to add quality to the midfield.",
+    "text": "Reports suggest Leeds are in the race to sign Celtic striker Camilo Duran. The club is also reportedly pursuing Stuttgart's Bilal El Khannouss to bolster the midfield.",
     "from": [
      {
       "title": "‘Decisive’ conditions for Leeds to seal record-breaking deal for £30m striker - report",
@@ -5514,7 +5548,7 @@
    },
    {
     "topic": "Transfers",
-    "text": "Conor Gallagher is being monitored as a potential January addition, while Mo Missanga has been named as a possible target.",
+    "text": "There are reports that Mo Missanga could join Leeds in January. Additionally, Prosper Peter has been named as a potential target for 2027.",
     "from": [
      {
       "title": "Multi-million Leeds budget revealed for January as attacker named - report",
@@ -5522,19 +5556,24 @@
       "source": "MOT Leeds News"
      },
      {
-      "title": "Leeds kept updated about 'priceless' midfielder with representatives on alert - report",
-      "url": "https://motleedsnews.com/transfers/conor-gallagher-representatives-on-alert-as-contact-made-with-leeds-united",
-      "source": "MOT Leeds News"
+      "title": "January 2027 Transfer Targets: All 20 Premier League Clubs",
+      "url": "https://www.nufcblog.com/post/premier-league-january-transfer-targets-2027",
+      "source": "NUFC Blog"
      }
     ]
    },
    {
     "topic": "Transfers",
-    "text": "Mateo Joseph has been linked with a move to Getafe, though reports suggest this has been played down.",
+    "text": "Mateo Joseph has been linked with a move to Getafe. Meanwhile, Georginio Rutter has been reported as a potential target for a return.",
     "from": [
      {
       "title": "Top-flight club's president responds to question about move for Leeds player",
       "url": "https://motleedsnews.com/transfers/leeds-united-transfer-latest-as-club-president-responds-to-mateo-joseph-question",
+      "source": "MOT Leeds News"
+     },
+     {
+      "title": "Verdict: Transfer update has given Leeds fans more hope that 'special' ace will return in 2027",
+      "url": "https://motleedsnews.com/transfers/why-leeds-united-fans-may-have-been-given-more-hope-for-georginio-rutter-return-in-2027",
       "source": "MOT Leeds News"
      }
     ]
@@ -5551,18 +5590,29 @@
     ]
    },
    {
-    "topic": "Club",
-    "text": "The 49ers Enterprises are working to unlock the club's potential as they head towards 2027.",
+    "topic": "Manager",
+    "text": "There is currently little information available regarding a new contract for Daniel Farke.",
     "from": [
      {
-      "title": "'Amazed' - Sources at Leeds say 49ers & board have something that's incredibly hard to find - report",
-      "url": "https://motleedsnews.com/finance/49ers-and-leeds-united-board-have-something-amazing-thats-incredibly-hard-to-find",
+      "title": "Beren Cross shares latest on Daniel Farke contract at Leeds as sources speak out",
+      "url": "https://motleedsnews.com/next-manager/daniel-farke-contract-latest-revealed-at-leeds-united-just-before-christmas",
+      "source": "MOT Leeds News"
+     }
+    ]
+   },
+   {
+    "topic": "Club",
+    "text": "Work has begun on the redevelopment and expansion project at Elland Road.",
+    "from": [
+     {
+      "title": "Opinion: Leeds United 2026 awards - 30-yard stunner wins best goal, star finally gets more credit",
+      "url": "https://motleedsnews.com/match/leeds-united-2026-awards-30-yard-stunner-wins-best-goal-star-finally-gets-credit",
       "source": "MOT Leeds News"
      }
     ]
    }
   ],
-  "stories": 30
+  "stories": 29
  },
  "league": {
   "season": "2026-27",
@@ -6241,7 +6291,7 @@
    "19": "down",
    "20": "down"
   },
-  "at": 1798206562790,
+  "at": 1798209262487,
   "fixtures": [
    {
     "week": 1,
@@ -6793,13 +6843,13 @@
     "week": 10,
     "home": "NFO",
     "away": "MCI",
-    "date": "2026-11-07T15:00:00.000Z"
+    "date": "2026-11-07T17:30:00.000Z"
    },
    {
     "week": 10,
     "home": "LEE",
     "away": "TOT",
-    "date": "2026-11-07T15:00:00.000Z"
+    "date": "2026-11-07T12:30:00.000Z"
    },
    {
     "week": 10,
@@ -6811,37 +6861,37 @@
     "week": 10,
     "home": "EVE",
     "away": "COV",
-    "date": "2026-11-07T15:00:00.000Z"
+    "date": "2026-11-06T20:00:00.000Z"
    },
    {
     "week": 10,
     "home": "CRY",
     "away": "LIV",
-    "date": "2026-11-07T15:00:00.000Z"
+    "date": "2026-11-08T14:00:00.000Z"
    },
    {
     "week": 10,
     "home": "SUN",
     "away": "CHE",
-    "date": "2026-11-07T15:00:00.000Z"
+    "date": "2026-11-08T14:00:00.000Z"
    },
    {
     "week": 10,
     "home": "IPS",
     "away": "BOU",
-    "date": "2026-11-07T15:00:00.000Z"
+    "date": "2026-11-08T14:00:00.000Z"
    },
    {
     "week": 10,
     "home": "BHA",
     "away": "BRE",
-    "date": "2026-11-07T15:00:00.000Z"
+    "date": "2026-11-08T14:00:00.000Z"
    },
    {
     "week": 10,
     "home": "MUN",
     "away": "AVL",
-    "date": "2026-11-07T15:00:00.000Z"
+    "date": "2026-11-08T16:30:00.000Z"
    },
    {
     "week": 11,
@@ -6853,7 +6903,7 @@
     "week": 11,
     "home": "MCI",
     "away": "FUL",
-    "date": "2026-11-21T15:00:00.000Z"
+    "date": "2026-11-21T12:30:00.000Z"
    },
    {
     "week": 11,
@@ -6865,13 +6915,13 @@
     "week": 11,
     "home": "LIV",
     "away": "MUN",
-    "date": "2026-11-21T15:00:00.000Z"
+    "date": "2026-11-22T16:30:00.000Z"
    },
    {
     "week": 11,
     "home": "HUL",
     "away": "BHA",
-    "date": "2026-11-21T15:00:00.000Z"
+    "date": "2026-11-22T14:00:00.000Z"
    },
    {
     "week": 11,
@@ -6889,7 +6939,7 @@
     "week": 11,
     "home": "BRE",
     "away": "EVE",
-    "date": "2026-11-21T15:00:00.000Z"
+    "date": "2026-11-23T20:00:00.000Z"
    },
    {
     "week": 11,
@@ -6901,7 +6951,7 @@
     "week": 11,
     "home": "NEW",
     "away": "ARS",
-    "date": "2026-11-21T15:00:00.000Z"
+    "date": "2026-11-21T17:30:00.000Z"
    },
    {
     "week": 12,
@@ -6913,13 +6963,13 @@
     "week": 12,
     "home": "IPS",
     "away": "AVL",
-    "date": "2026-11-28T15:00:00.000Z"
+    "date": "2026-11-28T17:30:00.000Z"
    },
    {
     "week": 12,
     "home": "ARS",
     "away": "MCI",
-    "date": "2026-11-28T15:00:00.000Z"
+    "date": "2026-11-29T16:30:00.000Z"
    },
    {
     "week": 12,
@@ -6931,109 +6981,109 @@
     "week": 12,
     "home": "EVE",
     "away": "LIV",
-    "date": "2026-11-28T15:00:00.000Z"
+    "date": "2026-11-29T12:00:00.000Z"
    },
    {
     "week": 12,
     "home": "FUL",
     "away": "BOU",
-    "date": "2026-11-28T15:00:00.000Z"
+    "date": "2026-11-29T14:05:00.000Z"
    },
    {
     "week": 12,
     "home": "NFO",
     "away": "CHE",
-    "date": "2026-11-28T15:00:00.000Z"
+    "date": "2026-11-27T20:00:00.000Z"
    },
    {
     "week": 12,
     "home": "BHA",
     "away": "NEW",
-    "date": "2026-11-28T15:00:00.000Z"
+    "date": "2026-11-29T14:05:00.000Z"
    },
    {
     "week": 12,
     "home": "SUN",
     "away": "TOT",
-    "date": "2026-11-28T15:00:00.000Z"
+    "date": "2026-11-29T14:05:00.000Z"
    },
    {
     "week": 12,
     "home": "CRY",
     "away": "HUL",
-    "date": "2026-11-28T15:00:00.000Z"
+    "date": "2026-11-29T14:05:00.000Z"
    },
    {
     "week": 13,
     "home": "TOT",
     "away": "FUL",
-    "date": "2026-12-02T20:00:00.000Z"
+    "date": "2026-12-03T20:00:00.000Z"
    },
    {
     "week": 13,
     "home": "LIV",
     "away": "SUN",
-    "date": "2026-12-02T20:00:00.000Z"
+    "date": "2026-12-02T19:30:00.000Z"
    },
    {
     "week": 13,
     "home": "HUL",
     "away": "NFO",
-    "date": "2026-12-02T20:00:00.000Z"
+    "date": "2026-12-02T19:30:00.000Z"
    },
    {
     "week": 13,
     "home": "CHE",
     "away": "CRY",
-    "date": "2026-12-02T20:00:00.000Z"
+    "date": "2026-12-02T19:30:00.000Z"
    },
    {
     "week": 13,
     "home": "AVL",
     "away": "EVE",
-    "date": "2026-12-02T20:00:00.000Z"
+    "date": "2026-12-02T20:15:00.000Z"
    },
    {
     "week": 13,
     "home": "BRE",
     "away": "ARS",
-    "date": "2026-12-02T20:00:00.000Z"
+    "date": "2026-12-02T20:15:00.000Z"
    },
    {
     "week": 13,
     "home": "COV",
     "away": "IPS",
-    "date": "2026-12-02T20:00:00.000Z"
+    "date": "2026-12-01T20:00:00.000Z"
    },
    {
     "week": 13,
     "home": "MCI",
     "away": "LEE",
-    "date": "2026-12-02T20:00:00.000Z"
+    "date": "2026-12-02T19:30:00.000Z"
    },
    {
     "week": 13,
     "home": "NEW",
     "away": "MUN",
-    "date": "2026-12-02T20:00:00.000Z"
+    "date": "2026-12-02T20:15:00.000Z"
    },
    {
     "week": 13,
     "home": "BOU",
     "away": "BHA",
-    "date": "2026-12-02T20:00:00.000Z"
+    "date": "2026-12-02T20:15:00.000Z"
    },
    {
     "week": 14,
     "home": "TOT",
     "away": "ARS",
-    "date": "2026-12-05T15:00:00.000Z"
+    "date": "2026-12-06T16:30:00.000Z"
    },
    {
     "week": 14,
     "home": "MUN",
     "away": "COV",
-    "date": "2026-12-05T15:00:00.000Z"
+    "date": "2026-12-05T16:35:00.000Z"
    },
    {
     "week": 14,
@@ -7045,19 +7095,19 @@
     "week": 14,
     "home": "NEW",
     "away": "SUN",
-    "date": "2026-12-05T15:00:00.000Z"
+    "date": "2026-12-06T14:00:00.000Z"
    },
    {
     "week": 14,
     "home": "CHE",
     "away": "LIV",
-    "date": "2026-12-05T15:00:00.000Z"
+    "date": "2026-12-05T12:30:00.000Z"
    },
    {
     "week": 14,
     "home": "BRE",
     "away": "MCI",
-    "date": "2026-12-05T15:00:00.000Z"
+    "date": "2026-12-05T20:00:00.000Z"
    },
    {
     "week": 14,
@@ -7075,37 +7125,37 @@
     "week": 14,
     "home": "NFO",
     "away": "BHA",
-    "date": "2026-12-05T15:00:00.000Z"
+    "date": "2026-12-05T17:30:00.000Z"
    },
    {
     "week": 14,
     "home": "EVE",
     "away": "FUL",
-    "date": "2026-12-05T15:00:00.000Z"
+    "date": "2026-12-06T14:00:00.000Z"
    },
    {
     "week": 15,
     "home": "SUN",
     "away": "NFO",
-    "date": "2026-12-12T15:00:00.000Z"
+    "date": "2026-12-13T14:00:00.000Z"
    },
    {
     "week": 15,
     "home": "CRY",
     "away": "MUN",
-    "date": "2026-12-12T15:00:00.000Z"
+    "date": "2026-12-13T19:00:00.000Z"
    },
    {
     "week": 15,
     "home": "HUL",
     "away": "TOT",
-    "date": "2026-12-12T15:00:00.000Z"
+    "date": "2026-12-14T20:00:00.000Z"
    },
    {
     "week": 15,
     "home": "BHA",
     "away": "EVE",
-    "date": "2026-12-12T15:00:00.000Z"
+    "date": "2026-12-13T14:00:00.000Z"
    },
    {
     "week": 15,
@@ -7117,19 +7167,19 @@
     "week": 15,
     "home": "COV",
     "away": "AVL",
-    "date": "2026-12-12T15:00:00.000Z"
+    "date": "2026-12-13T16:30:00.000Z"
    },
    {
     "week": 15,
     "home": "ARS",
     "away": "BOU",
-    "date": "2026-12-12T15:00:00.000Z"
+    "date": "2026-12-13T14:00:00.000Z"
    },
    {
     "week": 15,
     "home": "MCI",
     "away": "CHE",
-    "date": "2026-12-12T15:00:00.000Z"
+    "date": "2026-12-12T17:30:00.000Z"
    },
    {
     "week": 15,
@@ -7153,19 +7203,19 @@
     "week": 16,
     "home": "BHA",
     "away": "IPS",
-    "date": "2026-12-19T15:00:00.000Z"
+    "date": "2026-12-20T14:00:00.000Z"
    },
    {
     "week": 16,
     "home": "NFO",
     "away": "EVE",
-    "date": "2026-12-19T15:00:00.000Z"
+    "date": "2026-12-20T14:00:00.000Z"
    },
    {
     "week": 16,
     "home": "BRE",
     "away": "NEW",
-    "date": "2026-12-19T15:00:00.000Z"
+    "date": "2026-12-19T12:30:00.000Z"
    },
    {
     "week": 16,
@@ -7177,7 +7227,7 @@
     "week": 16,
     "home": "SUN",
     "away": "CRY",
-    "date": "2026-12-19T15:00:00.000Z"
+    "date": "2026-12-20T14:00:00.000Z"
    },
    {
     "week": 16,
@@ -7189,19 +7239,19 @@
     "week": 16,
     "home": "ARS",
     "away": "MUN",
-    "date": "2026-12-19T15:00:00.000Z"
+    "date": "2026-12-20T16:30:00.000Z"
    },
    {
     "week": 16,
     "home": "LIV",
     "away": "TOT",
-    "date": "2026-12-19T15:00:00.000Z"
+    "date": "2026-12-19T17:30:00.000Z"
    },
    {
     "week": 16,
     "home": "CHE",
     "away": "AVL",
-    "date": "2026-12-19T15:00:00.000Z"
+    "date": "2026-12-21T20:00:00.000Z"
    },
    {
     "week": 17,
@@ -9026,6 +9076,1602 @@
     "date": "2026-12-27T19:00:00.000Z"
    }
   },
-  "oddsAt": 1798206562790
+  "oddsAt": 1798209262487,
+  "played": {
+   "ARS_COV": "2026-08-21T19:00:00.000Z",
+   "HUL_MUN": "2026-08-22T11:30:00.000Z",
+   "EVE_CRY": "2026-08-22T14:00:00.000Z",
+   "IPS_SUN": "2026-08-22T14:00:00.000Z",
+   "NFO_LEE": "2026-08-22T14:00:00.000Z",
+   "BRE_TOT": "2026-08-22T16:30:00.000Z",
+   "BHA_AVL": "2026-08-23T13:00:00.000Z",
+   "MCI_BOU": "2026-08-23T13:00:00.000Z",
+   "NEW_LIV": "2026-08-23T15:30:00.000Z",
+   "FUL_CHE": "2026-08-24T19:00:00.000Z",
+   "CRY_MCI": "2026-08-28T19:00:00.000Z",
+   "LIV_NFO": "2026-08-29T11:30:00.000Z",
+   "BOU_EVE": "2026-08-29T14:00:00.000Z",
+   "COV_HUL": "2026-08-29T14:00:00.000Z",
+   "TOT_NEW": "2026-08-29T16:30:00.000Z",
+   "CHE_BHA": "2026-08-30T13:00:00.000Z",
+   "LEE_BRE": "2026-08-30T13:00:00.000Z",
+   "SUN_FUL": "2026-08-30T13:00:00.000Z",
+   "MUN_IPS": "2026-08-30T15:30:00.000Z",
+   "AVL_ARS": "2026-08-31T19:00:00.000Z",
+   "IPS_LIV": "2026-09-04T19:00:00.000Z",
+   "NEW_BOU": "2026-09-05T11:30:00.000Z",
+   "BRE_SUN": "2026-09-05T14:00:00.000Z",
+   "BHA_LEE": "2026-09-05T14:00:00.000Z",
+   "FUL_CRY": "2026-09-05T14:00:00.000Z",
+   "MCI_COV": "2026-09-05T14:00:00.000Z",
+   "NFO_TOT": "2026-09-05T14:00:00.000Z",
+   "HUL_AVL": "2026-09-05T16:30:00.000Z",
+   "EVE_MUN": "2026-09-06T13:00:00.000Z",
+   "ARS_CHE": "2026-09-06T15:30:00.000Z",
+   "AVL_NFO": "2026-09-12T14:00:00.000Z",
+   "BOU_BRE": "2026-09-12T14:00:00.000Z",
+   "CHE_HUL": "2026-09-12T14:00:00.000Z",
+   "CRY_IPS": "2026-09-12T14:00:00.000Z",
+   "LIV_FUL": "2026-09-12T14:00:00.000Z",
+   "TOT_EVE": "2026-09-12T16:30:00.000Z",
+   "SUN_ARS": "2026-09-12T19:00:00.000Z",
+   "COV_BHA": "2026-09-13T13:00:00.000Z",
+   "MUN_MCI": "2026-09-13T15:30:00.000Z",
+   "LEE_NEW": "2026-09-14T19:00:00.000Z",
+   "BRE_CHE": "2026-09-18T19:00:00.000Z",
+   "TOT_AVL": "2026-09-19T11:30:00.000Z",
+   "BHA_ARS": "2026-09-19T14:00:00.000Z",
+   "EVE_IPS": "2026-09-19T14:00:00.000Z",
+   "NEW_HUL": "2026-09-19T14:00:00.000Z",
+   "NFO_COV": "2026-09-19T16:30:00.000Z",
+   "BOU_LIV": "2026-09-20T13:00:00.000Z",
+   "LEE_CRY": "2026-09-20T13:00:00.000Z",
+   "MCI_SUN": "2026-09-20T13:00:00.000Z",
+   "FUL_MUN": "2026-09-20T15:30:00.000Z",
+   "ARS_LEE": "2026-10-10T11:30:00.000Z",
+   "AVL_BRE": "2026-10-10T14:00:00.000Z",
+   "CHE_BOU": "2026-10-10T14:00:00.000Z",
+   "IPS_FUL": "2026-10-10T14:00:00.000Z",
+   "SUN_BHA": "2026-10-10T14:00:00.000Z",
+   "MUN_TOT": "2026-10-10T16:30:00.000Z",
+   "CRY_NFO": "2026-10-11T13:00:00.000Z",
+   "HUL_EVE": "2026-10-11T13:00:00.000Z",
+   "LIV_MCI": "2026-10-11T15:30:00.000Z",
+   "COV_NEW": "2026-10-12T19:00:00.000Z",
+   "EVE_CHE": "2026-10-17T11:30:00.000Z",
+   "BRE_LIV": "2026-10-17T14:00:00.000Z",
+   "FUL_HUL": "2026-10-17T14:00:00.000Z",
+   "MCI_IPS": "2026-10-17T14:00:00.000Z",
+   "NEW_AVL": "2026-10-17T16:30:00.000Z",
+   "BOU_SUN": "2026-10-18T13:00:00.000Z",
+   "BHA_CRY": "2026-10-18T13:00:00.000Z",
+   "LEE_MUN": "2026-10-18T13:00:00.000Z",
+   "NFO_ARS": "2026-10-18T15:30:00.000Z",
+   "TOT_COV": "2026-10-19T19:00:00.000Z",
+   "IPS_NFO": "2026-10-23T19:00:00.000Z",
+   "AVL_MCI": "2026-10-24T11:30:00.000Z",
+   "ARS_EVE": "2026-10-24T14:00:00.000Z",
+   "COV_FUL": "2026-10-24T14:00:00.000Z",
+   "CHE_TOT": "2026-10-24T16:30:00.000Z",
+   "CRY_NEW": "2026-10-25T14:00:00.000Z",
+   "HUL_BRE": "2026-10-25T14:00:00.000Z",
+   "LIV_BHA": "2026-10-25T14:00:00.000Z",
+   "MUN_BOU": "2026-10-25T14:00:00.000Z",
+   "SUN_LEE": "2026-10-25T16:30:00.000Z",
+   "CHE_MUN": "2026-10-31T12:30:00.000Z",
+   "BOU_LEE": "2026-10-31T15:00:00.000Z",
+   "BRE_NFO": "2026-10-31T15:00:00.000Z",
+   "COV_SUN": "2026-10-31T15:00:00.000Z",
+   "HUL_IPS": "2026-10-31T15:00:00.000Z",
+   "MCI_BHA": "2026-10-31T15:00:00.000Z",
+   "TOT_CRY": "2026-10-31T17:30:00.000Z",
+   "AVL_FUL": "2026-10-31T20:00:00.000Z",
+   "LIV_ARS": "2026-11-01T16:30:00.000Z",
+   "NEW_EVE": "2026-11-02T20:00:00.000Z",
+   "EVE_COV": "2026-11-06T20:00:00.000Z",
+   "LEE_TOT": "2026-11-07T12:30:00.000Z",
+   "ARS_HUL": "2026-11-07T15:00:00.000Z",
+   "FUL_NEW": "2026-11-07T15:00:00.000Z",
+   "NFO_MCI": "2026-11-07T17:30:00.000Z",
+   "BHA_BRE": "2026-11-08T14:00:00.000Z",
+   "CRY_LIV": "2026-11-08T14:00:00.000Z",
+   "IPS_BOU": "2026-11-08T14:00:00.000Z",
+   "SUN_CHE": "2026-11-08T14:00:00.000Z",
+   "MUN_AVL": "2026-11-08T16:30:00.000Z",
+   "MCI_FUL": "2026-11-21T12:30:00.000Z",
+   "AVL_SUN": "2026-11-21T15:00:00.000Z",
+   "BOU_NFO": "2026-11-21T15:00:00.000Z",
+   "CHE_LEE": "2026-11-21T15:00:00.000Z",
+   "COV_CRY": "2026-11-21T15:00:00.000Z",
+   "TOT_IPS": "2026-11-21T15:00:00.000Z",
+   "NEW_ARS": "2026-11-21T17:30:00.000Z",
+   "HUL_BHA": "2026-11-22T14:00:00.000Z",
+   "LIV_MUN": "2026-11-22T16:30:00.000Z",
+   "BRE_EVE": "2026-11-23T20:00:00.000Z",
+   "NFO_CHE": "2026-11-27T20:00:00.000Z",
+   "LEE_COV": "2026-11-28T15:00:00.000Z",
+   "MUN_BRE": "2026-11-28T15:00:00.000Z",
+   "IPS_AVL": "2026-11-28T17:30:00.000Z",
+   "EVE_LIV": "2026-11-29T12:00:00.000Z",
+   "BHA_NEW": "2026-11-29T14:05:00.000Z",
+   "CRY_HUL": "2026-11-29T14:05:00.000Z",
+   "FUL_BOU": "2026-11-29T14:05:00.000Z",
+   "SUN_TOT": "2026-11-29T14:05:00.000Z",
+   "ARS_MCI": "2026-11-29T16:30:00.000Z",
+   "COV_IPS": "2026-12-01T20:00:00.000Z",
+   "CHE_CRY": "2026-12-02T19:30:00.000Z",
+   "HUL_NFO": "2026-12-02T19:30:00.000Z",
+   "LIV_SUN": "2026-12-02T19:30:00.000Z",
+   "MCI_LEE": "2026-12-02T19:30:00.000Z",
+   "AVL_EVE": "2026-12-02T20:15:00.000Z",
+   "BOU_BHA": "2026-12-02T20:15:00.000Z",
+   "BRE_ARS": "2026-12-02T20:15:00.000Z",
+   "NEW_MUN": "2026-12-02T20:15:00.000Z",
+   "TOT_FUL": "2026-12-03T20:00:00.000Z",
+   "CHE_LIV": "2026-12-05T12:30:00.000Z",
+   "AVL_CRY": "2026-12-05T15:00:00.000Z",
+   "BOU_HUL": "2026-12-05T15:00:00.000Z",
+   "LEE_IPS": "2026-12-05T15:00:00.000Z",
+   "MUN_COV": "2026-12-05T16:35:00.000Z",
+   "NFO_BHA": "2026-12-05T17:30:00.000Z",
+   "BRE_MCI": "2026-12-05T20:00:00.000Z",
+   "EVE_FUL": "2026-12-06T14:00:00.000Z",
+   "NEW_SUN": "2026-12-06T14:00:00.000Z",
+   "TOT_ARS": "2026-12-06T16:30:00.000Z",
+   "FUL_BRE": "2026-12-12T15:00:00.000Z",
+   "IPS_NEW": "2026-12-12T15:00:00.000Z",
+   "LIV_LEE": "2026-12-12T15:00:00.000Z",
+   "MCI_CHE": "2026-12-12T17:30:00.000Z",
+   "ARS_BOU": "2026-12-13T14:00:00.000Z",
+   "BHA_EVE": "2026-12-13T14:00:00.000Z",
+   "SUN_NFO": "2026-12-13T14:00:00.000Z",
+   "COV_AVL": "2026-12-13T16:30:00.000Z",
+   "CRY_MUN": "2026-12-13T19:00:00.000Z",
+   "HUL_TOT": "2026-12-14T20:00:00.000Z",
+   "BRE_NEW": "2026-12-19T12:30:00.000Z",
+   "BOU_COV": "2026-12-19T15:00:00.000Z",
+   "LEE_FUL": "2026-12-19T15:00:00.000Z",
+   "MCI_HUL": "2026-12-19T15:00:00.000Z",
+   "LIV_TOT": "2026-12-19T17:30:00.000Z",
+   "BHA_IPS": "2026-12-20T14:00:00.000Z",
+   "NFO_EVE": "2026-12-20T14:00:00.000Z",
+   "SUN_CRY": "2026-12-20T14:00:00.000Z",
+   "ARS_MUN": "2026-12-20T16:30:00.000Z",
+   "CHE_AVL": "2026-12-21T20:00:00.000Z"
+  },
+  "past": {
+   "done": [
+    "2526/E0",
+    "2526/E1",
+    "2425/E0",
+    "2425/E1",
+    "2324/E0",
+    "2324/E1",
+    "2223/E0",
+    "2223/E1",
+    "2122/E0",
+    "2122/E1",
+    "2021/E0",
+    "2021/E1"
+   ],
+   "games": [
+    {
+     "opp": "EVE",
+     "date": "2025-08-18T19:00:00.000Z",
+     "home": true,
+     "us": 1,
+     "them": 0,
+     "comp": "Premier League"
+    },
+    {
+     "opp": "ARS",
+     "date": "2025-08-23T16:30:00.000Z",
+     "home": false,
+     "us": 0,
+     "them": 5,
+     "comp": "Premier League"
+    },
+    {
+     "opp": "NEW",
+     "date": "2025-08-30T16:30:00.000Z",
+     "home": true,
+     "us": 0,
+     "them": 0,
+     "comp": "Premier League"
+    },
+    {
+     "opp": "FUL",
+     "date": "2025-09-13T14:00:00.000Z",
+     "home": false,
+     "us": 0,
+     "them": 1,
+     "comp": "Premier League"
+    },
+    {
+     "opp": "BOU",
+     "date": "2025-09-27T14:00:00.000Z",
+     "home": true,
+     "us": 2,
+     "them": 2,
+     "comp": "Premier League"
+    },
+    {
+     "opp": "TOT",
+     "date": "2025-10-04T11:30:00.000Z",
+     "home": true,
+     "us": 1,
+     "them": 2,
+     "comp": "Premier League"
+    },
+    {
+     "opp": "BHA",
+     "date": "2025-11-01T15:00:00.000Z",
+     "home": false,
+     "us": 0,
+     "them": 3,
+     "comp": "Premier League"
+    },
+    {
+     "opp": "NFO",
+     "date": "2025-11-09T14:00:00.000Z",
+     "home": false,
+     "us": 1,
+     "them": 3,
+     "comp": "Premier League"
+    },
+    {
+     "opp": "AVL",
+     "date": "2025-11-23T14:00:00.000Z",
+     "home": true,
+     "us": 1,
+     "them": 2,
+     "comp": "Premier League"
+    },
+    {
+     "opp": "MCI",
+     "date": "2025-11-29T15:00:00.000Z",
+     "home": false,
+     "us": 2,
+     "them": 3,
+     "comp": "Premier League"
+    },
+    {
+     "opp": "CHE",
+     "date": "2025-12-03T20:15:00.000Z",
+     "home": true,
+     "us": 3,
+     "them": 1,
+     "comp": "Premier League"
+    },
+    {
+     "opp": "LIV",
+     "date": "2025-12-06T17:30:00.000Z",
+     "home": true,
+     "us": 3,
+     "them": 3,
+     "comp": "Premier League"
+    },
+    {
+     "opp": "BRE",
+     "date": "2025-12-14T16:30:00.000Z",
+     "home": false,
+     "us": 1,
+     "them": 1,
+     "comp": "Premier League"
+    },
+    {
+     "opp": "CRY",
+     "date": "2025-12-20T20:00:00.000Z",
+     "home": true,
+     "us": 4,
+     "them": 1,
+     "comp": "Premier League"
+    },
+    {
+     "opp": "SUN",
+     "date": "2025-12-28T14:00:00.000Z",
+     "home": false,
+     "us": 1,
+     "them": 1,
+     "comp": "Premier League"
+    },
+    {
+     "opp": "LIV",
+     "date": "2026-01-01T17:30:00.000Z",
+     "home": false,
+     "us": 0,
+     "them": 0,
+     "comp": "Premier League"
+    },
+    {
+     "opp": "MUN",
+     "date": "2026-01-04T12:30:00.000Z",
+     "home": true,
+     "us": 1,
+     "them": 1,
+     "comp": "Premier League"
+    },
+    {
+     "opp": "NEW",
+     "date": "2026-01-07T20:15:00.000Z",
+     "home": false,
+     "us": 3,
+     "them": 4,
+     "comp": "Premier League"
+    },
+    {
+     "opp": "FUL",
+     "date": "2026-01-17T15:00:00.000Z",
+     "home": true,
+     "us": 1,
+     "them": 0,
+     "comp": "Premier League"
+    },
+    {
+     "opp": "EVE",
+     "date": "2026-01-26T20:00:00.000Z",
+     "home": false,
+     "us": 1,
+     "them": 1,
+     "comp": "Premier League"
+    },
+    {
+     "opp": "ARS",
+     "date": "2026-01-31T15:00:00.000Z",
+     "home": true,
+     "us": 0,
+     "them": 4,
+     "comp": "Premier League"
+    },
+    {
+     "opp": "NFO",
+     "date": "2026-02-06T20:00:00.000Z",
+     "home": true,
+     "us": 3,
+     "them": 1,
+     "comp": "Premier League"
+    },
+    {
+     "opp": "CHE",
+     "date": "2026-02-10T19:30:00.000Z",
+     "home": false,
+     "us": 2,
+     "them": 2,
+     "comp": "Premier League"
+    },
+    {
+     "opp": "AVL",
+     "date": "2026-02-21T15:00:00.000Z",
+     "home": false,
+     "us": 1,
+     "them": 1,
+     "comp": "Premier League"
+    },
+    {
+     "opp": "MCI",
+     "date": "2026-02-28T17:30:00.000Z",
+     "home": true,
+     "us": 0,
+     "them": 1,
+     "comp": "Premier League"
+    },
+    {
+     "opp": "SUN",
+     "date": "2026-03-03T19:30:00.000Z",
+     "home": true,
+     "us": 0,
+     "them": 1,
+     "comp": "Premier League"
+    },
+    {
+     "opp": "CRY",
+     "date": "2026-03-15T14:00:00.000Z",
+     "home": false,
+     "us": 0,
+     "them": 0,
+     "comp": "Premier League"
+    },
+    {
+     "opp": "BRE",
+     "date": "2026-03-21T20:00:00.000Z",
+     "home": true,
+     "us": 0,
+     "them": 0,
+     "comp": "Premier League"
+    },
+    {
+     "opp": "MUN",
+     "date": "2026-04-13T19:00:00.000Z",
+     "home": false,
+     "us": 2,
+     "them": 1,
+     "comp": "Premier League"
+    },
+    {
+     "opp": "BOU",
+     "date": "2026-04-22T19:00:00.000Z",
+     "home": false,
+     "us": 2,
+     "them": 2,
+     "comp": "Premier League"
+    },
+    {
+     "opp": "TOT",
+     "date": "2026-05-11T19:00:00.000Z",
+     "home": false,
+     "us": 1,
+     "them": 1,
+     "comp": "Premier League"
+    },
+    {
+     "opp": "BHA",
+     "date": "2026-05-17T14:00:00.000Z",
+     "home": true,
+     "us": 1,
+     "them": 0,
+     "comp": "Premier League"
+    },
+    {
+     "opp": "HUL",
+     "date": "2024-08-31T14:00:00.000Z",
+     "home": true,
+     "us": 2,
+     "them": 0,
+     "comp": "Championship"
+    },
+    {
+     "opp": "COV",
+     "date": "2024-09-28T14:00:00.000Z",
+     "home": true,
+     "us": 3,
+     "them": 0,
+     "comp": "Championship"
+    },
+    {
+     "opp": "SUN",
+     "date": "2024-10-04T19:00:00.000Z",
+     "home": false,
+     "us": 2,
+     "them": 2,
+     "comp": "Championship"
+    },
+    {
+     "opp": "HUL",
+     "date": "2025-01-04T15:00:00.000Z",
+     "home": false,
+     "us": 3,
+     "them": 3,
+     "comp": "Championship"
+    },
+    {
+     "opp": "COV",
+     "date": "2025-02-05T19:45:00.000Z",
+     "home": false,
+     "us": 2,
+     "them": 0,
+     "comp": "Championship"
+    },
+    {
+     "opp": "SUN",
+     "date": "2025-02-17T20:00:00.000Z",
+     "home": true,
+     "us": 2,
+     "them": 1,
+     "comp": "Championship"
+    },
+    {
+     "opp": "IPS",
+     "date": "2023-08-26T14:00:00.000Z",
+     "home": false,
+     "us": 4,
+     "them": 3,
+     "comp": "Championship"
+    },
+    {
+     "opp": "HUL",
+     "date": "2023-09-20T18:45:00.000Z",
+     "home": false,
+     "us": 0,
+     "them": 0,
+     "comp": "Championship"
+    },
+    {
+     "opp": "SUN",
+     "date": "2023-12-12T20:00:00.000Z",
+     "home": false,
+     "us": 0,
+     "them": 1,
+     "comp": "Championship"
+    },
+    {
+     "opp": "COV",
+     "date": "2023-12-16T15:00:00.000Z",
+     "home": true,
+     "us": 1,
+     "them": 1,
+     "comp": "Championship"
+    },
+    {
+     "opp": "IPS",
+     "date": "2023-12-23T12:30:00.000Z",
+     "home": true,
+     "us": 4,
+     "them": 0,
+     "comp": "Championship"
+    },
+    {
+     "opp": "HUL",
+     "date": "2024-04-01T19:00:00.000Z",
+     "home": true,
+     "us": 3,
+     "them": 1,
+     "comp": "Championship"
+    },
+    {
+     "opp": "COV",
+     "date": "2024-04-06T14:00:00.000Z",
+     "home": false,
+     "us": 1,
+     "them": 2,
+     "comp": "Championship"
+    },
+    {
+     "opp": "SUN",
+     "date": "2024-04-09T19:00:00.000Z",
+     "home": true,
+     "us": 0,
+     "them": 0,
+     "comp": "Championship"
+    },
+    {
+     "opp": "CHE",
+     "date": "2022-08-21T13:00:00.000Z",
+     "home": true,
+     "us": 3,
+     "them": 0,
+     "comp": "Premier League"
+    },
+    {
+     "opp": "BHA",
+     "date": "2022-08-27T14:00:00.000Z",
+     "home": false,
+     "us": 0,
+     "them": 1,
+     "comp": "Premier League"
+    },
+    {
+     "opp": "EVE",
+     "date": "2022-08-30T19:00:00.000Z",
+     "home": true,
+     "us": 1,
+     "them": 1,
+     "comp": "Premier League"
+    },
+    {
+     "opp": "BRE",
+     "date": "2022-09-03T14:00:00.000Z",
+     "home": false,
+     "us": 2,
+     "them": 5,
+     "comp": "Premier League"
+    },
+    {
+     "opp": "AVL",
+     "date": "2022-10-02T15:30:00.000Z",
+     "home": true,
+     "us": 0,
+     "them": 0,
+     "comp": "Premier League"
+    },
+    {
+     "opp": "CRY",
+     "date": "2022-10-09T13:00:00.000Z",
+     "home": false,
+     "us": 1,
+     "them": 2,
+     "comp": "Premier League"
+    },
+    {
+     "opp": "ARS",
+     "date": "2022-10-16T13:00:00.000Z",
+     "home": true,
+     "us": 0,
+     "them": 1,
+     "comp": "Premier League"
+    },
+    {
+     "opp": "FUL",
+     "date": "2022-10-23T13:00:00.000Z",
+     "home": true,
+     "us": 2,
+     "them": 3,
+     "comp": "Premier League"
+    },
+    {
+     "opp": "LIV",
+     "date": "2022-10-29T18:45:00.000Z",
+     "home": false,
+     "us": 2,
+     "them": 1,
+     "comp": "Premier League"
+    },
+    {
+     "opp": "BOU",
+     "date": "2022-11-05T15:00:00.000Z",
+     "home": true,
+     "us": 4,
+     "them": 3,
+     "comp": "Premier League"
+    },
+    {
+     "opp": "TOT",
+     "date": "2022-11-12T15:00:00.000Z",
+     "home": false,
+     "us": 3,
+     "them": 4,
+     "comp": "Premier League"
+    },
+    {
+     "opp": "MCI",
+     "date": "2022-12-28T20:00:00.000Z",
+     "home": true,
+     "us": 1,
+     "them": 3,
+     "comp": "Premier League"
+    },
+    {
+     "opp": "NEW",
+     "date": "2022-12-31T15:00:00.000Z",
+     "home": false,
+     "us": 0,
+     "them": 0,
+     "comp": "Premier League"
+    },
+    {
+     "opp": "AVL",
+     "date": "2023-01-13T20:00:00.000Z",
+     "home": false,
+     "us": 1,
+     "them": 2,
+     "comp": "Premier League"
+    },
+    {
+     "opp": "BRE",
+     "date": "2023-01-22T14:00:00.000Z",
+     "home": true,
+     "us": 0,
+     "them": 0,
+     "comp": "Premier League"
+    },
+    {
+     "opp": "NFO",
+     "date": "2023-02-05T14:00:00.000Z",
+     "home": false,
+     "us": 0,
+     "them": 1,
+     "comp": "Premier League"
+    },
+    {
+     "opp": "MUN",
+     "date": "2023-02-08T20:00:00.000Z",
+     "home": false,
+     "us": 2,
+     "them": 2,
+     "comp": "Premier League"
+    },
+    {
+     "opp": "MUN",
+     "date": "2023-02-12T14:00:00.000Z",
+     "home": true,
+     "us": 0,
+     "them": 2,
+     "comp": "Premier League"
+    },
+    {
+     "opp": "EVE",
+     "date": "2023-02-18T15:00:00.000Z",
+     "home": false,
+     "us": 0,
+     "them": 1,
+     "comp": "Premier League"
+    },
+    {
+     "opp": "CHE",
+     "date": "2023-03-04T15:00:00.000Z",
+     "home": false,
+     "us": 0,
+     "them": 1,
+     "comp": "Premier League"
+    },
+    {
+     "opp": "BHA",
+     "date": "2023-03-11T15:00:00.000Z",
+     "home": true,
+     "us": 2,
+     "them": 2,
+     "comp": "Premier League"
+    },
+    {
+     "opp": "ARS",
+     "date": "2023-04-01T14:00:00.000Z",
+     "home": false,
+     "us": 1,
+     "them": 4,
+     "comp": "Premier League"
+    },
+    {
+     "opp": "NFO",
+     "date": "2023-04-04T18:45:00.000Z",
+     "home": true,
+     "us": 2,
+     "them": 1,
+     "comp": "Premier League"
+    },
+    {
+     "opp": "CRY",
+     "date": "2023-04-09T13:00:00.000Z",
+     "home": true,
+     "us": 1,
+     "them": 5,
+     "comp": "Premier League"
+    },
+    {
+     "opp": "LIV",
+     "date": "2023-04-17T19:00:00.000Z",
+     "home": true,
+     "us": 1,
+     "them": 6,
+     "comp": "Premier League"
+    },
+    {
+     "opp": "FUL",
+     "date": "2023-04-22T11:30:00.000Z",
+     "home": false,
+     "us": 1,
+     "them": 2,
+     "comp": "Premier League"
+    },
+    {
+     "opp": "BOU",
+     "date": "2023-04-30T13:00:00.000Z",
+     "home": false,
+     "us": 1,
+     "them": 4,
+     "comp": "Premier League"
+    },
+    {
+     "opp": "MCI",
+     "date": "2023-05-06T14:00:00.000Z",
+     "home": false,
+     "us": 1,
+     "them": 2,
+     "comp": "Premier League"
+    },
+    {
+     "opp": "NEW",
+     "date": "2023-05-13T11:30:00.000Z",
+     "home": true,
+     "us": 2,
+     "them": 2,
+     "comp": "Premier League"
+    },
+    {
+     "opp": "TOT",
+     "date": "2023-05-28T15:30:00.000Z",
+     "home": true,
+     "us": 1,
+     "them": 4,
+     "comp": "Premier League"
+    },
+    {
+     "opp": "MUN",
+     "date": "2021-08-14T11:30:00.000Z",
+     "home": false,
+     "us": 1,
+     "them": 5,
+     "comp": "Premier League"
+    },
+    {
+     "opp": "EVE",
+     "date": "2021-08-21T14:00:00.000Z",
+     "home": true,
+     "us": 2,
+     "them": 2,
+     "comp": "Premier League"
+    },
+    {
+     "opp": "LIV",
+     "date": "2021-09-12T15:30:00.000Z",
+     "home": true,
+     "us": 0,
+     "them": 3,
+     "comp": "Premier League"
+    },
+    {
+     "opp": "NEW",
+     "date": "2021-09-17T19:00:00.000Z",
+     "home": false,
+     "us": 1,
+     "them": 1,
+     "comp": "Premier League"
+    },
+    {
+     "opp": "TOT",
+     "date": "2021-11-21T16:30:00.000Z",
+     "home": false,
+     "us": 1,
+     "them": 2,
+     "comp": "Premier League"
+    },
+    {
+     "opp": "BHA",
+     "date": "2021-11-27T17:30:00.000Z",
+     "home": false,
+     "us": 0,
+     "them": 0,
+     "comp": "Premier League"
+    },
+    {
+     "opp": "CRY",
+     "date": "2021-11-30T20:15:00.000Z",
+     "home": true,
+     "us": 1,
+     "them": 0,
+     "comp": "Premier League"
+    },
+    {
+     "opp": "BRE",
+     "date": "2021-12-05T14:00:00.000Z",
+     "home": true,
+     "us": 2,
+     "them": 2,
+     "comp": "Premier League"
+    },
+    {
+     "opp": "CHE",
+     "date": "2021-12-11T15:00:00.000Z",
+     "home": false,
+     "us": 2,
+     "them": 3,
+     "comp": "Premier League"
+    },
+    {
+     "opp": "MCI",
+     "date": "2021-12-14T20:00:00.000Z",
+     "home": false,
+     "us": 0,
+     "them": 7,
+     "comp": "Premier League"
+    },
+    {
+     "opp": "ARS",
+     "date": "2021-12-18T17:30:00.000Z",
+     "home": true,
+     "us": 1,
+     "them": 4,
+     "comp": "Premier League"
+    },
+    {
+     "opp": "NEW",
+     "date": "2022-01-22T15:00:00.000Z",
+     "home": true,
+     "us": 0,
+     "them": 1,
+     "comp": "Premier League"
+    },
+    {
+     "opp": "AVL",
+     "date": "2022-02-09T20:00:00.000Z",
+     "home": false,
+     "us": 3,
+     "them": 3,
+     "comp": "Premier League"
+    },
+    {
+     "opp": "EVE",
+     "date": "2022-02-12T15:00:00.000Z",
+     "home": false,
+     "us": 0,
+     "them": 3,
+     "comp": "Premier League"
+    },
+    {
+     "opp": "MUN",
+     "date": "2022-02-20T14:00:00.000Z",
+     "home": true,
+     "us": 2,
+     "them": 4,
+     "comp": "Premier League"
+    },
+    {
+     "opp": "LIV",
+     "date": "2022-02-23T19:45:00.000Z",
+     "home": false,
+     "us": 0,
+     "them": 6,
+     "comp": "Premier League"
+    },
+    {
+     "opp": "TOT",
+     "date": "2022-02-26T12:30:00.000Z",
+     "home": true,
+     "us": 0,
+     "them": 4,
+     "comp": "Premier League"
+    },
+    {
+     "opp": "AVL",
+     "date": "2022-03-10T19:45:00.000Z",
+     "home": true,
+     "us": 0,
+     "them": 3,
+     "comp": "Premier League"
+    },
+    {
+     "opp": "CRY",
+     "date": "2022-04-25T19:00:00.000Z",
+     "home": false,
+     "us": 0,
+     "them": 0,
+     "comp": "Premier League"
+    },
+    {
+     "opp": "MCI",
+     "date": "2022-04-30T16:30:00.000Z",
+     "home": true,
+     "us": 0,
+     "them": 4,
+     "comp": "Premier League"
+    },
+    {
+     "opp": "ARS",
+     "date": "2022-05-08T13:00:00.000Z",
+     "home": false,
+     "us": 1,
+     "them": 2,
+     "comp": "Premier League"
+    },
+    {
+     "opp": "CHE",
+     "date": "2022-05-11T18:30:00.000Z",
+     "home": true,
+     "us": 0,
+     "them": 3,
+     "comp": "Premier League"
+    },
+    {
+     "opp": "BHA",
+     "date": "2022-05-15T13:00:00.000Z",
+     "home": true,
+     "us": 1,
+     "them": 1,
+     "comp": "Premier League"
+    },
+    {
+     "opp": "BRE",
+     "date": "2022-05-22T15:00:00.000Z",
+     "home": false,
+     "us": 2,
+     "them": 1,
+     "comp": "Premier League"
+    },
+    {
+     "opp": "LIV",
+     "date": "2020-09-12T16:30:00.000Z",
+     "home": false,
+     "us": 3,
+     "them": 4,
+     "comp": "Premier League"
+    },
+    {
+     "opp": "FUL",
+     "date": "2020-09-19T14:00:00.000Z",
+     "home": true,
+     "us": 4,
+     "them": 3,
+     "comp": "Premier League"
+    },
+    {
+     "opp": "MCI",
+     "date": "2020-10-03T16:30:00.000Z",
+     "home": true,
+     "us": 1,
+     "them": 1,
+     "comp": "Premier League"
+    },
+    {
+     "opp": "AVL",
+     "date": "2020-10-23T19:00:00.000Z",
+     "home": false,
+     "us": 3,
+     "them": 0,
+     "comp": "Premier League"
+    },
+    {
+     "opp": "CRY",
+     "date": "2020-11-07T15:00:00.000Z",
+     "home": false,
+     "us": 1,
+     "them": 4,
+     "comp": "Premier League"
+    },
+    {
+     "opp": "ARS",
+     "date": "2020-11-22T16:30:00.000Z",
+     "home": true,
+     "us": 0,
+     "them": 0,
+     "comp": "Premier League"
+    },
+    {
+     "opp": "EVE",
+     "date": "2020-11-28T17:30:00.000Z",
+     "home": false,
+     "us": 1,
+     "them": 0,
+     "comp": "Premier League"
+    },
+    {
+     "opp": "CHE",
+     "date": "2020-12-05T20:00:00.000Z",
+     "home": false,
+     "us": 1,
+     "them": 3,
+     "comp": "Premier League"
+    },
+    {
+     "opp": "NEW",
+     "date": "2020-12-16T18:00:00.000Z",
+     "home": true,
+     "us": 5,
+     "them": 2,
+     "comp": "Premier League"
+    },
+    {
+     "opp": "MUN",
+     "date": "2020-12-20T16:30:00.000Z",
+     "home": false,
+     "us": 2,
+     "them": 6,
+     "comp": "Premier League"
+    },
+    {
+     "opp": "TOT",
+     "date": "2021-01-02T12:30:00.000Z",
+     "home": false,
+     "us": 0,
+     "them": 3,
+     "comp": "Premier League"
+    },
+    {
+     "opp": "BHA",
+     "date": "2021-01-16T15:00:00.000Z",
+     "home": true,
+     "us": 0,
+     "them": 1,
+     "comp": "Premier League"
+    },
+    {
+     "opp": "NEW",
+     "date": "2021-01-26T18:00:00.000Z",
+     "home": false,
+     "us": 2,
+     "them": 1,
+     "comp": "Premier League"
+    },
+    {
+     "opp": "EVE",
+     "date": "2021-02-03T19:30:00.000Z",
+     "home": true,
+     "us": 1,
+     "them": 2,
+     "comp": "Premier League"
+    },
+    {
+     "opp": "CRY",
+     "date": "2021-02-08T20:00:00.000Z",
+     "home": true,
+     "us": 2,
+     "them": 0,
+     "comp": "Premier League"
+    },
+    {
+     "opp": "ARS",
+     "date": "2021-02-14T16:30:00.000Z",
+     "home": false,
+     "us": 2,
+     "them": 4,
+     "comp": "Premier League"
+    },
+    {
+     "opp": "AVL",
+     "date": "2021-02-27T17:30:00.000Z",
+     "home": true,
+     "us": 0,
+     "them": 1,
+     "comp": "Premier League"
+    },
+    {
+     "opp": "CHE",
+     "date": "2021-03-13T12:30:00.000Z",
+     "home": true,
+     "us": 0,
+     "them": 0,
+     "comp": "Premier League"
+    },
+    {
+     "opp": "FUL",
+     "date": "2021-03-19T20:00:00.000Z",
+     "home": false,
+     "us": 2,
+     "them": 1,
+     "comp": "Premier League"
+    },
+    {
+     "opp": "MCI",
+     "date": "2021-04-10T11:30:00.000Z",
+     "home": false,
+     "us": 2,
+     "them": 1,
+     "comp": "Premier League"
+    },
+    {
+     "opp": "LIV",
+     "date": "2021-04-19T19:00:00.000Z",
+     "home": true,
+     "us": 1,
+     "them": 1,
+     "comp": "Premier League"
+    },
+    {
+     "opp": "MUN",
+     "date": "2021-04-25T13:00:00.000Z",
+     "home": true,
+     "us": 0,
+     "them": 0,
+     "comp": "Premier League"
+    },
+    {
+     "opp": "BHA",
+     "date": "2021-05-01T14:00:00.000Z",
+     "home": false,
+     "us": 0,
+     "them": 2,
+     "comp": "Premier League"
+    },
+    {
+     "opp": "TOT",
+     "date": "2021-05-08T11:30:00.000Z",
+     "home": true,
+     "us": 3,
+     "them": 1,
+     "comp": "Premier League"
+    }
+   ]
+  }
+ },
+ "season": {
+  "season": "2026-27",
+  "deals": [
+   {
+    "name": "Harry Wilson",
+    "page": "Harry Wilson (footballer, born 1997)",
+    "pos": "FW",
+    "type": "in",
+    "club": "Fulham",
+    "fee": "Free",
+    "date": "2026-07-08T12:00:00.000Z",
+    "until": null,
+    "url": "https://www.leedsunited.com/en/news/harry-wilson-becomes-our-first-summer-signing"
+   },
+   {
+    "name": "Tarik Muharemović",
+    "page": "Tarik Muharemović",
+    "pos": "DF",
+    "type": "in",
+    "club": "Sassuolo",
+    "fee": "£34,000,000",
+    "date": "2026-07-17T12:00:00.000Z",
+    "until": null,
+    "url": "https://www.leedsunited.com/en/news/tarik-muharemovic-signs-for-leeds-united"
+   },
+   {
+    "name": "James Trafford",
+    "page": "James Trafford",
+    "pos": "GK",
+    "type": "in",
+    "club": "Manchester City",
+    "fee": "£45,000,000",
+    "date": "2026-08-06T12:00:00.000Z",
+    "until": null,
+    "url": "https://www.leedsunited.com/en/news/james-trafford-signs-for-leeds-united"
+   },
+   {
+    "name": "Nico Elvedi",
+    "page": "Nico Elvedi",
+    "pos": "DF",
+    "type": "in",
+    "club": "Borussia Mönchengladbach",
+    "fee": "£8,500,000",
+    "date": "2026-08-19T12:00:00.000Z",
+    "until": null,
+    "url": "https://www.leedsunited.com/en/news/leeds-united-sign-nico-elvedi"
+   },
+   {
+    "name": "Ditmir Hodja",
+    "page": null,
+    "pos": "FW",
+    "type": "in",
+    "club": "Rabotnicki",
+    "fee": "Free",
+    "date": "2026-08-21T12:00:00.000Z",
+    "until": null,
+    "url": "https://www.leedsunited.com/en/news/ditmir-hodja-joins-leeds-united"
+   },
+   {
+    "name": "Michael Zetterer",
+    "page": "Michael Zetterer",
+    "pos": "GK",
+    "type": "in",
+    "club": "Eintracht Frankfurt",
+    "fee": "Undisclosed",
+    "date": "2026-08-29T12:00:00.000Z",
+    "until": null,
+    "url": "https://www.leedsunited.com/en/news/michael-zetterer-joins-leeds-united"
+   },
+   {
+    "name": "Devon Brockie",
+    "page": null,
+    "pos": "MF",
+    "type": "out",
+    "club": null,
+    "fee": "Released",
+    "date": "2026-06-30T12:00:00.000Z",
+    "until": null,
+    "url": "https://www.leedsunited.com/en/news/leeds-united-2026-27-retained-list"
+   },
+   {
+    "name": "Sam Byram",
+    "page": "Sam Byram",
+    "pos": "DF",
+    "type": "out",
+    "club": null,
+    "fee": "Released",
+    "date": "2026-06-30T12:00:00.000Z",
+    "until": null,
+    "url": "https://www.leedsunited.com/en/news/leeds-united-2026-27-retained-list"
+   },
+   {
+    "name": "Karl Darlow",
+    "page": "Karl Darlow",
+    "pos": "GK",
+    "type": "out",
+    "club": "Manchester United",
+    "fee": "Free",
+    "date": "2026-06-30T12:00:00.000Z",
+    "until": null,
+    "url": "https://www.leedsunited.com/en/news/karl-darlow-to-leave-leeds-united"
+   },
+   {
+    "name": "Connor Douglas",
+    "page": null,
+    "pos": "MF",
+    "type": "out",
+    "club": null,
+    "fee": "Released",
+    "date": "2026-06-30T12:00:00.000Z",
+    "until": null,
+    "url": "https://www.leedsunited.com/en/news/leeds-united-2026-27-retained-list"
+   },
+   {
+    "name": "Illan Meslier",
+    "page": "Illan Meslier",
+    "pos": "GK",
+    "type": "out",
+    "club": null,
+    "fee": "Released",
+    "date": "2026-06-30T12:00:00.000Z",
+    "until": null,
+    "url": "https://www.leedsunited.com/en/news/illan-meslier-to-leave-leeds-united"
+   },
+   {
+    "name": "Lewis Pirie",
+    "page": null,
+    "pos": "FW",
+    "type": "out",
+    "club": null,
+    "fee": "Released",
+    "date": "2026-06-30T12:00:00.000Z",
+    "until": null,
+    "url": "https://www.leedsunited.com/en/news/leeds-united-2026-27-retained-list"
+   },
+   {
+    "name": "Pascal Struijk",
+    "page": "Pascal Struijk",
+    "pos": "DF",
+    "type": "out",
+    "club": "Brighton & Hove Albion",
+    "fee": "£15,000,000",
+    "date": "2026-06-30T12:00:00.000Z",
+    "until": null,
+    "url": "https://www.leedsunited.com/en/news/pascal-struijk-joins-brighton-and-hove-albion"
+   },
+   {
+    "name": "Marley Wilson",
+    "page": null,
+    "pos": "FW",
+    "type": "out",
+    "club": null,
+    "fee": "Released",
+    "date": "2026-06-30T12:00:00.000Z",
+    "until": null,
+    "url": "https://www.leedsunited.com/en/news/leeds-united-2026-27-retained-list"
+   },
+   {
+    "name": "Isaac Schmidt",
+    "page": "Isaac Schmidt",
+    "pos": "DF",
+    "type": "out",
+    "club": "Young Boys",
+    "fee": "£2,000,000",
+    "date": "2026-07-16T12:00:00.000Z",
+    "until": null,
+    "url": "https://www.leedsunited.com/en/news/isaac-schmidt-completes-move-to-bsc-young-boys"
+   },
+   {
+    "name": "Maximilian Wöber",
+    "page": "Maximilian Wöber",
+    "pos": "DF",
+    "type": "out",
+    "club": null,
+    "fee": "Released",
+    "date": "2026-07-22T12:00:00.000Z",
+    "until": null,
+    "url": "https://www.leedsunited.com/en/news/max-woeber-leaves-leeds-united"
+   },
+   {
+    "name": "Jack Harrison",
+    "page": "Jack Harrison (footballer, born 1996)",
+    "pos": "MF",
+    "type": "out",
+    "club": "New England Revolution",
+    "fee": "Undisclosed",
+    "date": "2026-07-26T12:00:00.000Z",
+    "until": null,
+    "url": "https://www.leedsunited.com/en/news/jack-harrison-completes-move-to-new-england-revolution"
+   },
+   {
+    "name": "Joe Gelhardt",
+    "page": "Joe Gelhardt",
+    "pos": "FW",
+    "type": "out",
+    "club": "Hull City",
+    "fee": "£6,500,000",
+    "date": "2026-08-15T12:00:00.000Z",
+    "until": null,
+    "url": "https://www.leedsunited.com/en/news/joe-gelhardt-completes-permanent-move-to-hull-city"
+   },
+   {
+    "name": "Melvin Bard",
+    "page": "Melvin Bard",
+    "pos": "DF",
+    "type": "loan-in",
+    "club": "Nice",
+    "fee": null,
+    "date": "2026-09-01T12:00:00.000Z",
+    "until": "30 June 2027",
+    "url": "https://www.leedsunited.com/en/news/melvin-bard-signs-for-leeds-united"
+   },
+   {
+    "name": "Jean-Mattéo Bahoya",
+    "page": "Jean-Mattéo Bahoya",
+    "pos": "FW",
+    "type": "loan-in",
+    "club": "Eintracht Frankfurt",
+    "fee": null,
+    "date": "2026-09-02T12:00:00.000Z",
+    "until": "30 June 2027",
+    "url": "https://www.leedsunited.com/en/news/jean-matteo-bahoya-becomes-our-final-summer-signing"
+   },
+   {
+    "name": "Harry Gray",
+    "page": "Harry Gray (footballer, born 2008)",
+    "pos": "FW",
+    "type": "loan-out",
+    "club": "Sheffield Wednesday",
+    "fee": null,
+    "date": "2026-07-07T12:00:00.000Z",
+    "until": "30 June 2027",
+    "url": "https://www.leedsunited.com/en/news/harry-gray-joins-sheffield-wednesday-on-loan"
+   },
+   {
+    "name": "Charlie Crew",
+    "page": "Charlie Crew",
+    "pos": "MF",
+    "type": "loan-out",
+    "club": "Walsall",
+    "fee": null,
+    "date": "2026-08-05T12:00:00.000Z",
+    "until": "30 June 2027",
+    "url": "https://www.leedsunited.com/en/news/charlie-crew-joins-walsall-on-loan"
+   },
+   {
+    "name": "Reuben Lopata-White",
+    "page": null,
+    "pos": "DF",
+    "type": "loan-out",
+    "club": "Altrincham",
+    "fee": null,
+    "date": "2026-08-14T12:00:00.000Z",
+    "until": "2 January 2027",
+    "url": "https://www.leedsunited.com/en/news/reuben-lopata-white-joins-altrincham-on-loan"
+   },
+   {
+    "name": "Joël Piroe",
+    "page": "Joël Piroe",
+    "pos": "FW",
+    "type": "loan-out",
+    "club": "West Ham United",
+    "fee": null,
+    "date": "2026-08-19T12:00:00.000Z",
+    "until": "30 June 2027",
+    "url": "https://www.leedsunited.com/en/news/joel-piroe-joins-west-ham-united-on-loan"
+   },
+   {
+    "name": "Sebastiaan Bornauw",
+    "page": "Sebastiaan Bornauw",
+    "pos": "DF",
+    "type": "loan-out",
+    "club": "Hamburg",
+    "fee": null,
+    "date": "2026-08-19T12:00:00.000Z",
+    "until": "30 June 2027",
+    "url": "https://www.leedsunited.com/en/news/sebastiaan-bornauw-joins-hamburg-sv-on-loan"
+   },
+   {
+    "name": "Coban Bird",
+    "page": null,
+    "pos": "DF",
+    "type": "loan-out",
+    "club": "Emley",
+    "fee": null,
+    "date": "2026-08-28T12:00:00.000Z",
+    "until": "29 October 2026",
+    "url": "https://www.leedsunited.com/en/news/coban-bird-heads-to-emley-afc-on-loan"
+   },
+   {
+    "name": "Lucas Perri",
+    "page": "Lucas Perri",
+    "pos": "GK",
+    "type": "loan-out",
+    "club": "Torino",
+    "fee": null,
+    "date": "2026-08-29T12:00:00.000Z",
+    "until": "30 June 2027",
+    "url": "https://www.leedsunited.com/en/news/lucas-perri-joins-torino-on-loan"
+   },
+   {
+    "name": "Sam Chambers",
+    "page": "Sam Chambers",
+    "pos": "MF",
+    "type": "loan-out",
+    "club": "Northampton Town",
+    "fee": null,
+    "date": "2026-09-01T12:00:00.000Z",
+    "until": "30 June 2027",
+    "url": "https://www.leedsunited.com/en/news/sam-chambers-joins-northampton-town-on-loan"
+   },
+   {
+    "name": "Wilfried Gnonto",
+    "page": "Wilfried Gnonto",
+    "pos": "FW",
+    "type": "loan-out",
+    "club": "Fiorentina",
+    "fee": null,
+    "date": "2026-09-01T12:00:00.000Z",
+    "until": "30 June 2027",
+    "url": "https://www.leedsunited.com/en/news/wilfried-gnonto-joins-acf-fiorentina-on-loan"
+   },
+   {
+    "name": "Largie Ramazani",
+    "page": "Largie Ramazani",
+    "pos": "FW",
+    "type": "loan-out",
+    "club": "Burnley",
+    "fee": null,
+    "date": "2026-09-01T12:00:00.000Z",
+    "until": "30 June 2027",
+    "url": "https://www.leedsunited.com/en/news/largie-ramazani-joins-burnley-on-loan"
+   },
+   {
+    "name": "Jacob Render",
+    "page": null,
+    "pos": "FW",
+    "type": "loan-out",
+    "club": "Darlington",
+    "fee": null,
+    "date": "2026-09-19T12:00:00.000Z",
+    "until": "16 January 2027",
+    "url": "https://www.leedsunited.com/en/news/jacob-render-heads-to-darlington-on-loan"
+   },
+   {
+    "name": "Luke Matykiewicz",
+    "page": null,
+    "pos": "DF",
+    "type": "loan-out",
+    "club": "Ilkeston Town",
+    "fee": null,
+    "date": "2026-09-25T12:00:00.000Z",
+    "until": "23 October 2026",
+    "url": "https://www.leedsunited.com/en/news/luke-matykiewicz-heads-to-ilkeston-town-on-loan"
+   },
+   {
+    "name": "Coban Bird",
+    "page": null,
+    "pos": "DF",
+    "type": "loan-out",
+    "club": "Hebburn Town",
+    "fee": null,
+    "date": "2026-10-29T12:00:00.000Z",
+    "until": "27 December 2026",
+    "url": "https://www.leedsunited.com/en/news/coban-bird-heads-to-hebburn-town-on-loan"
+   },
+   {
+    "name": "Luke Matykiewicz",
+    "page": null,
+    "pos": "DF",
+    "type": "loan-out",
+    "club": "Emley",
+    "fee": null,
+    "date": "2026-10-29T12:00:00.000Z",
+    "until": "29 November 2026",
+    "url": "https://www.leedsunited.com/en/news/luke-matykiewicz-makes-emley-loan-switch"
+   },
+   {
+    "name": "Josh McDonald",
+    "page": null,
+    "pos": "FW",
+    "type": "loan-out",
+    "club": "Scarborough Athletic",
+    "fee": null,
+    "date": "2026-11-06T12:00:00.000Z",
+    "until": "6 December 2026",
+    "url": "https://www.leedsunited.com/en/news/josh-mcdonald-heads-to-scarborough-athletic-on-loan"
+   },
+   {
+    "name": "Luke Matykiewicz",
+    "page": null,
+    "pos": "DF",
+    "type": "loan-out",
+    "club": "Dorking Wanderers",
+    "fee": null,
+    "date": "2026-12-11T12:00:00.000Z",
+    "until": "8 January 2027",
+    "url": "https://www.leedsunited.com/en/news/luke-matykiewicz-joins-dorking-wanderers-on-loan"
+   }
+  ],
+  "cups": [
+   {
+    "comp": "EFL Cup",
+    "round": "Second round",
+    "date": "2026-08-25T12:00:00.000Z",
+    "home": false,
+    "opponent": "Nottingham Forest",
+    "us": 2,
+    "them": 0,
+    "r": "W"
+   },
+   {
+    "comp": "EFL Cup",
+    "round": "Third round",
+    "date": "2026-09-09T12:00:00.000Z",
+    "home": false,
+    "opponent": "Chelsea",
+    "us": 3,
+    "them": 6,
+    "r": "L"
+   }
+  ],
+  "at": 1798209262487
  }
 }
