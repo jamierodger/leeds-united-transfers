@@ -1,0 +1,4 @@
+import { UA } from './src/feeds.mjs';
+const old='application/rss+xml, application/atom+xml, application/xml, text/xml, text/plain;q=.8', html='text/html, application/xhtml+xml, application/xml;q=.9';
+for (const u of ['https://www.live-footballontv.com/leeds-united-on-tv.html','https://www.premierleague.com/en/sitemap/news-1.xml','https://www.premierleague.com/en/news/4777690/premier-league-referee-appointments-matchweek-17-officials','https://www.premierleague.com/robots.txt']) for (const [n,a] of [['feed',old],['html',html],['html',html],['feed',old]]) {
+  const r=await fetch(u,{headers:{'user-agent':UA,accept:a}}); const t=await r.text(); console.log('R',n,r.status,u.slice(8,60),t.length,r.headers.get('server'),r.headers.get('x-cache')||r.headers.get('cf-cache-status'),r.headers.get('vary'),r.status>399?t.replace(/<[^>]+>/g,' ').replace(/\s+/g,' ').slice(0,200):''); }
