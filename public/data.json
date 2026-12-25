@@ -581,7 +581,7 @@
   }
  ],
  "moves": [],
- "updated": "2026-12-25T19:44:48.790Z",
+ "updated": "2026-12-25T20:13:50.143Z",
  "seeded": false,
  "players": [
   {
@@ -590,9 +590,7 @@
    "done": null,
    "dir": "out",
    "no": 44,
-   "clubs": [
-    "Aston Villa"
-   ],
+   "clubs": [],
    "age": 26,
    "pos": "defensive midfielder",
    "stats": {
@@ -603,6 +601,7 @@
    "wiki": "https://en.wikipedia.org/wiki/Ilia_Gruev_(footballer%2C_born_2000)",
    "verified": true,
    "stage": "Contract talks",
+   "firm": [],
    "cred": {
     "score": 62,
     "label": "Credible",
@@ -610,7 +609,7 @@
      "2 original sources, strongest: Sky Sports"
     ]
    },
-   "heat": 1.65,
+   "heat": 1.64,
    "trend": "colder",
    "days": [
     0,
@@ -673,6 +672,9 @@
    "wiki": "https://en.wikipedia.org/wiki/Mateo_Joseph",
    "verified": true,
    "stage": "Interest",
+   "firm": [
+    "Getafe"
+   ],
    "cred": {
     "score": 21,
     "label": "Long shot",
@@ -738,6 +740,9 @@
    "wiki": "https://en.wikipedia.org/wiki/Tarik_Muharemovi%C4%87",
    "verified": true,
    "stage": "Interest",
+   "firm": [
+    "Barcelona"
+   ],
    "cred": {
     "score": 52,
     "label": "Credible",
@@ -745,7 +750,7 @@
      "4 original sources, strongest: MOT Leeds News"
     ]
    },
-   "heat": 1.22,
+   "heat": 1.21,
    "trend": "colder",
    "days": [
     0,
@@ -822,6 +827,9 @@
    "wiki": "https://en.wikipedia.org/wiki/Lukas_Nmecha",
    "verified": true,
    "stage": "Interest",
+   "firm": [
+    "FC Köln"
+   ],
    "cred": {
     "score": 55,
     "label": "Credible",
@@ -830,7 +838,7 @@
      "Repeated on 4 days over 62 days"
     ]
    },
-   "heat": 1.18,
+   "heat": 1.17,
    "trend": "colder",
    "days": [
     0,
@@ -907,6 +915,9 @@
    "wiki": "https://en.wikipedia.org/wiki/Camilo_Dur%C3%A1n",
    "verified": true,
    "stage": "Interest",
+   "firm": [
+    "Celtic"
+   ],
    "cred": {
     "score": 67,
     "label": "Strong",
@@ -978,6 +989,9 @@
    "wiki": "https://en.wikipedia.org/wiki/Bilal_El_Khannouss",
    "verified": true,
    "stage": "Talks",
+   "firm": [
+    "VfB Stuttgart"
+   ],
    "cred": {
     "score": 57,
     "label": "Credible",
@@ -985,7 +999,7 @@
      "3 original sources, strongest: Daily Mail"
     ]
    },
-   "heat": 0.94,
+   "heat": 0.93,
    "trend": "steady",
    "days": [
     0,
@@ -1048,6 +1062,9 @@
    "wiki": "https://en.wikipedia.org/wiki/Conor_Gallagher",
    "verified": true,
    "stage": "Talks",
+   "firm": [
+    "Tottenham Hotspur"
+   ],
    "cred": {
     "score": 23,
     "label": "Long shot",
@@ -1107,6 +1124,9 @@
    "wiki": null,
    "verified": false,
    "stage": "Interest",
+   "firm": [
+    "Oxford United"
+   ],
    "cred": {
     "score": 35,
     "label": "Rumour",
@@ -1163,6 +1183,9 @@
    "wiki": "https://en.wikipedia.org/wiki/Lucas_Perri",
    "verified": true,
    "stage": "Interest",
+   "firm": [
+    "Torino"
+   ],
    "cred": {
     "score": 32,
     "label": "Rumour",
@@ -1219,6 +1242,9 @@
    "wiki": "https://en.wikipedia.org/wiki/Dion_Drena_Beljo",
    "verified": true,
    "stage": "Interest",
+   "firm": [
+    "Dinamo Zagreb"
+   ],
    "cred": {
     "score": 18,
     "label": "Long shot",
@@ -1226,7 +1252,7 @@
      "1 original source, strongest: NUFC Blog"
     ]
    },
-   "heat": 0.47,
+   "heat": 0.46,
    "trend": "new",
    "days": [
     0,
@@ -1275,6 +1301,9 @@
    "wiki": "https://en.wikipedia.org/wiki/Prosper_Peter",
    "verified": true,
    "stage": "Interest",
+   "firm": [
+    "Angers"
+   ],
    "cred": {
     "score": 18,
     "label": "Long shot",
@@ -1282,7 +1311,7 @@
      "1 original source, strongest: NUFC Blog"
     ]
    },
-   "heat": 0.47,
+   "heat": 0.46,
    "trend": "new",
    "days": [
     0,
@@ -1331,6 +1360,9 @@
    "wiki": "https://en.wikipedia.org/wiki/Georginio_Rutter",
    "verified": true,
    "stage": "Interest",
+   "firm": [
+    "Brighton & Hove Albion"
+   ],
    "cred": {
     "score": 16,
     "label": "Long shot",
@@ -1388,6 +1420,9 @@
    "wiki": "https://en.wikipedia.org/wiki/Daniel_James_(footballer)",
    "verified": true,
    "stage": "Interest",
+   "firm": [
+    "Sheffield United"
+   ],
    "cred": {
     "score": 59,
     "label": "Credible",
@@ -1459,6 +1494,7 @@
    "wiki": "https://en.wikipedia.org/wiki/Ethan_Ampadu",
    "verified": true,
    "stage": "Interest",
+   "firm": [],
    "cred": {
     "score": 10,
     "label": "Long shot",
@@ -1516,6 +1552,9 @@
    "wiki": "https://en.wikipedia.org/wiki/Largie_Ramazani",
    "verified": true,
    "stage": "Interest",
+   "firm": [
+    "Burnley"
+   ],
    "cred": {
     "score": 21,
     "label": "Long shot",
@@ -1572,6 +1611,7 @@
    "wiki": "https://en.wikipedia.org/wiki/James_Trafford",
    "verified": true,
    "stage": "Interest",
+   "firm": [],
    "cred": {
     "score": 16,
     "label": "Long shot",
@@ -1629,6 +1669,9 @@
    "wiki": "https://en.wikipedia.org/wiki/Jack_Rudoni",
    "verified": true,
    "stage": "Interest",
+   "firm": [
+    "Coventry City"
+   ],
    "cred": {
     "score": 55,
     "label": "Credible",
@@ -1667,62 +1710,6 @@
    ]
   },
   {
-   "id": "mika-biereth",
-   "name": "Mika Biereth",
-   "done": null,
-   "dir": "in",
-   "no": null,
-   "clubs": [
-    "Monaco"
-   ],
-   "age": 23,
-   "pos": "striker",
-   "stats": {
-    "club": "Monaco",
-    "apps": 51,
-    "goals": 15
-   },
-   "wiki": "https://en.wikipedia.org/wiki/Mika_Biereth",
-   "verified": true,
-   "stage": "Interest",
-   "cred": {
-    "score": 16,
-    "label": "Long shot",
-    "why": [
-     "1 original source, strongest: Foot En France"
-    ]
-   },
-   "heat": 0.15,
-   "trend": "colder",
-   "days": [
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    1,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0
-   ],
-   "first": "2026-12-19T11:10:29.000Z",
-   "last": "2026-12-19T11:10:29.000Z",
-   "reports": [
-    {
-     "title": "Fulham have 'sounded out' return – Cottagers can beat Leeds United and Bournemouth",
-     "url": "https://sportwitness.co.uk/fulham-have-sounded-out-return-cottagers-can-beat-leeds-united-and-bournemouth/",
-     "source": "Sport Witness",
-     "origin": "Foot En France",
-     "date": "2026-12-19T11:10:29.000Z"
-    }
-   ]
-  },
-  {
    "id": "zaidu-sanusi",
    "name": "Zaidu Sanusi",
    "done": null,
@@ -1737,6 +1724,9 @@
    "wiki": "https://en.wikipedia.org/wiki/Zaidu_Sanusi",
    "verified": true,
    "stage": "Interest",
+   "firm": [
+    "FC Porto"
+   ],
    "cred": {
     "score": 49,
     "label": "Credible",
@@ -1782,6 +1772,65 @@
    ]
   },
   {
+   "id": "mika-biereth",
+   "name": "Mika Biereth",
+   "done": null,
+   "dir": "in",
+   "no": null,
+   "clubs": [
+    "Monaco"
+   ],
+   "age": 23,
+   "pos": "striker",
+   "stats": {
+    "club": "Monaco",
+    "apps": 51,
+    "goals": 15
+   },
+   "wiki": "https://en.wikipedia.org/wiki/Mika_Biereth",
+   "verified": true,
+   "stage": "Interest",
+   "firm": [
+    "Monaco"
+   ],
+   "cred": {
+    "score": 16,
+    "label": "Long shot",
+    "why": [
+     "1 original source, strongest: Foot En France"
+    ]
+   },
+   "heat": 0.14,
+   "trend": "colder",
+   "days": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "first": "2026-12-19T11:10:29.000Z",
+   "last": "2026-12-19T11:10:29.000Z",
+   "reports": [
+    {
+     "title": "Fulham have 'sounded out' return – Cottagers can beat Leeds United and Bournemouth",
+     "url": "https://sportwitness.co.uk/fulham-have-sounded-out-return-cottagers-can-beat-leeds-united-and-bournemouth/",
+     "source": "Sport Witness",
+     "origin": "Foot En France",
+     "date": "2026-12-19T11:10:29.000Z"
+    }
+   ]
+  },
+  {
    "id": "wilson-isidor",
    "name": "Wilson Isidor",
    "done": null,
@@ -1800,6 +1849,9 @@
    "wiki": "https://en.wikipedia.org/wiki/Wilson_Isidor",
    "verified": true,
    "stage": "Interest",
+   "firm": [
+    "Sunderland"
+   ],
    "cred": {
     "score": 21,
     "label": "Long shot",
@@ -1863,6 +1915,9 @@
    "wiki": "https://en.wikipedia.org/wiki/Jean-Matt%C3%A9o_Bahoya",
    "verified": true,
    "stage": "Interest",
+   "firm": [
+    "Eintracht Frankfurt"
+   ],
    "cred": {
     "score": 45,
     "label": "Credible",
@@ -3132,7 +3187,7 @@
    "auto": true,
    "status": "ok",
    "count": 0,
-   "lastOk": "2026-12-25T19:44:48.790Z",
+   "lastOk": "2026-12-25T20:13:50.143Z",
    "rating": 1,
    "change": 0,
    "judged": 0,
@@ -3147,7 +3202,7 @@
    "auto": true,
    "status": "ok",
    "count": 20,
-   "lastOk": "2026-12-25T19:44:48.790Z",
+   "lastOk": "2026-12-25T20:13:50.143Z",
    "rating": 0.85,
    "change": 0,
    "judged": 0,
@@ -3177,7 +3232,7 @@
    "auto": true,
    "status": "ok",
    "count": 10,
-   "lastOk": "2026-12-25T19:44:48.790Z",
+   "lastOk": "2026-12-25T20:13:50.143Z",
    "rating": 0.5,
    "change": 0,
    "judged": 0,
@@ -3192,7 +3247,7 @@
    "auto": true,
    "status": "ok",
    "count": 94,
-   "lastOk": "2026-12-25T19:44:48.790Z",
+   "lastOk": "2026-12-25T20:13:50.143Z",
    "rating": 0.3,
    "change": 0,
    "judged": 0,
@@ -3207,7 +3262,7 @@
    "auto": true,
    "status": "ok",
    "count": 97,
-   "lastOk": "2026-12-25T19:44:48.790Z",
+   "lastOk": "2026-12-25T20:13:50.143Z",
    "rating": 0.35,
    "change": 0,
    "judged": 0,
@@ -3222,7 +3277,7 @@
    "auto": true,
    "status": "ok",
    "count": 15,
-   "lastOk": "2026-12-25T19:44:48.790Z",
+   "lastOk": "2026-12-25T20:13:50.143Z",
    "rating": 0.9,
    "change": 0,
    "judged": 0,
@@ -3237,7 +3292,7 @@
    "auto": true,
    "status": "ok",
    "count": 4,
-   "lastOk": "2026-12-25T19:44:48.790Z",
+   "lastOk": "2026-12-25T20:13:50.143Z",
    "rating": 0.88,
    "change": 0,
    "judged": 0,
@@ -3252,7 +3307,7 @@
    "auto": true,
    "status": "ok",
    "count": 20,
-   "lastOk": "2026-12-25T19:44:48.790Z",
+   "lastOk": "2026-12-25T20:13:50.143Z",
    "rating": 0.85,
    "change": 0,
    "judged": 0,
@@ -3267,7 +3322,7 @@
    "auto": true,
    "status": "ok",
    "count": 25,
-   "lastOk": "2026-12-25T19:44:48.790Z",
+   "lastOk": "2026-12-25T20:13:50.143Z",
    "rating": 0.6,
    "change": 0,
    "judged": 0,
@@ -3534,7 +3589,7 @@
     }
    ]
   },
-  "checked": "2026-12-25T19:44:48.790Z"
+  "checked": "2026-12-25T20:13:50.143Z"
  },
  "league": {
   "preview": {
@@ -4399,7 +4454,7 @@
     ]
    }
   ],
-  "at": "2026-12-25T19:44:48.790Z",
+  "at": "2026-12-25T20:13:50.143Z",
   "week": {
    "no": 17,
    "matches": [
@@ -4523,7 +4578,7 @@
     27,
     29
    ],
-   "at": "2026-12-25T19:44:48.790Z"
+   "at": "2026-12-25T20:13:50.143Z"
   }
  },
  "season": {
@@ -5063,15 +5118,15 @@
     "until": "8 January 2027"
    }
   ],
-  "at": "2026-12-25T19:44:48.790Z"
+  "at": "2026-12-25T20:13:50.143Z"
  },
  "brief": {
-  "at": "2026-12-25T19:44:54.233Z",
-  "overall": "Leeds United are monitoring several transfer targets and preparing for a festive period ahead of their match against Aston Villa.",
+  "at": "2026-12-25T20:13:57.424Z",
+  "overall": "Leeds United are currently fifth in the Premier League as transfer reports and contract updates emerge.",
   "points": [
    {
     "topic": "Transfers",
-    "text": "Reports suggest Leeds are in the race to sign Celtic striker Camilo Duran.",
+    "text": "Reports suggest Leeds are monitoring Celtic striker Camilo Duran for a potential move.",
     "from": [
      {
       "title": "‘Decisive’ conditions for Leeds to seal record-breaking deal for £30m striker - report",
@@ -5082,29 +5137,40 @@
    },
    {
     "topic": "Transfers",
-    "text": "There are reports that Leeds could sign Conor Gallagher from Tottenham Hotspur.",
+    "text": "Getafe have been linked with Mateo Joseph, though a move is considered unlikely.",
     "from": [
      {
-      "title": "View: Leeds have got greenlight to sign 163 PL app ace after transfer kitty reveal",
-      "url": "https://motleedsnews.com/transfers/how-leeds-united-have-got-greenlight-for-conor-gallagher-after-transfer-kitty-reveal",
+      "title": "Top-flight club's president responds to question about move for Leeds player",
+      "url": "https://motleedsnews.com/transfers/leeds-united-transfer-latest-as-club-president-responds-to-mateo-joseph-question",
       "source": "MOT Leeds News"
      }
     ]
    },
    {
-    "topic": "Transfers",
-    "text": "Reports indicate Ilia Gruev may leave Leeds United for Aston Villa.",
+    "topic": "Manager",
+    "text": "Daniel Farke has not yet signed a new contract despite his current deal expiring at the end of this season.",
     "from": [
      {
-      "title": "Verdict: Leeds ace to force contract talks with another Stoichkov-like display vs Aston Villa",
-      "url": "https://motleedsnews.com/transfers/ilia-gruev-has-perfect-chance-to-force-leeds-hand-vs-aston-villa-could-be-now-or-never",
+      "title": "Beren Cross shares latest on Daniel Farke contract at Leeds as sources speak out",
+      "url": "https://motleedsnews.com/next-manager/daniel-farke-contract-latest-revealed-at-leeds-united-just-before-christmas",
       "source": "MOT Leeds News"
      }
     ]
    },
    {
-    "topic": "Transfers",
-    "text": "Wilfried Gnonto is currently on loan at Fiorentina and is finding form.",
+    "topic": "Club",
+    "text": "The 49ers Enterprises and the board are reported to have qualities that are difficult to find.",
+    "from": [
+     {
+      "title": "'Amazed' - Sources at Leeds say 49ers & board have something that's incredibly hard to find - report",
+      "url": "https://motleedsnews.com/finance/49ers-and-leeds-united-board-have-something-amazing-thats-incredibly-hard-to-find",
+      "source": "MOT Leeds News"
+     }
+    ]
+   },
+   {
+    "topic": "Other",
+    "text": "Wilfried Gnonto is finding form during his loan spell at Fiorentina.",
     "from": [
      {
       "title": "Leeds United man earning trust of manager and fans – ‘Grit and personality’ can hand Whites money",
@@ -5112,19 +5178,8 @@
       "source": "Sport Witness"
      }
     ]
-   },
-   {
-    "topic": "Club",
-    "text": "Work has begun on the redevelopment and expansion project at Elland Road.",
-    "from": [
-     {
-      "title": "Opinion: Leeds United 2026 awards - 30-yard stunner wins best goal, star finally gets more credit",
-      "url": "https://motleedsnews.com/match/leeds-united-2026-awards-30-yard-stunner-wins-best-goal-star-finally-gets-credit",
-      "source": "MOT Leeds News"
-     }
-    ]
    }
   ],
-  "stories": 16
+  "stories": 23
  }
 }
