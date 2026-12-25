@@ -581,7 +581,7 @@
   }
  ],
  "moves": [],
- "updated": "2026-12-25T00:16:04.855Z",
+ "updated": "2026-12-25T06:00:14.921Z",
  "seeded": false,
  "players": [
   {
@@ -611,7 +611,7 @@
      "Someone involved has denied or played it down"
     ]
    },
-   "heat": 1.47,
+   "heat": 1.39,
    "trend": "new",
    "days": [
     0,
@@ -675,7 +675,7 @@
      "4 original sources, strongest: MOT Leeds News"
     ]
    },
-   "heat": 1.47,
+   "heat": 1.39,
    "trend": "hotter",
    "days": [
     0,
@@ -760,7 +760,7 @@
      "Repeated on 4 days over 62 days"
     ]
    },
-   "heat": 1.42,
+   "heat": 1.35,
    "trend": "hotter",
    "days": [
     0,
@@ -842,7 +842,7 @@
      "1 original source, strongest: Sky Sports"
     ]
    },
-   "heat": 1.4,
+   "heat": 1.32,
    "trend": "new",
    "days": [
     0,
@@ -905,7 +905,7 @@
      "3 original sources, strongest: Daily Mail"
     ]
    },
-   "heat": 1.13,
+   "heat": 1.07,
    "trend": "steady",
    "days": [
     0,
@@ -971,7 +971,7 @@
      "1 original source, strongest: Daily Mail"
     ]
    },
-   "heat": 0.8,
+   "heat": 0.75,
    "trend": "new",
    "days": [
     0,
@@ -1027,7 +1027,7 @@
      "1 original source, strongest: Tuttosport"
     ]
    },
-   "heat": 0.63,
+   "heat": 0.6,
    "trend": "new",
    "days": [
     0,
@@ -1083,7 +1083,7 @@
      "1 original source, strongest: NUFC Blog"
     ]
    },
-   "heat": 0.56,
+   "heat": 0.53,
    "trend": "new",
    "days": [
     0,
@@ -1139,7 +1139,7 @@
      "1 original source, strongest: NUFC Blog"
     ]
    },
-   "heat": 0.56,
+   "heat": 0.53,
    "trend": "new",
    "days": [
     0,
@@ -1195,7 +1195,7 @@
      "1 original source, strongest: TEAMtalk"
     ]
    },
-   "heat": 0.52,
+   "heat": 0.49,
    "trend": "new",
    "days": [
     0,
@@ -1252,7 +1252,7 @@
      "Opinion pieces only, so scored low"
     ]
    },
-   "heat": 0.47,
+   "heat": 0.44,
    "trend": "new",
    "days": [
     0,
@@ -1309,7 +1309,7 @@
      "Repeated on 3 days over 84 days"
     ]
    },
-   "heat": 0.43,
+   "heat": 0.41,
    "trend": "hotter",
    "days": [
     0,
@@ -1379,7 +1379,7 @@
      "2 original sources, strongest: Daily Mail"
     ]
    },
-   "heat": 0.41,
+   "heat": 0.38,
    "trend": "colder",
    "days": [
     0,
@@ -1442,7 +1442,7 @@
      "1 original source, strongest: MOT Leeds News"
     ]
    },
-   "heat": 0.39,
+   "heat": 0.37,
    "trend": "new",
    "days": [
     0,
@@ -1499,7 +1499,7 @@
      "Opinion pieces only, so scored low"
     ]
    },
-   "heat": 0.38,
+   "heat": 0.36,
    "trend": "new",
    "days": [
     0,
@@ -1556,7 +1556,7 @@
      "Opinion pieces only, so scored low"
     ]
    },
-   "heat": 0.29,
+   "heat": 0.28,
    "trend": "colder",
    "days": [
     0,
@@ -1612,7 +1612,7 @@
      "1 original source, strongest: Sky Sports"
     ]
    },
-   "heat": 0.25,
+   "heat": 0.24,
    "trend": "colder",
    "days": [
     0,
@@ -1639,65 +1639,6 @@
      "source": "MOT Leeds News",
      "origin": "Sky Sports",
      "date": "2026-12-18T08:57:07.000Z"
-    }
-   ]
-  },
-  {
-   "id": "zaidu-sanusi",
-   "name": "Zaidu Sanusi",
-   "done": null,
-   "dir": "in",
-   "no": null,
-   "clubs": [
-    "FC Porto"
-   ],
-   "age": 29,
-   "pos": "left-back",
-   "stats": null,
-   "wiki": "https://en.wikipedia.org/wiki/Zaidu_Sanusi",
-   "verified": true,
-   "stage": "Interest",
-   "cred": {
-    "score": 49,
-    "label": "Credible",
-    "why": [
-     "2 original sources, strongest: Record"
-    ]
-   },
-   "heat": 0.18,
-   "trend": "colder",
-   "days": [
-    0,
-    0,
-    0,
-    0,
-    2,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0
-   ],
-   "first": "2026-12-15T10:36:58.000Z",
-   "last": "2026-12-15T15:32:08.000Z",
-   "reports": [
-    {
-     "title": "Player's friend confirms interest from Leeds United, Qatar and Saudi Arabia",
-     "url": "https://sportwitness.co.uk/players-friend-confirms-interest-from-leeds-united-qatar-and-saudi-arabia/",
-     "source": "Sport Witness",
-     "origin": "Footy-Africa",
-     "date": "2026-12-15T15:32:08.000Z"
-    },
-    {
-     "title": "Leeds United's transfer gamble looks to have backfired – Waited too long",
-     "url": "https://sportwitness.co.uk/leeds-uniteds-transfer-gamble-looks-to-have-backfired-waited-too-long/",
-     "source": "Sport Witness",
-     "origin": "Record",
-     "date": "2026-12-15T10:36:58.000Z"
     }
    ]
   },
@@ -1758,6 +1699,65 @@
    ]
   },
   {
+   "id": "zaidu-sanusi",
+   "name": "Zaidu Sanusi",
+   "done": null,
+   "dir": "in",
+   "no": null,
+   "clubs": [
+    "FC Porto"
+   ],
+   "age": 29,
+   "pos": "left-back",
+   "stats": null,
+   "wiki": "https://en.wikipedia.org/wiki/Zaidu_Sanusi",
+   "verified": true,
+   "stage": "Interest",
+   "cred": {
+    "score": 49,
+    "label": "Credible",
+    "why": [
+     "2 original sources, strongest: Record"
+    ]
+   },
+   "heat": 0.17,
+   "trend": "colder",
+   "days": [
+    0,
+    0,
+    0,
+    0,
+    2,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "first": "2026-12-15T10:36:58.000Z",
+   "last": "2026-12-15T15:32:08.000Z",
+   "reports": [
+    {
+     "title": "Player's friend confirms interest from Leeds United, Qatar and Saudi Arabia",
+     "url": "https://sportwitness.co.uk/players-friend-confirms-interest-from-leeds-united-qatar-and-saudi-arabia/",
+     "source": "Sport Witness",
+     "origin": "Footy-Africa",
+     "date": "2026-12-15T15:32:08.000Z"
+    },
+    {
+     "title": "Leeds United's transfer gamble looks to have backfired – Waited too long",
+     "url": "https://sportwitness.co.uk/leeds-uniteds-transfer-gamble-looks-to-have-backfired-waited-too-long/",
+     "source": "Sport Witness",
+     "origin": "Record",
+     "date": "2026-12-15T10:36:58.000Z"
+    }
+   ]
+  },
+  {
    "id": "wilson-isidor",
    "name": "Wilson Isidor",
    "done": null,
@@ -1783,7 +1783,7 @@
      "1 original source, strongest: MOT Leeds News"
     ]
    },
-   "heat": 0.11,
+   "heat": 0.1,
    "trend": "colder",
    "days": [
     0,
@@ -1846,7 +1846,7 @@
      "1 original source, strongest: Bild"
     ]
    },
-   "heat": 0.04,
+   "heat": 0.03,
    "trend": "quiet",
    "days": [
     0,
@@ -1878,6 +1878,14 @@
   }
  ],
  "news": [
+  {
+   "title": "Leeds United's five best games of 2026 including 45-year first and greatest 'limbs' moment ever",
+   "url": "https://www.leeds-live.co.uk/sport/leeds-united/leeds-uniteds-five-best-games-35078183",
+   "source": "Leeds Live",
+   "origin": "Leeds Live",
+   "date": "2026-12-25T05:00:00.000Z",
+   "category": "Other club news"
+  },
   {
    "title": "Opinion: Leeds United 2026 awards - 30-yard stunner wins best goal, star finally gets more credit",
    "url": "https://motleedsnews.com/match/leeds-united-2026-awards-30-yard-stunner-wins-best-goal-star-finally-gets-credit",
@@ -3069,14 +3077,6 @@
    "origin": "MOT Leeds News",
    "date": "2026-12-19T13:37:40.000Z",
    "category": "Matches"
-  },
-  {
-   "title": "Leeds United chasing history! The OPTA stats behind #LEEFUL",
-   "url": "https://www.leedsunited.com/en/news/leeds-united-chasing-history-the-opta-stats-behind-leeds-united-vs-fulham",
-   "source": "Leeds United (official)",
-   "origin": "Leeds United (official)",
-   "date": "2026-12-19T12:49:36.221Z",
-   "category": "Other club news"
   }
  ],
  "sources": [
@@ -3089,7 +3089,7 @@
    "auto": true,
    "status": "ok",
    "count": 0,
-   "lastOk": "2026-12-25T00:16:04.855Z",
+   "lastOk": "2026-12-25T06:00:14.921Z",
    "rating": 1,
    "change": 0,
    "judged": 0,
@@ -3104,7 +3104,7 @@
    "auto": true,
    "status": "ok",
    "count": 20,
-   "lastOk": "2026-12-25T00:16:04.855Z",
+   "lastOk": "2026-12-25T06:00:14.921Z",
    "rating": 0.85,
    "change": 0,
    "judged": 0,
@@ -3134,7 +3134,7 @@
    "auto": true,
    "status": "ok",
    "count": 10,
-   "lastOk": "2026-12-25T00:16:04.855Z",
+   "lastOk": "2026-12-25T06:00:14.921Z",
    "rating": 0.5,
    "change": 0,
    "judged": 0,
@@ -3149,7 +3149,7 @@
    "auto": true,
    "status": "ok",
    "count": 94,
-   "lastOk": "2026-12-25T00:16:04.855Z",
+   "lastOk": "2026-12-25T06:00:14.921Z",
    "rating": 0.3,
    "change": 0,
    "judged": 0,
@@ -3163,8 +3163,8 @@
    "reliability": 0.35,
    "auto": true,
    "status": "ok",
-   "count": 113,
-   "lastOk": "2026-12-25T00:16:04.855Z",
+   "count": 119,
+   "lastOk": "2026-12-25T06:00:14.921Z",
    "rating": 0.35,
    "change": 0,
    "judged": 0,
@@ -3179,7 +3179,7 @@
    "auto": true,
    "status": "ok",
    "count": 15,
-   "lastOk": "2026-12-25T00:16:04.855Z",
+   "lastOk": "2026-12-25T06:00:14.921Z",
    "rating": 0.9,
    "change": 0,
    "judged": 0,
@@ -3194,7 +3194,7 @@
    "auto": true,
    "status": "ok",
    "count": 5,
-   "lastOk": "2026-12-25T00:16:04.855Z",
+   "lastOk": "2026-12-25T06:00:14.921Z",
    "rating": 0.88,
    "change": 0,
    "judged": 0,
@@ -3209,7 +3209,7 @@
    "auto": true,
    "status": "ok",
    "count": 20,
-   "lastOk": "2026-12-25T00:16:04.855Z",
+   "lastOk": "2026-12-25T06:00:14.921Z",
    "rating": 0.85,
    "change": 0,
    "judged": 0,
@@ -3224,7 +3224,7 @@
    "auto": true,
    "status": "ok",
    "count": 25,
-   "lastOk": "2026-12-25T00:16:04.855Z",
+   "lastOk": "2026-12-25T06:00:14.921Z",
    "rating": 0.6,
    "change": 0,
    "judged": 0,
@@ -3491,7 +3491,7 @@
     }
    ]
   },
-  "checked": "2026-12-25T00:16:04.855Z"
+  "checked": "2026-12-25T06:00:14.921Z"
  },
  "league": {
   "us": "LEE",
@@ -3778,7 +3778,7 @@
     "zone": "down"
    }
   ],
-  "at": "2026-12-25T00:16:04.855Z",
+  "at": "2026-12-25T06:00:14.921Z",
   "week": {
    "no": 17,
    "matches": [
@@ -3902,27 +3902,16 @@
     27,
     29
    ],
-   "at": "2026-12-25T00:16:04.855Z"
+   "at": "2026-12-25T06:00:14.921Z"
   }
  },
  "brief": {
-  "at": "2026-12-24T23:09:46.637Z",
-  "overall": "Leeds United are enjoying a strong Premier League campaign while navigating several transfer reports ahead of the January window.",
+  "at": "2026-12-25T06:00:19.556Z",
+  "overall": "Leeds United are enjoying a strong season in fifth place while navigating several potential transfer moves in the January window.",
   "points": [
    {
     "topic": "Transfers",
-    "text": "Reports suggest Leeds United are pursuing Stuttgart's Bilal El Khannouss to bolster their attacking options in January.",
-    "from": [
-     {
-      "title": "Leeds in talks to sign 'Unbelievable' forward in January - report",
-      "url": "https://motleedsnews.com/transfers/leeds-united-in-bilal-el-khannouss-talks-as-49ers-question-emerges",
-      "source": "MOT Leeds News"
-     }
-    ]
-   },
-   {
-    "topic": "Transfers",
-    "text": "Getafe president Angel Torres has discussed the possibility of signing Mateo Joseph, though some sources have played down the move.",
+    "text": "Getafe president has discussed the possibility of signing Mateo Joseph, though some sources have played down the move.",
     "from": [
      {
       "title": "Top-flight club's president responds to question about move for Leeds player",
@@ -3938,7 +3927,18 @@
    },
    {
     "topic": "Transfers",
-    "text": "Leeds United may sign Mo Missanga from Oxford United during the January transfer window.",
+    "text": "Leeds are reportedly pursuing Stuttgart player Bilal El Khannouss to add quality to the midfield.",
+    "from": [
+     {
+      "title": "Leeds in talks to sign 'Unbelievable' forward in January - report",
+      "url": "https://motleedsnews.com/transfers/leeds-united-in-bilal-el-khannouss-talks-as-49ers-question-emerges",
+      "source": "MOT Leeds News"
+     }
+    ]
+   },
+   {
+    "topic": "Transfers",
+    "text": "Reports suggest Leeds may sign Mo Missanga from Oxford United during the January window.",
     "from": [
      {
       "title": "Multi-million Leeds budget revealed for January as attacker named - report",
