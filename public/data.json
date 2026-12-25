@@ -581,7 +581,7 @@
   }
  ],
  "moves": [],
- "updated": "2026-12-25T14:34:22.487Z",
+ "updated": "2026-12-25T17:49:04.381Z",
  "seeded": false,
  "players": [
   {
@@ -611,7 +611,7 @@
      "Someone involved has denied or played it down"
     ]
    },
-   "heat": 1.28,
+   "heat": 1.24,
    "trend": "new",
    "days": [
     0,
@@ -675,7 +675,7 @@
      "4 original sources, strongest: MOT Leeds News"
     ]
    },
-   "heat": 1.28,
+   "heat": 1.24,
    "trend": "colder",
    "days": [
     0,
@@ -684,8 +684,8 @@
     0,
     0,
     0,
-    0,
     1,
+    0,
     0,
     1,
     2,
@@ -760,7 +760,7 @@
      "Repeated on 4 days over 62 days"
     ]
    },
-   "heat": 1.24,
+   "heat": 1.2,
    "trend": "colder",
    "days": [
     0,
@@ -842,8 +842,8 @@
      "1 original source, strongest: Sky Sports"
     ]
    },
-   "heat": 1.22,
-   "trend": "steady",
+   "heat": 1.18,
+   "trend": "colder",
    "days": [
     0,
     0,
@@ -855,8 +855,8 @@
     0,
     0,
     0,
-    1,
-    1,
+    2,
+    0,
     0,
     0
    ],
@@ -906,7 +906,7 @@
      "Repeated on 3 days over 25 days"
     ]
    },
-   "heat": 1.02,
+   "heat": 0.99,
    "trend": "hotter",
    "days": [
     0,
@@ -976,7 +976,7 @@
      "3 original sources, strongest: Daily Mail"
     ]
    },
-   "heat": 0.98,
+   "heat": 0.95,
    "trend": "steady",
    "days": [
     0,
@@ -990,8 +990,8 @@
     0,
     2,
     0,
-    0,
     1,
+    0,
     0
    ],
    "first": "2026-12-20T19:35:02.000Z",
@@ -1021,6 +1021,69 @@
    ]
   },
   {
+   "id": "conor-gallagher",
+   "name": "Conor Gallagher",
+   "done": null,
+   "dir": "in",
+   "no": null,
+   "clubs": [
+    "Tottenham Hotspur"
+   ],
+   "age": 26,
+   "pos": "midfielder",
+   "stats": {
+    "club": "Tottenham Hotspur",
+    "apps": 27,
+    "goals": 2
+   },
+   "wiki": "https://en.wikipedia.org/wiki/Conor_Gallagher",
+   "verified": true,
+   "stage": "Talks",
+   "cred": {
+    "score": 23,
+    "label": "Long shot",
+    "why": [
+     "1 original source, strongest: TEAMtalk"
+    ]
+   },
+   "heat": 0.92,
+   "trend": "new",
+   "days": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
+    1
+   ],
+   "first": "2026-12-23T14:03:22.000Z",
+   "last": "2026-12-25T15:00:00.000Z",
+   "reports": [
+    {
+     "title": "View: Leeds have got greenlight to sign 163 PL app ace after transfer kitty reveal",
+     "url": "https://motleedsnews.com/transfers/how-leeds-united-have-got-greenlight-for-conor-gallagher-after-transfer-kitty-reveal",
+     "source": "MOT Leeds News",
+     "origin": "TEAMtalk",
+     "date": "2026-12-25T15:00:00.000Z"
+    },
+    {
+     "title": "Leeds kept updated about 'priceless' midfielder with representatives on alert - report",
+     "url": "https://motleedsnews.com/transfers/conor-gallagher-representatives-on-alert-as-contact-made-with-leeds-united",
+     "source": "MOT Leeds News",
+     "origin": "TEAMtalk",
+     "date": "2026-12-23T14:03:22.000Z"
+    }
+   ]
+  },
+  {
    "id": "mo-missanga",
    "name": "Mo Missanga",
    "done": null,
@@ -1042,7 +1105,7 @@
      "1 original source, strongest: Daily Mail"
     ]
    },
-   "heat": 0.69,
+   "heat": 0.67,
    "trend": "new",
    "days": [
     0,
@@ -1098,7 +1161,7 @@
      "1 original source, strongest: Tuttosport"
     ]
    },
-   "heat": 0.55,
+   "heat": 0.53,
    "trend": "new",
    "days": [
     0,
@@ -1112,8 +1175,8 @@
     0,
     0,
     0,
-    0,
     1,
+    0,
     0
    ],
    "first": "2026-12-23T16:27:55.000Z",
@@ -1154,7 +1217,7 @@
      "1 original source, strongest: NUFC Blog"
     ]
    },
-   "heat": 0.49,
+   "heat": 0.47,
    "trend": "new",
    "days": [
     0,
@@ -1210,7 +1273,7 @@
      "1 original source, strongest: NUFC Blog"
     ]
    },
-   "heat": 0.49,
+   "heat": 0.47,
    "trend": "new",
    "days": [
     0,
@@ -1241,62 +1304,6 @@
    ]
   },
   {
-   "id": "conor-gallagher",
-   "name": "Conor Gallagher",
-   "done": null,
-   "dir": "in",
-   "no": null,
-   "clubs": [
-    "Tottenham Hotspur"
-   ],
-   "age": 26,
-   "pos": "midfielder",
-   "stats": {
-    "club": "Tottenham Hotspur",
-    "apps": 27,
-    "goals": 2
-   },
-   "wiki": "https://en.wikipedia.org/wiki/Conor_Gallagher",
-   "verified": true,
-   "stage": "Talks",
-   "cred": {
-    "score": 23,
-    "label": "Long shot",
-    "why": [
-     "1 original source, strongest: TEAMtalk"
-    ]
-   },
-   "heat": 0.45,
-   "trend": "new",
-   "days": [
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    1,
-    0,
-    0
-   ],
-   "first": "2026-12-23T14:03:22.000Z",
-   "last": "2026-12-23T14:03:22.000Z",
-   "reports": [
-    {
-     "title": "Leeds kept updated about 'priceless' midfielder with representatives on alert - report",
-     "url": "https://motleedsnews.com/transfers/conor-gallagher-representatives-on-alert-as-contact-made-with-leeds-united",
-     "source": "MOT Leeds News",
-     "origin": "TEAMtalk",
-     "date": "2026-12-23T14:03:22.000Z"
-    }
-   ]
-  },
-  {
    "id": "georginio-rutter",
    "name": "Georginio Rutter",
    "done": null,
@@ -1323,7 +1330,7 @@
      "Opinion pieces only, so scored low"
     ]
    },
-   "heat": 0.41,
+   "heat": 0.4,
    "trend": "new",
    "days": [
     0,
@@ -1337,8 +1344,8 @@
     0,
     0,
     0,
-    0,
     1,
+    0,
     0
    ],
    "first": "2026-12-23T17:00:00.000Z",
@@ -1380,7 +1387,7 @@
      "Repeated on 3 days over 84 days"
     ]
    },
-   "heat": 0.38,
+   "heat": 0.36,
    "trend": "hotter",
    "days": [
     0,
@@ -1450,7 +1457,7 @@
      "1 original source, strongest: MOT Leeds News"
     ]
    },
-   "heat": 0.34,
+   "heat": 0.33,
    "trend": "colder",
    "days": [
     0,
@@ -1507,7 +1514,7 @@
      "Opinion pieces only, so scored low"
     ]
    },
-   "heat": 0.33,
+   "heat": 0.32,
    "trend": "new",
    "days": [
     0,
@@ -1564,7 +1571,7 @@
      "Opinion pieces only, so scored low"
     ]
    },
-   "heat": 0.26,
+   "heat": 0.25,
    "trend": "colder",
    "days": [
     0,
@@ -1576,8 +1583,8 @@
     0,
     0,
     0,
-    0,
     1,
+    0,
     0,
     0,
     0
@@ -1729,13 +1736,13 @@
     ]
    },
    "heat": 0.15,
-   "trend": "colder",
+   "trend": "quiet",
    "days": [
     0,
     0,
     0,
-    1,
-    1,
+    2,
+    0,
     0,
     0,
     0,
@@ -1886,6 +1893,38 @@
   }
  ],
  "news": [
+  {
+   "title": "What channel is Aston Villa vs Leeds United on? Kick-off time, TV & stream details for Boxing Day clash",
+   "url": "https://www.yorkshireeveningpost.co.uk/sport/football/leeds-united/leeds-united-aston-villa-kick-off-tv-stream-premier-league-9524131",
+   "source": "Yorkshire Evening Post",
+   "origin": "Yorkshire Evening Post",
+   "date": "2026-12-25T16:59:51.000Z",
+   "category": "Matches"
+  },
+  {
+   "title": "View: Leeds' best wins & worst defeats of 2026, including record-smashing triumph",
+   "url": "https://motleedsnews.com/match/leeds-uniteds-best-wins-and-worst-defeats-of-2026-including-record-smashing-triumph",
+   "source": "MOT Leeds News",
+   "origin": "MOT Leeds News",
+   "date": "2026-12-25T16:00:00.000Z",
+   "category": "Other club news"
+  },
+  {
+   "title": "‘Too close to call’, ‘Tough one’: Chris Sutton & Alan Shearer agree on Aston Villa vs Leeds United predictions",
+   "url": "https://www.yorkshireeveningpost.co.uk/sport/football/leeds-united/leeds-united-aston-villa-chris-sutton-alan-shearer-predictions-9526753",
+   "source": "Yorkshire Evening Post",
+   "origin": "Yorkshire Evening Post",
+   "date": "2026-12-25T15:59:46.000Z",
+   "category": "Matches"
+  },
+  {
+   "title": "The last time Leeds United played on Christmas Day - when club icon played 60 years ago",
+   "url": "https://www.leeds-live.co.uk/sport/leeds-united/last-time-leeds-united-played-35086620",
+   "source": "Leeds Live",
+   "origin": "Leeds Live",
+   "date": "2026-12-25T15:00:00.000Z",
+   "category": "Other club news"
+  },
   {
    "title": "Aston Villa vs. Leeds injury, suspension list, predicted XIs",
    "url": "https://www.sportsmole.co.uk/football/aston-villa/injury-news/team-news/aston-villa-vs-leeds-injury-suspension-list-predicted-xis_611734.html",
@@ -3068,38 +3107,6 @@
    "origin": "MOT Leeds News",
    "date": "2026-12-19T19:55:50.000Z",
    "category": "Other club news"
-  },
-  {
-   "title": "'Wow' - Tony Gale simply stunned by what DCL did before scoring for Leeds v Fulham",
-   "url": "https://motleedsnews.com/match/tony-gale-left-blown-away-by-dominic-calvert-lewin-moment-in-leeds-united-win-vs-fulham-wow",
-   "source": "MOT Leeds News",
-   "origin": "MOT Leeds News",
-   "date": "2026-12-19T19:15:00.000Z",
-   "category": "Matches"
-  },
-  {
-   "title": "'Delusional' - Jamie O'Hara explodes at Leeds fan live on air after what he said about win vs Fulham",
-   "url": "https://motleedsnews.com/match/jamie-ohara-cant-believe-leeds-united-fan-live-on-air-after-win-vs-fulham-delusional",
-   "source": "MOT Leeds News",
-   "origin": "talkSPORT",
-   "date": "2026-12-19T18:44:00.000Z",
-   "category": "Matches"
-  },
-  {
-   "title": "‘Something we talked about’ - Calvert-Lewin on training ground routines paying off",
-   "url": "https://www.leedsunited.com/en/news/something-we-talked-about-calvert-lewin-on-training-ground-routines-paying-off",
-   "source": "Leeds United (official)",
-   "origin": "Leeds United (official)",
-   "date": "2026-12-19T18:08:55.011Z",
-   "category": "Injuries and team news"
-  },
-  {
-   "title": "What Daniel Farke said on Leeds United win, penalty, red card and Dan James",
-   "url": "https://www.leeds-live.co.uk/sport/leeds-united/daniel-farke-live-reaction-leeds-35076677",
-   "source": "Leeds Live",
-   "origin": "Leeds Live",
-   "date": "2026-12-19T18:05:52.000Z",
-   "category": "Other club news"
   }
  ],
  "sources": [
@@ -3112,7 +3119,7 @@
    "auto": true,
    "status": "ok",
    "count": 0,
-   "lastOk": "2026-12-25T14:34:22.487Z",
+   "lastOk": "2026-12-25T17:49:04.381Z",
    "rating": 1,
    "change": 0,
    "judged": 0,
@@ -3127,7 +3134,7 @@
    "auto": true,
    "status": "ok",
    "count": 20,
-   "lastOk": "2026-12-25T14:34:22.487Z",
+   "lastOk": "2026-12-25T17:49:04.381Z",
    "rating": 0.85,
    "change": 0,
    "judged": 0,
@@ -3157,7 +3164,7 @@
    "auto": true,
    "status": "ok",
    "count": 10,
-   "lastOk": "2026-12-25T14:34:22.487Z",
+   "lastOk": "2026-12-25T17:49:04.381Z",
    "rating": 0.5,
    "change": 0,
    "judged": 0,
@@ -3171,8 +3178,8 @@
    "reliability": 0.3,
    "auto": true,
    "status": "ok",
-   "count": 94,
-   "lastOk": "2026-12-25T14:34:22.487Z",
+   "count": 95,
+   "lastOk": "2026-12-25T17:49:04.381Z",
    "rating": 0.3,
    "change": 0,
    "judged": 0,
@@ -3186,8 +3193,8 @@
    "reliability": 0.35,
    "auto": true,
    "status": "ok",
-   "count": 105,
-   "lastOk": "2026-12-25T14:34:22.487Z",
+   "count": 102,
+   "lastOk": "2026-12-25T17:49:04.381Z",
    "rating": 0.35,
    "change": 0,
    "judged": 0,
@@ -3202,7 +3209,7 @@
    "auto": true,
    "status": "ok",
    "count": 15,
-   "lastOk": "2026-12-25T14:34:22.487Z",
+   "lastOk": "2026-12-25T17:49:04.381Z",
    "rating": 0.9,
    "change": 0,
    "judged": 0,
@@ -3217,7 +3224,7 @@
    "auto": true,
    "status": "ok",
    "count": 4,
-   "lastOk": "2026-12-25T14:34:22.487Z",
+   "lastOk": "2026-12-25T17:49:04.381Z",
    "rating": 0.88,
    "change": 0,
    "judged": 0,
@@ -3232,7 +3239,7 @@
    "auto": true,
    "status": "ok",
    "count": 20,
-   "lastOk": "2026-12-25T14:34:22.487Z",
+   "lastOk": "2026-12-25T17:49:04.381Z",
    "rating": 0.85,
    "change": 0,
    "judged": 0,
@@ -3247,7 +3254,7 @@
    "auto": true,
    "status": "ok",
    "count": 25,
-   "lastOk": "2026-12-25T14:34:22.487Z",
+   "lastOk": "2026-12-25T17:49:04.381Z",
    "rating": 0.6,
    "change": 0,
    "judged": 0,
@@ -3514,7 +3521,7 @@
     }
    ]
   },
-  "checked": "2026-12-25T14:34:22.487Z"
+  "checked": "2026-12-25T17:49:04.381Z"
  },
  "league": {
   "preview": {
@@ -4379,7 +4386,7 @@
     ]
    }
   ],
-  "at": "2026-12-25T14:34:22.487Z",
+  "at": "2026-12-25T17:49:04.381Z",
   "week": {
    "no": 17,
    "matches": [
@@ -4503,7 +4510,7 @@
     27,
     29
    ],
-   "at": "2026-12-25T14:34:22.487Z"
+   "at": "2026-12-25T17:49:04.381Z"
   }
  },
  "season": {
@@ -5043,94 +5050,68 @@
     "until": "8 January 2027"
    }
   ],
-  "at": "2026-12-25T14:34:22.487Z"
+  "at": "2026-12-25T17:49:04.381Z"
  },
  "brief": {
-  "at": "2026-12-25T14:34:38.697Z",
-  "overall": "Leeds United are enjoying a strong season in fifth place with several transfer links emerging for the January window.",
+  "at": "2026-12-25T17:49:11.539Z",
+  "overall": "Leeds United are enjoying a strong season in fifth place as transfer activity and contract discussions emerge.",
   "points": [
    {
     "topic": "Transfers",
-    "text": "Reports suggest Leeds are in the race to sign Celtic striker Camilo Duran. The club is also reportedly pursuing Stuttgart's Bilal El Khannouss to bolster the midfield.",
+    "text": "Reports suggest Leeds are in the race to sign Celtic striker Camilo Duran.",
     "from": [
      {
       "title": "‘Decisive’ conditions for Leeds to seal record-breaking deal for £30m striker - report",
       "url": "https://motleedsnews.com/transfers/what-could-be-decisive-for-leeds-to-seal-record-breaking-camilo-duran-transfer-from-celtic",
       "source": "MOT Leeds News"
-     },
+     }
+    ]
+   },
+   {
+    "topic": "Transfers",
+    "text": "There are reports that Leeds could sign Conor Gallagher from Tottenham Hotspur.",
+    "from": [
      {
-      "title": "Leeds in talks to sign 'Unbelievable' forward in January - report",
-      "url": "https://motleedsnews.com/transfers/leeds-united-in-bilal-el-khannouss-talks-as-49ers-question-emerges",
+      "title": "View: Leeds have got greenlight to sign 163 PL app ace after transfer kitty reveal",
+      "url": "https://motleedsnews.com/transfers/how-leeds-united-have-got-greenlight-for-conor-gallagher-after-transfer-kitty-reveal",
       "source": "MOT Leeds News"
      }
     ]
    },
    {
     "topic": "Transfers",
-    "text": "There are reports that Mo Missanga could join Leeds in January. Additionally, Prosper Peter has been named as a potential target for 2027.",
+    "text": "Mo Missanga has been named as a potential January target for the club.",
     "from": [
      {
       "title": "Multi-million Leeds budget revealed for January as attacker named - report",
       "url": "https://motleedsnews.com/transfers/leeds-united-transfer-budget-revealed-for-january-as-attacker-named",
       "source": "MOT Leeds News"
-     },
-     {
-      "title": "January 2027 Transfer Targets: All 20 Premier League Clubs",
-      "url": "https://www.nufcblog.com/post/premier-league-january-transfer-targets-2027",
-      "source": "NUFC Blog"
      }
     ]
    },
    {
     "topic": "Transfers",
-    "text": "Mateo Joseph has been linked with a move to Getafe. Meanwhile, Georginio Rutter has been reported as a potential target for a return.",
+    "text": "Mateo Joseph has been suggested as an option for Getafe, though involvement has been played down.",
     "from": [
      {
       "title": "Top-flight club's president responds to question about move for Leeds player",
       "url": "https://motleedsnews.com/transfers/leeds-united-transfer-latest-as-club-president-responds-to-mateo-joseph-question",
-      "source": "MOT Leeds News"
-     },
-     {
-      "title": "Verdict: Transfer update has given Leeds fans more hope that 'special' ace will return in 2027",
-      "url": "https://motleedsnews.com/transfers/why-leeds-united-fans-may-have-been-given-more-hope-for-georginio-rutter-return-in-2027",
-      "source": "MOT Leeds News"
-     }
-    ]
-   },
-   {
-    "topic": "Transfers",
-    "text": "Lucas Perri may leave the club following his loan move to Torino.",
-    "from": [
-     {
-      "title": "Leeds United in line for unexpected capital gain – Transfer cash boost for Whites",
-      "url": "https://sportwitness.co.uk/leeds-united-in-line-for-unexpected-capital-gain-transfer-cash-boost-for-whites/",
-      "source": "Sport Witness"
-     }
-    ]
-   },
-   {
-    "topic": "Manager",
-    "text": "There is currently little information available regarding a new contract for Daniel Farke.",
-    "from": [
-     {
-      "title": "Beren Cross shares latest on Daniel Farke contract at Leeds as sources speak out",
-      "url": "https://motleedsnews.com/next-manager/daniel-farke-contract-latest-revealed-at-leeds-united-just-before-christmas",
       "source": "MOT Leeds News"
      }
     ]
    },
    {
     "topic": "Club",
-    "text": "Work has begun on the redevelopment and expansion project at Elland Road.",
+    "text": "The 49ers Enterprises are reportedly unlocking magic at the club as they oversee a successful period.",
     "from": [
      {
-      "title": "Opinion: Leeds United 2026 awards - 30-yard stunner wins best goal, star finally gets more credit",
-      "url": "https://motleedsnews.com/match/leeds-united-2026-awards-30-yard-stunner-wins-best-goal-star-finally-gets-credit",
+      "title": "'Amazed' - Sources at Leeds say 49ers & board have something that's incredibly hard to find - report",
+      "url": "https://motleedsnews.com/finance/49ers-and-leeds-united-board-have-something-amazing-thats-incredibly-hard-to-find",
       "source": "MOT Leeds News"
      }
     ]
    }
   ],
-  "stories": 29
+  "stories": 28
  }
 }
