@@ -155,6 +155,7 @@ nav a{height:54px;border-top:0;border-bottom:5px solid transparent;padding-top:5
 #v-settings:not([hidden]){display:block;columns:2;column-gap:60px;padding:18px 32px 40px}#v-settings>a:first-child,#v-settings>h1,#v-settings>h1+p{column-span:all}#v-settings>h1+p{margin:6px 0 24px!important}#v-settings>div{break-inside:avoid;margin-bottom:26px}
 #v-sources,#v-owner{max-width:760px;padding-left:32px;padding-right:32px}#v-window,#v-record{columns:2;column-gap:28px;padding:0 12px 32px}:is(#v-window,#v-record)>.hero{column-span:all;margin:0 -12px}:is(#v-window,#v-record)>.blk{break-inside:avoid}#v-transfers>.pad{padding-left:32px;padding-right:32px}
 }
+@media(min-width:700px) and (max-width:1099px){[data-size=large] nav{font-size:17px}[data-size=xl] nav{font-size:18px}[data-size=xl] #gw li{font-size:13.5px;grid-template-columns:minmax(0,1fr) 46px minmax(0,1fr);gap:5px}[data-size=xl] #list{grid-template-columns:minmax(0,1fr)}}
 @media(min-width:700px) and (max-height:500px){nav{position:static}}
 @media(min-width:1100px){
 body{max-width:1500px;grid-template:"top main" auto "nav main" 1fr/256px minmax(0,1fr);background:linear-gradient(var(--navy) 0 0) 0 0/256px 100% no-repeat,var(--bg)}
@@ -168,6 +169,7 @@ main{border-left:1px solid var(--line)}
 #list,#squadlist{grid-template-columns:repeat(3,minmax(0,1fr))}
 #v-player:not([hidden]){grid-template-columns:360px minmax(0,1fr)}
 .lead{grid-template-columns:minmax(0,1fr) 260px}.lead h1{font-size:44px}
+[data-size=xl] :is(#list,#squadlist){grid-template-columns:repeat(2,minmax(0,1fr))}[data-size=xl] #v-news{grid-template-columns:minmax(0,1.3fr) minmax(0,1fr)}[data-size=xl] .nl{grid-template-columns:minmax(0,1fr)}[data-size=large] nav{font-size:18.5px}[data-size=xl] nav{font-size:20px}
 .nl a:hover strong,.row>a:hover strong,.pl:hover strong{text-decoration:underline}
 }
 </style>
