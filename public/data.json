@@ -581,7 +581,7 @@
   }
  ],
  "moves": [],
- "updated": "2026-12-26T09:40:31.140Z",
+ "updated": "2026-12-26T10:30:00.823Z",
  "seeded": false,
  "players": [
   {
@@ -615,7 +615,7 @@
      "Repeated on 4 days over 8 days"
     ]
    },
-   "heat": 2.02,
+   "heat": 2.01,
    "trend": "steady",
    "days": [
     0,
@@ -705,7 +705,7 @@
      "2 original sources, strongest: Sky Sports"
     ]
    },
-   "heat": 1.44,
+   "heat": 1.43,
    "trend": "colder",
    "days": [
     0,
@@ -779,7 +779,7 @@
      "Someone involved has denied or played it down"
     ]
    },
-   "heat": 1.07,
+   "heat": 1.06,
    "trend": "new",
    "days": [
     0,
@@ -846,7 +846,7 @@
      "Repeated on 4 days over 62 days"
     ]
    },
-   "heat": 1.03,
+   "heat": 1.02,
    "trend": "colder",
    "days": [
     0,
@@ -934,7 +934,7 @@
      "Repeated on 3 days over 25 days"
     ]
    },
-   "heat": 0.85,
+   "heat": 0.84,
    "trend": "hotter",
    "days": [
     0,
@@ -949,8 +949,8 @@
     1,
     0,
     0,
-    0,
-    1
+    1,
+    0
    ],
    "first": "2026-11-30T12:00:00.000Z",
    "last": "2026-12-25T10:00:00.000Z",
@@ -1007,7 +1007,7 @@
      "3 original sources, strongest: Daily Mail"
     ]
    },
-   "heat": 0.82,
+   "heat": 0.81,
    "trend": "steady",
    "days": [
     0,
@@ -1142,7 +1142,7 @@
      "1 original source, strongest: Daily Mail"
     ]
    },
-   "heat": 0.58,
+   "heat": 0.57,
    "trend": "new",
    "days": [
     0,
@@ -1260,7 +1260,7 @@
      "1 original source, strongest: NUFC Blog"
     ]
    },
-   "heat": 0.41,
+   "heat": 0.4,
    "trend": "new",
    "days": [
     0,
@@ -1319,7 +1319,7 @@
      "1 original source, strongest: NUFC Blog"
     ]
    },
-   "heat": 0.41,
+   "heat": 0.4,
    "trend": "new",
    "days": [
     0,
@@ -3195,7 +3195,7 @@
    "auto": true,
    "status": "ok",
    "count": 0,
-   "lastOk": "2026-12-26T09:40:31.140Z",
+   "lastOk": "2026-12-26T10:30:00.823Z",
    "rating": 1,
    "change": 0,
    "judged": 0,
@@ -3210,7 +3210,7 @@
    "auto": true,
    "status": "ok",
    "count": 20,
-   "lastOk": "2026-12-26T09:40:31.140Z",
+   "lastOk": "2026-12-26T10:30:00.823Z",
    "rating": 0.85,
    "change": 0,
    "judged": 0,
@@ -3240,7 +3240,7 @@
    "auto": true,
    "status": "ok",
    "count": 10,
-   "lastOk": "2026-12-26T09:40:31.140Z",
+   "lastOk": "2026-12-26T10:30:00.823Z",
    "rating": 0.5,
    "change": 0,
    "judged": 0,
@@ -3255,7 +3255,7 @@
    "auto": true,
    "status": "ok",
    "count": 95,
-   "lastOk": "2026-12-26T09:40:31.140Z",
+   "lastOk": "2026-12-26T10:30:00.823Z",
    "rating": 0.3,
    "change": 0,
    "judged": 0,
@@ -3269,8 +3269,8 @@
    "reliability": 0.35,
    "auto": true,
    "status": "ok",
-   "count": 102,
-   "lastOk": "2026-12-26T09:40:31.140Z",
+   "count": 103,
+   "lastOk": "2026-12-26T10:30:00.823Z",
    "rating": 0.35,
    "change": 0,
    "judged": 0,
@@ -3285,7 +3285,7 @@
    "auto": true,
    "status": "ok",
    "count": 15,
-   "lastOk": "2026-12-26T09:40:31.140Z",
+   "lastOk": "2026-12-26T10:30:00.823Z",
    "rating": 0.9,
    "change": 0,
    "judged": 0,
@@ -3300,7 +3300,7 @@
    "auto": true,
    "status": "ok",
    "count": 6,
-   "lastOk": "2026-12-26T09:40:31.140Z",
+   "lastOk": "2026-12-26T10:30:00.823Z",
    "rating": 0.88,
    "change": 0,
    "judged": 0,
@@ -3315,7 +3315,7 @@
    "auto": true,
    "status": "ok",
    "count": 20,
-   "lastOk": "2026-12-26T09:40:31.140Z",
+   "lastOk": "2026-12-26T10:30:00.823Z",
    "rating": 0.85,
    "change": 0,
    "judged": 0,
@@ -3330,7 +3330,7 @@
    "auto": true,
    "status": "ok",
    "count": 25,
-   "lastOk": "2026-12-26T09:40:31.140Z",
+   "lastOk": "2026-12-26T10:30:00.823Z",
    "rating": 0.6,
    "change": 0,
    "judged": 0,
@@ -3639,7 +3639,7 @@
     }
    ]
   },
-  "checked": "2026-12-26T09:40:31.140Z",
+  "checked": "2026-12-26T10:30:00.823Z",
   "tvAt": "2026-12-26T04:40:20.498Z",
   "officials": {
    "referee": "Rob Jones",
@@ -4526,7 +4526,7 @@
     ]
    }
   ],
-  "at": "2026-12-26T09:40:31.140Z",
+  "at": "2026-12-26T10:30:00.823Z",
   "week": {
    "no": 17,
    "matches": [
@@ -4650,7 +4650,7 @@
     27,
     29
    ],
-   "at": "2026-12-26T09:40:31.140Z"
+   "at": "2026-12-26T10:30:00.823Z"
   }
  },
  "season": {
@@ -5190,7 +5190,7 @@
     "until": "8 January 2027"
    }
   ],
-  "at": "2026-12-26T09:40:31.140Z"
+  "at": "2026-12-26T10:30:00.823Z"
  },
  "window": {
   "name": "January 2027",
