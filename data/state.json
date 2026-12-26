@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T17:00:11.114Z",
+ "updated": "2026-12-26T17:00:39.371Z",
  "reports": [
   {
    "title": "Leeds United in line for unexpected capital gain – Transfer cash boost for Whites",
@@ -4851,8 +4851,8 @@
    "reliability": 1,
    "auto": true,
    "status": "ok",
-   "count": 8,
-   "lastOk": "2026-12-26T17:00:11.114Z",
+   "count": 0,
+   "lastOk": "2026-12-26T17:00:39.371Z",
    "rating": 1,
    "change": 0,
    "judged": 0,
@@ -4867,7 +4867,7 @@
    "auto": true,
    "status": "ok",
    "count": 19,
-   "lastOk": "2026-12-26T17:00:11.114Z",
+   "lastOk": "2026-12-26T17:00:39.371Z",
    "rating": 0.85,
    "change": 0,
    "judged": 0,
@@ -4897,7 +4897,7 @@
    "auto": true,
    "status": "ok",
    "count": 10,
-   "lastOk": "2026-12-26T17:00:11.114Z",
+   "lastOk": "2026-12-26T17:00:39.371Z",
    "rating": 0.5,
    "change": 0,
    "judged": 0,
@@ -4912,7 +4912,7 @@
    "auto": true,
    "status": "ok",
    "count": 95,
-   "lastOk": "2026-12-26T17:00:11.114Z",
+   "lastOk": "2026-12-26T17:00:39.371Z",
    "rating": 0.3,
    "change": 0,
    "judged": 0,
@@ -4926,8 +4926,8 @@
    "reliability": 0.35,
    "auto": true,
    "status": "ok",
-   "count": 88,
-   "lastOk": "2026-12-26T17:00:11.114Z",
+   "count": 84,
+   "lastOk": "2026-12-26T17:00:39.371Z",
    "rating": 0.35,
    "change": 0,
    "judged": 0,
@@ -4942,7 +4942,7 @@
    "auto": true,
    "status": "ok",
    "count": 17,
-   "lastOk": "2026-12-26T17:00:11.114Z",
+   "lastOk": "2026-12-26T17:00:39.371Z",
    "rating": 0.9,
    "change": 0,
    "judged": 0,
@@ -4957,7 +4957,7 @@
    "auto": true,
    "status": "ok",
    "count": 8,
-   "lastOk": "2026-12-26T17:00:11.114Z",
+   "lastOk": "2026-12-26T17:00:39.371Z",
    "rating": 0.88,
    "change": 0,
    "judged": 0,
@@ -4972,7 +4972,7 @@
    "auto": true,
    "status": "ok",
    "count": 20,
-   "lastOk": "2026-12-26T17:00:11.114Z",
+   "lastOk": "2026-12-26T17:00:39.371Z",
    "rating": 0.85,
    "change": 0,
    "judged": 0,
@@ -4987,7 +4987,7 @@
    "auto": true,
    "status": "ok",
    "count": 25,
-   "lastOk": "2026-12-26T17:00:11.114Z",
+   "lastOk": "2026-12-26T17:00:39.371Z",
    "rating": 0.6,
    "change": 0,
    "judged": 0,
@@ -5856,6 +5856,16 @@
       "why": null
      }
     ]
+   },
+   "them|https://www.sportsmole.co.uk/football/liverpool/news/no-barcola-wirtz-benched-hull-liverpool-team-news-confirmed_611842.html": {
+    "at": 1798304439371,
+    "side": "them",
+    "title": "Hull vs. Liverpool lineups confirmed: No Barcola or Gakpo, Florian Wirtz benched",
+    "url": "https://www.sportsmole.co.uk/football/liverpool/news/no-barcola-wirtz-benched-hull-liverpool-team-news-confirmed_611842.html",
+    "source": "Sports Mole",
+    "official": false,
+    "date": "2026-12-26T16:20:00.000Z",
+    "players": []
    }
   },
   "fixtures": [
@@ -6036,7 +6046,7 @@
     "tbc": false
    }
   ],
-  "fixturesAt": 1798304411114,
+  "fixturesAt": 1798304439371,
   "lastMatch": 1798296033635,
   "next": "2026-12-29T19:30:00.000ZHull City",
   "squad": [
@@ -6843,7 +6853,7 @@
    "19": "down",
    "20": "down"
   },
-  "at": 1798304411114,
+  "at": 1798304439371,
   "fixtures": [
    {
     "week": 1,
@@ -9628,7 +9638,7 @@
     "date": "2026-12-27T19:00:00.000Z"
    }
   },
-  "oddsAt": 1798304411114,
+  "oddsAt": 1798304439371,
   "played": {
    "ARS_COV": "2026-08-21T19:00:00.000Z",
    "HUL_MUN": "2026-08-22T11:30:00.000Z",
@@ -11511,7 +11521,7 @@
     "r": "L"
    }
   ],
-  "at": 1798304411114
+  "at": 1798304439371
  },
  "rivalsFixed": true,
  "verdicts": [],

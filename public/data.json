@@ -581,7 +581,7 @@
   }
  ],
  "moves": [],
- "updated": "2026-12-26T17:00:11.114Z",
+ "updated": "2026-12-26T17:00:39.371Z",
  "seeded": false,
  "players": [
   {
@@ -615,7 +615,7 @@
      "Repeated on 4 days over 8 days"
     ]
    },
-   "heat": 1.89,
+   "heat": 1.88,
    "trend": "steady",
    "days": [
     0,
@@ -3194,8 +3194,8 @@
    "reliability": 1,
    "auto": true,
    "status": "ok",
-   "count": 8,
-   "lastOk": "2026-12-26T17:00:11.114Z",
+   "count": 0,
+   "lastOk": "2026-12-26T17:00:39.371Z",
    "rating": 1,
    "change": 0,
    "judged": 0,
@@ -3210,7 +3210,7 @@
    "auto": true,
    "status": "ok",
    "count": 19,
-   "lastOk": "2026-12-26T17:00:11.114Z",
+   "lastOk": "2026-12-26T17:00:39.371Z",
    "rating": 0.85,
    "change": 0,
    "judged": 0,
@@ -3240,7 +3240,7 @@
    "auto": true,
    "status": "ok",
    "count": 10,
-   "lastOk": "2026-12-26T17:00:11.114Z",
+   "lastOk": "2026-12-26T17:00:39.371Z",
    "rating": 0.5,
    "change": 0,
    "judged": 0,
@@ -3255,7 +3255,7 @@
    "auto": true,
    "status": "ok",
    "count": 95,
-   "lastOk": "2026-12-26T17:00:11.114Z",
+   "lastOk": "2026-12-26T17:00:39.371Z",
    "rating": 0.3,
    "change": 0,
    "judged": 0,
@@ -3269,8 +3269,8 @@
    "reliability": 0.35,
    "auto": true,
    "status": "ok",
-   "count": 88,
-   "lastOk": "2026-12-26T17:00:11.114Z",
+   "count": 84,
+   "lastOk": "2026-12-26T17:00:39.371Z",
    "rating": 0.35,
    "change": 0,
    "judged": 0,
@@ -3285,7 +3285,7 @@
    "auto": true,
    "status": "ok",
    "count": 17,
-   "lastOk": "2026-12-26T17:00:11.114Z",
+   "lastOk": "2026-12-26T17:00:39.371Z",
    "rating": 0.9,
    "change": 0,
    "judged": 0,
@@ -3300,7 +3300,7 @@
    "auto": true,
    "status": "ok",
    "count": 8,
-   "lastOk": "2026-12-26T17:00:11.114Z",
+   "lastOk": "2026-12-26T17:00:39.371Z",
    "rating": 0.88,
    "change": 0,
    "judged": 0,
@@ -3315,7 +3315,7 @@
    "auto": true,
    "status": "ok",
    "count": 20,
-   "lastOk": "2026-12-26T17:00:11.114Z",
+   "lastOk": "2026-12-26T17:00:39.371Z",
    "rating": 0.85,
    "change": 0,
    "judged": 0,
@@ -3330,7 +3330,7 @@
    "auto": true,
    "status": "ok",
    "count": 25,
-   "lastOk": "2026-12-26T17:00:11.114Z",
+   "lastOk": "2026-12-26T17:00:39.371Z",
    "rating": 0.6,
    "change": 0,
    "judged": 0,
@@ -3516,7 +3516,7 @@
    "players": [],
    "from": []
   },
-  "checked": "2026-12-26T17:00:11.114Z",
+  "checked": "2026-12-26T17:00:39.371Z",
   "tvAt": "2026-12-26T11:40:18.384Z",
   "officials": {
    "referee": "Tom Bramall",
@@ -4396,7 +4396,7 @@
     ]
    }
   ],
-  "at": "2026-12-26T17:00:11.114Z",
+  "at": "2026-12-26T17:00:39.371Z",
   "week": {
    "no": 17,
    "matches": [
@@ -5026,7 +5026,7 @@
     "until": "8 January 2027"
    }
   ],
-  "at": "2026-12-26T17:00:11.114Z"
+  "at": "2026-12-26T17:00:39.371Z"
  },
  "window": {
   "name": "January 2027",
