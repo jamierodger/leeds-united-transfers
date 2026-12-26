@@ -91,6 +91,10 @@ Each original outlet counts once, however many sites repeat it. More independent
 - FotMob's terms ban automated use, so ages, positions and league records come from Wikipedia.
 - Transfermarkt has said its data is copyrighted and that it blocks bots, so the app links to it and does not copy values.
 
+## The strip behind the clock
+
+Do not add `apple-mobile-web-app-status-bar-style: black-translucent` back. Since iOS 26.1 it makes iPhones blur and darken the top of the app. Instead, the fixed `#clock` strip (at least 11px tall, solid colour) tells the iPhone which colour to use. iPhones read the setting when the icon is added, so older icons keep the shading.
+
 ## Opening screen
 
 The icon, name and slogan shown while the app starts from a home screen. `tools/opening.py` draws both the copy inside `public/index.html` and the pictures in `public/start/`, which iPhones and iPads show before the page has loaded. Apple needs one picture per screen size, so add new sizes to the list in that file. The page adds its background and artwork in one step, and centres them on the whole screen, so nothing blinks or shifts when it takes over from the picture. iOS reads the pictures when the icon is added to the home screen, so an icon added earlier keeps its old start until it is added again.
