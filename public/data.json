@@ -581,7 +581,7 @@
   }
  ],
  "moves": [],
- "updated": "2026-12-26T15:40:17.426Z",
+ "updated": "2026-12-26T16:40:36.890Z",
  "seeded": false,
  "players": [
   {
@@ -615,7 +615,7 @@
      "Repeated on 4 days over 8 days"
     ]
    },
-   "heat": 1.91,
+   "heat": 1.89,
    "trend": "steady",
    "days": [
     0,
@@ -705,7 +705,7 @@
      "2 original sources, strongest: Sky Sports"
     ]
    },
-   "heat": 1.36,
+   "heat": 1.35,
    "trend": "colder",
    "days": [
     0,
@@ -717,8 +717,8 @@
     0,
     0,
     0,
-    1,
-    1,
+    2,
+    0,
     0,
     0,
     1
@@ -779,7 +779,7 @@
      "Someone involved has denied or played it down"
     ]
    },
-   "heat": 1.01,
+   "heat": 1,
    "trend": "steady",
    "days": [
     0,
@@ -846,7 +846,7 @@
      "Repeated on 4 days over 62 days"
     ]
    },
-   "heat": 0.97,
+   "heat": 0.96,
    "trend": "colder",
    "days": [
     0,
@@ -1008,7 +1008,7 @@
     ]
    },
    "heat": 0.77,
-   "trend": "steady",
+   "trend": "colder",
    "days": [
     0,
     0,
@@ -1020,8 +1020,8 @@
     0,
     2,
     0,
-    0,
     1,
+    0,
     0,
     0
    ],
@@ -1080,7 +1080,7 @@
      "1 original source, strongest: TEAMtalk"
     ]
    },
-   "heat": 0.75,
+   "heat": 0.74,
    "trend": "steady",
    "days": [
     0,
@@ -1142,7 +1142,7 @@
      "1 original source, strongest: Daily Mail"
     ]
    },
-   "heat": 0.55,
+   "heat": 0.54,
    "trend": "new",
    "days": [
     0,
@@ -1202,7 +1202,7 @@
     ]
    },
    "heat": 0.43,
-   "trend": "new",
+   "trend": "colder",
    "days": [
     0,
     0,
@@ -1214,8 +1214,8 @@
     0,
     0,
     0,
-    0,
     1,
+    0,
     0,
     0
    ],
@@ -1639,8 +1639,8 @@
     0,
     0,
     0,
-    0,
     1,
+    0,
     0,
     0,
     0,
@@ -1965,6 +1965,54 @@
   }
  ],
  "news": [
+  {
+   "title": "'Absolute calamity' - where does Gruev rank in list of shocking own goals?",
+   "url": "https://www.bbc.co.uk/sport/football/articles/cmvggpk43q1vo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Sport",
+   "origin": "BBC Sport",
+   "date": "2026-12-26T16:28:27.000Z",
+   "category": "Other club news"
+  },
+  {
+   "title": "‘Heartbroken’ - Daniel Farke gives reaction to calamitous Ilia Gruev own goal in Leeds United defeat",
+   "url": "https://www.leeds-live.co.uk/sport/leeds-united/heartbroken-daniel-farke-gives-reaction-35107135",
+   "source": "Leeds Live",
+   "origin": "Leeds Live",
+   "date": "2026-12-26T16:04:33.000Z",
+   "category": "Other club news"
+  },
+  {
+   "title": "'Never play blind passes' - 'Coach Dion' reacts to Gruev own goal",
+   "url": "https://www.bbc.co.uk/sport/football/videos/ckg552pp9800o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Sport",
+   "origin": "BBC Sport",
+   "date": "2026-12-26T15:55:12.000Z",
+   "category": "Other club news"
+  },
+  {
+   "title": "Daniel Farke admission on Leeds United defeat to Aston Villa with Ilia Gruev own goal take and reality",
+   "url": "https://www.yorkshireeveningpost.co.uk/sport/football/leeds-united/leeds-united-daniel-farke-aston-villa-ilia-gruev-9527478",
+   "source": "Yorkshire Evening Post",
+   "origin": "Yorkshire Evening Post",
+   "date": "2026-12-26T15:49:03.000Z",
+   "category": "Other club news"
+  },
+  {
+   "title": "‘Wow’ - TNT Sports pundit amazed at what Leeds player so nearly pulled off vs Aston Villa",
+   "url": "https://motleedsnews.com/match/noah-okafor-causes-amazement-with-so-nearly-moment-in-leeds-loss-vs-aston-villa-wow",
+   "source": "MOT Leeds News",
+   "origin": "MOT Leeds News",
+   "date": "2026-12-26T15:40:00.000Z",
+   "category": "Matches"
+  },
+  {
+   "title": "Aston Villa 2-0 Leeds United: Unai Emery claims side 'lacking confidence' despite extending Premier League run to 13 games",
+   "url": "https://www.sportsmole.co.uk/football/aston-villa/news/emery-claims-villa-lacking-confidence-despite-dominant-leeds-win_611839.html",
+   "source": "Sports Mole",
+   "origin": "Sports Mole",
+   "date": "2026-12-26T15:21:08.000Z",
+   "category": "Matches"
+  },
   {
    "title": "Glenn Hoddle uses bizarre excuse for Leeds player after 'catastrophic' moment vs Aston Villa",
    "url": "https://motleedsnews.com/match/how-glenn-hoddle-defended-ilia-gruev-with-bizarre-excuse-after-catastrophic-leeds-error-vs-aston-villa",
@@ -3135,54 +3183,6 @@
    "origin": "talkSPORT",
    "date": "2026-12-20T19:00:00.000Z",
    "category": "Matches"
-  },
-  {
-   "title": "Simon Wood pleased with response as Women end the year on a high",
-   "url": "https://www.leedsunited.com/en/news/simon-wood-pleased-with-response-as-women-end-the-year-on-a-high",
-   "source": "Leeds United (official)",
-   "origin": "Leeds United (official)",
-   "date": "2026-12-20T17:06:56.161Z",
-   "category": "Women and academy"
-  },
-  {
-   "title": "Drew Greene speaks after double sends Whites six points clear",
-   "url": "https://www.leedsunited.com/en/news/drew-greene-speaks-after-double-sends-whites-six-points-clear",
-   "source": "Leeds United (official)",
-   "origin": "Leeds United (official)",
-   "date": "2026-12-20T16:29:06.033Z",
-   "category": "Other club news"
-  },
-  {
-   "title": "Women enjoy routine win over Blackburn to close out 2026",
-   "url": "https://www.leedsunited.com/en/news/women-enjoy-routine-win-over-blackburn-to-close-out-2026",
-   "source": "Leeds United (official)",
-   "origin": "Leeds United (official)",
-   "date": "2026-12-20T16:09:52.275Z",
-   "category": "Women and academy"
-  },
-  {
-   "title": "View: Leeds ace shows what a class act he is with gesture he made after win vs Fulham",
-   "url": "https://motleedsnews.com/match/joe-rodon-shows-his-class-after-what-he-was-spotted-doing-for-leeds-united-supporter-after-fulham-win",
-   "source": "MOT Leeds News",
-   "origin": "MOT Leeds News",
-   "date": "2026-12-20T15:51:42.000Z",
-   "category": "Matches"
-  },
-  {
-   "title": "Final Women's side of 2026 named for Blackburn clash",
-   "url": "https://www.leedsunited.com/en/news/final-womens-side-of-2026-named-for-blackburn-clash",
-   "source": "Leeds United (official)",
-   "origin": "Leeds United (official)",
-   "date": "2026-12-20T13:37:34.068Z",
-   "category": "Women and academy"
-  },
-  {
-   "title": "View: Leeds have the recipe for success to help achieve outstanding milestone",
-   "url": "https://motleedsnews.com/match/why-leeds-fans-have-every-right-to-dream-of-champions-league-football-next-season",
-   "source": "MOT Leeds News",
-   "origin": "MOT Leeds News",
-   "date": "2026-12-20T13:08:36.000Z",
-   "category": "Other club news"
   }
  ],
  "sources": [
@@ -3193,9 +3193,9 @@
    "note": "No RSS feed, so new articles are found through its sitemap. Only this source can confirm a deal",
    "reliability": 1,
    "auto": true,
-   "status": "failed",
-   "error": "Timed out",
-   "lastOk": "2026-12-26T14:40:33.635Z",
+   "status": "ok",
+   "count": 0,
+   "lastOk": "2026-12-26T16:40:36.890Z",
    "rating": 1,
    "change": 0,
    "judged": 0,
@@ -3210,7 +3210,7 @@
    "auto": true,
    "status": "ok",
    "count": 19,
-   "lastOk": "2026-12-26T15:40:17.426Z",
+   "lastOk": "2026-12-26T16:40:36.890Z",
    "rating": 0.85,
    "change": 0,
    "judged": 0,
@@ -3240,7 +3240,7 @@
    "auto": true,
    "status": "ok",
    "count": 10,
-   "lastOk": "2026-12-26T15:40:17.426Z",
+   "lastOk": "2026-12-26T16:40:36.890Z",
    "rating": 0.5,
    "change": 0,
    "judged": 0,
@@ -3255,7 +3255,7 @@
    "auto": true,
    "status": "ok",
    "count": 94,
-   "lastOk": "2026-12-26T15:40:17.426Z",
+   "lastOk": "2026-12-26T16:40:36.890Z",
    "rating": 0.3,
    "change": 0,
    "judged": 0,
@@ -3269,8 +3269,8 @@
    "reliability": 0.35,
    "auto": true,
    "status": "ok",
-   "count": 91,
-   "lastOk": "2026-12-26T15:40:17.426Z",
+   "count": 88,
+   "lastOk": "2026-12-26T16:40:36.890Z",
    "rating": 0.35,
    "change": 0,
    "judged": 0,
@@ -3284,8 +3284,8 @@
    "reliability": 0.9,
    "auto": true,
    "status": "ok",
-   "count": 15,
-   "lastOk": "2026-12-26T15:40:17.426Z",
+   "count": 17,
+   "lastOk": "2026-12-26T16:40:36.890Z",
    "rating": 0.9,
    "change": 0,
    "judged": 0,
@@ -3300,7 +3300,7 @@
    "auto": true,
    "status": "ok",
    "count": 8,
-   "lastOk": "2026-12-26T15:40:17.426Z",
+   "lastOk": "2026-12-26T16:40:36.890Z",
    "rating": 0.88,
    "change": 0,
    "judged": 0,
@@ -3315,7 +3315,7 @@
    "auto": true,
    "status": "ok",
    "count": 20,
-   "lastOk": "2026-12-26T15:40:17.426Z",
+   "lastOk": "2026-12-26T16:40:36.890Z",
    "rating": 0.85,
    "change": 0,
    "judged": 0,
@@ -3328,9 +3328,9 @@
    "note": "",
    "reliability": 0.6,
    "auto": true,
-   "status": "failed",
-   "error": "Site answered 403",
-   "lastOk": "2026-12-26T14:40:33.635Z",
+   "status": "ok",
+   "count": 25,
+   "lastOk": "2026-12-26T16:40:36.890Z",
    "rating": 0.6,
    "change": 0,
    "judged": 0,
@@ -3516,7 +3516,7 @@
    "players": [],
    "from": []
   },
-  "checked": "2026-12-26T15:40:17.426Z",
+  "checked": "2026-12-26T16:40:36.890Z",
   "tvAt": "2026-12-26T11:40:18.384Z",
   "last": {
    "id": "2026-12-26-aston-villa",
@@ -4384,7 +4384,7 @@
     ]
    }
   ],
-  "at": "2026-12-26T15:40:17.426Z",
+  "at": "2026-12-26T16:40:36.890Z",
   "week": {
    "no": 17,
    "matches": [
@@ -5002,7 +5002,7 @@
     "until": "8 January 2027"
    }
   ],
-  "at": "2026-12-26T15:40:17.426Z"
+  "at": "2026-12-26T16:40:36.890Z"
  },
  "window": {
   "name": "January 2027",
@@ -5159,7 +5159,7 @@
   "verdicts": []
  },
  "brief": {
-  "at": "2026-12-26T15:40:47.890Z",
+  "at": "2026-12-26T16:40:47.094Z",
   "overall": null,
   "points": [
    {
@@ -5186,12 +5186,22 @@
    },
    {
     "topic": "Other",
-    "text": "Leeds United suffered an away defeat against Aston Villa following an own goal from Ilia Gruev.",
+    "text": "Daniel Farke reacted to the defeat against Aston Villa, which included an own goal from Ilia Gruev.",
     "from": [
      {
-      "title": "Gruev’s comedy long-range own goal sinks Leeds as Aston Villa extend unbeaten run",
-      "url": "https://www.theguardian.com/football/2026/dec/26/aston-villa-leeds-premier-league-match-report",
-      "source": "The Guardian"
+      "title": "‘Heartbroken’ - Daniel Farke gives reaction to calamitous Ilia Gruev own goal in Leeds United defeat",
+      "url": "https://www.leeds-live.co.uk/sport/leeds-united/heartbroken-daniel-farke-gives-reaction-35107135",
+      "source": "Leeds Live"
+     },
+     {
+      "title": "Daniel Farke admission on Leeds United defeat to Aston Villa with Ilia Gruev own goal take and reality",
+      "url": "https://www.yorkshireeveningpost.co.uk/sport/football/leeds-united/leeds-united-daniel-farke-aston-villa-ilia-gruev-9527478",
+      "source": "Yorkshire Evening Post"
+     },
+     {
+      "title": "Daniel Farke live Leeds United reaction to loss at Aston Villa and horror own goal",
+      "url": "https://www.leeds-live.co.uk/sport/leeds-united/daniel-farke-live-leeds-united-35099140",
+      "source": "Leeds Live"
      },
      {
       "title": "Aston Villa 2 Leeds United 0: Ilia Gruev nightmare gifts Villa points in poor first-half showing",
@@ -5201,6 +5211,6 @@
     ]
    }
   ],
-  "stories": 18
+  "stories": 21
  }
 }

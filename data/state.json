@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T15:40:17.426Z",
+ "updated": "2026-12-26T16:40:36.890Z",
  "reports": [
   {
    "title": "Leeds United in line for unexpected capital gain – Transfer cash boost for Whites",
@@ -3872,6 +3872,66 @@
    "category": "Other club news",
    "opinion": false,
    "players": []
+  },
+  {
+   "title": "‘Wow’ - TNT Sports pundit amazed at what Leeds player so nearly pulled off vs Aston Villa",
+   "url": "https://motleedsnews.com/match/noah-okafor-causes-amazement-with-so-nearly-moment-in-leeds-loss-vs-aston-villa-wow",
+   "source": "MOT Leeds News",
+   "origin": "MOT Leeds News",
+   "date": "2026-12-26T15:40:00.000Z",
+   "category": "Matches",
+   "opinion": true,
+   "players": []
+  },
+  {
+   "title": "Aston Villa 2-0 Leeds United: Unai Emery claims side 'lacking confidence' despite extending Premier League run to 13 games",
+   "url": "https://www.sportsmole.co.uk/football/aston-villa/news/emery-claims-villa-lacking-confidence-despite-dominant-leeds-win_611839.html",
+   "source": "Sports Mole",
+   "origin": "Sports Mole",
+   "date": "2026-12-26T15:21:08.000Z",
+   "category": "Matches",
+   "opinion": false,
+   "players": []
+  },
+  {
+   "title": "'Absolute calamity' - where does Gruev rank in list of shocking own goals?",
+   "url": "https://www.bbc.co.uk/sport/football/articles/cmvggpk43q1vo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Sport",
+   "origin": "BBC Sport",
+   "date": "2026-12-26T16:28:27.000Z",
+   "category": "Other club news",
+   "opinion": false,
+   "players": []
+  },
+  {
+   "title": "'Never play blind passes' - 'Coach Dion' reacts to Gruev own goal",
+   "url": "https://www.bbc.co.uk/sport/football/videos/ckg552pp9800o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Sport",
+   "origin": "BBC Sport",
+   "date": "2026-12-26T15:55:12.000Z",
+   "category": "Other club news",
+   "opinion": true,
+   "players": []
+  },
+  {
+   "title": "Daniel Farke admission on Leeds United defeat to Aston Villa with Ilia Gruev own goal take and reality",
+   "url": "https://www.yorkshireeveningpost.co.uk/sport/football/leeds-united/leeds-united-daniel-farke-aston-villa-ilia-gruev-9527478",
+   "source": "Yorkshire Evening Post",
+   "origin": "Yorkshire Evening Post",
+   "date": "2026-12-26T15:49:03.000Z",
+   "category": "Other club news",
+   "opinion": false,
+   "players": []
+  },
+  {
+   "title": "‘Heartbroken’ - Daniel Farke gives reaction to calamitous Ilia Gruev own goal in Leeds United defeat",
+   "url": "https://www.leeds-live.co.uk/sport/leeds-united/heartbroken-daniel-farke-gives-reaction-35107135",
+   "source": "Leeds Live",
+   "origin": "Leeds Live",
+   "date": "2026-12-26T16:04:33.000Z",
+   "category": "Other club news",
+   "opinion": false,
+   "players": []
   }
  ],
  "players": {
@@ -4700,9 +4760,9 @@
    "note": "No RSS feed, so new articles are found through its sitemap. Only this source can confirm a deal",
    "reliability": 1,
    "auto": true,
-   "status": "failed",
-   "error": "Timed out",
-   "lastOk": "2026-12-26T14:40:33.635Z",
+   "status": "ok",
+   "count": 0,
+   "lastOk": "2026-12-26T16:40:36.890Z",
    "rating": 1,
    "change": 0,
    "judged": 0,
@@ -4717,7 +4777,7 @@
    "auto": true,
    "status": "ok",
    "count": 19,
-   "lastOk": "2026-12-26T15:40:17.426Z",
+   "lastOk": "2026-12-26T16:40:36.890Z",
    "rating": 0.85,
    "change": 0,
    "judged": 0,
@@ -4747,7 +4807,7 @@
    "auto": true,
    "status": "ok",
    "count": 10,
-   "lastOk": "2026-12-26T15:40:17.426Z",
+   "lastOk": "2026-12-26T16:40:36.890Z",
    "rating": 0.5,
    "change": 0,
    "judged": 0,
@@ -4762,7 +4822,7 @@
    "auto": true,
    "status": "ok",
    "count": 94,
-   "lastOk": "2026-12-26T15:40:17.426Z",
+   "lastOk": "2026-12-26T16:40:36.890Z",
    "rating": 0.3,
    "change": 0,
    "judged": 0,
@@ -4776,8 +4836,8 @@
    "reliability": 0.35,
    "auto": true,
    "status": "ok",
-   "count": 91,
-   "lastOk": "2026-12-26T15:40:17.426Z",
+   "count": 88,
+   "lastOk": "2026-12-26T16:40:36.890Z",
    "rating": 0.35,
    "change": 0,
    "judged": 0,
@@ -4791,8 +4851,8 @@
    "reliability": 0.9,
    "auto": true,
    "status": "ok",
-   "count": 15,
-   "lastOk": "2026-12-26T15:40:17.426Z",
+   "count": 17,
+   "lastOk": "2026-12-26T16:40:36.890Z",
    "rating": 0.9,
    "change": 0,
    "judged": 0,
@@ -4807,7 +4867,7 @@
    "auto": true,
    "status": "ok",
    "count": 8,
-   "lastOk": "2026-12-26T15:40:17.426Z",
+   "lastOk": "2026-12-26T16:40:36.890Z",
    "rating": 0.88,
    "change": 0,
    "judged": 0,
@@ -4822,7 +4882,7 @@
    "auto": true,
    "status": "ok",
    "count": 20,
-   "lastOk": "2026-12-26T15:40:17.426Z",
+   "lastOk": "2026-12-26T16:40:36.890Z",
    "rating": 0.85,
    "change": 0,
    "judged": 0,
@@ -4835,9 +4895,9 @@
    "note": "",
    "reliability": 0.6,
    "auto": true,
-   "status": "failed",
-   "error": "Site answered 403",
-   "lastOk": "2026-12-26T14:40:33.635Z",
+   "status": "ok",
+   "count": 25,
+   "lastOk": "2026-12-26T16:40:36.890Z",
    "rating": 0.6,
    "change": 0,
    "judged": 0,
@@ -5886,7 +5946,7 @@
     "tbc": false
    }
   ],
-  "fixturesAt": 1798299617426,
+  "fixturesAt": 1798303236890,
   "lastMatch": 1798296033635,
   "next": "2026-12-29T19:30:00.000ZHull City",
   "squad": [
@@ -5936,8 +5996,8 @@
   }
  },
  "brief": {
-  "key": "v8|Daniel Farke makes Leeds United transfer sale admission amid Tarik Muharemovic talk|‘Decisive’ conditions for Leeds to seal record-breaking deal for £30m striker - report|Gruev’s comedy long-range own goal sinks Leeds as Aston Villa extend unbeaten run|Daniel Farke live Leeds United reaction to loss at Aston Villa and horror own goal|Aston Villa 2 Leeds United 0: Ilia Gruev nightmare gifts Villa points in poor first-half showing|Leeds United star surprises shoppers at popular store|‘Everything is possible’: Returning Leeds United star’s exciting European message ahead of Aston Villa trip|Chris O’Connor: Why 2026 has been the best year to be a Leeds United fan in decades|Dominic Calvert-Lewin backed to fire 'incredible' Leeds United into Europe after Daniel Farke U-turn|The last time Leeds United played on Christmas Day - when club icon played 60 years ago|Merry Christmas from Santa Cairns and everyone at Leeds United!|Leeds United man earning trust of manager and fans – ‘Grit and personality’ can hand Whites money|I was wrong about Dominic Calvert-Lewin theory in 2026 - and I am very happy about it|‘That’s why we’re everyone’s second team’: Premier League fans assess the season so far|Leeds fans' Christmas list - Proven striker to join in early January & Elland Rd record preserved|Leeds United’s dream January transfer window as Daniel Farke gets his wish|‘Christmas is never cancelled’: How Leeds United stars are spending Christmas Day with Aston Villa in sight|Leeds United's five best games of 2026 including 45-year first and greatest 'limbs' moment ever",
-  "at": "2026-12-26T15:40:47.890Z",
+  "key": "v8|Daniel Farke makes Leeds United transfer sale admission amid Tarik Muharemovic talk|‘Decisive’ conditions for Leeds to seal record-breaking deal for £30m striker - report|'Absolute calamity' - where does Gruev rank in list of shocking own goals?|‘Heartbroken’ - Daniel Farke gives reaction to calamitous Ilia Gruev own goal in Leeds United defeat|Daniel Farke admission on Leeds United defeat to Aston Villa with Ilia Gruev own goal take and reality|Gruev’s comedy long-range own goal sinks Leeds as Aston Villa extend unbeaten run|Daniel Farke live Leeds United reaction to loss at Aston Villa and horror own goal|Aston Villa 2 Leeds United 0: Ilia Gruev nightmare gifts Villa points in poor first-half showing|Leeds United star surprises shoppers at popular store|‘Everything is possible’: Returning Leeds United star’s exciting European message ahead of Aston Villa trip|Chris O’Connor: Why 2026 has been the best year to be a Leeds United fan in decades|Dominic Calvert-Lewin backed to fire 'incredible' Leeds United into Europe after Daniel Farke U-turn|The last time Leeds United played on Christmas Day - when club icon played 60 years ago|Merry Christmas from Santa Cairns and everyone at Leeds United!|Leeds United man earning trust of manager and fans – ‘Grit and personality’ can hand Whites money|I was wrong about Dominic Calvert-Lewin theory in 2026 - and I am very happy about it|‘That’s why we’re everyone’s second team’: Premier League fans assess the season so far|Leeds fans' Christmas list - Proven striker to join in early January & Elland Rd record preserved|Leeds United’s dream January transfer window as Daniel Farke gets his wish|‘Christmas is never cancelled’: How Leeds United stars are spending Christmas Day with Aston Villa in sight|Leeds United's five best games of 2026 including 45-year first and greatest 'limbs' moment ever",
+  "at": "2026-12-26T16:40:47.094Z",
   "overall": null,
   "points": [
    {
@@ -5964,12 +6024,22 @@
    },
    {
     "topic": "Other",
-    "text": "Leeds United suffered an away defeat against Aston Villa following an own goal from Ilia Gruev.",
+    "text": "Daniel Farke reacted to the defeat against Aston Villa, which included an own goal from Ilia Gruev.",
     "from": [
      {
-      "title": "Gruev’s comedy long-range own goal sinks Leeds as Aston Villa extend unbeaten run",
-      "url": "https://www.theguardian.com/football/2026/dec/26/aston-villa-leeds-premier-league-match-report",
-      "source": "The Guardian"
+      "title": "‘Heartbroken’ - Daniel Farke gives reaction to calamitous Ilia Gruev own goal in Leeds United defeat",
+      "url": "https://www.leeds-live.co.uk/sport/leeds-united/heartbroken-daniel-farke-gives-reaction-35107135",
+      "source": "Leeds Live"
+     },
+     {
+      "title": "Daniel Farke admission on Leeds United defeat to Aston Villa with Ilia Gruev own goal take and reality",
+      "url": "https://www.yorkshireeveningpost.co.uk/sport/football/leeds-united/leeds-united-daniel-farke-aston-villa-ilia-gruev-9527478",
+      "source": "Yorkshire Evening Post"
+     },
+     {
+      "title": "Daniel Farke live Leeds United reaction to loss at Aston Villa and horror own goal",
+      "url": "https://www.leeds-live.co.uk/sport/leeds-united/daniel-farke-live-leeds-united-35099140",
+      "source": "Leeds Live"
      },
      {
       "title": "Aston Villa 2 Leeds United 0: Ilia Gruev nightmare gifts Villa points in poor first-half showing",
@@ -5979,7 +6049,7 @@
     ]
    }
   ],
-  "stories": 18
+  "stories": 21
  },
  "league": {
   "season": "2026-27",
@@ -6662,7 +6732,7 @@
    "19": "down",
    "20": "down"
   },
-  "at": 1798299617426,
+  "at": 1798303236890,
   "fixtures": [
    {
     "week": 1,
@@ -9447,7 +9517,7 @@
     "date": "2026-12-27T19:00:00.000Z"
    }
   },
-  "oddsAt": 1798299617426,
+  "oddsAt": 1798303236890,
   "played": {
    "ARS_COV": "2026-08-21T19:00:00.000Z",
    "HUL_MUN": "2026-08-22T11:30:00.000Z",
@@ -11330,7 +11400,7 @@
     "r": "L"
    }
   ],
-  "at": 1798299617426
+  "at": 1798303236890
  },
  "rivalsFixed": true,
  "verdicts": [],
