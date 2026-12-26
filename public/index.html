@@ -134,8 +134,45 @@ main .body{gap:26px}
 .sw{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:14px;align-items:center;min-height:52px;padding:8px 0;border-bottom:1px solid var(--line);cursor:pointer}.sw b{display:block;font-weight:750}.sw input{appearance:none;width:52px;height:30px;margin:0;border:2px solid var(--soft);border-radius:15px;background:var(--bg);position:relative;cursor:pointer;flex:none}.sw input::after{content:"";position:absolute;top:4px;left:4px;width:18px;height:18px;border-radius:50%;background:var(--soft)}.sw input:checked{background:var(--blue);border-color:var(--blue)}.sw input:checked::after{left:26px;background:#fff}.sw input:disabled{opacity:.45}@media(prefers-reduced-motion:no-preference){.sw input::after{transition:left .15s}}
 #v-settings .dd{margin-top:0;border-top:0}#v-settings .dd p{padding:0 0 10px}#v-settings p+p{margin-top:10px}
 </style>
+<style>
+/* Bigger screens. Tablet: tabs along the top and two columns. Computer: a menu down the side and room for more at once. */
+@media(min-width:700px){
+body{max-width:none;padding-bottom:0;display:grid;grid-template:"top" "nav" "main" 1fr/minmax(0,1fr)}
+.top{grid-area:top;padding:calc(12px + var(--sat)) 28px 10px}main{grid-area:main}
+nav{grid-area:nav;position:sticky;top:0;left:auto;transform:none;width:auto;grid-template-columns:repeat(6,auto);border-top:0;border-bottom:1px solid var(--line);padding:0 12px;font-size:16px}
+nav a{height:54px;border-top:0;border-bottom:5px solid transparent;padding-top:5px}nav br{display:none}
+.hero{padding-left:32px;padding-right:32px}.wb{padding-left:32px;padding-right:32px}
+#v-news,#v-table{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);column-gap:28px;padding:0 12px 32px}
+#v-news>:is(.hero,#ban),#v-table>.hero{grid-column:1/-1;margin:0 -12px}
+#v-news{grid-template-rows:auto auto auto auto auto 1fr}#v-news>.blk:nth-of-type(3){grid-column:2;grid-row:3/span 4}#v-news>:is(.blk:nth-of-type(4),.chips,.nl,p){grid-column:1}
+#v-table{grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);grid-template-rows:auto auto auto 1fr}#v-table>#gw{grid-column:2;grid-row:2/span 3}#v-table>:not(.hero,#gw){grid-column:1}
+#v-match{columns:2;column-gap:28px;padding:0 12px 32px}#v-match>.hero{column-span:all;margin:0 -12px}#v-match>.blk{break-inside:avoid}
+.chips{flex-wrap:wrap}
+#v-transfers .find{max-width:560px}#list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:36px;padding:0 32px!important}#list>p{grid-column:1/-1}
+#v-squad>div:last-child{padding:20px 32px 32px!important}#v-squad .seg,#v-table .seg{max-width:460px}
+#squadlist{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:36px}#squadlist>:is(h2,h3,p,ul){grid-column:1/-1}#squadlist>ul{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:36px}
+#v-player:not([hidden]){display:grid;grid-template-columns:300px minmax(0,1fr)}#v-player .hero{height:auto;min-height:420px}#v-player .hero svg{width:270px;height:284px;margin-left:-135px}#v-player .body{align-content:start;padding:28px 32px}#v-player>.pad:only-child{grid-column:1/-1}
+#v-settings:not([hidden]){display:block;columns:2;column-gap:60px;padding:18px 32px 40px}#v-settings>a:first-child,#v-settings>h1,#v-settings>h1+p{column-span:all}#v-settings>h1+p{margin:6px 0 24px!important}#v-settings>div{break-inside:avoid;margin-bottom:26px}
+#v-sources,#v-owner{max-width:760px;padding-left:32px;padding-right:32px}#v-window,#v-record{columns:2;column-gap:28px;padding:0 12px 32px}:is(#v-window,#v-record)>.hero{column-span:all;margin:0 -12px}:is(#v-window,#v-record)>.blk{break-inside:avoid}#v-transfers>.pad{padding-left:32px;padding-right:32px}
+}
+@media(min-width:700px) and (max-height:500px){nav{position:static}}
+@media(min-width:1100px){
+body{max-width:1500px;grid-template:"top main" auto "nav main" 1fr/256px minmax(0,1fr);background:linear-gradient(var(--navy) 0 0) 0 0/256px 100% no-repeat,var(--bg)}
+.top{background:none;padding:22px 16px 18px 18px;position:sticky;top:0;align-self:start}.top b:not(.cog b){font-size:20px}.top .br{gap:9px}.cog{margin-right:0}.top img{width:40px;height:40px}.cog{width:44px;height:44px}
+nav{top:88px;align-self:start;display:block;background:none;border:0;padding:0;font-size:17px;z-index:1}
+nav a,nav a[aria-current]{justify-content:flex-start;height:50px;padding:0 18px;color:#fff;border:0;border-left:6px solid transparent}nav a[aria-current]{border-left-color:var(--yel);background:#ffffff1f}nav a:hover{background:#ffffff14}
+main{border-left:1px solid var(--line)}
+.vs h1,#tbh h1{font-size:46px}
+#v-news{grid-template-columns:minmax(0,1fr) 380px}.nl{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:32px;align-content:start}.nl>:is(p,.note){grid-column:1/-1}
+#v-table{grid-template-columns:minmax(0,1.4fr) minmax(0,1fr)}
+#list,#squadlist{grid-template-columns:repeat(3,minmax(0,1fr))}
+#v-player:not([hidden]){grid-template-columns:360px minmax(0,1fr)}
+.lead{grid-template-columns:minmax(0,1fr) 260px}.lead h1{font-size:44px}
+.nl a:hover strong,.row>a:hover strong,.pl:hover strong{text-decoration:underline}
+}
+</style>
 </main>
-<nav aria-label="Main"><a href="#news">News</a><a href="#match"><span>Match<br>day</span></a><a href="#table">Table</a><a href="#in"><span>Transfers<br>in</span></a><a href="#out"><span>Transfers<br>out</span></a><a href="#squad">Squad</a></nav>
+<nav aria-label="Main"><a href="#news">News</a><a href="#match"><span>Match <br>day</span></a><a href="#table">Table</a><a href="#in"><span>Transfers <br>in</span></a><a href="#out"><span>Transfers <br>out</span></a><a href="#squad">Squad</a></nav>
 <script>{
 const $=i=>document.getElementById(i),E=s=>String(s??'').replace(/[&<>"']/g,c=>'&#'+c.charCodeAt()+';'),U=u=>/^https?:\/\//.test(u)?E(u):'#';
 const TR={new:'New story',hotter:'Getting hotter',steady:'Steady',colder:'Cooling off',quiet:'Gone quiet'},TZ={timeZone:'Europe/London'};
@@ -278,7 +315,7 @@ const AT={deals:['Confirmed deals','Signings, exits and loans'],links:['Strong t
 const alertBox=()=>{const no=!canPush()?(phone&&!home()?'On iPhone, alerts need the app on your Home Screen first. <a href="#sources">See how</a>, then open it from there.':'This browser does not support alerts.'):Notification.permission==='denied'?'Alerts are blocked for this app. Allow notifications for it in your phone or browser settings, then come back.':'';
 $('alertbox').innerHTML=tick('data-a="on"','Phone alerts',A.on?'On for this phone':'Off',A.on,abusy||no&&!A.on)+(no?`<p class="soft" style="margin-top:8px">${no}</p>`:'')+`<p role="status" style="font-weight:650">${E(amsg)}</p>`+(A.on?Object.entries(AT).map(([k,[t,d]])=>tick(`data-a="${k}"`,t,d,A.types.includes(k),abusy)).join('')+'<p class="soft" style="margin-top:8px">Nothing is sent between 10pm and 8am, except kick-off reminders. Alerts never include a score.</p>':'')};
 const settings=()=>{const cats={'Ownership and money':'Ownership and money','Stadium':'Stadium','Manager and staff':'Manager and staff','Injuries and team news':'Injuries and team news','Transfer talk':'Transfer talk','Women and academy':'Women and academy','Matches':'Matches','Other club news':'Other club news'},src=[...new Set([...D.sources.filter(s=>s.auto).map(s=>s.name),...S.mute])];
-$('v-settings').innerHTML=`<a href="#news" data-back style="min-height:44px;display:flex;align-items:center;font-weight:700">Back</a><h1 tabindex="-1">Settings</h1><p class="soft" style="margin-top:-14px">Saved on this phone, in this browser. No account needed.</p>
+$('v-settings').innerHTML=`<a href="#news" data-back style="min-height:44px;display:flex;align-items:center;font-weight:700">Back</a><h1 tabindex="-1">Settings</h1><p class="soft" style="margin-top:-14px">Saved on this device, in this browser. No account needed.</p>
 <div class="set"><h2>Look</h2>${seg('size','Text size',{small:'Small',standard:'Standard',large:'Large',xl:'Largest'})}${seg('theme','Colours',{auto:'Auto',light:'Light',dark:'Dark',retro:'Retro'})}${seg('cards','Lists',{detailed:'Detailed',compact:'Compact'})}
 <div class="f"><label for="s-tab">Open the app on</label><select id="s-tab" data-set="tab">${Object.entries(TABS).map(([k,t])=>`<option value="${k}"${S.tab===k?' selected':''}>${t}</option>`).join('')}</select></div></div>
 <div class="set"><h2>News and transfers</h2><div class="f"><label for="s-min">Transfer links to show</label><select id="s-min" data-set="min">${[[0,'All links'],[25,'25 and over: hide long shots'],[45,'45 and over: credible or better'],[65,'65 and over: strong only']].map(([k,t])=>`<option value="${k}"${S.min===k?' selected':''}>${t}</option>`).join('')}</select><p class="soft">Based on the credibility score. Players you follow always show.</p></div>
