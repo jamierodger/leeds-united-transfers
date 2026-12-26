@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T18:10:17.609Z",
+ "updated": "2026-12-26T19:10:32.225Z",
  "reports": [
   {
    "title": "Leeds United in line for unexpected capital gain – Transfer cash boost for Whites",
@@ -4042,6 +4042,16 @@
    "category": "Matches",
    "opinion": true,
    "players": []
+  },
+  {
+   "title": "Verdict: 0% Leeds strugglers must be dropped, Farke can't ignore what happened vs Aston Villa",
+   "url": "https://motleedsnews.com/match/harry-wilson-truth-at-leeds-united-clear-to-see-after-events-vs-aston-villa",
+   "source": "MOT Leeds News",
+   "origin": "MOT Leeds News",
+   "date": "2026-12-26T18:30:00.000Z",
+   "category": "Matches",
+   "opinion": true,
+   "players": []
   }
  ],
  "players": {
@@ -4872,7 +4882,7 @@
    "auto": true,
    "status": "ok",
    "count": 0,
-   "lastOk": "2026-12-26T18:10:17.609Z",
+   "lastOk": "2026-12-26T19:10:32.225Z",
    "rating": 1,
    "change": 0,
    "judged": 0,
@@ -4887,7 +4897,7 @@
    "auto": true,
    "status": "ok",
    "count": 19,
-   "lastOk": "2026-12-26T18:10:17.609Z",
+   "lastOk": "2026-12-26T19:10:32.225Z",
    "rating": 0.85,
    "change": 0,
    "judged": 0,
@@ -4917,7 +4927,7 @@
    "auto": true,
    "status": "ok",
    "count": 10,
-   "lastOk": "2026-12-26T18:10:17.609Z",
+   "lastOk": "2026-12-26T19:10:32.225Z",
    "rating": 0.5,
    "change": 0,
    "judged": 0,
@@ -4932,7 +4942,7 @@
    "auto": true,
    "status": "ok",
    "count": 92,
-   "lastOk": "2026-12-26T18:10:17.609Z",
+   "lastOk": "2026-12-26T19:10:32.225Z",
    "rating": 0.3,
    "change": 0,
    "judged": 0,
@@ -4947,7 +4957,7 @@
    "auto": true,
    "status": "ok",
    "count": 83,
-   "lastOk": "2026-12-26T18:10:17.609Z",
+   "lastOk": "2026-12-26T19:10:32.225Z",
    "rating": 0.35,
    "change": 0,
    "judged": 0,
@@ -4962,7 +4972,7 @@
    "auto": true,
    "status": "ok",
    "count": 17,
-   "lastOk": "2026-12-26T18:10:17.609Z",
+   "lastOk": "2026-12-26T19:10:32.225Z",
    "rating": 0.9,
    "change": 0,
    "judged": 0,
@@ -4977,7 +4987,7 @@
    "auto": true,
    "status": "ok",
    "count": 7,
-   "lastOk": "2026-12-26T18:10:17.609Z",
+   "lastOk": "2026-12-26T19:10:32.225Z",
    "rating": 0.88,
    "change": 0,
    "judged": 0,
@@ -4992,7 +5002,7 @@
    "auto": true,
    "status": "ok",
    "count": 20,
-   "lastOk": "2026-12-26T18:10:17.609Z",
+   "lastOk": "2026-12-26T19:10:32.225Z",
    "rating": 0.85,
    "change": 0,
    "judged": 0,
@@ -5007,7 +5017,7 @@
    "auto": true,
    "status": "ok",
    "count": 25,
-   "lastOk": "2026-12-26T18:10:17.609Z",
+   "lastOk": "2026-12-26T19:10:32.225Z",
    "rating": 0.6,
    "change": 0,
    "judged": 0,
@@ -6066,7 +6076,7 @@
     "tbc": false
    }
   ],
-  "fixturesAt": 1798308617609,
+  "fixturesAt": 1798312232225,
   "lastMatch": 1798296033635,
   "next": "2026-12-29T19:30:00.000ZHull City",
   "squad": [
@@ -6884,7 +6894,7 @@
    "19": "down",
    "20": "down"
   },
-  "at": 1798308617609,
+  "at": 1798312232225,
   "fixtures": [
    {
     "week": 1,
@@ -9669,7 +9679,7 @@
     "date": "2026-12-27T19:00:00.000Z"
    }
   },
-  "oddsAt": 1798308617609,
+  "oddsAt": 1798312232225,
   "played": {
    "ARS_COV": "2026-08-21T19:00:00.000Z",
    "HUL_MUN": "2026-08-22T11:30:00.000Z",
@@ -11552,7 +11562,7 @@
     "r": "L"
    }
   ],
-  "at": 1798308617609
+  "at": 1798312232225
  },
  "rivalsFixed": true,
  "verdicts": [],
