@@ -581,7 +581,7 @@
   }
  ],
  "moves": [],
- "updated": "2026-12-26T05:40:19.746Z",
+ "updated": "2026-12-26T06:40:17.865Z",
  "seeded": false,
  "players": [
   {
@@ -615,7 +615,7 @@
      "Repeated on 4 days over 8 days"
     ]
    },
-   "heat": 2.1,
+   "heat": 2.08,
    "trend": "steady",
    "days": [
     0,
@@ -627,8 +627,8 @@
     1,
     0,
     0,
-    1,
-    3,
+    2,
+    2,
     0,
     0,
     1
@@ -705,7 +705,7 @@
      "2 original sources, strongest: Sky Sports"
     ]
    },
-   "heat": 1.5,
+   "heat": 1.48,
    "trend": "colder",
    "days": [
     0,
@@ -779,7 +779,7 @@
      "Someone involved has denied or played it down"
     ]
    },
-   "heat": 1.11,
+   "heat": 1.1,
    "trend": "new",
    "days": [
     0,
@@ -846,7 +846,7 @@
      "Repeated on 4 days over 62 days"
     ]
    },
-   "heat": 1.07,
+   "heat": 1.06,
    "trend": "colder",
    "days": [
     0,
@@ -1007,7 +1007,7 @@
      "3 original sources, strongest: Daily Mail"
     ]
    },
-   "heat": 0.85,
+   "heat": 0.84,
    "trend": "steady",
    "days": [
     0,
@@ -1080,7 +1080,7 @@
      "1 original source, strongest: TEAMtalk"
     ]
    },
-   "heat": 0.82,
+   "heat": 0.81,
    "trend": "new",
    "days": [
     0,
@@ -1201,7 +1201,7 @@
      "1 original source, strongest: Tuttosport"
     ]
    },
-   "heat": 0.48,
+   "heat": 0.47,
    "trend": "new",
    "days": [
     0,
@@ -1484,65 +1484,6 @@
    ]
   },
   {
-   "id": "largie-ramazani",
-   "name": "Largie Ramazani",
-   "done": null,
-   "dir": "out",
-   "no": null,
-   "clubs": [
-    "Burnley"
-   ],
-   "age": 25,
-   "pos": "wide midfielder",
-   "stats": {
-    "club": "Burnley",
-    "apps": 19,
-    "goals": 6
-   },
-   "wiki": "https://en.wikipedia.org/wiki/Largie_Ramazani",
-   "verified": true,
-   "stage": "Interest",
-   "firm": [
-    "Burnley"
-   ],
-   "cred": {
-    "score": 21,
-    "label": "Long shot",
-    "why": [
-     "1 original source, strongest: MOT Leeds News"
-    ]
-   },
-   "heat": 0.3,
-   "trend": "colder",
-   "days": [
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    1,
-    0,
-    0,
-    0
-   ],
-   "first": "2026-12-22T12:00:00.000Z",
-   "last": "2026-12-22T12:00:00.000Z",
-   "reports": [
-    {
-     "title": "What Leeds United need to know about Ramazani deal after Burnley transfer embargo",
-     "url": "https://motleedsnews.com/transfers/what-leeds-united-need-to-know-about-largie-ramazani-deal-after-burnley-transfer-embargo",
-     "source": "MOT Leeds News",
-     "origin": "MOT Leeds News",
-     "date": "2026-12-22T12:00:00.000Z"
-    }
-   ]
-  },
-  {
    "id": "ethan-ampadu",
    "name": "Ethan Ampadu",
    "done": null,
@@ -1597,6 +1538,65 @@
      "source": "MOT Leeds News",
      "origin": "talkSPORT",
      "date": "2026-12-23T13:00:00.000Z"
+    }
+   ]
+  },
+  {
+   "id": "largie-ramazani",
+   "name": "Largie Ramazani",
+   "done": null,
+   "dir": "out",
+   "no": null,
+   "clubs": [
+    "Burnley"
+   ],
+   "age": 25,
+   "pos": "wide midfielder",
+   "stats": {
+    "club": "Burnley",
+    "apps": 19,
+    "goals": 6
+   },
+   "wiki": "https://en.wikipedia.org/wiki/Largie_Ramazani",
+   "verified": true,
+   "stage": "Interest",
+   "firm": [
+    "Burnley"
+   ],
+   "cred": {
+    "score": 21,
+    "label": "Long shot",
+    "why": [
+     "1 original source, strongest: MOT Leeds News"
+    ]
+   },
+   "heat": 0.29,
+   "trend": "colder",
+   "days": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0
+   ],
+   "first": "2026-12-22T12:00:00.000Z",
+   "last": "2026-12-22T12:00:00.000Z",
+   "reports": [
+    {
+     "title": "What Leeds United need to know about Ramazani deal after Burnley transfer embargo",
+     "url": "https://motleedsnews.com/transfers/what-leeds-united-need-to-know-about-largie-ramazani-deal-after-burnley-transfer-embargo",
+     "source": "MOT Leeds News",
+     "origin": "MOT Leeds News",
+     "date": "2026-12-22T12:00:00.000Z"
     }
    ]
   },
@@ -1965,6 +1965,14 @@
   }
  ],
  "news": [
+  {
+   "title": "‘Everything is possible’: Returning Leeds United star’s exciting European message ahead of Aston Villa trip",
+   "url": "https://www.yorkshireeveningpost.co.uk/sport/football/leeds-united/leeds-united-aston-villa-noah-okafor-europe-9525933",
+   "source": "Yorkshire Evening Post",
+   "origin": "Yorkshire Evening Post",
+   "date": "2026-12-26T05:59:45.000Z",
+   "category": "Other club news"
+  },
   {
    "title": "Chris O’Connor: Why 2026 has been the best year to be a Leeds United fan in decades",
    "url": "https://www.yorkshireeveningpost.co.uk/sport/football/leeds-united/why-2026-has-been-the-best-year-to-be-a-leeds-united-fan-in-decades-9520068",
@@ -3175,14 +3183,6 @@
    "origin": "Daily Mail",
    "date": "2026-12-19T20:45:00.000Z",
    "category": "Matches"
-  },
-  {
-   "title": "\"Special, special times at Leeds\" says fan",
-   "url": "https://www.bbc.co.uk/sport/football/videos/cmz7475p3gw9o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Sport",
-   "origin": "BBC Sport",
-   "date": "2026-12-19T20:35:22.000Z",
-   "category": "Other club news"
   }
  ],
  "sources": [
@@ -3195,7 +3195,7 @@
    "auto": true,
    "status": "ok",
    "count": 0,
-   "lastOk": "2026-12-26T05:40:19.746Z",
+   "lastOk": "2026-12-26T06:40:17.865Z",
    "rating": 1,
    "change": 0,
    "judged": 0,
@@ -3210,7 +3210,7 @@
    "auto": true,
    "status": "ok",
    "count": 20,
-   "lastOk": "2026-12-26T05:40:19.746Z",
+   "lastOk": "2026-12-26T06:40:17.865Z",
    "rating": 0.85,
    "change": 0,
    "judged": 0,
@@ -3240,7 +3240,7 @@
    "auto": true,
    "status": "ok",
    "count": 10,
-   "lastOk": "2026-12-26T05:40:19.746Z",
+   "lastOk": "2026-12-26T06:40:17.865Z",
    "rating": 0.5,
    "change": 0,
    "judged": 0,
@@ -3255,7 +3255,7 @@
    "auto": true,
    "status": "ok",
    "count": 94,
-   "lastOk": "2026-12-26T05:40:19.746Z",
+   "lastOk": "2026-12-26T06:40:17.865Z",
    "rating": 0.3,
    "change": 0,
    "judged": 0,
@@ -3270,7 +3270,7 @@
    "auto": true,
    "status": "ok",
    "count": 104,
-   "lastOk": "2026-12-26T05:40:19.746Z",
+   "lastOk": "2026-12-26T06:40:17.865Z",
    "rating": 0.35,
    "change": 0,
    "judged": 0,
@@ -3285,7 +3285,7 @@
    "auto": true,
    "status": "ok",
    "count": 15,
-   "lastOk": "2026-12-26T05:40:19.746Z",
+   "lastOk": "2026-12-26T06:40:17.865Z",
    "rating": 0.9,
    "change": 0,
    "judged": 0,
@@ -3300,7 +3300,7 @@
    "auto": true,
    "status": "ok",
    "count": 5,
-   "lastOk": "2026-12-26T05:40:19.746Z",
+   "lastOk": "2026-12-26T06:40:17.865Z",
    "rating": 0.88,
    "change": 0,
    "judged": 0,
@@ -3315,7 +3315,7 @@
    "auto": true,
    "status": "ok",
    "count": 20,
-   "lastOk": "2026-12-26T05:40:19.746Z",
+   "lastOk": "2026-12-26T06:40:17.865Z",
    "rating": 0.85,
    "change": 0,
    "judged": 0,
@@ -3330,7 +3330,7 @@
    "auto": true,
    "status": "ok",
    "count": 25,
-   "lastOk": "2026-12-26T05:40:19.746Z",
+   "lastOk": "2026-12-26T06:40:17.865Z",
    "rating": 0.6,
    "change": 0,
    "judged": 0,
@@ -3646,7 +3646,7 @@
     }
    ]
   },
-  "checked": "2026-12-26T05:40:19.746Z",
+  "checked": "2026-12-26T06:40:17.865Z",
   "tvAt": "2026-12-26T04:40:20.498Z",
   "officials": {
    "referee": "Rob Jones",
@@ -4533,7 +4533,7 @@
     ]
    }
   ],
-  "at": "2026-12-26T05:40:19.746Z",
+  "at": "2026-12-26T06:40:17.865Z",
   "week": {
    "no": 17,
    "matches": [
@@ -4657,7 +4657,7 @@
     27,
     29
    ],
-   "at": "2026-12-26T05:40:19.746Z"
+   "at": "2026-12-26T06:40:17.865Z"
   }
  },
  "season": {
@@ -5197,7 +5197,7 @@
     "until": "8 January 2027"
    }
   ],
-  "at": "2026-12-26T05:40:19.746Z"
+  "at": "2026-12-26T06:40:17.865Z"
  },
  "window": {
   "name": "January 2027",
@@ -5354,45 +5354,12 @@
   "verdicts": []
  },
  "brief": {
-  "at": "2026-12-26T05:40:23.766Z",
-  "overall": "Leeds United are currently fifth in the Premier League as transfer activity and contract discussions surround the club.",
+  "at": "2026-12-26T06:40:24.210Z",
+  "overall": null,
   "points": [
    {
     "topic": "Transfers",
-    "text": "Leeds United are monitoring Celtic striker Camilo Duran as a potential signing.",
-    "from": [
-     {
-      "title": "‘Decisive’ conditions for Leeds to seal record-breaking deal for £30m striker - report",
-      "url": "https://motleedsnews.com/transfers/what-could-be-decisive-for-leeds-to-seal-record-breaking-camilo-duran-transfer-from-celtic",
-      "source": "MOT Leeds News"
-     }
-    ]
-   },
-   {
-    "topic": "Transfers",
-    "text": "There are reports that Mo Missanga may join Leeds United in January.",
-    "from": [
-     {
-      "title": "Multi-million Leeds budget revealed for January as attacker named - report",
-      "url": "https://motleedsnews.com/transfers/leeds-united-transfer-budget-revealed-for-january-as-attacker-named",
-      "source": "MOT Leeds News"
-     }
-    ]
-   },
-   {
-    "topic": "Transfers",
-    "text": "Prosper Peter has been named as a potential transfer target for 2027.",
-    "from": [
-     {
-      "title": "January 2027 Transfer Targets: All 20 Premier League Clubs",
-      "url": "https://www.nufcblog.com/post/premier-league-january-transfer-targets-2027",
-      "source": "NUFC Blog"
-     }
-    ]
-   },
-   {
-    "topic": "Transfers",
-    "text": "Tarik Muharemovic has been linked with a move to Barcelona.",
+    "text": "There are reports that Tarik Muharemovic could leave Leeds United for Barcelona.",
     "from": [
      {
       "title": "Daniel Farke makes Leeds United transfer sale admission amid Tarik Muharemovic talk",
@@ -5403,7 +5370,7 @@
    },
    {
     "topic": "Transfers",
-    "text": "Getafe have been suggested as a destination for Mateo Joseph, though this has been downplayed.",
+    "text": "Mateo Joseph has been linked with a move to Getafe, though a source has played down the interest.",
     "from": [
      {
       "title": "Top-flight club's president responds to question about move for Leeds player",
@@ -5413,8 +5380,19 @@
     ]
    },
    {
+    "topic": "Transfers",
+    "text": "Mo Missanga is reported as a potential January target for the club.",
+    "from": [
+     {
+      "title": "Multi-million Leeds budget revealed for January as attacker named - report",
+      "url": "https://motleedsnews.com/transfers/leeds-united-transfer-budget-revealed-for-january-as-attacker-named",
+      "source": "MOT Leeds News"
+     }
+    ]
+   },
+   {
     "topic": "Manager",
-    "text": "Daniel Farke has not yet signed a new contract despite his current deal expiring at the end of the season.",
+    "text": "Daniel Farke has not yet signed a new contract despite his current deal expiring at the end of this season.",
     "from": [
      {
       "title": "Beren Cross shares latest on Daniel Farke contract at Leeds as sources speak out",
@@ -5422,8 +5400,19 @@
       "source": "MOT Leeds News"
      }
     ]
+   },
+   {
+    "topic": "Club",
+    "text": "Reports suggest the 49ers Enterprises and the board possess something that is incredibly hard to find.",
+    "from": [
+     {
+      "title": "'Amazed' - Sources at Leeds say 49ers & board have something that's incredibly hard to find - report",
+      "url": "https://motleedsnews.com/finance/49ers-and-leeds-united-board-have-something-amazing-thats-incredibly-hard-to-find",
+      "source": "MOT Leeds News"
+     }
+    ]
    }
   ],
-  "stories": 24
+  "stories": 25
  }
 }
