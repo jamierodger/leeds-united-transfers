@@ -1,4 +1,5 @@
-// Feedback from the Settings page. Keeps the message and the time, and nothing about who sent it. Read it in Cloudflare: D1, leeds-tracker-feedback.
+// Feedback from the Settings page. Keeps the message and the time, and nothing about who sent it. Read it on the owner's page (owner.js), or in Cloudflare: D1, leeds-tracker-feedback.
+import { newFeedback } from './alerts.js';
 const reply = (o, status = 200) => Response.json(o, { status, headers: { 'cache-control': 'no-store' } });
 export const LONGEST = 1000, A_DAY = 200; // the daily limit keeps junk inside the free plan
 export async function feedback(req, env, now = Date.now()) {
@@ -14,5 +15,5 @@ export async function feedback(req, env, now = Date.now()) {
   const iso = t => new Date(t).toISOString();
   if ((await env.FEEDBACK.prepare('SELECT COUNT(*) AS n FROM feedback WHERE at > ?').bind(iso(now - 864e5)).first()).n >= A_DAY) return reply({ error: 'The feedback box is full today. Try tomorrow' }, 429);
   await env.FEEDBACK.batch([env.FEEDBACK.prepare('INSERT INTO feedback (at, message) VALUES (?, ?)').bind(iso(now), m), env.FEEDBACK.prepare('DELETE FROM feedback WHERE at < ?').bind(iso(now - 365 * 864e5))]);
-  return reply({ sent: true });
+  await newFeedback(env, m).catch(e => console.log('Owner not told: ' + e.message)); return reply({ sent: true });
 }

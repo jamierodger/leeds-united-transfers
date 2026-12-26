@@ -49,7 +49,10 @@ GitHub delays or skips many timed runs, so Cloudflare starts the update instead,
 - **Phone alerts** are off until someone turns them on. `worker/alerts.js` keeps each phone's push address and chosen types in a Cloudflare Durable Object (free plan), makes its own signing key the first time, and looks for news every 5 minutes. Turning alerts off deletes the address. Nothing but kick-off reminders is sent between 10pm and 8am. On iPhone the app must be on the Home Screen.
 
 ## Feedback
-The form in Settings needs no account. `worker/feedback.js` saves the message and the time in a Cloudflare D1 database called `leeds-tracker-feedback`. Read it in the Cloudflare dashboard under D1. Messages are deleted after a year.
+The form in Settings needs no account. `worker/feedback.js` saves the message and the time in a Cloudflare D1 database called `leeds-tracker-feedback`. Read it on the owner page, or in the Cloudflare dashboard under D1. Messages are deleted after a year.
+
+## Owner page
+Settings has an "Owner sign in" link at the bottom. It opens with the passphrase saved in Cloudflare as a secret called `OWNER_KEY`, and shows feedback, how many phones have alerts on, and any news sources that are failing. It can also turn on an alert for new feedback. The passphrase is checked in `worker/owner.js`, so nothing private is in the page itself. To sign out every device, change `OWNER_KEY`.
 
 ## Transfer window and track record
 

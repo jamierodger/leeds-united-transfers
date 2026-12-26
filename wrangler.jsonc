@@ -4,13 +4,13 @@
   "name": "leeds-united-transfers",
   "main": "worker/index.js",
   "compatibility_date": "2026-12-01",
-  "assets": { "directory": "./public", "binding": "ASSETS", "run_worker_first": ["/ai/*", "/votes/*", "/alerts/*", "/feedback/*"] },
+  "assets": { "directory": "./public", "binding": "ASSETS", "run_worker_first": ["/ai/*", "/votes/*", "/alerts/*", "/feedback/*", "/owner/*"] },
   // Fan votes: one small counter per match. Phone alerts: one list of devices. Both on the free plan.
   "durable_objects": { "bindings": [{ "name": "VOTES", "class_name": "Votes" }, { "name": "ALERTS", "class_name": "Alerts" }] },
   "migrations": [{ "tag": "v1", "new_sqlite_classes": ["Votes"] }, { "tag": "v2", "new_sqlite_classes": ["Alerts"] }],
   // Feedback from the Settings page, and a limit of 3 messages a minute from one connection.
   "d1_databases": [{ "binding": "FEEDBACK", "database_name": "leeds-tracker-feedback", "database_id": "86390b7e-7902-46f0-a81a-34e2393f7a55" }],
-  "ratelimits": [{ "name": "FEEDBACK_LIMIT", "namespace_id": "4919", "simple": { "limit": 3, "period": 60 } }],
+  "ratelimits": [{ "name": "FEEDBACK_LIMIT", "namespace_id": "4919", "simple": { "limit": 3, "period": 60 } }, { "name": "OWNER_LIMIT", "namespace_id": "4920", "simple": { "limit": 5, "period": 60 } }],
   "ai": { "binding": "AI" },
   // The timer (UTC). Every 5 minutes it looks for new alerts. At 10 and 40 past it also starts the news update, and skips if the news was checked in the last 45 minutes.
   "triggers": { "crons": ["*/5 * * * *"] },

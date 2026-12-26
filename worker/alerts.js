@@ -4,9 +4,10 @@ const MIN = 60000, DAY = 864e5, BATCH = 40, MAX = 5000, SITE = 'https://leeds-un
 export const TYPES = ['deals', 'links', 'match', 'team'], STRONG = 65; // 65 is where the app's "Strong" label starts
 const reply = (o, status = 200) => Response.json(o, { status, headers: { 'cache-control': 'no-store' } });
 const enc = s => new TextEncoder().encode(s), b64 = b => btoa(String.fromCharCode(...new Uint8Array(b))).replace(/\+/g, '-').replace(/\//g, '_').replace(/=/g, '');
-const un64 = s => Uint8Array.from(atob(s.replace(/-/g, '+').replace(/_/g, '/')), c => c.charCodeAt(0)), join = (...a) => new Uint8Array(a.flatMap(x => [...new Uint8Array(x)]));
+export const un64 = s => Uint8Array.from(atob(s.replace(/-/g, '+').replace(/_/g, '/')), c => c.charCodeAt(0)), join = (...a) => new Uint8Array(a.flatMap(x => [...new Uint8Array(x)]));
+const sha = async s => [...new Uint8Array(await crypto.subtle.digest('SHA-256', enc(s)))].map(b => b.toString(16).padStart(2, '0')).join('');
 const slug = s => String(s).normalize('NFD').replace(/\p{M}/gu, '').toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
-const EC = { name: 'ECDH', namedCurve: 'P-256' };
+export const EC = { name: 'ECDH', namedCurve: 'P-256' };
 
 // Only the real push services, so this can never be used to call other addresses.
 export const pushHost = u => { try { const x = new URL(u); return x.protocol === 'https:' && !x.port && !x.username && /^(?:fcm\.googleapis\.com|(?:[a-z0-9-]+\.)*push\.(?:apple|services\.mozilla)\.com|(?:[a-z0-9-]+\.)+notify\.windows\.com)$/.test(x.hostname); } catch { return false; } };
@@ -51,6 +52,7 @@ export function bundle(list) {
 export const quiet = now => { const h = +new Date(now).toLocaleString('en-GB', { hour: '2-digit', hourCycle: 'h23', timeZone: 'Europe/London' }); return h >= 22 || h < 8; };
 
 const box = env => env.ALERTS.get(env.ALERTS.idFromName('all'));
+export const newFeedback = async (env, message) => box(env).fetch('https://alerts.local/feedback', { method: 'POST', body: JSON.stringify({ message }) });
 export const check = env => box(env).fetch('https://alerts.local/check', { method: 'POST' });
 export async function alerts(req, env) {
   const u = new URL(req.url);
@@ -68,7 +70,29 @@ export async function alerts(req, env) {
 export class Alerts {
   constructor(ctx, env) {
     this.ctx = ctx; this.env = env; this.sql = ctx.storage.sql; this.fresh = new Map(); // addresses are only held in memory, to stop one connection flooding it
-    for (const q of ['meta (k TEXT PRIMARY KEY, v TEXT)', 'devices (endpoint TEXT PRIMARY KEY, p256dh TEXT, auth TEXT, types TEXT)', 'seen (key TEXT PRIMARY KEY, at INTEGER)', 'queue (id INTEGER PRIMARY KEY AUTOINCREMENT, endpoint TEXT, message TEXT, tries INTEGER, at INTEGER)']) this.sql.exec('CREATE TABLE IF NOT EXISTS ' + q);
+    for (const q of ['meta (k TEXT PRIMARY KEY, v TEXT)', 'devices (endpoint TEXT PRIMARY KEY, p256dh TEXT, auth TEXT, types TEXT)', 'seen (key TEXT PRIMARY KEY, at INTEGER)', 'queue (id INTEGER PRIMARY KEY AUTOINCREMENT, endpoint TEXT, message TEXT, tries INTEGER, at INTEGER)', 'sessions (hash TEXT PRIMARY KEY, at INTEGER)', 'owners (endpoint TEXT PRIMARY KEY, p256dh TEXT, auth TEXT, hash TEXT, tag TEXT)']) this.sql.exec('CREATE TABLE IF NOT EXISTS ' + q);
+  }
+  meta(k, v) { if (v === undefined) return this.one('SELECT v FROM meta WHERE k = ?', k)?.v; this.sql.exec('INSERT INTO meta (k, v) VALUES (?, ?) ON CONFLICT (k) DO UPDATE SET v = excluded.v', k, String(v)); }
+  // Sign-ins for the owner's page. Only fingerprints of the passes are kept. After 30 wrong tries in an hour, from anywhere, signing in stops until the hour is up.
+  async owner(path, b, now = Date.now()) {
+    if (path === 'login') {
+      let [n, from] = (this.meta('fails') || '0,0').split(',').map(Number); if (now - from > 36e5) { n = 0; from = now; }
+      if (n >= 30) return reply({ error: 'Too many wrong tries. Try again in an hour' }, 429);
+      if (!b.good) { this.meta('fails', `${n + 1},${from}`); return reply({ error: 'That passphrase is not right' }, 403); }
+      this.sql.exec('DELETE FROM sessions WHERE at < ?', now - 365 * DAY); this.sql.exec('INSERT INTO sessions (hash, at) VALUES (?, ?)', b.hash, now); return reply({ in: true });
+    }
+    if (path === 'who') return reply({ ok: !!this.one('SELECT 1 AS y FROM sessions WHERE hash = ? AND at > ?', b.hash, now - 365 * DAY), phones: this.one('SELECT COUNT(*) AS n FROM devices').n });
+    if (path === 'logout') { this.sql.exec('DELETE FROM sessions WHERE hash = ?', b.hash); this.sql.exec('DELETE FROM owners WHERE hash = ?', b.hash); }
+    if (path === 'alert') { this.sql.exec('DELETE FROM owners WHERE endpoint = ?', b.endpoint); if (b.on) this.sql.exec('INSERT INTO owners (endpoint, p256dh, auth, hash, tag) VALUES (?, ?, ?, ?, ?)', b.endpoint, b.p256dh, b.auth, b.hash, b.tag); }
+    return reply({ ok: true });
+  }
+  // Tells the owner about feedback: at once in the day, but at most every 5 minutes, and in the morning for anything overnight.
+  async tellOwner(now = Date.now()) {
+    const n = +(this.meta('waiting') || 0); if (!n || quiet(now) || now - +(this.meta('told') || 0) < 5 * MIN) return 0;
+    const tag = this.env.OWNER_KEY ? await sha('owner:' + this.env.OWNER_KEY) : '', to = [...this.sql.exec('SELECT endpoint FROM owners WHERE tag = ?', tag)], text = this.meta('latest') || '';
+    this.meta('waiting', 0); this.meta('told', now); this.meta('latest', '');
+    for (const o of to) this.add(o.endpoint, { title: n === 1 ? 'New feedback' : `${n} new feedback messages`, body: text.length > 140 ? text.slice(0, 139) + '…' : text, url: '#owner' }, now);
+    if (to.length) await this.ctx.storage.setAlarm(now); return to.length;
   }
   one(q, ...a) { return [...this.sql.exec(q, ...a)][0]; }
   // The app's own key pair, made here the first time and never shown.
@@ -83,9 +107,12 @@ export class Alerts {
   async fetch(req) {
     const path = new URL(req.url).pathname;
     if (path === '/key') return reply({ key: (await this.keys()).pub });
+    if (path.startsWith('/owner/')) return this.owner(path.slice(7), await req.json());
+    if (path === '/feedback') { this.meta('waiting', +(this.meta('waiting') || 0) + 1); this.meta('latest', (await req.json()).message.slice(0, 200)); return reply({ told: await this.tellOwner() }); }
+    if (path === '/check') await this.tellOwner();
     if (path === '/check') return reply(await this.check(await this.env.ASSETS.fetch('https://assets.local/data.json').then(r => r.json())));
     const { endpoint, p256dh, auth, types, ip } = await req.json();
-    if (!types.length) { this.sql.exec('DELETE FROM devices WHERE endpoint = ?', endpoint); this.sql.exec('DELETE FROM queue WHERE endpoint = ?', endpoint); return reply({ on: false }); }
+    if (!types.length) { this.sql.exec('DELETE FROM devices WHERE endpoint = ?', endpoint); this.sql.exec('DELETE FROM queue WHERE endpoint = ? AND endpoint NOT IN (SELECT endpoint FROM owners)', endpoint); return reply({ on: false }); }
     const known = this.one('SELECT 1 AS y FROM devices WHERE endpoint = ?', endpoint);
     if (!known) {
       const n = (this.fresh.get(ip) || 0) + 1; if (ip && n > 30) return reply({ error: 'Too many devices from this connection' }, 429); this.fresh.set(ip, n);
@@ -113,15 +140,15 @@ export class Alerts {
   // Sends the queue in small batches, to stay inside the free plan's limit on calls.
   alarm() { return this.send(); } // Cloudflare passes its own details in, so they must not reach send()
   async send(get = fetch, now = Date.now()) {
-    this.sql.exec('DELETE FROM queue WHERE at < ? OR endpoint NOT IN (SELECT endpoint FROM devices)', now - 6 * 36e5);
-    const jobs = [...this.sql.exec('SELECT q.id, q.endpoint, q.message, q.tries, d.p256dh, d.auth FROM queue q JOIN devices d ON d.endpoint = q.endpoint ORDER BY q.tries, q.id LIMIT ' + BATCH)]; if (!jobs.length) return;
+    this.sql.exec('DELETE FROM queue WHERE at < ? OR endpoint NOT IN (SELECT endpoint FROM devices UNION SELECT endpoint FROM owners)', now - 6 * 36e5);
+    const jobs = [...this.sql.exec('SELECT q.id, q.endpoint, q.message, q.tries, d.p256dh, d.auth FROM queue q JOIN (SELECT endpoint, p256dh, auth FROM devices UNION SELECT endpoint, p256dh, auth FROM owners WHERE endpoint NOT IN (SELECT endpoint FROM devices)) d ON d.endpoint = q.endpoint ORDER BY q.tries, q.id LIMIT ' + BATCH)]; if (!jobs.length) return;
     const keys = await this.keys(); let again = false;
     await Promise.all(jobs.map(async j => {
       let s = 0; try {
         const r = await (0, get)(j.endpoint, { method: 'POST', body: await seal(j.message, j.p256dh, j.auth), headers: { authorization: await pass(j.endpoint, keys, now), 'content-encoding': 'aes128gcm', 'content-type': 'application/octet-stream', ttl: '21600', urgency: 'normal' } });
         s = r.status; await r.body?.cancel();
       } catch (e) { console.log('Alert not sent: ' + e.message); }
-      if (s === 404 || s === 410) this.sql.exec('DELETE FROM devices WHERE endpoint = ?', j.endpoint); // alerts were turned off on that device
+      if (s === 404 || s === 410) for (const t of ['devices', 'owners']) this.sql.exec(`DELETE FROM ${t} WHERE endpoint = ?`, j.endpoint); // alerts were turned off on that device
       if ((s === 0 || s === 429 || s >= 500) && j.tries < 3) { this.sql.exec('UPDATE queue SET tries = tries + 1 WHERE id = ?', j.id); again = true; return; }
       if (s >= 400 && s !== 404 && s !== 410) console.log(`Alert refused: ${new URL(j.endpoint).hostname} ${s}`);
       this.sql.exec('DELETE FROM queue WHERE id = ?', j.id);
