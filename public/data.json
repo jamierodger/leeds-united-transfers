@@ -581,7 +581,7 @@
   }
  ],
  "moves": [],
- "updated": "2026-12-26T13:40:33.291Z",
+ "updated": "2026-12-26T14:40:33.635Z",
  "seeded": false,
  "players": [
   {
@@ -615,7 +615,7 @@
      "Repeated on 4 days over 8 days"
     ]
    },
-   "heat": 1.95,
+   "heat": 1.93,
    "trend": "steady",
    "days": [
     0,
@@ -705,7 +705,7 @@
      "2 original sources, strongest: Sky Sports"
     ]
    },
-   "heat": 1.39,
+   "heat": 1.37,
    "trend": "colder",
    "days": [
     0,
@@ -717,8 +717,8 @@
     0,
     0,
     0,
-    0,
-    2,
+    1,
+    1,
     0,
     0,
     1
@@ -779,7 +779,7 @@
      "Someone involved has denied or played it down"
     ]
    },
-   "heat": 1.03,
+   "heat": 1.02,
    "trend": "steady",
    "days": [
     0,
@@ -846,7 +846,7 @@
      "Repeated on 4 days over 62 days"
     ]
    },
-   "heat": 0.99,
+   "heat": 0.98,
    "trend": "colder",
    "days": [
     0,
@@ -934,7 +934,7 @@
      "Repeated on 3 days over 25 days"
     ]
    },
-   "heat": 0.82,
+   "heat": 0.81,
    "trend": "hotter",
    "days": [
     0,
@@ -1007,7 +1007,7 @@
      "3 original sources, strongest: Daily Mail"
     ]
    },
-   "heat": 0.79,
+   "heat": 0.78,
    "trend": "steady",
    "days": [
     0,
@@ -1080,8 +1080,8 @@
      "1 original source, strongest: TEAMtalk"
     ]
    },
-   "heat": 0.76,
-   "trend": "new",
+   "heat": 0.75,
+   "trend": "steady",
    "days": [
     0,
     0,
@@ -1093,8 +1093,8 @@
     0,
     0,
     0,
-    0,
     1,
+    0,
     0,
     1
    ],
@@ -1142,7 +1142,7 @@
      "1 original source, strongest: Daily Mail"
     ]
    },
-   "heat": 0.56,
+   "heat": 0.55,
    "trend": "new",
    "days": [
     0,
@@ -1379,7 +1379,7 @@
      "Opinion pieces only, so scored low"
     ]
    },
-   "heat": 0.33,
+   "heat": 0.32,
    "trend": "new",
    "days": [
     0,
@@ -1484,64 +1484,6 @@
    ]
   },
   {
-   "id": "ethan-ampadu",
-   "name": "Ethan Ampadu",
-   "done": null,
-   "dir": "out",
-   "no": 4,
-   "clubs": [
-    "Chelsea"
-   ],
-   "age": 26,
-   "pos": "defensive midfielder",
-   "stats": {
-    "club": "Leeds United",
-    "apps": 120,
-    "goals": 1
-   },
-   "wiki": "https://en.wikipedia.org/wiki/Ethan_Ampadu",
-   "verified": true,
-   "stage": "Interest",
-   "firm": [],
-   "cred": {
-    "score": 10,
-    "label": "Long shot",
-    "why": [
-     "1 original source, strongest: talkSPORT",
-     "Opinion pieces only, so scored low"
-    ]
-   },
-   "heat": 0.27,
-   "trend": "colder",
-   "days": [
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    1,
-    0,
-    0,
-    0
-   ],
-   "first": "2026-12-23T13:00:00.000Z",
-   "last": "2026-12-23T13:00:00.000Z",
-   "reports": [
-    {
-     "title": "View: Leeds player would be crazy to consider Chelsea move in January after Rory Jennings claim",
-     "url": "https://motleedsnews.com/transfers/why-leeds-and-ethan-ampadu-would-be-crazy-to-entertain-chelsea-fans-interest-this-january",
-     "source": "MOT Leeds News",
-     "origin": "talkSPORT",
-     "date": "2026-12-23T13:00:00.000Z"
-    }
-   ]
-  },
-  {
    "id": "largie-ramazani",
    "name": "Largie Ramazani",
    "done": null,
@@ -1597,6 +1539,64 @@
      "source": "MOT Leeds News",
      "origin": "MOT Leeds News",
      "date": "2026-12-22T12:00:00.000Z"
+    }
+   ]
+  },
+  {
+   "id": "ethan-ampadu",
+   "name": "Ethan Ampadu",
+   "done": null,
+   "dir": "out",
+   "no": 4,
+   "clubs": [
+    "Chelsea"
+   ],
+   "age": 26,
+   "pos": "defensive midfielder",
+   "stats": {
+    "club": "Leeds United",
+    "apps": 120,
+    "goals": 1
+   },
+   "wiki": "https://en.wikipedia.org/wiki/Ethan_Ampadu",
+   "verified": true,
+   "stage": "Interest",
+   "firm": [],
+   "cred": {
+    "score": 10,
+    "label": "Long shot",
+    "why": [
+     "1 original source, strongest: talkSPORT",
+     "Opinion pieces only, so scored low"
+    ]
+   },
+   "heat": 0.26,
+   "trend": "colder",
+   "days": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0
+   ],
+   "first": "2026-12-23T13:00:00.000Z",
+   "last": "2026-12-23T13:00:00.000Z",
+   "reports": [
+    {
+     "title": "View: Leeds player would be crazy to consider Chelsea move in January after Rory Jennings claim",
+     "url": "https://motleedsnews.com/transfers/why-leeds-and-ethan-ampadu-would-be-crazy-to-entertain-chelsea-fans-interest-this-january",
+     "source": "MOT Leeds News",
+     "origin": "talkSPORT",
+     "date": "2026-12-23T13:00:00.000Z"
     }
    ]
   },
@@ -1965,6 +1965,54 @@
   }
  ],
  "news": [
+  {
+   "title": "Daniel Farke live Leeds United reaction to loss at Aston Villa and horror own goal",
+   "url": "https://www.leeds-live.co.uk/sport/leeds-united/daniel-farke-live-leeds-united-35099140",
+   "source": "Leeds Live",
+   "origin": "Leeds Live",
+   "date": "2026-12-26T14:34:57.000Z",
+   "category": "Other club news"
+  },
+  {
+   "title": "Verdict: Rooney unfortunately hits Leeds nail on head after what he saw vs Aston Villa",
+   "url": "https://motleedsnews.com/match/wayne-rooney-unfortunately-hits-leeds-united-nail-on-head-after-what-he-saw-vs-aston-villa",
+   "source": "MOT Leeds News",
+   "origin": "BBC Sport",
+   "date": "2026-12-26T14:29:11.000Z",
+   "category": "Matches"
+  },
+  {
+   "title": "Aston Villa 2 Leeds United 0: Ilia Gruev nightmare gifts Villa points in poor first-half showing",
+   "url": "https://www.yorkshireeveningpost.co.uk/sport/football/leeds-united/leeds-united-aston-villa-report-goals-highlights-9527261",
+   "source": "Yorkshire Evening Post",
+   "origin": "Yorkshire Evening Post",
+   "date": "2026-12-26T14:25:48.000Z",
+   "category": "Other club news"
+  },
+  {
+   "title": "Leeds United player ratings vs Aston Villa as Ilia Gruev a 2 and many others struggle",
+   "url": "https://www.leeds-live.co.uk/sport/leeds-united/leeds-united-player-ratings-vs-35099150",
+   "source": "Leeds Live",
+   "origin": "Leeds Live",
+   "date": "2026-12-26T14:25:00.000Z",
+   "category": "Matches"
+  },
+  {
+   "title": "Lee Sobot’s Leeds United player ratings v Aston Villa with 3s and 4s in disappointing defeat, pair score 7/10",
+   "url": "https://www.yorkshireeveningpost.co.uk/sport/football/leeds-united/leeds-united-player-ratings-lee-sobot-aston-villa-9526952",
+   "source": "Yorkshire Evening Post",
+   "origin": "Yorkshire Evening Post",
+   "date": "2026-12-26T14:24:48.000Z",
+   "category": "Matches"
+  },
+  {
+   "title": "View: 2/10 has nightmare, 7/10 deserved more - Leeds player ratings vs Aston Villa",
+   "url": "https://motleedsnews.com/match/leeds-united-player-ratings-vs-aston-villa-jayden-bogle-deserved-more-210-teammate-terrible",
+   "source": "MOT Leeds News",
+   "origin": "MOT Leeds News",
+   "date": "2026-12-26T14:14:06.000Z",
+   "category": "Matches"
+  },
   {
    "title": "Sam Matterface shares why Farke was ‘furious’ with Leeds player in 1st-half horror show vs Aston Villa",
    "url": "https://motleedsnews.com/match/daniel-farke-spotted-fuming-at-leeds-united-player-in-aston-villa-horror-show",
@@ -3135,54 +3183,6 @@
    "origin": "Leeds United (official)",
    "date": "2026-12-20T12:00:12.982Z",
    "category": "Other club news"
-  },
-  {
-   "title": "Dominic Calvert-Lewin achieves 34-year best in Leeds win vs Fulham",
-   "url": "https://motleedsnews.com/match/dominic-calvert-lewin-achieves-34-year-best-in-leeds-win-vs-fulham",
-   "source": "MOT Leeds News",
-   "origin": "MOT Leeds News",
-   "date": "2026-12-20T12:00:00.000Z",
-   "category": "Matches"
-  },
-  {
-   "title": "U18s beaten on the road at Forest",
-   "url": "https://www.leedsunited.com/en/news/u18s-beaten-on-the-road-at-forest",
-   "source": "Leeds United (official)",
-   "origin": "Leeds United (official)",
-   "date": "2026-12-20T11:43:14.693Z",
-   "category": "Women and academy"
-  },
-  {
-   "title": "View: Daniel Farke will have to get creative in Leeds clash vs Villa after what happened y'day",
-   "url": "https://motleedsnews.com/match/daniel-farke-to-count-the-cost-of-ethan-ampadu-absence-in-leeds-clash-vs-aston-villa",
-   "source": "MOT Leeds News",
-   "origin": "MOT Leeds News",
-   "date": "2026-12-20T11:00:00.000Z",
-   "category": "Matches"
-  },
-  {
-   "title": "‘Outstanding’ - Dion Dublin wowed by moment he saw in Leeds win vs Fulham",
-   "url": "https://motleedsnews.com/match/dion-dublin-wowed-by-outstanding-moment-he-saw-in-leeds-win-vs-fulham",
-   "source": "MOT Leeds News",
-   "origin": "MOT Leeds News",
-   "date": "2026-12-20T10:18:35.000Z",
-   "category": "Matches"
-  },
-  {
-   "title": "Mistakes, rows and an unruly house guest can't spoil Whites' Christmas - Graham Smyth's Fulham Verdict",
-   "url": "https://www.leedsunited.com/en/news/mistakes-rows-and-an-unruly-house-guest-cant-spoil-whites-christmas-graham-smyths-fulham-verdict",
-   "source": "Leeds United (official)",
-   "origin": "Yorkshire Evening Post",
-   "date": "2026-12-20T09:00:10.871Z",
-   "category": "Matches"
-  },
-  {
-   "title": "Every word Daniel Farke said on Leeds United form, Europe cries and Daniel James confidence",
-   "url": "https://www.leeds-live.co.uk/sport/leeds-united/every-word-daniel-farke-said-35080456",
-   "source": "Leeds Live",
-   "origin": "Leeds Live",
-   "date": "2026-12-20T09:00:00.000Z",
-   "category": "Other club news"
   }
  ],
  "sources": [
@@ -3195,7 +3195,7 @@
    "auto": true,
    "status": "ok",
    "count": 0,
-   "lastOk": "2026-12-26T13:40:33.291Z",
+   "lastOk": "2026-12-26T14:40:33.635Z",
    "rating": 1,
    "change": 0,
    "judged": 0,
@@ -3209,8 +3209,8 @@
    "reliability": 0.85,
    "auto": true,
    "status": "ok",
-   "count": 20,
-   "lastOk": "2026-12-26T13:40:33.291Z",
+   "count": 19,
+   "lastOk": "2026-12-26T14:40:33.635Z",
    "rating": 0.85,
    "change": 0,
    "judged": 0,
@@ -3240,7 +3240,7 @@
    "auto": true,
    "status": "ok",
    "count": 10,
-   "lastOk": "2026-12-26T13:40:33.291Z",
+   "lastOk": "2026-12-26T14:40:33.635Z",
    "rating": 0.5,
    "change": 0,
    "judged": 0,
@@ -3254,8 +3254,8 @@
    "reliability": 0.3,
    "auto": true,
    "status": "ok",
-   "count": 92,
-   "lastOk": "2026-12-26T13:40:33.291Z",
+   "count": 93,
+   "lastOk": "2026-12-26T14:40:33.635Z",
    "rating": 0.3,
    "change": 0,
    "judged": 0,
@@ -3270,7 +3270,7 @@
    "auto": true,
    "status": "ok",
    "count": 96,
-   "lastOk": "2026-12-26T13:40:33.291Z",
+   "lastOk": "2026-12-26T14:40:33.635Z",
    "rating": 0.35,
    "change": 0,
    "judged": 0,
@@ -3285,7 +3285,7 @@
    "auto": true,
    "status": "ok",
    "count": 15,
-   "lastOk": "2026-12-26T13:40:33.291Z",
+   "lastOk": "2026-12-26T14:40:33.635Z",
    "rating": 0.9,
    "change": 0,
    "judged": 0,
@@ -3299,8 +3299,8 @@
    "reliability": 0.88,
    "auto": true,
    "status": "ok",
-   "count": 6,
-   "lastOk": "2026-12-26T13:40:33.291Z",
+   "count": 8,
+   "lastOk": "2026-12-26T14:40:33.635Z",
    "rating": 0.88,
    "change": 0,
    "judged": 0,
@@ -3315,7 +3315,7 @@
    "auto": true,
    "status": "ok",
    "count": 20,
-   "lastOk": "2026-12-26T13:40:33.291Z",
+   "lastOk": "2026-12-26T14:40:33.635Z",
    "rating": 0.85,
    "change": 0,
    "judged": 0,
@@ -3330,7 +3330,7 @@
    "auto": true,
    "status": "ok",
    "count": 25,
-   "lastOk": "2026-12-26T13:40:33.291Z",
+   "lastOk": "2026-12-26T14:40:33.635Z",
    "rating": 0.6,
    "change": 0,
    "judged": 0,
@@ -3387,34 +3387,19 @@
  ],
  "matchday": {
   "next": {
-   "opponent": "Aston Villa",
+   "opponent": "Hull City",
    "home": false,
-   "venue": "Villa Park, Birmingham",
+   "venue": "MKM Stadium, Hull",
    "comp": "Premier League",
-   "date": "2026-12-26T12:30:00.000Z",
+   "date": "2026-12-29T19:30:00.000Z",
    "tbc": false,
-   "id": "2026-12-26-aston-villa",
+   "id": "2026-12-29-hull-city",
    "tv": [
-    "TNT Sports 1",
-    "TNT Sports Ultimate",
-    "HBO Max"
+    "Sky Sports Ultra HDR",
+    "Sky Sports+"
    ]
   },
   "fixtures": [
-   {
-    "opponent": "Aston Villa",
-    "home": false,
-    "venue": "Villa Park, Birmingham",
-    "comp": "Premier League",
-    "date": "2026-12-26T12:30:00.000Z",
-    "tbc": false,
-    "id": "2026-12-26-aston-villa",
-    "tv": [
-     "TNT Sports 1",
-     "TNT Sports Ultimate",
-     "HBO Max"
-    ]
-   },
    {
     "opponent": "Hull City",
     "home": false,
@@ -3507,272 +3492,131 @@
      "Sky Sports Main Event",
      "Sky Sports Ultra HDR"
     ]
+   },
+   {
+    "opponent": "Bournemouth",
+    "home": true,
+    "venue": "Elland Road, Leeds, West Yorkshire",
+    "comp": "Premier League",
+    "date": "2027-02-05T20:00:00.000Z",
+    "tbc": false,
+    "id": "2027-02-05-bournemouth",
+    "tv": [
+     "Sky Sports Main Event",
+     "Sky Sports Premier League",
+     "Sky Sports Ultra HDR"
+    ]
    }
   ],
   "leeds": {
-   "players": [
-    {
-     "name": "Ethan Ampadu",
-     "status": "suspended",
-     "why": null,
-     "source": "Leeds United (official)",
-     "official": true,
-     "url": "https://www.leedsunited.com/en/news/daniel-farke-reveals-fresh-injury-doubts-along-with-possible-good-news-for-aston-villa-clash",
-     "date": "2026-12-23T12:00:00.000Z"
-    },
-    {
-     "name": "Brenden Aaronson",
-     "status": "out",
-     "why": "foot",
-     "source": "Leeds United (official)",
-     "official": true,
-     "url": "https://www.leedsunited.com/en/news/daniel-farke-reveals-fresh-injury-doubts-along-with-possible-good-news-for-aston-villa-clash",
-     "date": "2026-12-23T12:00:00.000Z"
-    },
-    {
-     "name": "Anton Stach",
-     "status": "doubt",
-     "why": "knock",
-     "source": "Leeds United (official)",
-     "official": true,
-     "url": "https://www.leedsunited.com/en/news/daniel-farke-reveals-fresh-injury-doubts-along-with-possible-good-news-for-aston-villa-clash",
-     "date": "2026-12-23T12:00:00.000Z"
-    },
-    {
-     "name": "Gabriel Gudmundsson",
-     "status": "doubt",
-     "why": "adductor",
-     "source": "Leeds United (official)",
-     "official": true,
-     "url": "https://www.leedsunited.com/en/news/daniel-farke-reveals-fresh-injury-doubts-along-with-possible-good-news-for-aston-villa-clash",
-     "date": "2026-12-23T12:00:00.000Z"
-    },
-    {
-     "name": "Jean-Mattéo Bahoya",
-     "status": "doubt",
-     "why": "groin",
-     "source": "Leeds United (official)",
-     "official": true,
-     "url": "https://www.leedsunited.com/en/news/daniel-farke-reveals-fresh-injury-doubts-along-with-possible-good-news-for-aston-villa-clash",
-     "date": "2026-12-23T12:00:00.000Z"
-    },
-    {
-     "name": "Noah Okafor",
-     "status": "back",
-     "why": "groin",
-     "source": "Leeds United (official)",
-     "official": true,
-     "url": "https://www.leedsunited.com/en/news/daniel-farke-reveals-fresh-injury-doubts-along-with-possible-good-news-for-aston-villa-clash",
-     "date": "2026-12-23T12:00:00.000Z"
-    }
-   ],
-   "from": [
-    {
-     "title": "Daniel Farke reveals fresh injury doubts along with possible good news for Aston Villa clash",
-     "url": "https://www.leedsunited.com/en/news/daniel-farke-reveals-fresh-injury-doubts-along-with-possible-good-news-for-aston-villa-clash",
-     "source": "Leeds United (official)",
-     "date": "2026-12-23T12:00:00.000Z",
-     "official": true
-    },
-    {
-     "title": "Leeds predicted lineup vs. Aston Villa: Daniel James starts in double change",
-     "url": "https://www.sportsmole.co.uk/football/leeds-united/predicted-lineups/james-starts-in-double-change-how-leeds-could-line-up-against-villa_611732.html",
-     "source": "Sports Mole",
-     "date": "2026-12-24T11:25:46.000Z",
-     "official": false
-    },
-    {
-     "title": "What Daniel Farke said on Leeds United injury news, Ilia Gruev and contract",
-     "url": "https://www.leeds-live.co.uk/sport/leeds-united/daniel-farke-live-leeds-united-35092476",
-     "source": "Leeds Live",
-     "date": "2026-12-23T14:03:26.000Z",
-     "official": false
-    }
-   ]
+   "players": [],
+   "from": []
   },
   "them": {
-   "players": [
-    {
-     "name": "João Gomes",
-     "status": "suspended",
-     "why": null,
-     "source": "Aston Villa (official)",
-     "official": true,
-     "url": "https://www.avfc.co.uk/news/2026/december/26/prematch-villa-v-leeds-team-news/",
-     "date": "2026-12-26T11:40:18.384Z"
-    },
-    {
-     "name": "Amadou Onana",
-     "status": "out",
-     "why": null,
-     "source": "Aston Villa (official)",
-     "official": true,
-     "url": "https://www.avfc.co.uk/news/2026/december/26/prematch-boxing-day-in-b6/",
-     "date": "2026-12-26T07:40:15.463Z"
-    },
-    {
-     "name": "Leon Goretzka",
-     "status": "out",
-     "why": null,
-     "source": "Aston Villa (official)",
-     "official": true,
-     "url": "https://www.avfc.co.uk/news/2026/december/26/prematch-boxing-day-in-b6/",
-     "date": "2026-12-26T07:40:15.463Z"
-    },
-    {
-     "name": "Victor Lindelöf",
-     "status": "out",
-     "why": null,
-     "source": "Aston Villa (official)",
-     "official": true,
-     "url": "https://www.avfc.co.uk/news/2026/december/26/prematch-boxing-day-in-b6/",
-     "date": "2026-12-26T07:40:15.463Z"
-    }
-   ],
-   "from": [
-    {
-     "title": "Three changes to face Leeds",
-     "url": "https://www.avfc.co.uk/news/2026/december/26/prematch-villa-v-leeds-team-news/",
-     "source": "Aston Villa (official)",
-     "date": "2026-12-26T11:40:18.384Z",
-     "official": true
-    },
-    {
-     "title": "Boxing Day in B6",
-     "url": "https://www.avfc.co.uk/news/2026/december/26/prematch-boxing-day-in-b6/",
-     "source": "Aston Villa (official)",
-     "date": "2026-12-26T07:40:15.463Z",
-     "official": true
-    },
-    {
-     "title": "Aston Villa vs. Leeds United team news: Unai Emery, Daniel Farke replace key suspended duo for Boxing Day fixture",
-     "url": "https://www.sportsmole.co.uk/football/aston-villa/news/aston-villa-leeds-starting-lineups-confirmed-how-have-emery-farke-replaced-suspended-duo_611831.html",
-     "source": "Sports Mole",
-     "date": "2026-12-26T11:20:00.000Z",
-     "official": false
-    }
-   ]
+   "players": [],
+   "from": []
   },
-  "checked": "2026-12-26T13:40:33.291Z",
+  "checked": "2026-12-26T14:40:33.635Z",
   "tvAt": "2026-12-26T11:40:18.384Z",
-  "officials": {
-   "referee": "Rob Jones",
-   "var": "Paul Tierney",
-   "by": "Premier League",
-   "url": "https://www.premierleague.com/en/news/4777690/premier-league-referee-appointments-matchweek-17-officials",
-   "leeds": {
-    "p": 6,
-    "w": 2,
-    "d": 1,
-    "l": 3
-   }
-  },
   "last": {
    "id": "2026-12-26-aston-villa",
    "opponent": "Aston Villa",
    "home": false,
    "date": "2026-12-26T12:30:00.000Z",
    "comp": "Premier League",
-   "us": null,
-   "them": null
+   "us": 0,
+   "them": 2
   }
  },
  "league": {
   "preview": {
    "them": {
-    "code": "AVL",
-    "name": "Aston Villa",
-    "pos": 7,
+    "code": "HUL",
+    "name": "Hull",
+    "pos": 9,
     "form": [
-     "D",
      "W",
      "D",
      "W",
-     "W"
+     "W",
+     "L"
     ],
     "venue": "home",
     "rec": {
      "p": 8,
-     "w": 2,
-     "d": 4,
-     "l": 2,
-     "f": 11,
-     "a": 11
+     "w": 3,
+     "d": 5,
+     "l": 0,
+     "f": 12,
+     "a": 6
     }
    },
    "us": {
     "code": "LEE",
     "name": "Leeds",
-    "pos": 5,
+    "pos": 6,
     "form": [
-     "W",
      "L",
      "W",
      "D",
-     "W"
+     "W",
+     "L"
     ],
     "venue": "away",
     "rec": {
-     "p": 8,
+     "p": 9,
      "w": 2,
      "d": 3,
-     "l": 3,
+     "l": 4,
      "f": 7,
-     "a": 8
+     "a": 10
     }
    },
    "meetings": [
     {
-     "date": "2026-02-21T15:00:00.000Z",
-     "home": false,
-     "us": 1,
-     "them": 1,
-     "r": "D",
-     "comp": "Premier League"
-    },
-    {
-     "date": "2025-11-23T14:00:00.000Z",
-     "home": true,
-     "us": 1,
-     "them": 2,
-     "r": "L",
-     "comp": "Premier League"
-    },
-    {
-     "date": "2023-01-13T20:00:00.000Z",
-     "home": false,
-     "us": 1,
-     "them": 2,
-     "r": "L",
-     "comp": "Premier League"
-    },
-    {
-     "date": "2022-10-02T15:30:00.000Z",
-     "home": true,
-     "us": 0,
-     "them": 0,
-     "r": "D",
-     "comp": "Premier League"
-    },
-    {
-     "date": "2022-03-10T19:45:00.000Z",
-     "home": true,
-     "us": 0,
-     "them": 3,
-     "r": "L",
-     "comp": "Premier League"
-    },
-    {
-     "date": "2022-02-09T20:00:00.000Z",
+     "date": "2025-01-04T15:00:00.000Z",
      "home": false,
      "us": 3,
      "them": 3,
      "r": "D",
-     "comp": "Premier League"
+     "comp": "Championship"
+    },
+    {
+     "date": "2024-08-31T14:00:00.000Z",
+     "home": true,
+     "us": 2,
+     "them": 0,
+     "r": "W",
+     "comp": "Championship"
+    },
+    {
+     "date": "2024-04-01T19:00:00.000Z",
+     "home": true,
+     "us": 3,
+     "them": 1,
+     "r": "W",
+     "comp": "Championship"
+    },
+    {
+     "date": "2023-09-20T18:45:00.000Z",
+     "home": false,
+     "us": 0,
+     "them": 0,
+     "r": "D",
+     "comp": "Championship"
     }
    ]
   },
   "results": [
+   {
+    "opponent": "Aston Villa",
+    "date": "2026-12-26T12:30:00.000Z",
+    "home": false,
+    "us": 0,
+    "them": 2,
+    "r": "L",
+    "comp": "Premier League"
+   },
    {
     "opponent": "Fulham",
     "date": "2026-12-19T15:00:00.000Z",
@@ -4117,7 +3961,7 @@
    }
   ],
   "us": "LEE",
-  "them": "AVL",
+  "them": "HUL",
   "table": [
    {
     "pos": 1,
@@ -4205,27 +4049,48 @@
    },
    {
     "pos": 5,
-    "code": "LEE",
-    "name": "Leeds",
-    "p": 16,
+    "code": "AVL",
+    "name": "Aston Villa",
+    "p": 17,
     "w": 7,
-    "d": 6,
+    "d": 7,
     "l": 3,
-    "f": 22,
-    "a": 12,
-    "pts": 27,
-    "gd": 10,
+    "f": 31,
+    "a": 23,
+    "pts": 28,
+    "gd": 8,
     "zone": "el",
     "form": [
      "W",
-     "L",
-     "W",
      "D",
+     "W",
+     "W",
      "W"
     ]
    },
    {
     "pos": 6,
+    "code": "LEE",
+    "name": "Leeds",
+    "p": 17,
+    "w": 7,
+    "d": 6,
+    "l": 4,
+    "f": 22,
+    "a": 14,
+    "pts": 27,
+    "gd": 8,
+    "zone": null,
+    "form": [
+     "L",
+     "W",
+     "D",
+     "W",
+     "L"
+    ]
+   },
+   {
+    "pos": 7,
     "code": "BRE",
     "name": "Brentford",
     "p": 16,
@@ -4243,27 +4108,6 @@
      "D",
      "W",
      "L"
-    ]
-   },
-   {
-    "pos": 7,
-    "code": "AVL",
-    "name": "Aston Villa",
-    "p": 16,
-    "w": 6,
-    "d": 7,
-    "l": 3,
-    "f": 29,
-    "a": 23,
-    "pts": 25,
-    "gd": 6,
-    "zone": null,
-    "form": [
-     "D",
-     "W",
-     "D",
-     "W",
-     "W"
     ]
    },
    {
@@ -4540,7 +4384,7 @@
     ]
    }
   ],
-  "at": "2026-12-26T13:40:33.291Z",
+  "at": "2026-12-26T14:40:33.635Z",
   "week": {
    "no": 17,
    "matches": [
@@ -4549,7 +4393,10 @@
      "home": "Aston Villa",
      "away": "Leeds",
      "us": true,
-     "score": null
+     "score": [
+      2,
+      0
+     ]
     },
     {
      "date": "2026-12-26T15:00:00.000Z",
@@ -4616,56 +4463,7 @@
     }
    ]
   },
-  "odds": {
-   "books": [
-    {
-     "name": "Bet365",
-     "odds": [
-      2.15,
-      3.5,
-      3.25
-     ]
-    },
-    {
-     "name": "Paddy Power",
-     "odds": [
-      2.15,
-      3.4,
-      3.2
-     ]
-    },
-    {
-     "name": "Sky Bet",
-     "odds": [
-      2.15,
-      3.4,
-      3.2
-     ]
-    },
-    {
-     "name": "Betfred",
-     "odds": [
-      2.2,
-      3.5,
-      3.2
-     ]
-    },
-    {
-     "name": "BetVictor",
-     "odds": [
-      2.15,
-      3.4,
-      3.2
-     ]
-    }
-   ],
-   "chance": [
-    44,
-    27,
-    29
-   ],
-   "at": "2026-12-26T13:40:33.291Z"
-  }
+  "odds": null
  },
  "season": {
   "deals": [
@@ -5204,7 +5002,7 @@
     "until": "8 January 2027"
    }
   ],
-  "at": "2026-12-26T13:40:33.291Z"
+  "at": "2026-12-26T14:40:33.635Z"
  },
  "window": {
   "name": "January 2027",
@@ -5361,12 +5159,12 @@
   "verdicts": []
  },
  "brief": {
-  "at": "2026-12-26T13:40:41.910Z",
+  "at": "2026-12-26T14:40:40.768Z",
   "overall": null,
   "points": [
    {
     "topic": "Transfers",
-    "text": "Reports suggest Tarik Muharemovic could leave the club amid links to Barcelona.",
+    "text": "There are reports that Tarik Muharemovic could leave Leeds United for Barcelona.",
     "from": [
      {
       "title": "Daniel Farke makes Leeds United transfer sale admission amid Tarik Muharemovic talk",
@@ -5377,7 +5175,7 @@
    },
    {
     "topic": "Transfers",
-    "text": "Wilfried Gnonto is finding form during his loan at Fiorentina, with considerations being made regarding a permanent deal.",
+    "text": "Wilfried Gnonto is picking up form on loan at Fiorentina, with considerations being made regarding a permanent deal.",
     "from": [
      {
       "title": "Leeds United man earning trust of manager and fans – ‘Grit and personality’ can hand Whites money",
@@ -5388,26 +5186,21 @@
    },
    {
     "topic": "Other",
-    "text": "The team is preparing for an away match against Aston Villa.",
+    "text": "Leeds United suffered a defeat against Aston Villa.",
     "from": [
      {
-      "title": "‘Everything is possible’: Returning Leeds United star’s exciting European message ahead of Aston Villa trip",
-      "url": "https://www.yorkshireeveningpost.co.uk/sport/football/leeds-united/leeds-united-aston-villa-noah-okafor-europe-9525933",
-      "source": "Yorkshire Evening Post"
+      "title": "Daniel Farke live Leeds United reaction to loss at Aston Villa and horror own goal",
+      "url": "https://www.leeds-live.co.uk/sport/leeds-united/daniel-farke-live-leeds-united-35099140",
+      "source": "Leeds Live"
      },
      {
-      "title": "Leeds fans' Christmas list - Proven striker to join in early January & Elland Rd record preserved",
-      "url": "https://motleedsnews.com/match/leeds-fans-christmas-list-daniel-farke-makes-key-signing-and-maintain-elland-road-fortress",
-      "source": "MOT Leeds News"
-     },
-     {
-      "title": "‘Christmas is never cancelled’: How Leeds United stars are spending Christmas Day with Aston Villa in sight",
-      "url": "https://www.yorkshireeveningpost.co.uk/sport/football/leeds-united/leeds-united-christmas-day-aston-villa-9525337",
+      "title": "Aston Villa 2 Leeds United 0: Ilia Gruev nightmare gifts Villa points in poor first-half showing",
+      "url": "https://www.yorkshireeveningpost.co.uk/sport/football/leeds-united/leeds-united-aston-villa-report-goals-highlights-9527261",
       "source": "Yorkshire Evening Post"
      }
     ]
    }
   ],
-  "stories": 15
+  "stories": 17
  }
 }

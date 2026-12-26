@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T13:40:33.291Z",
+ "updated": "2026-12-26T14:40:33.635Z",
  "reports": [
   {
    "title": "Leeds United in line for unexpected capital gain – Transfer cash boost for Whites",
@@ -3792,6 +3792,66 @@
    "category": "Matches",
    "opinion": false,
    "players": []
+  },
+  {
+   "title": "Verdict: Rooney unfortunately hits Leeds nail on head after what he saw vs Aston Villa",
+   "url": "https://motleedsnews.com/match/wayne-rooney-unfortunately-hits-leeds-united-nail-on-head-after-what-he-saw-vs-aston-villa",
+   "source": "MOT Leeds News",
+   "origin": "BBC Sport",
+   "date": "2026-12-26T14:29:11.000Z",
+   "category": "Matches",
+   "opinion": true,
+   "players": []
+  },
+  {
+   "title": "View: 2/10 has nightmare, 7/10 deserved more - Leeds player ratings vs Aston Villa",
+   "url": "https://motleedsnews.com/match/leeds-united-player-ratings-vs-aston-villa-jayden-bogle-deserved-more-210-teammate-terrible",
+   "source": "MOT Leeds News",
+   "origin": "MOT Leeds News",
+   "date": "2026-12-26T14:14:06.000Z",
+   "category": "Matches",
+   "opinion": true,
+   "players": []
+  },
+  {
+   "title": "Aston Villa 2 Leeds United 0: Ilia Gruev nightmare gifts Villa points in poor first-half showing",
+   "url": "https://www.yorkshireeveningpost.co.uk/sport/football/leeds-united/leeds-united-aston-villa-report-goals-highlights-9527261",
+   "source": "Yorkshire Evening Post",
+   "origin": "Yorkshire Evening Post",
+   "date": "2026-12-26T14:25:48.000Z",
+   "category": "Other club news",
+   "opinion": false,
+   "players": []
+  },
+  {
+   "title": "Lee Sobot’s Leeds United player ratings v Aston Villa with 3s and 4s in disappointing defeat, pair score 7/10",
+   "url": "https://www.yorkshireeveningpost.co.uk/sport/football/leeds-united/leeds-united-player-ratings-lee-sobot-aston-villa-9526952",
+   "source": "Yorkshire Evening Post",
+   "origin": "Yorkshire Evening Post",
+   "date": "2026-12-26T14:24:48.000Z",
+   "category": "Matches",
+   "opinion": false,
+   "players": []
+  },
+  {
+   "title": "Daniel Farke live Leeds United reaction to loss at Aston Villa and horror own goal",
+   "url": "https://www.leeds-live.co.uk/sport/leeds-united/daniel-farke-live-leeds-united-35099140",
+   "source": "Leeds Live",
+   "origin": "Leeds Live",
+   "date": "2026-12-26T14:34:57.000Z",
+   "category": "Other club news",
+   "opinion": false,
+   "players": []
+  },
+  {
+   "title": "Leeds United player ratings vs Aston Villa as Ilia Gruev a 2 and many others struggle",
+   "url": "https://www.leeds-live.co.uk/sport/leeds-united/leeds-united-player-ratings-vs-35099150",
+   "source": "Leeds Live",
+   "origin": "Leeds Live",
+   "date": "2026-12-26T14:25:00.000Z",
+   "category": "Matches",
+   "opinion": false,
+   "players": []
   }
  ],
  "players": {
@@ -4622,7 +4682,7 @@
    "auto": true,
    "status": "ok",
    "count": 0,
-   "lastOk": "2026-12-26T13:40:33.291Z",
+   "lastOk": "2026-12-26T14:40:33.635Z",
    "rating": 1,
    "change": 0,
    "judged": 0,
@@ -4636,8 +4696,8 @@
    "reliability": 0.85,
    "auto": true,
    "status": "ok",
-   "count": 20,
-   "lastOk": "2026-12-26T13:40:33.291Z",
+   "count": 19,
+   "lastOk": "2026-12-26T14:40:33.635Z",
    "rating": 0.85,
    "change": 0,
    "judged": 0,
@@ -4667,7 +4727,7 @@
    "auto": true,
    "status": "ok",
    "count": 10,
-   "lastOk": "2026-12-26T13:40:33.291Z",
+   "lastOk": "2026-12-26T14:40:33.635Z",
    "rating": 0.5,
    "change": 0,
    "judged": 0,
@@ -4681,8 +4741,8 @@
    "reliability": 0.3,
    "auto": true,
    "status": "ok",
-   "count": 92,
-   "lastOk": "2026-12-26T13:40:33.291Z",
+   "count": 93,
+   "lastOk": "2026-12-26T14:40:33.635Z",
    "rating": 0.3,
    "change": 0,
    "judged": 0,
@@ -4697,7 +4757,7 @@
    "auto": true,
    "status": "ok",
    "count": 96,
-   "lastOk": "2026-12-26T13:40:33.291Z",
+   "lastOk": "2026-12-26T14:40:33.635Z",
    "rating": 0.35,
    "change": 0,
    "judged": 0,
@@ -4712,7 +4772,7 @@
    "auto": true,
    "status": "ok",
    "count": 15,
-   "lastOk": "2026-12-26T13:40:33.291Z",
+   "lastOk": "2026-12-26T14:40:33.635Z",
    "rating": 0.9,
    "change": 0,
    "judged": 0,
@@ -4726,8 +4786,8 @@
    "reliability": 0.88,
    "auto": true,
    "status": "ok",
-   "count": 6,
-   "lastOk": "2026-12-26T13:40:33.291Z",
+   "count": 8,
+   "lastOk": "2026-12-26T14:40:33.635Z",
    "rating": 0.88,
    "change": 0,
    "judged": 0,
@@ -4742,7 +4802,7 @@
    "auto": true,
    "status": "ok",
    "count": 20,
-   "lastOk": "2026-12-26T13:40:33.291Z",
+   "lastOk": "2026-12-26T14:40:33.635Z",
    "rating": 0.85,
    "change": 0,
    "judged": 0,
@@ -4757,7 +4817,7 @@
    "auto": true,
    "status": "ok",
    "count": 25,
-   "lastOk": "2026-12-26T13:40:33.291Z",
+   "lastOk": "2026-12-26T14:40:33.635Z",
    "rating": 0.6,
    "change": 0,
    "judged": 0,
@@ -5630,14 +5690,6 @@
   },
   "fixtures": [
    {
-    "opponent": "Aston Villa",
-    "home": false,
-    "venue": "Villa Park, Birmingham",
-    "comp": "Premier League",
-    "date": "2026-12-26T12:30:00.000Z",
-    "tbc": false
-   },
-   {
     "opponent": "Hull City",
     "home": false,
     "venue": "MKM Stadium, Hull",
@@ -5814,40 +5866,45 @@
     "tbc": false
    }
   ],
-  "fixturesAt": 1798292433291,
-  "lastMatch": 1797699300000,
-  "next": "2026-12-26T12:30:00.000ZAston Villa",
+  "fixturesAt": 1798296033635,
+  "lastMatch": 1798296033635,
+  "next": "2026-12-29T19:30:00.000ZHull City",
   "squad": [
-   "Zion Suzuki",
-   "Matty Cash",
-   "Victor Lindelöf",
-   "Taylor Harwood-Bellis",
-   "Tyrone Mings",
-   "Ross Barkley",
-   "John McGinn",
-   "Boubacar Kamara",
-   "Emiliano Buendía",
-   "Nicolas Jackson",
-   "Matteo Ruggeri",
-   "Pau Torres",
-   "Alejandro Garnacho",
-   "Tammy Abraham",
-   "Ibrahim Mbaye",
-   "Ian Maatsen",
-   "Amadou Onana",
-   "Lamare Bogarde",
-   "Leon Goretzka",
-   "Aaron Wan-Bissaka",
-   "João Gomes",
-   "Brian Madjo",
-   "Marco Bizot",
-   "James Wright",
-   "Johan Manzambi",
-   "Alysson",
-   "Modou Kéba Cissé",
-   "George Hemmings"
+   "Jack Butland",
+   "Lewie Coyle",
+   "Ryan Giles",
+   "Charlie Hughes",
+   "Hidemasa Morita",
+   "Semi Ajayi",
+   "Sorba Thomas",
+   "Eliot Matazo",
+   "Oli McBurnie",
+   "Mohamed Belloumi",
+   "Joe Gelhardt",
+   "Dillon Phillips",
+   "Jens Hjertø-Dahl",
+   "John Egan",
+   "Paddy McNair",
+   "Brooke Norton-Cuffy",
+   "Konstantinos Tzolakis",
+   "Óscar Zambrano",
+   "Elliot Stroud",
+   "Lucas Herrington",
+   "Matt Targett",
+   "Darko Gyabi",
+   "Matt Crooks",
+   "Kieran Dowell",
+   "Regan Slater",
+   "Ilyas Ansah",
+   "Lucas Gourna-Douath",
+   "Nobel Mendy",
+   "Abdülkadir Ömür",
+   "Christos Mouzakitis",
+   "Tim Iroegbunam",
+   "Robinio Vaz",
+   "Mohamed-Ali Cho"
   ],
-  "squadOf": "Aston Villa",
+  "squadOf": "Hull City",
   "rules": 7,
   "last": {
    "opponent": "Aston Villa",
@@ -5859,13 +5916,13 @@
   }
  },
  "brief": {
-  "key": "v8|Daniel Farke makes Leeds United transfer sale admission amid Tarik Muharemovic talk|‘Decisive’ conditions for Leeds to seal record-breaking deal for £30m striker - report|Leeds United star surprises shoppers at popular store|‘Everything is possible’: Returning Leeds United star’s exciting European message ahead of Aston Villa trip|Chris O’Connor: Why 2026 has been the best year to be a Leeds United fan in decades|Dominic Calvert-Lewin backed to fire 'incredible' Leeds United into Europe after Daniel Farke U-turn|The last time Leeds United played on Christmas Day - when club icon played 60 years ago|Merry Christmas from Santa Cairns and everyone at Leeds United!|Leeds United man earning trust of manager and fans – ‘Grit and personality’ can hand Whites money|I was wrong about Dominic Calvert-Lewin theory in 2026 - and I am very happy about it|‘That’s why we’re everyone’s second team’: Premier League fans assess the season so far|Leeds fans' Christmas list - Proven striker to join in early January & Elland Rd record preserved|Leeds United’s dream January transfer window as Daniel Farke gets his wish|‘Christmas is never cancelled’: How Leeds United stars are spending Christmas Day with Aston Villa in sight|Leeds United's five best games of 2026 including 45-year first and greatest 'limbs' moment ever",
-  "at": "2026-12-26T13:40:41.910Z",
+  "key": "v8|Daniel Farke makes Leeds United transfer sale admission amid Tarik Muharemovic talk|‘Decisive’ conditions for Leeds to seal record-breaking deal for £30m striker - report|Daniel Farke live Leeds United reaction to loss at Aston Villa and horror own goal|Aston Villa 2 Leeds United 0: Ilia Gruev nightmare gifts Villa points in poor first-half showing|Leeds United star surprises shoppers at popular store|‘Everything is possible’: Returning Leeds United star’s exciting European message ahead of Aston Villa trip|Chris O’Connor: Why 2026 has been the best year to be a Leeds United fan in decades|Dominic Calvert-Lewin backed to fire 'incredible' Leeds United into Europe after Daniel Farke U-turn|The last time Leeds United played on Christmas Day - when club icon played 60 years ago|Merry Christmas from Santa Cairns and everyone at Leeds United!|Leeds United man earning trust of manager and fans – ‘Grit and personality’ can hand Whites money|I was wrong about Dominic Calvert-Lewin theory in 2026 - and I am very happy about it|‘That’s why we’re everyone’s second team’: Premier League fans assess the season so far|Leeds fans' Christmas list - Proven striker to join in early January & Elland Rd record preserved|Leeds United’s dream January transfer window as Daniel Farke gets his wish|‘Christmas is never cancelled’: How Leeds United stars are spending Christmas Day with Aston Villa in sight|Leeds United's five best games of 2026 including 45-year first and greatest 'limbs' moment ever",
+  "at": "2026-12-26T14:40:40.768Z",
   "overall": null,
   "points": [
    {
     "topic": "Transfers",
-    "text": "Reports suggest Tarik Muharemovic could leave the club amid links to Barcelona.",
+    "text": "There are reports that Tarik Muharemovic could leave Leeds United for Barcelona.",
     "from": [
      {
       "title": "Daniel Farke makes Leeds United transfer sale admission amid Tarik Muharemovic talk",
@@ -5876,7 +5933,7 @@
    },
    {
     "topic": "Transfers",
-    "text": "Wilfried Gnonto is finding form during his loan at Fiorentina, with considerations being made regarding a permanent deal.",
+    "text": "Wilfried Gnonto is picking up form on loan at Fiorentina, with considerations being made regarding a permanent deal.",
     "from": [
      {
       "title": "Leeds United man earning trust of manager and fans – ‘Grit and personality’ can hand Whites money",
@@ -5887,27 +5944,22 @@
    },
    {
     "topic": "Other",
-    "text": "The team is preparing for an away match against Aston Villa.",
+    "text": "Leeds United suffered a defeat against Aston Villa.",
     "from": [
      {
-      "title": "‘Everything is possible’: Returning Leeds United star’s exciting European message ahead of Aston Villa trip",
-      "url": "https://www.yorkshireeveningpost.co.uk/sport/football/leeds-united/leeds-united-aston-villa-noah-okafor-europe-9525933",
-      "source": "Yorkshire Evening Post"
+      "title": "Daniel Farke live Leeds United reaction to loss at Aston Villa and horror own goal",
+      "url": "https://www.leeds-live.co.uk/sport/leeds-united/daniel-farke-live-leeds-united-35099140",
+      "source": "Leeds Live"
      },
      {
-      "title": "Leeds fans' Christmas list - Proven striker to join in early January & Elland Rd record preserved",
-      "url": "https://motleedsnews.com/match/leeds-fans-christmas-list-daniel-farke-makes-key-signing-and-maintain-elland-road-fortress",
-      "source": "MOT Leeds News"
-     },
-     {
-      "title": "‘Christmas is never cancelled’: How Leeds United stars are spending Christmas Day with Aston Villa in sight",
-      "url": "https://www.yorkshireeveningpost.co.uk/sport/football/leeds-united/leeds-united-christmas-day-aston-villa-9525337",
+      "title": "Aston Villa 2 Leeds United 0: Ilia Gruev nightmare gifts Villa points in poor first-half showing",
+      "url": "https://www.yorkshireeveningpost.co.uk/sport/football/leeds-united/leeds-united-aston-villa-report-goals-highlights-9527261",
       "source": "Yorkshire Evening Post"
      }
     ]
    }
   ],
-  "stories": 15
+  "stories": 17
  },
  "league": {
   "season": "2026-27",
@@ -5985,6 +6037,10 @@
    "AVL_FUL": [
     1,
     1
+   ],
+   "AVL_LEE": [
+    2,
+    0
    ],
    "AVL_MCI": [
     2,
@@ -6586,7 +6642,7 @@
    "19": "down",
    "20": "down"
   },
-  "at": 1798292433291,
+  "at": 1798296033635,
   "fixtures": [
    {
     "week": 1,
@@ -9371,7 +9427,7 @@
     "date": "2026-12-27T19:00:00.000Z"
    }
   },
-  "oddsAt": 1798292433291,
+  "oddsAt": 1798296033635,
   "played": {
    "ARS_COV": "2026-08-21T19:00:00.000Z",
    "HUL_MUN": "2026-08-22T11:30:00.000Z",
@@ -11254,7 +11310,7 @@
     "r": "L"
    }
   ],
-  "at": 1798292433291
+  "at": 1798296033635
  },
  "rivalsFixed": true,
  "verdicts": [],
@@ -11346,13 +11402,6 @@
   "at": 1798285218384
  },
  "officials": {
-  "id": "2026-12-26-aston-villa",
-  "referee": "Rob Jones",
-  "var": "Paul Tierney",
-  "by": "Premier League",
-  "url": "https://www.premierleague.com/en/news/4777690/premier-league-referee-appointments-matchweek-17-officials",
-  "at": 1798285218384,
-  "page": "https://www.premierleague.com/en/news/4777690/premier-league-referee-appointments-matchweek-17-officials",
-  "ref": "2645355"
+  "id": "2026-12-29-hull-city"
  }
 }
