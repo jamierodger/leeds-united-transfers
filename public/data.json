@@ -581,7 +581,7 @@
   }
  ],
  "moves": [],
- "updated": "2026-12-26T14:40:33.635Z",
+ "updated": "2026-12-26T15:40:17.426Z",
  "seeded": false,
  "players": [
   {
@@ -615,7 +615,7 @@
      "Repeated on 4 days over 8 days"
     ]
    },
-   "heat": 1.93,
+   "heat": 1.91,
    "trend": "steady",
    "days": [
     0,
@@ -705,7 +705,7 @@
      "2 original sources, strongest: Sky Sports"
     ]
    },
-   "heat": 1.37,
+   "heat": 1.36,
    "trend": "colder",
    "days": [
     0,
@@ -779,7 +779,7 @@
      "Someone involved has denied or played it down"
     ]
    },
-   "heat": 1.02,
+   "heat": 1.01,
    "trend": "steady",
    "days": [
     0,
@@ -846,7 +846,7 @@
      "Repeated on 4 days over 62 days"
     ]
    },
-   "heat": 0.98,
+   "heat": 0.97,
    "trend": "colder",
    "days": [
     0,
@@ -934,7 +934,7 @@
      "Repeated on 3 days over 25 days"
     ]
    },
-   "heat": 0.81,
+   "heat": 0.8,
    "trend": "hotter",
    "days": [
     0,
@@ -1007,7 +1007,7 @@
      "3 original sources, strongest: Daily Mail"
     ]
    },
-   "heat": 0.78,
+   "heat": 0.77,
    "trend": "steady",
    "days": [
     0,
@@ -1095,8 +1095,8 @@
     0,
     1,
     0,
-    0,
-    1
+    1,
+    0
    ],
    "first": "2026-12-23T14:03:22.000Z",
    "last": "2026-12-25T15:00:00.000Z",
@@ -1201,7 +1201,7 @@
      "1 original source, strongest: Tuttosport"
     ]
    },
-   "heat": 0.44,
+   "heat": 0.43,
    "trend": "new",
    "days": [
     0,
@@ -1260,7 +1260,7 @@
      "1 original source, strongest: NUFC Blog"
     ]
    },
-   "heat": 0.39,
+   "heat": 0.38,
    "trend": "new",
    "days": [
     0,
@@ -1319,7 +1319,7 @@
      "1 original source, strongest: NUFC Blog"
     ]
    },
-   "heat": 0.39,
+   "heat": 0.38,
    "trend": "new",
    "days": [
     0,
@@ -1439,7 +1439,7 @@
      "Repeated on 3 days over 84 days"
     ]
    },
-   "heat": 0.3,
+   "heat": 0.29,
    "trend": "colder",
    "days": [
     0,
@@ -1687,7 +1687,7 @@
      "1 original source, strongest: Sky Sports"
     ]
    },
-   "heat": 0.18,
+   "heat": 0.17,
    "trend": "colder",
    "days": [
     0,
@@ -1806,8 +1806,8 @@
    "days": [
     0,
     0,
-    1,
-    1,
+    2,
+    0,
     0,
     0,
     0,
@@ -1867,7 +1867,7 @@
      "1 original source, strongest: MOT Leeds News"
     ]
    },
-   "heat": 0.08,
+   "heat": 0.07,
    "trend": "colder",
    "days": [
     0,
@@ -1965,6 +1965,22 @@
   }
  ],
  "news": [
+  {
+   "title": "Glenn Hoddle uses bizarre excuse for Leeds player after 'catastrophic' moment vs Aston Villa",
+   "url": "https://motleedsnews.com/match/how-glenn-hoddle-defended-ilia-gruev-with-bizarre-excuse-after-catastrophic-leeds-error-vs-aston-villa",
+   "source": "MOT Leeds News",
+   "origin": "MOT Leeds News",
+   "date": "2026-12-26T14:50:00.000Z",
+   "category": "Matches"
+  },
+  {
+   "title": "Gruev’s comedy long-range own goal sinks Leeds as Aston Villa extend unbeaten run",
+   "url": "https://www.theguardian.com/football/2026/dec/26/aston-villa-leeds-premier-league-match-report",
+   "source": "The Guardian",
+   "origin": "The Guardian",
+   "date": "2026-12-26T14:49:08.000Z",
+   "category": "Other club news"
+  },
   {
    "title": "Daniel Farke live Leeds United reaction to loss at Aston Villa and horror own goal",
    "url": "https://www.leeds-live.co.uk/sport/leeds-united/daniel-farke-live-leeds-united-35099140",
@@ -3167,22 +3183,6 @@
    "origin": "MOT Leeds News",
    "date": "2026-12-20T13:08:36.000Z",
    "category": "Other club news"
-  },
-  {
-   "title": "'He loved Wales' - Logan recalls Yorath's Welsh pride",
-   "url": "https://www.bbc.co.uk/sport/football/articles/cqj335mn6mp6o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Sport",
-   "origin": "BBC Sport",
-   "date": "2026-12-20T12:29:35.000Z",
-   "category": "Other club news"
-  },
-  {
-   "title": "Ampadu meets award winner, Trafford's VAR decision, Bassey's James mission and off-camera Fulham moments",
-   "url": "https://www.leedsunited.com/en/news/ampadu-meets-award-winner-traffords-var-decision-basseys-james-mission-and-off-camera-fulham-moments",
-   "source": "Leeds United (official)",
-   "origin": "Leeds United (official)",
-   "date": "2026-12-20T12:00:12.982Z",
-   "category": "Other club news"
   }
  ],
  "sources": [
@@ -3193,8 +3193,8 @@
    "note": "No RSS feed, so new articles are found through its sitemap. Only this source can confirm a deal",
    "reliability": 1,
    "auto": true,
-   "status": "ok",
-   "count": 0,
+   "status": "failed",
+   "error": "Timed out",
    "lastOk": "2026-12-26T14:40:33.635Z",
    "rating": 1,
    "change": 0,
@@ -3210,7 +3210,7 @@
    "auto": true,
    "status": "ok",
    "count": 19,
-   "lastOk": "2026-12-26T14:40:33.635Z",
+   "lastOk": "2026-12-26T15:40:17.426Z",
    "rating": 0.85,
    "change": 0,
    "judged": 0,
@@ -3240,7 +3240,7 @@
    "auto": true,
    "status": "ok",
    "count": 10,
-   "lastOk": "2026-12-26T14:40:33.635Z",
+   "lastOk": "2026-12-26T15:40:17.426Z",
    "rating": 0.5,
    "change": 0,
    "judged": 0,
@@ -3254,8 +3254,8 @@
    "reliability": 0.3,
    "auto": true,
    "status": "ok",
-   "count": 93,
-   "lastOk": "2026-12-26T14:40:33.635Z",
+   "count": 94,
+   "lastOk": "2026-12-26T15:40:17.426Z",
    "rating": 0.3,
    "change": 0,
    "judged": 0,
@@ -3269,8 +3269,8 @@
    "reliability": 0.35,
    "auto": true,
    "status": "ok",
-   "count": 96,
-   "lastOk": "2026-12-26T14:40:33.635Z",
+   "count": 91,
+   "lastOk": "2026-12-26T15:40:17.426Z",
    "rating": 0.35,
    "change": 0,
    "judged": 0,
@@ -3285,7 +3285,7 @@
    "auto": true,
    "status": "ok",
    "count": 15,
-   "lastOk": "2026-12-26T14:40:33.635Z",
+   "lastOk": "2026-12-26T15:40:17.426Z",
    "rating": 0.9,
    "change": 0,
    "judged": 0,
@@ -3300,7 +3300,7 @@
    "auto": true,
    "status": "ok",
    "count": 8,
-   "lastOk": "2026-12-26T14:40:33.635Z",
+   "lastOk": "2026-12-26T15:40:17.426Z",
    "rating": 0.88,
    "change": 0,
    "judged": 0,
@@ -3315,7 +3315,7 @@
    "auto": true,
    "status": "ok",
    "count": 20,
-   "lastOk": "2026-12-26T14:40:33.635Z",
+   "lastOk": "2026-12-26T15:40:17.426Z",
    "rating": 0.85,
    "change": 0,
    "judged": 0,
@@ -3328,8 +3328,8 @@
    "note": "",
    "reliability": 0.6,
    "auto": true,
-   "status": "ok",
-   "count": 25,
+   "status": "failed",
+   "error": "Site answered 403",
    "lastOk": "2026-12-26T14:40:33.635Z",
    "rating": 0.6,
    "change": 0,
@@ -3516,7 +3516,7 @@
    "players": [],
    "from": []
   },
-  "checked": "2026-12-26T14:40:33.635Z",
+  "checked": "2026-12-26T15:40:17.426Z",
   "tvAt": "2026-12-26T11:40:18.384Z",
   "last": {
    "id": "2026-12-26-aston-villa",
@@ -4384,7 +4384,7 @@
     ]
    }
   ],
-  "at": "2026-12-26T14:40:33.635Z",
+  "at": "2026-12-26T15:40:17.426Z",
   "week": {
    "no": 17,
    "matches": [
@@ -5002,7 +5002,7 @@
     "until": "8 January 2027"
    }
   ],
-  "at": "2026-12-26T14:40:33.635Z"
+  "at": "2026-12-26T15:40:17.426Z"
  },
  "window": {
   "name": "January 2027",
@@ -5159,12 +5159,12 @@
   "verdicts": []
  },
  "brief": {
-  "at": "2026-12-26T14:40:40.768Z",
+  "at": "2026-12-26T15:40:47.890Z",
   "overall": null,
   "points": [
    {
     "topic": "Transfers",
-    "text": "There are reports that Tarik Muharemovic could leave Leeds United for Barcelona.",
+    "text": "There are reports that Tarik Muharemovic could leave Leeds United, with Barcelona linked to the player.",
     "from": [
      {
       "title": "Daniel Farke makes Leeds United transfer sale admission amid Tarik Muharemovic talk",
@@ -5186,12 +5186,12 @@
    },
    {
     "topic": "Other",
-    "text": "Leeds United suffered a defeat against Aston Villa.",
+    "text": "Leeds United suffered an away defeat against Aston Villa following an own goal from Ilia Gruev.",
     "from": [
      {
-      "title": "Daniel Farke live Leeds United reaction to loss at Aston Villa and horror own goal",
-      "url": "https://www.leeds-live.co.uk/sport/leeds-united/daniel-farke-live-leeds-united-35099140",
-      "source": "Leeds Live"
+      "title": "Gruev’s comedy long-range own goal sinks Leeds as Aston Villa extend unbeaten run",
+      "url": "https://www.theguardian.com/football/2026/dec/26/aston-villa-leeds-premier-league-match-report",
+      "source": "The Guardian"
      },
      {
       "title": "Aston Villa 2 Leeds United 0: Ilia Gruev nightmare gifts Villa points in poor first-half showing",
@@ -5201,6 +5201,6 @@
     ]
    }
   ],
-  "stories": 17
+  "stories": 18
  }
 }
