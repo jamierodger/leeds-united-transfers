@@ -581,7 +581,7 @@
   }
  ],
  "moves": [],
- "updated": "2026-12-26T00:40:16.705Z",
+ "updated": "2026-12-26T01:40:17.505Z",
  "seeded": false,
  "players": [
   {
@@ -609,7 +609,7 @@
      "2 original sources, strongest: Sky Sports"
     ]
    },
-   "heat": 1.57,
+   "heat": 1.56,
    "trend": "colder",
    "days": [
     0,
@@ -683,7 +683,7 @@
      "Someone involved has denied or played it down"
     ]
    },
-   "heat": 1.17,
+   "heat": 1.15,
    "trend": "new",
    "days": [
     0,
@@ -750,7 +750,7 @@
      "4 original sources, strongest: MOT Leeds News"
     ]
    },
-   "heat": 1.16,
+   "heat": 1.15,
    "trend": "colder",
    "days": [
     0,
@@ -838,7 +838,7 @@
      "Repeated on 4 days over 62 days"
     ]
    },
-   "heat": 1.13,
+   "heat": 1.11,
    "trend": "colder",
    "days": [
     0,
@@ -926,7 +926,7 @@
      "Repeated on 3 days over 25 days"
     ]
    },
-   "heat": 0.93,
+   "heat": 0.92,
    "trend": "hotter",
    "days": [
     0,
@@ -999,7 +999,7 @@
      "3 original sources, strongest: Daily Mail"
     ]
    },
-   "heat": 0.89,
+   "heat": 0.88,
    "trend": "steady",
    "days": [
     0,
@@ -1072,7 +1072,7 @@
      "1 original source, strongest: TEAMtalk"
     ]
    },
-   "heat": 0.86,
+   "heat": 0.85,
    "trend": "new",
    "days": [
     0,
@@ -1134,7 +1134,7 @@
      "1 original source, strongest: Daily Mail"
     ]
    },
-   "heat": 0.63,
+   "heat": 0.62,
    "trend": "new",
    "days": [
     0,
@@ -3187,7 +3187,7 @@
    "auto": true,
    "status": "ok",
    "count": 0,
-   "lastOk": "2026-12-26T00:40:16.705Z",
+   "lastOk": "2026-12-26T01:40:17.505Z",
    "rating": 1,
    "change": 0,
    "judged": 0,
@@ -3202,7 +3202,7 @@
    "auto": true,
    "status": "ok",
    "count": 20,
-   "lastOk": "2026-12-26T00:40:16.705Z",
+   "lastOk": "2026-12-26T01:40:17.505Z",
    "rating": 0.85,
    "change": 0,
    "judged": 0,
@@ -3232,7 +3232,7 @@
    "auto": true,
    "status": "ok",
    "count": 10,
-   "lastOk": "2026-12-26T00:40:16.705Z",
+   "lastOk": "2026-12-26T01:40:17.505Z",
    "rating": 0.5,
    "change": 0,
    "judged": 0,
@@ -3247,7 +3247,7 @@
    "auto": true,
    "status": "ok",
    "count": 94,
-   "lastOk": "2026-12-26T00:40:16.705Z",
+   "lastOk": "2026-12-26T01:40:17.505Z",
    "rating": 0.3,
    "change": 0,
    "judged": 0,
@@ -3261,8 +3261,8 @@
    "reliability": 0.35,
    "auto": true,
    "status": "ok",
-   "count": 104,
-   "lastOk": "2026-12-26T00:40:16.705Z",
+   "count": 105,
+   "lastOk": "2026-12-26T01:40:17.505Z",
    "rating": 0.35,
    "change": 0,
    "judged": 0,
@@ -3277,7 +3277,7 @@
    "auto": true,
    "status": "ok",
    "count": 15,
-   "lastOk": "2026-12-26T00:40:16.705Z",
+   "lastOk": "2026-12-26T01:40:17.505Z",
    "rating": 0.9,
    "change": 0,
    "judged": 0,
@@ -3292,7 +3292,7 @@
    "auto": true,
    "status": "ok",
    "count": 4,
-   "lastOk": "2026-12-26T00:40:16.705Z",
+   "lastOk": "2026-12-26T01:40:17.505Z",
    "rating": 0.88,
    "change": 0,
    "judged": 0,
@@ -3307,7 +3307,7 @@
    "auto": true,
    "status": "ok",
    "count": 20,
-   "lastOk": "2026-12-26T00:40:16.705Z",
+   "lastOk": "2026-12-26T01:40:17.505Z",
    "rating": 0.85,
    "change": 0,
    "judged": 0,
@@ -3322,7 +3322,7 @@
    "auto": true,
    "status": "ok",
    "count": 25,
-   "lastOk": "2026-12-26T00:40:16.705Z",
+   "lastOk": "2026-12-26T01:40:17.505Z",
    "rating": 0.6,
    "change": 0,
    "judged": 0,
@@ -3638,7 +3638,7 @@
     }
    ]
   },
-  "checked": "2026-12-26T00:40:16.705Z",
+  "checked": "2026-12-26T01:40:17.505Z",
   "tvAt": "2026-12-25T21:40:38.571Z",
   "officials": {
    "referee": "Robert Jones",
@@ -4525,7 +4525,7 @@
     ]
    }
   ],
-  "at": "2026-12-26T00:40:16.705Z",
+  "at": "2026-12-26T01:40:17.505Z",
   "week": {
    "no": 17,
    "matches": [
@@ -4649,7 +4649,7 @@
     27,
     29
    ],
-   "at": "2026-12-26T00:40:16.705Z"
+   "at": "2026-12-26T01:40:17.505Z"
   }
  },
  "season": {
@@ -5189,7 +5189,7 @@
     "until": "8 January 2027"
    }
   ],
-  "at": "2026-12-26T00:40:16.705Z"
+  "at": "2026-12-26T01:40:17.505Z"
  },
  "window": {
   "name": "January 2027",
