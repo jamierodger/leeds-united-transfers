@@ -581,7 +581,7 @@
   }
  ],
  "moves": [],
- "updated": "2026-12-26T20:10:25.216Z",
+ "updated": "2026-12-26T21:10:17.266Z",
  "seeded": false,
  "players": [
   {
@@ -615,7 +615,7 @@
      "Repeated on 4 days over 8 days"
     ]
    },
-   "heat": 1.83,
+   "heat": 1.81,
    "trend": "steady",
    "days": [
     0,
@@ -705,7 +705,7 @@
      "2 original sources, strongest: Sky Sports"
     ]
    },
-   "heat": 1.3,
+   "heat": 1.29,
    "trend": "colder",
    "days": [
     0,
@@ -779,7 +779,7 @@
      "Someone involved has denied or played it down"
     ]
    },
-   "heat": 0.97,
+   "heat": 0.96,
    "trend": "steady",
    "days": [
     0,
@@ -846,7 +846,7 @@
      "Repeated on 4 days over 62 days"
     ]
    },
-   "heat": 0.93,
+   "heat": 0.92,
    "trend": "colder",
    "days": [
     0,
@@ -934,7 +934,7 @@
      "Repeated on 3 days over 25 days"
     ]
    },
-   "heat": 0.77,
+   "heat": 0.76,
    "trend": "hotter",
    "days": [
     0,
@@ -1007,7 +1007,7 @@
      "3 original sources, strongest: Daily Mail"
     ]
    },
-   "heat": 0.74,
+   "heat": 0.73,
    "trend": "colder",
    "days": [
     0,
@@ -1080,7 +1080,7 @@
      "1 original source, strongest: TEAMtalk"
     ]
    },
-   "heat": 0.72,
+   "heat": 0.71,
    "trend": "steady",
    "days": [
     0,
@@ -1260,7 +1260,7 @@
      "1 original source, strongest: NUFC Blog"
     ]
    },
-   "heat": 0.37,
+   "heat": 0.36,
    "trend": "new",
    "days": [
     0,
@@ -1319,7 +1319,7 @@
      "1 original source, strongest: NUFC Blog"
     ]
    },
-   "heat": 0.37,
+   "heat": 0.36,
    "trend": "new",
    "days": [
     0,
@@ -1379,7 +1379,7 @@
      "Opinion pieces only, so scored low"
     ]
    },
-   "heat": 0.31,
+   "heat": 0.3,
    "trend": "colder",
    "days": [
     0,
@@ -1484,65 +1484,6 @@
    ]
   },
   {
-   "id": "largie-ramazani",
-   "name": "Largie Ramazani",
-   "done": null,
-   "dir": "out",
-   "no": null,
-   "clubs": [
-    "Burnley"
-   ],
-   "age": 25,
-   "pos": "wide midfielder",
-   "stats": {
-    "club": "Burnley",
-    "apps": 19,
-    "goals": 6
-   },
-   "wiki": "https://en.wikipedia.org/wiki/Largie_Ramazani",
-   "verified": true,
-   "stage": "Interest",
-   "firm": [
-    "Burnley"
-   ],
-   "cred": {
-    "score": 21,
-    "label": "Long shot",
-    "why": [
-     "1 original source, strongest: MOT Leeds News"
-    ]
-   },
-   "heat": 0.26,
-   "trend": "colder",
-   "days": [
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    1,
-    0,
-    0,
-    0,
-    0
-   ],
-   "first": "2026-12-22T12:00:00.000Z",
-   "last": "2026-12-22T12:00:00.000Z",
-   "reports": [
-    {
-     "title": "What Leeds United need to know about Ramazani deal after Burnley transfer embargo",
-     "url": "https://motleedsnews.com/transfers/what-leeds-united-need-to-know-about-largie-ramazani-deal-after-burnley-transfer-embargo",
-     "source": "MOT Leeds News",
-     "origin": "MOT Leeds News",
-     "date": "2026-12-22T12:00:00.000Z"
-    }
-   ]
-  },
-  {
    "id": "ethan-ampadu",
    "name": "Ethan Ampadu",
    "done": null,
@@ -1597,6 +1538,65 @@
      "source": "MOT Leeds News",
      "origin": "talkSPORT",
      "date": "2026-12-23T13:00:00.000Z"
+    }
+   ]
+  },
+  {
+   "id": "largie-ramazani",
+   "name": "Largie Ramazani",
+   "done": null,
+   "dir": "out",
+   "no": null,
+   "clubs": [
+    "Burnley"
+   ],
+   "age": 25,
+   "pos": "wide midfielder",
+   "stats": {
+    "club": "Burnley",
+    "apps": 19,
+    "goals": 6
+   },
+   "wiki": "https://en.wikipedia.org/wiki/Largie_Ramazani",
+   "verified": true,
+   "stage": "Interest",
+   "firm": [
+    "Burnley"
+   ],
+   "cred": {
+    "score": 21,
+    "label": "Long shot",
+    "why": [
+     "1 original source, strongest: MOT Leeds News"
+    ]
+   },
+   "heat": 0.25,
+   "trend": "colder",
+   "days": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    0
+   ],
+   "first": "2026-12-22T12:00:00.000Z",
+   "last": "2026-12-22T12:00:00.000Z",
+   "reports": [
+    {
+     "title": "What Leeds United need to know about Ramazani deal after Burnley transfer embargo",
+     "url": "https://motleedsnews.com/transfers/what-leeds-united-need-to-know-about-largie-ramazani-deal-after-burnley-transfer-embargo",
+     "source": "MOT Leeds News",
+     "origin": "MOT Leeds News",
+     "date": "2026-12-22T12:00:00.000Z"
     }
    ]
   },
@@ -1718,68 +1718,6 @@
    ]
   },
   {
-   "id": "zaidu-sanusi",
-   "name": "Zaidu Sanusi",
-   "done": null,
-   "dir": "in",
-   "no": null,
-   "clubs": [
-    "FC Porto"
-   ],
-   "age": 29,
-   "pos": "left-back",
-   "stats": null,
-   "wiki": "https://en.wikipedia.org/wiki/Zaidu_Sanusi",
-   "verified": true,
-   "stage": "Interest",
-   "firm": [
-    "FC Porto"
-   ],
-   "cred": {
-    "score": 49,
-    "label": "Credible",
-    "why": [
-     "2 original sources, strongest: Record"
-    ]
-   },
-   "heat": 0.12,
-   "trend": "quiet",
-   "days": [
-    0,
-    0,
-    2,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0
-   ],
-   "first": "2026-12-15T10:36:58.000Z",
-   "last": "2026-12-15T15:32:08.000Z",
-   "reports": [
-    {
-     "title": "Player's friend confirms interest from Leeds United, Qatar and Saudi Arabia",
-     "url": "https://sportwitness.co.uk/players-friend-confirms-interest-from-leeds-united-qatar-and-saudi-arabia/",
-     "source": "Sport Witness",
-     "origin": "Footy-Africa",
-     "date": "2026-12-15T15:32:08.000Z"
-    },
-    {
-     "title": "Leeds United's transfer gamble looks to have backfired – Waited too long",
-     "url": "https://sportwitness.co.uk/leeds-uniteds-transfer-gamble-looks-to-have-backfired-waited-too-long/",
-     "source": "Sport Witness",
-     "origin": "Record",
-     "date": "2026-12-15T10:36:58.000Z"
-    }
-   ]
-  },
-  {
    "id": "mika-biereth",
    "name": "Mika Biereth",
    "done": null,
@@ -1835,6 +1773,68 @@
      "source": "Sport Witness",
      "origin": "Foot En France",
      "date": "2026-12-19T11:10:29.000Z"
+    }
+   ]
+  },
+  {
+   "id": "zaidu-sanusi",
+   "name": "Zaidu Sanusi",
+   "done": null,
+   "dir": "in",
+   "no": null,
+   "clubs": [
+    "FC Porto"
+   ],
+   "age": 29,
+   "pos": "left-back",
+   "stats": null,
+   "wiki": "https://en.wikipedia.org/wiki/Zaidu_Sanusi",
+   "verified": true,
+   "stage": "Interest",
+   "firm": [
+    "FC Porto"
+   ],
+   "cred": {
+    "score": 49,
+    "label": "Credible",
+    "why": [
+     "2 original sources, strongest: Record"
+    ]
+   },
+   "heat": 0.11,
+   "trend": "quiet",
+   "days": [
+    0,
+    0,
+    2,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "first": "2026-12-15T10:36:58.000Z",
+   "last": "2026-12-15T15:32:08.000Z",
+   "reports": [
+    {
+     "title": "Player's friend confirms interest from Leeds United, Qatar and Saudi Arabia",
+     "url": "https://sportwitness.co.uk/players-friend-confirms-interest-from-leeds-united-qatar-and-saudi-arabia/",
+     "source": "Sport Witness",
+     "origin": "Footy-Africa",
+     "date": "2026-12-15T15:32:08.000Z"
+    },
+    {
+     "title": "Leeds United's transfer gamble looks to have backfired – Waited too long",
+     "url": "https://sportwitness.co.uk/leeds-uniteds-transfer-gamble-looks-to-have-backfired-waited-too-long/",
+     "source": "Sport Witness",
+     "origin": "Record",
+     "date": "2026-12-15T10:36:58.000Z"
     }
    ]
   },
@@ -1965,6 +1965,22 @@
   }
  ],
  "news": [
+  {
+   "title": "'Shocker' Gruev own goal summed up Leeds in Villa loss, says fan",
+   "url": "https://www.bbc.co.uk/sport/football/videos/cmx22wz0r3jgo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Sport",
+   "origin": "BBC Sport",
+   "date": "2026-12-26T20:18:01.000Z",
+   "category": "Other club news"
+  },
+  {
+   "title": "Supercomputer updates Leeds & Aston Villa's European chances after Boxing Day clash",
+   "url": "https://motleedsnews.com/match/supercomputer-updates-leeds-uniteds-european-chances-after-aston-villa-defeat",
+   "source": "MOT Leeds News",
+   "origin": "MOT Leeds News",
+   "date": "2026-12-26T20:15:00.000Z",
+   "category": "Matches"
+  },
   {
    "title": "Owen Hargreaves makes ‘ridiculous’ Aston Villa shout as Leeds pay the price",
    "url": "https://motleedsnews.com/match/owen-hargreaves-makes-ridiculous-aston-villa-shout-as-leeds-united-pay-the-price",
@@ -3167,22 +3183,6 @@
    "origin": "Leeds Live",
    "date": "2026-12-21T13:58:45.000Z",
    "category": "Matches"
-  },
-  {
-   "title": "Jeff Stelling & Ally McCoist in stitches as Leeds fans clash over Man United relegation live on air",
-   "url": "https://motleedsnews.com/match/ally-mccoist-and-jeff-stelling-in-stitches-as-leeds-fans-clash-about-manchester-united-live-on-air",
-   "source": "MOT Leeds News",
-   "origin": "talkSPORT",
-   "date": "2026-12-21T12:30:00.000Z",
-   "category": "Other club news"
-  },
-  {
-   "title": "Foundation teams up with PAW Patrol Live to give local children special experience",
-   "url": "https://www.leedsunited.com/en/news/foundation-teams-up-with-paw-patrol-live-to-give-local-children-special-experience",
-   "source": "Leeds United (official)",
-   "origin": "Leeds United (official)",
-   "date": "2026-12-21T12:00:09.575Z",
-   "category": "Other club news"
   }
  ],
  "sources": [
@@ -3195,7 +3195,7 @@
    "auto": true,
    "status": "ok",
    "count": 0,
-   "lastOk": "2026-12-26T20:10:25.216Z",
+   "lastOk": "2026-12-26T21:10:17.266Z",
    "rating": 1,
    "change": 0,
    "judged": 0,
@@ -3210,7 +3210,7 @@
    "auto": true,
    "status": "ok",
    "count": 19,
-   "lastOk": "2026-12-26T20:10:25.216Z",
+   "lastOk": "2026-12-26T21:10:17.266Z",
    "rating": 0.85,
    "change": 0,
    "judged": 0,
@@ -3240,7 +3240,7 @@
    "auto": true,
    "status": "ok",
    "count": 10,
-   "lastOk": "2026-12-26T20:10:25.216Z",
+   "lastOk": "2026-12-26T21:10:17.266Z",
    "rating": 0.5,
    "change": 0,
    "judged": 0,
@@ -3254,8 +3254,8 @@
    "reliability": 0.3,
    "auto": true,
    "status": "ok",
-   "count": 92,
-   "lastOk": "2026-12-26T20:10:25.216Z",
+   "count": 90,
+   "lastOk": "2026-12-26T21:10:17.266Z",
    "rating": 0.3,
    "change": 0,
    "judged": 0,
@@ -3270,7 +3270,7 @@
    "auto": true,
    "status": "ok",
    "count": 80,
-   "lastOk": "2026-12-26T20:10:25.216Z",
+   "lastOk": "2026-12-26T21:10:17.266Z",
    "rating": 0.35,
    "change": 0,
    "judged": 0,
@@ -3284,8 +3284,8 @@
    "reliability": 0.9,
    "auto": true,
    "status": "ok",
-   "count": 17,
-   "lastOk": "2026-12-26T20:10:25.216Z",
+   "count": 18,
+   "lastOk": "2026-12-26T21:10:17.266Z",
    "rating": 0.9,
    "change": 0,
    "judged": 0,
@@ -3300,7 +3300,7 @@
    "auto": true,
    "status": "ok",
    "count": 7,
-   "lastOk": "2026-12-26T20:10:25.216Z",
+   "lastOk": "2026-12-26T21:10:17.266Z",
    "rating": 0.88,
    "change": 0,
    "judged": 0,
@@ -3315,7 +3315,7 @@
    "auto": true,
    "status": "ok",
    "count": 20,
-   "lastOk": "2026-12-26T20:10:25.216Z",
+   "lastOk": "2026-12-26T21:10:17.266Z",
    "rating": 0.85,
    "change": 0,
    "judged": 0,
@@ -3330,7 +3330,7 @@
    "auto": true,
    "status": "ok",
    "count": 25,
-   "lastOk": "2026-12-26T20:10:25.216Z",
+   "lastOk": "2026-12-26T21:10:17.266Z",
    "rating": 0.6,
    "change": 0,
    "judged": 0,
@@ -3516,7 +3516,7 @@
    "players": [],
    "from": []
   },
-  "checked": "2026-12-26T20:10:25.216Z",
+  "checked": "2026-12-26T21:10:17.266Z",
   "tvAt": "2026-12-26T18:10:17.609Z",
   "officials": {
    "referee": "Tom Bramall",
@@ -4396,7 +4396,7 @@
     ]
    }
   ],
-  "at": "2026-12-26T20:10:25.216Z",
+  "at": "2026-12-26T21:10:17.266Z",
   "week": {
    "no": 17,
    "matches": [
@@ -5029,7 +5029,7 @@
     "until": "8 January 2027"
    }
   ],
-  "at": "2026-12-26T20:10:25.216Z"
+  "at": "2026-12-26T21:10:17.266Z"
  },
  "window": {
   "name": "January 2027",
@@ -5186,50 +5186,18 @@
   "verdicts": []
  },
  "brief": {
-  "at": "2026-12-26T20:10:31.387Z",
-  "overall": "Leeds United lost 2-0 to Aston Villa on Boxing Day.",
+  "at": "2026-12-26T21:10:21.029Z",
+  "overall": null,
   "points": [
    {
-    "topic": "Transfers",
-    "text": "Daniel Farke has admitted Leeds are looking to sell Tarik Muharemović, who is linked with Barcelona.",
-    "from": [
-     {
-      "title": "Daniel Farke makes Leeds United transfer sale admission amid Tarik Muharemovic talk",
-      "url": "https://www.leeds-live.co.uk/sport/leeds-united/daniel-farke-makes-leeds-united-35098875",
-      "source": "Leeds Live"
-     }
-    ]
-   },
-   {
     "topic": "Other",
-    "text": "Ilia Gruev scored a calamitous own goal in the defeat to Aston Villa.",
+    "text": "Leeds United head coach Daniel Farke has given his reaction to the defeat at Aston Villa.",
     "from": [
-     {
-      "title": "'Absolute calamity' - where does Gruev rank in list of shocking own goals?",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cmvggpk43q1vo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Sport"
-     },
      {
       "title": "‘Heartbroken’ - Daniel Farke gives reaction to calamitous Ilia Gruev own goal in Leeds United defeat",
       "url": "https://www.leeds-live.co.uk/sport/leeds-united/heartbroken-daniel-farke-gives-reaction-35107135",
       "source": "Leeds Live"
      },
-     {
-      "title": "Gruev’s comedy long-range own goal sinks Leeds as Aston Villa extend unbeaten run",
-      "url": "https://www.theguardian.com/football/2026/dec/26/aston-villa-leeds-premier-league-match-report",
-      "source": "The Guardian"
-     },
-     {
-      "title": "Aston Villa 2 Leeds United 0: Ilia Gruev nightmare gifts Villa points in poor first-half showing",
-      "url": "https://www.yorkshireeveningpost.co.uk/sport/football/leeds-united/leeds-united-aston-villa-report-goals-highlights-9527261",
-      "source": "Yorkshire Evening Post"
-     }
-    ]
-   },
-   {
-    "topic": "Other",
-    "text": "Daniel Farke said the game got away from Leeds after the own goal.",
-    "from": [
      {
       "title": "Daniel Farke admission on Leeds United defeat to Aston Villa with Ilia Gruev own goal take and reality",
       "url": "https://www.yorkshireeveningpost.co.uk/sport/football/leeds-united/leeds-united-daniel-farke-aston-villa-ilia-gruev-9527478",
@@ -5244,21 +5212,26 @@
    },
    {
     "topic": "Other",
-    "text": "James Justin said Leeds United refused to play the blame game after the loss.",
+    "text": "Leeds United defender Ilia Gruev scored a comedy own goal that gifted Aston Villa the win.",
     "from": [
      {
-      "title": "\"It got away from us\" James Justin's thoughts on defeat at Villa Park",
-      "url": "https://www.leedsunited.com/en/news/it-got-away-from-us-james-justins-thoughts-on-defeat-at-villa-park",
-      "source": "Leeds United (official)"
+      "title": "'Absolute calamity' - where does Gruev rank in list of shocking own goals?",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cmvggpk43q1vo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport"
      },
      {
-      "title": "James Justin refuses to play blame game after Leeds United lose to Aston Villa",
-      "url": "https://www.leedsunited.com/en/news/james-justin-refuses-to-play-blame-game-after-leeds-united-lose-to-aston-villa",
-      "source": "Leeds United (official)"
+      "title": "Gruev’s comedy long-range own goal sinks Leeds as Aston Villa extend unbeaten run",
+      "url": "https://www.theguardian.com/football/2026/dec/26/aston-villa-leeds-premier-league-match-report",
+      "source": "The Guardian"
+     },
+     {
+      "title": "Aston Villa 2 Leeds United 0: Ilia Gruev nightmare gifts Villa points in poor first-half showing",
+      "url": "https://www.yorkshireeveningpost.co.uk/sport/football/leeds-united/leeds-united-aston-villa-report-goals-highlights-9527261",
+      "source": "Yorkshire Evening Post"
      }
     ]
    }
   ],
-  "stories": 16
+  "stories": 17
  }
 }
