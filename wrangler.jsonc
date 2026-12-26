@@ -4,12 +4,12 @@
   "name": "leeds-united-transfers",
   "main": "worker/index.js",
   "compatibility_date": "2026-12-01",
-  "assets": { "directory": "./public", "binding": "ASSETS", "run_worker_first": ["/ai/*", "/votes/*"] },
-  // Fan votes: one small counter per match, on the free plan.
-  "durable_objects": { "bindings": [{ "name": "VOTES", "class_name": "Votes" }] },
-  "migrations": [{ "tag": "v1", "new_sqlite_classes": ["Votes"] }],
+  "assets": { "directory": "./public", "binding": "ASSETS", "run_worker_first": ["/ai/*", "/votes/*", "/alerts/*"] },
+  // Fan votes: one small counter per match. Phone alerts: one list of devices. Both on the free plan.
+  "durable_objects": { "bindings": [{ "name": "VOTES", "class_name": "Votes" }, { "name": "ALERTS", "class_name": "Alerts" }] },
+  "migrations": [{ "tag": "v1", "new_sqlite_classes": ["Votes"] }, { "tag": "v2", "new_sqlite_classes": ["Alerts"] }],
   "ai": { "binding": "AI" },
-  // The timer (UTC). It tries twice an hour, and skips if the news was checked in the last 45 minutes.
-  "triggers": { "crons": ["10,40 * * * *"] },
+  // The timer (UTC). Every 5 minutes it looks for new alerts. At 10 and 40 past it also starts the news update, and skips if the news was checked in the last 45 minutes.
+  "triggers": { "crons": ["*/5 * * * *"] },
   "observability": { "enabled": true }
 }

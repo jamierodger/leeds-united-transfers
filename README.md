@@ -13,7 +13,7 @@ It checks the news at start-up and every 3 hours while it is running.
 2. Under **Actions**, run "Update Leeds news" once. After that it runs about every hour and saves `public/data.json`.
 3. In Cloudflare, open Workers & Pages, create an application and import this repository. Leave the build command empty and the deploy command as `npx wrangler deploy`. `wrangler.jsonc` does the rest.
 
-Each saved update makes Cloudflare publish the new version. Special interest ticks are kept in each visitor's own browser.
+Each saved update makes Cloudflare publish the new version. Settings are kept in each visitor's own browser.
 
 ## Put it on a phone
 Open the online address on the phone.
@@ -34,7 +34,7 @@ Every run compares the official squad page, finished deals in the news, and Wiki
 - Shirt numbers, positions and loan clubs come from Wikipedia. One edit there can never add a player.
 
 ## The timer
-GitHub delays or skips many timed runs, so Cloudflare starts the update instead (`tick` in `worker/index.js`, times in `wrangler.jsonc`). It needs a GitHub fine-grained key, limited to this repository with **Actions: read and write**, saved in Cloudflare as a secret called `GITHUB_KEY`. Renew it before it expires. GitHub's own timer stays on as a backup.
+GitHub delays or skips many timed runs, so Cloudflare starts the update instead, at 10 and 40 minutes past each hour (`tick` in `worker/index.js`, times in `wrangler.jsonc`). It needs a GitHub fine-grained key, limited to this repository with **Actions: read and write**, saved in Cloudflare as a secret called `GITHUB_KEY`. Renew it before it expires. GitHub's own timer stays on as a backup.
 
 ## Match day
 - **Fixtures** come from the official Leeds site.
@@ -43,6 +43,10 @@ GitHub delays or skips many timed runs, so Cloudflare starts the update instead 
 - **TV**: channels from Live Football On TV's Leeds page, read every six hours.
 - **Referee**: the Premier League's weekly list, then the club's own article. His Leeds record comes from Football-Data.co.uk's results files.
 - **Fan votes**: `worker/votes.js` keeps one small counter per match in a Cloudflare Durable Object (free plan). It stores a random device number and the vote, nothing else. Predictions shut at kick-off; man of the match opens 1 hour 45 minutes after it.
+
+## Settings and alerts
+- **Settings** (text size, colours, opening tab, lowest score to show, topics, sources, hide scores, followed players, what has been read) are kept in the visitor's own browser with `localStorage`. They do not move between devices, and start again if the app's web address changes.
+- **Phone alerts** are off until someone turns them on. `worker/alerts.js` keeps each phone's push address and chosen types in a Cloudflare Durable Object (free plan), makes its own signing key the first time, and looks for news every 5 minutes. Turning alerts off deletes the address. Nothing but kick-off reminders is sent between 10pm and 8am. On iPhone the app must be on the Home Screen.
 
 ## Transfer window and track record
 
