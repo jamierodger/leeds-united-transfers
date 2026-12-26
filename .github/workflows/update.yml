@@ -13,6 +13,7 @@ jobs:
     timeout-minutes: 10
     steps:
       - uses: actions/checkout@v4
+        with: { ref: '${{ github.ref_name }}' }   # the newest copy, even if this run waited behind another one
       - name: Skip if the last check was under 40 minutes ago
         id: due
         run: |
@@ -31,4 +32,13 @@ jobs:
           git config user.name "news-bot"
           git config user.email "actions@users.noreply.github.com"
           git add data/state.json public/data.json
-          git diff --cached --quiet || (git commit -m "Update news" && git push)
+          git diff --cached --quiet && exit 0
+          git commit -m "Update news"
+          for try in 1 2 3; do
+            git push && exit 0
+            git fetch origin "$GITHUB_REF_NAME"
+            # Another run saved newer news first: keep that. Anything else, such as a code change: add this update on top.
+            if ! git diff --quiet HEAD~1 FETCH_HEAD -- data/state.json public/data.json; then echo "Newer news is already saved"; exit 0; fi
+            git rebase FETCH_HEAD
+          done
+          exit 1
