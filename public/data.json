@@ -556,7 +556,7 @@
    "age": 27,
    "stats": {
     "club": "Hamburger SV",
-    "apps": 10,
+    "apps": 11,
     "goals": 1
    },
    "wiki": "https://en.wikipedia.org/wiki/Sebastiaan_Bornauw",
@@ -581,7 +581,7 @@
   }
  ],
  "moves": [],
- "updated": "2026-12-26T10:30:00.823Z",
+ "updated": "2026-12-26T11:40:18.384Z",
  "seeded": false,
  "players": [
   {
@@ -615,7 +615,7 @@
      "Repeated on 4 days over 8 days"
     ]
    },
-   "heat": 2.01,
+   "heat": 1.98,
    "trend": "steady",
    "days": [
     0,
@@ -626,8 +626,8 @@
     0,
     1,
     0,
-    0,
-    2,
+    1,
+    1,
     2,
     0,
     0,
@@ -705,7 +705,7 @@
      "2 original sources, strongest: Sky Sports"
     ]
    },
-   "heat": 1.43,
+   "heat": 1.41,
    "trend": "colder",
    "days": [
     0,
@@ -779,8 +779,8 @@
      "Someone involved has denied or played it down"
     ]
    },
-   "heat": 1.06,
-   "trend": "new",
+   "heat": 1.05,
+   "trend": "steady",
    "days": [
     0,
     0,
@@ -792,8 +792,8 @@
     0,
     0,
     0,
-    0,
-    2,
+    1,
+    1,
     0,
     0
    ],
@@ -846,20 +846,20 @@
      "Repeated on 4 days over 62 days"
     ]
    },
-   "heat": 1.02,
+   "heat": 1.01,
    "trend": "colder",
    "days": [
     0,
     0,
     0,
-    0,
-    1,
-    0,
     1,
     0,
     0,
+    1,
     0,
-    2,
+    0,
+    1,
+    1,
     0,
     0,
     0
@@ -934,7 +934,7 @@
      "Repeated on 3 days over 25 days"
     ]
    },
-   "heat": 0.84,
+   "heat": 0.83,
    "trend": "hotter",
    "days": [
     0,
@@ -1007,7 +1007,7 @@
      "3 original sources, strongest: Daily Mail"
     ]
    },
-   "heat": 0.81,
+   "heat": 0.8,
    "trend": "steady",
    "days": [
     0,
@@ -1080,7 +1080,7 @@
      "1 original source, strongest: TEAMtalk"
     ]
    },
-   "heat": 0.79,
+   "heat": 0.78,
    "trend": "new",
    "days": [
     0,
@@ -1156,8 +1156,8 @@
     0,
     0,
     0,
-    0,
     1,
+    0,
     0
    ],
    "first": "2026-12-24T11:00:30.000Z",
@@ -1201,7 +1201,7 @@
      "1 original source, strongest: Tuttosport"
     ]
    },
-   "heat": 0.46,
+   "heat": 0.45,
    "trend": "new",
    "days": [
     0,
@@ -1379,7 +1379,7 @@
      "Opinion pieces only, so scored low"
     ]
    },
-   "heat": 0.34,
+   "heat": 0.33,
    "trend": "new",
    "days": [
     0,
@@ -1484,64 +1484,6 @@
    ]
   },
   {
-   "id": "ethan-ampadu",
-   "name": "Ethan Ampadu",
-   "done": null,
-   "dir": "out",
-   "no": 4,
-   "clubs": [
-    "Chelsea"
-   ],
-   "age": 26,
-   "pos": "defensive midfielder",
-   "stats": {
-    "club": "Leeds United",
-    "apps": 120,
-    "goals": 1
-   },
-   "wiki": "https://en.wikipedia.org/wiki/Ethan_Ampadu",
-   "verified": true,
-   "stage": "Interest",
-   "firm": [],
-   "cred": {
-    "score": 10,
-    "label": "Long shot",
-    "why": [
-     "1 original source, strongest: talkSPORT",
-     "Opinion pieces only, so scored low"
-    ]
-   },
-   "heat": 0.28,
-   "trend": "new",
-   "days": [
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    1,
-    0,
-    0
-   ],
-   "first": "2026-12-23T13:00:00.000Z",
-   "last": "2026-12-23T13:00:00.000Z",
-   "reports": [
-    {
-     "title": "View: Leeds player would be crazy to consider Chelsea move in January after Rory Jennings claim",
-     "url": "https://motleedsnews.com/transfers/why-leeds-and-ethan-ampadu-would-be-crazy-to-entertain-chelsea-fans-interest-this-january",
-     "source": "MOT Leeds News",
-     "origin": "talkSPORT",
-     "date": "2026-12-23T13:00:00.000Z"
-    }
-   ]
-  },
-  {
    "id": "largie-ramazani",
    "name": "Largie Ramazani",
    "done": null,
@@ -1597,6 +1539,64 @@
      "source": "MOT Leeds News",
      "origin": "MOT Leeds News",
      "date": "2026-12-22T12:00:00.000Z"
+    }
+   ]
+  },
+  {
+   "id": "ethan-ampadu",
+   "name": "Ethan Ampadu",
+   "done": null,
+   "dir": "out",
+   "no": 4,
+   "clubs": [
+    "Chelsea"
+   ],
+   "age": 26,
+   "pos": "defensive midfielder",
+   "stats": {
+    "club": "Leeds United",
+    "apps": 120,
+    "goals": 1
+   },
+   "wiki": "https://en.wikipedia.org/wiki/Ethan_Ampadu",
+   "verified": true,
+   "stage": "Interest",
+   "firm": [],
+   "cred": {
+    "score": 10,
+    "label": "Long shot",
+    "why": [
+     "1 original source, strongest: talkSPORT",
+     "Opinion pieces only, so scored low"
+    ]
+   },
+   "heat": 0.27,
+   "trend": "new",
+   "days": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0
+   ],
+   "first": "2026-12-23T13:00:00.000Z",
+   "last": "2026-12-23T13:00:00.000Z",
+   "reports": [
+    {
+     "title": "View: Leeds player would be crazy to consider Chelsea move in January after Rory Jennings claim",
+     "url": "https://motleedsnews.com/transfers/why-leeds-and-ethan-ampadu-would-be-crazy-to-entertain-chelsea-fans-interest-this-january",
+     "source": "MOT Leeds News",
+     "origin": "talkSPORT",
+     "date": "2026-12-23T13:00:00.000Z"
     }
    ]
   },
@@ -1718,65 +1718,6 @@
    ]
   },
   {
-   "id": "mika-biereth",
-   "name": "Mika Biereth",
-   "done": null,
-   "dir": "in",
-   "no": null,
-   "clubs": [
-    "Monaco"
-   ],
-   "age": 23,
-   "pos": "striker",
-   "stats": {
-    "club": "Monaco",
-    "apps": 51,
-    "goals": 15
-   },
-   "wiki": "https://en.wikipedia.org/wiki/Mika_Biereth",
-   "verified": true,
-   "stage": "Interest",
-   "firm": [
-    "Monaco"
-   ],
-   "cred": {
-    "score": 16,
-    "label": "Long shot",
-    "why": [
-     "1 original source, strongest: Foot En France"
-    ]
-   },
-   "heat": 0.13,
-   "trend": "colder",
-   "days": [
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    1,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0
-   ],
-   "first": "2026-12-19T11:10:29.000Z",
-   "last": "2026-12-19T11:10:29.000Z",
-   "reports": [
-    {
-     "title": "Fulham have 'sounded out' return – Cottagers can beat Leeds United and Bournemouth",
-     "url": "https://sportwitness.co.uk/fulham-have-sounded-out-return-cottagers-can-beat-leeds-united-and-bournemouth/",
-     "source": "Sport Witness",
-     "origin": "Foot En France",
-     "date": "2026-12-19T11:10:29.000Z"
-    }
-   ]
-  },
-  {
    "id": "zaidu-sanusi",
    "name": "Zaidu Sanusi",
    "done": null,
@@ -1806,8 +1747,8 @@
    "days": [
     0,
     0,
-    0,
-    2,
+    1,
+    1,
     0,
     0,
     0,
@@ -1835,6 +1776,65 @@
      "source": "Sport Witness",
      "origin": "Record",
      "date": "2026-12-15T10:36:58.000Z"
+    }
+   ]
+  },
+  {
+   "id": "mika-biereth",
+   "name": "Mika Biereth",
+   "done": null,
+   "dir": "in",
+   "no": null,
+   "clubs": [
+    "Monaco"
+   ],
+   "age": 23,
+   "pos": "striker",
+   "stats": {
+    "club": "Monaco",
+    "apps": 51,
+    "goals": 15
+   },
+   "wiki": "https://en.wikipedia.org/wiki/Mika_Biereth",
+   "verified": true,
+   "stage": "Interest",
+   "firm": [
+    "Monaco"
+   ],
+   "cred": {
+    "score": 16,
+    "label": "Long shot",
+    "why": [
+     "1 original source, strongest: Foot En France"
+    ]
+   },
+   "heat": 0.12,
+   "trend": "colder",
+   "days": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "first": "2026-12-19T11:10:29.000Z",
+   "last": "2026-12-19T11:10:29.000Z",
+   "reports": [
+    {
+     "title": "Fulham have 'sounded out' return – Cottagers can beat Leeds United and Bournemouth",
+     "url": "https://sportwitness.co.uk/fulham-have-sounded-out-return-cottagers-can-beat-leeds-united-and-bournemouth/",
+     "source": "Sport Witness",
+     "origin": "Foot En France",
+     "date": "2026-12-19T11:10:29.000Z"
     }
    ]
   },
@@ -1965,6 +1965,46 @@
   }
  ],
  "news": [
+  {
+   "title": "Aston Villa v Leeds United: Premier League – live",
+   "url": "https://www.theguardian.com/football/live/2026/dec/26/aston-villa-v-leeds-united-premier-league-live",
+   "source": "The Guardian",
+   "origin": "The Guardian",
+   "date": "2026-12-26T11:29:25.000Z",
+   "category": "Matches"
+  },
+  {
+   "title": "Leeds United team news vs Aston Villa with decision taken on three injury doubts & Ethan Ampadu replacement",
+   "url": "https://www.yorkshireeveningpost.co.uk/sport/football/leeds-united/leeds-united-team-news-aston-villa-9527209",
+   "source": "Yorkshire Evening Post",
+   "origin": "Yorkshire Evening Post",
+   "date": "2026-12-26T11:18:05.000Z",
+   "category": "Injuries and team news"
+  },
+  {
+   "title": "Aston Villa vs Leeds team news LIVE!",
+   "url": "https://www.skysports.com/football/aston-villa-vs-leeds-united/live/559604",
+   "source": "Sky Sports",
+   "origin": "Sky Sports",
+   "date": "2026-12-26T11:00:00.000Z",
+   "category": "Injuries and team news"
+  },
+  {
+   "title": "Aston Villa vs Leeds United live goals and match updates from Villa Park in Boxing Day clash",
+   "url": "https://www.leeds-live.co.uk/sport/leeds-united/aston-villa-vs-leeds-live-35099046",
+   "source": "Leeds Live",
+   "origin": "Leeds Live",
+   "date": "2026-12-26T10:55:04.000Z",
+   "category": "Matches"
+  },
+  {
+   "title": "Leeds United star surprises shoppers at popular store",
+   "url": "https://www.leeds-live.co.uk/best-in-leeds/whats-on-news/leeds-united-star-surprises-shoppers-35098514",
+   "source": "Leeds Live",
+   "origin": "Leeds Live",
+   "date": "2026-12-26T10:17:49.000Z",
+   "category": "Other club news"
+  },
   {
    "title": "View: Leeds best cult heroes of last 10 years, ft midfielder who kick-started Bielsa era",
    "url": "https://motleedsnews.com/match/leeds-uniteds-best-cult-heroes-of-the-last-10-years-including-midfielder-who-kick-started-marcelo-bielsa-era",
@@ -3143,46 +3183,6 @@
    "origin": "MOT Leeds News",
    "date": "2026-12-20T07:00:00.000Z",
    "category": "Matches"
-  },
-  {
-   "title": "Leeds United’s Christmas wish underpinned by delicate Dominic Calvert-Lewin truth after Fulham brace",
-   "url": "https://www.leeds-live.co.uk/sport/leeds-united/leeds-uniteds-christmas-wish-underpinned-35080046",
-   "source": "Leeds Live",
-   "origin": "Leeds Live",
-   "date": "2026-12-20T07:00:00.000Z",
-   "category": "Other club news"
-  },
-  {
-   "title": "'My Goodness' - Mark Chapman reacts to 'Phenomenal' DCL footage in Leeds win vs Fulham on MOTD",
-   "url": "https://motleedsnews.com/match/mark-chapman-reacts-to-phenomenal-calvert-lewin-footage-in-leeds-win-vs-fulham-on-motd-my-goodness",
-   "source": "MOT Leeds News",
-   "origin": "MOT Leeds News",
-   "date": "2026-12-20T06:29:27.000Z",
-   "category": "Matches"
-  },
-  {
-   "title": "Daniel Farke gives firm view on Fulham red card after his Leeds United second half worry",
-   "url": "https://www.leeds-live.co.uk/sport/leeds-united/daniel-farke-gives-firm-view-35079953",
-   "source": "Leeds Live",
-   "origin": "Leeds Live",
-   "date": "2026-12-20T05:00:00.000Z",
-   "category": "Other club news"
-  },
-  {
-   "title": "Daniel Farke's 'fear' during Leeds win over Fulham and Nico Elvedi decision",
-   "url": "https://www.leedsunited.com/en/news/daniel-farkes-fear-during-leeds-win-over-fulham-and-nico-elvedi-decision",
-   "source": "Leeds United (official)",
-   "origin": "Leeds United (official)",
-   "date": "2026-12-20T01:45:45.612Z",
-   "category": "Other club news"
-  },
-  {
-   "title": "\"Something special is happening\" James reflects on Fulham win",
-   "url": "https://www.leedsunited.com/en/news/something-special-is-happening-james-reflects-on-fulham-win-at-elland-road",
-   "source": "Leeds United (official)",
-   "origin": "Leeds United (official)",
-   "date": "2026-12-20T01:42:36.833Z",
-   "category": "Other club news"
   }
  ],
  "sources": [
@@ -3195,7 +3195,7 @@
    "auto": true,
    "status": "ok",
    "count": 0,
-   "lastOk": "2026-12-26T10:30:00.823Z",
+   "lastOk": "2026-12-26T11:40:18.384Z",
    "rating": 1,
    "change": 0,
    "judged": 0,
@@ -3210,7 +3210,7 @@
    "auto": true,
    "status": "ok",
    "count": 20,
-   "lastOk": "2026-12-26T10:30:00.823Z",
+   "lastOk": "2026-12-26T11:40:18.384Z",
    "rating": 0.85,
    "change": 0,
    "judged": 0,
@@ -3240,7 +3240,7 @@
    "auto": true,
    "status": "ok",
    "count": 10,
-   "lastOk": "2026-12-26T10:30:00.823Z",
+   "lastOk": "2026-12-26T11:40:18.384Z",
    "rating": 0.5,
    "change": 0,
    "judged": 0,
@@ -3255,7 +3255,7 @@
    "auto": true,
    "status": "ok",
    "count": 95,
-   "lastOk": "2026-12-26T10:30:00.823Z",
+   "lastOk": "2026-12-26T11:40:18.384Z",
    "rating": 0.3,
    "change": 0,
    "judged": 0,
@@ -3269,8 +3269,8 @@
    "reliability": 0.35,
    "auto": true,
    "status": "ok",
-   "count": 103,
-   "lastOk": "2026-12-26T10:30:00.823Z",
+   "count": 99,
+   "lastOk": "2026-12-26T11:40:18.384Z",
    "rating": 0.35,
    "change": 0,
    "judged": 0,
@@ -3285,7 +3285,7 @@
    "auto": true,
    "status": "ok",
    "count": 15,
-   "lastOk": "2026-12-26T10:30:00.823Z",
+   "lastOk": "2026-12-26T11:40:18.384Z",
    "rating": 0.9,
    "change": 0,
    "judged": 0,
@@ -3300,7 +3300,7 @@
    "auto": true,
    "status": "ok",
    "count": 6,
-   "lastOk": "2026-12-26T10:30:00.823Z",
+   "lastOk": "2026-12-26T11:40:18.384Z",
    "rating": 0.88,
    "change": 0,
    "judged": 0,
@@ -3315,7 +3315,7 @@
    "auto": true,
    "status": "ok",
    "count": 20,
-   "lastOk": "2026-12-26T10:30:00.823Z",
+   "lastOk": "2026-12-26T11:40:18.384Z",
    "rating": 0.85,
    "change": 0,
    "judged": 0,
@@ -3330,7 +3330,7 @@
    "auto": true,
    "status": "ok",
    "count": 25,
-   "lastOk": "2026-12-26T10:30:00.823Z",
+   "lastOk": "2026-12-26T11:40:18.384Z",
    "rating": 0.6,
    "change": 0,
    "judged": 0,
@@ -3598,8 +3598,8 @@
      "why": null,
      "source": "Aston Villa (official)",
      "official": true,
-     "url": "https://www.avfc.co.uk/news/2026/december/26/prematch-boxing-day-in-b6/",
-     "date": "2026-12-26T07:40:15.463Z"
+     "url": "https://www.avfc.co.uk/news/2026/december/26/prematch-villa-v-leeds-team-news/",
+     "date": "2026-12-26T11:40:18.384Z"
     },
     {
      "name": "Amadou Onana",
@@ -3631,6 +3631,13 @@
    ],
    "from": [
     {
+     "title": "Three changes to face Leeds",
+     "url": "https://www.avfc.co.uk/news/2026/december/26/prematch-villa-v-leeds-team-news/",
+     "source": "Aston Villa (official)",
+     "date": "2026-12-26T11:40:18.384Z",
+     "official": true
+    },
+    {
      "title": "Boxing Day in B6",
      "url": "https://www.avfc.co.uk/news/2026/december/26/prematch-boxing-day-in-b6/",
      "source": "Aston Villa (official)",
@@ -3639,8 +3646,8 @@
     }
    ]
   },
-  "checked": "2026-12-26T10:30:00.823Z",
-  "tvAt": "2026-12-26T04:40:20.498Z",
+  "checked": "2026-12-26T11:40:18.384Z",
+  "tvAt": "2026-12-26T11:40:18.384Z",
   "officials": {
    "referee": "Rob Jones",
    "var": "Paul Tierney",
@@ -4526,7 +4533,7 @@
     ]
    }
   ],
-  "at": "2026-12-26T10:30:00.823Z",
+  "at": "2026-12-26T11:40:18.384Z",
   "week": {
    "no": 17,
    "matches": [
@@ -4650,7 +4657,7 @@
     27,
     29
    ],
-   "at": "2026-12-26T10:30:00.823Z"
+   "at": "2026-12-26T11:40:18.384Z"
   }
  },
  "season": {
@@ -5110,7 +5117,7 @@
     "age": 27,
     "stats": {
      "club": "Hamburger SV",
-     "apps": 10,
+     "apps": 11,
      "goals": 1
     },
     "wiki": "https://en.wikipedia.org/wiki/Sebastiaan_Bornauw"
@@ -5190,7 +5197,7 @@
     "until": "8 January 2027"
    }
   ],
-  "at": "2026-12-26T10:30:00.823Z"
+  "at": "2026-12-26T11:40:18.384Z"
  },
  "window": {
   "name": "January 2027",
@@ -5347,12 +5354,12 @@
   "verdicts": []
  },
  "brief": {
-  "at": "2026-12-26T09:40:34.585Z",
+  "at": "2026-12-26T11:40:25.784Z",
   "overall": null,
   "points": [
    {
     "topic": "Transfers",
-    "text": "There are reports that Tarik Muharemovic could leave the club, with interest from Barcelona.",
+    "text": "There are reports that Tarik Muharemovic could leave the club, with Barcelona linked to the player.",
     "from": [
      {
       "title": "Daniel Farke makes Leeds United transfer sale admission amid Tarik Muharemovic talk",
@@ -5362,8 +5369,19 @@
     ]
    },
    {
+    "topic": "Transfers",
+    "text": "Wilfried Gnonto is finding form during his loan spell at Fiorentina, with considerations being made regarding a permanent deal.",
+    "from": [
+     {
+      "title": "Leeds United man earning trust of manager and fans – ‘Grit and personality’ can hand Whites money",
+      "url": "https://sportwitness.co.uk/leeds-united-man-earning-trust-of-manager-and-fans-grit-and-personality-can-hand-whites-money/",
+      "source": "Sport Witness"
+     }
+    ]
+   },
+   {
     "topic": "Other",
-    "text": "The squad is preparing for an upcoming Premier League match against Aston Villa.",
+    "text": "The squad is preparing for a trip to Villa Park following their festive schedule.",
     "from": [
      {
       "title": "‘Everything is possible’: Returning Leeds United star’s exciting European message ahead of Aston Villa trip",
@@ -5379,17 +5397,6 @@
       "title": "‘Christmas is never cancelled’: How Leeds United stars are spending Christmas Day with Aston Villa in sight",
       "url": "https://www.yorkshireeveningpost.co.uk/sport/football/leeds-united/leeds-united-christmas-day-aston-villa-9525337",
       "source": "Yorkshire Evening Post"
-     }
-    ]
-   },
-   {
-    "topic": "Other",
-    "text": "Wilfried Gnonto is finding form during his loan spell at Fiorentina.",
-    "from": [
-     {
-      "title": "Leeds United man earning trust of manager and fans – ‘Grit and personality’ can hand Whites money",
-      "url": "https://sportwitness.co.uk/leeds-united-man-earning-trust-of-manager-and-fans-grit-and-personality-can-hand-whites-money/",
-      "source": "Sport Witness"
      }
     ]
    }

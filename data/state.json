@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T10:30:00.823Z",
+ "updated": "2026-12-26T11:40:18.384Z",
  "reports": [
   {
    "title": "Leeds United in line for unexpected capital gain – Transfer cash boost for Whites",
@@ -3722,6 +3722,56 @@
    "category": "Other club news",
    "opinion": true,
    "players": []
+  },
+  {
+   "title": "Aston Villa vs Leeds team news LIVE!",
+   "url": "https://www.skysports.com/football/aston-villa-vs-leeds-united/live/559604",
+   "source": "Sky Sports",
+   "origin": "Sky Sports",
+   "date": "2026-12-26T11:00:00.000Z",
+   "category": "Injuries and team news",
+   "opinion": false,
+   "players": []
+  },
+  {
+   "title": "Leeds United team news vs Aston Villa with decision taken on three injury doubts & Ethan Ampadu replacement",
+   "url": "https://www.yorkshireeveningpost.co.uk/sport/football/leeds-united/leeds-united-team-news-aston-villa-9527209",
+   "source": "Yorkshire Evening Post",
+   "origin": "Yorkshire Evening Post",
+   "date": "2026-12-26T11:18:05.000Z",
+   "category": "Injuries and team news",
+   "opinion": false,
+   "players": []
+  },
+  {
+   "title": "Aston Villa v Leeds United: Premier League – live",
+   "url": "https://www.theguardian.com/football/live/2026/dec/26/aston-villa-v-leeds-united-premier-league-live",
+   "source": "The Guardian",
+   "origin": "The Guardian",
+   "date": "2026-12-26T11:29:25.000Z",
+   "category": "Matches",
+   "opinion": false,
+   "players": []
+  },
+  {
+   "title": "Aston Villa vs Leeds United live goals and match updates from Villa Park in Boxing Day clash",
+   "url": "https://www.leeds-live.co.uk/sport/leeds-united/aston-villa-vs-leeds-live-35099046",
+   "source": "Leeds Live",
+   "origin": "Leeds Live",
+   "date": "2026-12-26T10:55:04.000Z",
+   "category": "Matches",
+   "opinion": false,
+   "players": []
+  },
+  {
+   "title": "Leeds United star surprises shoppers at popular store",
+   "url": "https://www.leeds-live.co.uk/best-in-leeds/whats-on-news/leeds-united-star-surprises-shoppers-35098514",
+   "source": "Leeds Live",
+   "origin": "Leeds Live",
+   "date": "2026-12-26T10:17:49.000Z",
+   "category": "Other club news",
+   "opinion": false,
+   "players": []
   }
  ],
  "players": {
@@ -3762,8 +3812,7 @@
     "club": "Leeds United",
     "apps": 75,
     "goals": 0
-   },
-   "known": true
+   }
   },
   "mateo-joseph": {
    "name": "Mateo Joseph",
@@ -3959,8 +4008,7 @@
     "club": "Leeds United",
     "apps": 16,
     "goals": 0
-   },
-   "known": true
+   }
   },
   "joe-rodon": {
    "name": "Joe Rodon",
@@ -4179,7 +4227,7 @@
    "parent": null,
    "stats": {
     "club": "Hamburger SV",
-    "apps": 10,
+    "apps": 11,
     "goals": 1
    }
   },
@@ -4316,131 +4364,131 @@
  },
  "lookups": {
   "james trafford": {
-   "at": 1798209262487,
+   "at": 1798285218384,
    "id": "james-trafford"
   },
   "jayden bogle": {
-   "at": 1798209262487,
+   "at": 1798285218384,
    "id": "jayden-bogle"
   },
   "gabriel gudmundsson": {
-   "at": 1798209262487,
+   "at": 1798285218384,
    "id": "gabriel-gudmundsson"
   },
   "ethan ampadu": {
-   "at": 1798209262487,
+   "at": 1798285218384,
    "id": "ethan-ampadu"
   },
   "tarik muharemovic": {
-   "at": 1798209262487,
+   "at": 1798285218384,
    "id": "tarik-muharemovic"
   },
   "joe rodon": {
-   "at": 1798209262487,
+   "at": 1798285218384,
    "id": "joe-rodon"
   },
   "daniel james": {
-   "at": 1798209262487,
+   "at": 1798285218384,
    "id": "daniel-james"
   },
   "sean longstaff": {
-   "at": 1798209262487,
+   "at": 1798285218384,
    "id": "sean-longstaff"
   },
   "dominic calvert lewin": {
-   "at": 1798209262487,
+   "at": 1798285218384,
    "id": "dominic-calvert-lewin"
   },
   "harry wilson": {
-   "at": 1798209262487,
+   "at": 1798285218384,
    "id": "harry-wilson"
   },
   "brenden aaronson": {
-   "at": 1798209262487,
+   "at": 1798285218384,
    "id": "brenden-aaronson"
   },
   "lukas nmecha": {
-   "at": 1798209262487,
+   "at": 1798285218384,
    "id": "lukas-nmecha"
   },
   "jaka bijol": {
-   "at": 1798209262487,
+   "at": 1798285218384,
    "id": "jaka-bijol"
   },
   "michael zetterer": {
-   "at": 1798209262487,
+   "at": 1798285218384,
    "id": "michael-zetterer"
   },
   "anton stach": {
-   "at": 1798209262487,
+   "at": 1798285218384,
    "id": "anton-stach"
   },
   "noah okafor": {
-   "at": 1798209262487,
+   "at": 1798285218384,
    "id": "noah-okafor"
   },
   "alex cairns": {
-   "at": 1798209262487,
+   "at": 1798285218384,
    "id": "alex-cairns"
   },
   "ao tanaka": {
-   "at": 1798209262487,
+   "at": 1798285218384,
    "id": "ao-tanaka"
   },
   "jean matteo bahoya": {
-   "at": 1798209262487,
+   "at": 1798285218384,
    "id": "jean-matteo-bahoya"
   },
   "james justin": {
-   "at": 1798209262487,
+   "at": 1798285218384,
    "id": "james-justin"
   },
   "melvin bard": {
-   "at": 1798209262487,
+   "at": 1798285218384,
    "id": "melvin-bard"
   },
   "nico elvedi": {
-   "at": 1798209262487,
+   "at": 1798285218384,
    "id": "nico-elvedi"
   },
   "ilia gruev": {
-   "at": 1798209262487,
+   "at": 1798285218384,
    "id": "ilia-gruev"
   },
   "jayden lienou": {
-   "at": 1798209262487,
+   "at": 1798285218384,
    "id": "jayden-lienou"
   },
   "lucas perri": {
-   "at": 1798209262487,
+   "at": 1798285218384,
    "id": "lucas-perri"
   },
   "wilfried gnonto": {
-   "at": 1798209262487,
+   "at": 1798285218384,
    "id": "wilfried-gnonto"
   },
   "sebastiaan bornauw": {
-   "at": 1798209262487,
+   "at": 1798285218384,
    "id": "sebastiaan-bornauw"
   },
   "joel piroe": {
-   "at": 1798209262487,
+   "at": 1798285218384,
    "id": "joel-piroe"
   },
   "largie ramazani": {
-   "at": 1798209262487,
+   "at": 1798285218384,
    "id": "largie-ramazani"
   },
   "mateo joseph": {
-   "at": 1798209262487,
+   "at": 1798285218384,
    "id": "mateo-joseph"
   },
   "mika biereth": {
-   "at": 1798209262487,
+   "at": 1798285218384,
    "id": "mika-biereth"
   },
   "zaidu sanusi": {
-   "at": 1798209262487,
+   "at": 1798285218384,
    "id": "zaidu-sanusi"
   },
   "mo missanga": {
@@ -4448,19 +4496,19 @@
    "id": null
   },
   "georginio rutter": {
-   "at": 1798209262487,
+   "at": 1798285218384,
    "id": "georginio-rutter"
   },
   "bilal el khannouss": {
-   "at": 1798209262487,
+   "at": 1798285218384,
    "id": "bilal-el-khannouss"
   },
   "conor gallagher": {
-   "at": 1798209262487,
+   "at": 1798285218384,
    "id": "conor-gallagher"
   },
   "camilo duran": {
-   "at": 1798209262487,
+   "at": 1798285218384,
    "id": "camilo-duran"
   },
   "dion beljo": {
@@ -4468,7 +4516,7 @@
    "id": "dion-drena-beljo"
   },
   "prosper peter": {
-   "at": 1798209262487,
+   "at": 1798285218384,
    "id": "prosper-peter"
   },
   "adam pope": {
@@ -4492,19 +4540,19 @@
    "id": null
   },
   "wilson isidor": {
-   "at": 1798209262487,
+   "at": 1798285218384,
    "id": "wilson-isidor"
   },
   "jack rudoni": {
-   "at": 1798209262487,
+   "at": 1798285218384,
    "id": "jack-rudoni"
   },
   "sam chambers": {
-   "at": 1798209262487,
+   "at": 1798285218384,
    "id": "sam-chambers"
   },
   "dion drena beljo": {
-   "at": 1798209262487,
+   "at": 1798285218384,
    "id": "dion-drena-beljo"
   },
   "rewatch raphinha": {
@@ -4532,11 +4580,11 @@
    "id": null
   },
   "harry gray": {
-   "at": 1798209262487,
+   "at": 1798285218384,
    "id": "harry-gray"
   },
   "charlie crew": {
-   "at": 1798209262487,
+   "at": 1798285218384,
    "id": "charlie-crew"
   },
   "hristo stoichkov": {
@@ -4554,7 +4602,7 @@
    "auto": true,
    "status": "ok",
    "count": 0,
-   "lastOk": "2026-12-26T10:30:00.823Z",
+   "lastOk": "2026-12-26T11:40:18.384Z",
    "rating": 1,
    "change": 0,
    "judged": 0,
@@ -4569,7 +4617,7 @@
    "auto": true,
    "status": "ok",
    "count": 20,
-   "lastOk": "2026-12-26T10:30:00.823Z",
+   "lastOk": "2026-12-26T11:40:18.384Z",
    "rating": 0.85,
    "change": 0,
    "judged": 0,
@@ -4599,7 +4647,7 @@
    "auto": true,
    "status": "ok",
    "count": 10,
-   "lastOk": "2026-12-26T10:30:00.823Z",
+   "lastOk": "2026-12-26T11:40:18.384Z",
    "rating": 0.5,
    "change": 0,
    "judged": 0,
@@ -4614,7 +4662,7 @@
    "auto": true,
    "status": "ok",
    "count": 95,
-   "lastOk": "2026-12-26T10:30:00.823Z",
+   "lastOk": "2026-12-26T11:40:18.384Z",
    "rating": 0.3,
    "change": 0,
    "judged": 0,
@@ -4628,8 +4676,8 @@
    "reliability": 0.35,
    "auto": true,
    "status": "ok",
-   "count": 103,
-   "lastOk": "2026-12-26T10:30:00.823Z",
+   "count": 99,
+   "lastOk": "2026-12-26T11:40:18.384Z",
    "rating": 0.35,
    "change": 0,
    "judged": 0,
@@ -4644,7 +4692,7 @@
    "auto": true,
    "status": "ok",
    "count": 15,
-   "lastOk": "2026-12-26T10:30:00.823Z",
+   "lastOk": "2026-12-26T11:40:18.384Z",
    "rating": 0.9,
    "change": 0,
    "judged": 0,
@@ -4659,7 +4707,7 @@
    "auto": true,
    "status": "ok",
    "count": 6,
-   "lastOk": "2026-12-26T10:30:00.823Z",
+   "lastOk": "2026-12-26T11:40:18.384Z",
    "rating": 0.88,
    "change": 0,
    "judged": 0,
@@ -4674,7 +4722,7 @@
    "auto": true,
    "status": "ok",
    "count": 20,
-   "lastOk": "2026-12-26T10:30:00.823Z",
+   "lastOk": "2026-12-26T11:40:18.384Z",
    "rating": 0.85,
    "change": 0,
    "judged": 0,
@@ -4689,7 +4737,7 @@
    "auto": true,
    "status": "ok",
    "count": 25,
-   "lastOk": "2026-12-26T10:30:00.823Z",
+   "lastOk": "2026-12-26T11:40:18.384Z",
    "rating": 0.6,
    "change": 0,
    "judged": 0,
@@ -5251,7 +5299,7 @@
    "active": false
   }
  },
- "detailsAt": 1798209262487,
+ "detailsAt": 1798285218384,
  "matchday": {
   "read": {
    "leeds|https://www.leedsunited.com/en/news/watch-daniel-farkes-pre-aston-villa-press-conference-now": {
@@ -5522,6 +5570,26 @@
       "why": null
      }
     ]
+   },
+   "leeds|https://www.yorkshireeveningpost.co.uk/sport/football/leeds-united/leeds-united-team-news-aston-villa-9527209": {
+    "at": 1798285218384,
+    "players": []
+   },
+   "them|https://www.avfc.co.uk/news/2026/december/26/prematch-villa-v-leeds-team-news/": {
+    "at": 1798285218384,
+    "side": "them",
+    "title": "Three changes to face Leeds",
+    "url": "https://www.avfc.co.uk/news/2026/december/26/prematch-villa-v-leeds-team-news/",
+    "source": "Aston Villa (official)",
+    "official": true,
+    "date": "2026-12-26T11:40:18.384Z",
+    "players": [
+     {
+      "name": "João Gomes",
+      "status": "suspended",
+      "why": null
+     }
+    ]
    }
   },
   "fixtures": [
@@ -5710,7 +5778,7 @@
     "tbc": false
    }
   ],
-  "fixturesAt": 1798281000823,
+  "fixturesAt": 1798285218384,
   "lastMatch": 1797699300000,
   "next": "2026-12-26T12:30:00.000ZAston Villa",
   "squad": [
@@ -5747,13 +5815,13 @@
   "rules": 7
  },
  "brief": {
-  "key": "v8|Daniel Farke makes Leeds United transfer sale admission amid Tarik Muharemovic talk|‘Decisive’ conditions for Leeds to seal record-breaking deal for £30m striker - report|Multi-million Leeds budget revealed for January as attacker named - report|‘Everything is possible’: Returning Leeds United star’s exciting European message ahead of Aston Villa trip|Chris O’Connor: Why 2026 has been the best year to be a Leeds United fan in decades|Dominic Calvert-Lewin backed to fire 'incredible' Leeds United into Europe after Daniel Farke U-turn|The last time Leeds United played on Christmas Day - when club icon played 60 years ago|Merry Christmas from Santa Cairns and everyone at Leeds United!|Leeds United man earning trust of manager and fans – ‘Grit and personality’ can hand Whites money|I was wrong about Dominic Calvert-Lewin theory in 2026 - and I am very happy about it|‘That’s why we’re everyone’s second team’: Premier League fans assess the season so far|Leeds fans' Christmas list - Proven striker to join in early January & Elland Rd record preserved|Leeds United’s dream January transfer window as Daniel Farke gets his wish|‘Christmas is never cancelled’: How Leeds United stars are spending Christmas Day with Aston Villa in sight|Leeds United's five best games of 2026 including 45-year first and greatest 'limbs' moment ever|Inside Leeds United's festive schedule - Farke lays bare Christmas reality for staff and players|Jayden Bogle’s Aston Villa assessment and insight on team’s mentality|Viduka, Roofe, Stach… Leeds' best goals against Aston Villa!|Watching Leeds United in McDonalds at 4am - meet the Malaysia fans going the extra mile|Five Leeds United and Hull City players risk Premier League ban ahead of MKM Stadium clash",
-  "at": "2026-12-26T09:40:34.585Z",
+  "key": "v8|Daniel Farke makes Leeds United transfer sale admission amid Tarik Muharemovic talk|‘Decisive’ conditions for Leeds to seal record-breaking deal for £30m striker - report|Leeds United star surprises shoppers at popular store|‘Everything is possible’: Returning Leeds United star’s exciting European message ahead of Aston Villa trip|Chris O’Connor: Why 2026 has been the best year to be a Leeds United fan in decades|Dominic Calvert-Lewin backed to fire 'incredible' Leeds United into Europe after Daniel Farke U-turn|The last time Leeds United played on Christmas Day - when club icon played 60 years ago|Merry Christmas from Santa Cairns and everyone at Leeds United!|Leeds United man earning trust of manager and fans – ‘Grit and personality’ can hand Whites money|I was wrong about Dominic Calvert-Lewin theory in 2026 - and I am very happy about it|‘That’s why we’re everyone’s second team’: Premier League fans assess the season so far|Leeds fans' Christmas list - Proven striker to join in early January & Elland Rd record preserved|Leeds United’s dream January transfer window as Daniel Farke gets his wish|‘Christmas is never cancelled’: How Leeds United stars are spending Christmas Day with Aston Villa in sight|Leeds United's five best games of 2026 including 45-year first and greatest 'limbs' moment ever|Inside Leeds United's festive schedule - Farke lays bare Christmas reality for staff and players|Jayden Bogle’s Aston Villa assessment and insight on team’s mentality|Viduka, Roofe, Stach… Leeds' best goals against Aston Villa!|Watching Leeds United in McDonalds at 4am - meet the Malaysia fans going the extra mile|Five Leeds United and Hull City players risk Premier League ban ahead of MKM Stadium clash",
+  "at": "2026-12-26T11:40:25.784Z",
   "overall": null,
   "points": [
    {
     "topic": "Transfers",
-    "text": "There are reports that Tarik Muharemovic could leave the club, with interest from Barcelona.",
+    "text": "There are reports that Tarik Muharemovic could leave the club, with Barcelona linked to the player.",
     "from": [
      {
       "title": "Daniel Farke makes Leeds United transfer sale admission amid Tarik Muharemovic talk",
@@ -5763,8 +5831,19 @@
     ]
    },
    {
+    "topic": "Transfers",
+    "text": "Wilfried Gnonto is finding form during his loan spell at Fiorentina, with considerations being made regarding a permanent deal.",
+    "from": [
+     {
+      "title": "Leeds United man earning trust of manager and fans – ‘Grit and personality’ can hand Whites money",
+      "url": "https://sportwitness.co.uk/leeds-united-man-earning-trust-of-manager-and-fans-grit-and-personality-can-hand-whites-money/",
+      "source": "Sport Witness"
+     }
+    ]
+   },
+   {
     "topic": "Other",
-    "text": "The squad is preparing for an upcoming Premier League match against Aston Villa.",
+    "text": "The squad is preparing for a trip to Villa Park following their festive schedule.",
     "from": [
      {
       "title": "‘Everything is possible’: Returning Leeds United star’s exciting European message ahead of Aston Villa trip",
@@ -5780,17 +5859,6 @@
       "title": "‘Christmas is never cancelled’: How Leeds United stars are spending Christmas Day with Aston Villa in sight",
       "url": "https://www.yorkshireeveningpost.co.uk/sport/football/leeds-united/leeds-united-christmas-day-aston-villa-9525337",
       "source": "Yorkshire Evening Post"
-     }
-    ]
-   },
-   {
-    "topic": "Other",
-    "text": "Wilfried Gnonto is finding form during his loan spell at Fiorentina.",
-    "from": [
-     {
-      "title": "Leeds United man earning trust of manager and fans – ‘Grit and personality’ can hand Whites money",
-      "url": "https://sportwitness.co.uk/leeds-united-man-earning-trust-of-manager-and-fans-grit-and-personality-can-hand-whites-money/",
-      "source": "Sport Witness"
      }
     ]
    }
@@ -6474,7 +6542,7 @@
    "19": "down",
    "20": "down"
   },
-  "at": 1798281000823,
+  "at": 1798285218384,
   "fixtures": [
    {
     "week": 1,
@@ -9259,7 +9327,7 @@
     "date": "2026-12-27T19:00:00.000Z"
    }
   },
-  "oddsAt": 1798281000823,
+  "oddsAt": 1798285218384,
   "played": {
    "ARS_COV": "2026-08-21T19:00:00.000Z",
    "HUL_MUN": "2026-08-22T11:30:00.000Z",
@@ -11142,7 +11210,7 @@
     "r": "L"
    }
   ],
-  "at": 1798281000823
+  "at": 1798285218384
  },
  "rivalsFixed": true,
  "verdicts": [],
@@ -11231,7 +11299,7 @@
     ]
    }
   ],
-  "at": 1798260020498
+  "at": 1798285218384
  },
  "officials": {
   "id": "2026-12-26-aston-villa",
@@ -11239,7 +11307,7 @@
   "var": "Paul Tierney",
   "by": "Premier League",
   "url": "https://www.premierleague.com/en/news/4777690/premier-league-referee-appointments-matchweek-17-officials",
-  "at": 1798260020498,
+  "at": 1798285218384,
   "page": "https://www.premierleague.com/en/news/4777690/premier-league-referee-appointments-matchweek-17-officials",
   "ref": "2645355"
  }
