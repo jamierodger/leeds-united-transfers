@@ -581,7 +581,7 @@
   }
  ],
  "moves": [],
- "updated": "2026-12-26T07:40:15.463Z",
+ "updated": "2026-12-26T08:40:21.585Z",
  "seeded": false,
  "players": [
   {
@@ -615,7 +615,7 @@
      "Repeated on 4 days over 8 days"
     ]
    },
-   "heat": 2.06,
+   "heat": 2.04,
    "trend": "steady",
    "days": [
     0,
@@ -705,7 +705,7 @@
      "2 original sources, strongest: Sky Sports"
     ]
    },
-   "heat": 1.47,
+   "heat": 1.45,
    "trend": "colder",
    "days": [
     0,
@@ -779,7 +779,7 @@
      "Someone involved has denied or played it down"
     ]
    },
-   "heat": 1.09,
+   "heat": 1.08,
    "trend": "new",
    "days": [
     0,
@@ -846,7 +846,7 @@
      "Repeated on 4 days over 62 days"
     ]
    },
-   "heat": 1.05,
+   "heat": 1.04,
    "trend": "colder",
    "days": [
     0,
@@ -934,7 +934,7 @@
      "Repeated on 3 days over 25 days"
     ]
    },
-   "heat": 0.87,
+   "heat": 0.86,
    "trend": "hotter",
    "days": [
     0,
@@ -1007,7 +1007,7 @@
      "3 original sources, strongest: Daily Mail"
     ]
    },
-   "heat": 0.84,
+   "heat": 0.83,
    "trend": "steady",
    "days": [
     0,
@@ -1080,7 +1080,7 @@
      "1 original source, strongest: TEAMtalk"
     ]
    },
-   "heat": 0.81,
+   "heat": 0.8,
    "trend": "new",
    "days": [
     0,
@@ -1142,7 +1142,7 @@
      "1 original source, strongest: Daily Mail"
     ]
    },
-   "heat": 0.59,
+   "heat": 0.58,
    "trend": "new",
    "days": [
     0,
@@ -1201,7 +1201,7 @@
      "1 original source, strongest: Tuttosport"
     ]
    },
-   "heat": 0.47,
+   "heat": 0.46,
    "trend": "new",
    "days": [
     0,
@@ -1379,7 +1379,7 @@
      "Opinion pieces only, so scored low"
     ]
    },
-   "heat": 0.35,
+   "heat": 0.34,
    "trend": "new",
    "days": [
     0,
@@ -1628,7 +1628,7 @@
      "Opinion pieces only, so scored low"
     ]
    },
-   "heat": 0.22,
+   "heat": 0.21,
    "trend": "colder",
    "days": [
     0,
@@ -1965,6 +1965,22 @@
   }
  ],
  "news": [
+  {
+   "title": "Aston Villa vs Leeds United: Early team news, predicted Whites line-up, TV details",
+   "url": "https://www.yorkshireeveningpost.co.uk/sport/football/leeds-united/leeds-united-aston-villa-gabi-gudmundsson-anton-stach-noah-okafor-ethan-ampadu-9526950",
+   "source": "Yorkshire Evening Post",
+   "origin": "Yorkshire Evening Post",
+   "date": "2026-12-26T08:15:56.000Z",
+   "category": "Injuries and team news"
+  },
+  {
+   "title": "Supercomputer predicts if six-year streak will continue in Aston Villa vs Leeds",
+   "url": "https://motleedsnews.com/match/aston-villa-vs-leeds-united-supercomputer-predicts-if-six-year-streak-will-continue",
+   "source": "MOT Leeds News",
+   "origin": "MOT Leeds News",
+   "date": "2026-12-26T08:00:00.000Z",
+   "category": "Matches"
+  },
   {
    "title": "View: Leeds' best ever Boxing day wins - Stoppage-time comeback and Robbie Fowler hat-trick",
    "url": "https://motleedsnews.com/match/leeds-uniteds-best-ever-boxing-day-victories-stoppage-time-comeback-and-robbie-fowler-hat-trick",
@@ -3167,22 +3183,6 @@
    "origin": "Leeds United (official)",
    "date": "2026-12-20T01:35:42.122Z",
    "category": "Other club news"
-  },
-  {
-   "title": "Three points gift wrapped! Watch Leeds United's 3-0 win over Fulham",
-   "url": "https://www.leedsunited.com/en/news/three-points-gift-wrapped-watch-leeds-uniteds-3-0-win-over-fulham",
-   "source": "Leeds United (official)",
-   "origin": "Leeds United (official)",
-   "date": "2026-12-20T01:31:12.209Z",
-   "category": "Matches"
-  },
-  {
-   "title": "'He is absolutely flying' - Dion on 'incredible' Calvert-Lewin",
-   "url": "https://www.bbc.co.uk/sport/football/videos/cm4gngv3dw14o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Sport",
-   "origin": "BBC Sport",
-   "date": "2026-12-20T00:20:46.000Z",
-   "category": "Other club news"
   }
  ],
  "sources": [
@@ -3195,7 +3195,7 @@
    "auto": true,
    "status": "ok",
    "count": 0,
-   "lastOk": "2026-12-26T07:40:15.463Z",
+   "lastOk": "2026-12-26T08:40:21.585Z",
    "rating": 1,
    "change": 0,
    "judged": 0,
@@ -3210,7 +3210,7 @@
    "auto": true,
    "status": "ok",
    "count": 20,
-   "lastOk": "2026-12-26T07:40:15.463Z",
+   "lastOk": "2026-12-26T08:40:21.585Z",
    "rating": 0.85,
    "change": 0,
    "judged": 0,
@@ -3240,7 +3240,7 @@
    "auto": true,
    "status": "ok",
    "count": 10,
-   "lastOk": "2026-12-26T07:40:15.463Z",
+   "lastOk": "2026-12-26T08:40:21.585Z",
    "rating": 0.5,
    "change": 0,
    "judged": 0,
@@ -3255,7 +3255,7 @@
    "auto": true,
    "status": "ok",
    "count": 94,
-   "lastOk": "2026-12-26T07:40:15.463Z",
+   "lastOk": "2026-12-26T08:40:21.585Z",
    "rating": 0.3,
    "change": 0,
    "judged": 0,
@@ -3269,8 +3269,8 @@
    "reliability": 0.35,
    "auto": true,
    "status": "ok",
-   "count": 102,
-   "lastOk": "2026-12-26T07:40:15.463Z",
+   "count": 100,
+   "lastOk": "2026-12-26T08:40:21.585Z",
    "rating": 0.35,
    "change": 0,
    "judged": 0,
@@ -3285,7 +3285,7 @@
    "auto": true,
    "status": "ok",
    "count": 15,
-   "lastOk": "2026-12-26T07:40:15.463Z",
+   "lastOk": "2026-12-26T08:40:21.585Z",
    "rating": 0.9,
    "change": 0,
    "judged": 0,
@@ -3299,8 +3299,8 @@
    "reliability": 0.88,
    "auto": true,
    "status": "ok",
-   "count": 5,
-   "lastOk": "2026-12-26T07:40:15.463Z",
+   "count": 6,
+   "lastOk": "2026-12-26T08:40:21.585Z",
    "rating": 0.88,
    "change": 0,
    "judged": 0,
@@ -3315,7 +3315,7 @@
    "auto": true,
    "status": "ok",
    "count": 20,
-   "lastOk": "2026-12-26T07:40:15.463Z",
+   "lastOk": "2026-12-26T08:40:21.585Z",
    "rating": 0.85,
    "change": 0,
    "judged": 0,
@@ -3330,7 +3330,7 @@
    "auto": true,
    "status": "ok",
    "count": 25,
-   "lastOk": "2026-12-26T07:40:15.463Z",
+   "lastOk": "2026-12-26T08:40:21.585Z",
    "rating": 0.6,
    "change": 0,
    "judged": 0,
@@ -3639,7 +3639,7 @@
     }
    ]
   },
-  "checked": "2026-12-26T07:40:15.463Z",
+  "checked": "2026-12-26T08:40:21.585Z",
   "tvAt": "2026-12-26T04:40:20.498Z",
   "officials": {
    "referee": "Rob Jones",
@@ -4526,7 +4526,7 @@
     ]
    }
   ],
-  "at": "2026-12-26T07:40:15.463Z",
+  "at": "2026-12-26T08:40:21.585Z",
   "week": {
    "no": 17,
    "matches": [
@@ -4650,7 +4650,7 @@
     27,
     29
    ],
-   "at": "2026-12-26T07:40:15.463Z"
+   "at": "2026-12-26T08:40:21.585Z"
   }
  },
  "season": {
@@ -5190,7 +5190,7 @@
     "until": "8 January 2027"
    }
   ],
-  "at": "2026-12-26T07:40:15.463Z"
+  "at": "2026-12-26T08:40:21.585Z"
  },
  "window": {
   "name": "January 2027",

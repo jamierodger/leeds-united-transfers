@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T07:40:15.463Z",
+ "updated": "2026-12-26T08:40:21.585Z",
  "reports": [
   {
    "title": "Leeds United in line for unexpected capital gain – Transfer cash boost for Whites",
@@ -3692,6 +3692,26 @@
    "category": "Matches",
    "opinion": false,
    "players": []
+  },
+  {
+   "title": "Supercomputer predicts if six-year streak will continue in Aston Villa vs Leeds",
+   "url": "https://motleedsnews.com/match/aston-villa-vs-leeds-united-supercomputer-predicts-if-six-year-streak-will-continue",
+   "source": "MOT Leeds News",
+   "origin": "MOT Leeds News",
+   "date": "2026-12-26T08:00:00.000Z",
+   "category": "Matches",
+   "opinion": true,
+   "players": []
+  },
+  {
+   "title": "Aston Villa vs Leeds United: Early team news, predicted Whites line-up, TV details",
+   "url": "https://www.yorkshireeveningpost.co.uk/sport/football/leeds-united/leeds-united-aston-villa-gabi-gudmundsson-anton-stach-noah-okafor-ethan-ampadu-9526950",
+   "source": "Yorkshire Evening Post",
+   "origin": "Yorkshire Evening Post",
+   "date": "2026-12-26T08:15:56.000Z",
+   "category": "Injuries and team news",
+   "opinion": false,
+   "players": []
   }
  ],
  "players": {
@@ -4524,7 +4544,7 @@
    "auto": true,
    "status": "ok",
    "count": 0,
-   "lastOk": "2026-12-26T07:40:15.463Z",
+   "lastOk": "2026-12-26T08:40:21.585Z",
    "rating": 1,
    "change": 0,
    "judged": 0,
@@ -4539,7 +4559,7 @@
    "auto": true,
    "status": "ok",
    "count": 20,
-   "lastOk": "2026-12-26T07:40:15.463Z",
+   "lastOk": "2026-12-26T08:40:21.585Z",
    "rating": 0.85,
    "change": 0,
    "judged": 0,
@@ -4569,7 +4589,7 @@
    "auto": true,
    "status": "ok",
    "count": 10,
-   "lastOk": "2026-12-26T07:40:15.463Z",
+   "lastOk": "2026-12-26T08:40:21.585Z",
    "rating": 0.5,
    "change": 0,
    "judged": 0,
@@ -4584,7 +4604,7 @@
    "auto": true,
    "status": "ok",
    "count": 94,
-   "lastOk": "2026-12-26T07:40:15.463Z",
+   "lastOk": "2026-12-26T08:40:21.585Z",
    "rating": 0.3,
    "change": 0,
    "judged": 0,
@@ -4598,8 +4618,8 @@
    "reliability": 0.35,
    "auto": true,
    "status": "ok",
-   "count": 102,
-   "lastOk": "2026-12-26T07:40:15.463Z",
+   "count": 100,
+   "lastOk": "2026-12-26T08:40:21.585Z",
    "rating": 0.35,
    "change": 0,
    "judged": 0,
@@ -4614,7 +4634,7 @@
    "auto": true,
    "status": "ok",
    "count": 15,
-   "lastOk": "2026-12-26T07:40:15.463Z",
+   "lastOk": "2026-12-26T08:40:21.585Z",
    "rating": 0.9,
    "change": 0,
    "judged": 0,
@@ -4628,8 +4648,8 @@
    "reliability": 0.88,
    "auto": true,
    "status": "ok",
-   "count": 5,
-   "lastOk": "2026-12-26T07:40:15.463Z",
+   "count": 6,
+   "lastOk": "2026-12-26T08:40:21.585Z",
    "rating": 0.88,
    "change": 0,
    "judged": 0,
@@ -4644,7 +4664,7 @@
    "auto": true,
    "status": "ok",
    "count": 20,
-   "lastOk": "2026-12-26T07:40:15.463Z",
+   "lastOk": "2026-12-26T08:40:21.585Z",
    "rating": 0.85,
    "change": 0,
    "judged": 0,
@@ -4659,7 +4679,7 @@
    "auto": true,
    "status": "ok",
    "count": 25,
-   "lastOk": "2026-12-26T07:40:15.463Z",
+   "lastOk": "2026-12-26T08:40:21.585Z",
    "rating": 0.6,
    "change": 0,
    "judged": 0,
@@ -5680,7 +5700,7 @@
     "tbc": false
    }
   ],
-  "fixturesAt": 1798270815463,
+  "fixturesAt": 1798274421585,
   "lastMatch": 1797699300000,
   "next": "2026-12-26T12:30:00.000ZAston Villa",
   "squad": [
@@ -6434,7 +6454,7 @@
    "19": "down",
    "20": "down"
   },
-  "at": 1798270815463,
+  "at": 1798274421585,
   "fixtures": [
    {
     "week": 1,
@@ -9219,7 +9239,7 @@
     "date": "2026-12-27T19:00:00.000Z"
    }
   },
-  "oddsAt": 1798270815463,
+  "oddsAt": 1798274421585,
   "played": {
    "ARS_COV": "2026-08-21T19:00:00.000Z",
    "HUL_MUN": "2026-08-22T11:30:00.000Z",
@@ -11102,7 +11122,7 @@
     "r": "L"
    }
   ],
-  "at": 1798270815463
+  "at": 1798274421585
  },
  "rivalsFixed": true,
  "verdicts": [],
