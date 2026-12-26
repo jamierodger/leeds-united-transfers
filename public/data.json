@@ -574,7 +574,7 @@
    ]
   }
  ],
- "updated": "2026-12-26T22:10:32.251Z",
+ "updated": "2026-12-26T23:10:16.706Z",
  "seeded": false,
  "players": [
   {
@@ -608,7 +608,7 @@
      "Repeated on 4 days over 8 days"
     ]
    },
-   "heat": 1.79,
+   "heat": 1.78,
    "trend": "steady",
    "days": [
     0,
@@ -698,7 +698,7 @@
      "2 original sources, strongest: Sky Sports"
     ]
    },
-   "heat": 1.28,
+   "heat": 1.26,
    "trend": "colder",
    "days": [
     0,
@@ -776,7 +776,7 @@
      "Someone involved has denied or played it down"
     ]
    },
-   "heat": 0.95,
+   "heat": 0.94,
    "trend": "steady",
    "days": [
     0,
@@ -1004,7 +1004,7 @@
      "3 original sources, strongest: Daily Mail"
     ]
    },
-   "heat": 0.73,
+   "heat": 0.72,
    "trend": "colder",
    "days": [
     0,
@@ -1077,7 +1077,7 @@
      "1 original source, strongest: TEAMtalk"
     ]
    },
-   "heat": 0.7,
+   "heat": 0.69,
    "trend": "steady",
    "days": [
     0,
@@ -1198,7 +1198,7 @@
      "1 original source, strongest: Tuttosport"
     ]
    },
-   "heat": 0.41,
+   "heat": 0.4,
    "trend": "colder",
    "days": [
     0,
@@ -1436,7 +1436,7 @@
      "Repeated on 3 days over 84 days"
     ]
    },
-   "heat": 0.28,
+   "heat": 0.27,
    "trend": "colder",
    "days": [
     0,
@@ -1477,64 +1477,6 @@
      "source": "Sports Mole",
      "origin": "Football Insider",
      "date": "2026-09-29T12:00:00.000Z"
-    }
-   ]
-  },
-  {
-   "id": "ethan-ampadu",
-   "name": "Ethan Ampadu",
-   "done": null,
-   "dir": "out",
-   "no": 4,
-   "clubs": [
-    "Chelsea"
-   ],
-   "age": 26,
-   "pos": "defensive midfielder",
-   "stats": {
-    "club": "Leeds United",
-    "apps": 120,
-    "goals": 1
-   },
-   "wiki": "https://en.wikipedia.org/wiki/Ethan_Ampadu",
-   "verified": true,
-   "stage": "Interest",
-   "firm": [],
-   "cred": {
-    "score": 10,
-    "label": "Long shot",
-    "why": [
-     "1 original source, strongest: talkSPORT",
-     "Opinion pieces only, so scored low"
-    ]
-   },
-   "heat": 0.25,
-   "trend": "colder",
-   "days": [
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    1,
-    0,
-    0,
-    0
-   ],
-   "first": "2026-12-23T13:00:00.000Z",
-   "last": "2026-12-23T13:00:00.000Z",
-   "reports": [
-    {
-     "title": "View: Leeds player would be crazy to consider Chelsea move in January after Rory Jennings claim",
-     "url": "https://motleedsnews.com/transfers/why-leeds-and-ethan-ampadu-would-be-crazy-to-entertain-chelsea-fans-interest-this-january",
-     "source": "MOT Leeds News",
-     "origin": "talkSPORT",
-     "date": "2026-12-23T13:00:00.000Z"
     }
    ]
   },
@@ -1594,6 +1536,64 @@
      "source": "MOT Leeds News",
      "origin": "MOT Leeds News",
      "date": "2026-12-22T12:00:00.000Z"
+    }
+   ]
+  },
+  {
+   "id": "ethan-ampadu",
+   "name": "Ethan Ampadu",
+   "done": null,
+   "dir": "out",
+   "no": 4,
+   "clubs": [
+    "Chelsea"
+   ],
+   "age": 26,
+   "pos": "defensive midfielder",
+   "stats": {
+    "club": "Leeds United",
+    "apps": 120,
+    "goals": 1
+   },
+   "wiki": "https://en.wikipedia.org/wiki/Ethan_Ampadu",
+   "verified": true,
+   "stage": "Interest",
+   "firm": [],
+   "cred": {
+    "score": 10,
+    "label": "Long shot",
+    "why": [
+     "1 original source, strongest: talkSPORT",
+     "Opinion pieces only, so scored low"
+    ]
+   },
+   "heat": 0.24,
+   "trend": "colder",
+   "days": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0
+   ],
+   "first": "2026-12-23T13:00:00.000Z",
+   "last": "2026-12-23T13:00:00.000Z",
+   "reports": [
+    {
+     "title": "View: Leeds player would be crazy to consider Chelsea move in January after Rory Jennings claim",
+     "url": "https://motleedsnews.com/transfers/why-leeds-and-ethan-ampadu-would-be-crazy-to-entertain-chelsea-fans-interest-this-january",
+     "source": "MOT Leeds News",
+     "origin": "talkSPORT",
+     "date": "2026-12-23T13:00:00.000Z"
     }
    ]
   },
@@ -1962,6 +1962,14 @@
   }
  ],
  "news": [
+  {
+   "title": "Gruev howler condemns Leeds to defeat at Villa",
+   "url": "https://www.bbc.co.uk/sport/football/videos/c65y1wwpkdyno?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Sport",
+   "origin": "BBC Sport",
+   "date": "2026-12-26T22:37:06.000Z",
+   "category": "Other club news"
+  },
   {
    "title": "'Shocker' Gruev own goal summed up Leeds in Villa loss, says fan",
    "url": "https://www.bbc.co.uk/sport/football/videos/cmx22wz0r3jgo?at_medium=RSS&at_campaign=rss",
@@ -3172,14 +3180,6 @@
    "who": [
     "james-trafford"
    ]
-  },
-  {
-   "title": "Joe Cole shares what 'puzzle' Leeds star had to solve before explosion back into limelight",
-   "url": "https://motleedsnews.com/injuries/why-dominic-calvert-lewin-had-to-solve-puzzle-to-become-leeds-uniteds-main-man",
-   "source": "MOT Leeds News",
-   "origin": "MOT Leeds News",
-   "date": "2026-12-21T14:30:00.000Z",
-   "category": "Other club news"
   }
  ],
  "sources": [
@@ -3192,7 +3192,7 @@
    "auto": true,
    "status": "ok",
    "count": 0,
-   "lastOk": "2026-12-26T22:10:32.251Z",
+   "lastOk": "2026-12-26T23:10:16.706Z",
    "rating": 1,
    "change": 0,
    "judged": 0,
@@ -3207,7 +3207,7 @@
    "auto": true,
    "status": "ok",
    "count": 19,
-   "lastOk": "2026-12-26T22:10:32.251Z",
+   "lastOk": "2026-12-26T23:10:16.706Z",
    "rating": 0.85,
    "change": 0,
    "judged": 0,
@@ -3237,7 +3237,7 @@
    "auto": true,
    "status": "ok",
    "count": 10,
-   "lastOk": "2026-12-26T22:10:32.251Z",
+   "lastOk": "2026-12-26T23:10:16.706Z",
    "rating": 0.5,
    "change": 0,
    "judged": 0,
@@ -3252,7 +3252,7 @@
    "auto": true,
    "status": "ok",
    "count": 89,
-   "lastOk": "2026-12-26T22:10:32.251Z",
+   "lastOk": "2026-12-26T23:10:16.706Z",
    "rating": 0.3,
    "change": 0,
    "judged": 0,
@@ -3266,8 +3266,8 @@
    "reliability": 0.35,
    "auto": true,
    "status": "ok",
-   "count": 79,
-   "lastOk": "2026-12-26T22:10:32.251Z",
+   "count": 78,
+   "lastOk": "2026-12-26T23:10:16.706Z",
    "rating": 0.35,
    "change": 0,
    "judged": 0,
@@ -3281,8 +3281,8 @@
    "reliability": 0.9,
    "auto": true,
    "status": "ok",
-   "count": 18,
-   "lastOk": "2026-12-26T22:10:32.251Z",
+   "count": 19,
+   "lastOk": "2026-12-26T23:10:16.706Z",
    "rating": 0.9,
    "change": 0,
    "judged": 0,
@@ -3297,7 +3297,7 @@
    "auto": true,
    "status": "ok",
    "count": 7,
-   "lastOk": "2026-12-26T22:10:32.251Z",
+   "lastOk": "2026-12-26T23:10:16.706Z",
    "rating": 0.88,
    "change": 0,
    "judged": 0,
@@ -3312,7 +3312,7 @@
    "auto": true,
    "status": "ok",
    "count": 20,
-   "lastOk": "2026-12-26T22:10:32.251Z",
+   "lastOk": "2026-12-26T23:10:16.706Z",
    "rating": 0.85,
    "change": 0,
    "judged": 0,
@@ -3327,7 +3327,7 @@
    "auto": true,
    "status": "ok",
    "count": 25,
-   "lastOk": "2026-12-26T22:10:32.251Z",
+   "lastOk": "2026-12-26T23:10:16.706Z",
    "rating": 0.6,
    "change": 0,
    "judged": 0,
@@ -3513,7 +3513,7 @@
    "players": [],
    "from": []
   },
-  "checked": "2026-12-26T22:10:32.251Z",
+  "checked": "2026-12-26T23:10:16.706Z",
   "tvAt": "2026-12-26T18:10:17.609Z",
   "officials": {
    "referee": "Tom Bramall",
@@ -4393,7 +4393,7 @@
     ]
    }
   ],
-  "at": "2026-12-26T22:10:32.251Z",
+  "at": "2026-12-26T23:10:16.706Z",
   "week": {
    "no": 17,
    "matches": [
@@ -5039,7 +5039,7 @@
     "until": "8 January 2027"
    }
   ],
-  "at": "2026-12-26T22:10:32.251Z"
+  "at": "2026-12-26T23:10:16.706Z"
  },
  "window": {
   "name": "January 2027",
@@ -5196,13 +5196,18 @@
   "verdicts": []
  },
  "brief": {
-  "at": "2026-12-26T22:10:36.378Z",
+  "at": "2026-12-26T23:10:23.920Z",
   "overall": null,
   "points": [
    {
     "topic": "Other",
-    "text": "Ilia Gruev scored an own goal during the defeat to Aston Villa.",
+    "text": "Ilia Gruev scored an own goal during the match against Aston Villa, which contributed to the defeat.",
     "from": [
+     {
+      "title": "Gruev howler condemns Leeds to defeat at Villa",
+      "url": "https://www.bbc.co.uk/sport/football/videos/c65y1wwpkdyno?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport"
+     },
      {
       "title": "'Shocker' Gruev own goal summed up Leeds in Villa loss, says fan",
       "url": "https://www.bbc.co.uk/sport/football/videos/cmx22wz0r3jgo?at_medium=RSS&at_campaign=rss",
@@ -5214,18 +5219,29 @@
       "source": "MOT Leeds News"
      },
      {
-      "title": "Magical Manzambi produces again as Fulham pushing self-destruct button",
-      "url": "https://www.skysports.com/football/news/11715/13627465/johan-manzambi-becoming-the-assist-king-liverpool-finishing-costly-and-fulham-self-destructing-premier-league-hits-and-misses",
-      "source": "Sky Sports"
-     },
-     {
       "title": "'Absolute calamity' - where does Gruev rank in list of shocking own goals?",
       "url": "https://www.bbc.co.uk/sport/football/articles/cmvggpk43q1vo?at_medium=RSS&at_campaign=rss",
       "source": "BBC Sport"
      }
     ]
+   },
+   {
+    "topic": "Other",
+    "text": "James Justin has refused to play the blame game following the loss at Villa Park.",
+    "from": [
+     {
+      "title": "\"It got away from us\" James Justin's thoughts on defeat at Villa Park",
+      "url": "https://www.leedsunited.com/en/news/it-got-away-from-us-james-justins-thoughts-on-defeat-at-villa-park",
+      "source": "Leeds United (official)"
+     },
+     {
+      "title": "James Justin refuses to play blame game after Leeds United lose to Aston Villa",
+      "url": "https://www.leedsunited.com/en/news/james-justin-refuses-to-play-blame-game-after-leeds-united-lose-to-aston-villa",
+      "source": "Leeds United (official)"
+     }
+    ]
    }
   ],
-  "stories": 18
+  "stories": 19
  }
 }
