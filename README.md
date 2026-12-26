@@ -90,3 +90,9 @@ Each original outlet counts once, however many sites repeat it. More independent
 - The official club site has no feed, so its sitemap is used to find new articles. A signing or exit announced there is marked "Confirmed".
 - FotMob's terms ban automated use, so ages, positions and league records come from Wikipedia.
 - Transfermarkt has said its data is copyrighted and that it blocks bots, so the app links to it and does not copy values.
+
+## Opening screen
+
+The icon, name and slogan shown while the app starts from a home screen. `tools/opening.py` draws both the copy inside `public/index.html` and the pictures in `public/start/`, which iPhones and iPads show before the page has loaded. Apple needs one picture per screen size, so add new sizes to the list in that file. iOS reads the pictures when the icon is added to the home screen, so an icon added earlier keeps its old start until it is added again.
+
+The app itself opens from its saved copy and fetches any newer version in the background, so a change to the app shows the second time it is opened. News is always fetched fresh.

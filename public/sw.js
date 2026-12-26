@@ -1,15 +1,20 @@
-// Always tries the network first, so news and app updates are fresh. Falls back to the last copy with no signal.
-const CACHE = 'leeds-tracker-14', SHELL = ['./', 'data.json', 'manifest.webmanifest', 'icon-192.png'];
-self.addEventListener('install', e => e.waitUntil(caches.open(CACHE).then(c => c.addAll(SHELL)).then(() => self.skipWaiting())));
+// The app opens from its saved copy straight away, and fetches any newer version in the background for next time.
+// The news is always asked for fresh. If that takes over 2.5 seconds, or there is no signal, the last copy is shown.
+const CACHE = 'leeds-tracker-15', SHELL = ['./', 'data.json', 'manifest.webmanifest', 'icon-192.png'];
+self.addEventListener('install', e => e.waitUntil(caches.open(CACHE).then(c => c.addAll(SHELL.map(u => new Request(u, { cache: 'reload' })))).then(() => self.skipWaiting())));
 self.addEventListener('activate', e => e.waitUntil(caches.keys().then(ks => Promise.all(ks.filter(k => k !== CACHE).map(k => caches.delete(k)))).then(() => self.clients.claim())));
 self.addEventListener('fetch', e => {
   const u = new URL(e.request.url), font = /^fonts\.(googleapis|gstatic)\.com$/.test(u.hostname);
   if (e.request.method !== 'GET' || /^\/(votes|alerts|feedback|owner)\//.test(u.pathname) || (u.origin !== location.origin && !font)) return;
+  const page = e.request.mode === 'navigate' && u.pathname === new URL('./', self.registration.scope).pathname, news = u.pathname.endsWith('/data.json'), key = page ? './' : e.request;
+  const cache = caches.open(CACHE), get = async () => { const c = await cache, r = await fetch(e.request); if (r.ok || r.type === 'opaque') await c.put(key, r.clone()); return r; };
+  const saved = () => cache.then(c => c.match(key, { ignoreSearch: !font }));
+  if (font) { e.respondWith(saved().then(hit => hit || get())); return; }
+  const fresh = get(); e.waitUntil(fresh.catch(() => {}));
   e.respondWith((async () => {
-    const c = await caches.open(CACHE);
-    if (font) { const hit = await c.match(e.request); if (hit) return hit; }
-    try { const r = await fetch(e.request); if (r.ok || r.type === 'opaque') e.waitUntil(c.put(e.request, r.clone())); return r; }
-    catch (err) { const hit = await c.match(e.request, { ignoreSearch: true }) || (e.request.mode === 'navigate' && await c.match('./')); if (hit) return hit; throw err; }
+    if (page) { const hit = await saved(); if (hit) return hit; }
+    if (news) { const slow = new Promise(ok => setTimeout(ok, 2500)).then(saved).then(hit => hit || fresh); return Promise.race([fresh.catch(async err => { const hit = await saved(); if (hit) return hit; throw err; }), slow]); }
+    try { return await fresh; } catch (err) { const hit = await saved(); if (hit) return hit; throw err; }
   })());
 });
 // Phone alerts, only for people who turned them on in Settings.
