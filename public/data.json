@@ -581,7 +581,7 @@
   }
  ],
  "moves": [],
- "updated": "2026-12-26T17:00:39.371Z",
+ "updated": "2026-12-26T18:10:17.609Z",
  "seeded": false,
  "players": [
   {
@@ -615,7 +615,7 @@
      "Repeated on 4 days over 8 days"
     ]
    },
-   "heat": 1.88,
+   "heat": 1.86,
    "trend": "steady",
    "days": [
     0,
@@ -705,7 +705,7 @@
      "2 original sources, strongest: Sky Sports"
     ]
    },
-   "heat": 1.34,
+   "heat": 1.33,
    "trend": "colder",
    "days": [
     0,
@@ -779,7 +779,7 @@
      "Someone involved has denied or played it down"
     ]
    },
-   "heat": 1,
+   "heat": 0.98,
    "trend": "steady",
    "days": [
     0,
@@ -846,7 +846,7 @@
      "Repeated on 4 days over 62 days"
     ]
    },
-   "heat": 0.96,
+   "heat": 0.95,
    "trend": "colder",
    "days": [
     0,
@@ -934,7 +934,7 @@
      "Repeated on 3 days over 25 days"
     ]
    },
-   "heat": 0.79,
+   "heat": 0.78,
    "trend": "hotter",
    "days": [
     0,
@@ -1007,7 +1007,7 @@
      "3 original sources, strongest: Daily Mail"
     ]
    },
-   "heat": 0.76,
+   "heat": 0.75,
    "trend": "colder",
    "days": [
     0,
@@ -1080,7 +1080,7 @@
      "1 original source, strongest: TEAMtalk"
     ]
    },
-   "heat": 0.74,
+   "heat": 0.73,
    "trend": "steady",
    "days": [
     0,
@@ -1142,7 +1142,7 @@
      "1 original source, strongest: Daily Mail"
     ]
    },
-   "heat": 0.54,
+   "heat": 0.53,
    "trend": "new",
    "days": [
     0,
@@ -1201,7 +1201,7 @@
      "1 original source, strongest: Tuttosport"
     ]
    },
-   "heat": 0.43,
+   "heat": 0.42,
    "trend": "colder",
    "days": [
     0,
@@ -1260,7 +1260,7 @@
      "1 original source, strongest: NUFC Blog"
     ]
    },
-   "heat": 0.38,
+   "heat": 0.37,
    "trend": "new",
    "days": [
     0,
@@ -1319,7 +1319,7 @@
      "1 original source, strongest: NUFC Blog"
     ]
    },
-   "heat": 0.38,
+   "heat": 0.37,
    "trend": "new",
    "days": [
     0,
@@ -1379,7 +1379,7 @@
      "Opinion pieces only, so scored low"
     ]
    },
-   "heat": 0.32,
+   "heat": 0.31,
    "trend": "colder",
    "days": [
     0,
@@ -1451,8 +1451,8 @@
     0,
     0,
     0,
-    0,
     1,
+    0,
     0,
     0,
     0
@@ -1965,6 +1965,22 @@
   }
  ],
  "news": [
+  {
+   "title": "‘Reckless’ - Keith Hackett reacts to Aston Villa vs Leeds moment Stuart Pearce couldn’t believe",
+   "url": "https://motleedsnews.com/match/keith-hackett-reacts-to-aston-villa-vs-leeds-moment-stuart-pearce-couldnt-believe",
+   "source": "MOT Leeds News",
+   "origin": "talkSPORT",
+   "date": "2026-12-26T17:30:00.000Z",
+   "category": "Matches"
+  },
+  {
+   "title": "Leeds concede calamitous own goal as Villa cruise to Boxing Day win",
+   "url": "https://www.skysports.com/watch/video/13627514/aston-villa-2-0-leeds-premier-league-highlights",
+   "source": "Sky Sports",
+   "origin": "Sky Sports",
+   "date": "2026-12-26T17:15:00.000Z",
+   "category": "Matches"
+  },
   {
    "title": "View: Pearce right as ‘poor’ Leeds player just not good enough vs Aston Villa",
    "url": "https://motleedsnews.com/match/stuart-pearce-right-as-poor-leeds-united-player-just-not-good-enough-vs-aston-villa",
@@ -3167,22 +3183,6 @@
    "origin": "Leeds Live",
    "date": "2026-12-21T11:25:10.000Z",
    "category": "Other club news"
-  },
-  {
-   "title": "Int'l media react to Leeds loanee who helped seal much-needed victory last night",
-   "url": "https://motleedsnews.com/match/italian-media-wowed-by-lucas-perri-as-leeds-united-loanee-seals-much-needed-victory",
-   "source": "MOT Leeds News",
-   "origin": "Tuttosport",
-   "date": "2026-12-21T11:00:00.000Z",
-   "category": "Other club news"
-  },
-  {
-   "title": "Daniel James explains why he was ‘emotional’ after Leeds United goal - ‘rollercoaster’",
-   "url": "https://www.leeds-live.co.uk/sport/leeds-united/daniel-james-explains-emotional-after-35083900",
-   "source": "Leeds Live",
-   "origin": "Leeds Live",
-   "date": "2026-12-21T10:48:46.000Z",
-   "category": "Other club news"
   }
  ],
  "sources": [
@@ -3195,7 +3195,7 @@
    "auto": true,
    "status": "ok",
    "count": 0,
-   "lastOk": "2026-12-26T17:00:39.371Z",
+   "lastOk": "2026-12-26T18:10:17.609Z",
    "rating": 1,
    "change": 0,
    "judged": 0,
@@ -3210,7 +3210,7 @@
    "auto": true,
    "status": "ok",
    "count": 19,
-   "lastOk": "2026-12-26T17:00:39.371Z",
+   "lastOk": "2026-12-26T18:10:17.609Z",
    "rating": 0.85,
    "change": 0,
    "judged": 0,
@@ -3240,7 +3240,7 @@
    "auto": true,
    "status": "ok",
    "count": 10,
-   "lastOk": "2026-12-26T17:00:39.371Z",
+   "lastOk": "2026-12-26T18:10:17.609Z",
    "rating": 0.5,
    "change": 0,
    "judged": 0,
@@ -3254,8 +3254,8 @@
    "reliability": 0.3,
    "auto": true,
    "status": "ok",
-   "count": 95,
-   "lastOk": "2026-12-26T17:00:39.371Z",
+   "count": 92,
+   "lastOk": "2026-12-26T18:10:17.609Z",
    "rating": 0.3,
    "change": 0,
    "judged": 0,
@@ -3269,8 +3269,8 @@
    "reliability": 0.35,
    "auto": true,
    "status": "ok",
-   "count": 84,
-   "lastOk": "2026-12-26T17:00:39.371Z",
+   "count": 83,
+   "lastOk": "2026-12-26T18:10:17.609Z",
    "rating": 0.35,
    "change": 0,
    "judged": 0,
@@ -3285,7 +3285,7 @@
    "auto": true,
    "status": "ok",
    "count": 17,
-   "lastOk": "2026-12-26T17:00:39.371Z",
+   "lastOk": "2026-12-26T18:10:17.609Z",
    "rating": 0.9,
    "change": 0,
    "judged": 0,
@@ -3299,8 +3299,8 @@
    "reliability": 0.88,
    "auto": true,
    "status": "ok",
-   "count": 8,
-   "lastOk": "2026-12-26T17:00:39.371Z",
+   "count": 7,
+   "lastOk": "2026-12-26T18:10:17.609Z",
    "rating": 0.88,
    "change": 0,
    "judged": 0,
@@ -3315,7 +3315,7 @@
    "auto": true,
    "status": "ok",
    "count": 20,
-   "lastOk": "2026-12-26T17:00:39.371Z",
+   "lastOk": "2026-12-26T18:10:17.609Z",
    "rating": 0.85,
    "change": 0,
    "judged": 0,
@@ -3330,7 +3330,7 @@
    "auto": true,
    "status": "ok",
    "count": 25,
-   "lastOk": "2026-12-26T17:00:39.371Z",
+   "lastOk": "2026-12-26T18:10:17.609Z",
    "rating": 0.6,
    "change": 0,
    "judged": 0,
@@ -3516,8 +3516,8 @@
    "players": [],
    "from": []
   },
-  "checked": "2026-12-26T17:00:39.371Z",
-  "tvAt": "2026-12-26T11:40:18.384Z",
+  "checked": "2026-12-26T18:10:17.609Z",
+  "tvAt": "2026-12-26T18:10:17.609Z",
   "officials": {
    "referee": "Tom Bramall",
    "var": "Constantine Hatzidakis",
@@ -4396,7 +4396,7 @@
     ]
    }
   ],
-  "at": "2026-12-26T17:00:39.371Z",
+  "at": "2026-12-26T18:10:17.609Z",
   "week": {
    "no": 17,
    "matches": [
@@ -5026,7 +5026,7 @@
     "until": "8 January 2027"
    }
   ],
-  "at": "2026-12-26T17:00:39.371Z"
+  "at": "2026-12-26T18:10:17.609Z"
  },
  "window": {
   "name": "January 2027",
@@ -5183,12 +5183,12 @@
   "verdicts": []
  },
  "brief": {
-  "at": "2026-12-26T17:00:19.726Z",
-  "overall": "Leeds United suffered a Boxing Day defeat at Aston Villa following an Ilia Gruev own goal, while transfer reports link Tarik Muharemović with Barcelona.",
+  "at": "2026-12-26T18:10:22.091Z",
+  "overall": null,
   "points": [
    {
     "topic": "Transfers",
-    "text": "Reports suggest Tarik Muharemović may leave Leeds United for Barcelona, following an admission from Daniel Farke regarding transfer sales.",
+    "text": "There are reports that Tarik Muharemovic could leave Leeds United, with Barcelona linked to the player.",
     "from": [
      {
       "title": "Daniel Farke makes Leeds United transfer sale admission amid Tarik Muharemovic talk",
@@ -5198,8 +5198,19 @@
     ]
    },
    {
+    "topic": "Transfers",
+    "text": "Wilfried Gnonto is finding form during his loan spell at Fiorentina, with considerations being made regarding a permanent deal.",
+    "from": [
+     {
+      "title": "Leeds United man earning trust of manager and fans – ‘Grit and personality’ can hand Whites money",
+      "url": "https://sportwitness.co.uk/leeds-united-man-earning-trust-of-manager-and-fans-grit-and-personality-can-hand-whites-money/",
+      "source": "Sport Witness"
+     }
+    ]
+   },
+   {
     "topic": "Other",
-    "text": "Ilia Gruev scored an own goal during the defeat to Aston Villa.",
+    "text": "Ilia Gruev scored an own goal during the match against Aston Villa.",
     "from": [
      {
       "title": "'Absolute calamity' - where does Gruev rank in list of shocking own goals?",
@@ -5225,7 +5236,7 @@
    },
    {
     "topic": "Other",
-    "text": "James Justin discussed the disappointment of the loss at Villa Park and refused to play the blame game.",
+    "text": "James Justin spoke about the defeat at Villa Park and refused to blame others.",
     "from": [
      {
       "title": "\"It got away from us\" James Justin's thoughts on defeat at Villa Park",
@@ -5240,6 +5251,6 @@
     ]
    }
   ],
-  "stories": 16
+  "stories": 26
  }
 }
