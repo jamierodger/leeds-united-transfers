@@ -512,23 +512,6 @@
    "link": "lucas-perri"
   },
   {
-   "name": "Mateo Joseph",
-   "no": null,
-   "pos": "FW",
-   "out": false,
-   "club": null,
-   "until": null,
-   "loanFrom": null,
-   "age": 23,
-   "stats": {
-    "club": "Leeds United",
-    "apps": 62,
-    "goals": 4
-   },
-   "wiki": "https://en.wikipedia.org/wiki/Mateo_Joseph",
-   "link": "mateo-joseph"
-  },
-  {
    "name": "Sam Chambers",
    "no": null,
    "pos": "MF",
@@ -580,8 +563,18 @@
    "link": null
   }
  ],
- "moves": [],
- "updated": "2026-12-26T21:10:17.266Z",
+ "moves": [
+  {
+   "name": "Mateo Joseph",
+   "type": "left",
+   "club": null,
+   "date": "2026-12-26T22:10:32.251Z",
+   "by": [
+    "the official squad page"
+   ]
+  }
+ ],
+ "updated": "2026-12-26T22:10:32.251Z",
  "seeded": false,
  "players": [
   {
@@ -615,7 +608,7 @@
      "Repeated on 4 days over 8 days"
     ]
    },
-   "heat": 1.81,
+   "heat": 1.79,
    "trend": "steady",
    "days": [
     0,
@@ -705,7 +698,7 @@
      "2 original sources, strongest: Sky Sports"
     ]
    },
-   "heat": 1.29,
+   "heat": 1.28,
    "trend": "colder",
    "days": [
     0,
@@ -752,7 +745,11 @@
   {
    "id": "mateo-joseph",
    "name": "Mateo Joseph",
-   "done": null,
+   "done": {
+    "type": "left",
+    "club": null,
+    "date": "2026-12-26T22:10:32.251Z"
+   },
    "dir": "out",
    "no": null,
    "clubs": [
@@ -779,7 +776,7 @@
      "Someone involved has denied or played it down"
     ]
    },
-   "heat": 0.96,
+   "heat": 0.95,
    "trend": "steady",
    "days": [
     0,
@@ -846,7 +843,7 @@
      "Repeated on 4 days over 62 days"
     ]
    },
-   "heat": 0.92,
+   "heat": 0.91,
    "trend": "colder",
    "days": [
     0,
@@ -934,7 +931,7 @@
      "Repeated on 3 days over 25 days"
     ]
    },
-   "heat": 0.76,
+   "heat": 0.75,
    "trend": "hotter",
    "days": [
     0,
@@ -1080,7 +1077,7 @@
      "1 original source, strongest: TEAMtalk"
     ]
    },
-   "heat": 0.71,
+   "heat": 0.7,
    "trend": "steady",
    "days": [
     0,
@@ -1142,7 +1139,7 @@
      "1 original source, strongest: Daily Mail"
     ]
    },
-   "heat": 0.52,
+   "heat": 0.51,
    "trend": "new",
    "days": [
     0,
@@ -1687,7 +1684,7 @@
      "1 original source, strongest: Sky Sports"
     ]
    },
-   "heat": 0.17,
+   "heat": 0.16,
    "trend": "colder",
    "days": [
     0,
@@ -1996,6 +1993,14 @@
    "origin": "MOT Leeds News",
    "date": "2026-12-26T18:30:00.000Z",
    "category": "Matches"
+  },
+  {
+   "title": "Magical Manzambi produces again as Fulham pushing self-destruct button",
+   "url": "https://www.skysports.com/football/news/11715/13627465/johan-manzambi-becoming-the-assist-king-liverpool-finishing-costly-and-fulham-self-destructing-premier-league-hits-and-misses",
+   "source": "Sky Sports",
+   "origin": "Sky Sports",
+   "date": "2026-12-26T18:00:00.000Z",
+   "category": "Other club news"
   },
   {
    "title": "‘Reckless’ - Keith Hackett reacts to Aston Villa vs Leeds moment Stuart Pearce couldn’t believe",
@@ -3175,14 +3180,6 @@
    "origin": "MOT Leeds News",
    "date": "2026-12-21T14:30:00.000Z",
    "category": "Other club news"
-  },
-  {
-   "title": "Daniel James reaches new Leeds United apex vs Fulham after rough 18 months - this is how",
-   "url": "https://www.leeds-live.co.uk/sport/leeds-united/daniel-james-reaches-new-leeds-35084805",
-   "source": "Leeds Live",
-   "origin": "Leeds Live",
-   "date": "2026-12-21T13:58:45.000Z",
-   "category": "Matches"
   }
  ],
  "sources": [
@@ -3195,7 +3192,7 @@
    "auto": true,
    "status": "ok",
    "count": 0,
-   "lastOk": "2026-12-26T21:10:17.266Z",
+   "lastOk": "2026-12-26T22:10:32.251Z",
    "rating": 1,
    "change": 0,
    "judged": 0,
@@ -3210,7 +3207,7 @@
    "auto": true,
    "status": "ok",
    "count": 19,
-   "lastOk": "2026-12-26T21:10:17.266Z",
+   "lastOk": "2026-12-26T22:10:32.251Z",
    "rating": 0.85,
    "change": 0,
    "judged": 0,
@@ -3240,7 +3237,7 @@
    "auto": true,
    "status": "ok",
    "count": 10,
-   "lastOk": "2026-12-26T21:10:17.266Z",
+   "lastOk": "2026-12-26T22:10:32.251Z",
    "rating": 0.5,
    "change": 0,
    "judged": 0,
@@ -3254,8 +3251,8 @@
    "reliability": 0.3,
    "auto": true,
    "status": "ok",
-   "count": 90,
-   "lastOk": "2026-12-26T21:10:17.266Z",
+   "count": 89,
+   "lastOk": "2026-12-26T22:10:32.251Z",
    "rating": 0.3,
    "change": 0,
    "judged": 0,
@@ -3269,8 +3266,8 @@
    "reliability": 0.35,
    "auto": true,
    "status": "ok",
-   "count": 80,
-   "lastOk": "2026-12-26T21:10:17.266Z",
+   "count": 79,
+   "lastOk": "2026-12-26T22:10:32.251Z",
    "rating": 0.35,
    "change": 0,
    "judged": 0,
@@ -3285,7 +3282,7 @@
    "auto": true,
    "status": "ok",
    "count": 18,
-   "lastOk": "2026-12-26T21:10:17.266Z",
+   "lastOk": "2026-12-26T22:10:32.251Z",
    "rating": 0.9,
    "change": 0,
    "judged": 0,
@@ -3300,7 +3297,7 @@
    "auto": true,
    "status": "ok",
    "count": 7,
-   "lastOk": "2026-12-26T21:10:17.266Z",
+   "lastOk": "2026-12-26T22:10:32.251Z",
    "rating": 0.88,
    "change": 0,
    "judged": 0,
@@ -3315,7 +3312,7 @@
    "auto": true,
    "status": "ok",
    "count": 20,
-   "lastOk": "2026-12-26T21:10:17.266Z",
+   "lastOk": "2026-12-26T22:10:32.251Z",
    "rating": 0.85,
    "change": 0,
    "judged": 0,
@@ -3330,7 +3327,7 @@
    "auto": true,
    "status": "ok",
    "count": 25,
-   "lastOk": "2026-12-26T21:10:17.266Z",
+   "lastOk": "2026-12-26T22:10:32.251Z",
    "rating": 0.6,
    "change": 0,
    "judged": 0,
@@ -3516,7 +3513,7 @@
    "players": [],
    "from": []
   },
-  "checked": "2026-12-26T21:10:17.266Z",
+  "checked": "2026-12-26T22:10:32.251Z",
   "tvAt": "2026-12-26T18:10:17.609Z",
   "officials": {
    "referee": "Tom Bramall",
@@ -3998,6 +3995,27 @@
    },
    {
     "pos": 2,
+    "code": "MCI",
+    "name": "Man City",
+    "p": 17,
+    "w": 10,
+    "d": 4,
+    "l": 3,
+    "f": 34,
+    "a": 22,
+    "pts": 34,
+    "gd": 12,
+    "zone": "cl",
+    "form": [
+     "W",
+     "D",
+     "D",
+     "W",
+     "W"
+    ]
+   },
+   {
+    "pos": 3,
     "code": "BHA",
     "name": "Brighton",
     "p": 17,
@@ -4014,27 +4032,6 @@
      "D",
      "W",
      "W",
-     "W"
-    ]
-   },
-   {
-    "pos": 3,
-    "code": "MCI",
-    "name": "Man City",
-    "p": 16,
-    "w": 9,
-    "d": 4,
-    "l": 3,
-    "f": 32,
-    "a": 21,
-    "pts": 31,
-    "gd": 11,
-    "zone": "cl",
-    "form": [
-     "D",
-     "W",
-     "D",
-     "D",
      "W"
     ]
    },
@@ -4147,21 +4144,21 @@
     "pos": 9,
     "code": "NEW",
     "name": "Newcastle",
-    "p": 16,
+    "p": 17,
     "w": 7,
     "d": 4,
-    "l": 5,
-    "f": 25,
-    "a": 21,
+    "l": 6,
+    "f": 26,
+    "a": 23,
     "pts": 25,
-    "gd": 4,
+    "gd": 3,
     "zone": null,
     "form": [
      "W",
-     "W",
      "L",
      "W",
-     "W"
+     "W",
+     "L"
     ]
    },
    {
@@ -4396,7 +4393,7 @@
     ]
    }
   ],
-  "at": "2026-12-26T21:10:17.266Z",
+  "at": "2026-12-26T22:10:32.251Z",
   "week": {
    "no": 17,
    "matches": [
@@ -4465,7 +4462,10 @@
      "home": "Newcastle",
      "away": "Man City",
      "us": false,
-     "score": null
+     "score": [
+      1,
+      2
+     ]
     },
     {
      "date": "2026-12-27T14:00:00.000Z",
@@ -4494,6 +4494,16 @@
  },
  "season": {
   "deals": [
+   {
+    "name": "Mateo Joseph",
+    "type": "out",
+    "club": null,
+    "fee": null,
+    "date": "2026-12-26T22:10:32.251Z",
+    "until": null,
+    "url": null,
+    "by": "the official squad page"
+   },
    {
     "name": "Luke Matykiewicz",
     "pos": "DF",
@@ -5029,7 +5039,7 @@
     "until": "8 January 2027"
    }
   ],
-  "at": "2026-12-26T21:10:17.266Z"
+  "at": "2026-12-26T22:10:32.251Z"
  },
  "window": {
   "name": "January 2027",
@@ -5186,52 +5196,36 @@
   "verdicts": []
  },
  "brief": {
-  "at": "2026-12-26T21:10:21.029Z",
+  "at": "2026-12-26T22:10:36.378Z",
   "overall": null,
   "points": [
    {
     "topic": "Other",
-    "text": "Leeds United head coach Daniel Farke has given his reaction to the defeat at Aston Villa.",
+    "text": "Ilia Gruev scored an own goal during the defeat to Aston Villa.",
     "from": [
      {
-      "title": "‘Heartbroken’ - Daniel Farke gives reaction to calamitous Ilia Gruev own goal in Leeds United defeat",
-      "url": "https://www.leeds-live.co.uk/sport/leeds-united/heartbroken-daniel-farke-gives-reaction-35107135",
-      "source": "Leeds Live"
+      "title": "'Shocker' Gruev own goal summed up Leeds in Villa loss, says fan",
+      "url": "https://www.bbc.co.uk/sport/football/videos/cmx22wz0r3jgo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport"
      },
      {
-      "title": "Daniel Farke admission on Leeds United defeat to Aston Villa with Ilia Gruev own goal take and reality",
-      "url": "https://www.yorkshireeveningpost.co.uk/sport/football/leeds-united/leeds-united-daniel-farke-aston-villa-ilia-gruev-9527478",
-      "source": "Yorkshire Evening Post"
+      "title": "Owen Hargreaves makes ‘ridiculous’ Aston Villa shout as Leeds pay the price",
+      "url": "https://motleedsnews.com/match/owen-hargreaves-makes-ridiculous-aston-villa-shout-as-leeds-united-pay-the-price",
+      "source": "MOT Leeds News"
      },
      {
-      "title": "Daniel Farke live Leeds United reaction to loss at Aston Villa and horror own goal",
-      "url": "https://www.leeds-live.co.uk/sport/leeds-united/daniel-farke-live-leeds-united-35099140",
-      "source": "Leeds Live"
-     }
-    ]
-   },
-   {
-    "topic": "Other",
-    "text": "Leeds United defender Ilia Gruev scored a comedy own goal that gifted Aston Villa the win.",
-    "from": [
+      "title": "Magical Manzambi produces again as Fulham pushing self-destruct button",
+      "url": "https://www.skysports.com/football/news/11715/13627465/johan-manzambi-becoming-the-assist-king-liverpool-finishing-costly-and-fulham-self-destructing-premier-league-hits-and-misses",
+      "source": "Sky Sports"
+     },
      {
       "title": "'Absolute calamity' - where does Gruev rank in list of shocking own goals?",
       "url": "https://www.bbc.co.uk/sport/football/articles/cmvggpk43q1vo?at_medium=RSS&at_campaign=rss",
       "source": "BBC Sport"
-     },
-     {
-      "title": "Gruev’s comedy long-range own goal sinks Leeds as Aston Villa extend unbeaten run",
-      "url": "https://www.theguardian.com/football/2026/dec/26/aston-villa-leeds-premier-league-match-report",
-      "source": "The Guardian"
-     },
-     {
-      "title": "Aston Villa 2 Leeds United 0: Ilia Gruev nightmare gifts Villa points in poor first-half showing",
-      "url": "https://www.yorkshireeveningpost.co.uk/sport/football/leeds-united/leeds-united-aston-villa-report-goals-highlights-9527261",
-      "source": "Yorkshire Evening Post"
      }
     ]
    }
   ],
-  "stories": 17
+  "stories": 18
  }
 }

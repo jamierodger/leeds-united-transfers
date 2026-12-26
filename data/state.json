@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T21:10:17.266Z",
+ "updated": "2026-12-26T22:10:32.251Z",
  "reports": [
   {
    "title": "Leeds United in line for unexpected capital gain – Transfer cash boost for Whites",
@@ -4082,6 +4082,16 @@
    "category": "Other club news",
    "opinion": false,
    "players": []
+  },
+  {
+   "title": "Magical Manzambi produces again as Fulham pushing self-destruct button",
+   "url": "https://www.skysports.com/football/news/11715/13627465/johan-manzambi-becoming-the-assist-king-liverpool-finishing-costly-and-fulham-self-destructing-premier-league-hits-and-misses",
+   "source": "Sky Sports",
+   "origin": "Sky Sports",
+   "date": "2026-12-26T18:00:00.000Z",
+   "category": "Other club news",
+   "opinion": false,
+   "players": []
   }
  ],
  "players": {
@@ -4912,7 +4922,7 @@
    "auto": true,
    "status": "ok",
    "count": 0,
-   "lastOk": "2026-12-26T21:10:17.266Z",
+   "lastOk": "2026-12-26T22:10:32.251Z",
    "rating": 1,
    "change": 0,
    "judged": 0,
@@ -4927,7 +4937,7 @@
    "auto": true,
    "status": "ok",
    "count": 19,
-   "lastOk": "2026-12-26T21:10:17.266Z",
+   "lastOk": "2026-12-26T22:10:32.251Z",
    "rating": 0.85,
    "change": 0,
    "judged": 0,
@@ -4957,7 +4967,7 @@
    "auto": true,
    "status": "ok",
    "count": 10,
-   "lastOk": "2026-12-26T21:10:17.266Z",
+   "lastOk": "2026-12-26T22:10:32.251Z",
    "rating": 0.5,
    "change": 0,
    "judged": 0,
@@ -4971,8 +4981,8 @@
    "reliability": 0.3,
    "auto": true,
    "status": "ok",
-   "count": 90,
-   "lastOk": "2026-12-26T21:10:17.266Z",
+   "count": 89,
+   "lastOk": "2026-12-26T22:10:32.251Z",
    "rating": 0.3,
    "change": 0,
    "judged": 0,
@@ -4986,8 +4996,8 @@
    "reliability": 0.35,
    "auto": true,
    "status": "ok",
-   "count": 80,
-   "lastOk": "2026-12-26T21:10:17.266Z",
+   "count": 79,
+   "lastOk": "2026-12-26T22:10:32.251Z",
    "rating": 0.35,
    "change": 0,
    "judged": 0,
@@ -5002,7 +5012,7 @@
    "auto": true,
    "status": "ok",
    "count": 18,
-   "lastOk": "2026-12-26T21:10:17.266Z",
+   "lastOk": "2026-12-26T22:10:32.251Z",
    "rating": 0.9,
    "change": 0,
    "judged": 0,
@@ -5017,7 +5027,7 @@
    "auto": true,
    "status": "ok",
    "count": 7,
-   "lastOk": "2026-12-26T21:10:17.266Z",
+   "lastOk": "2026-12-26T22:10:32.251Z",
    "rating": 0.88,
    "change": 0,
    "judged": 0,
@@ -5032,7 +5042,7 @@
    "auto": true,
    "status": "ok",
    "count": 20,
-   "lastOk": "2026-12-26T21:10:17.266Z",
+   "lastOk": "2026-12-26T22:10:32.251Z",
    "rating": 0.85,
    "change": 0,
    "judged": 0,
@@ -5047,7 +5057,7 @@
    "auto": true,
    "status": "ok",
    "count": 25,
-   "lastOk": "2026-12-26T21:10:17.266Z",
+   "lastOk": "2026-12-26T22:10:32.251Z",
    "rating": 0.6,
    "change": 0,
    "judged": 0,
@@ -5487,12 +5497,11 @@
    "name": "Mateo Joseph",
    "no": null,
    "pos": "FW",
-   "status": "here",
+   "status": "left",
    "club": null,
    "until": null,
    "loanFrom": null,
-   "since": 1798144800000,
-   "gone": 1798149550890,
+   "since": 1798323032251,
    "id": "mateo-joseph"
   },
   "lucas perri": {
@@ -5574,7 +5583,17 @@
    "id": "sam-chambers"
   }
  },
- "moves": [],
+ "moves": [
+  {
+   "name": "Mateo Joseph",
+   "type": "left",
+   "club": null,
+   "date": "2026-12-26T22:10:32.251Z",
+   "by": [
+    "the official squad page"
+   ]
+  }
+ ],
  "track": {},
  "settled": {},
  "found": {
@@ -6106,7 +6125,7 @@
     "tbc": false
    }
   ],
-  "fixturesAt": 1798319417266,
+  "fixturesAt": 1798323032251,
   "lastMatch": 1798296033635,
   "next": "2026-12-29T19:30:00.000ZHull City",
   "squad": [
@@ -6156,54 +6175,38 @@
   }
  },
  "brief": {
-  "key": "v8|Daniel Farke makes Leeds United transfer sale admission amid Tarik Muharemovic talk|'Shocker' Gruev own goal summed up Leeds in Villa loss, says fan|Owen Hargreaves makes ‘ridiculous’ Aston Villa shout as Leeds pay the price|'Absolute calamity' - where does Gruev rank in list of shocking own goals?|‘Heartbroken’ - Daniel Farke gives reaction to calamitous Ilia Gruev own goal in Leeds United defeat|Daniel Farke admission on Leeds United defeat to Aston Villa with Ilia Gruev own goal take and reality|Gruev’s comedy long-range own goal sinks Leeds as Aston Villa extend unbeaten run|Daniel Farke live Leeds United reaction to loss at Aston Villa and horror own goal|Aston Villa 2 Leeds United 0: Ilia Gruev nightmare gifts Villa points in poor first-half showing|\"It got away from us\" James Justin's thoughts on defeat at Villa Park|James Justin refuses to play blame game after Leeds United lose to Aston Villa|‘Good teams bounce back’ - Longstaff on Hull City reset after Aston Villa defeat|Full-time report as Leeds United lose festive fixture at Aston Villa|Muharemović explains why he's relishing frenetic festive fixture list ahead of Villa clash|Leeds United star surprises shoppers at popular store|‘Everything is possible’: Returning Leeds United star’s exciting European message ahead of Aston Villa trip|Chris O’Connor: Why 2026 has been the best year to be a Leeds United fan in decades",
-  "at": "2026-12-26T21:10:21.029Z",
+  "key": "v8|Daniel Farke makes Leeds United transfer sale admission amid Tarik Muharemovic talk|'Shocker' Gruev own goal summed up Leeds in Villa loss, says fan|Owen Hargreaves makes ‘ridiculous’ Aston Villa shout as Leeds pay the price|Magical Manzambi produces again as Fulham pushing self-destruct button|'Absolute calamity' - where does Gruev rank in list of shocking own goals?|‘Heartbroken’ - Daniel Farke gives reaction to calamitous Ilia Gruev own goal in Leeds United defeat|Daniel Farke admission on Leeds United defeat to Aston Villa with Ilia Gruev own goal take and reality|Gruev’s comedy long-range own goal sinks Leeds as Aston Villa extend unbeaten run|Daniel Farke live Leeds United reaction to loss at Aston Villa and horror own goal|Aston Villa 2 Leeds United 0: Ilia Gruev nightmare gifts Villa points in poor first-half showing|\"It got away from us\" James Justin's thoughts on defeat at Villa Park|James Justin refuses to play blame game after Leeds United lose to Aston Villa|‘Good teams bounce back’ - Longstaff on Hull City reset after Aston Villa defeat|Full-time report as Leeds United lose festive fixture at Aston Villa|Muharemović explains why he's relishing frenetic festive fixture list ahead of Villa clash|Leeds United star surprises shoppers at popular store|‘Everything is possible’: Returning Leeds United star’s exciting European message ahead of Aston Villa trip|Chris O’Connor: Why 2026 has been the best year to be a Leeds United fan in decades",
+  "at": "2026-12-26T22:10:36.378Z",
   "overall": null,
   "points": [
    {
     "topic": "Other",
-    "text": "Leeds United head coach Daniel Farke has given his reaction to the defeat at Aston Villa.",
+    "text": "Ilia Gruev scored an own goal during the defeat to Aston Villa.",
     "from": [
      {
-      "title": "‘Heartbroken’ - Daniel Farke gives reaction to calamitous Ilia Gruev own goal in Leeds United defeat",
-      "url": "https://www.leeds-live.co.uk/sport/leeds-united/heartbroken-daniel-farke-gives-reaction-35107135",
-      "source": "Leeds Live"
+      "title": "'Shocker' Gruev own goal summed up Leeds in Villa loss, says fan",
+      "url": "https://www.bbc.co.uk/sport/football/videos/cmx22wz0r3jgo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport"
      },
      {
-      "title": "Daniel Farke admission on Leeds United defeat to Aston Villa with Ilia Gruev own goal take and reality",
-      "url": "https://www.yorkshireeveningpost.co.uk/sport/football/leeds-united/leeds-united-daniel-farke-aston-villa-ilia-gruev-9527478",
-      "source": "Yorkshire Evening Post"
+      "title": "Owen Hargreaves makes ‘ridiculous’ Aston Villa shout as Leeds pay the price",
+      "url": "https://motleedsnews.com/match/owen-hargreaves-makes-ridiculous-aston-villa-shout-as-leeds-united-pay-the-price",
+      "source": "MOT Leeds News"
      },
      {
-      "title": "Daniel Farke live Leeds United reaction to loss at Aston Villa and horror own goal",
-      "url": "https://www.leeds-live.co.uk/sport/leeds-united/daniel-farke-live-leeds-united-35099140",
-      "source": "Leeds Live"
-     }
-    ]
-   },
-   {
-    "topic": "Other",
-    "text": "Leeds United defender Ilia Gruev scored a comedy own goal that gifted Aston Villa the win.",
-    "from": [
+      "title": "Magical Manzambi produces again as Fulham pushing self-destruct button",
+      "url": "https://www.skysports.com/football/news/11715/13627465/johan-manzambi-becoming-the-assist-king-liverpool-finishing-costly-and-fulham-self-destructing-premier-league-hits-and-misses",
+      "source": "Sky Sports"
+     },
      {
       "title": "'Absolute calamity' - where does Gruev rank in list of shocking own goals?",
       "url": "https://www.bbc.co.uk/sport/football/articles/cmvggpk43q1vo?at_medium=RSS&at_campaign=rss",
       "source": "BBC Sport"
-     },
-     {
-      "title": "Gruev’s comedy long-range own goal sinks Leeds as Aston Villa extend unbeaten run",
-      "url": "https://www.theguardian.com/football/2026/dec/26/aston-villa-leeds-premier-league-match-report",
-      "source": "The Guardian"
-     },
-     {
-      "title": "Aston Villa 2 Leeds United 0: Ilia Gruev nightmare gifts Villa points in poor first-half showing",
-      "url": "https://www.yorkshireeveningpost.co.uk/sport/football/leeds-united/leeds-united-aston-villa-report-goals-highlights-9527261",
-      "source": "Yorkshire Evening Post"
      }
     ]
    }
   ],
-  "stories": 17
+  "stories": 18
  },
  "league": {
   "season": "2026-27",
@@ -6786,6 +6789,10 @@
     2,
     2
    ],
+   "NEW_MCI": [
+    1,
+    2
+   ],
    "NEW_MUN": [
     2,
     1
@@ -6906,7 +6913,7 @@
    "19": "down",
    "20": "down"
   },
-  "at": 1798319417266,
+  "at": 1798323032251,
   "fixtures": [
    {
     "week": 1,
@@ -9691,7 +9698,7 @@
     "date": "2026-12-27T19:00:00.000Z"
    }
   },
-  "oddsAt": 1798319417266,
+  "oddsAt": 1798323032251,
   "played": {
    "ARS_COV": "2026-08-21T19:00:00.000Z",
    "HUL_MUN": "2026-08-22T11:30:00.000Z",
@@ -11574,7 +11581,7 @@
     "r": "L"
    }
   ],
-  "at": 1798319417266
+  "at": 1798323032251
  },
  "rivalsFixed": true,
  "verdicts": [],
