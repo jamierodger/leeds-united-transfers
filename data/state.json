@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T06:40:17.865Z",
+ "updated": "2026-12-26T07:40:15.463Z",
  "reports": [
   {
    "title": "Leeds United in line for unexpected capital gain – Transfer cash boost for Whites",
@@ -3672,6 +3672,26 @@
    "category": "Other club news",
    "opinion": false,
    "players": []
+  },
+  {
+   "title": "View: Leeds' best ever Boxing day wins - Stoppage-time comeback and Robbie Fowler hat-trick",
+   "url": "https://motleedsnews.com/match/leeds-uniteds-best-ever-boxing-day-victories-stoppage-time-comeback-and-robbie-fowler-hat-trick",
+   "source": "MOT Leeds News",
+   "origin": "MOT Leeds News",
+   "date": "2026-12-26T07:00:00.000Z",
+   "category": "Matches",
+   "opinion": true,
+   "players": []
+  },
+  {
+   "title": "Six Leeds United players could miss Boxing Day clash with Aston Villa including three starters",
+   "url": "https://www.leeds-live.co.uk/sport/leeds-united/six-leeds-united-players-could-35098692",
+   "source": "Leeds Live",
+   "origin": "Leeds Live",
+   "date": "2026-12-26T07:00:00.000Z",
+   "category": "Matches",
+   "opinion": false,
+   "players": []
   }
  ],
  "players": {
@@ -4504,7 +4524,7 @@
    "auto": true,
    "status": "ok",
    "count": 0,
-   "lastOk": "2026-12-26T06:40:17.865Z",
+   "lastOk": "2026-12-26T07:40:15.463Z",
    "rating": 1,
    "change": 0,
    "judged": 0,
@@ -4519,7 +4539,7 @@
    "auto": true,
    "status": "ok",
    "count": 20,
-   "lastOk": "2026-12-26T06:40:17.865Z",
+   "lastOk": "2026-12-26T07:40:15.463Z",
    "rating": 0.85,
    "change": 0,
    "judged": 0,
@@ -4549,7 +4569,7 @@
    "auto": true,
    "status": "ok",
    "count": 10,
-   "lastOk": "2026-12-26T06:40:17.865Z",
+   "lastOk": "2026-12-26T07:40:15.463Z",
    "rating": 0.5,
    "change": 0,
    "judged": 0,
@@ -4564,7 +4584,7 @@
    "auto": true,
    "status": "ok",
    "count": 94,
-   "lastOk": "2026-12-26T06:40:17.865Z",
+   "lastOk": "2026-12-26T07:40:15.463Z",
    "rating": 0.3,
    "change": 0,
    "judged": 0,
@@ -4578,8 +4598,8 @@
    "reliability": 0.35,
    "auto": true,
    "status": "ok",
-   "count": 104,
-   "lastOk": "2026-12-26T06:40:17.865Z",
+   "count": 102,
+   "lastOk": "2026-12-26T07:40:15.463Z",
    "rating": 0.35,
    "change": 0,
    "judged": 0,
@@ -4594,7 +4614,7 @@
    "auto": true,
    "status": "ok",
    "count": 15,
-   "lastOk": "2026-12-26T06:40:17.865Z",
+   "lastOk": "2026-12-26T07:40:15.463Z",
    "rating": 0.9,
    "change": 0,
    "judged": 0,
@@ -4609,7 +4629,7 @@
    "auto": true,
    "status": "ok",
    "count": 5,
-   "lastOk": "2026-12-26T06:40:17.865Z",
+   "lastOk": "2026-12-26T07:40:15.463Z",
    "rating": 0.88,
    "change": 0,
    "judged": 0,
@@ -4624,7 +4644,7 @@
    "auto": true,
    "status": "ok",
    "count": 20,
-   "lastOk": "2026-12-26T06:40:17.865Z",
+   "lastOk": "2026-12-26T07:40:15.463Z",
    "rating": 0.85,
    "change": 0,
    "judged": 0,
@@ -4639,7 +4659,7 @@
    "auto": true,
    "status": "ok",
    "count": 25,
-   "lastOk": "2026-12-26T06:40:17.865Z",
+   "lastOk": "2026-12-26T07:40:15.463Z",
    "rating": 0.6,
    "change": 0,
    "judged": 0,
@@ -5441,6 +5461,37 @@
     "official": false,
     "date": "2026-12-25T12:30:00.000Z",
     "players": []
+   },
+   "them|https://www.avfc.co.uk/news/2026/december/26/prematch-boxing-day-in-b6/": {
+    "at": 1798270815463,
+    "side": "them",
+    "title": "Boxing Day in B6",
+    "url": "https://www.avfc.co.uk/news/2026/december/26/prematch-boxing-day-in-b6/",
+    "source": "Aston Villa (official)",
+    "official": true,
+    "date": "2026-12-26T07:40:15.463Z",
+    "players": [
+     {
+      "name": "João Gomes",
+      "status": "suspended",
+      "why": null
+     },
+     {
+      "name": "Victor Lindelöf",
+      "status": "out",
+      "why": null
+     },
+     {
+      "name": "Amadou Onana",
+      "status": "out",
+      "why": null
+     },
+     {
+      "name": "Leon Goretzka",
+      "status": "out",
+      "why": null
+     }
+    ]
    }
   },
   "fixtures": [
@@ -5629,7 +5680,7 @@
     "tbc": false
    }
   ],
-  "fixturesAt": 1798267217865,
+  "fixturesAt": 1798270815463,
   "lastMatch": 1797699300000,
   "next": "2026-12-26T12:30:00.000ZAston Villa",
   "squad": [
@@ -5666,13 +5717,13 @@
   "rules": 7
  },
  "brief": {
-  "key": "v8|Daniel Farke makes Leeds United transfer sale admission amid Tarik Muharemovic talk|‘Decisive’ conditions for Leeds to seal record-breaking deal for £30m striker - report|Multi-million Leeds budget revealed for January as attacker named - report|January 2027 Transfer Targets: All 20 Premier League Clubs|Top-flight club's president responds to question about move for Leeds player|‘Everything is possible’: Returning Leeds United star’s exciting European message ahead of Aston Villa trip|Chris O’Connor: Why 2026 has been the best year to be a Leeds United fan in decades|Dominic Calvert-Lewin backed to fire 'incredible' Leeds United into Europe after Daniel Farke U-turn|The last time Leeds United played on Christmas Day - when club icon played 60 years ago|Merry Christmas from Santa Cairns and everyone at Leeds United!|Leeds United man earning trust of manager and fans – ‘Grit and personality’ can hand Whites money|I was wrong about Dominic Calvert-Lewin theory in 2026 - and I am very happy about it|‘That’s why we’re everyone’s second team’: Premier League fans assess the season so far|Leeds fans' Christmas list - Proven striker to join in early January & Elland Rd record preserved|Leeds United’s dream January transfer window as Daniel Farke gets his wish|‘Christmas is never cancelled’: How Leeds United stars are spending Christmas Day with Aston Villa in sight|Leeds United's five best games of 2026 including 45-year first and greatest 'limbs' moment ever|Inside Leeds United's festive schedule - Farke lays bare Christmas reality for staff and players|Jayden Bogle’s Aston Villa assessment and insight on team’s mentality|Viduka, Roofe, Stach… Leeds' best goals against Aston Villa!|Watching Leeds United in McDonalds at 4am - meet the Malaysia fans going the extra mile|Five Leeds United and Hull City players risk Premier League ban ahead of MKM Stadium clash|'Amazed' - Sources at Leeds say 49ers & board have something that's incredibly hard to find - report|Beren Cross shares latest on Daniel Farke contract at Leeds as sources speak out|What happened last time Leeds United were in Premier League top five on Christmas Day",
-  "at": "2026-12-26T06:40:24.210Z",
+  "key": "v8|Daniel Farke makes Leeds United transfer sale admission amid Tarik Muharemovic talk|‘Decisive’ conditions for Leeds to seal record-breaking deal for £30m striker - report|Multi-million Leeds budget revealed for January as attacker named - report|January 2027 Transfer Targets: All 20 Premier League Clubs|‘Everything is possible’: Returning Leeds United star’s exciting European message ahead of Aston Villa trip|Chris O’Connor: Why 2026 has been the best year to be a Leeds United fan in decades|Dominic Calvert-Lewin backed to fire 'incredible' Leeds United into Europe after Daniel Farke U-turn|The last time Leeds United played on Christmas Day - when club icon played 60 years ago|Merry Christmas from Santa Cairns and everyone at Leeds United!|Leeds United man earning trust of manager and fans – ‘Grit and personality’ can hand Whites money|I was wrong about Dominic Calvert-Lewin theory in 2026 - and I am very happy about it|‘That’s why we’re everyone’s second team’: Premier League fans assess the season so far|Leeds fans' Christmas list - Proven striker to join in early January & Elland Rd record preserved|Leeds United’s dream January transfer window as Daniel Farke gets his wish|‘Christmas is never cancelled’: How Leeds United stars are spending Christmas Day with Aston Villa in sight|Leeds United's five best games of 2026 including 45-year first and greatest 'limbs' moment ever|Inside Leeds United's festive schedule - Farke lays bare Christmas reality for staff and players|Jayden Bogle’s Aston Villa assessment and insight on team’s mentality|Viduka, Roofe, Stach… Leeds' best goals against Aston Villa!|Watching Leeds United in McDonalds at 4am - meet the Malaysia fans going the extra mile|Five Leeds United and Hull City players risk Premier League ban ahead of MKM Stadium clash|'Amazed' - Sources at Leeds say 49ers & board have something that's incredibly hard to find - report",
+  "at": "2026-12-26T07:40:20.743Z",
   "overall": null,
   "points": [
    {
     "topic": "Transfers",
-    "text": "There are reports that Tarik Muharemovic could leave Leeds United for Barcelona.",
+    "text": "Tarik Muharemovic has been linked with a move to Barcelona.",
     "from": [
      {
       "title": "Daniel Farke makes Leeds United transfer sale admission amid Tarik Muharemovic talk",
@@ -5683,40 +5734,18 @@
    },
    {
     "topic": "Transfers",
-    "text": "Mateo Joseph has been linked with a move to Getafe, though a source has played down the interest.",
+    "text": "Prosper Peter is reported as a long shot target for January 2027.",
     "from": [
      {
-      "title": "Top-flight club's president responds to question about move for Leeds player",
-      "url": "https://motleedsnews.com/transfers/leeds-united-transfer-latest-as-club-president-responds-to-mateo-joseph-question",
-      "source": "MOT Leeds News"
-     }
-    ]
-   },
-   {
-    "topic": "Transfers",
-    "text": "Mo Missanga is reported as a potential January target for the club.",
-    "from": [
-     {
-      "title": "Multi-million Leeds budget revealed for January as attacker named - report",
-      "url": "https://motleedsnews.com/transfers/leeds-united-transfer-budget-revealed-for-january-as-attacker-named",
-      "source": "MOT Leeds News"
-     }
-    ]
-   },
-   {
-    "topic": "Manager",
-    "text": "Daniel Farke has not yet signed a new contract despite his current deal expiring at the end of this season.",
-    "from": [
-     {
-      "title": "Beren Cross shares latest on Daniel Farke contract at Leeds as sources speak out",
-      "url": "https://motleedsnews.com/next-manager/daniel-farke-contract-latest-revealed-at-leeds-united-just-before-christmas",
-      "source": "MOT Leeds News"
+      "title": "January 2027 Transfer Targets: All 20 Premier League Clubs",
+      "url": "https://www.nufcblog.com/post/premier-league-january-transfer-targets-2027",
+      "source": "NUFC Blog"
      }
     ]
    },
    {
     "topic": "Club",
-    "text": "Reports suggest the 49ers Enterprises and the board possess something that is incredibly hard to find.",
+    "text": "The 49ers Enterprises and the board are reported to possess something incredibly hard to find.",
     "from": [
      {
       "title": "'Amazed' - Sources at Leeds say 49ers & board have something that's incredibly hard to find - report",
@@ -5726,7 +5755,7 @@
     ]
    }
   ],
-  "stories": 25
+  "stories": 22
  },
  "league": {
   "season": "2026-27",
@@ -6405,7 +6434,7 @@
    "19": "down",
    "20": "down"
   },
-  "at": 1798267217865,
+  "at": 1798270815463,
   "fixtures": [
    {
     "week": 1,
@@ -9190,7 +9219,7 @@
     "date": "2026-12-27T19:00:00.000Z"
    }
   },
-  "oddsAt": 1798267217865,
+  "oddsAt": 1798270815463,
   "played": {
    "ARS_COV": "2026-08-21T19:00:00.000Z",
    "HUL_MUN": "2026-08-22T11:30:00.000Z",
@@ -11073,7 +11102,7 @@
     "r": "L"
    }
   ],
-  "at": 1798267217865
+  "at": 1798270815463
  },
  "rivalsFixed": true,
  "verdicts": [],
