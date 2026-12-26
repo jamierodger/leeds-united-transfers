@@ -44,6 +44,9 @@ GitHub delays or skips many timed runs, so Cloudflare starts the update instead,
 - **Referee**: the Premier League's weekly list, then the club's own article. His Leeds record comes from Football-Data.co.uk's results files.
 - **Fan votes**: `worker/votes.js` keeps one small counter per match in a Cloudflare Durable Object (free plan). It stores a random device number and the vote, nothing else. Predictions shut at kick-off; man of the match opens 1 hour 45 minutes after it.
 
+## Screen sizes
+One page, three layouts, chosen by the width of the window. Under 700px: phone, tabs along the bottom. 700px and up: tabs along the top and two columns. 1100px and up: a menu down the side and up to three columns. The rules are in the last style block of `public/index.html`.
+
 ## Settings and alerts
 - **Settings** (text size, colours, opening tab, lowest score to show, topics, sources, hide scores, followed players, what has been read) are kept in the visitor's own browser with `localStorage`. They do not move between devices, and start again if the app's web address changes.
 - **Phone alerts** are off until someone turns them on. `worker/alerts.js` keeps each phone's push address and chosen types in a Cloudflare Durable Object (free plan), makes its own signing key the first time, and looks for news every 5 minutes. Turning alerts off deletes the address. Nothing but kick-off reminders is sent between 10pm and 8am. On iPhone the app must be on the Home Screen.
