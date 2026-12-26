@@ -581,9 +581,105 @@
   }
  ],
  "moves": [],
- "updated": "2026-12-26T04:40:20.498Z",
+ "updated": "2026-12-26T05:40:19.746Z",
  "seeded": false,
  "players": [
+  {
+   "id": "tarik-muharemovic",
+   "name": "Tarik Muharemović",
+   "done": null,
+   "dir": "out",
+   "no": 5,
+   "clubs": [
+    "Barcelona",
+    "Tottenham"
+   ],
+   "age": 23,
+   "pos": "centre-back",
+   "stats": {
+    "club": "Leeds United",
+    "apps": 16,
+    "goals": 0
+   },
+   "wiki": "https://en.wikipedia.org/wiki/Tarik_Muharemovi%C4%87",
+   "verified": true,
+   "stage": "Interest",
+   "firm": [
+    "Barcelona"
+   ],
+   "cred": {
+    "score": 74,
+    "label": "Strong",
+    "why": [
+     "4 original sources, strongest: Leeds Live",
+     "Repeated on 4 days over 8 days"
+    ]
+   },
+   "heat": 2.1,
+   "trend": "steady",
+   "days": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    1,
+    3,
+    0,
+    0,
+    1
+   ],
+   "first": "2026-12-18T17:00:00.000Z",
+   "last": "2026-12-26T05:00:00.000Z",
+   "reports": [
+    {
+     "title": "Daniel Farke makes Leeds United transfer sale admission amid Tarik Muharemovic talk",
+     "url": "https://www.leeds-live.co.uk/sport/leeds-united/daniel-farke-makes-leeds-united-35098875",
+     "source": "Leeds Live",
+     "origin": "Leeds Live",
+     "date": "2026-12-26T05:00:00.000Z"
+    },
+    {
+     "title": "Adam Pope: 'Mad' £120m Tottenham offer could make Leeds consider selling 'exceptional' star",
+     "url": "https://motleedsnews.com/transfers/adam-pope-reacts-to-mad-tarik-muharemovic-offer-that-could-get-leeds-united-talking",
+     "source": "MOT Leeds News",
+     "origin": "BBC Sport",
+     "date": "2026-12-22T18:30:00.000Z"
+    },
+    {
+     "title": "Gary Neville fires Leeds United transfer warning over Tarik Muharemovic amid Europe prediction - 'fans won't like me'",
+     "url": "https://www.leeds-live.co.uk/sport/leeds-united/gary-neville-fires-leeds-united-35089802",
+     "source": "Leeds Live",
+     "origin": "Leeds Live",
+     "date": "2026-12-22T12:00:00.000Z"
+    },
+    {
+     "title": "Jones can only laugh at Neville’s tongue-in-cheek Man United transfer hint over Leeds ace on MNF",
+     "url": "https://motleedsnews.com/transfers/david-jones-can-only-laugh-at-gary-nevilles-man-united-transfer-hint-over-leeds-ace-muharemovic",
+     "source": "MOT Leeds News",
+     "origin": "Sky Sports",
+     "date": "2026-12-22T06:30:00.000Z"
+    },
+    {
+     "title": "Why new Leeds star has 'caused a stir' as biggest transfer obstacle revealed already - report",
+     "url": "https://motleedsnews.com/transfers/barcelona-learn-biggest-obstacle-for-tarik-muharemovic-as-leeds-united-star-causes-stir",
+     "source": "MOT Leeds News",
+     "origin": "MOT Leeds News",
+     "date": "2026-12-21T11:30:00.000Z"
+    },
+    {
+     "title": "View: Leeds fans will want to cover their ears as £46m-rated star makes Barcelona admission",
+     "url": "https://motleedsnews.com/transfers/leeds-fans-will-want-to-cover-their-ears-as-tarik-muharemovic-makes-fresh-barcelona-admission",
+     "source": "MOT Leeds News",
+     "origin": "MOT Leeds News",
+     "date": "2026-12-18T17:00:00.000Z"
+    }
+   ]
+  },
   {
    "id": "ilia-gruev",
    "name": "Ilia Gruev",
@@ -609,7 +705,7 @@
      "2 original sources, strongest: Sky Sports"
     ]
    },
-   "heat": 1.51,
+   "heat": 1.5,
    "trend": "colder",
    "days": [
     0,
@@ -683,7 +779,7 @@
      "Someone involved has denied or played it down"
     ]
    },
-   "heat": 1.12,
+   "heat": 1.11,
    "trend": "new",
    "days": [
     0,
@@ -721,94 +817,6 @@
    ]
   },
   {
-   "id": "tarik-muharemovic",
-   "name": "Tarik Muharemović",
-   "done": null,
-   "dir": "out",
-   "no": 5,
-   "clubs": [
-    "Barcelona",
-    "Tottenham"
-   ],
-   "age": 23,
-   "pos": "centre-back",
-   "stats": {
-    "club": "Leeds United",
-    "apps": 16,
-    "goals": 0
-   },
-   "wiki": "https://en.wikipedia.org/wiki/Tarik_Muharemovi%C4%87",
-   "verified": true,
-   "stage": "Interest",
-   "firm": [
-    "Barcelona"
-   ],
-   "cred": {
-    "score": 52,
-    "label": "Credible",
-    "why": [
-     "4 original sources, strongest: MOT Leeds News"
-    ]
-   },
-   "heat": 1.12,
-   "trend": "colder",
-   "days": [
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    1,
-    0,
-    0,
-    1,
-    3,
-    0,
-    0,
-    0
-   ],
-   "first": "2026-12-18T17:00:00.000Z",
-   "last": "2026-12-22T18:30:00.000Z",
-   "reports": [
-    {
-     "title": "Adam Pope: 'Mad' £120m Tottenham offer could make Leeds consider selling 'exceptional' star",
-     "url": "https://motleedsnews.com/transfers/adam-pope-reacts-to-mad-tarik-muharemovic-offer-that-could-get-leeds-united-talking",
-     "source": "MOT Leeds News",
-     "origin": "BBC Sport",
-     "date": "2026-12-22T18:30:00.000Z"
-    },
-    {
-     "title": "Gary Neville fires Leeds United transfer warning over Tarik Muharemovic amid Europe prediction - 'fans won't like me'",
-     "url": "https://www.leeds-live.co.uk/sport/leeds-united/gary-neville-fires-leeds-united-35089802",
-     "source": "Leeds Live",
-     "origin": "Leeds Live",
-     "date": "2026-12-22T12:00:00.000Z"
-    },
-    {
-     "title": "Jones can only laugh at Neville’s tongue-in-cheek Man United transfer hint over Leeds ace on MNF",
-     "url": "https://motleedsnews.com/transfers/david-jones-can-only-laugh-at-gary-nevilles-man-united-transfer-hint-over-leeds-ace-muharemovic",
-     "source": "MOT Leeds News",
-     "origin": "Sky Sports",
-     "date": "2026-12-22T06:30:00.000Z"
-    },
-    {
-     "title": "Why new Leeds star has 'caused a stir' as biggest transfer obstacle revealed already - report",
-     "url": "https://motleedsnews.com/transfers/barcelona-learn-biggest-obstacle-for-tarik-muharemovic-as-leeds-united-star-causes-stir",
-     "source": "MOT Leeds News",
-     "origin": "MOT Leeds News",
-     "date": "2026-12-21T11:30:00.000Z"
-    },
-    {
-     "title": "View: Leeds fans will want to cover their ears as £46m-rated star makes Barcelona admission",
-     "url": "https://motleedsnews.com/transfers/leeds-fans-will-want-to-cover-their-ears-as-tarik-muharemovic-makes-fresh-barcelona-admission",
-     "source": "MOT Leeds News",
-     "origin": "MOT Leeds News",
-     "date": "2026-12-18T17:00:00.000Z"
-    }
-   ]
-  },
-  {
    "id": "lukas-nmecha",
    "name": "Lukas Nmecha",
    "done": null,
@@ -838,7 +846,7 @@
      "Repeated on 4 days over 62 days"
     ]
    },
-   "heat": 1.08,
+   "heat": 1.07,
    "trend": "colder",
    "days": [
     0,
@@ -926,7 +934,7 @@
      "Repeated on 3 days over 25 days"
     ]
    },
-   "heat": 0.89,
+   "heat": 0.88,
    "trend": "hotter",
    "days": [
     0,
@@ -999,7 +1007,7 @@
      "3 original sources, strongest: Daily Mail"
     ]
    },
-   "heat": 0.86,
+   "heat": 0.85,
    "trend": "steady",
    "days": [
     0,
@@ -1072,7 +1080,7 @@
      "1 original source, strongest: TEAMtalk"
     ]
    },
-   "heat": 0.83,
+   "heat": 0.82,
    "trend": "new",
    "days": [
     0,
@@ -1134,7 +1142,7 @@
      "1 original source, strongest: Daily Mail"
     ]
    },
-   "heat": 0.61,
+   "heat": 0.6,
    "trend": "new",
    "days": [
     0,
@@ -1252,7 +1260,7 @@
      "1 original source, strongest: NUFC Blog"
     ]
    },
-   "heat": 0.43,
+   "heat": 0.42,
    "trend": "new",
    "days": [
     0,
@@ -1311,7 +1319,7 @@
      "1 original source, strongest: NUFC Blog"
     ]
    },
-   "heat": 0.43,
+   "heat": 0.42,
    "trend": "new",
    "days": [
     0,
@@ -1371,7 +1379,7 @@
      "Opinion pieces only, so scored low"
     ]
    },
-   "heat": 0.36,
+   "heat": 0.35,
    "trend": "new",
    "days": [
     0,
@@ -1431,7 +1439,7 @@
      "Repeated on 3 days over 84 days"
     ]
    },
-   "heat": 0.33,
+   "heat": 0.32,
    "trend": "colder",
    "days": [
     0,
@@ -3187,7 +3195,7 @@
    "auto": true,
    "status": "ok",
    "count": 0,
-   "lastOk": "2026-12-26T04:40:20.498Z",
+   "lastOk": "2026-12-26T05:40:19.746Z",
    "rating": 1,
    "change": 0,
    "judged": 0,
@@ -3202,7 +3210,7 @@
    "auto": true,
    "status": "ok",
    "count": 20,
-   "lastOk": "2026-12-26T04:40:20.498Z",
+   "lastOk": "2026-12-26T05:40:19.746Z",
    "rating": 0.85,
    "change": 0,
    "judged": 0,
@@ -3232,7 +3240,7 @@
    "auto": true,
    "status": "ok",
    "count": 10,
-   "lastOk": "2026-12-26T04:40:20.498Z",
+   "lastOk": "2026-12-26T05:40:19.746Z",
    "rating": 0.5,
    "change": 0,
    "judged": 0,
@@ -3247,7 +3255,7 @@
    "auto": true,
    "status": "ok",
    "count": 94,
-   "lastOk": "2026-12-26T04:40:20.498Z",
+   "lastOk": "2026-12-26T05:40:19.746Z",
    "rating": 0.3,
    "change": 0,
    "judged": 0,
@@ -3262,7 +3270,7 @@
    "auto": true,
    "status": "ok",
    "count": 104,
-   "lastOk": "2026-12-26T04:40:20.498Z",
+   "lastOk": "2026-12-26T05:40:19.746Z",
    "rating": 0.35,
    "change": 0,
    "judged": 0,
@@ -3277,7 +3285,7 @@
    "auto": true,
    "status": "ok",
    "count": 15,
-   "lastOk": "2026-12-26T04:40:20.498Z",
+   "lastOk": "2026-12-26T05:40:19.746Z",
    "rating": 0.9,
    "change": 0,
    "judged": 0,
@@ -3292,7 +3300,7 @@
    "auto": true,
    "status": "ok",
    "count": 5,
-   "lastOk": "2026-12-26T04:40:20.498Z",
+   "lastOk": "2026-12-26T05:40:19.746Z",
    "rating": 0.88,
    "change": 0,
    "judged": 0,
@@ -3307,7 +3315,7 @@
    "auto": true,
    "status": "ok",
    "count": 20,
-   "lastOk": "2026-12-26T04:40:20.498Z",
+   "lastOk": "2026-12-26T05:40:19.746Z",
    "rating": 0.85,
    "change": 0,
    "judged": 0,
@@ -3322,7 +3330,7 @@
    "auto": true,
    "status": "ok",
    "count": 25,
-   "lastOk": "2026-12-26T04:40:20.498Z",
+   "lastOk": "2026-12-26T05:40:19.746Z",
    "rating": 0.6,
    "change": 0,
    "judged": 0,
@@ -3638,7 +3646,7 @@
     }
    ]
   },
-  "checked": "2026-12-26T04:40:20.498Z",
+  "checked": "2026-12-26T05:40:19.746Z",
   "tvAt": "2026-12-26T04:40:20.498Z",
   "officials": {
    "referee": "Rob Jones",
@@ -4525,7 +4533,7 @@
     ]
    }
   ],
-  "at": "2026-12-26T04:40:20.498Z",
+  "at": "2026-12-26T05:40:19.746Z",
   "week": {
    "no": 17,
    "matches": [
@@ -4649,7 +4657,7 @@
     27,
     29
    ],
-   "at": "2026-12-26T04:40:20.498Z"
+   "at": "2026-12-26T05:40:19.746Z"
   }
  },
  "season": {
@@ -5189,7 +5197,7 @@
     "until": "8 January 2027"
    }
   ],
-  "at": "2026-12-26T04:40:20.498Z"
+  "at": "2026-12-26T05:40:19.746Z"
  },
  "window": {
   "name": "January 2027",
@@ -5301,6 +5309,13 @@
     "rating": 60
    },
    {
+    "name": "Leeds Live",
+    "right": 0,
+    "judged": 0,
+    "open": 1,
+    "rating": 60
+   },
+   {
     "name": "Tuttosport",
     "right": 0,
     "judged": 0,
@@ -5339,12 +5354,12 @@
   "verdicts": []
  },
  "brief": {
-  "at": "2026-12-26T04:40:28.713Z",
-  "overall": "Leeds United are enjoying a strong season in fifth place as transfer rumours and contract discussions emerge.",
+  "at": "2026-12-26T05:40:23.766Z",
+  "overall": "Leeds United are currently fifth in the Premier League as transfer activity and contract discussions surround the club.",
   "points": [
    {
     "topic": "Transfers",
-    "text": "Reports suggest Leeds United are monitoring Celtic striker Camilo Duran as a potential signing.",
+    "text": "Leeds United are monitoring Celtic striker Camilo Duran as a potential signing.",
     "from": [
      {
       "title": "‘Decisive’ conditions for Leeds to seal record-breaking deal for £30m striker - report",
@@ -5355,22 +5370,44 @@
    },
    {
     "topic": "Transfers",
-    "text": "There are reports that Mateo Joseph may leave for Getafe, though a person involved has downplayed the move.",
+    "text": "There are reports that Mo Missanga may join Leeds United in January.",
     "from": [
      {
-      "title": "Top-flight club's president responds to question about move for Leeds player",
-      "url": "https://motleedsnews.com/transfers/leeds-united-transfer-latest-as-club-president-responds-to-mateo-joseph-question",
+      "title": "Multi-million Leeds budget revealed for January as attacker named - report",
+      "url": "https://motleedsnews.com/transfers/leeds-united-transfer-budget-revealed-for-january-as-attacker-named",
       "source": "MOT Leeds News"
      }
     ]
    },
    {
     "topic": "Transfers",
-    "text": "Mo Missanga has been named as a potential attacker for Leeds to sign in January.",
+    "text": "Prosper Peter has been named as a potential transfer target for 2027.",
     "from": [
      {
-      "title": "Multi-million Leeds budget revealed for January as attacker named - report",
-      "url": "https://motleedsnews.com/transfers/leeds-united-transfer-budget-revealed-for-january-as-attacker-named",
+      "title": "January 2027 Transfer Targets: All 20 Premier League Clubs",
+      "url": "https://www.nufcblog.com/post/premier-league-january-transfer-targets-2027",
+      "source": "NUFC Blog"
+     }
+    ]
+   },
+   {
+    "topic": "Transfers",
+    "text": "Tarik Muharemovic has been linked with a move to Barcelona.",
+    "from": [
+     {
+      "title": "Daniel Farke makes Leeds United transfer sale admission amid Tarik Muharemovic talk",
+      "url": "https://www.leeds-live.co.uk/sport/leeds-united/daniel-farke-makes-leeds-united-35098875",
+      "source": "Leeds Live"
+     }
+    ]
+   },
+   {
+    "topic": "Transfers",
+    "text": "Getafe have been suggested as a destination for Mateo Joseph, though this has been downplayed.",
+    "from": [
+     {
+      "title": "Top-flight club's president responds to question about move for Leeds player",
+      "url": "https://motleedsnews.com/transfers/leeds-united-transfer-latest-as-club-president-responds-to-mateo-joseph-question",
       "source": "MOT Leeds News"
      }
     ]
@@ -5382,17 +5419,6 @@
      {
       "title": "Beren Cross shares latest on Daniel Farke contract at Leeds as sources speak out",
       "url": "https://motleedsnews.com/next-manager/daniel-farke-contract-latest-revealed-at-leeds-united-just-before-christmas",
-      "source": "MOT Leeds News"
-     }
-    ]
-   },
-   {
-    "topic": "Club",
-    "text": "The 49ers Enterprises are reportedly making the club stronger following their takeover.",
-    "from": [
-     {
-      "title": "'Amazed' - Sources at Leeds say 49ers & board have something that's incredibly hard to find - report",
-      "url": "https://motleedsnews.com/finance/49ers-and-leeds-united-board-have-something-amazing-thats-incredibly-hard-to-find",
       "source": "MOT Leeds News"
      }
     ]

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T04:40:20.498Z",
+ "updated": "2026-12-26T05:40:19.746Z",
  "reports": [
   {
    "title": "Leeds United in line for unexpected capital gain – Transfer cash boost for Whites",
@@ -3644,6 +3644,24 @@
    "category": "Other club news",
    "opinion": false,
    "players": []
+  },
+  {
+   "title": "Daniel Farke makes Leeds United transfer sale admission amid Tarik Muharemovic talk",
+   "url": "https://www.leeds-live.co.uk/sport/leeds-united/daniel-farke-makes-leeds-united-35098875",
+   "source": "Leeds Live",
+   "origin": "Leeds Live",
+   "date": "2026-12-26T05:00:00.000Z",
+   "category": "Transfer talk",
+   "opinion": false,
+   "players": [
+    {
+     "id": "tarik-muharemovic",
+     "dir": "out",
+     "club": null,
+     "stage": "Interest",
+     "denied": false
+    }
+   ]
   }
  ],
  "players": {
@@ -3881,7 +3899,8 @@
     "club": "Leeds United",
     "apps": 16,
     "goals": 0
-   }
+   },
+   "known": true
   },
   "joe-rodon": {
    "name": "Joe Rodon",
@@ -4475,7 +4494,7 @@
    "auto": true,
    "status": "ok",
    "count": 0,
-   "lastOk": "2026-12-26T04:40:20.498Z",
+   "lastOk": "2026-12-26T05:40:19.746Z",
    "rating": 1,
    "change": 0,
    "judged": 0,
@@ -4490,7 +4509,7 @@
    "auto": true,
    "status": "ok",
    "count": 20,
-   "lastOk": "2026-12-26T04:40:20.498Z",
+   "lastOk": "2026-12-26T05:40:19.746Z",
    "rating": 0.85,
    "change": 0,
    "judged": 0,
@@ -4520,7 +4539,7 @@
    "auto": true,
    "status": "ok",
    "count": 10,
-   "lastOk": "2026-12-26T04:40:20.498Z",
+   "lastOk": "2026-12-26T05:40:19.746Z",
    "rating": 0.5,
    "change": 0,
    "judged": 0,
@@ -4535,7 +4554,7 @@
    "auto": true,
    "status": "ok",
    "count": 94,
-   "lastOk": "2026-12-26T04:40:20.498Z",
+   "lastOk": "2026-12-26T05:40:19.746Z",
    "rating": 0.3,
    "change": 0,
    "judged": 0,
@@ -4550,7 +4569,7 @@
    "auto": true,
    "status": "ok",
    "count": 104,
-   "lastOk": "2026-12-26T04:40:20.498Z",
+   "lastOk": "2026-12-26T05:40:19.746Z",
    "rating": 0.35,
    "change": 0,
    "judged": 0,
@@ -4565,7 +4584,7 @@
    "auto": true,
    "status": "ok",
    "count": 15,
-   "lastOk": "2026-12-26T04:40:20.498Z",
+   "lastOk": "2026-12-26T05:40:19.746Z",
    "rating": 0.9,
    "change": 0,
    "judged": 0,
@@ -4580,7 +4599,7 @@
    "auto": true,
    "status": "ok",
    "count": 5,
-   "lastOk": "2026-12-26T04:40:20.498Z",
+   "lastOk": "2026-12-26T05:40:19.746Z",
    "rating": 0.88,
    "change": 0,
    "judged": 0,
@@ -4595,7 +4614,7 @@
    "auto": true,
    "status": "ok",
    "count": 20,
-   "lastOk": "2026-12-26T04:40:20.498Z",
+   "lastOk": "2026-12-26T05:40:19.746Z",
    "rating": 0.85,
    "change": 0,
    "judged": 0,
@@ -4610,7 +4629,7 @@
    "auto": true,
    "status": "ok",
    "count": 25,
-   "lastOk": "2026-12-26T04:40:20.498Z",
+   "lastOk": "2026-12-26T05:40:19.746Z",
    "rating": 0.6,
    "change": 0,
    "judged": 0,
@@ -5600,7 +5619,7 @@
     "tbc": false
    }
   ],
-  "fixturesAt": 1798260020498,
+  "fixturesAt": 1798263619746,
   "lastMatch": 1797699300000,
   "next": "2026-12-26T12:30:00.000ZAston Villa",
   "squad": [
@@ -5637,13 +5656,13 @@
   "rules": 7
  },
  "brief": {
-  "key": "v8|‘Decisive’ conditions for Leeds to seal record-breaking deal for £30m striker - report|Multi-million Leeds budget revealed for January as attacker named - report|January 2027 Transfer Targets: All 20 Premier League Clubs|Top-flight club's president responds to question about move for Leeds player|Chris O’Connor: Why 2026 has been the best year to be a Leeds United fan in decades|Dominic Calvert-Lewin backed to fire 'incredible' Leeds United into Europe after Daniel Farke U-turn|The last time Leeds United played on Christmas Day - when club icon played 60 years ago|Merry Christmas from Santa Cairns and everyone at Leeds United!|Leeds United man earning trust of manager and fans – ‘Grit and personality’ can hand Whites money|I was wrong about Dominic Calvert-Lewin theory in 2026 - and I am very happy about it|‘That’s why we’re everyone’s second team’: Premier League fans assess the season so far|Leeds fans' Christmas list - Proven striker to join in early January & Elland Rd record preserved|Leeds United’s dream January transfer window as Daniel Farke gets his wish|‘Christmas is never cancelled’: How Leeds United stars are spending Christmas Day with Aston Villa in sight|Leeds United's five best games of 2026 including 45-year first and greatest 'limbs' moment ever|Inside Leeds United's festive schedule - Farke lays bare Christmas reality for staff and players|Jayden Bogle’s Aston Villa assessment and insight on team’s mentality|Viduka, Roofe, Stach… Leeds' best goals against Aston Villa!|Watching Leeds United in McDonalds at 4am - meet the Malaysia fans going the extra mile|Five Leeds United and Hull City players risk Premier League ban ahead of MKM Stadium clash|'Amazed' - Sources at Leeds say 49ers & board have something that's incredibly hard to find - report|Beren Cross shares latest on Daniel Farke contract at Leeds as sources speak out|What happened last time Leeds United were in Premier League top five on Christmas Day|‘What a lovely, lovely man’ - James Trafford waxes lyrical about unsung Leeds United teammate",
-  "at": "2026-12-26T04:40:28.713Z",
-  "overall": "Leeds United are enjoying a strong season in fifth place as transfer rumours and contract discussions emerge.",
+  "key": "v8|Daniel Farke makes Leeds United transfer sale admission amid Tarik Muharemovic talk|‘Decisive’ conditions for Leeds to seal record-breaking deal for £30m striker - report|Multi-million Leeds budget revealed for January as attacker named - report|January 2027 Transfer Targets: All 20 Premier League Clubs|Top-flight club's president responds to question about move for Leeds player|Chris O’Connor: Why 2026 has been the best year to be a Leeds United fan in decades|Dominic Calvert-Lewin backed to fire 'incredible' Leeds United into Europe after Daniel Farke U-turn|The last time Leeds United played on Christmas Day - when club icon played 60 years ago|Merry Christmas from Santa Cairns and everyone at Leeds United!|Leeds United man earning trust of manager and fans – ‘Grit and personality’ can hand Whites money|I was wrong about Dominic Calvert-Lewin theory in 2026 - and I am very happy about it|‘That’s why we’re everyone’s second team’: Premier League fans assess the season so far|Leeds fans' Christmas list - Proven striker to join in early January & Elland Rd record preserved|Leeds United’s dream January transfer window as Daniel Farke gets his wish|‘Christmas is never cancelled’: How Leeds United stars are spending Christmas Day with Aston Villa in sight|Leeds United's five best games of 2026 including 45-year first and greatest 'limbs' moment ever|Inside Leeds United's festive schedule - Farke lays bare Christmas reality for staff and players|Jayden Bogle’s Aston Villa assessment and insight on team’s mentality|Viduka, Roofe, Stach… Leeds' best goals against Aston Villa!|Watching Leeds United in McDonalds at 4am - meet the Malaysia fans going the extra mile|Five Leeds United and Hull City players risk Premier League ban ahead of MKM Stadium clash|'Amazed' - Sources at Leeds say 49ers & board have something that's incredibly hard to find - report|Beren Cross shares latest on Daniel Farke contract at Leeds as sources speak out|What happened last time Leeds United were in Premier League top five on Christmas Day",
+  "at": "2026-12-26T05:40:23.766Z",
+  "overall": "Leeds United are currently fifth in the Premier League as transfer activity and contract discussions surround the club.",
   "points": [
    {
     "topic": "Transfers",
-    "text": "Reports suggest Leeds United are monitoring Celtic striker Camilo Duran as a potential signing.",
+    "text": "Leeds United are monitoring Celtic striker Camilo Duran as a potential signing.",
     "from": [
      {
       "title": "‘Decisive’ conditions for Leeds to seal record-breaking deal for £30m striker - report",
@@ -5654,22 +5673,44 @@
    },
    {
     "topic": "Transfers",
-    "text": "There are reports that Mateo Joseph may leave for Getafe, though a person involved has downplayed the move.",
+    "text": "There are reports that Mo Missanga may join Leeds United in January.",
     "from": [
      {
-      "title": "Top-flight club's president responds to question about move for Leeds player",
-      "url": "https://motleedsnews.com/transfers/leeds-united-transfer-latest-as-club-president-responds-to-mateo-joseph-question",
+      "title": "Multi-million Leeds budget revealed for January as attacker named - report",
+      "url": "https://motleedsnews.com/transfers/leeds-united-transfer-budget-revealed-for-january-as-attacker-named",
       "source": "MOT Leeds News"
      }
     ]
    },
    {
     "topic": "Transfers",
-    "text": "Mo Missanga has been named as a potential attacker for Leeds to sign in January.",
+    "text": "Prosper Peter has been named as a potential transfer target for 2027.",
     "from": [
      {
-      "title": "Multi-million Leeds budget revealed for January as attacker named - report",
-      "url": "https://motleedsnews.com/transfers/leeds-united-transfer-budget-revealed-for-january-as-attacker-named",
+      "title": "January 2027 Transfer Targets: All 20 Premier League Clubs",
+      "url": "https://www.nufcblog.com/post/premier-league-january-transfer-targets-2027",
+      "source": "NUFC Blog"
+     }
+    ]
+   },
+   {
+    "topic": "Transfers",
+    "text": "Tarik Muharemovic has been linked with a move to Barcelona.",
+    "from": [
+     {
+      "title": "Daniel Farke makes Leeds United transfer sale admission amid Tarik Muharemovic talk",
+      "url": "https://www.leeds-live.co.uk/sport/leeds-united/daniel-farke-makes-leeds-united-35098875",
+      "source": "Leeds Live"
+     }
+    ]
+   },
+   {
+    "topic": "Transfers",
+    "text": "Getafe have been suggested as a destination for Mateo Joseph, though this has been downplayed.",
+    "from": [
+     {
+      "title": "Top-flight club's president responds to question about move for Leeds player",
+      "url": "https://motleedsnews.com/transfers/leeds-united-transfer-latest-as-club-president-responds-to-mateo-joseph-question",
       "source": "MOT Leeds News"
      }
     ]
@@ -5681,17 +5722,6 @@
      {
       "title": "Beren Cross shares latest on Daniel Farke contract at Leeds as sources speak out",
       "url": "https://motleedsnews.com/next-manager/daniel-farke-contract-latest-revealed-at-leeds-united-just-before-christmas",
-      "source": "MOT Leeds News"
-     }
-    ]
-   },
-   {
-    "topic": "Club",
-    "text": "The 49ers Enterprises are reportedly making the club stronger following their takeover.",
-    "from": [
-     {
-      "title": "'Amazed' - Sources at Leeds say 49ers & board have something that's incredibly hard to find - report",
-      "url": "https://motleedsnews.com/finance/49ers-and-leeds-united-board-have-something-amazing-thats-incredibly-hard-to-find",
       "source": "MOT Leeds News"
      }
     ]
@@ -6376,7 +6406,7 @@
    "19": "down",
    "20": "down"
   },
-  "at": 1798260020498,
+  "at": 1798263619746,
   "fixtures": [
    {
     "week": 1,
@@ -9161,7 +9191,7 @@
     "date": "2026-12-27T19:00:00.000Z"
    }
   },
-  "oddsAt": 1798260020498,
+  "oddsAt": 1798263619746,
   "played": {
    "ARS_COV": "2026-08-21T19:00:00.000Z",
    "HUL_MUN": "2026-08-22T11:30:00.000Z",
@@ -11044,7 +11074,7 @@
     "r": "L"
    }
   ],
-  "at": 1798260020498
+  "at": 1798263619746
  },
  "rivalsFixed": true,
  "verdicts": [],
