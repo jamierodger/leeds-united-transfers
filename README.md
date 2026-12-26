@@ -48,6 +48,9 @@ GitHub delays or skips many timed runs, so Cloudflare starts the update instead,
 - **Settings** (text size, colours, opening tab, lowest score to show, topics, sources, hide scores, followed players, what has been read) are kept in the visitor's own browser with `localStorage`. They do not move between devices, and start again if the app's web address changes.
 - **Phone alerts** are off until someone turns them on. `worker/alerts.js` keeps each phone's push address and chosen types in a Cloudflare Durable Object (free plan), makes its own signing key the first time, and looks for news every 5 minutes. Turning alerts off deletes the address. Nothing but kick-off reminders is sent between 10pm and 8am. On iPhone the app must be on the Home Screen.
 
+## Feedback
+The form in Settings needs no account. `worker/feedback.js` saves the message and the time in a Cloudflare D1 database called `leeds-tracker-feedback`. Read it in the Cloudflare dashboard under D1. Messages are deleted after a year.
+
 ## Transfer window and track record
 
 Window dates are in `config/windows.json`: add the next window there when the Premier League confirms it. Outlets are marked right when a linked move happens, and wrong if it has not happened when the window shuts or after 60 quiet days.
