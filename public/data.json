@@ -581,7 +581,7 @@
   }
  ],
  "moves": [],
- "updated": "2026-12-26T01:40:17.505Z",
+ "updated": "2026-12-26T02:40:16.077Z",
  "seeded": false,
  "players": [
   {
@@ -609,7 +609,7 @@
      "2 original sources, strongest: Sky Sports"
     ]
    },
-   "heat": 1.56,
+   "heat": 1.54,
    "trend": "colder",
    "days": [
     0,
@@ -683,7 +683,7 @@
      "Someone involved has denied or played it down"
     ]
    },
-   "heat": 1.15,
+   "heat": 1.14,
    "trend": "new",
    "days": [
     0,
@@ -750,7 +750,7 @@
      "4 original sources, strongest: MOT Leeds News"
     ]
    },
-   "heat": 1.15,
+   "heat": 1.14,
    "trend": "colder",
    "days": [
     0,
@@ -838,7 +838,7 @@
      "Repeated on 4 days over 62 days"
     ]
    },
-   "heat": 1.11,
+   "heat": 1.1,
    "trend": "colder",
    "days": [
     0,
@@ -926,7 +926,7 @@
      "Repeated on 3 days over 25 days"
     ]
    },
-   "heat": 0.92,
+   "heat": 0.91,
    "trend": "hotter",
    "days": [
     0,
@@ -1193,7 +1193,7 @@
      "1 original source, strongest: Tuttosport"
     ]
    },
-   "heat": 0.5,
+   "heat": 0.49,
    "trend": "new",
    "days": [
     0,
@@ -1371,7 +1371,7 @@
      "Opinion pieces only, so scored low"
     ]
    },
-   "heat": 0.37,
+   "heat": 0.36,
    "trend": "new",
    "days": [
     0,
@@ -1431,7 +1431,7 @@
      "Repeated on 3 days over 84 days"
     ]
    },
-   "heat": 0.34,
+   "heat": 0.33,
    "trend": "colder",
    "days": [
     0,
@@ -1472,65 +1472,6 @@
      "source": "Sports Mole",
      "origin": "Football Insider",
      "date": "2026-09-29T12:00:00.000Z"
-    }
-   ]
-  },
-  {
-   "id": "largie-ramazani",
-   "name": "Largie Ramazani",
-   "done": null,
-   "dir": "out",
-   "no": null,
-   "clubs": [
-    "Burnley"
-   ],
-   "age": 25,
-   "pos": "wide midfielder",
-   "stats": {
-    "club": "Burnley",
-    "apps": 19,
-    "goals": 6
-   },
-   "wiki": "https://en.wikipedia.org/wiki/Largie_Ramazani",
-   "verified": true,
-   "stage": "Interest",
-   "firm": [
-    "Burnley"
-   ],
-   "cred": {
-    "score": 21,
-    "label": "Long shot",
-    "why": [
-     "1 original source, strongest: MOT Leeds News"
-    ]
-   },
-   "heat": 0.31,
-   "trend": "colder",
-   "days": [
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    1,
-    0,
-    0,
-    0
-   ],
-   "first": "2026-12-22T12:00:00.000Z",
-   "last": "2026-12-22T12:00:00.000Z",
-   "reports": [
-    {
-     "title": "What Leeds United need to know about Ramazani deal after Burnley transfer embargo",
-     "url": "https://motleedsnews.com/transfers/what-leeds-united-need-to-know-about-largie-ramazani-deal-after-burnley-transfer-embargo",
-     "source": "MOT Leeds News",
-     "origin": "MOT Leeds News",
-     "date": "2026-12-22T12:00:00.000Z"
     }
    ]
   },
@@ -1589,6 +1530,65 @@
      "source": "MOT Leeds News",
      "origin": "talkSPORT",
      "date": "2026-12-23T13:00:00.000Z"
+    }
+   ]
+  },
+  {
+   "id": "largie-ramazani",
+   "name": "Largie Ramazani",
+   "done": null,
+   "dir": "out",
+   "no": null,
+   "clubs": [
+    "Burnley"
+   ],
+   "age": 25,
+   "pos": "wide midfielder",
+   "stats": {
+    "club": "Burnley",
+    "apps": 19,
+    "goals": 6
+   },
+   "wiki": "https://en.wikipedia.org/wiki/Largie_Ramazani",
+   "verified": true,
+   "stage": "Interest",
+   "firm": [
+    "Burnley"
+   ],
+   "cred": {
+    "score": 21,
+    "label": "Long shot",
+    "why": [
+     "1 original source, strongest: MOT Leeds News"
+    ]
+   },
+   "heat": 0.3,
+   "trend": "colder",
+   "days": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0
+   ],
+   "first": "2026-12-22T12:00:00.000Z",
+   "last": "2026-12-22T12:00:00.000Z",
+   "reports": [
+    {
+     "title": "What Leeds United need to know about Ramazani deal after Burnley transfer embargo",
+     "url": "https://motleedsnews.com/transfers/what-leeds-united-need-to-know-about-largie-ramazani-deal-after-burnley-transfer-embargo",
+     "source": "MOT Leeds News",
+     "origin": "MOT Leeds News",
+     "date": "2026-12-22T12:00:00.000Z"
     }
    ]
   },
@@ -1859,7 +1859,7 @@
      "1 original source, strongest: MOT Leeds News"
     ]
    },
-   "heat": 0.09,
+   "heat": 0.08,
    "trend": "colder",
    "days": [
     0,
@@ -3187,7 +3187,7 @@
    "auto": true,
    "status": "ok",
    "count": 0,
-   "lastOk": "2026-12-26T01:40:17.505Z",
+   "lastOk": "2026-12-26T02:40:16.077Z",
    "rating": 1,
    "change": 0,
    "judged": 0,
@@ -3202,7 +3202,7 @@
    "auto": true,
    "status": "ok",
    "count": 20,
-   "lastOk": "2026-12-26T01:40:17.505Z",
+   "lastOk": "2026-12-26T02:40:16.077Z",
    "rating": 0.85,
    "change": 0,
    "judged": 0,
@@ -3232,7 +3232,7 @@
    "auto": true,
    "status": "ok",
    "count": 10,
-   "lastOk": "2026-12-26T01:40:17.505Z",
+   "lastOk": "2026-12-26T02:40:16.077Z",
    "rating": 0.5,
    "change": 0,
    "judged": 0,
@@ -3247,7 +3247,7 @@
    "auto": true,
    "status": "ok",
    "count": 94,
-   "lastOk": "2026-12-26T01:40:17.505Z",
+   "lastOk": "2026-12-26T02:40:16.077Z",
    "rating": 0.3,
    "change": 0,
    "judged": 0,
@@ -3261,8 +3261,8 @@
    "reliability": 0.35,
    "auto": true,
    "status": "ok",
-   "count": 105,
-   "lastOk": "2026-12-26T01:40:17.505Z",
+   "count": 106,
+   "lastOk": "2026-12-26T02:40:16.077Z",
    "rating": 0.35,
    "change": 0,
    "judged": 0,
@@ -3277,7 +3277,7 @@
    "auto": true,
    "status": "ok",
    "count": 15,
-   "lastOk": "2026-12-26T01:40:17.505Z",
+   "lastOk": "2026-12-26T02:40:16.077Z",
    "rating": 0.9,
    "change": 0,
    "judged": 0,
@@ -3292,7 +3292,7 @@
    "auto": true,
    "status": "ok",
    "count": 4,
-   "lastOk": "2026-12-26T01:40:17.505Z",
+   "lastOk": "2026-12-26T02:40:16.077Z",
    "rating": 0.88,
    "change": 0,
    "judged": 0,
@@ -3307,7 +3307,7 @@
    "auto": true,
    "status": "ok",
    "count": 20,
-   "lastOk": "2026-12-26T01:40:17.505Z",
+   "lastOk": "2026-12-26T02:40:16.077Z",
    "rating": 0.85,
    "change": 0,
    "judged": 0,
@@ -3322,7 +3322,7 @@
    "auto": true,
    "status": "ok",
    "count": 25,
-   "lastOk": "2026-12-26T01:40:17.505Z",
+   "lastOk": "2026-12-26T02:40:16.077Z",
    "rating": 0.6,
    "change": 0,
    "judged": 0,
@@ -3638,7 +3638,7 @@
     }
    ]
   },
-  "checked": "2026-12-26T01:40:17.505Z",
+  "checked": "2026-12-26T02:40:16.077Z",
   "tvAt": "2026-12-25T21:40:38.571Z",
   "officials": {
    "referee": "Robert Jones",
@@ -4525,7 +4525,7 @@
     ]
    }
   ],
-  "at": "2026-12-26T01:40:17.505Z",
+  "at": "2026-12-26T02:40:16.077Z",
   "week": {
    "no": 17,
    "matches": [
@@ -4649,7 +4649,7 @@
     27,
     29
    ],
-   "at": "2026-12-26T01:40:17.505Z"
+   "at": "2026-12-26T02:40:16.077Z"
   }
  },
  "season": {
@@ -5189,7 +5189,7 @@
     "until": "8 January 2027"
    }
   ],
-  "at": "2026-12-26T01:40:17.505Z"
+  "at": "2026-12-26T02:40:16.077Z"
  },
  "window": {
   "name": "January 2027",
