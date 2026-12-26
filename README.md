@@ -93,6 +93,6 @@ Each original outlet counts once, however many sites repeat it. More independent
 
 ## Opening screen
 
-The icon, name and slogan shown while the app starts from a home screen. `tools/opening.py` draws both the copy inside `public/index.html` and the pictures in `public/start/`, which iPhones and iPads show before the page has loaded. Apple needs one picture per screen size, so add new sizes to the list in that file. iOS reads the pictures when the icon is added to the home screen, so an icon added earlier keeps its old start until it is added again.
+The icon, name and slogan shown while the app starts from a home screen. `tools/opening.py` draws both the copy inside `public/index.html` and the pictures in `public/start/`, which iPhones and iPads show before the page has loaded. Apple needs one picture per screen size, so add new sizes to the list in that file. The page adds its background and artwork in one step, and centres them on the whole screen, so nothing blinks or shifts when it takes over from the picture. iOS reads the pictures when the icon is added to the home screen, so an icon added earlier keeps its old start until it is added again.
 
 The app itself opens from its saved copy and fetches any newer version in the background, so a change to the app shows the second time it is opened. News is always fetched fresh.

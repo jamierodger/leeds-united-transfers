@@ -2,7 +2,7 @@
 """Draws the opening screen: public/start/*.png for iPhones and iPads, and the copy inside public/index.html.
 Run after changing the icon, name or slogan:  python3 tools/opening.py path/to/archivo-latin-standard-normal.woff2
 Needs fonttools, brotli and Pillow, and the rsvg-convert command."""
-import base64, io, re, subprocess, sys
+import io, re, subprocess, sys
 from pathlib import Path
 from PIL import Image
 from fontTools.ttLib import TTFont
@@ -22,13 +22,16 @@ def words(text, size, y, wght, wdth, fill):
     for c in n: g[c].draw(TransformPen(pen, (k, 0, 0, -k, x, y))); x += g[c].width * k
     return f'<path fill="{fill}" d="{pen.getCommands()}"/>'
 
-def art(px):
-    b = io.BytesIO(); Image.open(PUB / 'icon-512.png').convert('RGB').resize((px, px), Image.LANCZOS).quantize(24, dither=Image.Dither.NONE).save(b, 'PNG', optimize=True)
-    return (f'<defs><clipPath id="oc"><rect x="90" y="4" width="120" height="120" rx="28"/></clipPath></defs><image x="90" y="4" width="120" height="120" clip-path="url(#oc)" href="data:image/png;base64,{base64.b64encode(b.getvalue()).decode()}"/>'
-            f'<rect x="88" y="2" width="124" height="124" rx="30" fill="none" stroke="#fff" stroke-width="4"/>'
+# The shirt from the app icon, as shapes on a 512 grid. A picture inside the page would arrive a moment after everything else.
+SHIRT = ('<path fill="#fff" d="M84.5 103L172.5 59.5L188 49Q256 81 324 49L339.5 59.5L427.5 103L466.5 222.5L394 250L375 211V468.6H137V211L118 250L45 222.5Z"/>'
+         '<path fill="#ffd21f" d="M84.5 103L172.5 60Q256 103 339.5 60L427.5 103L462.5 209L387 237.5L375 211V468.6H137V211L125 237.5L49 209Z"/>'
+         '<path fill="#0f2f8a" d="M159.5 213.5H282V179L356 235.5L282 292V257H159.5ZM352.4 341H230V306.5L155 363L230 419.5V385H352.4Z"/>')
+
+def art():
+    return (f'<g transform="translate(90 4) scale(.234375)">{SHIRT}</g><rect x="88" y="2" width="124" height="124" rx="30" fill="none" stroke="#fff" stroke-width="4"/>'
             + words(NAME, 38, 176, 850, 106, '#fff') + words(SLOGAN[0], 23, 222, 700, 100, '#ffd21f') + words(SLOGAN[1], 23, 252, 700, 100, '#ffd21f'))
 
-big, links = art(512), []
+big, links = art(), []
 def picture(w, h, r, land):
     a, b = (h, w) if land else (w, h); name = f'{a * r}x{b * r}.png'
     svg = f'<svg xmlns="http://www.w3.org/2000/svg" width="{a * r}" height="{b * r}" viewBox="0 0 {a} {b}"><rect width="{a}" height="{b}" fill="{BLUE}"/><svg x="{(a - W) / 2}" y="{(b - H) / 2}" width="{W}" height="{H}" viewBox="0 0 {W} {H}">{big}</svg></svg>'
@@ -39,6 +42,6 @@ for old in (PUB / 'start').glob('*.png'): old.unlink()
 for s in PHONES: picture(*s, False)
 for s in TABLETS: picture(*s, False); picture(*s, True)
 page = PUB / 'index.html'; t = page.read_text()
-for tag, new in (('start pictures', '\n'.join(links)), ('opening art', f'<svg viewBox="0 0 {W} {H}" width="{W}" height="{H}">{art(300)}</svg>')):
-    t, n = re.subn(rf'(<!-- {tag} -->).*?(<!-- /{tag} -->)', lambda m: m[1] + '\n' + new + '\n' + m[2], t, flags=re.S); assert n == 1, tag
+for tag, new in (('start pictures', '\n'.join(links)), ('opening art', f'<svg viewBox="0 0 {W} {H}" width="{W}" height="{H}">{big}</svg>')):
+    t, n = re.subn(rf'((?:<!--|/\*) {tag} (?:-->|\*/`)).*?(`?(?:<!--|/\*) /{tag} (?:-->|\*/))', lambda m: m[1] + '\n' + new + '\n' + m[2], t, flags=re.S); assert n == 1, tag
 page.write_text(t); print(len(links), 'pictures')
