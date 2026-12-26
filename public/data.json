@@ -581,7 +581,7 @@
   }
  ],
  "moves": [],
- "updated": "2026-12-26T08:40:21.585Z",
+ "updated": "2026-12-26T09:40:31.140Z",
  "seeded": false,
  "players": [
   {
@@ -615,7 +615,7 @@
      "Repeated on 4 days over 8 days"
     ]
    },
-   "heat": 2.04,
+   "heat": 2.02,
    "trend": "steady",
    "days": [
     0,
@@ -705,7 +705,7 @@
      "2 original sources, strongest: Sky Sports"
     ]
    },
-   "heat": 1.45,
+   "heat": 1.44,
    "trend": "colder",
    "days": [
     0,
@@ -779,7 +779,7 @@
      "Someone involved has denied or played it down"
     ]
    },
-   "heat": 1.08,
+   "heat": 1.07,
    "trend": "new",
    "days": [
     0,
@@ -846,7 +846,7 @@
      "Repeated on 4 days over 62 days"
     ]
    },
-   "heat": 1.04,
+   "heat": 1.03,
    "trend": "colder",
    "days": [
     0,
@@ -934,7 +934,7 @@
      "Repeated on 3 days over 25 days"
     ]
    },
-   "heat": 0.86,
+   "heat": 0.85,
    "trend": "hotter",
    "days": [
     0,
@@ -1007,7 +1007,7 @@
      "3 original sources, strongest: Daily Mail"
     ]
    },
-   "heat": 0.83,
+   "heat": 0.82,
    "trend": "steady",
    "days": [
     0,
@@ -1080,7 +1080,7 @@
      "1 original source, strongest: TEAMtalk"
     ]
    },
-   "heat": 0.8,
+   "heat": 0.79,
    "trend": "new",
    "days": [
     0,
@@ -1274,8 +1274,8 @@
     0,
     0,
     0,
-    0,
     1,
+    0,
     0
    ],
    "first": "2026-12-24T09:00:00.000Z",
@@ -1333,8 +1333,8 @@
     0,
     0,
     0,
-    0,
     1,
+    0,
     0
    ],
    "first": "2026-12-24T09:00:00.000Z",
@@ -1439,7 +1439,7 @@
      "Repeated on 3 days over 84 days"
     ]
    },
-   "heat": 0.32,
+   "heat": 0.31,
    "trend": "colder",
    "days": [
     0,
@@ -1480,65 +1480,6 @@
      "source": "Sports Mole",
      "origin": "Football Insider",
      "date": "2026-09-29T12:00:00.000Z"
-    }
-   ]
-  },
-  {
-   "id": "largie-ramazani",
-   "name": "Largie Ramazani",
-   "done": null,
-   "dir": "out",
-   "no": null,
-   "clubs": [
-    "Burnley"
-   ],
-   "age": 25,
-   "pos": "wide midfielder",
-   "stats": {
-    "club": "Burnley",
-    "apps": 19,
-    "goals": 6
-   },
-   "wiki": "https://en.wikipedia.org/wiki/Largie_Ramazani",
-   "verified": true,
-   "stage": "Interest",
-   "firm": [
-    "Burnley"
-   ],
-   "cred": {
-    "score": 21,
-    "label": "Long shot",
-    "why": [
-     "1 original source, strongest: MOT Leeds News"
-    ]
-   },
-   "heat": 0.29,
-   "trend": "colder",
-   "days": [
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    1,
-    0,
-    0,
-    0
-   ],
-   "first": "2026-12-22T12:00:00.000Z",
-   "last": "2026-12-22T12:00:00.000Z",
-   "reports": [
-    {
-     "title": "What Leeds United need to know about Ramazani deal after Burnley transfer embargo",
-     "url": "https://motleedsnews.com/transfers/what-leeds-united-need-to-know-about-largie-ramazani-deal-after-burnley-transfer-embargo",
-     "source": "MOT Leeds News",
-     "origin": "MOT Leeds News",
-     "date": "2026-12-22T12:00:00.000Z"
     }
    ]
   },
@@ -1597,6 +1538,65 @@
      "source": "MOT Leeds News",
      "origin": "talkSPORT",
      "date": "2026-12-23T13:00:00.000Z"
+    }
+   ]
+  },
+  {
+   "id": "largie-ramazani",
+   "name": "Largie Ramazani",
+   "done": null,
+   "dir": "out",
+   "no": null,
+   "clubs": [
+    "Burnley"
+   ],
+   "age": 25,
+   "pos": "wide midfielder",
+   "stats": {
+    "club": "Burnley",
+    "apps": 19,
+    "goals": 6
+   },
+   "wiki": "https://en.wikipedia.org/wiki/Largie_Ramazani",
+   "verified": true,
+   "stage": "Interest",
+   "firm": [
+    "Burnley"
+   ],
+   "cred": {
+    "score": 21,
+    "label": "Long shot",
+    "why": [
+     "1 original source, strongest: MOT Leeds News"
+    ]
+   },
+   "heat": 0.28,
+   "trend": "colder",
+   "days": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0
+   ],
+   "first": "2026-12-22T12:00:00.000Z",
+   "last": "2026-12-22T12:00:00.000Z",
+   "reports": [
+    {
+     "title": "What Leeds United need to know about Ramazani deal after Burnley transfer embargo",
+     "url": "https://motleedsnews.com/transfers/what-leeds-united-need-to-know-about-largie-ramazani-deal-after-burnley-transfer-embargo",
+     "source": "MOT Leeds News",
+     "origin": "MOT Leeds News",
+     "date": "2026-12-22T12:00:00.000Z"
     }
    ]
   },
@@ -1687,7 +1687,7 @@
      "1 original source, strongest: Sky Sports"
     ]
    },
-   "heat": 0.19,
+   "heat": 0.18,
    "trend": "colder",
    "days": [
     0,
@@ -1695,8 +1695,8 @@
     0,
     0,
     0,
-    0,
     1,
+    0,
     0,
     0,
     0,
@@ -1965,6 +1965,14 @@
   }
  ],
  "news": [
+  {
+   "title": "View: Leeds best cult heroes of last 10 years, ft midfielder who kick-started Bielsa era",
+   "url": "https://motleedsnews.com/match/leeds-uniteds-best-cult-heroes-of-the-last-10-years-including-midfielder-who-kick-started-marcelo-bielsa-era",
+   "source": "MOT Leeds News",
+   "origin": "MOT Leeds News",
+   "date": "2026-12-26T09:00:00.000Z",
+   "category": "Other club news"
+  },
   {
    "title": "Aston Villa vs Leeds United: Early team news, predicted Whites line-up, TV details",
    "url": "https://www.yorkshireeveningpost.co.uk/sport/football/leeds-united/leeds-united-aston-villa-gabi-gudmundsson-anton-stach-noah-okafor-ethan-ampadu-9526950",
@@ -3175,14 +3183,6 @@
    "origin": "Leeds United (official)",
    "date": "2026-12-20T01:42:36.833Z",
    "category": "Other club news"
-  },
-  {
-   "title": "Farke praises side after \"hard fought\" win over Fulham",
-   "url": "https://www.leedsunited.com/en/news/farke-praises-side-after-hard-fought-win-over-fulham",
-   "source": "Leeds United (official)",
-   "origin": "Leeds United (official)",
-   "date": "2026-12-20T01:35:42.122Z",
-   "category": "Other club news"
   }
  ],
  "sources": [
@@ -3195,7 +3195,7 @@
    "auto": true,
    "status": "ok",
    "count": 0,
-   "lastOk": "2026-12-26T08:40:21.585Z",
+   "lastOk": "2026-12-26T09:40:31.140Z",
    "rating": 1,
    "change": 0,
    "judged": 0,
@@ -3210,7 +3210,7 @@
    "auto": true,
    "status": "ok",
    "count": 20,
-   "lastOk": "2026-12-26T08:40:21.585Z",
+   "lastOk": "2026-12-26T09:40:31.140Z",
    "rating": 0.85,
    "change": 0,
    "judged": 0,
@@ -3240,7 +3240,7 @@
    "auto": true,
    "status": "ok",
    "count": 10,
-   "lastOk": "2026-12-26T08:40:21.585Z",
+   "lastOk": "2026-12-26T09:40:31.140Z",
    "rating": 0.5,
    "change": 0,
    "judged": 0,
@@ -3254,8 +3254,8 @@
    "reliability": 0.3,
    "auto": true,
    "status": "ok",
-   "count": 94,
-   "lastOk": "2026-12-26T08:40:21.585Z",
+   "count": 95,
+   "lastOk": "2026-12-26T09:40:31.140Z",
    "rating": 0.3,
    "change": 0,
    "judged": 0,
@@ -3269,8 +3269,8 @@
    "reliability": 0.35,
    "auto": true,
    "status": "ok",
-   "count": 100,
-   "lastOk": "2026-12-26T08:40:21.585Z",
+   "count": 102,
+   "lastOk": "2026-12-26T09:40:31.140Z",
    "rating": 0.35,
    "change": 0,
    "judged": 0,
@@ -3285,7 +3285,7 @@
    "auto": true,
    "status": "ok",
    "count": 15,
-   "lastOk": "2026-12-26T08:40:21.585Z",
+   "lastOk": "2026-12-26T09:40:31.140Z",
    "rating": 0.9,
    "change": 0,
    "judged": 0,
@@ -3300,7 +3300,7 @@
    "auto": true,
    "status": "ok",
    "count": 6,
-   "lastOk": "2026-12-26T08:40:21.585Z",
+   "lastOk": "2026-12-26T09:40:31.140Z",
    "rating": 0.88,
    "change": 0,
    "judged": 0,
@@ -3315,7 +3315,7 @@
    "auto": true,
    "status": "ok",
    "count": 20,
-   "lastOk": "2026-12-26T08:40:21.585Z",
+   "lastOk": "2026-12-26T09:40:31.140Z",
    "rating": 0.85,
    "change": 0,
    "judged": 0,
@@ -3330,7 +3330,7 @@
    "auto": true,
    "status": "ok",
    "count": 25,
-   "lastOk": "2026-12-26T08:40:21.585Z",
+   "lastOk": "2026-12-26T09:40:31.140Z",
    "rating": 0.6,
    "change": 0,
    "judged": 0,
@@ -3639,7 +3639,7 @@
     }
    ]
   },
-  "checked": "2026-12-26T08:40:21.585Z",
+  "checked": "2026-12-26T09:40:31.140Z",
   "tvAt": "2026-12-26T04:40:20.498Z",
   "officials": {
    "referee": "Rob Jones",
@@ -4526,7 +4526,7 @@
     ]
    }
   ],
-  "at": "2026-12-26T08:40:21.585Z",
+  "at": "2026-12-26T09:40:31.140Z",
   "week": {
    "no": 17,
    "matches": [
@@ -4650,7 +4650,7 @@
     27,
     29
    ],
-   "at": "2026-12-26T08:40:21.585Z"
+   "at": "2026-12-26T09:40:31.140Z"
   }
  },
  "season": {
@@ -5190,7 +5190,7 @@
     "until": "8 January 2027"
    }
   ],
-  "at": "2026-12-26T08:40:21.585Z"
+  "at": "2026-12-26T09:40:31.140Z"
  },
  "window": {
   "name": "January 2027",
@@ -5347,12 +5347,12 @@
   "verdicts": []
  },
  "brief": {
-  "at": "2026-12-26T07:40:20.743Z",
+  "at": "2026-12-26T09:40:34.585Z",
   "overall": null,
   "points": [
    {
     "topic": "Transfers",
-    "text": "Tarik Muharemovic has been linked with a move to Barcelona.",
+    "text": "There are reports that Tarik Muharemovic could leave the club, with interest from Barcelona.",
     "from": [
      {
       "title": "Daniel Farke makes Leeds United transfer sale admission amid Tarik Muharemovic talk",
@@ -5362,28 +5362,38 @@
     ]
    },
    {
-    "topic": "Transfers",
-    "text": "Prosper Peter is reported as a long shot target for January 2027.",
+    "topic": "Other",
+    "text": "The squad is preparing for an upcoming Premier League match against Aston Villa.",
     "from": [
      {
-      "title": "January 2027 Transfer Targets: All 20 Premier League Clubs",
-      "url": "https://www.nufcblog.com/post/premier-league-january-transfer-targets-2027",
-      "source": "NUFC Blog"
+      "title": "‘Everything is possible’: Returning Leeds United star’s exciting European message ahead of Aston Villa trip",
+      "url": "https://www.yorkshireeveningpost.co.uk/sport/football/leeds-united/leeds-united-aston-villa-noah-okafor-europe-9525933",
+      "source": "Yorkshire Evening Post"
+     },
+     {
+      "title": "Leeds fans' Christmas list - Proven striker to join in early January & Elland Rd record preserved",
+      "url": "https://motleedsnews.com/match/leeds-fans-christmas-list-daniel-farke-makes-key-signing-and-maintain-elland-road-fortress",
+      "source": "MOT Leeds News"
+     },
+     {
+      "title": "‘Christmas is never cancelled’: How Leeds United stars are spending Christmas Day with Aston Villa in sight",
+      "url": "https://www.yorkshireeveningpost.co.uk/sport/football/leeds-united/leeds-united-christmas-day-aston-villa-9525337",
+      "source": "Yorkshire Evening Post"
      }
     ]
    },
    {
-    "topic": "Club",
-    "text": "The 49ers Enterprises and the board are reported to possess something incredibly hard to find.",
+    "topic": "Other",
+    "text": "Wilfried Gnonto is finding form during his loan spell at Fiorentina.",
     "from": [
      {
-      "title": "'Amazed' - Sources at Leeds say 49ers & board have something that's incredibly hard to find - report",
-      "url": "https://motleedsnews.com/finance/49ers-and-leeds-united-board-have-something-amazing-thats-incredibly-hard-to-find",
-      "source": "MOT Leeds News"
+      "title": "Leeds United man earning trust of manager and fans – ‘Grit and personality’ can hand Whites money",
+      "url": "https://sportwitness.co.uk/leeds-united-man-earning-trust-of-manager-and-fans-grit-and-personality-can-hand-whites-money/",
+      "source": "Sport Witness"
      }
     ]
    }
   ],
-  "stories": 22
+  "stories": 20
  }
 }
