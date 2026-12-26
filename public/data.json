@@ -581,7 +581,7 @@
   }
  ],
  "moves": [],
- "updated": "2026-12-26T03:25:27.219Z",
+ "updated": "2026-12-26T04:40:20.498Z",
  "seeded": false,
  "players": [
   {
@@ -609,7 +609,7 @@
      "2 original sources, strongest: Sky Sports"
     ]
    },
-   "heat": 1.53,
+   "heat": 1.51,
    "trend": "colder",
    "days": [
     0,
@@ -683,7 +683,7 @@
      "Someone involved has denied or played it down"
     ]
    },
-   "heat": 1.13,
+   "heat": 1.12,
    "trend": "new",
    "days": [
     0,
@@ -750,7 +750,7 @@
      "4 original sources, strongest: MOT Leeds News"
     ]
    },
-   "heat": 1.13,
+   "heat": 1.12,
    "trend": "colder",
    "days": [
     0,
@@ -838,7 +838,7 @@
      "Repeated on 4 days over 62 days"
     ]
    },
-   "heat": 1.1,
+   "heat": 1.08,
    "trend": "colder",
    "days": [
     0,
@@ -926,7 +926,7 @@
      "Repeated on 3 days over 25 days"
     ]
    },
-   "heat": 0.9,
+   "heat": 0.89,
    "trend": "hotter",
    "days": [
     0,
@@ -999,7 +999,7 @@
      "3 original sources, strongest: Daily Mail"
     ]
    },
-   "heat": 0.87,
+   "heat": 0.86,
    "trend": "steady",
    "days": [
     0,
@@ -1072,7 +1072,7 @@
      "1 original source, strongest: TEAMtalk"
     ]
    },
-   "heat": 0.84,
+   "heat": 0.83,
    "trend": "new",
    "days": [
     0,
@@ -1193,7 +1193,7 @@
      "1 original source, strongest: Tuttosport"
     ]
    },
-   "heat": 0.49,
+   "heat": 0.48,
    "trend": "new",
    "days": [
     0,
@@ -1620,7 +1620,7 @@
      "Opinion pieces only, so scored low"
     ]
    },
-   "heat": 0.23,
+   "heat": 0.22,
    "trend": "colder",
    "days": [
     0,
@@ -1679,7 +1679,7 @@
      "1 original source, strongest: Sky Sports"
     ]
    },
-   "heat": 0.2,
+   "heat": 0.19,
    "trend": "colder",
    "days": [
     0,
@@ -1706,68 +1706,6 @@
      "source": "MOT Leeds News",
      "origin": "Sky Sports",
      "date": "2026-12-18T08:57:07.000Z"
-    }
-   ]
-  },
-  {
-   "id": "zaidu-sanusi",
-   "name": "Zaidu Sanusi",
-   "done": null,
-   "dir": "in",
-   "no": null,
-   "clubs": [
-    "FC Porto"
-   ],
-   "age": 29,
-   "pos": "left-back",
-   "stats": null,
-   "wiki": "https://en.wikipedia.org/wiki/Zaidu_Sanusi",
-   "verified": true,
-   "stage": "Interest",
-   "firm": [
-    "FC Porto"
-   ],
-   "cred": {
-    "score": 49,
-    "label": "Credible",
-    "why": [
-     "2 original sources, strongest: Record"
-    ]
-   },
-   "heat": 0.14,
-   "trend": "quiet",
-   "days": [
-    0,
-    0,
-    0,
-    2,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0
-   ],
-   "first": "2026-12-15T10:36:58.000Z",
-   "last": "2026-12-15T15:32:08.000Z",
-   "reports": [
-    {
-     "title": "Player's friend confirms interest from Leeds United, Qatar and Saudi Arabia",
-     "url": "https://sportwitness.co.uk/players-friend-confirms-interest-from-leeds-united-qatar-and-saudi-arabia/",
-     "source": "Sport Witness",
-     "origin": "Footy-Africa",
-     "date": "2026-12-15T15:32:08.000Z"
-    },
-    {
-     "title": "Leeds United's transfer gamble looks to have backfired – Waited too long",
-     "url": "https://sportwitness.co.uk/leeds-uniteds-transfer-gamble-looks-to-have-backfired-waited-too-long/",
-     "source": "Sport Witness",
-     "origin": "Record",
-     "date": "2026-12-15T10:36:58.000Z"
     }
    ]
   },
@@ -1827,6 +1765,68 @@
      "source": "Sport Witness",
      "origin": "Foot En France",
      "date": "2026-12-19T11:10:29.000Z"
+    }
+   ]
+  },
+  {
+   "id": "zaidu-sanusi",
+   "name": "Zaidu Sanusi",
+   "done": null,
+   "dir": "in",
+   "no": null,
+   "clubs": [
+    "FC Porto"
+   ],
+   "age": 29,
+   "pos": "left-back",
+   "stats": null,
+   "wiki": "https://en.wikipedia.org/wiki/Zaidu_Sanusi",
+   "verified": true,
+   "stage": "Interest",
+   "firm": [
+    "FC Porto"
+   ],
+   "cred": {
+    "score": 49,
+    "label": "Credible",
+    "why": [
+     "2 original sources, strongest: Record"
+    ]
+   },
+   "heat": 0.13,
+   "trend": "quiet",
+   "days": [
+    0,
+    0,
+    0,
+    2,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "first": "2026-12-15T10:36:58.000Z",
+   "last": "2026-12-15T15:32:08.000Z",
+   "reports": [
+    {
+     "title": "Player's friend confirms interest from Leeds United, Qatar and Saudi Arabia",
+     "url": "https://sportwitness.co.uk/players-friend-confirms-interest-from-leeds-united-qatar-and-saudi-arabia/",
+     "source": "Sport Witness",
+     "origin": "Footy-Africa",
+     "date": "2026-12-15T15:32:08.000Z"
+    },
+    {
+     "title": "Leeds United's transfer gamble looks to have backfired – Waited too long",
+     "url": "https://sportwitness.co.uk/leeds-uniteds-transfer-gamble-looks-to-have-backfired-waited-too-long/",
+     "source": "Sport Witness",
+     "origin": "Record",
+     "date": "2026-12-15T10:36:58.000Z"
     }
    ]
   },
@@ -1957,6 +1957,14 @@
   }
  ],
  "news": [
+  {
+   "title": "Chris O’Connor: Why 2026 has been the best year to be a Leeds United fan in decades",
+   "url": "https://www.yorkshireeveningpost.co.uk/sport/football/leeds-united/why-2026-has-been-the-best-year-to-be-a-leeds-united-fan-in-decades-9520068",
+   "source": "Yorkshire Evening Post",
+   "origin": "Yorkshire Evening Post",
+   "date": "2026-12-26T04:30:25.000Z",
+   "category": "Other club news"
+  },
   {
    "title": "Verdict: Leeds ace to force contract talks with another Stoichkov-like display vs Aston Villa",
    "url": "https://motleedsnews.com/transfers/ilia-gruev-has-perfect-chance-to-force-leeds-hand-vs-aston-villa-could-be-now-or-never",
@@ -3167,14 +3175,6 @@
    "origin": "BBC Sport",
    "date": "2026-12-19T20:35:22.000Z",
    "category": "Other club news"
-  },
-  {
-   "title": "Gakpo shows why Spurs wanted him; Donnarumma proves a problem for Man City",
-   "url": "https://www.skysports.com/football/news/11715/13625687/xxxx-premier-league-hits-and-misses",
-   "source": "Sky Sports",
-   "origin": "Sky Sports",
-   "date": "2026-12-19T20:20:00.000Z",
-   "category": "Other club news"
   }
  ],
  "sources": [
@@ -3187,7 +3187,7 @@
    "auto": true,
    "status": "ok",
    "count": 0,
-   "lastOk": "2026-12-26T03:25:27.219Z",
+   "lastOk": "2026-12-26T04:40:20.498Z",
    "rating": 1,
    "change": 0,
    "judged": 0,
@@ -3202,7 +3202,7 @@
    "auto": true,
    "status": "ok",
    "count": 20,
-   "lastOk": "2026-12-26T03:25:27.219Z",
+   "lastOk": "2026-12-26T04:40:20.498Z",
    "rating": 0.85,
    "change": 0,
    "judged": 0,
@@ -3232,7 +3232,7 @@
    "auto": true,
    "status": "ok",
    "count": 10,
-   "lastOk": "2026-12-26T03:25:27.219Z",
+   "lastOk": "2026-12-26T04:40:20.498Z",
    "rating": 0.5,
    "change": 0,
    "judged": 0,
@@ -3247,7 +3247,7 @@
    "auto": true,
    "status": "ok",
    "count": 94,
-   "lastOk": "2026-12-26T03:25:27.219Z",
+   "lastOk": "2026-12-26T04:40:20.498Z",
    "rating": 0.3,
    "change": 0,
    "judged": 0,
@@ -3262,7 +3262,7 @@
    "auto": true,
    "status": "ok",
    "count": 104,
-   "lastOk": "2026-12-26T03:25:27.219Z",
+   "lastOk": "2026-12-26T04:40:20.498Z",
    "rating": 0.35,
    "change": 0,
    "judged": 0,
@@ -3277,7 +3277,7 @@
    "auto": true,
    "status": "ok",
    "count": 15,
-   "lastOk": "2026-12-26T03:25:27.219Z",
+   "lastOk": "2026-12-26T04:40:20.498Z",
    "rating": 0.9,
    "change": 0,
    "judged": 0,
@@ -3291,8 +3291,8 @@
    "reliability": 0.88,
    "auto": true,
    "status": "ok",
-   "count": 4,
-   "lastOk": "2026-12-26T03:25:27.219Z",
+   "count": 5,
+   "lastOk": "2026-12-26T04:40:20.498Z",
    "rating": 0.88,
    "change": 0,
    "judged": 0,
@@ -3307,7 +3307,7 @@
    "auto": true,
    "status": "ok",
    "count": 20,
-   "lastOk": "2026-12-26T03:25:27.219Z",
+   "lastOk": "2026-12-26T04:40:20.498Z",
    "rating": 0.85,
    "change": 0,
    "judged": 0,
@@ -3322,7 +3322,7 @@
    "auto": true,
    "status": "ok",
    "count": 25,
-   "lastOk": "2026-12-26T03:25:27.219Z",
+   "lastOk": "2026-12-26T04:40:20.498Z",
    "rating": 0.6,
    "change": 0,
    "judged": 0,
@@ -3638,13 +3638,13 @@
     }
    ]
   },
-  "checked": "2026-12-26T03:25:27.219Z",
-  "tvAt": "2026-12-25T21:40:38.571Z",
+  "checked": "2026-12-26T04:40:20.498Z",
+  "tvAt": "2026-12-26T04:40:20.498Z",
   "officials": {
-   "referee": "Robert Jones",
+   "referee": "Rob Jones",
    "var": "Paul Tierney",
-   "by": "Leeds United (official)",
-   "url": "https://www.leedsunited.com/en/news/officials-announced-for-aston-villa-trip",
+   "by": "Premier League",
+   "url": "https://www.premierleague.com/en/news/4777690/premier-league-referee-appointments-matchweek-17-officials",
    "leeds": {
     "p": 6,
     "w": 2,
@@ -4525,7 +4525,7 @@
     ]
    }
   ],
-  "at": "2026-12-26T03:25:27.219Z",
+  "at": "2026-12-26T04:40:20.498Z",
   "week": {
    "no": 17,
    "matches": [
@@ -4649,7 +4649,7 @@
     27,
     29
    ],
-   "at": "2026-12-26T03:25:27.219Z"
+   "at": "2026-12-26T04:40:20.498Z"
   }
  },
  "season": {
@@ -5189,7 +5189,7 @@
     "until": "8 January 2027"
    }
   ],
-  "at": "2026-12-26T03:25:27.219Z"
+  "at": "2026-12-26T04:40:20.498Z"
  },
  "window": {
   "name": "January 2027",
@@ -5339,12 +5339,12 @@
   "verdicts": []
  },
  "brief": {
-  "at": "2026-12-25T20:13:57.424Z",
-  "overall": "Leeds United are currently fifth in the Premier League as transfer reports and contract updates emerge.",
+  "at": "2026-12-26T04:40:28.713Z",
+  "overall": "Leeds United are enjoying a strong season in fifth place as transfer rumours and contract discussions emerge.",
   "points": [
    {
     "topic": "Transfers",
-    "text": "Reports suggest Leeds are monitoring Celtic striker Camilo Duran for a potential move.",
+    "text": "Reports suggest Leeds United are monitoring Celtic striker Camilo Duran as a potential signing.",
     "from": [
      {
       "title": "‘Decisive’ conditions for Leeds to seal record-breaking deal for £30m striker - report",
@@ -5355,7 +5355,7 @@
    },
    {
     "topic": "Transfers",
-    "text": "Getafe have been linked with Mateo Joseph, though a move is considered unlikely.",
+    "text": "There are reports that Mateo Joseph may leave for Getafe, though a person involved has downplayed the move.",
     "from": [
      {
       "title": "Top-flight club's president responds to question about move for Leeds player",
@@ -5365,8 +5365,19 @@
     ]
    },
    {
+    "topic": "Transfers",
+    "text": "Mo Missanga has been named as a potential attacker for Leeds to sign in January.",
+    "from": [
+     {
+      "title": "Multi-million Leeds budget revealed for January as attacker named - report",
+      "url": "https://motleedsnews.com/transfers/leeds-united-transfer-budget-revealed-for-january-as-attacker-named",
+      "source": "MOT Leeds News"
+     }
+    ]
+   },
+   {
     "topic": "Manager",
-    "text": "Daniel Farke has not yet signed a new contract despite his current deal expiring at the end of this season.",
+    "text": "Daniel Farke has not yet signed a new contract despite his current deal expiring at the end of the season.",
     "from": [
      {
       "title": "Beren Cross shares latest on Daniel Farke contract at Leeds as sources speak out",
@@ -5377,7 +5388,7 @@
    },
    {
     "topic": "Club",
-    "text": "The 49ers Enterprises and the board are reported to have qualities that are difficult to find.",
+    "text": "The 49ers Enterprises are reportedly making the club stronger following their takeover.",
     "from": [
      {
       "title": "'Amazed' - Sources at Leeds say 49ers & board have something that's incredibly hard to find - report",
@@ -5385,19 +5396,8 @@
       "source": "MOT Leeds News"
      }
     ]
-   },
-   {
-    "topic": "Other",
-    "text": "Wilfried Gnonto is finding form during his loan spell at Fiorentina.",
-    "from": [
-     {
-      "title": "Leeds United man earning trust of manager and fans – ‘Grit and personality’ can hand Whites money",
-      "url": "https://sportwitness.co.uk/leeds-united-man-earning-trust-of-manager-and-fans-grit-and-personality-can-hand-whites-money/",
-      "source": "Sport Witness"
-     }
-    ]
    }
   ],
-  "stories": 23
+  "stories": 24
  }
 }
