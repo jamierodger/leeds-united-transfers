@@ -581,7 +581,7 @@
   }
  ],
  "moves": [],
- "updated": "2026-12-26T11:40:18.384Z",
+ "updated": "2026-12-26T12:40:15.114Z",
  "seeded": false,
  "players": [
   {
@@ -615,7 +615,7 @@
      "Repeated on 4 days over 8 days"
     ]
    },
-   "heat": 1.98,
+   "heat": 1.97,
    "trend": "steady",
    "days": [
     0,
@@ -627,8 +627,8 @@
     1,
     0,
     1,
-    1,
     2,
+    1,
     0,
     0,
     1
@@ -705,7 +705,7 @@
      "2 original sources, strongest: Sky Sports"
     ]
    },
-   "heat": 1.41,
+   "heat": 1.4,
    "trend": "colder",
    "days": [
     0,
@@ -779,7 +779,7 @@
      "Someone involved has denied or played it down"
     ]
    },
-   "heat": 1.05,
+   "heat": 1.04,
    "trend": "steady",
    "days": [
     0,
@@ -846,7 +846,7 @@
      "Repeated on 4 days over 62 days"
     ]
    },
-   "heat": 1.01,
+   "heat": 1,
    "trend": "colder",
    "days": [
     0,
@@ -854,12 +854,12 @@
     0,
     1,
     0,
-    0,
     1,
     0,
     0,
-    1,
-    1,
+    0,
+    2,
+    0,
     0,
     0,
     0
@@ -945,8 +945,8 @@
     0,
     0,
     0,
-    0,
     1,
+    0,
     0,
     0,
     1,
@@ -1018,8 +1018,8 @@
     0,
     0,
     0,
-    1,
-    1,
+    2,
+    0,
     0,
     1,
     0,
@@ -1080,7 +1080,7 @@
      "1 original source, strongest: TEAMtalk"
     ]
    },
-   "heat": 0.78,
+   "heat": 0.77,
    "trend": "new",
    "days": [
     0,
@@ -1142,7 +1142,7 @@
      "1 original source, strongest: Daily Mail"
     ]
    },
-   "heat": 0.57,
+   "heat": 0.56,
    "trend": "new",
    "days": [
     0,
@@ -1439,7 +1439,7 @@
      "Repeated on 3 days over 84 days"
     ]
    },
-   "heat": 0.31,
+   "heat": 0.3,
    "trend": "colder",
    "days": [
     0,
@@ -1524,8 +1524,8 @@
     0,
     0,
     0,
-    0,
     1,
+    0,
     0,
     0,
     0
@@ -1718,68 +1718,6 @@
    ]
   },
   {
-   "id": "zaidu-sanusi",
-   "name": "Zaidu Sanusi",
-   "done": null,
-   "dir": "in",
-   "no": null,
-   "clubs": [
-    "FC Porto"
-   ],
-   "age": 29,
-   "pos": "left-back",
-   "stats": null,
-   "wiki": "https://en.wikipedia.org/wiki/Zaidu_Sanusi",
-   "verified": true,
-   "stage": "Interest",
-   "firm": [
-    "FC Porto"
-   ],
-   "cred": {
-    "score": 49,
-    "label": "Credible",
-    "why": [
-     "2 original sources, strongest: Record"
-    ]
-   },
-   "heat": 0.13,
-   "trend": "quiet",
-   "days": [
-    0,
-    0,
-    1,
-    1,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0
-   ],
-   "first": "2026-12-15T10:36:58.000Z",
-   "last": "2026-12-15T15:32:08.000Z",
-   "reports": [
-    {
-     "title": "Player's friend confirms interest from Leeds United, Qatar and Saudi Arabia",
-     "url": "https://sportwitness.co.uk/players-friend-confirms-interest-from-leeds-united-qatar-and-saudi-arabia/",
-     "source": "Sport Witness",
-     "origin": "Footy-Africa",
-     "date": "2026-12-15T15:32:08.000Z"
-    },
-    {
-     "title": "Leeds United's transfer gamble looks to have backfired – Waited too long",
-     "url": "https://sportwitness.co.uk/leeds-uniteds-transfer-gamble-looks-to-have-backfired-waited-too-long/",
-     "source": "Sport Witness",
-     "origin": "Record",
-     "date": "2026-12-15T10:36:58.000Z"
-    }
-   ]
-  },
-  {
    "id": "mika-biereth",
    "name": "Mika Biereth",
    "done": null,
@@ -1839,6 +1777,68 @@
    ]
   },
   {
+   "id": "zaidu-sanusi",
+   "name": "Zaidu Sanusi",
+   "done": null,
+   "dir": "in",
+   "no": null,
+   "clubs": [
+    "FC Porto"
+   ],
+   "age": 29,
+   "pos": "left-back",
+   "stats": null,
+   "wiki": "https://en.wikipedia.org/wiki/Zaidu_Sanusi",
+   "verified": true,
+   "stage": "Interest",
+   "firm": [
+    "FC Porto"
+   ],
+   "cred": {
+    "score": 49,
+    "label": "Credible",
+    "why": [
+     "2 original sources, strongest: Record"
+    ]
+   },
+   "heat": 0.12,
+   "trend": "quiet",
+   "days": [
+    0,
+    0,
+    1,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "first": "2026-12-15T10:36:58.000Z",
+   "last": "2026-12-15T15:32:08.000Z",
+   "reports": [
+    {
+     "title": "Player's friend confirms interest from Leeds United, Qatar and Saudi Arabia",
+     "url": "https://sportwitness.co.uk/players-friend-confirms-interest-from-leeds-united-qatar-and-saudi-arabia/",
+     "source": "Sport Witness",
+     "origin": "Footy-Africa",
+     "date": "2026-12-15T15:32:08.000Z"
+    },
+    {
+     "title": "Leeds United's transfer gamble looks to have backfired – Waited too long",
+     "url": "https://sportwitness.co.uk/leeds-uniteds-transfer-gamble-looks-to-have-backfired-waited-too-long/",
+     "source": "Sport Witness",
+     "origin": "Record",
+     "date": "2026-12-15T10:36:58.000Z"
+    }
+   ]
+  },
+  {
    "id": "wilson-isidor",
    "name": "Wilson Isidor",
    "done": null,
@@ -1875,8 +1875,8 @@
     0,
     0,
     0,
-    1,
-    1,
+    2,
+    0,
     0,
     0,
     0,
@@ -1972,6 +1972,14 @@
    "origin": "The Guardian",
    "date": "2026-12-26T11:29:25.000Z",
    "category": "Matches"
+  },
+  {
+   "title": "Aston Villa vs. Leeds United team news: Unai Emery, Daniel Farke replace key suspended duo for Boxing Day fixture",
+   "url": "https://www.sportsmole.co.uk/football/aston-villa/news/aston-villa-leeds-starting-lineups-confirmed-how-have-emery-farke-replaced-suspended-duo_611831.html",
+   "source": "Sports Mole",
+   "origin": "Sports Mole",
+   "date": "2026-12-26T11:20:00.000Z",
+   "category": "Injuries and team news"
   },
   {
    "title": "Leeds United team news vs Aston Villa with decision taken on three injury doubts & Ethan Ampadu replacement",
@@ -3175,14 +3183,6 @@
    "origin": "BBC Sport",
    "date": "2026-12-20T07:30:00.000Z",
    "category": "Matches"
-  },
-  {
-   "title": "'By the letter of the law...' - Joe Hart reacts to Leeds vs Fulham controversy on MOTD",
-   "url": "https://motleedsnews.com/match/joe-hart-reacts-to-leeds-vs-fulham-controversy-on-motd-by-the-letter-of-the-law",
-   "source": "MOT Leeds News",
-   "origin": "MOT Leeds News",
-   "date": "2026-12-20T07:00:00.000Z",
-   "category": "Matches"
   }
  ],
  "sources": [
@@ -3195,7 +3195,7 @@
    "auto": true,
    "status": "ok",
    "count": 0,
-   "lastOk": "2026-12-26T11:40:18.384Z",
+   "lastOk": "2026-12-26T12:40:15.114Z",
    "rating": 1,
    "change": 0,
    "judged": 0,
@@ -3210,7 +3210,7 @@
    "auto": true,
    "status": "ok",
    "count": 20,
-   "lastOk": "2026-12-26T11:40:18.384Z",
+   "lastOk": "2026-12-26T12:40:15.114Z",
    "rating": 0.85,
    "change": 0,
    "judged": 0,
@@ -3240,7 +3240,7 @@
    "auto": true,
    "status": "ok",
    "count": 10,
-   "lastOk": "2026-12-26T11:40:18.384Z",
+   "lastOk": "2026-12-26T12:40:15.114Z",
    "rating": 0.5,
    "change": 0,
    "judged": 0,
@@ -3254,8 +3254,8 @@
    "reliability": 0.3,
    "auto": true,
    "status": "ok",
-   "count": 95,
-   "lastOk": "2026-12-26T11:40:18.384Z",
+   "count": 94,
+   "lastOk": "2026-12-26T12:40:15.114Z",
    "rating": 0.3,
    "change": 0,
    "judged": 0,
@@ -3270,7 +3270,7 @@
    "auto": true,
    "status": "ok",
    "count": 99,
-   "lastOk": "2026-12-26T11:40:18.384Z",
+   "lastOk": "2026-12-26T12:40:15.114Z",
    "rating": 0.35,
    "change": 0,
    "judged": 0,
@@ -3285,7 +3285,7 @@
    "auto": true,
    "status": "ok",
    "count": 15,
-   "lastOk": "2026-12-26T11:40:18.384Z",
+   "lastOk": "2026-12-26T12:40:15.114Z",
    "rating": 0.9,
    "change": 0,
    "judged": 0,
@@ -3300,7 +3300,7 @@
    "auto": true,
    "status": "ok",
    "count": 6,
-   "lastOk": "2026-12-26T11:40:18.384Z",
+   "lastOk": "2026-12-26T12:40:15.114Z",
    "rating": 0.88,
    "change": 0,
    "judged": 0,
@@ -3315,7 +3315,7 @@
    "auto": true,
    "status": "ok",
    "count": 20,
-   "lastOk": "2026-12-26T11:40:18.384Z",
+   "lastOk": "2026-12-26T12:40:15.114Z",
    "rating": 0.85,
    "change": 0,
    "judged": 0,
@@ -3330,7 +3330,7 @@
    "auto": true,
    "status": "ok",
    "count": 25,
-   "lastOk": "2026-12-26T11:40:18.384Z",
+   "lastOk": "2026-12-26T12:40:15.114Z",
    "rating": 0.6,
    "change": 0,
    "judged": 0,
@@ -3643,10 +3643,17 @@
      "source": "Aston Villa (official)",
      "date": "2026-12-26T07:40:15.463Z",
      "official": true
+    },
+    {
+     "title": "Aston Villa vs. Leeds United team news: Unai Emery, Daniel Farke replace key suspended duo for Boxing Day fixture",
+     "url": "https://www.sportsmole.co.uk/football/aston-villa/news/aston-villa-leeds-starting-lineups-confirmed-how-have-emery-farke-replaced-suspended-duo_611831.html",
+     "source": "Sports Mole",
+     "date": "2026-12-26T11:20:00.000Z",
+     "official": false
     }
    ]
   },
-  "checked": "2026-12-26T11:40:18.384Z",
+  "checked": "2026-12-26T12:40:15.114Z",
   "tvAt": "2026-12-26T11:40:18.384Z",
   "officials": {
    "referee": "Rob Jones",
@@ -3661,13 +3668,13 @@
    }
   },
   "last": {
-   "id": "2026-12-19-fulham",
-   "opponent": "Fulham",
-   "home": true,
-   "date": "2026-12-19T15:00:00.000Z",
+   "id": "2026-12-26-aston-villa",
+   "opponent": "Aston Villa",
+   "home": false,
+   "date": "2026-12-26T12:30:00.000Z",
    "comp": "Premier League",
-   "us": 3,
-   "them": 0
+   "us": null,
+   "them": null
   }
  },
  "league": {
@@ -4533,7 +4540,7 @@
     ]
    }
   ],
-  "at": "2026-12-26T11:40:18.384Z",
+  "at": "2026-12-26T12:40:15.114Z",
   "week": {
    "no": 17,
    "matches": [
@@ -4657,7 +4664,7 @@
     27,
     29
    ],
-   "at": "2026-12-26T11:40:18.384Z"
+   "at": "2026-12-26T12:40:15.114Z"
   }
  },
  "season": {
@@ -5197,7 +5204,7 @@
     "until": "8 January 2027"
    }
   ],
-  "at": "2026-12-26T11:40:18.384Z"
+  "at": "2026-12-26T12:40:15.114Z"
  },
  "window": {
   "name": "January 2027",
@@ -5354,12 +5361,12 @@
   "verdicts": []
  },
  "brief": {
-  "at": "2026-12-26T11:40:25.784Z",
+  "at": "2026-12-26T12:40:20.626Z",
   "overall": null,
   "points": [
    {
     "topic": "Transfers",
-    "text": "There are reports that Tarik Muharemovic could leave the club, with Barcelona linked to the player.",
+    "text": "There are reports regarding Tarik Muharemovic's future amid links to Barcelona.",
     "from": [
      {
       "title": "Daniel Farke makes Leeds United transfer sale admission amid Tarik Muharemovic talk",
@@ -5370,7 +5377,7 @@
    },
    {
     "topic": "Transfers",
-    "text": "Wilfried Gnonto is finding form during his loan spell at Fiorentina, with considerations being made regarding a permanent deal.",
+    "text": "Wilfried Gnonto is making progress during his loan spell at Fiorentina, with considerations being made over a permanent deal.",
     "from": [
      {
       "title": "Leeds United man earning trust of manager and fans – ‘Grit and personality’ can hand Whites money",
@@ -5381,7 +5388,7 @@
    },
    {
     "topic": "Other",
-    "text": "The squad is preparing for a trip to Villa Park following their festive schedule.",
+    "text": "The squad is preparing for an upcoming match against Aston Villa.",
     "from": [
      {
       "title": "‘Everything is possible’: Returning Leeds United star’s exciting European message ahead of Aston Villa trip",
@@ -5397,10 +5404,15 @@
       "title": "‘Christmas is never cancelled’: How Leeds United stars are spending Christmas Day with Aston Villa in sight",
       "url": "https://www.yorkshireeveningpost.co.uk/sport/football/leeds-united/leeds-united-christmas-day-aston-villa-9525337",
       "source": "Yorkshire Evening Post"
+     },
+     {
+      "title": "Jayden Bogle’s Aston Villa assessment and insight on team’s mentality",
+      "url": "https://www.leedsunited.com/en/news/jayden-bogles-aston-villa-assessment-and-insight-on-teams-mentality",
+      "source": "Leeds United (official)"
      }
     ]
    }
   ],
-  "stories": 20
+  "stories": 18
  }
 }
