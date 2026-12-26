@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T16:40:36.890Z",
+ "updated": "2026-12-26T17:00:11.114Z",
  "reports": [
   {
    "title": "Leeds United in line for unexpected capital gain – Transfer cash boost for Whites",
@@ -3932,6 +3932,96 @@
    "category": "Other club news",
    "opinion": false,
    "players": []
+  },
+  {
+   "title": "\"It got away from us\" James Justin's thoughts on defeat at Villa Park",
+   "url": "https://www.leedsunited.com/en/news/it-got-away-from-us-james-justins-thoughts-on-defeat-at-villa-park",
+   "source": "Leeds United (official)",
+   "origin": "Leeds United (official)",
+   "date": "2026-12-26T12:00:00.000Z",
+   "category": "Other club news",
+   "opinion": false,
+   "players": []
+  },
+  {
+   "title": "\"Not our best day\" Farke reflects on Boxing Day loss to Villa",
+   "url": "https://www.leedsunited.com/en/news/not-our-best-day-farke-reflects-on-boxing-day-loss-to-villa",
+   "source": "Leeds United (official)",
+   "origin": "Leeds United (official)",
+   "date": "2026-12-26T12:00:00.000Z",
+   "category": "Matches",
+   "opinion": false,
+   "players": []
+  },
+  {
+   "title": "James Justin refuses to play blame game after Leeds United lose to Aston Villa",
+   "url": "https://www.leedsunited.com/en/news/james-justin-refuses-to-play-blame-game-after-leeds-united-lose-to-aston-villa",
+   "source": "Leeds United (official)",
+   "origin": "Leeds United (official)",
+   "date": "2026-12-26T12:00:00.000Z",
+   "category": "Other club news",
+   "opinion": false,
+   "players": []
+  },
+  {
+   "title": "Daniel Farke reacts to Ilia Gruev own goal, Melvin Bard challenge and defeat at Villa",
+   "url": "https://www.leedsunited.com/en/news/daniel-farke-reacts-to-ilia-gruev-own-goal-melvin-bard-challenge-and-defeat-at-villa",
+   "source": "Leeds United (official)",
+   "origin": "Leeds United (official)",
+   "date": "2026-12-26T12:00:00.000Z",
+   "category": "Other club news",
+   "opinion": true,
+   "players": []
+  },
+  {
+   "title": "‘Good teams bounce back’ - Longstaff on Hull City reset after Aston Villa defeat",
+   "url": "https://www.leedsunited.com/en/news/good-teams-bounce-back-longstaff-on-hull-city-reset-after-aston-villa-defeat",
+   "source": "Leeds United (official)",
+   "origin": "Leeds United (official)",
+   "date": "2026-12-26T12:00:00.000Z",
+   "category": "Other club news",
+   "opinion": false,
+   "players": []
+  },
+  {
+   "title": "Full-time report as Leeds United lose festive fixture at Aston Villa",
+   "url": "https://www.leedsunited.com/en/news/full-time-report-as-leeds-united-lose-festive-fixture-at-aston-villa",
+   "source": "Leeds United (official)",
+   "origin": "Leeds United (official)",
+   "date": "2026-12-26T12:00:00.000Z",
+   "category": "Other club news",
+   "opinion": false,
+   "players": []
+  },
+  {
+   "title": "Muharemović explains why he's relishing frenetic festive fixture list ahead of Villa clash",
+   "url": "https://www.leedsunited.com/en/news/muharemovic-explains-why-hes-relishing-frenetic-festive-fixture-list-ahead-of-villa-clash",
+   "source": "Leeds United (official)",
+   "origin": "Leeds United (official)",
+   "date": "2026-12-26T12:00:00.000Z",
+   "category": "Other club news",
+   "opinion": false,
+   "players": []
+  },
+  {
+   "title": "Daniel Farke makes two changes at Villa due to injury and suspension",
+   "url": "https://www.leedsunited.com/en/news/daniel-farke-makes-two-changes-at-villa-due-to-injury-and-suspension",
+   "source": "Leeds United (official)",
+   "origin": "Leeds United (official)",
+   "date": "2026-12-26T12:00:00.000Z",
+   "category": "Injuries and team news",
+   "opinion": false,
+   "players": []
+  },
+  {
+   "title": "View: Pearce right as ‘poor’ Leeds player just not good enough vs Aston Villa",
+   "url": "https://motleedsnews.com/match/stuart-pearce-right-as-poor-leeds-united-player-just-not-good-enough-vs-aston-villa",
+   "source": "MOT Leeds News",
+   "origin": "talkSPORT",
+   "date": "2026-12-26T16:40:00.000Z",
+   "category": "Matches",
+   "opinion": true,
+   "players": []
   }
  ],
  "players": {
@@ -4761,8 +4851,8 @@
    "reliability": 1,
    "auto": true,
    "status": "ok",
-   "count": 0,
-   "lastOk": "2026-12-26T16:40:36.890Z",
+   "count": 8,
+   "lastOk": "2026-12-26T17:00:11.114Z",
    "rating": 1,
    "change": 0,
    "judged": 0,
@@ -4777,7 +4867,7 @@
    "auto": true,
    "status": "ok",
    "count": 19,
-   "lastOk": "2026-12-26T16:40:36.890Z",
+   "lastOk": "2026-12-26T17:00:11.114Z",
    "rating": 0.85,
    "change": 0,
    "judged": 0,
@@ -4807,7 +4897,7 @@
    "auto": true,
    "status": "ok",
    "count": 10,
-   "lastOk": "2026-12-26T16:40:36.890Z",
+   "lastOk": "2026-12-26T17:00:11.114Z",
    "rating": 0.5,
    "change": 0,
    "judged": 0,
@@ -4821,8 +4911,8 @@
    "reliability": 0.3,
    "auto": true,
    "status": "ok",
-   "count": 94,
-   "lastOk": "2026-12-26T16:40:36.890Z",
+   "count": 95,
+   "lastOk": "2026-12-26T17:00:11.114Z",
    "rating": 0.3,
    "change": 0,
    "judged": 0,
@@ -4837,7 +4927,7 @@
    "auto": true,
    "status": "ok",
    "count": 88,
-   "lastOk": "2026-12-26T16:40:36.890Z",
+   "lastOk": "2026-12-26T17:00:11.114Z",
    "rating": 0.35,
    "change": 0,
    "judged": 0,
@@ -4852,7 +4942,7 @@
    "auto": true,
    "status": "ok",
    "count": 17,
-   "lastOk": "2026-12-26T16:40:36.890Z",
+   "lastOk": "2026-12-26T17:00:11.114Z",
    "rating": 0.9,
    "change": 0,
    "judged": 0,
@@ -4867,7 +4957,7 @@
    "auto": true,
    "status": "ok",
    "count": 8,
-   "lastOk": "2026-12-26T16:40:36.890Z",
+   "lastOk": "2026-12-26T17:00:11.114Z",
    "rating": 0.88,
    "change": 0,
    "judged": 0,
@@ -4882,7 +4972,7 @@
    "auto": true,
    "status": "ok",
    "count": 20,
-   "lastOk": "2026-12-26T16:40:36.890Z",
+   "lastOk": "2026-12-26T17:00:11.114Z",
    "rating": 0.85,
    "change": 0,
    "judged": 0,
@@ -4897,7 +4987,7 @@
    "auto": true,
    "status": "ok",
    "count": 25,
-   "lastOk": "2026-12-26T16:40:36.890Z",
+   "lastOk": "2026-12-26T17:00:11.114Z",
    "rating": 0.6,
    "change": 0,
    "judged": 0,
@@ -5946,7 +6036,7 @@
     "tbc": false
    }
   ],
-  "fixturesAt": 1798303236890,
+  "fixturesAt": 1798304411114,
   "lastMatch": 1798296033635,
   "next": "2026-12-29T19:30:00.000ZHull City",
   "squad": [
@@ -5996,13 +6086,13 @@
   }
  },
  "brief": {
-  "key": "v8|Daniel Farke makes Leeds United transfer sale admission amid Tarik Muharemovic talk|‘Decisive’ conditions for Leeds to seal record-breaking deal for £30m striker - report|'Absolute calamity' - where does Gruev rank in list of shocking own goals?|‘Heartbroken’ - Daniel Farke gives reaction to calamitous Ilia Gruev own goal in Leeds United defeat|Daniel Farke admission on Leeds United defeat to Aston Villa with Ilia Gruev own goal take and reality|Gruev’s comedy long-range own goal sinks Leeds as Aston Villa extend unbeaten run|Daniel Farke live Leeds United reaction to loss at Aston Villa and horror own goal|Aston Villa 2 Leeds United 0: Ilia Gruev nightmare gifts Villa points in poor first-half showing|Leeds United star surprises shoppers at popular store|‘Everything is possible’: Returning Leeds United star’s exciting European message ahead of Aston Villa trip|Chris O’Connor: Why 2026 has been the best year to be a Leeds United fan in decades|Dominic Calvert-Lewin backed to fire 'incredible' Leeds United into Europe after Daniel Farke U-turn|The last time Leeds United played on Christmas Day - when club icon played 60 years ago|Merry Christmas from Santa Cairns and everyone at Leeds United!|Leeds United man earning trust of manager and fans – ‘Grit and personality’ can hand Whites money|I was wrong about Dominic Calvert-Lewin theory in 2026 - and I am very happy about it|‘That’s why we’re everyone’s second team’: Premier League fans assess the season so far|Leeds fans' Christmas list - Proven striker to join in early January & Elland Rd record preserved|Leeds United’s dream January transfer window as Daniel Farke gets his wish|‘Christmas is never cancelled’: How Leeds United stars are spending Christmas Day with Aston Villa in sight|Leeds United's five best games of 2026 including 45-year first and greatest 'limbs' moment ever",
-  "at": "2026-12-26T16:40:47.094Z",
-  "overall": null,
+  "key": "v8|Daniel Farke makes Leeds United transfer sale admission amid Tarik Muharemovic talk|'Absolute calamity' - where does Gruev rank in list of shocking own goals?|‘Heartbroken’ - Daniel Farke gives reaction to calamitous Ilia Gruev own goal in Leeds United defeat|Daniel Farke admission on Leeds United defeat to Aston Villa with Ilia Gruev own goal take and reality|Gruev’s comedy long-range own goal sinks Leeds as Aston Villa extend unbeaten run|Daniel Farke live Leeds United reaction to loss at Aston Villa and horror own goal|Aston Villa 2 Leeds United 0: Ilia Gruev nightmare gifts Villa points in poor first-half showing|\"It got away from us\" James Justin's thoughts on defeat at Villa Park|James Justin refuses to play blame game after Leeds United lose to Aston Villa|‘Good teams bounce back’ - Longstaff on Hull City reset after Aston Villa defeat|Full-time report as Leeds United lose festive fixture at Aston Villa|Muharemović explains why he's relishing frenetic festive fixture list ahead of Villa clash|Leeds United star surprises shoppers at popular store|‘Everything is possible’: Returning Leeds United star’s exciting European message ahead of Aston Villa trip|Chris O’Connor: Why 2026 has been the best year to be a Leeds United fan in decades|Dominic Calvert-Lewin backed to fire 'incredible' Leeds United into Europe after Daniel Farke U-turn",
+  "at": "2026-12-26T17:00:19.726Z",
+  "overall": "Leeds United suffered a Boxing Day defeat at Aston Villa following an Ilia Gruev own goal, while transfer reports link Tarik Muharemović with Barcelona.",
   "points": [
    {
     "topic": "Transfers",
-    "text": "There are reports that Tarik Muharemovic could leave Leeds United, with Barcelona linked to the player.",
+    "text": "Reports suggest Tarik Muharemović may leave Leeds United for Barcelona, following an admission from Daniel Farke regarding transfer sales.",
     "from": [
      {
       "title": "Daniel Farke makes Leeds United transfer sale admission amid Tarik Muharemovic talk",
@@ -6012,20 +6102,14 @@
     ]
    },
    {
-    "topic": "Transfers",
-    "text": "Wilfried Gnonto is picking up form on loan at Fiorentina, with considerations being made regarding a permanent deal.",
+    "topic": "Other",
+    "text": "Ilia Gruev scored an own goal during the defeat to Aston Villa.",
     "from": [
      {
-      "title": "Leeds United man earning trust of manager and fans – ‘Grit and personality’ can hand Whites money",
-      "url": "https://sportwitness.co.uk/leeds-united-man-earning-trust-of-manager-and-fans-grit-and-personality-can-hand-whites-money/",
-      "source": "Sport Witness"
-     }
-    ]
-   },
-   {
-    "topic": "Other",
-    "text": "Daniel Farke reacted to the defeat against Aston Villa, which included an own goal from Ilia Gruev.",
-    "from": [
+      "title": "'Absolute calamity' - where does Gruev rank in list of shocking own goals?",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cmvggpk43q1vo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport"
+     },
      {
       "title": "‘Heartbroken’ - Daniel Farke gives reaction to calamitous Ilia Gruev own goal in Leeds United defeat",
       "url": "https://www.leeds-live.co.uk/sport/leeds-united/heartbroken-daniel-farke-gives-reaction-35107135",
@@ -6037,19 +6121,30 @@
       "source": "Yorkshire Evening Post"
      },
      {
-      "title": "Daniel Farke live Leeds United reaction to loss at Aston Villa and horror own goal",
-      "url": "https://www.leeds-live.co.uk/sport/leeds-united/daniel-farke-live-leeds-united-35099140",
-      "source": "Leeds Live"
+      "title": "Gruev’s comedy long-range own goal sinks Leeds as Aston Villa extend unbeaten run",
+      "url": "https://www.theguardian.com/football/2026/dec/26/aston-villa-leeds-premier-league-match-report",
+      "source": "The Guardian"
+     }
+    ]
+   },
+   {
+    "topic": "Other",
+    "text": "James Justin discussed the disappointment of the loss at Villa Park and refused to play the blame game.",
+    "from": [
+     {
+      "title": "\"It got away from us\" James Justin's thoughts on defeat at Villa Park",
+      "url": "https://www.leedsunited.com/en/news/it-got-away-from-us-james-justins-thoughts-on-defeat-at-villa-park",
+      "source": "Leeds United (official)"
      },
      {
-      "title": "Aston Villa 2 Leeds United 0: Ilia Gruev nightmare gifts Villa points in poor first-half showing",
-      "url": "https://www.yorkshireeveningpost.co.uk/sport/football/leeds-united/leeds-united-aston-villa-report-goals-highlights-9527261",
-      "source": "Yorkshire Evening Post"
+      "title": "James Justin refuses to play blame game after Leeds United lose to Aston Villa",
+      "url": "https://www.leedsunited.com/en/news/james-justin-refuses-to-play-blame-game-after-leeds-united-lose-to-aston-villa",
+      "source": "Leeds United (official)"
      }
     ]
    }
   ],
-  "stories": 21
+  "stories": 16
  },
  "league": {
   "season": "2026-27",
@@ -6372,6 +6467,10 @@
     2,
     2
    ],
+   "EVE_SUN": [
+    0,
+    2
+   ],
    "FUL_BOU": [
     1,
     2
@@ -6379,6 +6478,10 @@
    "FUL_BRE": [
     0,
     2
+   ],
+   "FUL_BHA": [
+    0,
+    4
    ],
    "FUL_CHE": [
     2,
@@ -6439,6 +6542,10 @@
    "IPS_BOU": [
     1,
     2
+   ],
+   "IPS_BRE": [
+    0,
+    0
    ],
    "IPS_FUL": [
     2,
@@ -6696,6 +6803,10 @@
     2,
     3
    ],
+   "TOT_BOU": [
+    1,
+    0
+   ],
    "TOT_COV": [
     3,
     1
@@ -6732,7 +6843,7 @@
    "19": "down",
    "20": "down"
   },
-  "at": 1798303236890,
+  "at": 1798304411114,
   "fixtures": [
    {
     "week": 1,
@@ -9517,7 +9628,7 @@
     "date": "2026-12-27T19:00:00.000Z"
    }
   },
-  "oddsAt": 1798303236890,
+  "oddsAt": 1798304411114,
   "played": {
    "ARS_COV": "2026-08-21T19:00:00.000Z",
    "HUL_MUN": "2026-08-22T11:30:00.000Z",
@@ -11400,7 +11511,7 @@
     "r": "L"
    }
   ],
-  "at": 1798303236890
+  "at": 1798304411114
  },
  "rivalsFixed": true,
  "verdicts": [],
@@ -11493,6 +11604,12 @@
  },
  "officials": {
   "id": "2026-12-29-hull-city",
-  "page": "https://www.premierleague.com/en/news/4790704/premier-league-referee-appointments-matchweek-18-officials"
+  "page": "https://www.premierleague.com/en/news/4790704/premier-league-referee-appointments-matchweek-18-officials",
+  "ref": "2645370",
+  "referee": "Tom Bramall",
+  "var": "Constantine Hatzidakis",
+  "by": "Premier League",
+  "url": "https://www.premierleague.com/en/news/4790704/premier-league-referee-appointments-matchweek-18-officials",
+  "at": 1798304411114
  }
 }

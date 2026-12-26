@@ -581,7 +581,7 @@
   }
  ],
  "moves": [],
- "updated": "2026-12-26T16:40:36.890Z",
+ "updated": "2026-12-26T17:00:11.114Z",
  "seeded": false,
  "players": [
   {
@@ -623,8 +623,8 @@
     0,
     0,
     0,
-    0,
     1,
+    0,
     0,
     1,
     2,
@@ -705,7 +705,7 @@
      "2 original sources, strongest: Sky Sports"
     ]
    },
-   "heat": 1.35,
+   "heat": 1.34,
    "trend": "colder",
    "days": [
     0,
@@ -934,7 +934,7 @@
      "Repeated on 3 days over 25 days"
     ]
    },
-   "heat": 0.8,
+   "heat": 0.79,
    "trend": "hotter",
    "days": [
     0,
@@ -1007,7 +1007,7 @@
      "3 original sources, strongest: Daily Mail"
     ]
    },
-   "heat": 0.77,
+   "heat": 0.76,
    "trend": "colder",
    "days": [
     0,
@@ -1380,7 +1380,7 @@
     ]
    },
    "heat": 0.32,
-   "trend": "new",
+   "trend": "colder",
    "days": [
     0,
     0,
@@ -1392,8 +1392,8 @@
     0,
     0,
     0,
-    0,
     1,
+    0,
     0,
     0
    ],
@@ -1484,65 +1484,6 @@
    ]
   },
   {
-   "id": "largie-ramazani",
-   "name": "Largie Ramazani",
-   "done": null,
-   "dir": "out",
-   "no": null,
-   "clubs": [
-    "Burnley"
-   ],
-   "age": 25,
-   "pos": "wide midfielder",
-   "stats": {
-    "club": "Burnley",
-    "apps": 19,
-    "goals": 6
-   },
-   "wiki": "https://en.wikipedia.org/wiki/Largie_Ramazani",
-   "verified": true,
-   "stage": "Interest",
-   "firm": [
-    "Burnley"
-   ],
-   "cred": {
-    "score": 21,
-    "label": "Long shot",
-    "why": [
-     "1 original source, strongest: MOT Leeds News"
-    ]
-   },
-   "heat": 0.27,
-   "trend": "colder",
-   "days": [
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    1,
-    0,
-    0,
-    0,
-    0
-   ],
-   "first": "2026-12-22T12:00:00.000Z",
-   "last": "2026-12-22T12:00:00.000Z",
-   "reports": [
-    {
-     "title": "What Leeds United need to know about Ramazani deal after Burnley transfer embargo",
-     "url": "https://motleedsnews.com/transfers/what-leeds-united-need-to-know-about-largie-ramazani-deal-after-burnley-transfer-embargo",
-     "source": "MOT Leeds News",
-     "origin": "MOT Leeds News",
-     "date": "2026-12-22T12:00:00.000Z"
-    }
-   ]
-  },
-  {
    "id": "ethan-ampadu",
    "name": "Ethan Ampadu",
    "done": null,
@@ -1597,6 +1538,65 @@
      "source": "MOT Leeds News",
      "origin": "talkSPORT",
      "date": "2026-12-23T13:00:00.000Z"
+    }
+   ]
+  },
+  {
+   "id": "largie-ramazani",
+   "name": "Largie Ramazani",
+   "done": null,
+   "dir": "out",
+   "no": null,
+   "clubs": [
+    "Burnley"
+   ],
+   "age": 25,
+   "pos": "wide midfielder",
+   "stats": {
+    "club": "Burnley",
+    "apps": 19,
+    "goals": 6
+   },
+   "wiki": "https://en.wikipedia.org/wiki/Largie_Ramazani",
+   "verified": true,
+   "stage": "Interest",
+   "firm": [
+    "Burnley"
+   ],
+   "cred": {
+    "score": 21,
+    "label": "Long shot",
+    "why": [
+     "1 original source, strongest: MOT Leeds News"
+    ]
+   },
+   "heat": 0.26,
+   "trend": "colder",
+   "days": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    0
+   ],
+   "first": "2026-12-22T12:00:00.000Z",
+   "last": "2026-12-22T12:00:00.000Z",
+   "reports": [
+    {
+     "title": "What Leeds United need to know about Ramazani deal after Burnley transfer embargo",
+     "url": "https://motleedsnews.com/transfers/what-leeds-united-need-to-know-about-largie-ramazani-deal-after-burnley-transfer-embargo",
+     "source": "MOT Leeds News",
+     "origin": "MOT Leeds News",
+     "date": "2026-12-22T12:00:00.000Z"
     }
    ]
   },
@@ -1966,6 +1966,14 @@
  ],
  "news": [
   {
+   "title": "View: Pearce right as ‘poor’ Leeds player just not good enough vs Aston Villa",
+   "url": "https://motleedsnews.com/match/stuart-pearce-right-as-poor-leeds-united-player-just-not-good-enough-vs-aston-villa",
+   "source": "MOT Leeds News",
+   "origin": "talkSPORT",
+   "date": "2026-12-26T16:40:00.000Z",
+   "category": "Matches"
+  },
+  {
    "title": "'Absolute calamity' - where does Gruev rank in list of shocking own goals?",
    "url": "https://www.bbc.co.uk/sport/football/articles/cmvggpk43q1vo?at_medium=RSS&at_campaign=rss",
    "source": "BBC Sport",
@@ -2084,6 +2092,70 @@
    "origin": "talkSPORT",
    "date": "2026-12-26T13:14:35.000Z",
    "category": "Matches"
+  },
+  {
+   "title": "\"It got away from us\" James Justin's thoughts on defeat at Villa Park",
+   "url": "https://www.leedsunited.com/en/news/it-got-away-from-us-james-justins-thoughts-on-defeat-at-villa-park",
+   "source": "Leeds United (official)",
+   "origin": "Leeds United (official)",
+   "date": "2026-12-26T12:00:00.000Z",
+   "category": "Other club news"
+  },
+  {
+   "title": "\"Not our best day\" Farke reflects on Boxing Day loss to Villa",
+   "url": "https://www.leedsunited.com/en/news/not-our-best-day-farke-reflects-on-boxing-day-loss-to-villa",
+   "source": "Leeds United (official)",
+   "origin": "Leeds United (official)",
+   "date": "2026-12-26T12:00:00.000Z",
+   "category": "Matches"
+  },
+  {
+   "title": "James Justin refuses to play blame game after Leeds United lose to Aston Villa",
+   "url": "https://www.leedsunited.com/en/news/james-justin-refuses-to-play-blame-game-after-leeds-united-lose-to-aston-villa",
+   "source": "Leeds United (official)",
+   "origin": "Leeds United (official)",
+   "date": "2026-12-26T12:00:00.000Z",
+   "category": "Other club news"
+  },
+  {
+   "title": "Daniel Farke reacts to Ilia Gruev own goal, Melvin Bard challenge and defeat at Villa",
+   "url": "https://www.leedsunited.com/en/news/daniel-farke-reacts-to-ilia-gruev-own-goal-melvin-bard-challenge-and-defeat-at-villa",
+   "source": "Leeds United (official)",
+   "origin": "Leeds United (official)",
+   "date": "2026-12-26T12:00:00.000Z",
+   "category": "Other club news"
+  },
+  {
+   "title": "‘Good teams bounce back’ - Longstaff on Hull City reset after Aston Villa defeat",
+   "url": "https://www.leedsunited.com/en/news/good-teams-bounce-back-longstaff-on-hull-city-reset-after-aston-villa-defeat",
+   "source": "Leeds United (official)",
+   "origin": "Leeds United (official)",
+   "date": "2026-12-26T12:00:00.000Z",
+   "category": "Other club news"
+  },
+  {
+   "title": "Full-time report as Leeds United lose festive fixture at Aston Villa",
+   "url": "https://www.leedsunited.com/en/news/full-time-report-as-leeds-united-lose-festive-fixture-at-aston-villa",
+   "source": "Leeds United (official)",
+   "origin": "Leeds United (official)",
+   "date": "2026-12-26T12:00:00.000Z",
+   "category": "Other club news"
+  },
+  {
+   "title": "Muharemović explains why he's relishing frenetic festive fixture list ahead of Villa clash",
+   "url": "https://www.leedsunited.com/en/news/muharemovic-explains-why-hes-relishing-frenetic-festive-fixture-list-ahead-of-villa-clash",
+   "source": "Leeds United (official)",
+   "origin": "Leeds United (official)",
+   "date": "2026-12-26T12:00:00.000Z",
+   "category": "Other club news"
+  },
+  {
+   "title": "Daniel Farke makes two changes at Villa due to injury and suspension",
+   "url": "https://www.leedsunited.com/en/news/daniel-farke-makes-two-changes-at-villa-due-to-injury-and-suspension",
+   "source": "Leeds United (official)",
+   "origin": "Leeds United (official)",
+   "date": "2026-12-26T12:00:00.000Z",
+   "category": "Injuries and team news"
   },
   {
    "title": "Aston Villa v Leeds United: Premier League – live",
@@ -3111,78 +3183,6 @@
    "origin": "Leeds Live",
    "date": "2026-12-21T10:48:46.000Z",
    "category": "Other club news"
-  },
-  {
-   "title": "Leeds have left Alvaro Arbeloa in ‘serious danger’ as Fulham future now clear - report",
-   "url": "https://motleedsnews.com/next-manager/why-leeds-united-have-left-alvaro-arbeloa-in-serious-danger-after-win-vs-fulham",
-   "source": "MOT Leeds News",
-   "origin": "MOT Leeds News",
-   "date": "2026-12-21T10:30:00.000Z",
-   "category": "Other club news"
-  },
-  {
-   "title": "Fulham duo tried to stop teammate leaving pitch vs Leeds amid disbelief - Graham Smyth",
-   "url": "https://motleedsnews.com/match/what-alex-iwobi-and-calvin-bassey-did-after-controversial-leeds-vs-fulham-moment",
-   "source": "MOT Leeds News",
-   "origin": "Yorkshire Evening Post",
-   "date": "2026-12-21T08:30:00.000Z",
-   "category": "Matches"
-  },
-  {
-   "title": "Int'l media agree on 'unstoppable' Leeds loan star despite damaging defeat",
-   "url": "https://motleedsnews.com/match/wilfried-gnonto-dubbed-unstoppable-as-italian-media-agree-on-leeds-united-loanee",
-   "source": "MOT Leeds News",
-   "origin": "MOT Leeds News",
-   "date": "2026-12-21T08:00:00.000Z",
-   "category": "Other club news"
-  },
-  {
-   "title": "View: Historic stat shows which Leeds player is the key to Daniel Farke’s main success",
-   "url": "https://motleedsnews.com/match/historic-stat-shows-ao-tanaka-is-the-quiet-key-to-leeds-united-success",
-   "source": "MOT Leeds News",
-   "origin": "MOT Leeds News",
-   "date": "2026-12-21T07:33:51.000Z",
-   "category": "Other club news"
-  },
-  {
-   "title": "Premier League: 10 talking points from the weekend’s action",
-   "url": "https://www.theguardian.com/football/2026/dec/21/premier-league-10-talking-points-from-the-weekend-action",
-   "source": "The Guardian",
-   "origin": "The Guardian",
-   "date": "2026-12-21T06:00:30.000Z",
-   "category": "Other club news"
-  },
-  {
-   "title": "View: Leeds star’s incredible form is why Elland Road has become a Premier League fortress",
-   "url": "https://motleedsnews.com/match/stats-show-that-james-trafford-is-what-leeds-historic-home-form-is-built-on",
-   "source": "MOT Leeds News",
-   "origin": "MOT Leeds News",
-   "date": "2026-12-20T21:00:00.000Z",
-   "category": "Other club news"
-  },
-  {
-   "title": "View: This is who should wear Leeds captain's armband vs Aston Villa on Boxing Day",
-   "url": "https://motleedsnews.com/match/why-daniel-farke-should-choose-dominic-calvert-lewin-to-captain-leeds-at-aston-villa",
-   "source": "MOT Leeds News",
-   "origin": "MOT Leeds News",
-   "date": "2026-12-20T20:25:07.000Z",
-   "category": "Matches"
-  },
-  {
-   "title": "Calvert-Lewin claims Hisense Player of the Match with 49% of vote",
-   "url": "https://www.leedsunited.com/en/news/calvert-lewin-claims-hisense-player-of-the-match-with-49-of-vote",
-   "source": "Leeds United (official)",
-   "origin": "Leeds United (official)",
-   "date": "2026-12-20T20:15:04.828Z",
-   "category": "Matches"
-  },
-  {
-   "title": "talkSPORT pundit baffled by 'Strange' Peter Bankes actions in Leeds vs Fulham controversy",
-   "url": "https://motleedsnews.com/match/tony-cascarino-baffled-by-peter-bankes-in-strange-leeds-vs-fulham-controversy",
-   "source": "MOT Leeds News",
-   "origin": "talkSPORT",
-   "date": "2026-12-20T19:00:00.000Z",
-   "category": "Matches"
   }
  ],
  "sources": [
@@ -3194,8 +3194,8 @@
    "reliability": 1,
    "auto": true,
    "status": "ok",
-   "count": 0,
-   "lastOk": "2026-12-26T16:40:36.890Z",
+   "count": 8,
+   "lastOk": "2026-12-26T17:00:11.114Z",
    "rating": 1,
    "change": 0,
    "judged": 0,
@@ -3210,7 +3210,7 @@
    "auto": true,
    "status": "ok",
    "count": 19,
-   "lastOk": "2026-12-26T16:40:36.890Z",
+   "lastOk": "2026-12-26T17:00:11.114Z",
    "rating": 0.85,
    "change": 0,
    "judged": 0,
@@ -3240,7 +3240,7 @@
    "auto": true,
    "status": "ok",
    "count": 10,
-   "lastOk": "2026-12-26T16:40:36.890Z",
+   "lastOk": "2026-12-26T17:00:11.114Z",
    "rating": 0.5,
    "change": 0,
    "judged": 0,
@@ -3254,8 +3254,8 @@
    "reliability": 0.3,
    "auto": true,
    "status": "ok",
-   "count": 94,
-   "lastOk": "2026-12-26T16:40:36.890Z",
+   "count": 95,
+   "lastOk": "2026-12-26T17:00:11.114Z",
    "rating": 0.3,
    "change": 0,
    "judged": 0,
@@ -3270,7 +3270,7 @@
    "auto": true,
    "status": "ok",
    "count": 88,
-   "lastOk": "2026-12-26T16:40:36.890Z",
+   "lastOk": "2026-12-26T17:00:11.114Z",
    "rating": 0.35,
    "change": 0,
    "judged": 0,
@@ -3285,7 +3285,7 @@
    "auto": true,
    "status": "ok",
    "count": 17,
-   "lastOk": "2026-12-26T16:40:36.890Z",
+   "lastOk": "2026-12-26T17:00:11.114Z",
    "rating": 0.9,
    "change": 0,
    "judged": 0,
@@ -3300,7 +3300,7 @@
    "auto": true,
    "status": "ok",
    "count": 8,
-   "lastOk": "2026-12-26T16:40:36.890Z",
+   "lastOk": "2026-12-26T17:00:11.114Z",
    "rating": 0.88,
    "change": 0,
    "judged": 0,
@@ -3315,7 +3315,7 @@
    "auto": true,
    "status": "ok",
    "count": 20,
-   "lastOk": "2026-12-26T16:40:36.890Z",
+   "lastOk": "2026-12-26T17:00:11.114Z",
    "rating": 0.85,
    "change": 0,
    "judged": 0,
@@ -3330,7 +3330,7 @@
    "auto": true,
    "status": "ok",
    "count": 25,
-   "lastOk": "2026-12-26T16:40:36.890Z",
+   "lastOk": "2026-12-26T17:00:11.114Z",
    "rating": 0.6,
    "change": 0,
    "judged": 0,
@@ -3516,8 +3516,20 @@
    "players": [],
    "from": []
   },
-  "checked": "2026-12-26T16:40:36.890Z",
+  "checked": "2026-12-26T17:00:11.114Z",
   "tvAt": "2026-12-26T11:40:18.384Z",
+  "officials": {
+   "referee": "Tom Bramall",
+   "var": "Constantine Hatzidakis",
+   "by": "Premier League",
+   "url": "https://www.premierleague.com/en/news/4790704/premier-league-referee-appointments-matchweek-18-officials",
+   "leeds": {
+    "p": 3,
+    "w": 1,
+    "d": 1,
+    "l": 1
+   }
+  },
   "last": {
    "id": "2026-12-26-aston-villa",
    "opponent": "Aston Villa",
@@ -3986,6 +3998,27 @@
    },
    {
     "pos": 2,
+    "code": "BHA",
+    "name": "Brighton",
+    "p": 17,
+    "w": 10,
+    "d": 3,
+    "l": 4,
+    "f": 36,
+    "a": 11,
+    "pts": 33,
+    "gd": 25,
+    "zone": "cl",
+    "form": [
+     "D",
+     "D",
+     "W",
+     "W",
+     "W"
+    ]
+   },
+   {
+    "pos": 3,
     "code": "MCI",
     "name": "Man City",
     "p": 16,
@@ -4002,27 +4035,6 @@
      "W",
      "D",
      "D",
-     "W"
-    ]
-   },
-   {
-    "pos": 3,
-    "code": "BHA",
-    "name": "Brighton",
-    "p": 16,
-    "w": 9,
-    "d": 3,
-    "l": 4,
-    "f": 32,
-    "a": 11,
-    "pts": 30,
-    "gd": 21,
-    "zone": "cl",
-    "form": [
-     "L",
-     "D",
-     "D",
-     "W",
      "W"
     ]
    },
@@ -4093,21 +4105,21 @@
     "pos": 7,
     "code": "BRE",
     "name": "Brentford",
-    "p": 16,
+    "p": 17,
     "w": 6,
-    "d": 7,
+    "d": 8,
     "l": 3,
     "f": 29,
     "a": 17,
-    "pts": 25,
+    "pts": 26,
     "gd": 12,
     "zone": null,
     "form": [
-     "W",
      "D",
      "D",
      "W",
-     "L"
+     "L",
+     "D"
     ]
    },
    {
@@ -4175,43 +4187,43 @@
    },
    {
     "pos": 11,
-    "code": "BOU",
-    "name": "Bournemouth",
-    "p": 16,
+    "code": "TOT",
+    "name": "Tottenham",
+    "p": 17,
     "w": 6,
     "d": 5,
-    "l": 5,
-    "f": 22,
-    "a": 22,
+    "l": 6,
+    "f": 18,
+    "a": 17,
     "pts": 23,
-    "gd": 0,
+    "gd": 1,
     "zone": null,
     "form": [
-     "W",
+     "D",
      "D",
      "L",
      "L",
-     "D"
+     "W"
     ]
    },
    {
     "pos": 12,
-    "code": "TOT",
-    "name": "Tottenham",
-    "p": 16,
-    "w": 5,
+    "code": "BOU",
+    "name": "Bournemouth",
+    "p": 17,
+    "w": 6,
     "d": 5,
     "l": 6,
-    "f": 17,
-    "a": 17,
-    "pts": 20,
-    "gd": 0,
+    "f": 22,
+    "a": 23,
+    "pts": 23,
+    "gd": -1,
     "zone": null,
     "form": [
-     "W",
-     "D",
      "D",
      "L",
+     "L",
+     "D",
      "L"
     ]
    },
@@ -4240,25 +4252,46 @@
     "pos": 14,
     "code": "EVE",
     "name": "Everton",
-    "p": 16,
+    "p": 17,
     "w": 4,
     "d": 6,
-    "l": 6,
+    "l": 7,
     "f": 18,
-    "a": 23,
+    "a": 25,
     "pts": 18,
-    "gd": -5,
+    "gd": -7,
     "zone": null,
     "form": [
-     "D",
      "L",
      "D",
+     "L",
      "L",
      "L"
     ]
    },
    {
     "pos": 15,
+    "code": "SUN",
+    "name": "Sunderland",
+    "p": 17,
+    "w": 4,
+    "d": 5,
+    "l": 8,
+    "f": 16,
+    "a": 25,
+    "pts": 17,
+    "gd": -9,
+    "zone": null,
+    "form": [
+     "L",
+     "W",
+     "D",
+     "D",
+     "W"
+    ]
+   },
+   {
+    "pos": 16,
     "code": "COV",
     "name": "Coventry",
     "p": 16,
@@ -4279,49 +4312,49 @@
     ]
    },
    {
-    "pos": 16,
-    "code": "SUN",
-    "name": "Sunderland",
-    "p": 16,
-    "w": 3,
-    "d": 5,
-    "l": 8,
-    "f": 14,
-    "a": 25,
-    "pts": 14,
-    "gd": -11,
-    "zone": null,
-    "form": [
-     "L",
-     "L",
-     "W",
-     "D",
-     "D"
-    ]
-   },
-   {
     "pos": 17,
     "code": "FUL",
     "name": "Fulham",
-    "p": 16,
+    "p": 17,
     "w": 2,
     "d": 7,
-    "l": 7,
+    "l": 8,
     "f": 15,
-    "a": 23,
+    "a": 27,
     "pts": 13,
-    "gd": -8,
+    "gd": -12,
     "zone": null,
     "form": [
+     "D",
+     "D",
      "L",
-     "D",
-     "D",
      "L",
      "L"
     ]
    },
    {
     "pos": 18,
+    "code": "IPS",
+    "name": "Ipswich",
+    "p": 17,
+    "w": 3,
+    "d": 4,
+    "l": 10,
+    "f": 18,
+    "a": 35,
+    "pts": 13,
+    "gd": -17,
+    "zone": "down",
+    "form": [
+     "L",
+     "L",
+     "L",
+     "L",
+     "D"
+    ]
+   },
+   {
+    "pos": 19,
     "code": "CRY",
     "name": "Crystal Palace",
     "p": 16,
@@ -4339,27 +4372,6 @@
      "D",
      "W",
      "D"
-    ]
-   },
-   {
-    "pos": 19,
-    "code": "IPS",
-    "name": "Ipswich",
-    "p": 16,
-    "w": 3,
-    "d": 3,
-    "l": 10,
-    "f": 18,
-    "a": 35,
-    "pts": 12,
-    "gd": -17,
-    "zone": "down",
-    "form": [
-     "D",
-     "L",
-     "L",
-     "L",
-     "L"
     ]
    },
    {
@@ -4384,7 +4396,7 @@
     ]
    }
   ],
-  "at": "2026-12-26T16:40:36.890Z",
+  "at": "2026-12-26T17:00:11.114Z",
   "week": {
    "no": 17,
    "matches": [
@@ -4403,28 +4415,40 @@
      "home": "Everton",
      "away": "Sunderland",
      "us": false,
-     "score": null
+     "score": [
+      0,
+      2
+     ]
     },
     {
      "date": "2026-12-26T15:00:00.000Z",
      "home": "Fulham",
      "away": "Brighton",
      "us": false,
-     "score": null
+     "score": [
+      0,
+      4
+     ]
     },
     {
      "date": "2026-12-26T15:00:00.000Z",
      "home": "Ipswich",
      "away": "Brentford",
      "us": false,
-     "score": null
+     "score": [
+      0,
+      0
+     ]
     },
     {
      "date": "2026-12-26T15:00:00.000Z",
      "home": "Tottenham",
      "away": "Bournemouth",
      "us": false,
-     "score": null
+     "score": [
+      1,
+      0
+     ]
     },
     {
      "date": "2026-12-26T17:30:00.000Z",
@@ -5002,7 +5026,7 @@
     "until": "8 January 2027"
    }
   ],
-  "at": "2026-12-26T16:40:36.890Z"
+  "at": "2026-12-26T17:00:11.114Z"
  },
  "window": {
   "name": "January 2027",
@@ -5159,12 +5183,12 @@
   "verdicts": []
  },
  "brief": {
-  "at": "2026-12-26T16:40:47.094Z",
-  "overall": null,
+  "at": "2026-12-26T17:00:19.726Z",
+  "overall": "Leeds United suffered a Boxing Day defeat at Aston Villa following an Ilia Gruev own goal, while transfer reports link Tarik Muharemović with Barcelona.",
   "points": [
    {
     "topic": "Transfers",
-    "text": "There are reports that Tarik Muharemovic could leave Leeds United, with Barcelona linked to the player.",
+    "text": "Reports suggest Tarik Muharemović may leave Leeds United for Barcelona, following an admission from Daniel Farke regarding transfer sales.",
     "from": [
      {
       "title": "Daniel Farke makes Leeds United transfer sale admission amid Tarik Muharemovic talk",
@@ -5174,20 +5198,14 @@
     ]
    },
    {
-    "topic": "Transfers",
-    "text": "Wilfried Gnonto is picking up form on loan at Fiorentina, with considerations being made regarding a permanent deal.",
+    "topic": "Other",
+    "text": "Ilia Gruev scored an own goal during the defeat to Aston Villa.",
     "from": [
      {
-      "title": "Leeds United man earning trust of manager and fans – ‘Grit and personality’ can hand Whites money",
-      "url": "https://sportwitness.co.uk/leeds-united-man-earning-trust-of-manager-and-fans-grit-and-personality-can-hand-whites-money/",
-      "source": "Sport Witness"
-     }
-    ]
-   },
-   {
-    "topic": "Other",
-    "text": "Daniel Farke reacted to the defeat against Aston Villa, which included an own goal from Ilia Gruev.",
-    "from": [
+      "title": "'Absolute calamity' - where does Gruev rank in list of shocking own goals?",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cmvggpk43q1vo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport"
+     },
      {
       "title": "‘Heartbroken’ - Daniel Farke gives reaction to calamitous Ilia Gruev own goal in Leeds United defeat",
       "url": "https://www.leeds-live.co.uk/sport/leeds-united/heartbroken-daniel-farke-gives-reaction-35107135",
@@ -5199,18 +5217,29 @@
       "source": "Yorkshire Evening Post"
      },
      {
-      "title": "Daniel Farke live Leeds United reaction to loss at Aston Villa and horror own goal",
-      "url": "https://www.leeds-live.co.uk/sport/leeds-united/daniel-farke-live-leeds-united-35099140",
-      "source": "Leeds Live"
+      "title": "Gruev’s comedy long-range own goal sinks Leeds as Aston Villa extend unbeaten run",
+      "url": "https://www.theguardian.com/football/2026/dec/26/aston-villa-leeds-premier-league-match-report",
+      "source": "The Guardian"
+     }
+    ]
+   },
+   {
+    "topic": "Other",
+    "text": "James Justin discussed the disappointment of the loss at Villa Park and refused to play the blame game.",
+    "from": [
+     {
+      "title": "\"It got away from us\" James Justin's thoughts on defeat at Villa Park",
+      "url": "https://www.leedsunited.com/en/news/it-got-away-from-us-james-justins-thoughts-on-defeat-at-villa-park",
+      "source": "Leeds United (official)"
      },
      {
-      "title": "Aston Villa 2 Leeds United 0: Ilia Gruev nightmare gifts Villa points in poor first-half showing",
-      "url": "https://www.yorkshireeveningpost.co.uk/sport/football/leeds-united/leeds-united-aston-villa-report-goals-highlights-9527261",
-      "source": "Yorkshire Evening Post"
+      "title": "James Justin refuses to play blame game after Leeds United lose to Aston Villa",
+      "url": "https://www.leedsunited.com/en/news/james-justin-refuses-to-play-blame-game-after-leeds-united-lose-to-aston-villa",
+      "source": "Leeds United (official)"
      }
     ]
    }
   ],
-  "stories": 21
+  "stories": 16
  }
 }
