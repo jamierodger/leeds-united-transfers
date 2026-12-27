@@ -574,7 +574,7 @@
    ]
   }
  ],
- "updated": "2026-12-27T02:10:17.766Z",
+ "updated": "2026-12-27T03:10:17.716Z",
  "seeded": false,
  "players": [
   {
@@ -608,7 +608,7 @@
      "Repeated on 4 days over 8 days"
     ]
    },
-   "heat": 1.73,
+   "heat": 1.71,
    "trend": "steady",
    "days": [
     0,
@@ -698,7 +698,7 @@
      "2 original sources, strongest: Sky Sports"
     ]
    },
-   "heat": 1.23,
+   "heat": 1.22,
    "trend": "colder",
    "days": [
     0,
@@ -776,7 +776,7 @@
      "Someone involved has denied or played it down"
     ]
    },
-   "heat": 0.91,
+   "heat": 0.9,
    "trend": "steady",
    "days": [
     0,
@@ -843,7 +843,7 @@
      "Repeated on 4 days over 62 days"
     ]
    },
-   "heat": 0.88,
+   "heat": 0.87,
    "trend": "colder",
    "days": [
     0,
@@ -931,7 +931,7 @@
      "Repeated on 3 days over 25 days"
     ]
    },
-   "heat": 0.73,
+   "heat": 0.72,
    "trend": "hotter",
    "days": [
     0,
@@ -1004,7 +1004,7 @@
      "3 original sources, strongest: Daily Mail"
     ]
    },
-   "heat": 0.7,
+   "heat": 0.69,
    "trend": "colder",
    "days": [
     0,
@@ -1077,7 +1077,7 @@
      "1 original source, strongest: TEAMtalk"
     ]
    },
-   "heat": 0.68,
+   "heat": 0.67,
    "trend": "steady",
    "days": [
     0,
@@ -1257,7 +1257,7 @@
      "1 original source, strongest: NUFC Blog"
     ]
    },
-   "heat": 0.35,
+   "heat": 0.34,
    "trend": "new",
    "days": [
     0,
@@ -1316,7 +1316,7 @@
      "1 original source, strongest: NUFC Blog"
     ]
    },
-   "heat": 0.35,
+   "heat": 0.34,
    "trend": "new",
    "days": [
     0,
@@ -1436,7 +1436,7 @@
      "Repeated on 3 days over 84 days"
     ]
    },
-   "heat": 0.27,
+   "heat": 0.26,
    "trend": "colder",
    "days": [
     0,
@@ -1477,64 +1477,6 @@
      "source": "Sports Mole",
      "origin": "Football Insider",
      "date": "2026-09-29T12:00:00.000Z"
-    }
-   ]
-  },
-  {
-   "id": "ethan-ampadu",
-   "name": "Ethan Ampadu",
-   "done": null,
-   "dir": "out",
-   "no": 4,
-   "clubs": [
-    "Chelsea"
-   ],
-   "age": 26,
-   "pos": "defensive midfielder",
-   "stats": {
-    "club": "Leeds United",
-    "apps": 120,
-    "goals": 1
-   },
-   "wiki": "https://en.wikipedia.org/wiki/Ethan_Ampadu",
-   "verified": true,
-   "stage": "Interest",
-   "firm": [],
-   "cred": {
-    "score": 10,
-    "label": "Long shot",
-    "why": [
-     "1 original source, strongest: talkSPORT",
-     "Opinion pieces only, so scored low"
-    ]
-   },
-   "heat": 0.24,
-   "trend": "colder",
-   "days": [
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    1,
-    0,
-    0,
-    0
-   ],
-   "first": "2026-12-23T13:00:00.000Z",
-   "last": "2026-12-23T13:00:00.000Z",
-   "reports": [
-    {
-     "title": "View: Leeds player would be crazy to consider Chelsea move in January after Rory Jennings claim",
-     "url": "https://motleedsnews.com/transfers/why-leeds-and-ethan-ampadu-would-be-crazy-to-entertain-chelsea-fans-interest-this-january",
-     "source": "MOT Leeds News",
-     "origin": "talkSPORT",
-     "date": "2026-12-23T13:00:00.000Z"
     }
    ]
   },
@@ -1594,6 +1536,64 @@
      "source": "MOT Leeds News",
      "origin": "MOT Leeds News",
      "date": "2026-12-22T12:00:00.000Z"
+    }
+   ]
+  },
+  {
+   "id": "ethan-ampadu",
+   "name": "Ethan Ampadu",
+   "done": null,
+   "dir": "out",
+   "no": 4,
+   "clubs": [
+    "Chelsea"
+   ],
+   "age": 26,
+   "pos": "defensive midfielder",
+   "stats": {
+    "club": "Leeds United",
+    "apps": 120,
+    "goals": 1
+   },
+   "wiki": "https://en.wikipedia.org/wiki/Ethan_Ampadu",
+   "verified": true,
+   "stage": "Interest",
+   "firm": [],
+   "cred": {
+    "score": 10,
+    "label": "Long shot",
+    "why": [
+     "1 original source, strongest: talkSPORT",
+     "Opinion pieces only, so scored low"
+    ]
+   },
+   "heat": 0.23,
+   "trend": "colder",
+   "days": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0
+   ],
+   "first": "2026-12-23T13:00:00.000Z",
+   "last": "2026-12-23T13:00:00.000Z",
+   "reports": [
+    {
+     "title": "View: Leeds player would be crazy to consider Chelsea move in January after Rory Jennings claim",
+     "url": "https://motleedsnews.com/transfers/why-leeds-and-ethan-ampadu-would-be-crazy-to-entertain-chelsea-fans-interest-this-january",
+     "source": "MOT Leeds News",
+     "origin": "talkSPORT",
+     "date": "2026-12-23T13:00:00.000Z"
     }
    ]
   },
@@ -3188,7 +3188,7 @@
    "auto": true,
    "status": "ok",
    "count": 0,
-   "lastOk": "2026-12-27T02:10:17.766Z",
+   "lastOk": "2026-12-27T03:10:17.716Z",
    "rating": 1,
    "change": 0,
    "judged": 0,
@@ -3203,7 +3203,7 @@
    "auto": true,
    "status": "ok",
    "count": 19,
-   "lastOk": "2026-12-27T02:10:17.766Z",
+   "lastOk": "2026-12-27T03:10:17.716Z",
    "rating": 0.85,
    "change": 0,
    "judged": 0,
@@ -3233,7 +3233,7 @@
    "auto": true,
    "status": "ok",
    "count": 10,
-   "lastOk": "2026-12-27T02:10:17.766Z",
+   "lastOk": "2026-12-27T03:10:17.716Z",
    "rating": 0.5,
    "change": 0,
    "judged": 0,
@@ -3248,7 +3248,7 @@
    "auto": true,
    "status": "ok",
    "count": 89,
-   "lastOk": "2026-12-27T02:10:17.766Z",
+   "lastOk": "2026-12-27T03:10:17.716Z",
    "rating": 0.3,
    "change": 0,
    "judged": 0,
@@ -3263,7 +3263,7 @@
    "auto": true,
    "status": "ok",
    "count": 77,
-   "lastOk": "2026-12-27T02:10:17.766Z",
+   "lastOk": "2026-12-27T03:10:17.716Z",
    "rating": 0.35,
    "change": 0,
    "judged": 0,
@@ -3278,7 +3278,7 @@
    "auto": true,
    "status": "ok",
    "count": 19,
-   "lastOk": "2026-12-27T02:10:17.766Z",
+   "lastOk": "2026-12-27T03:10:17.716Z",
    "rating": 0.9,
    "change": 0,
    "judged": 0,
@@ -3293,7 +3293,7 @@
    "auto": true,
    "status": "ok",
    "count": 7,
-   "lastOk": "2026-12-27T02:10:17.766Z",
+   "lastOk": "2026-12-27T03:10:17.716Z",
    "rating": 0.88,
    "change": 0,
    "judged": 0,
@@ -3308,7 +3308,7 @@
    "auto": true,
    "status": "ok",
    "count": 20,
-   "lastOk": "2026-12-27T02:10:17.766Z",
+   "lastOk": "2026-12-27T03:10:17.716Z",
    "rating": 0.85,
    "change": 0,
    "judged": 0,
@@ -3323,7 +3323,7 @@
    "auto": true,
    "status": "ok",
    "count": 25,
-   "lastOk": "2026-12-27T02:10:17.766Z",
+   "lastOk": "2026-12-27T03:10:17.716Z",
    "rating": 0.6,
    "change": 0,
    "judged": 0,
@@ -3509,7 +3509,7 @@
    "players": [],
    "from": []
   },
-  "checked": "2026-12-27T02:10:17.766Z",
+  "checked": "2026-12-27T03:10:17.716Z",
   "tvAt": "2026-12-27T01:10:20.525Z",
   "officials": {
    "referee": "Tom Bramall",
@@ -4389,7 +4389,7 @@
     ]
    }
   ],
-  "at": "2026-12-27T02:10:17.766Z",
+  "at": "2026-12-27T03:10:17.716Z",
   "week": {
    "no": 17,
    "matches": [
@@ -5035,7 +5035,7 @@
     "until": "8 January 2027"
    }
   ],
-  "at": "2026-12-27T02:10:17.766Z"
+  "at": "2026-12-27T03:10:17.716Z"
  },
  "window": {
   "name": "January 2027",
