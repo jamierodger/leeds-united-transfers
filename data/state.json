@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T04:10:29.754Z",
+ "updated": "2026-12-27T05:10:23.372Z",
  "reports": [
   {
    "title": "Leeds United in line for unexpected capital gain – Transfer cash boost for Whites",
@@ -4112,6 +4112,24 @@
    "category": "Other club news",
    "opinion": false,
    "players": []
+  },
+  {
+   "title": "Leeds United's Ethan Ampadu problem might only be fixed by long-term transfer aim",
+   "url": "https://www.leeds-live.co.uk/sport/leeds-united/leeds-uniteds-ethan-ampadu-problem-35107498",
+   "source": "Leeds Live",
+   "origin": "Leeds Live",
+   "date": "2026-12-27T05:00:00.000Z",
+   "category": "Transfer talk",
+   "opinion": false,
+   "players": [
+    {
+     "id": "ethan-ampadu",
+     "dir": "out",
+     "club": null,
+     "stage": "Interest",
+     "denied": false
+    }
+   ]
   }
  ],
  "players": {
@@ -4178,7 +4196,8 @@
     "club": "Leeds United",
     "apps": 120,
     "goals": 1
-   }
+   },
+   "known": true
   },
   "lucas-perri": {
    "name": "Lucas Perri",
@@ -4942,7 +4961,7 @@
    "auto": true,
    "status": "ok",
    "count": 0,
-   "lastOk": "2026-12-27T04:10:29.754Z",
+   "lastOk": "2026-12-27T05:10:23.372Z",
    "rating": 1,
    "change": 0,
    "judged": 0,
@@ -4957,7 +4976,7 @@
    "auto": true,
    "status": "ok",
    "count": 19,
-   "lastOk": "2026-12-27T04:10:29.754Z",
+   "lastOk": "2026-12-27T05:10:23.372Z",
    "rating": 0.85,
    "change": 0,
    "judged": 0,
@@ -4987,7 +5006,7 @@
    "auto": true,
    "status": "ok",
    "count": 10,
-   "lastOk": "2026-12-27T04:10:29.754Z",
+   "lastOk": "2026-12-27T05:10:23.372Z",
    "rating": 0.5,
    "change": 0,
    "judged": 0,
@@ -5002,7 +5021,7 @@
    "auto": true,
    "status": "ok",
    "count": 89,
-   "lastOk": "2026-12-27T04:10:29.754Z",
+   "lastOk": "2026-12-27T05:10:23.372Z",
    "rating": 0.3,
    "change": 0,
    "judged": 0,
@@ -5017,7 +5036,7 @@
    "auto": true,
    "status": "ok",
    "count": 76,
-   "lastOk": "2026-12-27T04:10:29.754Z",
+   "lastOk": "2026-12-27T05:10:23.372Z",
    "rating": 0.35,
    "change": 0,
    "judged": 0,
@@ -5032,7 +5051,7 @@
    "auto": true,
    "status": "ok",
    "count": 19,
-   "lastOk": "2026-12-27T04:10:29.754Z",
+   "lastOk": "2026-12-27T05:10:23.372Z",
    "rating": 0.9,
    "change": 0,
    "judged": 0,
@@ -5046,8 +5065,8 @@
    "reliability": 0.88,
    "auto": true,
    "status": "ok",
-   "count": 7,
-   "lastOk": "2026-12-27T04:10:29.754Z",
+   "count": 6,
+   "lastOk": "2026-12-27T05:10:23.372Z",
    "rating": 0.88,
    "change": 0,
    "judged": 0,
@@ -5062,7 +5081,7 @@
    "auto": true,
    "status": "ok",
    "count": 20,
-   "lastOk": "2026-12-27T04:10:29.754Z",
+   "lastOk": "2026-12-27T05:10:23.372Z",
    "rating": 0.85,
    "change": 0,
    "judged": 0,
@@ -5077,7 +5096,7 @@
    "auto": true,
    "status": "ok",
    "count": 25,
-   "lastOk": "2026-12-27T04:10:29.754Z",
+   "lastOk": "2026-12-27T05:10:23.372Z",
    "rating": 0.6,
    "change": 0,
    "judged": 0,
@@ -6145,7 +6164,7 @@
     "tbc": false
    }
   ],
-  "fixturesAt": 1798344629754,
+  "fixturesAt": 1798348223372,
   "lastMatch": 1798296033635,
   "next": "2026-12-29T19:30:00.000ZHull City",
   "squad": [
@@ -6195,13 +6214,13 @@
   }
  },
  "brief": {
-  "key": "v8|Daniel Farke makes Leeds United transfer sale admission amid Tarik Muharemovic talk|'A Christmas gift!' - Gruev scores bizarre own-goal from outside his own box!|Gruev howler condemns Leeds to defeat at Villa|'Shocker' Gruev own goal summed up Leeds in Villa loss, says fan|Owen Hargreaves makes ‘ridiculous’ Aston Villa shout as Leeds pay the price|Magical Manzambi produces again as Fulham pushing self-destruct button|'Absolute calamity' - where does Gruev rank in list of shocking own goals?|‘Heartbroken’ - Daniel Farke gives reaction to calamitous Ilia Gruev own goal in Leeds United defeat|Daniel Farke admission on Leeds United defeat to Aston Villa with Ilia Gruev own goal take and reality|Gruev’s comedy long-range own goal sinks Leeds as Aston Villa extend unbeaten run|Daniel Farke live Leeds United reaction to loss at Aston Villa and horror own goal|Aston Villa 2 Leeds United 0: Ilia Gruev nightmare gifts Villa points in poor first-half showing|\"It got away from us\" James Justin's thoughts on defeat at Villa Park|James Justin refuses to play blame game after Leeds United lose to Aston Villa|‘Good teams bounce back’ - Longstaff on Hull City reset after Aston Villa defeat|Full-time report as Leeds United lose festive fixture at Aston Villa|Muharemović explains why he's relishing frenetic festive fixture list ahead of Villa clash|Leeds United star surprises shoppers at popular store|‘Everything is possible’: Returning Leeds United star’s exciting European message ahead of Aston Villa trip|Chris O’Connor: Why 2026 has been the best year to be a Leeds United fan in decades",
-  "at": "2026-12-27T00:08:45.919Z",
+  "key": "v8|Leeds United's Ethan Ampadu problem might only be fixed by long-term transfer aim|'A Christmas gift!' - Gruev scores bizarre own-goal from outside his own box!|Gruev howler condemns Leeds to defeat at Villa|'Shocker' Gruev own goal summed up Leeds in Villa loss, says fan|Owen Hargreaves makes ‘ridiculous’ Aston Villa shout as Leeds pay the price|Magical Manzambi produces again as Fulham pushing self-destruct button|'Absolute calamity' - where does Gruev rank in list of shocking own goals?|‘Heartbroken’ - Daniel Farke gives reaction to calamitous Ilia Gruev own goal in Leeds United defeat|Daniel Farke admission on Leeds United defeat to Aston Villa with Ilia Gruev own goal take and reality|Gruev’s comedy long-range own goal sinks Leeds as Aston Villa extend unbeaten run|Daniel Farke live Leeds United reaction to loss at Aston Villa and horror own goal|Aston Villa 2 Leeds United 0: Ilia Gruev nightmare gifts Villa points in poor first-half showing|\"It got away from us\" James Justin's thoughts on defeat at Villa Park|James Justin refuses to play blame game after Leeds United lose to Aston Villa|‘Good teams bounce back’ - Longstaff on Hull City reset after Aston Villa defeat|Full-time report as Leeds United lose festive fixture at Aston Villa|Muharemović explains why he's relishing frenetic festive fixture list ahead of Villa clash|Leeds United star surprises shoppers at popular store|‘Everything is possible’: Returning Leeds United star’s exciting European message ahead of Aston Villa trip",
+  "at": "2026-12-27T05:10:30.310Z",
   "overall": null,
   "points": [
    {
     "topic": "Other",
-    "text": "Ilia Gruev scored an own goal during the match against Aston Villa.",
+    "text": "Ilia Gruev scored an own goal during the match against Aston Villa, which contributed to the defeat.",
     "from": [
      {
       "title": "'A Christmas gift!' - Gruev scores bizarre own-goal from outside his own box!",
@@ -6242,7 +6261,7 @@
     ]
    }
   ],
-  "stories": 20
+  "stories": 19
  },
  "league": {
   "season": "2026-27",
@@ -6949,7 +6968,7 @@
    "19": "down",
    "20": "down"
   },
-  "at": 1798344629754,
+  "at": 1798348223372,
   "fixtures": [
    {
     "week": 1,
@@ -9734,7 +9753,7 @@
     "date": "2026-12-27T19:00:00.000Z"
    }
   },
-  "oddsAt": 1798344629754,
+  "oddsAt": 1798348223372,
   "played": {
    "ARS_COV": "2026-08-21T19:00:00.000Z",
    "HUL_MUN": "2026-08-22T11:30:00.000Z",
@@ -11617,7 +11636,7 @@
     "r": "L"
    }
   ],
-  "at": 1798344629754
+  "at": 1798348223372
  },
  "rivalsFixed": true,
  "verdicts": [],
