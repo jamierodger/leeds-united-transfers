@@ -574,7 +574,7 @@
    ]
   }
  ],
- "updated": "2026-12-27T13:10:16.935Z",
+ "updated": "2026-12-27T14:10:16.956Z",
  "seeded": false,
  "players": [
   {
@@ -609,7 +609,7 @@
      "Repeated on 5 days over 9 days"
     ]
    },
-   "heat": 2.52,
+   "heat": 2.5,
    "trend": "hotter",
    "days": [
     0,
@@ -708,7 +708,7 @@
      "2 original sources, strongest: Leeds Live"
     ]
    },
-   "heat": 1.14,
+   "heat": 1.13,
    "trend": "hotter",
    "days": [
     0,
@@ -770,7 +770,7 @@
      "2 original sources, strongest: Sky Sports"
     ]
    },
-   "heat": 1.11,
+   "heat": 1.09,
    "trend": "colder",
    "days": [
     0,
@@ -781,8 +781,8 @@
     0,
     0,
     0,
-    0,
-    2,
+    1,
+    1,
     0,
     0,
     1,
@@ -815,6 +815,72 @@
    ]
   },
   {
+   "id": "james-trafford",
+   "name": "James Trafford",
+   "done": null,
+   "dir": "out",
+   "no": 1,
+   "clubs": [
+    "Manchester City"
+   ],
+   "age": 24,
+   "pos": "goalkeeper",
+   "stats": {
+    "club": "Leeds United",
+    "apps": 17,
+    "goals": 0
+   },
+   "wiki": "https://en.wikipedia.org/wiki/James_Trafford",
+   "verified": true,
+   "stage": "Interest",
+   "firm": [
+    "Manchester City"
+   ],
+   "cred": {
+    "score": 43,
+    "label": "Rumour",
+    "why": [
+     "2 original sources, strongest: talkSPORT"
+    ]
+   },
+   "heat": 1.01,
+   "trend": "hotter",
+   "days": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    0,
+    1
+   ],
+   "first": "2026-12-21T16:00:00.000Z",
+   "last": "2026-12-27T12:45:00.000Z",
+   "reports": [
+    {
+     "title": "Ex-Leeds player shares what he knows about James Trafford exit clause at Elland Road",
+     "url": "https://motleedsnews.com/transfers/ex-leeds-united-loanee-reveals-what-he-knows-about-james-trafford-exit-clause",
+     "source": "MOT Leeds News",
+     "origin": "talkSPORT",
+     "date": "2026-12-27T12:45:00.000Z"
+    },
+    {
+     "title": "Tim Sherwood adamant on Leeds ever-present as exit clause highlighted on Sky Sports",
+     "url": "https://motleedsnews.com/transfers/tim-sherwood-adamant-on-leeds-favourite-james-trafford-as-man-city-contract-clause-highlighted",
+     "source": "MOT Leeds News",
+     "origin": "Sky Sports",
+     "date": "2026-12-21T16:00:00.000Z"
+    }
+   ]
+  },
+  {
    "id": "melvin-bard",
    "name": "Melvin Bard",
    "done": null,
@@ -839,7 +905,7 @@
      "1 original source, strongest: Leeds Live"
     ]
    },
-   "heat": 0.94,
+   "heat": 0.93,
    "trend": "new",
    "days": [
     0,
@@ -903,7 +969,7 @@
      "Someone involved has denied or played it down"
     ]
    },
-   "heat": 0.82,
+   "heat": 0.81,
    "trend": "colder",
    "days": [
     0,
@@ -970,7 +1036,7 @@
      "Repeated on 4 days over 62 days"
     ]
    },
-   "heat": 0.79,
+   "heat": 0.78,
    "trend": "colder",
    "days": [
     0,
@@ -1131,7 +1197,7 @@
      "3 original sources, strongest: Daily Mail"
     ]
    },
-   "heat": 0.63,
+   "heat": 0.62,
    "trend": "colder",
    "days": [
     0,
@@ -1204,7 +1270,7 @@
      "1 original source, strongest: TEAMtalk"
     ]
    },
-   "heat": 0.61,
+   "heat": 0.6,
    "trend": "steady",
    "days": [
     0,
@@ -1216,8 +1282,8 @@
     0,
     0,
     0,
-    0,
     1,
+    0,
     0,
     1,
     0
@@ -1667,64 +1733,6 @@
    ]
   },
   {
-   "id": "james-trafford",
-   "name": "James Trafford",
-   "done": null,
-   "dir": "out",
-   "no": 1,
-   "clubs": [
-    "Manchester City"
-   ],
-   "age": 24,
-   "pos": "goalkeeper",
-   "stats": {
-    "club": "Leeds United",
-    "apps": 17,
-    "goals": 0
-   },
-   "wiki": "https://en.wikipedia.org/wiki/James_Trafford",
-   "verified": true,
-   "stage": "Interest",
-   "firm": [],
-   "cred": {
-    "score": 16,
-    "label": "Long shot",
-    "why": [
-     "1 original source, strongest: Sky Sports",
-     "Opinion pieces only, so scored low"
-    ]
-   },
-   "heat": 0.16,
-   "trend": "colder",
-   "days": [
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    1,
-    0,
-    0,
-    0,
-    0,
-    0
-   ],
-   "first": "2026-12-21T16:00:00.000Z",
-   "last": "2026-12-21T16:00:00.000Z",
-   "reports": [
-    {
-     "title": "Tim Sherwood adamant on Leeds ever-present as exit clause highlighted on Sky Sports",
-     "url": "https://motleedsnews.com/transfers/tim-sherwood-adamant-on-leeds-favourite-james-trafford-as-man-city-contract-clause-highlighted",
-     "source": "MOT Leeds News",
-     "origin": "Sky Sports",
-     "date": "2026-12-21T16:00:00.000Z"
-    }
-   ]
-  },
-  {
    "id": "jack-rudoni",
    "name": "Jack Rudoni",
    "done": null,
@@ -2032,6 +2040,14 @@
  ],
  "news": [
   {
+   "title": "Hull City vs. Leeds: Head-to-head record and past meetings",
+   "url": "https://www.sportsmole.co.uk/football/hull-city/head-to-head/hull-city-vs-leeds-head-to-head-record-and-past-meetings_611883.html",
+   "source": "Sports Mole",
+   "origin": "Sports Mole",
+   "date": "2026-12-27T13:11:50.000Z",
+   "category": "Matches"
+  },
+  {
    "title": "Leeds predicted lineup vs. Hull: Ethan Ampadu returns, Noah Okafor decision",
    "url": "https://www.sportsmole.co.uk/football/leeds-united/predicted-lineups/ampadu-returns-okafor-call-how-leeds-could-line-up-against-hull_611879.html",
    "source": "Sports Mole",
@@ -2044,6 +2060,14 @@
    "url": "https://www.leedsunited.com/en/news/leeds-tick-unwanted-boxes-and-dont-get-away-with-it-graham-smyths-villa-verdict",
    "source": "Leeds United (official)",
    "origin": "Yorkshire Evening Post",
+   "date": "2026-12-27T12:00:00.000Z",
+   "category": "Matches"
+  },
+  {
+   "title": "MOT View: Farke to make risky triple change, player never starts again - Predicted Leeds XI vs Hull",
+   "url": "https://motleedsnews.com/match/leeds-united-predicted-xi-vs-hull-city-ilia-gruev-never-starts-again-in-risky-triple-change",
+   "source": "MOT Leeds News",
+   "origin": "MOT Leeds News",
    "date": "2026-12-27T12:00:00.000Z",
    "category": "Matches"
   },
@@ -2061,6 +2085,14 @@
    "source": "Yorkshire Evening Post",
    "origin": "Yorkshire Evening Post",
    "date": "2026-12-27T11:30:05.000Z",
+   "category": "Matches"
+  },
+  {
+   "title": "'Wow, oh my God' - O'Hara & Cundy both say same thing ahead of upcoming Leeds vs Everton clash",
+   "url": "https://motleedsnews.com/match/jamie-ohara-and-jason-cundy-share-same-reaction-to-upcoming-leeds-fixture-oh-my-god-wow",
+   "source": "MOT Leeds News",
+   "origin": "talkSPORT",
+   "date": "2026-12-27T11:30:00.000Z",
    "category": "Matches"
   },
   {
@@ -3221,30 +3253,6 @@
    "origin": "BBC Sport",
    "date": "2026-12-22T09:36:37.000Z",
    "category": "Matches"
-  },
-  {
-   "title": "'Real deal' - Journo shares verdict on unstoppable Leeds, Arsenal comparison made",
-   "url": "https://motleedsnews.com/match/what-makes-real-deal-leeds-united-unstoppable-as-arsenal-comparison-emerges",
-   "source": "MOT Leeds News",
-   "origin": "MOT Leeds News",
-   "date": "2026-12-22T08:45:00.000Z",
-   "category": "Matches"
-  },
-  {
-   "title": "'What's going on?' - Neville stunned as Carragher explains Leeds star in his Team of the Season so far",
-   "url": "https://motleedsnews.com/match/gary-neville-stunned-as-jamie-carragher-uses-leeds-united-star-in-unusual-team-of-the-season",
-   "source": "MOT Leeds News",
-   "origin": "Sky Sports",
-   "date": "2026-12-22T08:00:00.000Z",
-   "category": "Other club news"
-  },
-  {
-   "title": "Simon Jordan can’t resist dig as he backs down on ‘Remarkable’ Leeds ace",
-   "url": "https://motleedsnews.com/match/simon-jordan-cant-resist-dig-at-dominic-calvert-lewin-as-he-backs-down-on-leeds-united-hitman",
-   "source": "MOT Leeds News",
-   "origin": "talkSPORT",
-   "date": "2026-12-22T07:00:00.000Z",
-   "category": "Other club news"
   }
  ],
  "sources": [
@@ -3257,7 +3265,7 @@
    "auto": true,
    "status": "ok",
    "count": 0,
-   "lastOk": "2026-12-27T13:10:16.935Z",
+   "lastOk": "2026-12-27T14:10:16.956Z",
    "rating": 1,
    "change": 0,
    "judged": 0,
@@ -3272,7 +3280,7 @@
    "auto": true,
    "status": "ok",
    "count": 19,
-   "lastOk": "2026-12-27T13:10:16.935Z",
+   "lastOk": "2026-12-27T14:10:16.956Z",
    "rating": 0.85,
    "change": 0,
    "judged": 0,
@@ -3302,7 +3310,7 @@
    "auto": true,
    "status": "ok",
    "count": 10,
-   "lastOk": "2026-12-27T13:10:16.935Z",
+   "lastOk": "2026-12-27T14:10:16.956Z",
    "rating": 0.5,
    "change": 0,
    "judged": 0,
@@ -3317,7 +3325,7 @@
    "auto": true,
    "status": "ok",
    "count": 89,
-   "lastOk": "2026-12-27T13:10:16.935Z",
+   "lastOk": "2026-12-27T14:10:16.956Z",
    "rating": 0.3,
    "change": 0,
    "judged": 0,
@@ -3331,8 +3339,8 @@
    "reliability": 0.35,
    "auto": true,
    "status": "ok",
-   "count": 85,
-   "lastOk": "2026-12-27T13:10:16.935Z",
+   "count": 88,
+   "lastOk": "2026-12-27T14:10:16.956Z",
    "rating": 0.35,
    "change": 0,
    "judged": 0,
@@ -3347,7 +3355,7 @@
    "auto": true,
    "status": "ok",
    "count": 19,
-   "lastOk": "2026-12-27T13:10:16.935Z",
+   "lastOk": "2026-12-27T14:10:16.956Z",
    "rating": 0.9,
    "change": 0,
    "judged": 0,
@@ -3362,7 +3370,7 @@
    "auto": true,
    "status": "ok",
    "count": 5,
-   "lastOk": "2026-12-27T13:10:16.935Z",
+   "lastOk": "2026-12-27T14:10:16.956Z",
    "rating": 0.88,
    "change": 0,
    "judged": 0,
@@ -3377,7 +3385,7 @@
    "auto": true,
    "status": "ok",
    "count": 20,
-   "lastOk": "2026-12-27T13:10:16.935Z",
+   "lastOk": "2026-12-27T14:10:16.956Z",
    "rating": 0.85,
    "change": 0,
    "judged": 0,
@@ -3392,7 +3400,7 @@
    "auto": true,
    "status": "ok",
    "count": 25,
-   "lastOk": "2026-12-27T13:10:16.935Z",
+   "lastOk": "2026-12-27T14:10:16.956Z",
    "rating": 0.6,
    "change": 0,
    "judged": 0,
@@ -3630,7 +3638,7 @@
     }
    ]
   },
-  "checked": "2026-12-27T13:10:16.935Z",
+  "checked": "2026-12-27T14:10:16.956Z",
   "tvAt": "2026-12-27T08:10:17.749Z",
   "officials": {
    "referee": "Tom Bramall",
@@ -4510,7 +4518,7 @@
     ]
    }
   ],
-  "at": "2026-12-27T13:10:16.935Z",
+  "at": "2026-12-27T14:10:16.956Z",
   "week": {
    "no": 17,
    "matches": [
@@ -5156,7 +5164,7 @@
     "until": "8 January 2027"
    }
   ],
-  "at": "2026-12-27T13:10:16.935Z"
+  "at": "2026-12-27T14:10:16.956Z"
  },
  "window": {
   "name": "January 2027",
@@ -5282,6 +5290,13 @@
     "rating": 50
    },
    {
+    "name": "talkSPORT",
+    "right": 0,
+    "judged": 0,
+    "open": 1,
+    "rating": 50
+   },
+   {
     "name": "Football Insider",
     "right": 0,
     "judged": 0,
@@ -5313,23 +5328,12 @@
   "verdicts": []
  },
  "brief": {
-  "at": "2026-12-27T12:10:20.584Z",
-  "overall": "Leeds United face transfer speculation and reflect on a difficult defeat at Aston Villa following an Ilia Gruev own goal.",
+  "at": "2026-12-27T14:10:23.858Z",
+  "overall": null,
   "points": [
    {
     "topic": "Transfers",
-    "text": "Reports suggest Tarik Muharemovic is attracting interest from Liverpool and Barcelona, with his transfer value having doubled.",
-    "from": [
-     {
-      "title": "Tarik Muharemovic transfer value 'doubled' as Liverpool and Barcelona interest 'no surprise'",
-      "url": "https://www.leeds-live.co.uk/sport/leeds-united/tarik-muharemovic-transfer-value-doubled-35079245",
-      "source": "Leeds Live"
-     }
-    ]
-   },
-   {
-    "topic": "Transfers",
-    "text": "There are reports regarding the future of Melvin Bard.",
+    "text": "Melvin Bard is the subject of transfer rumours.",
     "from": [
      {
       "title": "Everything Daniel Farke said after Leeds United defeat - January transfers, Conor Gallagher and Melvin Bard",
@@ -5340,7 +5344,7 @@
    },
    {
     "topic": "Transfers",
-    "text": "A long-term transfer aim may be required to resolve the problem regarding Ethan Ampadu.",
+    "text": "Ethan Ampadu's situation may require a long-term transfer aim to resolve.",
     "from": [
      {
       "title": "Leeds United's Ethan Ampadu problem might only be fixed by long-term transfer aim",
@@ -5351,10 +5355,16 @@
       "title": "‘I'd love to have…’ - Farke makes transfer admission post-Leeds loss vs Aston Villa",
       "url": "https://motleedsnews.com/transfers/what-daniel-farkes-latest-january-transfer-admission-means-for-leeds-united",
       "source": "MOT Leeds News"
-     },
+     }
+    ]
+   },
+   {
+    "topic": "Transfers",
+    "text": "Lukas Nmecha, Jean-Matteo Bahoya, and Dan James face uncertain futures at the club.",
+    "from": [
      {
-      "title": "Owen Hargreaves makes ‘ridiculous’ Aston Villa shout as Leeds pay the price",
-      "url": "https://motleedsnews.com/match/owen-hargreaves-makes-ridiculous-aston-villa-shout-as-leeds-united-pay-the-price",
+      "title": "‘I'd love to have…’ - Farke makes transfer admission post-Leeds loss vs Aston Villa",
+      "url": "https://motleedsnews.com/transfers/what-daniel-farkes-latest-january-transfer-admission-means-for-leeds-united",
       "source": "MOT Leeds News"
      }
     ]
@@ -5369,11 +5379,6 @@
       "source": "MOT Leeds News"
      },
      {
-      "title": "Wayne Rooney congratulated as old footage resurfaces on MOTD after woeful Leeds coverage",
-      "url": "https://motleedsnews.com/match/wayne-rooney-congratulated-after-woeful-leeds-united-coverage-on-match-of-the-day",
-      "source": "MOT Leeds News"
-     },
-     {
       "title": "'A Christmas gift!' - Gruev scores bizarre own-goal from outside his own box!",
       "url": "https://www.skysports.com/watch/video/13627688/premier-league-ilia-gruev-scores-bizarre-own-goal-from-outside-his-own-box",
       "source": "Sky Sports"
@@ -5382,10 +5387,15 @@
       "title": "Gruev howler condemns Leeds to defeat at Villa",
       "url": "https://www.bbc.co.uk/sport/football/videos/c65y1wwpkdyno?at_medium=RSS&at_campaign=rss",
       "source": "BBC Sport"
+     },
+     {
+      "title": "'Shocker' Gruev own goal summed up Leeds in Villa loss, says fan",
+      "url": "https://www.bbc.co.uk/sport/football/videos/cmx22wz0r3jgo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport"
      }
     ]
    }
   ],
-  "stories": 16
+  "stories": 17
  }
 }
