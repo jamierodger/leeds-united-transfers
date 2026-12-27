@@ -119,3 +119,13 @@ The app itself opens from its saved copy and fetches any newer version in the ba
 ## Instagram
 
 Club > Instagram shows the club's and players' latest posts in Instagram's own embed window, so there is no key and nothing is copied. Nothing loads from Instagram until a visitor turns it on. `config/instagram.json` holds the accounts checked by eye for the blue tick. Anyone else in the squad is looked up on Wikidata once a day (`src/socials.mjs`), and a name is only used once it has stayed the same for a week. To add or correct one, edit that file. X is left out because reading posts there is charged for.
+
+## Prediction league and nicknames
+
+`worker/league.js` keeps one list of nicknames and predictions in a Durable Object. Every vote that `votes.js` accepts is copied there, but only people with a nickname are listed.
+
+- Points: 3 for the exact score, 1 for the right result, worked out from the results in `data.json`. If a result is corrected, everyone's points are worked out again. Man of the match and final position score nothing.
+- A nickname belongs to the phone's random number. There is no email or password. A recovery code moves it to another phone, and only a scrambled copy of the code is kept.
+- Other people's scores are held back by the server until kick-off.
+- `worker/names.js` turns away rude names and names of people at the club. The owner page lists new nicknames and can remove them. A removed name cannot be used again, and three removals stop that phone setting another.
+- Each summer: moving `season` on in `public/team.json` starts a fresh table and keeps the nicknames. Delete `leaguePractice` there when the real season starts.

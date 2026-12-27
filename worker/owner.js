@@ -1,5 +1,6 @@
 // The owner's page: reads feedback and turns on an alert for new messages. Everything here needs the passphrase saved in Cloudflare as a
 // secret called OWNER_KEY. Signing in gives the phone a random pass in a cookie the page's own code cannot read. Changing OWNER_KEY signs everyone out.
+import { names, removeName } from './league.js';
 import { EC, pushHost, un64 } from './alerts.js';
 const YEAR = 365 * 864e5, COOKIE = '__Secure-owner', reply = (o, status = 200, h = {}) => Response.json(o, { status, headers: { 'cache-control': 'no-store', ...h } });
 const sha = async s => [...new Uint8Array(await crypto.subtle.digest('SHA-256', new TextEncoder().encode(s)))].map(b => b.toString(16).padStart(2, '0')).join('');
@@ -22,7 +23,8 @@ export async function owner(req, env) {
   const who = hash ? await ask(env, 'who', { hash }).then(r => r.json()) : null;
   if (!who?.ok) return reply({ error: 'Sign in first' }, 401);
   if (path === 'logout' && post) { await ask(env, 'logout', { hash }); return reply({ in: false }, 200, cookie('', 0)); }
-  if (path === 'messages' && !post) { const r = await env.FEEDBACK.prepare('SELECT id, at, message, read FROM feedback ORDER BY id DESC LIMIT 200').all(), n = await env.FEEDBACK.prepare('SELECT COUNT(*) AS n FROM feedback WHERE read = 0').first(); return reply({ messages: r.results, unread: n.n, phones: who.phones }); }
+  if (path === 'messages' && !post) { const r = await env.FEEDBACK.prepare('SELECT id, at, message, read FROM feedback ORDER BY id DESC LIMIT 200').all(), n = await env.FEEDBACK.prepare('SELECT COUNT(*) AS n FROM feedback WHERE read = 0').first(); return reply({ messages: r.results, unread: n.n, phones: who.phones, league: await names(env).catch(() => null) }); }
+  if (path === 'name' && post) return Number.isInteger(b.n) && b.do === 'remove' ? removeName(env, b.n) : reply({ error: 'Not understood' }, 400);
   if (path === 'message' && post) {
     const id = Number.isInteger(b.id) ? b.id : 0, q = { read: 'UPDATE feedback SET read = 1 WHERE id = ?', unread: 'UPDATE feedback SET read = 0 WHERE id = ?', delete: 'DELETE FROM feedback WHERE id = ?', all: 'UPDATE feedback SET read = 1 WHERE id <= ?' }[b.do];
     if (!q || id < 1) return reply({ error: 'Not understood' }, 400); await env.FEEDBACK.prepare(q).bind(id).run(); return reply({ done: true });

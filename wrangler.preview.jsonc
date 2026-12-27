@@ -7,7 +7,8 @@
   "workers_dev": true,
   "preview_urls": false,
   "assets": { "directory": "./public", "binding": "ASSETS", "run_worker_first": true },
-  "durable_objects": { "bindings": [{ "name": "VOTES", "class_name": "Votes" }] },
-  "migrations": [{ "tag": "v1", "new_sqlite_classes": ["Votes"] }],
+  "durable_objects": { "bindings": [{ "name": "VOTES", "class_name": "Votes" }, { "name": "LEAGUE", "class_name": "League" }] },
+  "migrations": [{ "tag": "v1", "new_sqlite_classes": ["Votes"] }, { "tag": "v2", "new_sqlite_classes": ["League"] }],
+  "ratelimits": [{ "name": "LEAGUE_LIMIT", "namespace_id": "4922", "simple": { "limit": 10, "period": 60 } }],
   "observability": { "enabled": true }
 }

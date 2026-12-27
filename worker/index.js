@@ -1,10 +1,12 @@
-// Serves the website, fan votes (votes.js), phone alerts (alerts.js), plus one private route that lets this repository's own GitHub workflow use Cloudflare's AI,
+// Serves the website, fan votes (votes.js), the prediction league (league.js), phone alerts (alerts.js), plus one private route that lets this repository's own GitHub workflow use Cloudflare's AI,
 // and a timer that starts that workflow. The timer needs a secret called GITHUB_KEY, set in Cloudflare, never here.
 import { vote } from './votes.js';
+import { league } from './league.js';
 import { owner } from './owner.js';
 import { feedback } from './feedback.js';
 import { alerts, check } from './alerts.js';
 export { Votes } from './votes.js';
+export { League } from './league.js';
 export { Alerts } from './alerts.js';
 const ISS = 'https://token.actions.githubusercontent.com', REPO = 'jamierodger/leeds-united-transfers';
 const MODELS = ['@cf/google/gemma-4-26b-a4b-it', '@cf/zai-org/glm-4.7-flash'];
@@ -37,6 +39,7 @@ export default {
   async fetch(req, env) {
     const path = new URL(req.url).pathname;
     if (path.startsWith('/votes/')) return vote(req, env).catch(e => { console.log('Votes: ' + e.message); return Response.json({ error: 'Voting is not working right now' }, { status: 503 }); });
+    if (path.startsWith('/league/')) return league(req, env).catch(e => { console.log('League: ' + e.message); return Response.json({ error: 'The league is not working right now' }, { status: 503 }); });
     if (path.startsWith('/alerts/')) return alerts(req, env).catch(e => { console.log('Alerts: ' + e.message); return Response.json({ error: 'Alerts are not working right now' }, { status: 503 }); });
     if (path.startsWith('/feedback/')) return feedback(req, env).catch(e => { console.log('Feedback: ' + e.message); return Response.json({ error: 'Feedback is not working right now' }, { status: 503 }); });
     if (path.startsWith('/owner/')) return owner(req, env).catch(e => { console.log('Owner: ' + e.message); return Response.json({ error: 'The owner page is not working right now' }, { status: 503 }); });

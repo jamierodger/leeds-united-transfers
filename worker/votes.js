@@ -1,4 +1,5 @@
 // Fan votes: one small counter per match, and one per season for the final position. It keeps a random device number and the vote, and no names or addresses.
+import { keepPick } from './league.js';
 const HOUR = 36e5, DAY = 24 * HOUR;
 export const OPENS = 105 * 60000, FOR = 5 * DAY; // man of the match opens 1h45 after kick-off and runs until the next kick-off, for at most five days
 const reply = (o, status = 200) => Response.json(o, { status, headers: { 'cache-control': 'no-store' } });
@@ -17,7 +18,7 @@ async function finish(req, env, id, now) {
   const b = await ballot(req); if (b instanceof Response) return b;
   if (b.kind !== 'finish' || !/^[1-9]\d?$/.test(b.value) || +b.value > team.teams) return reply({ error: 'Vote not understood' }, 400);
   if (now > Date.parse(team.finishCloses)) return reply({ error: 'Predictions have closed' }, 409);
-  return cast(box, req, b);
+  return cast(env, id, box, req, b, now);
 }
 // Reads a vote, and turns away anything from another website or without a proper device number.
 async function ballot(req) {
@@ -25,7 +26,7 @@ async function ballot(req) {
   const text = await req.text(); let b; try { b = text.length < 400 ? JSON.parse(text) : null; } catch { b = null; }
   return b && /^[0-9a-f]{8}(?:-[0-9a-f]{4}){3}-[0-9a-f]{12}$/.test(b.voter) ? b : reply({ error: 'Vote not understood' }, 400);
 }
-const cast = (box, req, b) => box.fetch('https://votes.local/', { method: 'POST', body: JSON.stringify({ kind: b.kind, value: b.value, voter: b.voter, ip: req.headers.get('cf-connecting-ip') || '' }) });
+const cast = async (env, id, box, req, b, now) => { const r = await box.fetch('https://votes.local/', { method: 'POST', body: JSON.stringify({ kind: b.kind, value: b.value, voter: b.voter, ip: req.headers.get('cf-connecting-ip') || '' }) }); if (r.ok) await keepPick(env, id, b, now); return r; };
 export async function vote(req, env, now = Date.now()) {
   const id = new URL(req.url).pathname.slice('/votes/'.length); if (id.startsWith('finish-')) return finish(req, env, id, now);
   if (!/^\d{4}-\d\d-\d\d-[a-z0-9-]{2,40}$/.test(id)) return reply({ error: 'No such match' }, 404);
@@ -35,7 +36,7 @@ export async function vote(req, env, now = Date.now()) {
   const b = await ballot(req); if (b instanceof Response) return b;
   if (b.kind === 'score' ? !/^(?:\d|1\d)-(?:\d|1\d)$/.test(b.value) : b.kind !== 'motm' || !open.players.some(p => flat(p) === flat(b.value))) return reply({ error: 'Vote not understood' }, 400);
   if (!open[b.kind]) return reply({ error: b.kind === 'score' ? 'Predictions closed at kick-off' : 'Voting is closed' }, 409);
-  return cast(box, req, b);
+  return cast(env, id, box, req, b, now);
 }
 export class Votes {
   constructor(ctx) {
