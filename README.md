@@ -115,3 +115,7 @@ Do not add `apple-mobile-web-app-status-bar-style: black-translucent` back. Sinc
 The icon, name and slogan shown while the app starts from a home screen. `tools/opening.py` draws both the copy inside `public/index.html` and the pictures in `public/start/`, which iPhones and iPads show before the page has loaded. Apple needs one picture per screen size, so add new sizes to the list in that file. The page adds its background and artwork in one step, and centres them on the whole screen, so nothing blinks or shifts when it takes over from the picture. iOS reads the pictures when the icon is added to the home screen, so an icon added earlier keeps its old start until it is added again.
 
 The app itself opens from its saved copy and fetches any newer version in the background, so a change to the app shows the second time it is opened. News is always fetched fresh.
+
+## Instagram
+
+Club > Instagram shows the club's and players' latest posts in Instagram's own embed window, so there is no key and nothing is copied. Nothing loads from Instagram until a visitor turns it on. `config/instagram.json` holds the accounts checked by eye for the blue tick. Anyone else in the squad is looked up on Wikidata once a day (`src/socials.mjs`), and a name is only used once it has stayed the same for a week. To add or correct one, edit that file. X is left out because reading posts there is charged for.
