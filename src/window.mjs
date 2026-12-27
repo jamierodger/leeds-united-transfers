@@ -23,5 +23,5 @@ export function recordView(state) {
   const names = new Set([...Object.keys(open), ...Object.keys(state.track || {})]);
   return { outlets: [...names].map(n => ({ name: n, right: state.track?.[n]?.right || 0, judged: state.track?.[n]?.n || 0, open: open[n]?.size || 0, rating: Math.round(reliability(n) * 100) })).sort((a, b) => b.judged - a.judged || b.right - a.right || b.open - a.open || b.rating - a.rating), verdicts: (state.verdicts || []).slice(0, 40) };
 }
-// Only a claim that a player will move counts. Opinion, denials, contract talk and the club's own announcements do not.
-export const counts = (r, p) => !p.done && !p.denied && !r.opinion && p.stage !== 'Contract talks' && r.origin !== 'Leeds United (official)';
+// Only a claim that a player will move counts. Opinion, denials, contract talk, loan players staying for good and the club's own announcements do not.
+export const counts = (r, p) => !p.done && p.dir !== 'stay' && !p.denied && !r.opinion && p.stage !== 'Contract talks' && r.origin !== 'Leeds United (official)';

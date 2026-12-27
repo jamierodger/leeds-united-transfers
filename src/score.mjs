@@ -2,6 +2,7 @@
 // Heat: how much it is being reported right now, compared with three days ago.
 import { reliability, squadNo, norm, isContract } from './extract.mjs';
 import { ageOn } from './players.mjs';
+import { instagramFor } from './socials.mjs';
 const DAY = 864e5, HALF = 3 * DAY;
 const weight = r => reliability(r.origin) * (r.origin === r.source ? 1 : 0.92) * (r.opinion ? 0.3 : 1);
 export function credibility(reports) {
@@ -41,7 +42,7 @@ export function build(state, now) {
     }
     for (const r of reps) if (r.club) tally[r.club] = (tally[r.club] || 0) + weight(r);
     const order = ['Confirmed', 'Reported done', 'Medical', 'Deal agreed', 'Bid', 'Contract talks', 'Talks', 'Interest'], recent = reps.filter(r => new Date(reps[0].date) - new Date(r.date) < 14 * DAY);
-    return { id, name: info.name, done, dir: reps[0].dir, no: reps[0].dir === 'out' ? squadNo(info.name) : null, clubs: reps[0].dir === 'in' && info.club && !/^Leeds/i.test(info.club) ? [info.club] : Object.entries(tally).sort((a, b) => b[1] - a[1]).slice(0, 2).map(x => x[0]),
+    return { id, name: info.name, done, dir: reps[0].dir, no: reps[0].dir !== 'in' ? squadNo(info.name) : null, ...(reps[0].dir === 'stay' && { loanFrom: reps[0].club }), clubs: reps[0].dir === 'in' && info.club && !/^Leeds/i.test(info.club) ? [info.club] : Object.entries(tally).sort((a, b) => b[1] - a[1]).slice(0, 2).map(x => x[0]),
       age: ageOn(info.dob, now), pos: info.pos || null, stats: info.stats || null, wiki: info.wiki || null, verified: !!info.wiki || !!info.known,
       stage: order.find(s => (recent.some(r => !r.opinion) ? recent.filter(r => !r.opinion) : recent).some(r => r.stage === s)),
       firm: reps[0].dir === 'in' && info.club && !/^Leeds/i.test(info.club) ? [info.club] : [...new Set(reps.filter(r => r.club && !r.opinion).map(r => r.club))].slice(0, 3), cred: credibility(reps), ...heat(reps, now), first: reps.at(-1).date, last: reps[0].date,
@@ -49,7 +50,7 @@ export function build(state, now) {
   }).filter(Boolean).sort((a, b) => b.heat - a.heat);
   const news = state.reports.filter(r => !r.players.length || isContract(r)).sort((a, b) => b.date.localeCompare(a.date)).slice(0, 150).map(({ title, url, source, origin, date, category, players }) => ({ title, url, source, origin, date, category, ...(isContract({ title, url }) && { contract: true }), ...(players.length && { who: players.map(p => p.id) }) }));
   const squad = Object.entries(state.book || {}).filter(([, e]) => e.status !== 'left').map(([k, e]) => { const i = state.players[e.id] || Object.values(state.players).find(p => norm(p.name) === k) || {};
-    return { name: e.name, no: e.status === 'here' ? e.no : null, pos: e.pos, out: e.status === 'loan-out', club: e.club, until: e.until, loanFrom: e.loanFrom, age: ageOn(i.dob, now), stats: i.stats || null, wiki: i.wiki || null, link: players.find(p => norm(p.name) === norm(i.name || e.name))?.id || null }; })
+    return { name: e.name, no: e.status === 'here' ? e.no : null, pos: e.pos, out: e.status === 'loan-out', club: e.club, until: e.until, loanFrom: e.loanFrom, age: ageOn(i.dob, now), stats: i.stats || null, wiki: i.wiki || null, ig: instagramFor(e, state, now), link: players.find(p => norm(p.name) === norm(i.name || e.name))?.id || null }; })
     .sort((a, b) => (a.no ?? 999) - (b.no ?? 999) || a.name.localeCompare(b.name));
   return { squad, moves: (state.moves || []).slice(0, 15), updated: state.updated, seeded: !!state.seeded, players, news, sources: state.sources };
 }
