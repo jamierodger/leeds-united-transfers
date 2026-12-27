@@ -2,12 +2,13 @@
 // Opinion pieces are left out, and a second model checks each point against its own stories.
 // Points that mention a name or number missing from the stories they cite are thrown away.
 import { norm, isOpinion } from './extract.mjs';
+const CHAT = new Set(['opinion', 'chat', 'if']);
 const URL_AI = process.env.AI_URL || 'https://leeds-united-transfers.jamierodger-1.workers.dev/ai/brief', DAY = 864e5;
-const deny = p => p.cred.why.some(w => /denied/.test(w)) ? '. Someone involved has denied it or played it down' : '';
+const deny = p => p.cred.why.some(w => /denied|no plan|staying where|going to another/.test(w)) ? '. Someone involved has denied it or played it down' : '';
 export function briefInput(data, now, gist = new Map()) {
   // Injuries and fixtures are left out on purpose: the app shows those itself, straight from the clubs.
-  const all = [...data.news.filter(n => !['Injuries and team news', 'Matches'].includes(n.category)), ...data.players.filter(p => !p.done).flatMap(p => p.reports.map(r => ({ ...r, category: 'Transfer link', about: p.dir === 'stay' ? `${p.name} is ALREADY at Leeds, on loan from ${p.loanFrom}. The story is about making that move permanent, so do not say he may join or leave. Rumour strength: ${p.cred.label}${deny(p)}` : p.dir === 'in' ? `${p.name} does NOT play for Leeds. Leeds may sign him${p.firm?.[0] ? ' from ' + p.firm[0] : ''}. Rumour strength: ${p.cred.label}${deny(p)}` : `${p.name} IS a Leeds player. The story is about his future. ${p.firm?.length ? 'Linked with ' + p.firm.join(' and ') : 'No buying club has been named, so do not name one'}. Rumour strength: ${p.cred.label}${deny(p)}` })))];
-  const uniq = [...new Map(all.filter(x => !isOpinion(x)).map(x => [x.url, x])).values()].sort((a, b) => b.date.localeCompare(a.date)), day = uniq.filter(x => now - new Date(x.date) < DAY), pick = (day.length >= 16 ? day : uniq.filter(x => now - new Date(x.date) < 2 * DAY)).slice(0, 45);
+  const all = [...data.news.filter(n => !['Injuries and team news', 'Matches', 'Premier League'].includes(n.category)), ...data.players.filter(p => !p.done).flatMap(p => p.reports.map(r => ({ ...r, category: 'Transfer link', about: p.dir === 'stay' ? `${p.name} is ALREADY at Leeds, on loan from ${p.loanFrom}. The story is about making that move permanent, so do not say he may join or leave. Rumour strength: ${p.cred.label}${deny(p)}` : p.dir === 'in' ? `${p.name} does NOT play for Leeds. Leeds may sign him${p.firm?.[0] ? ' from ' + p.firm[0] : ''}. Rumour strength: ${p.cred.label}${deny(p)}` : `${p.name} IS a Leeds player. The story is about his future. ${p.firm?.length ? 'Linked with ' + p.firm.join(' and ') : 'No buying club has been named, so do not name one'}. Rumour strength: ${p.cred.label}${deny(p)}` })).map(x => x.note ? { ...x, about: `${x.about}. ${x.note}` } : x))];
+  const uniq = [...new Map(all.filter(x => !isOpinion(x) && !CHAT.has(x.kind)).map(x => [x.url, x])).values()].sort((a, b) => b.date.localeCompare(a.date)), day = uniq.filter(x => now - new Date(x.date) < DAY), pick = (day.length >= 16 ? day : uniq.filter(x => now - new Date(x.date) < 2 * DAY)).slice(0, 45);
   // Transfer stories first, and all the stories about one player together, so the AI can merge them.
   const first = new Map(); pick.forEach((x, i) => { const k = x.about || x.url; if (!first.has(k)) first.set(k, i); });
   pick.sort((a, b) => !!b.about - !!a.about || first.get(a.about || a.url) - first.get(b.about || b.url));
@@ -68,12 +69,16 @@ async function token(f) {
   const { ACTIONS_ID_TOKEN_REQUEST_URL: u, ACTIONS_ID_TOKEN_REQUEST_TOKEN: t } = process.env; if (!u || !t) return null;
   const r = await f(u + '&audience=leeds-tracker', { headers: { authorization: 'Bearer ' + t } }); if (!r.ok) throw new Error('GitHub token ' + r.status); return (await r.json()).value;
 }
+export async function asker(f = fetch) {
+  const t = await token(f); if (!t) return null;
+  return async (messages, backup = false) => { const r = await f(URL_AI, { method: 'POST', headers: { authorization: 'Bearer ' + t, 'content-type': 'application/json' }, body: JSON.stringify({ messages, backup }), signal: AbortSignal.timeout(120000) }); if (!r.ok) throw new Error(`answered ${r.status} ${(await r.text()).slice(0, 120)}`); return (await r.json()).text; };
+}
+export const corrections = async (f = fetch) => { const r = await f(URL_AI.replace(/\/brief$/, '/lessons'), { signal: AbortSignal.timeout(15000) }); if (!r.ok) throw new Error('answered ' + r.status); const j = await r.json(); return Array.isArray(j) ? j : []; };
 export async function writeBrief(state, data, { f = fetch, now = Date.now(), log = console.log, gist } = {}) {
-  const rivals = rivalsOf(data), stories = briefInput(data, now, gist), key = 'v9|' + stories.map(s => s.title).join('|');
+  const rivals = rivalsOf(data), stories = briefInput(data, now, gist), key = 'v10|' + stories.map(s => s.title).join('|');
   if (stories.length < 4) return;
   if (state.brief?.key === key && now - new Date(state.brief.at) < 12 * 36e5) return;
-  const t = await token(f); if (!t) return log('  AI summary: skipped, it only runs on GitHub');
-  const ask = async (messages, backup) => { const r = await f(URL_AI, { method: 'POST', headers: { authorization: 'Bearer ' + t, 'content-type': 'application/json' }, body: JSON.stringify({ messages, backup }), signal: AbortSignal.timeout(120000) }); if (!r.ok) throw new Error(`answered ${r.status} ${(await r.text()).slice(0, 120)}`); return (await r.json()).text; };
+  const ask = await asker(f); if (!ask) return log('  AI summary: skipped, it only runs on GitHub');
   for (let go = 0; go < 2; go++) try {
     const b = parseBrief(await ask(prompt(stories, rivals), go > 0), stories, rivals, data.squad); if (b.dropped.length) log('  AI points rejected: ' + b.dropped.join(' | '));
     // The other model checks first. If neither can check, nothing new is shown.

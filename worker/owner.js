@@ -7,6 +7,17 @@ const sha = async s => [...new Uint8Array(await crypto.subtle.digest('SHA-256', 
 export const tagOf = env => sha('owner:' + env.OWNER_KEY); // marks alerts as belonging to the current passphrase
 const ask = (env, path, body) => env.ALERTS.get(env.ALERTS.idFromName('all')).fetch('https://alerts.local/owner/' + path, { method: 'POST', body: JSON.stringify(body) });
 const cookie = (v, age) => ({ 'set-cookie': `${COOKIE}=${v}; Path=/owner; Max-Age=${age}; HttpOnly; Secure; SameSite=Strict` });
+// Corrections to how stories are sorted. Read by the collector at /ai/lessons. They hold only a story's address, headline and the fix.
+export const SORTS = ['Transfer talk', 'Matches', 'Injuries and team news', 'Players', 'Manager and staff', 'Stadium', 'Ownership and money', 'Women and academy', 'Fans and community', 'Premier League', 'Other club news'];
+export async function lessons(env) { return (await env.FEEDBACK.prepare('SELECT url, title, topic, flag, at FROM lessons ORDER BY at DESC LIMIT 500').all().catch(e => { if (/no such table/i.test(e.message)) return { results: [] }; throw e; })).results; }
+const fixed = async env => Object.fromEntries((await lessons(env)).slice(0, 100).map(({ url, topic, flag }) => [url, { topic, flag }]));
+async function sortStory(env, b) {
+  const web = u => { try { return /^https?:$/.test(new URL(u).protocol) && u.length < 600; } catch { return false; } };
+  if (typeof b.url !== 'string' || !web(b.url) || typeof b.title !== 'string' || !b.title.trim() || b.title.length > 400 || !(SORTS.includes(b.topic) || ['notlink', 'misleading'].includes(b.flag))) return null;
+  await env.FEEDBACK.prepare('CREATE TABLE IF NOT EXISTS lessons (url TEXT PRIMARY KEY, title TEXT, topic TEXT, flag TEXT, at TEXT)').run();
+  await env.FEEDBACK.prepare('INSERT INTO lessons (url, title, topic, flag, at) VALUES (?, ?, ?, ?, ?) ON CONFLICT(url) DO UPDATE SET topic = COALESCE(excluded.topic, topic), flag = COALESCE(excluded.flag, flag), at = excluded.at').bind(b.url, b.title.trim(), SORTS.includes(b.topic) ? b.topic : null, b.topic ? null : b.flag, new Date().toISOString()).run();
+  return { fixed: await fixed(env) };
+}
 export async function owner(req, env) {
   const u = new URL(req.url), path = u.pathname.slice('/owner/'.length), post = req.method === 'POST';
   if (!post && req.method !== 'GET') return reply({ error: 'Not allowed' }, 405);
@@ -23,7 +34,8 @@ export async function owner(req, env) {
   const who = hash ? await ask(env, 'who', { hash }).then(r => r.json()) : null;
   if (!who?.ok) return reply({ error: 'Sign in first' }, 401);
   if (path === 'logout' && post) { await ask(env, 'logout', { hash }); return reply({ in: false }, 200, cookie('', 0)); }
-  if (path === 'messages' && !post) { const r = await env.FEEDBACK.prepare('SELECT id, at, message, read FROM feedback ORDER BY id DESC LIMIT 200').all(), n = await env.FEEDBACK.prepare('SELECT COUNT(*) AS n FROM feedback WHERE read = 0').first(); return reply({ messages: r.results, unread: n.n, phones: who.phones, league: await names(env).catch(() => null) }); }
+  if (path === 'messages' && !post) { const r = await env.FEEDBACK.prepare('SELECT id, at, message, read FROM feedback ORDER BY id DESC LIMIT 200').all(), n = await env.FEEDBACK.prepare('SELECT COUNT(*) AS n FROM feedback WHERE read = 0').first(); return reply({ messages: r.results, unread: n.n, phones: who.phones, league: await names(env).catch(() => null), fixed: await fixed(env).catch(() => ({})) }); }
+  if (path === 'sort' && post) { const r = await sortStory(env, b); return r ? reply(r) : reply({ error: 'Not understood' }, 400); }
   if (path === 'name' && post) return Number.isInteger(b.n) && b.do === 'remove' ? removeName(env, b.n) : reply({ error: 'Not understood' }, 400);
   if (path === 'message' && post) {
     const id = Number.isInteger(b.id) ? b.id : 0, q = { read: 'UPDATE feedback SET read = 1 WHERE id = ?', unread: 'UPDATE feedback SET read = 0 WHERE id = ?', delete: 'DELETE FROM feedback WHERE id = ?', all: 'UPDATE feedback SET read = 1 WHERE id <= ?' }[b.do];

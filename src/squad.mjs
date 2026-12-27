@@ -40,6 +40,9 @@ export function updateSquad(state, { page = null, wiki = null, now = Date.now(),
     if (first) return;
     state.moves.unshift({ name: e.name, type, club: x.club ?? x.loanFrom ?? null, date: new Date(date).toISOString(), by }); log(`★ ${e.name}: ${type}${e.club ? ' (' + e.club + ')' : ''}, from ${by.join(' and ')}`);
   };
+  // Missing from the squad pages is not proof of leaving: an injured player can be left off. If his own Wikipedia page still says Leeds, he stays.
+  const still = (k, e) => { const i = state.players?.[e.id] || Object.values(state.players || {}).find(p => key(p.name) === k); return /^Leeds United/i.test(i?.club || '') || /^Leeds United/i.test(i?.parent || ''); };
+  for (const m of [...(state.moves || [])]) { const k = key(m.name), e = book[k]; if (m.type === 'left' && !m.club && e?.status === 'left' && (m.by || []).every(b => /squad page|Wikipedia/.test(b)) && now - new Date(m.date) < 30 * DAY && still(k, e)) { e.status = 'here'; e.club = null; e.since = now; delete e.gone; delete e.gap; state.moves.splice(state.moves.indexOf(m), 1); log(`  ${e.name} put back in the squad: no club has announced him, and his page still says Leeds`); } }
   // 1. Completed deals in the news.
   const deals = new Map();
   for (const r of state.reports || []) for (const p of r.players) {
@@ -64,7 +67,7 @@ export function updateSquad(state, { page = null, wiki = null, now = Date.now(),
       if (fresh(e)) continue;
       const w = W?.get(k); e.gone ??= now;
       if (w?.status === 'loan-out') change(k, e.name, 'loaned', 'loan-out', ['Wikipedia', 'the official squad page'], { club: w.club, until: w.until });
-      else if (W ? !w && now - e.gone >= 2 * DAY : now - e.gone >= 7 * DAY && (e.onPage || !e.onWiki)) change(k, e.name, 'left', 'left', ['the official squad page']);
+      else if (!still(k, e) && (W ? !w && now - e.gone >= 2 * DAY : now - e.gone >= 7 * DAY && (e.onPage || !e.onWiki))) change(k, e.name, 'left', 'left', ['the official squad page']);
     }
   }
   // 3. Wikipedia fills in numbers, positions and loan clubs. On its own it can end a loan, but never adds a player.
@@ -78,7 +81,7 @@ export function updateSquad(state, { page = null, wiki = null, now = Date.now(),
     for (const [k, e] of Object.entries(book)) {
       if (e.status === 'here' && used.has(e.no) && W.get(k)?.no !== e.no) e.no = null; // number has passed to someone else
       if (!loans || e.status !== 'loan-out' || W.get(k)?.status === 'loan-out' || fresh(e)) { delete e.gap; continue; }
-      e.gap ??= now; if (now - e.gap >= 2 * DAY) W.has(k) ? change(k, e.name, 'returned', 'here', ['Wikipedia']) : change(k, e.name, 'left', 'left', ['Wikipedia']);
+      e.gap ??= now; if (now - e.gap >= 2 * DAY) { if (W.has(k)) change(k, e.name, 'returned', 'here', ['Wikipedia']); else if (!still(k, e)) change(k, e.name, 'left', 'left', ['Wikipedia']); }
     }
   }
   for (const [k, e] of Object.entries(book)) if (e.status === 'left' && now - e.since > 90 * DAY) delete book[k];

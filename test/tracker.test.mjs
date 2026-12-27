@@ -1,6 +1,8 @@
 import test from 'node:test'; import assert from 'node:assert/strict';
 import { parseFeed, robotsAllows } from '../src/feeds.mjs';
-import { clubFor, isContract, categorise, namesIn, isTransferStory, subjects, isOpinion, inSquad, squad, squadNo, doneDir, reliability } from '../src/extract.mjs';
+import { clubFor, isContract, namesIn, isTransferStory, subjects, isOpinion, inSquad, squad, squadNo, doneDir, reliability } from '../src/extract.mjs';
+import { topicFor } from '../src/topics.mjs';
+const categorise = i => topicFor({ desc: '', body: '', tags: [], ...i }).topic;
 import { parseInfobox, ageOn, wikiApi, lookupPages } from '../src/players.mjs';
 import { credibility, heat, build } from '../src/score.mjs';
 import { updateSquad, parseWikiSquad } from '../src/squad.mjs';
@@ -120,7 +122,7 @@ test('real headlines from 24 December: match talk is not transfer talk', () => {
     ['Calvert-Lewin grabs late winner to deny Ipswich', 'https://g.co/football/2026/dec/05/leeds-ipswich-premier-league-match-report'], ['Tarik Muharemovic: ‘Dad is at every Leeds game. I sometimes hear him shouting from the stands’', 'https://g.co/football/2026/nov/27/tarik-muharemovic-leeds-bosnia-dad-parents'], ['What Daniel Farke said on Leeds United injury news, Ilia Gruev and contract', 'https://l.co/sport/x-1']];
   const yes = [['Leeds attacker wanted on loan ASAP in January - report', M + 'transfers/lukas-nmecha-wanted'], ['Player keen on leaving Leeds United – Whites renewal makes loan easier', 'https://sportwitness.co.uk/player-keen'], ["'Emergency brake' can be pulled so player escapes Leeds United in January", 'https://sportwitness.co.uk/emergency-brake'], ['Player’s friend confirms interest from Leeds United, Qatar and Saudi Arabia', 'https://sportwitness.co.uk/players-friend'], ['Leeds United midfielder permitted to speak to rival clubs next week amid January transfer window', 'https://l.co/a']];
   for (const [title, url] of no) assert.equal(isTransferStory({ title, url }), false, title); for (const [title, url] of yes) assert.equal(isTransferStory({ title, url }), true, title);
-  assert.equal(categorise({ title: 'Five players risk ban ahead of MKM Stadium clash', url: 'https://y.co/1' }), 'Other club news');
+  assert.equal(categorise({ title: 'Five players risk ban ahead of MKM Stadium clash', url: 'https://y.co/1' }), 'Injuries and team news');
   assert.ok(isOpinion({ title: 'Jones can only laugh at Neville’s tongue-in-cheek Man United transfer hint' }));
   assert.deepEqual(namesIn('Whereas Muharemovic was good. Should Nico Elvedi start?'), ['Nico Elvedi']);
 });

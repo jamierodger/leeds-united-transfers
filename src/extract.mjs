@@ -8,13 +8,19 @@ export const slug = s => norm(s).replace(/ /g, '-');
 const esc = s => s.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
 const word = s => new RegExp(`(?<![\\p{L}\\d])${esc(s)}(?![\\p{L}\\d])`, 'gu');
 const clubs = load('clubs.json').map(c => { const a = c.split('|'); return { name: a[0], res: a.map(word) }; });
+export const clubNames = load('clubs.json').flatMap(c => c.split('|'));
 const cited = sources.cited.map(c => ({ ...c, re: new RegExp(c.match) }));
 
-export const TRANSFER = /\b(transfers?|sign(?:s|ed|ing)?|loan(?:ed|s)?|bids?|offers?|move|swoop|target(?:s|ed|ing)?|linked|links|interest(?:ed)?|talks|want(?:s|ed)?|keen|eye(?:s|d|ing)?|pursuit|exit|depart(?:s|ure)?|leav(?:e|es|ing)|join(?:s|ed)?|deal|fee|contract|renewal|sell|sale|buy|release clause|medical|approach|contact made|return)\b/i;
+export const TRANSFER = /\b(transfers?|sign(?:s|ed|ing)?|loan(?:ed|s)?|bids?|offers?|move|swoop|target(?:s|ed|ing)?|linked|links|interest(?:ed)?|talks|want(?:s|ed)?|keen|eye(?:s|d|ing)?|pursuit|exit|depart(?:s|ure)?|leav(?:e|es|ing)|join(?:s|ed)?|deal|fee|contract|renewal|sell|sale|buy|release clause|medical|approach|contact made|return|radar|scouts?|scouted|keeping (?:close )?tabs|tracking|monitor(?:s|ed|ing)?|shortlist(?:ed)?|admirers?|in the (?:race|hunt)|race (?:for|to sign)|checked on)\b/i;
 // A story counts as transfer talk only if its headline or address says so. Words like "offer" or "move" in a match report do not.
-const HEADLINE = /\btransfers?\b|\bsign(?:s|ing|ings)?\b|\bloan(?:ed)?\b|\bbids?\b|\bswoop\b|\btarget(?:s|ed|ing)?\b|\blinked\b|\binterest(?:ed)? (?:in|from)\b|\bpursuit\b|\bexit\b|\bleav(?:e|es|ing) (?:Leeds|Elland Road)\b|\bescapes? Leeds\b|\basking price\b|\brelease clause\b|\bsell(?:ing)?\b|\benquir|\bmedical\b(?! (?:staff|team|department))|\bjanuary (?:window|deal|move|exit)|\b(?:stay|speak|talk) to (?:rival )?clubs\b|\bin talks\b|\bset sights on\b/i;
+const HEADLINE = /\btransfers?\b|\bsign(?:s|ing|ings)?\b|\bloan(?:ed)?\b|\bbids?\b|\bswoop\b|\btarget(?:s|ed|ing)?\b|\blinked\b|\binterest(?:ed)? (?:in|from)\b|\bpursuit\b|\bexit\b|\bleav(?:e|es|ing) (?:Leeds|Elland Road)\b|\bescapes? Leeds\b|\basking price\b|\brelease clause\b|\bsell(?:ing)?\b|\benquir|\bmedical\b(?! (?:staff|team|department))|\bjanuary (?:window|deal|move|exit)|\b(?:stay|speak|talk) to (?:rival )?clubs\b|\bin talks\b|\bset sights on\b|\bsounded out\b|\bsniff(?:s|ing)? around\b|\b(?:on|off) (?:the|Leeds['’]?s?|their) radar\b|\brace (?:for|to sign)\b|\bin the hunt for\b|\bprepar(?:e|ing) (?:a )?move\b|\b(?:could|may|might|to|will|set to|wants to) leave\b(?! (?:the pitch|his mark|out|behind))|\bconsider\b.{0,25}\bmove\b|\bcontract talks\b/i;
 const NOT_STORY = /\/(?:match|injuries|finance|opinion|next-manager)\/|match-report|\/videos?\//i;
-export const isTransferStory = item => !NOT_STORY.test(item.url) && !/\b(?:predicted|player ratings|line-?ups?|team news|injury news|how to watch|tickets?)\b/i.test(item.title) && (/\/transfers?(?:-talk)?\//.test(item.url) || HEADLINE.test(item.title));
+const FALSE_FRIEND = /\b(?:cup|europe(?:an)?|champions league|carabao|group|early|world cup) exit\b|\bsteward['’]?s['’]? enquir\w*|\bin (?:an? )?bid to\b|\btakes? (?:a )?swipe\b|\bsigns? off\b|\bsign of\b|\bsigned (?:shirts?|ball)|\bon target\b|\btarget (?:man|practice)\b/gi;
+const plainTitle = item => item.title.replace(FALSE_FRIEND, ' ');
+// An address filed under "transfers" is not enough: some sites file everything there. The headline or address must also talk about a move.
+const SLUG = /-(?:transfers?|sign(?:s|ing|ings)?|loan|bids?|swoop|targets?|linked|exit|sale|sell|enquiry|medical|clause|contract|talks|deal|pursuit|replacement)(?:-|$|\/)|-january-(?:window|move)/i;
+const slugTalk = item => { const s = new URL(item.url).pathname.replace(/^.*\/(?=[^/]+\/?$)/, '-').replace(/-cup-exit|-in-a?-?bid-to/g, ''); return SLUG.test(s) || TRANSFER.test(s.replace(/-/g, ' ')); };
+export const isTransferStory = item => !NOT_STORY.test(item.url) && !/\b(?:predicted|player ratings|line-?ups?|team news|injury news|recap|as it happened|how to watch|tickets?)\b/i.test(item.title) && ((/\/transfers?(?:-talk)?\//.test(item.url) && (slugTalk(item) || TRANSFER.test(plainTitle(item)))) || HEADLINE.test(plainTitle(item)));
 // "Everything Farke said: transfers, Smith and Jones" lists what came up. Being on that list is not a transfer link:
 // some sentence about the player himself has to talk about a move.
 const LISTS = /[^,]+, [^,]+(?:,| and | & )|\b(?:and|&)\b/;
@@ -25,36 +31,26 @@ export const moveProof = (item, near) => near.some(x => norm(x) !== norm(item.ti
 const GOING_BACK = /\brecall|\bcut short\b|\bterminat|\bescapes?\b|\bearly return\b|\bbreak clause\b|\bemergency brake\b|\bsent? back\b|\breturns? to (?!Leeds|Elland)|\bend(?:s|ing)? (?:his |the )?loan\b/i;
 export const mayStay = (item, near) => !GOING_BACK.test(item.title) && near.some(x => PERM.test(x));
 const LEEDS = /\bLeeds\b|\bLUFC\b|\bElland Road\b/;
-const RULES = [
-  ['Stadium', /\bstadium (?:plans?|expansion|redevelopment|work|project|update|news|capacity|vote|funding)|(?:new|west|expand\w*|redevelop\w*) (?:stadium|stand)\b|elland road (?:expansion|redevelopment|plans|work|capacity)|planning (?:permission|application|committee)|capacity (?:increase|boost)/i],
-  ['Ownership and money', /\b49ers\b|owners?(?:hip)?\b|invest(?:or|ment|s)|takeover|\bstake\b|chairman|marathe|\bPSR\b|\bprofit|\bfinanc|\baccounts\b|sponsor|\bboard\b/i],
-  ['Manager and staff', /farke.{0,40}(?:contract|future|sack|job|deal)|(?:contract|future).{0,30}farke|sporting director|new coach|head of recruitment/i],
-  ['Injuries and team news', /injur|team news|doubt(?:s|ful)|ruled out|fitness|predicted (?:xi|line)|line-?ups?|training/i],
-  ['Women and academy', /\bwomen\b|under-?(?:18|21)s?|\bU(?:18|21)s?\b|academy/i],
-  ['Matches', /\bvs?\b|match|ratings|\d-\d|preview|prediction|boxing day|verdict/i]
-];
 // Contract stories: new deals, renewals, expiries and players free to talk to other clubs. A tag, so they keep their main topic too.
 const CONTRACT = /\bcontract(?:s|ual)?\b|\bnew (?:deal|terms)\b|\brenewals?\b|\bextends? (?:his|her)? ?(?:stay|deal)\b|\bpre-?contract\b|\bfree agents?\b|\bout of contract\b|\b(?:speak|talk) to (?:\w+ )?clubs\b|\bcommits? (?:his )?future\b/i;
 export const isContract = r => CONTRACT.test(r.title) || /-contract(?:-|$|\/)/.test(r.url);
-export function categorise(item) {
-  const t = item.title;
-  if (/\bwomen/i.test(t) || /\bwomen/i.test(item.url)) return 'Women and academy';
-  if (isTransferStory(item) || (/\btransfer window\b/i.test(t))) return 'Transfer talk';
-  return RULES.find(([, re]) => re.test(t))?.[0] ?? (/\/finance\//.test(item.url) ? 'Ownership and money' : 'Other club news');
-}
-export const aboutLeeds = (item, src) => src.leedsOnly || LEEDS.test(item.title) || LEEDS.test(item.desc) || item.tags.some(t => LEEDS.test(t));
+// strict: a feed of local or national news, where "Leeds" usually means the city. noise: adverts dressed up as stories.
+const CLUB = /\bLeeds United\b|\bLUFC\b|\bElland Road\b/, NOISE = /^watch .{0,90}\b(?:free|live streams?|tv channels?)\b|\blive streams?\b|\bhow to watch\b|\b(?:free bets?|betting (?:tips|offers?)|bet builder|promo code|sign-up offer)\b/i;
+export const isNoise = item => NOISE.test(item.title);
+export const aboutLeeds = (item, src) => !isNoise(item) && (src.leedsOnly || (src.strict ? CLUB.test(item.title) || CLUB.test(item.desc) : LEEDS.test(item.title) || LEEDS.test(item.desc) || item.tags.some(t => LEEDS.test(t))));
+export const namesClub = item => LEEDS.test(item.title) || /\bWhites\b|\bFarke\b/.test(item.title) || squad.players.some(p => has(norm(item.title), surname(p)));
 
-const STOP = new Set('should whereas having did does has have is was were are although despite since because given like amid only even still both another also yes no so now then there here that this these those it he she they we you if unlike without between under over again once let the a an and but for if in on at of to from with as after before when while why how what who will would could his her their our new old former leeds united whites elland road premier league championship bundesliga serie ligue la liga world cup fa efl club football sport sports news transfer transfers january february march april may june july august september october november december monday tuesday wednesday thursday friday saturday sunday england english german germany french france spanish spain italian italy portuguese portugal dutch brazilian striker winger midfielder defender goalkeeper forward attacker star boss manager head coach daniel-farke meanwhile however according report reports reportedly opinion view verdict exclusive latest live city town rovers albion wanderers county fc afc athletic real president sporting director champions europa conference international saudi arabia qatar yorkshire evening post christmas fans'.split(' '));
+const STOP = new Set('besides alongside israel israeli ajax brazil argentina scotland wales ireland swedish norwegian danish belgian moroccan nigerian what why today now should whereas having did does has have is was were are although despite since because given like amid only even still both another also yes no so now then there here that this these those it he she they we you if unlike without between under over again once let the a an and but for if in on at of to from with as after before when while why how what who will would could his her their our new old former leeds united whites elland road premier league championship bundesliga serie ligue la liga world cup fa efl club football sport sports news transfer transfers january february march april may june july august september october november december monday tuesday wednesday thursday friday saturday sunday england english german germany french france spanish spain italian italy portuguese portugal dutch brazilian striker winger midfielder defender goalkeeper forward attacker star boss manager head coach daniel-farke meanwhile however according report reports reportedly opinion view verdict exclusive latest live city town rovers albion wanderers county fc afc athletic real president sporting director champions europa conference international saudi arabia qatar yorkshire evening post christmas fans'.split(' '));
 const NAME = /\p{Lu}[\p{L}'’-]+(?:\s+(?:(?:de|van|der|den|el|al|da|dos|di|la|le|von|ter)\s+)*\p{Lu}[\p{L}'’-]+){1,3}/gu;
 const isClubText = s => clubs.some(c => c.res.some(r => (r.lastIndex = 0, r.test(s))));
 const bare = w => w.toLowerCase().replace(/[’']s?$/, '');
 export function namesIn(text) {
   const out = [];
-  for (const [m] of text.matchAll(NAME)) {
+  for (const [m] of text.replace(/['’]s\s+(?=\p{Lu})/gu, "'s, ").matchAll(NAME)) {
     let w = m.split(/\s+/).map(x => x.replace(/[’']s?$/, ''));
     while (w.length && STOP.has(bare(w[0]))) w.shift();
     while (w.length && STOP.has(bare(w.at(-1)))) w.pop();
-    if (w.length < 2 || w.some(x => STOP.has(bare(x)))) continue;
+    if (w.length < 2 || w.some(x => STOP.has(bare(x)) || (x.length > 3 && x === x.toUpperCase()))) continue;
     const n = w.join(' ');
     if (!isClubText(n) && !cited.some(c => c.re.test(n))) out.push(n);
   }
@@ -73,47 +69,62 @@ const surname = n => { const w = norm(n).split(' '); return w.slice(1).join(' ')
 const has = (text, s) => ` ${text} `.includes(` ${s} `);
 export const sentences = t => t.split(/(?<=[.!?])\s+(?=\p{Lu}|['‘“"])/u);
 
+// Names used only to compare ("a better record than Lamine Yamal", "like Raphinha") are not what the story is about.
+const COMPARED = n => new RegExp(`(?:\\b(?:than|like|only|alongside|such as|similar to|compared (?:to|with)|behind|the next|ahead of|replac(?:e|ing))\\s+(?:\\p{L}+\\s+){0,2}?)${esc(n)}`, 'iu');
+// Players known by one name ("Richarlison"): in the address, and written with a capital several times in the text.
+const mononyms = item => { const path = norm(decodeURIComponent(new URL(item.url).pathname.split('/').filter(Boolean).pop() || '')).split(' '), text = `${item.desc} ${item.body}`;
+  return [...new Set(path)].filter(w => w.length > 5 && !STOP.has(w)).map(w => w[0].toUpperCase() + w.slice(1)).filter(w => (text.match(new RegExp(`(?<!\\p{Lu}[\\p{L}'’-]+ )(?<![\\p{L}])${w}(?![\\p{L}]| \\p{Lu})`, 'gu')) || []).length >= 3 && !new RegExp(`(?<![\\p{L}])${w.toLowerCase()}(?![\\p{L}])`, 'u').test(text) && !isClubText(w) && !cited.some(c => c.re.test(w))); };
 // Candidate subjects, best first. known = names already tracked, so "Nmecha wanted" works on its own.
 export function subjects(item, known = []) {
-  const T = norm(item.title), D = norm(item.desc), U = norm(new URL(item.url).pathname), B = norm(item.body.slice(0, 2500)), G = item.tags.map(norm);
+  const slugged = norm(new URL(item.url).pathname), T = norm(item.title), D = norm(item.desc), U = slugged, body = item.body.slice(0, 5000), B = norm(body.slice(0, 2500)), G = item.tags.map(norm);
   const all = new Map();
-  for (const n of [...namesIn(item.title), ...namesIn(item.desc), ...namesIn(item.body.slice(0, 2500)), ...item.tags.filter(t => /^\p{Lu}\S+ (?:\S+ )?\p{Lu}\S+$/u.test(t)).flatMap(namesIn), ...known, ...squad.players]) {
+  for (const n of [...namesIn(item.title), ...namesIn(item.desc), ...namesIn(body.slice(0, 2500)), ...item.tags.filter(t => /^\p{Lu}\S+ (?:\S+ )?\p{Lu}\S+$/u.test(t)).flatMap(namesIn), ...mononyms(item), ...known, ...squad.players]) {
     const a = alias(n), k = norm(a); if (!all.has(k) && !ignored.has(k)) all.set(k, a);
   }
-  const res = [];
+  const res = [], lines = sentences([item.title, item.desc, body].join('. '));
   for (const [k, name] of all) {
     const s = surname(name), full = has(T, k) || has(D, k) || has(U, k) || has(B, k) || G.includes(k);
-    const rare = s.length > 4 && !['james', 'wilson', 'joseph', 'johnson', 'smith', 'brown', 'jones', 'williams'].includes(s);
+    const rare = s.length > 4 && !['james', 'wilson', 'joseph', 'johnson', 'smith', 'brown', 'jones', 'williams', 'page', 'young', 'taylor', 'white', 'green', 'king'].includes(s);
     if (!full && !(rare && (has(T, s) || has(U, s)))) continue;
-    const score = (has(T, k) || has(T, s) ? 6 : 0) + (has(U, k) || has(U, s) ? 5 : 0) + (G.includes(k) ? 2 : 0) + (has(D, k) ? 3 : 0) + Math.min(5, ` ${B} `.split(` ${s} `).length - 1);
-    const near = sentences([item.title, item.desc, item.body].join('. ')).filter(x => has(norm(x), s));
-    if (score >= 4 && (near.some(x => TRANSFER.test(x)) || (has(U, s) && TRANSFER.test(item.title)))) res.push({ name, score, near });
+    // Someone else with the same surname: "Danny Mills" is not our Callum Mills.
+    if (!full && [...item.title.matchAll(new RegExp(`(\\p{Lu}[\\p{L}'’-]+)\\s+${esc(name.split(' ').slice(1).join(' ') || name)}(?![\\p{L}])`, 'gu'))].some(m => !STOP.has(bare(m[1])) && !isClubText(m[1]) && norm(m[1]) !== k.split(' ')[0] && k.split(' ').length > 1)) continue;
+    // Someone else with the same surname in this story, such as Daniel James and Lebron James.
+    const near = lines.filter(x => has(norm(x), s)), aside = near.length && near.every(x => COMPARED(name).test(x) || COMPARED(name.split(' ').slice(1).join(' ') || name).test(x));
+    const tied = near.filter(x => x !== item.title && wantedByLeeds([x])).length, first = has(norm(sentences(item.desc)[0] || ''), k) || has(norm(sentences(body)[0] || ''), k), chance = has(T, k) || has(T, s) || has(U, k) || has(U, s);
+    const score = (has(T, k) || has(T, s) ? 6 : 0) + (has(U, k) || has(U, s) ? 5 : 0) + (G.includes(k) ? 2 : 0) + (has(D, k) ? 3 : 0) + Math.min(5, ` ${B} `.split(` ${s} `).length - 1) + (first ? 4 : 0) + Math.min(3, inSquad(name) ? near.filter(x => x !== item.title && HEADLINE.test(x)).length : tied * 2) - (aside && !has(U, k) ? 6 : 0);
+    if (score >= 4 && (near.some(x => TRANSFER.test(x)) || (has(U, s) && TRANSFER.test(item.title)))) res.push({ name, score, near, chance, first });
   }
   const ranked = res.sort((a, b) => b.score - a.score).filter((x, i, a) => !a.slice(0, i).some(y => norm(y.name).includes(norm(x.name)) || norm(x.name).includes(norm(y.name))));
   // Named in the headline or address: those are the subjects. Otherwise accept one clear favourite, if the headline teases a player.
-  const named = ranked.filter(x => has(T, surname(x.name)) || has(U, surname(x.name)));
+  const named = ranked.filter(x => x.chance);
   if (named.length) return named.slice(0, 3);
-  const tease = /\b(?:attacker|striker|forward|midfielder|defender|winger|goalkeeper|keeper|(?:left|right|full|centre)-back|player|star|ace|loanee|target|playmaker)\b/i.test(item.title);
-  return tease && ranked[0] && ranked[0].score >= 1.5 * (ranked[1]?.score ?? 0) ? [ranked[0]] : [];
+  return (isTease(item.title) || (ranked[0]?.first && G.includes(norm(ranked[0].name)) && !namesIn(item.title).some(n => !/Farke/.test(n)))) && ranked[0] && ranked[0].score >= (ranked[0].first && G.includes(norm(ranked[0].name)) ? 1.1 : 1.4) * (ranked[1]?.score ?? 0) ? [ranked[0]] : [];
 }
+export const isTease = t => /\b(?:attacker|striker|forward|midfielder|defender|winger|goalkeeper|keeper|(?:left|right|full|centre)-back|player|star|ace|loanee|target|playmaker|sensation|youngster|teenager|wonderkid|starlet|signing|arrival|figure|man)\b/i.test(t);
 // For someone who is not ours, the text must tie them to Leeds as a possible signing.
-export const wantedByLeeds = near => near.some(x => /\b(?:Leeds|Whites|Farke|Elland Road)\b.{0,90}\b(?:sign|target|interest|want|keen|talks|enquir|pursu|ey(?:e|ing)|link|bid|approach|contact|monitor|track|return|consider|list|offer)|\b(?:sign|target|interest|link|move|talks|bid|join|return)\w*\b.{0,70}\b(?:Leeds|Whites|Elland Road)\b/i.test(x));
+export const wantedByLeeds = near => near.some(x => /\b(?:Leeds|Whites|Farke|Elland Road)\b.{0,90}\b(?:sign|target|interest|want|keen|talks|enquir|pursu|ey(?:e|ing)|link|bid|approach|contact|monitor|track|return|consider|list|offer|scout|radar|tabs|race|hunt|admir|look at|watch)|\b(?:sign|target|interest|link|move|talks|bid|join|return|scouts?|radar|race|hunt|sights)\w*\b.{0,70}\b(?:Leeds|Whites|Elland Road)\b/i.test(x));
 // A club only counts when the words around it are about a move, not about a match.
 const PLAYED = /(?:\b(?:vs?|versus|against|fac(?:e|es|ed|ing)|beat(?:s|ing)?|play(?:s|ed|ing)?|host(?:s|ed|ing)?|take(?:s)? on|taking on|clash with|(?:trip|travel(?:s|ling)?|visit|journey|defeat|loss|lost) to|(?:win|victory) (?:over|at|against)|defeat (?:by|at)|draw (?:with|at)|(?:game|match|display|tie|fixture) (?:at|with|v))\.?)\s+(?:the\s+|\p{Lu}[\p{L}’']+\s+)?$/iu;
+// Where he used to be: "after four years at Wolfsburg", "signed from Udinese".
+const BEFORE = /\b(?:spell|stint|time|years?|seasons?|career|debut|days|academy|teammates?) (?:at|with|for|in)\s+(?:the\s+|\p{L}+\.?\s+)?$|\b(?:former|ex)[- ](?:\p{L}+\s+)?$|\b(?:signed|arrived|joined|came|signing|arrival|switch|move)\b[^.]{0,25}\bfrom\s+(?:\p{L}+\s+)?$/iu;
 const VENUE = /^\s*(?:Park|Road|Stadium|game|match|clash|tie|trip|fixture|test|defeat|win)\b/i;
 const MOVE = /\b(?:join|sign|mov(?:e|ing)|switch|transfer|interest|want|keen|ey(?:e|ing)|target|bid|offer|approach|pursu|link|talks|admir|monitor|track|loan|swap|suitor|consider|future|leav|sell|sale|buy|clause|return|option)/i;
 const TO_THEM = /(?:\bjoin(?:s|ing|ed)?|\bsign(?:s|ed|ing)? for|\b(?:move|switch|transfer|loan|exit|sold|sale|return|moving) to|\b(?:bids?|offers?|interest|approach|enquiry|call) from|\b(?:wanted|targeted|pursued|chased|tracked|monitored|signed|approached|eyed) by|\blinked with(?: an? (?:\p{L}+ )?(?:move|switch) to)?)\s+(?:the\s+|\p{Lu}[\p{L}’']+\s+)?$/iu;
 const THEY_WANT = /^\s+(?:(?:are|have|is|has|were|remain) )?(?:want|keen|ey(?:e|ing)|interested|target|plot|prepar|bid|consider|hold(?:ing)? talks|track|monitor|pursu|hop(?:e|ing) to sign|ready to (?:sign|bid)|made (?:an? )?(?:bid|offer|approach))/i;
 // rivals: teams Leeds have just played or are about to play. They are named in nearly every story, so they need clear proof.
-export function clubFor(item, near, { rivals = [], own = false } = {}) {
+// "Benfica's Jakub Kaminski is another target": that club belongs to someone else.
+export function clubFor(item, near, { rivals = [], own = false, name = '' } = {}) {
+  const other = b => { const m = b.match(/^\s?['’]s (?:\p{Ll}+ ){0,2}(\p{Lu}[\p{L}'’-]+(?: \p{Lu}[\p{L}'’-]+)?)/u); return own && !!m && !has(norm(name), norm(m[1]).split(' ').pop()); };
   const tally = new Map(), add = (text, w) => {
     for (const c of clubs) { const rival = rivals.some(r => norm(r).includes(norm(c.name)) || norm(c.name).includes(norm(r)));
       for (const r of c.res) for (const m of text.matchAll(new RegExp(r.source, r.flags.includes('g') ? r.flags : r.flags + 'g'))) {
         const a = text.slice(Math.max(0, m.index - 80), m.index), b = text.slice(m.index + m[0].length, m.index + m[0].length + 80);
-        if (PLAYED.test(a) || VENUE.test(b)) continue;
+        if (PLAYED.test(a) || VENUE.test(b) || other(b) || (own && BEFORE.test(a))) continue;
         if (rival ? !(TO_THEM.test(a) || THEY_WANT.test(b)) : own && !MOVE.test(a + ' ' + b)) continue;
         tally.set(c.name, (tally.get(c.name) || 0) + w); } } };
-  add(item.title, 3); near.slice(0, 6).forEach(x => add(x, 1));
+  add(item.title, 3); near.slice(0, 10).forEach(x => add(x, 1));
+  // The site's own labels settle a tie, but never name a club on their own.
+  for (const t of item.tags || []) for (const c of clubs) if (tally.has(c.name) && clubNames.some(n => norm(n) === norm(t).replace(/ football club$/, '') && c.res.some(r => (r.lastIndex = 0, r.test(n))))) tally.set(c.name, tally.get(c.name) + 1);
   return [...tally].sort((a, b) => b[1] - a[1])[0]?.[0] ?? null;
 }
 const STAGES = [
@@ -136,23 +147,19 @@ export function stage(item, near, src, done) {
   const t = [item.title, item.desc, ...near.slice(0, 5)].join(' ');
   return STAGES.find(([, r]) => r.test(t))?.[0] ?? 'Interest';
 }
-export const isDenied = (item, near) => /\b(?:den(?:y|ies|ied)|not for sale|no interest|not interested|no (?:plans|intention) to|rejects? (?:claims|reports|links)|plays? down|won.t (?:sign|sell|leave))\b/i.test([item.title, item.desc, ...near.slice(0, 5)].join(' '));
-export const isOpinion = item => /^\W*(?:view|opinion|verdict)\b|^\p{Lu}[\p{L}'’-]+ \p{Lu}[\p{L}'’-]+: ['‘"“]|\b(?:pundit|laugh|reacts?|adamant|predict(?:s|ion)?|warning|would be crazy|tongue-in-cheek|really thinks|swipe|fans will)\b/iu.test(item.title);
-export function originOf(item, src) {
-  for (const text of [item.title, item.desc, item.body.slice(0, 1800)]) {
-    const hit = cited.map(c => ({ c, i: text.search(c.re) })).filter(x => x.i >= 0).sort((a, b) => a.i - b.i)[0];
-    if (hit && hit.c.name !== src.name) return hit.c.name;
-  }
-  return src.name;
-}
+export const isOpinion = item => /^\W*(?:MOT )?(?:view|opinion|verdict|vote)\b|^\p{Lu}[\p{L}'’-]+ \p{Lu}[\p{L}'’-]+: ['‘"“]|\b(?:pundit|laugh|reacts?|adamant|predict(?:s|ion)?|warning|would be crazy|tongue-in-cheek|really thinks|swipe|fans will|would love|should (?:sign|sell|buy))\b/iu.test(item.title);
 // Ratings: your starting figure from sources.json, nudged by results as the tracker learns.
-let learned = {};
+// A site whose transfer headlines often do not match their stories loses up to 10 points.
+let learned = {}, honest = {};
 export const setLearned = m => { learned = m; };
+export const setHonesty = m => { honest = m; };
+export const headlinePenalty = name => { const h = honest[name]; return h && h.n >= 10 ? Math.min(0.1, 0.4 * h.bad / (h.n + 8)) : 0; };
 export const baseReliability = name => [...sources.feeds, ...sources.links, ...sources.cited].find(s => s.name === name)?.reliability ?? 0.25;
-export const reliability = name => { const b = baseReliability(name); return b === 1 ? 1 : Math.max(0.05, Math.min(0.97, b + (learned[name] || 0))); };
+export const reliability = name => { const b = baseReliability(name); return b === 1 ? 1 : Math.max(0.05, Math.min(0.97, b + (learned[name] || 0) - headlinePenalty(name))); };
 const isKnown = n => [...sources.feeds, ...sources.links].some(s => norm(s.name) === norm(n)) || cited.some(c => !c.found && c.re.test(n));
 export const isKnownOutlet = isKnown;
 export const looksLikeOutlet = n => !isClubText(n) && !ignored.has(norm(n)) && !/^(?:The Rest|Sofascore|FotMob|Opta|WhoScored|Wikipedia|Transfermarkt|Instagram|Twitter|Leeds|Farke|Daniel|Elland|Premier|Championship|Bundesliga|Serie|La Liga|Sources?|He|She|They|It|This|That|January|Christmas|England|Germany|France|Spain|Italy|Portugal)\b/.test(n);
+export const foundOutlets = () => cited.filter(c => c.found).map(c => c.name);
 export function setFound(names) {
   for (let i = cited.length; i--;) if (cited[i].found) cited.splice(i, 1);
   for (const n of names) if (!isKnown(n)) cited.push({ name: n, re: new RegExp(`(?<![\\p{L}])${esc(n)}(?![\\p{L}])`, 'u'), found: true });

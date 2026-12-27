@@ -1,5 +1,5 @@
 import test from 'node:test'; import assert from 'node:assert/strict'; import { DatabaseSync } from 'node:sqlite'; import { createECDH, randomBytes } from 'node:crypto';
-import { Alerts } from '../worker/alerts.js'; import { owner } from '../worker/owner.js'; import { feedback } from '../worker/feedback.js';
+import { Alerts } from '../worker/alerts.js'; import { owner, lessons, SORTS } from '../worker/owner.js'; import { TOPICS } from '../src/topics.mjs'; import { feedback } from '../worker/feedback.js';
 const setup = () => {
   const run = (db, q, a) => { const s = db.prepare(q); return /^SELECT/.test(q) ? s.all(...a) : (s.run(...a), []); }, a = new DatabaseSync(':memory:'), f = new DatabaseSync(':memory:');
   f.exec('CREATE TABLE feedback (id INTEGER PRIMARY KEY AUTOINCREMENT, at TEXT, message TEXT, read INTEGER NOT NULL DEFAULT 0)');
@@ -34,4 +34,11 @@ test('owner: alerted about feedback, grouped, never at night, and only the owner
   say(1, 'Late'); await box.tellOwner(noon + 11 * 60 * T); assert.equal(q().length, 2); await box.tellOwner(noon + 20 * 60 * T); assert.equal(q().length, 3);
   const sent = []; await box.send(async u => { sent.push(u); return new Response(null, { status: 201 }); }, noon + 20 * 60 * T); assert.ok(sent.length && sent.every(u => u.endsWith('/me')));
   env.OWNER_KEY = 'changed'; say(1, 'Hi'); await box.tellOwner(noon + 21 * 60 * T); assert.equal(q().length, 0); env.OWNER_KEY = 'four random words here\n'; await go('logout', {}, c); assert.equal(box.one('SELECT COUNT(*) AS n FROM owners').n, 0);
+});
+test('owner: puts a story in the right topic, and the collector can read the fix', async () => {
+  const { go, env } = setup(), fix = { url: 'https://m.co/a', title: 'A headline', topic: 'Players' }; assert.deepEqual(await lessons(env), []); assert.deepEqual([...SORTS].sort(), [...TOPICS].sort());
+  assert.equal((await go('sort', fix)).status, 401); const c = await enter(go);
+  for (const bad of [{ ...fix, topic: 'Nonsense' }, { ...fix, url: 'javascript:alert(1)' }, { ...fix, title: '' }, { url: fix.url, title: 'x', flag: 'drop' }]) assert.equal((await go('sort', bad, c)).status, 400);
+  assert.deepEqual((await (await go('sort', fix, c)).json()).fixed, { 'https://m.co/a': { topic: 'Players', flag: null } });
+  await go('sort', { url: fix.url, title: fix.title, flag: 'misleading' }, c); const l = await lessons(env); assert.deepEqual([l.length, l[0].topic, l[0].flag, Object.keys(l[0]).join()], [1, 'Players', 'misleading', 'url,title,topic,flag,at']);
 });

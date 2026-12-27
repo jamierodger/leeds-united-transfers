@@ -1,0 +1,76 @@
+// Does the app read a story properly, or fall for the headline? The stories here are made up, but each copies a trick seen in real ones.
+import test from 'node:test'; import assert from 'node:assert/strict'; import { readFileSync } from 'node:fs';
+import { sources, squad, setBook, norm, aboutLeeds, isTransferStory, setHonesty, reliability } from '../src/extract.mjs';
+import { credit, shutDown, leaving } from '../src/claims.mjs';
+import { readStory } from '../src/read.mjs';
+import { train, topicOf, topicFor, lessons, setLessons } from '../src/topics.mjs';
+import { parseReader, applyReader, applyCorrections, secondRead } from '../src/reader.mjs';
+import { credibility } from '../src/score.mjs';
+import { updateSquad } from '../src/squad.mjs';
+const src = id => sources.feeds.find(s => s.id === id), mot = src('mot'), book = Object.fromEntries([['Jaka Bijol'], ['Ethan Ampadu'], ['Lukas Nmecha'], ['James Trafford'], ['Ilia Gruev'], ['Dominic Calvert-Lewin']].map(([name]) => [norm(name), { name, status: 'here' }]));
+const read = async (title, slug, body, more = {}) => { setBook(structuredClone(book)); const state = { players: {}, book }, wiki = async n => /Gloukh|Sanusi|Page|Nmecha|Bijol|Ampadu|Trafford|Gruev|Yamal/.test(n) ? { id: (state.players[norm(n).replace(/ /g, '-')] ??= { name: n, club: /Gloukh/.test(n) ? 'Ajax' : /Sanusi/.test(n) ? 'FC Porto' : null }, norm(n).replace(/ /g, '-')) } : null;
+  return readStory({ title, url: 'https://motleedsnews.com/transfers/' + slug, desc: '', body, tags: [], date: new Date('2026-12-27'), ...more }, more.src || mot, { state, wiki }); };
+test('headline says a big bid could tempt Leeds, the story says they will not sell', async () => {
+  const r = await read('Leeds sources share how ‘enormous bid’ could tempt sale of 2025 arrival - report', 'what-sources-said-as-bid-update-drops-on-jaka-bijol', 'Jaka Bijol has been linked with an exit from Leeds. The Athletic claims that the Whites have no interest in sanctioning a sale. It would take a huge offer to change that.');
+  assert.deepEqual([r.players[0].id, r.players[0].denied, r.origin, r.misleading], ['jaka-bijol', true, 'The Athletic', true]); assert.match(r.note, /about Jaka Bijol.*no plan/);
+});
+test('being named in a story is not the same as reporting it', async () => {
+  const r = await read('Leeds have green light to open talks for new signing - report', 'leeds-prepare-move-for-louis-page', 'Leeds are preparing a move for Leicester teenager Louis Page. According to Leicestershire Live, talks can open in January. Sky Sports pundit Jamie Carragher praised Leeds last week.');
+  assert.equal(r.origin, 'Leicestershire Live');
+  const it = { title: 'Leeds want a striker', desc: '', body: 'He was speaking on Sky Sports about Leeds and the player they want.' };
+  assert.equal(credit(it, mot, []).origin, 'MOT Leeds News');
+  assert.equal(credit({ title: 'Leeds want striker on loan - Sky Sports', desc: '', body: '' }, mot, []).origin, 'Sky Sports');
+  assert.equal(credit({ title: 'x', desc: '', body: 'Leeds are in talks for Oscar Gloukh, according to journalist Jan Janssens.' }, mot, ['Leeds are in talks for Oscar Gloukh, according to journalist Jan Janssens.']).origin, 'Jan Janssens');
+});
+test('a teaser with no name: finds who it is about, not who he is compared with', async () => {
+  const r = await read('Leeds sniff around attacker who only Yamal is outperforming - report', 'why-fans-should-be-excited-amid-oscar-gloukh-development', "Ajax's Oscar Gloukh is on the radar of Leeds. According to TEAMtalk, scouts have watched Gloukh. Only Lamine Yamal has more assists.");
+  assert.deepEqual([r.players.map(p => p.id), r.players[0].dir, r.players[0].club, r.note], [['oscar-gloukh'], 'in', 'Ajax', 'This is about Oscar Gloukh']);
+});
+test('cover for a player, and talk of his new contract, are not him leaving', async () => {
+  assert.deepEqual((await read("Leeds United's Ethan Ampadu problem might only be fixed by transfer", 'leeds-ethan-ampadu-problem', 'Leeds lack cover for Ethan Ampadu. They may sign a midfielder.')).players, []);
+  const r = await read('Leeds open contract talks with Ilia Gruev', 'leeds-open-contract-talks-with-ilia-gruev', 'Leeds have opened talks over a new contract for Ilia Gruev.'); assert.deepEqual([r.players, r.about, r.category], [[], ['ilia-gruev'], 'Transfer talk']);
+  assert.equal(leaving({ title: 'Köln want Lukas Nmecha' }, [], 'Lukas Nmecha'), false); assert.ok(leaving({ title: 'Köln keen on Lukas Nmecha' }, [], 'Lukas Nmecha'));
+});
+test('pundits chatting is not a report, and an extended contract ends a link', async () => {
+  const r = await read('Ex-Leeds player shares what he knows about James Trafford exit clause', 'ex-leeds-player-on-james-trafford-exit-clause', 'Speaking on talkSPORT, the pundit said of James Trafford: "I think there is a clause for Man City to buy him back."'); assert.deepEqual([r.kind, r.origin], ['chat', 'MOT Leeds News']);
+  assert.equal(shutDown({ title: 'x' }, ['Zaidu Sanusi has reached an agreement to extend his contract at Porto.'], 'in'), 'staying');
+  assert.equal(shutDown({ title: 'x' }, ['He could stay if Leeds do not bid.'], 'in'), null); assert.equal(shutDown({ title: 'x' }, ['Neville denies he was unfair to Leeds.'], 'in'), null);
+  const rep = (o, d, x = {}) => ({ origin: o, source: o, date: `2026-12-${d}T10:00:00Z`, stage: 'Interest', kind: 'report', ...x }), now = +new Date('2026-12-27');
+  assert.equal(credibility([rep('Bild', 20), rep('Record', 22, { denied: true, why: 'staying' })], now).label, 'Looks over');
+  assert.notEqual(credibility([rep('Record', 20, { denied: true, why: 'staying' }), rep('Sky Sports', 24)], now).label, 'Looks over'); // newer, stronger report reopens it
+  assert.ok(credibility([rep('Sky Sports', 20)], now).score > credibility([rep('Sky Sports', 20)], now + 60 * 864e5).score);
+});
+test('general news feeds: only Leeds United, not the city, and no adverts', () => {
+  const s = src('bbc-leeds'), i = (title, desc = '') => ({ title, desc, tags: ['Leeds'], url: 'https://b.co/1' });
+  assert.equal(aboutLeeds(i('Man jailed after Leeds city centre crash'), s), false); assert.ok(aboutLeeds(i('Elland Road expansion approved'), s)); assert.equal(aboutLeeds(i('Watch Leeds United vs Hull for FREE: live streams and TV channels'), src('fourfourtwo')), false);
+  for (const t of ['Simon Wood backs his side to bounce back from FA Cup exit', "Newcastle reunion and steward's enquiry at Anfield", 'Players carry on tradition in bid to help food bank', 'Harrison takes swipe at fans']) assert.equal(isTransferStory({ title: t, url: 'https://x.co/news/a' }), false, t);
+});
+test('topics: right at least three times in four on headlines it has not seen', () => {
+  let ok = 0; const real = lessons.filter(l => !['Stadium', 'Ownership and money'].includes(l.topic)), K = 8;
+  for (let k = 0; k < K; k++) { const using = train(lessons.filter((_, i) => i % K !== k)); lessons.forEach((l, i) => { if (i % K !== k || !real.includes(l)) return; const it = { title: l.title, url: 'https://x.co/a', desc: '', body: '', tags: [] }; if (topicOf(it, { transfer: isTransferStory(it), ours: true, using }).topic === l.topic) ok++; }); }
+  assert.ok(ok / real.length > 0.75, `only ${Math.round(100 * ok / real.length)}%`);
+});
+test('it learns from your corrections, and they win', () => {
+  const t = 'Whites duo serve breakfast at Beeston cafe', it = { title: t, url: 'https://x.co/a', desc: '', body: '', tags: [] }, state = { reports: [{ title: t, url: it.url, category: 'Matches', source: 'MOT Leeds News', players: [{ id: 'a' }] }], players: {} };
+  applyCorrections(state, [{ url: it.url, title: t, topic: 'Fans and community', at: 'x' }], () => {}); assert.deepEqual([state.reports[0].category, state.reports[0].players], ['Fans and community', []]);
+  setLessons(state.lessons); assert.equal(topicFor(it).topic, 'Fans and community'); setLessons([]);
+  const n = state.lessons.length; applyCorrections(state, [{ url: it.url, title: t, topic: 'Nonsense', at: 'y' }], () => {}); assert.equal(state.lessons.length, n);
+});
+test('second reader: ignored without proof from the story, and can only tone down', async () => {
+  const items = [{ id: 1, url: 'u1', title: 'Leeds eye deal', text: 'Köln like Lukas Nmecha but the club will not let him go this winter.' }];
+  const say = (claim, proof) => parseReader(JSON.stringify({ items: [{ id: 1, topic: 'Transfer talk', player: 'Lukas Nmecha', move: 'leaving Leeds', claim, proof }] }), items).get('u1');
+  assert.equal(say('denied', 'the club will not let him go').claim, 'denied'); assert.equal(say('denied', 'Leeds have rejected every offer made').claim, 'report');
+  assert.equal(parseReader('{"items":[{"id":1,"player":"Lionel Messi","move":"joining Leeds"}]}', items).get('u1').player, null);
+  const r = { url: 'u1', title: 'Leeds eye deal', source: 'MOT Leeds News', kind: 'report', category: 'Transfer talk', players: [{ id: 'n', stage: 'Interest' }] }, state = { reports: [r], players: { n: { name: 'Lukas Nmecha' } } };
+  applyReader(state, r, say('denied', 'the club will not let him go')); assert.deepEqual([r.players[0].denied, r.misleading, state.honesty['MOT Leeds News'].bad], [true, true, 1]);
+  const q = { ...r, ai: undefined, date: new Date().toISOString(), players: [] }; let sent = ''; // a site that turns AI away: headline only
+  await secondRead({ reports: [{ ...q, unsure: true }], players: {} }, { ask: async m => (sent = m[1].content, '{"items":[]}'), texts: new Map([['u1', { it: { ai: false, desc: 'secret words', body: 'secret words' } }]]), log() {} }); assert.ok(!sent.includes('secret') && sent.includes('Leeds eye deal'));
+});
+test('a site whose headlines mislead loses points, but never more than ten', () => {
+  const b = reliability('MOT Leeds News'); setHonesty({ 'MOT Leeds News': { n: 40, bad: 10 } }); assert.ok(reliability('MOT Leeds News') < b); setHonesty({ 'MOT Leeds News': { n: 40, bad: 40 } }); assert.ok(b - reliability('MOT Leeds News') <= 0.1001); setHonesty({});
+});
+test('missing from the squad page is not proof a player has left', () => {
+  const now = Date.now(), state = { book: { 'mateo joseph': { name: 'Mateo Joseph', status: 'left', club: null, since: now, id: 'mateo-joseph' } }, players: { 'mateo-joseph': { name: 'Mateo Joseph', club: 'Leeds United' } }, reports: [], moves: [{ name: 'Mateo Joseph', type: 'left', club: null, date: new Date(now - 864e5).toISOString(), by: ['the official squad page'] }] };
+  updateSquad(state, { page: null, wiki: null, now, log() {} }); assert.deepEqual([state.book['mateo joseph'].status, state.moves.length], ['here', 0]);
+state.book['mateo joseph'].gone = now - 9 * 864e5; updateSquad(state, { page: ['Lukas Nmecha'], wiki: null, now, log() {} }); assert.equal(state.book['mateo joseph'].status, 'here');
+});
