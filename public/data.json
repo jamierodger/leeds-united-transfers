@@ -574,7 +574,7 @@
    ]
   }
  ],
- "updated": "2026-12-27T09:10:22.099Z",
+ "updated": "2026-12-27T10:10:17.480Z",
  "seeded": false,
  "players": [
   {
@@ -584,8 +584,8 @@
    "dir": "out",
    "no": 5,
    "clubs": [
-    "Barcelona",
-    "Tottenham"
+    "Liverpool",
+    "Barcelona"
    ],
    "age": 23,
    "pos": "centre-back",
@@ -598,6 +598,7 @@
    "verified": true,
    "stage": "Interest",
    "firm": [
+    "Liverpool",
     "Barcelona"
    ],
    "cred": {
@@ -605,11 +606,11 @@
     "label": "Strong",
     "why": [
      "4 original sources, strongest: Leeds Live",
-     "Repeated on 4 days over 8 days"
+     "Repeated on 5 days over 9 days"
     ]
    },
-   "heat": 1.61,
-   "trend": "steady",
+   "heat": 2.6,
+   "trend": "hotter",
    "days": [
     0,
     0,
@@ -624,11 +625,18 @@
     0,
     0,
     1,
-    0
+    1
    ],
    "first": "2026-12-18T17:00:00.000Z",
-   "last": "2026-12-26T05:00:00.000Z",
+   "last": "2026-12-27T10:00:00.000Z",
    "reports": [
+    {
+     "title": "Tarik Muharemovic transfer value 'doubled' as Liverpool and Barcelona interest 'no surprise'",
+     "url": "https://www.leeds-live.co.uk/sport/leeds-united/tarik-muharemovic-transfer-value-doubled-35079245",
+     "source": "Leeds Live",
+     "origin": "Leeds Live",
+     "date": "2026-12-27T10:00:00.000Z"
+    },
     {
      "title": "Daniel Farke makes Leeds United transfer sale admission amid Tarik Muharemovic talk",
      "url": "https://www.leeds-live.co.uk/sport/leeds-united/daniel-farke-makes-leeds-united-35098875",
@@ -700,7 +708,7 @@
      "2 original sources, strongest: Leeds Live"
     ]
    },
-   "heat": 1.18,
+   "heat": 1.17,
    "trend": "hotter",
    "days": [
     0,
@@ -762,7 +770,7 @@
      "2 original sources, strongest: Sky Sports"
     ]
    },
-   "heat": 1.15,
+   "heat": 1.14,
    "trend": "colder",
    "days": [
     0,
@@ -831,7 +839,7 @@
      "1 original source, strongest: Leeds Live"
     ]
    },
-   "heat": 0.98,
+   "heat": 0.97,
    "trend": "new",
    "days": [
     0,
@@ -895,7 +903,7 @@
      "Someone involved has denied or played it down"
     ]
    },
-   "heat": 0.85,
+   "heat": 0.84,
    "trend": "colder",
    "days": [
     0,
@@ -1050,7 +1058,7 @@
      "Repeated on 3 days over 25 days"
     ]
    },
-   "heat": 0.68,
+   "heat": 0.67,
    "trend": "hotter",
    "days": [
     0,
@@ -1064,8 +1072,8 @@
     1,
     0,
     0,
-    0,
     1,
+    0,
     0
    ],
    "first": "2026-11-30T12:00:00.000Z",
@@ -1317,7 +1325,7 @@
      "1 original source, strongest: Tuttosport"
     ]
    },
-   "heat": 0.37,
+   "heat": 0.36,
    "trend": "colder",
    "days": [
     0,
@@ -1628,7 +1636,7 @@
      "1 original source, strongest: MOT Leeds News"
     ]
    },
-   "heat": 0.23,
+   "heat": 0.22,
    "trend": "colder",
    "days": [
     0,
@@ -3249,7 +3257,7 @@
    "auto": true,
    "status": "ok",
    "count": 0,
-   "lastOk": "2026-12-27T09:10:22.099Z",
+   "lastOk": "2026-12-27T10:10:17.480Z",
    "rating": 1,
    "change": 0,
    "judged": 0,
@@ -3264,7 +3272,7 @@
    "auto": true,
    "status": "ok",
    "count": 19,
-   "lastOk": "2026-12-27T09:10:22.099Z",
+   "lastOk": "2026-12-27T10:10:17.480Z",
    "rating": 0.85,
    "change": 0,
    "judged": 0,
@@ -3294,7 +3302,7 @@
    "auto": true,
    "status": "ok",
    "count": 10,
-   "lastOk": "2026-12-27T09:10:22.099Z",
+   "lastOk": "2026-12-27T10:10:17.480Z",
    "rating": 0.5,
    "change": 0,
    "judged": 0,
@@ -3309,7 +3317,7 @@
    "auto": true,
    "status": "ok",
    "count": 88,
-   "lastOk": "2026-12-27T09:10:22.099Z",
+   "lastOk": "2026-12-27T10:10:17.480Z",
    "rating": 0.3,
    "change": 0,
    "judged": 0,
@@ -3323,8 +3331,8 @@
    "reliability": 0.35,
    "auto": true,
    "status": "ok",
-   "count": 77,
-   "lastOk": "2026-12-27T09:10:22.099Z",
+   "count": 78,
+   "lastOk": "2026-12-27T10:10:17.480Z",
    "rating": 0.35,
    "change": 0,
    "judged": 0,
@@ -3339,7 +3347,7 @@
    "auto": true,
    "status": "ok",
    "count": 19,
-   "lastOk": "2026-12-27T09:10:22.099Z",
+   "lastOk": "2026-12-27T10:10:17.480Z",
    "rating": 0.9,
    "change": 0,
    "judged": 0,
@@ -3354,7 +3362,7 @@
    "auto": true,
    "status": "ok",
    "count": 5,
-   "lastOk": "2026-12-27T09:10:22.099Z",
+   "lastOk": "2026-12-27T10:10:17.480Z",
    "rating": 0.88,
    "change": 0,
    "judged": 0,
@@ -3369,7 +3377,7 @@
    "auto": true,
    "status": "ok",
    "count": 20,
-   "lastOk": "2026-12-27T09:10:22.099Z",
+   "lastOk": "2026-12-27T10:10:17.480Z",
    "rating": 0.85,
    "change": 0,
    "judged": 0,
@@ -3384,7 +3392,7 @@
    "auto": true,
    "status": "ok",
    "count": 25,
-   "lastOk": "2026-12-27T09:10:22.099Z",
+   "lastOk": "2026-12-27T10:10:17.480Z",
    "rating": 0.6,
    "change": 0,
    "judged": 0,
@@ -3570,7 +3578,7 @@
    "players": [],
    "from": []
   },
-  "checked": "2026-12-27T09:10:22.099Z",
+  "checked": "2026-12-27T10:10:17.480Z",
   "tvAt": "2026-12-27T08:10:17.749Z",
   "officials": {
    "referee": "Tom Bramall",
@@ -4450,7 +4458,7 @@
     ]
    }
   ],
-  "at": "2026-12-27T09:10:22.099Z",
+  "at": "2026-12-27T10:10:17.480Z",
   "week": {
    "no": 17,
    "matches": [
@@ -5096,7 +5104,7 @@
     "until": "8 January 2027"
    }
   ],
-  "at": "2026-12-27T09:10:22.099Z"
+  "at": "2026-12-27T10:10:17.480Z"
  },
  "window": {
   "name": "January 2027",
@@ -5253,9 +5261,31 @@
   "verdicts": []
  },
  "brief": {
-  "at": "2026-12-27T08:10:22.681Z",
+  "at": "2026-12-27T10:10:23.572Z",
   "overall": null,
   "points": [
+   {
+    "topic": "Transfers",
+    "text": "There are reports regarding the future of Melvin Bard.",
+    "from": [
+     {
+      "title": "Everything Daniel Farke said after Leeds United defeat - January transfers, Conor Gallagher and Melvin Bard",
+      "url": "https://www.leeds-live.co.uk/sport/leeds-united/everything-daniel-farke-said-after-35107579",
+      "source": "Leeds Live"
+     }
+    ]
+   },
+   {
+    "topic": "Transfers",
+    "text": "It is reported that Ethan Ampadu's situation may require a long-term transfer aim.",
+    "from": [
+     {
+      "title": "Leeds United's Ethan Ampadu problem might only be fixed by long-term transfer aim",
+      "url": "https://www.leeds-live.co.uk/sport/leeds-united/leeds-uniteds-ethan-ampadu-problem-35107498",
+      "source": "Leeds Live"
+     }
+    ]
+   },
    {
     "topic": "Other",
     "text": "Ilia Gruev scored an own goal during the match against Aston Villa.",
@@ -5276,13 +5306,13 @@
       "source": "BBC Sport"
      },
      {
-      "title": "Magical Manzambi produces again as Fulham pushing self-destruct button",
-      "url": "https://www.skysports.com/football/news/11715/13627465/johan-manzambi-becoming-the-assist-king-liverpool-finishing-costly-and-fulham-self-destructing-premier-league-hits-and-misses",
-      "source": "Sky Sports"
+      "title": "Owen Hargreaves makes ‘ridiculous’ Aston Villa shout as Leeds pay the price",
+      "url": "https://motleedsnews.com/match/owen-hargreaves-makes-ridiculous-aston-villa-shout-as-leeds-united-pay-the-price",
+      "source": "MOT Leeds News"
      }
     ]
    }
   ],
-  "stories": 20
+  "stories": 21
  }
 }
