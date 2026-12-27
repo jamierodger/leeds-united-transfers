@@ -12,6 +12,7 @@ import { windowView, recordView } from './window.mjs';
 import { writeBrief } from './brief.mjs';
 import { updateSquad, readWikiSquad, key } from './squad.mjs';
 import { learnResults, spotOutlets, useFoundOutlets, sourceNotes } from './learn.mjs';
+import { updateSocials } from './socials.mjs';
 const STATE = new URL('../data/state.json', import.meta.url), OUT = new URL('../public/data.json', import.meta.url), DAY = 864e5;
 const save = async (u, d) => { const t = new URL(u.href + '.tmp'); await writeFile(t, JSON.stringify(d, null, 1)); await rename(t, u); };
 const leeds = c => /^Leeds United/i.test(c || '');
@@ -61,6 +62,7 @@ export async function run(state, { f = fetch, now = Date.now(), log = console.lo
       state.detailsAt = now; log(`✓ Player details: ${got.size ? [...want.keys()].filter(p => got.has(p)).length : 0} of ${want.size}`);
     }
   } catch (e) { log(`✗ Player details: ${e.message}`); }
+  await updateSocials(state, { f, now, log });
   for (const id of live) { const p = state.players[id]; if (!p || p.wiki) continue;
     const w = await wiki(p.name);
     if (w && w.id !== id) { for (const r of state.reports) for (const q of r.players) if (q.id === id) q.id = w.id; delete state.players[id]; }
