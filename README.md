@@ -90,6 +90,12 @@ Window dates are in `config/windows.json`: add the next window there when the Pr
 - **Moved feeds:** if a feed address stops working, it looks for the new one on the same site.
 - It does not start reading brand new websites by itself. Add those to `config/sources.json`.
 
+## Players already at Leeds
+
+- A headline that lists what someone said ("Everything Farke said: transfers, Smith and Jones") does not link every name in it with a move. A sentence about the player himself has to.
+- A player on loan at Leeds whose story is about a permanent deal is shown as "On loan, could stay" under Transfers In, not as arriving or leaving. These do not count towards an outlet's track record.
+- The AI summary is told who is already at Leeds, and any line saying one of them may join is thrown away.
+
 ## How credibility works
 Each original outlet counts once, however many sites repeat it. More independent outlets raise the score. Reports spread over a week or more, or an advanced stage, add a little; a denial cuts it. Only the club's own announcement counts as confirmed. It rates sourcing, not the odds of a deal.
 

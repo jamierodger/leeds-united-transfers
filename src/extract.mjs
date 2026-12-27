@@ -15,6 +15,15 @@ export const TRANSFER = /\b(transfers?|sign(?:s|ed|ing)?|loan(?:ed|s)?|bids?|off
 const HEADLINE = /\btransfers?\b|\bsign(?:s|ing|ings)?\b|\bloan(?:ed)?\b|\bbids?\b|\bswoop\b|\btarget(?:s|ed|ing)?\b|\blinked\b|\binterest(?:ed)? (?:in|from)\b|\bpursuit\b|\bexit\b|\bleav(?:e|es|ing) (?:Leeds|Elland Road)\b|\bescapes? Leeds\b|\basking price\b|\brelease clause\b|\bsell(?:ing)?\b|\benquir|\bmedical\b(?! (?:staff|team|department))|\bjanuary (?:window|deal|move|exit)|\b(?:stay|speak|talk) to (?:rival )?clubs\b|\bin talks\b|\bset sights on\b/i;
 const NOT_STORY = /\/(?:match|injuries|finance|opinion|next-manager)\/|match-report|\/videos?\//i;
 export const isTransferStory = item => !NOT_STORY.test(item.url) && !/\b(?:predicted|player ratings|line-?ups?|team news|injury news|how to watch|tickets?)\b/i.test(item.title) && (/\/transfers?(?:-talk)?\//.test(item.url) || HEADLINE.test(item.title));
+// "Everything Farke said: transfers, Smith and Jones" lists what came up. Being on that list is not a transfer link:
+// some sentence about the player himself has to talk about a move.
+const LISTS = /[^,]+, [^,]+(?:,| and | & )|\b(?:and|&)\b/;
+export const isRoundup = item => /\bpress conference\b|\bround-?up\b/i.test(item.title) || (/\b(?:everything|every word)\b.{0,40}\b(?:said|says)\b|\bwhat (?:Daniel )?Farke (?:has )?(?:said|says)\b/i.test(item.title) && LISTS.test(item.title));
+const PERM = /\bpermanent(?:ly)?\b|\b(?:option|obligation) to (?:buy|sign|purchase)\b|\b(?:buy|purchase)(?:ing)? (?:option|clause|obligation)\b|\b(?:trigger|activate|exercise|take up)\w* (?:\w+ ){0,3}(?:option|clause)\b/i;
+export const moveProof = (item, near) => near.some(x => norm(x) !== norm(item.title) && !norm(item.title).includes(norm(x)) && !norm(x).startsWith(norm(item.title)) && (HEADLINE.test(x) || PERM.test(x)));
+// A player on loan at Leeds is not "leaving" when the story is about signing him for good.
+const GOING_BACK = /\brecall|\bcut short\b|\bterminat|\bescapes?\b|\bearly return\b|\bbreak clause\b|\bemergency brake\b|\bsent? back\b|\breturns? to (?!Leeds|Elland)|\bend(?:s|ing)? (?:his |the )?loan\b/i;
+export const mayStay = (item, near) => !GOING_BACK.test(item.title) && near.some(x => PERM.test(x));
 const LEEDS = /\bLeeds\b|\bLUFC\b|\bElland Road\b/;
 const RULES = [
   ['Stadium', /\bstadium (?:plans?|expansion|redevelopment|work|project|update|news|capacity|vote|funding)|(?:new|west|expand\w*|redevelop\w*) (?:stadium|stand)\b|elland road (?:expansion|redevelopment|plans|work|capacity)|planning (?:permission|application|committee)|capacity (?:increase|boost)/i],

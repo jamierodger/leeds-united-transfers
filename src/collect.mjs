@@ -1,7 +1,7 @@
 import { readFile, writeFile, rename } from 'node:fs/promises';
 import { pathToFileURL } from 'node:url';
 import { readFeed, readPage, findFeed } from './feeds.mjs';
-import { sources, squad, norm, slug, aboutLeeds, categorise, subjects, clubFor, stage, isDenied, isOpinion, originOf, inSquad, squadFrom, bookEntry, doneDir, isTransferStory, wantedByLeeds } from './extract.mjs';
+import { sources, squad, norm, slug, aboutLeeds, categorise, subjects, clubFor, stage, isDenied, isOpinion, originOf, inSquad, squadFrom, bookEntry, doneDir, isTransferStory, wantedByLeeds, isRoundup, moveProof, mayStay } from './extract.mjs';
 import { lookup, lookupPages } from './players.mjs';
 import { build } from './score.mjs';
 import { updateMatchday, matchdayView } from './matchday.mjs';
@@ -92,9 +92,11 @@ export async function run(state, { f = fetch, now = Date.now(), log = console.lo
         const own = entry ? entry.status !== 'left' : leeds(info.club) || leeds(info.parent);
         if (s.id === 'official' && !done) continue; // the club's own site reports finished deals, not links
         if (!own && !done && !wantedByLeeds([it.title, ...c.near])) continue;
+        if (!done && isRoundup(it) && !moveProof(it, c.near)) continue;
+        const stay = own && !done && !!entry?.loanFrom && entry.status === 'here' && mayStay(it, c.near);
         if (inSquad(info.name)) info.known = true;
         const mention = clubFor(it, c.near, { rivals: rivalsAt(state, it.date), own }), club = own || done === 'out' ? mention : (info.club && !leeds(info.club) ? info.club : mention);
-        if (!players.some(p => p.id === id)) players.push({ id, dir: done || (own ? 'out' : 'in'), club, stage: stage(it, c.near, s, done), denied: !done && isDenied(it, c.near), ...(done && { done, loan: /\bloan\b/i.test(it.title) }) });
+        if (!players.some(p => p.id === id)) players.push({ id, dir: done || (stay ? 'stay' : own ? 'out' : 'in'), club: stay ? entry.loanFrom : club, stage: stage(it, c.near, s, done), denied: !done && isDenied(it, c.near), ...(done && { done, loan: /\bloan\b/i.test(it.title) }) });
       }
       if (later && age < 21 * DAY) continue;
       // If two players share a story, the club a signing comes from is not where ours is going.
@@ -106,6 +108,8 @@ export async function run(state, { f = fetch, now = Date.now(), log = console.lo
   }
   // Repairs older records made before match opponents were ruled out as buying clubs.
   if (!state.rivalsFixed && state.league?.fixtures) { for (const r of state.reports) { const near = rivalsAt(state, new Date(r.date)); for (const p of r.players) if (p.dir === 'out' && p.club && near.some(x => norm(x).includes(norm(p.club)) || norm(p.club).includes(norm(x)))) p.club = clubFor({ title: r.title }, [], { rivals: near, own: true }); } state.rivalsFixed = true; }
+  // Repairs older records: names listed in a roundup headline, and loan players whose story is about staying for good.
+  if (!state.roundupsFixed) { for (const r of state.reports) { if (isRoundup(r)) r.players = r.players.filter(p => p.done); for (const p of r.players) { const e = bookEntry(state.players[p.id]?.name ?? p.id); if (p.dir === 'out' && !p.done && e?.loanFrom && e.status === 'here' && mayStay(r, [r.title])) Object.assign(p, { dir: 'stay', club: e.loanFrom }); } } state.roundupsFixed = true; }
   // Second pass, so deals reported in this run change the squad straight away.
   updateSquad(state, { page, wiki: wikiSquad, now, log }); learnResults(state, now); useFoundOutlets(state, now);
   for (const e of Object.values(state.book)) if (e.status !== 'left') e.id = state.lookups[key(e.name)]?.id || e.id;
