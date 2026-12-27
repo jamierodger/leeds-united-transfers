@@ -608,7 +608,7 @@
    ]
   }
  ],
- "updated": "2026-12-27T22:50:23.704Z",
+ "updated": "2026-12-27T23:40:18.408Z",
  "seeded": false,
  "players": [
   {
@@ -643,7 +643,7 @@
      "Repeated on 5 days over 9 days"
     ]
    },
-   "heat": 2.3,
+   "heat": 2.28,
    "trend": "hotter",
    "days": [
     0,
@@ -745,7 +745,7 @@
      "Repeated on 5 days over 67 days"
     ]
    },
-   "heat": 1.18,
+   "heat": 1.17,
    "trend": "steady",
    "days": [
     0,
@@ -835,7 +835,7 @@
      "1 original source, strongest: The Athletic"
     ]
    },
-   "heat": 1.13,
+   "heat": 1.12,
    "trend": "new",
    "days": [
     0,
@@ -894,7 +894,7 @@
      "1 original source, strongest: Sky Sports"
     ]
    },
-   "heat": 1.12,
+   "heat": 1.11,
    "trend": "new",
    "days": [
     0,
@@ -951,7 +951,7 @@
      "2 original sources, strongest: Leeds Live"
     ]
    },
-   "heat": 1.04,
+   "heat": 1.03,
    "trend": "hotter",
    "days": [
     0,
@@ -1013,7 +1013,7 @@
      "2 original sources, strongest: Sky Sports"
     ]
    },
-   "heat": 1.01,
+   "heat": 1,
    "trend": "colder",
    "days": [
     0,
@@ -1086,7 +1086,7 @@
      "2 original sources, strongest: talkSPORT"
     ]
    },
-   "heat": 0.93,
+   "heat": 0.92,
    "trend": "hotter",
    "days": [
     0,
@@ -1157,7 +1157,7 @@
      "Someone involved has denied or played it down"
     ]
    },
-   "heat": 0.75,
+   "heat": 0.74,
    "trend": "colder",
    "days": [
     0,
@@ -1224,7 +1224,7 @@
      "Repeated on 3 days over 25 days"
     ]
    },
-   "heat": 0.6,
+   "heat": 0.59,
    "trend": "hotter",
    "days": [
     0,
@@ -2041,7 +2041,7 @@
      "1 original source, strongest: MOT Leeds News"
     ]
    },
-   "heat": 0.06,
+   "heat": 0.05,
    "trend": "colder",
    "days": [
     0,
@@ -2139,6 +2139,14 @@
   }
  ],
  "news": [
+  {
+   "title": "Leeds United transfer news: Whites 'prepare move' for Leicester City youngster",
+   "url": "https://www.sportsmole.co.uk/football/leeds-united/transfer-talk/news/leeds-prepare-move-for-man-utd-liverpool-linked-youngster_611927.html",
+   "source": "Sports Mole",
+   "origin": "Sports Mole",
+   "date": "2026-12-27T22:31:40.000Z",
+   "category": "Transfer talk"
+  },
   {
    "title": "Leeds United transfer news: Whites join 'eight-team race' for Ajax sensation",
    "url": "https://www.sportsmole.co.uk/football/leeds-united/transfer-talk/news/eight-team-race-leeds-united-scouting-ajax-sensation_611921.html",
@@ -3341,14 +3349,6 @@
    "origin": "Leeds Live",
    "date": "2026-12-22T15:00:00.000Z",
    "category": "Transfer talk"
-  },
-  {
-   "title": "At the double!! All EIGHT braces from the PL this weekend",
-   "url": "https://www.skysports.com/watch/video/13626836/watch-all-eight-braces-from-the-premier-league-this-weekend-a-joint-record-tally",
-   "source": "Sky Sports",
-   "origin": "Sky Sports",
-   "date": "2026-12-22T14:42:00.000Z",
-   "category": "Other club news"
   }
  ],
  "sources": [
@@ -3361,7 +3361,7 @@
    "auto": true,
    "status": "ok",
    "count": 0,
-   "lastOk": "2026-12-27T22:50:23.704Z",
+   "lastOk": "2026-12-27T23:40:18.408Z",
    "rating": 1,
    "change": 0,
    "judged": 0,
@@ -3376,7 +3376,7 @@
    "auto": true,
    "status": "ok",
    "count": 19,
-   "lastOk": "2026-12-27T22:50:23.704Z",
+   "lastOk": "2026-12-27T23:40:18.408Z",
    "rating": 0.85,
    "change": 0,
    "judged": 0,
@@ -3406,7 +3406,7 @@
    "auto": true,
    "status": "ok",
    "count": 10,
-   "lastOk": "2026-12-27T22:50:23.704Z",
+   "lastOk": "2026-12-27T23:40:18.408Z",
    "rating": 0.5,
    "change": 0,
    "judged": 0,
@@ -3421,7 +3421,7 @@
    "auto": true,
    "status": "ok",
    "count": 90,
-   "lastOk": "2026-12-27T22:50:23.704Z",
+   "lastOk": "2026-12-27T23:40:18.408Z",
    "rating": 0.3,
    "change": 0,
    "judged": 0,
@@ -3435,8 +3435,8 @@
    "reliability": 0.35,
    "auto": true,
    "status": "ok",
-   "count": 110,
-   "lastOk": "2026-12-27T22:50:23.704Z",
+   "count": 112,
+   "lastOk": "2026-12-27T23:40:18.408Z",
    "rating": 0.35,
    "change": 0,
    "judged": 0,
@@ -3451,7 +3451,7 @@
    "auto": true,
    "status": "ok",
    "count": 18,
-   "lastOk": "2026-12-27T22:50:23.704Z",
+   "lastOk": "2026-12-27T23:40:18.408Z",
    "rating": 0.9,
    "change": 0,
    "judged": 0,
@@ -3466,7 +3466,7 @@
    "auto": true,
    "status": "ok",
    "count": 3,
-   "lastOk": "2026-12-27T22:50:23.704Z",
+   "lastOk": "2026-12-27T23:40:18.408Z",
    "rating": 0.88,
    "change": 0,
    "judged": 0,
@@ -3481,7 +3481,7 @@
    "auto": true,
    "status": "ok",
    "count": 20,
-   "lastOk": "2026-12-27T22:50:23.704Z",
+   "lastOk": "2026-12-27T23:40:18.408Z",
    "rating": 0.85,
    "change": 0,
    "judged": 0,
@@ -3496,7 +3496,7 @@
    "auto": true,
    "status": "ok",
    "count": 25,
-   "lastOk": "2026-12-27T22:50:23.704Z",
+   "lastOk": "2026-12-27T23:40:18.408Z",
    "rating": 0.6,
    "change": 0,
    "judged": 0,
@@ -3734,7 +3734,7 @@
     }
    ]
   },
-  "checked": "2026-12-27T22:50:23.704Z",
+  "checked": "2026-12-27T23:40:18.408Z",
   "tvAt": "2026-12-27T21:10:18.181Z",
   "officials": {
    "referee": "Tom Bramall",
@@ -4625,7 +4625,7 @@
     ]
    }
   ],
-  "at": "2026-12-27T22:50:23.704Z",
+  "at": "2026-12-27T23:40:18.408Z",
   "week": {
    "no": 18,
    "matches": [
@@ -5250,7 +5250,7 @@
     "until": "8 January 2027"
    }
   ],
-  "at": "2026-12-27T22:50:23.704Z"
+  "at": "2026-12-27T23:40:18.408Z"
  },
  "window": {
   "name": "January 2027",
@@ -5421,16 +5421,31 @@
   "verdicts": []
  },
  "brief": {
-  "at": "2026-12-27T22:10:25.599Z",
-  "overall": "Leeds United face significant transfer speculation following their defeat to Aston Villa.",
+  "at": "2026-12-27T23:40:22.653Z",
+  "overall": "Leeds United face transfer speculation regarding several players following their recent defeat at Aston Villa.",
   "points": [
    {
     "topic": "Transfers",
-    "text": "Reports suggest Leeds are ready to open talks for Leicester City's Louis Page in January.",
+    "text": "Reports suggest Leeds are ready to open talks for Leicester City's Louis Page and have joined a race for Ajax winger Oscar Gloukh.",
     "from": [
      {
       "title": "Leeds have green light to open talks for new January signing, bid ready - report",
       "url": "https://motleedsnews.com/transfers/leeds-united-prepare-move-for-teenage-sensation-louis-page-as-leicesters-sale-stance-emerges",
+      "source": "MOT Leeds News"
+     },
+     {
+      "title": "Leeds United transfer news: Whites 'prepare move' for Leicester City youngster",
+      "url": "https://www.sportsmole.co.uk/football/leeds-united/transfer-talk/news/leeds-prepare-move-for-man-utd-liverpool-linked-youngster_611927.html",
+      "source": "Sports Mole"
+     },
+     {
+      "title": "Leeds United transfer news: Whites join 'eight-team race' for Ajax sensation",
+      "url": "https://www.sportsmole.co.uk/football/leeds-united/transfer-talk/news/eight-team-race-leeds-united-scouting-ajax-sensation_611921.html",
+      "source": "Sports Mole"
+     },
+     {
+      "title": "Leeds sniff around attacker who only Yamal & two others are outperforming - report",
+      "url": "https://motleedsnews.com/transfers/why-leeds-united-fans-should-be-excited-amid-oscar-gloukh-transfer-development",
       "source": "MOT Leeds News"
      }
     ]
@@ -5453,7 +5468,7 @@
    },
    {
     "topic": "Transfers",
-    "text": "Jaka Bijol has been linked with a potential exit from the club in January.",
+    "text": "Jaka Bijol is being linked with a potential exit from the club in January.",
     "from": [
      {
       "title": "Leeds sources share how ‘enormous bid’ could tempt sale of 2025 arrival - report",
@@ -5464,7 +5479,7 @@
    },
    {
     "topic": "Transfers",
-    "text": "Micky Gray believes Manchester City have a buyback clause for James Trafford.",
+    "text": "There are reports that Manchester City have a buyback clause for James Trafford.",
     "from": [
      {
       "title": "Ex-Leeds player shares what he knows about James Trafford exit clause at Elland Road",
@@ -5474,48 +5489,22 @@
     ]
    },
    {
-    "topic": "Transfers",
-    "text": "Leeds have reportedly joined a race for Ajax winger Oscar Gloukh.",
-    "from": [
-     {
-      "title": "Leeds United transfer news: Whites join 'eight-team race' for Ajax sensation",
-      "url": "https://www.sportsmole.co.uk/football/leeds-united/transfer-talk/news/eight-team-race-leeds-united-scouting-ajax-sensation_611921.html",
-      "source": "Sports Mole"
-     },
-     {
-      "title": "Leeds sniff around attacker who only Yamal & two others are outperforming - report",
-      "url": "https://motleedsnews.com/transfers/why-leeds-united-fans-should-be-excited-amid-oscar-gloukh-transfer-development",
-      "source": "MOT Leeds News"
-     }
-    ]
-   },
-   {
     "topic": "Other",
     "text": "Ilia Gruev scored an own goal during the match against Aston Villa.",
     "from": [
      {
-      "title": "'A Christmas gift!' - Gruev scores bizarre own-goal from outside his own box!",
-      "url": "https://www.skysports.com/watch/video/13627688/premier-league-ilia-gruev-scores-bizarre-own-goal-from-outside-his-own-box",
-      "source": "Sky Sports"
+      "title": "Wayne Rooney congratulated as old footage resurfaces on MOTD after woeful Leeds coverage",
+      "url": "https://motleedsnews.com/match/wayne-rooney-congratulated-after-woeful-leeds-united-coverage-on-match-of-the-day",
+      "source": "MOT Leeds News"
      },
      {
-      "title": "Gruev howler condemns Leeds to defeat at Villa",
-      "url": "https://www.bbc.co.uk/sport/football/videos/c65y1wwpkdyno?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Sport"
-     },
-     {
-      "title": "'Shocker' Gruev own goal summed up Leeds in Villa loss, says fan",
-      "url": "https://www.bbc.co.uk/sport/football/videos/cmx22wz0r3jgo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Sport"
-     },
-     {
-      "title": "'Absolute calamity' - where does Gruev rank in list of shocking own goals?",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cmvggpk43q1vo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Sport"
+      "title": "Owen Hargreaves makes ‘ridiculous’ Aston Villa shout as Leeds pay the price",
+      "url": "https://motleedsnews.com/match/owen-hargreaves-makes-ridiculous-aston-villa-shout-as-leeds-united-pay-the-price",
+      "source": "MOT Leeds News"
      }
     ]
    }
   ],
-  "stories": 33
+  "stories": 34
  }
 }
