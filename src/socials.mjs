@@ -16,12 +16,12 @@ export function handles(claims = {}) {
 export async function lookupSocials(titles, f = fetch, wait = ms => new Promise(r => setTimeout(r, ms))) {
   const out = new Map(), list = [...new Set(titles)];
   for (let i = 0; i < list.length; i += 40) {
-    const u = 'https://www.wikidata.org/w/api.php?' + new URLSearchParams({ action: 'wbgetentities', format: 'json', maxlag: '5', sites: 'enwiki', titles: list.slice(i, i + 40).join('|'), props: 'claims|sitelinks', sitefilter: 'enwiki' });
+    const u = 'https://www.wikidata.org/w/api.php?' + new URLSearchParams({ action: 'wbgetentities', format: 'json', sites: 'enwiki', titles: list.slice(i, i + 40).join('|'), props: 'claims|sitelinks', sitefilter: 'enwiki' });
     let j; for (let go = 0; ; go++) {
       const r = await f(u, { headers: { 'user-agent': UA, 'accept-encoding': 'gzip' }, signal: AbortSignal.timeout(30000) });
       j = r.ok ? await r.json() : { error: { code: String(r.status) } }; if (!j.error) break;
       // Asked to slow down: wait, try twice more, then leave it for the next run.
-      if (go === 2 || !/^(?:maxlag|429|503)$/.test(j.error.code)) throw new Error('Wikidata answered ' + j.error.code);
+      if (go === 2 || !/^(?:429|503)$/.test(j.error.code)) throw new Error('Wikidata answered ' + j.error.code);
       await wait(Math.min(30, +r.headers.get('retry-after') || 10) * 1000);
     }
     for (const e of Object.values(j.entities || {})) if (e.sitelinks?.enwiki) out.set(e.sitelinks.enwiki.title, handles(e.claims));
