@@ -1,0 +1,13 @@
+{
+  // The test version only. The live app uses wrangler.jsonc. This one has its own name, address and votes, and no timer, feedback, alerts or secrets.
+  "$schema": "https://unpkg.com/wrangler@latest/config-schema.json",
+  "name": "leeds-tracker-preview",
+  "main": "worker/preview.js",
+  "compatibility_date": "2026-12-01",
+  "workers_dev": true,
+  "preview_urls": false,
+  "assets": { "directory": "./public", "binding": "ASSETS", "run_worker_first": true },
+  "durable_objects": { "bindings": [{ "name": "VOTES", "class_name": "Votes" }] },
+  "migrations": [{ "tag": "v1", "new_sqlite_classes": ["Votes"] }],
+  "observability": { "enabled": true }
+}

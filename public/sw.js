@@ -1,6 +1,6 @@
 // The app opens from its saved copy straight away, and fetches any newer version in the background for next time.
 // The news is always asked for fresh. If that takes over 2.5 seconds, or there is no signal, the last copy is shown.
-const CACHE = 'leeds-tracker-18', SHELL = ['./', 'data.json', 'manifest.webmanifest', 'icon-192.png'];
+const CACHE = 'our-end-1', SHELL = ['./', 'data.json', 'manifest.webmanifest', 'icon-192.png', 'team.json', 'history.json', 'fonts/gabarito.woff2', 'fonts/hanken.woff2'];
 self.addEventListener('install', e => e.waitUntil(caches.open(CACHE).then(c => c.addAll(SHELL.map(u => new Request(u, { cache: 'reload' })))).then(() => self.skipWaiting())));
 self.addEventListener('activate', e => e.waitUntil(caches.keys().then(ks => Promise.all(ks.filter(k => k !== CACHE).map(k => caches.delete(k)))).then(() => self.clients.claim())));
 self.addEventListener('fetch', e => {
@@ -20,7 +20,7 @@ self.addEventListener('fetch', e => {
 // Phone alerts, only for people who turned them on in Settings.
 self.addEventListener('push', e => {
   let m = {}; try { m = e.data.json(); } catch {}
-  e.waitUntil(self.registration.showNotification(m.title || 'Leeds Tracker', { body: m.body || '', icon: 'icon-192.png', data: { url: /^#[a-z0-9-]+$/.test(m.url) ? m.url : '#news' } }));
+  e.waitUntil(self.registration.showNotification(m.title || 'Our End', { body: m.body || '', icon: 'icon-192.png', data: { url: /^#[a-z0-9-]+$/.test(m.url) ? m.url : '#news' } }));
 });
 self.addEventListener('notificationclick', e => {
   e.notification.close(); const to = new URL('./' + e.notification.data.url, self.registration.scope).href;

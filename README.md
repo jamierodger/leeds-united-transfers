@@ -2,6 +2,16 @@
 
 Reads Leeds United news feeds, works out who is linked with whom, and scores each link. No packages to install and no database.
 
+## The rebrand test version
+
+This branch, `rebrand`, holds the new five-tab design (working name "Our End"). It has its own address and its own votes, and uses the live app's news. The live app is on `main` and is not affected.
+
+- `wrangler.preview.jsonc` and `worker/preview.js` are the test version only. Alerts, feedback and the owner page are switched off there.
+- `public/team.json` holds the facts that are typed in by hand: the ground, travel, fan clubs, famous fans and the closing date for the final-position vote. Update it when something changes, and move `season` and `finishCloses` on each summer.
+- `public/history.json` holds Leeds league results since 1993, for On this day. Add each finished season to it.
+- After changing the icon or name, run `python3 tools/opening.py public/fonts/gabarito.woff2`.
+- To go live: merge `rebrand` into `main`, change "Leeds Tracker" in `worker/alerts.js` if the name changes, then remove the separate test app in Cloudflare.
+
 ## Run it on your computer
 1. Install Node.js 20 or later.
 2. In this folder run `npm start`, then open http://localhost:4919
