@@ -574,7 +574,7 @@
    ]
   }
  ],
- "updated": "2026-12-27T14:10:16.956Z",
+ "updated": "2026-12-27T15:10:15.316Z",
  "seeded": false,
  "players": [
   {
@@ -609,7 +609,7 @@
      "Repeated on 5 days over 9 days"
     ]
    },
-   "heat": 2.5,
+   "heat": 2.47,
    "trend": "hotter",
    "days": [
     0,
@@ -708,7 +708,7 @@
      "2 original sources, strongest: Leeds Live"
     ]
    },
-   "heat": 1.13,
+   "heat": 1.12,
    "trend": "hotter",
    "days": [
     0,
@@ -770,7 +770,7 @@
      "2 original sources, strongest: Sky Sports"
     ]
    },
-   "heat": 1.09,
+   "heat": 1.08,
    "trend": "colder",
    "days": [
     0,
@@ -843,7 +843,7 @@
      "2 original sources, strongest: talkSPORT"
     ]
    },
-   "heat": 1.01,
+   "heat": 1,
    "trend": "hotter",
    "days": [
     0,
@@ -905,7 +905,7 @@
      "1 original source, strongest: Leeds Live"
     ]
    },
-   "heat": 0.93,
+   "heat": 0.92,
    "trend": "new",
    "days": [
     0,
@@ -969,7 +969,7 @@
      "Someone involved has denied or played it down"
     ]
    },
-   "heat": 0.81,
+   "heat": 0.8,
    "trend": "colder",
    "days": [
     0,
@@ -1124,7 +1124,7 @@
      "Repeated on 3 days over 25 days"
     ]
    },
-   "heat": 0.65,
+   "heat": 0.64,
    "trend": "hotter",
    "days": [
     0,
@@ -1284,8 +1284,8 @@
     0,
     1,
     0,
-    0,
     1,
+    0,
     0
    ],
    "first": "2026-12-23T14:03:22.000Z",
@@ -1702,7 +1702,7 @@
      "1 original source, strongest: MOT Leeds News"
     ]
    },
-   "heat": 0.22,
+   "heat": 0.21,
    "trend": "colder",
    "days": [
     0,
@@ -3265,7 +3265,7 @@
    "auto": true,
    "status": "ok",
    "count": 0,
-   "lastOk": "2026-12-27T14:10:16.956Z",
+   "lastOk": "2026-12-27T15:10:15.316Z",
    "rating": 1,
    "change": 0,
    "judged": 0,
@@ -3280,7 +3280,7 @@
    "auto": true,
    "status": "ok",
    "count": 19,
-   "lastOk": "2026-12-27T14:10:16.956Z",
+   "lastOk": "2026-12-27T15:10:15.316Z",
    "rating": 0.85,
    "change": 0,
    "judged": 0,
@@ -3310,7 +3310,7 @@
    "auto": true,
    "status": "ok",
    "count": 10,
-   "lastOk": "2026-12-27T14:10:16.956Z",
+   "lastOk": "2026-12-27T15:10:15.316Z",
    "rating": 0.5,
    "change": 0,
    "judged": 0,
@@ -3325,7 +3325,7 @@
    "auto": true,
    "status": "ok",
    "count": 89,
-   "lastOk": "2026-12-27T14:10:16.956Z",
+   "lastOk": "2026-12-27T15:10:15.316Z",
    "rating": 0.3,
    "change": 0,
    "judged": 0,
@@ -3339,8 +3339,8 @@
    "reliability": 0.35,
    "auto": true,
    "status": "ok",
-   "count": 88,
-   "lastOk": "2026-12-27T14:10:16.956Z",
+   "count": 90,
+   "lastOk": "2026-12-27T15:10:15.316Z",
    "rating": 0.35,
    "change": 0,
    "judged": 0,
@@ -3355,7 +3355,7 @@
    "auto": true,
    "status": "ok",
    "count": 19,
-   "lastOk": "2026-12-27T14:10:16.956Z",
+   "lastOk": "2026-12-27T15:10:15.316Z",
    "rating": 0.9,
    "change": 0,
    "judged": 0,
@@ -3369,8 +3369,8 @@
    "reliability": 0.88,
    "auto": true,
    "status": "ok",
-   "count": 5,
-   "lastOk": "2026-12-27T14:10:16.956Z",
+   "count": 3,
+   "lastOk": "2026-12-27T15:10:15.316Z",
    "rating": 0.88,
    "change": 0,
    "judged": 0,
@@ -3385,7 +3385,7 @@
    "auto": true,
    "status": "ok",
    "count": 20,
-   "lastOk": "2026-12-27T14:10:16.956Z",
+   "lastOk": "2026-12-27T15:10:15.316Z",
    "rating": 0.85,
    "change": 0,
    "judged": 0,
@@ -3400,7 +3400,7 @@
    "auto": true,
    "status": "ok",
    "count": 25,
-   "lastOk": "2026-12-27T14:10:16.956Z",
+   "lastOk": "2026-12-27T15:10:15.316Z",
    "rating": 0.6,
    "change": 0,
    "judged": 0,
@@ -3638,8 +3638,8 @@
     }
    ]
   },
-  "checked": "2026-12-27T14:10:16.956Z",
-  "tvAt": "2026-12-27T08:10:17.749Z",
+  "checked": "2026-12-27T15:10:15.316Z",
+  "tvAt": "2026-12-27T15:10:15.316Z",
   "officials": {
    "referee": "Tom Bramall",
    "var": "Constantine Hatzidakis",
@@ -4518,7 +4518,7 @@
     ]
    }
   ],
-  "at": "2026-12-27T14:10:16.956Z",
+  "at": "2026-12-27T15:10:15.316Z",
   "week": {
    "no": 17,
    "matches": [
@@ -5164,7 +5164,7 @@
     "until": "8 January 2027"
    }
   ],
-  "at": "2026-12-27T14:10:16.956Z"
+  "at": "2026-12-27T15:10:15.316Z"
  },
  "window": {
   "name": "January 2027",
@@ -5328,9 +5328,36 @@
   "verdicts": []
  },
  "brief": {
-  "at": "2026-12-27T14:10:23.858Z",
-  "overall": null,
+  "at": "2026-12-27T15:10:21.879Z",
+  "overall": "Leeds United suffered a defeat to Aston Villa following an Ilia Gruev own goal amidst various transfer reports.",
   "points": [
+   {
+    "topic": "Transfers",
+    "text": "Reports suggest Tarik Muharemovic is attracting interest from Liverpool and Barcelona as his transfer value has doubled.",
+    "from": [
+     {
+      "title": "Tarik Muharemovic transfer value 'doubled' as Liverpool and Barcelona interest 'no surprise'",
+      "url": "https://www.leeds-live.co.uk/sport/leeds-united/tarik-muharemovic-transfer-value-doubled-35079245",
+      "source": "Leeds Live"
+     },
+     {
+      "title": "Daniel Farke makes Leeds United transfer sale admission amid Tarik Muharemovic talk",
+      "url": "https://www.leeds-live.co.uk/sport/leeds-united/daniel-farke-makes-leeds-united-35098875",
+      "source": "Leeds Live"
+     }
+    ]
+   },
+   {
+    "topic": "Transfers",
+    "text": "There are reports that Manchester City may have a buyback clause for James Trafford.",
+    "from": [
+     {
+      "title": "Ex-Leeds player shares what he knows about James Trafford exit clause at Elland Road",
+      "url": "https://motleedsnews.com/transfers/ex-leeds-united-loanee-reveals-what-he-knows-about-james-trafford-exit-clause",
+      "source": "MOT Leeds News"
+     }
+    ]
+   },
    {
     "topic": "Transfers",
     "text": "Melvin Bard is the subject of transfer rumours.",
@@ -5344,28 +5371,12 @@
    },
    {
     "topic": "Transfers",
-    "text": "Ethan Ampadu's situation may require a long-term transfer aim to resolve.",
+    "text": "Ethan Ampadu's situation at the club may require a long-term transfer aim to resolve.",
     "from": [
      {
       "title": "Leeds United's Ethan Ampadu problem might only be fixed by long-term transfer aim",
       "url": "https://www.leeds-live.co.uk/sport/leeds-united/leeds-uniteds-ethan-ampadu-problem-35107498",
       "source": "Leeds Live"
-     },
-     {
-      "title": "‘I'd love to have…’ - Farke makes transfer admission post-Leeds loss vs Aston Villa",
-      "url": "https://motleedsnews.com/transfers/what-daniel-farkes-latest-january-transfer-admission-means-for-leeds-united",
-      "source": "MOT Leeds News"
-     }
-    ]
-   },
-   {
-    "topic": "Transfers",
-    "text": "Lukas Nmecha, Jean-Matteo Bahoya, and Dan James face uncertain futures at the club.",
-    "from": [
-     {
-      "title": "‘I'd love to have…’ - Farke makes transfer admission post-Leeds loss vs Aston Villa",
-      "url": "https://motleedsnews.com/transfers/what-daniel-farkes-latest-january-transfer-admission-means-for-leeds-united",
-      "source": "MOT Leeds News"
      }
     ]
    },
@@ -5373,11 +5384,6 @@
     "topic": "Other",
     "text": "Ilia Gruev scored an own goal during the match against Aston Villa.",
     "from": [
-     {
-      "title": "‘I'd love to have…’ - Farke makes transfer admission post-Leeds loss vs Aston Villa",
-      "url": "https://motleedsnews.com/transfers/what-daniel-farkes-latest-january-transfer-admission-means-for-leeds-united",
-      "source": "MOT Leeds News"
-     },
      {
       "title": "'A Christmas gift!' - Gruev scores bizarre own-goal from outside his own box!",
       "url": "https://www.skysports.com/watch/video/13627688/premier-league-ilia-gruev-scores-bizarre-own-goal-from-outside-his-own-box",
@@ -5392,10 +5398,15 @@
       "title": "'Shocker' Gruev own goal summed up Leeds in Villa loss, says fan",
       "url": "https://www.bbc.co.uk/sport/football/videos/cmx22wz0r3jgo?at_medium=RSS&at_campaign=rss",
       "source": "BBC Sport"
+     },
+     {
+      "title": "'Absolute calamity' - where does Gruev rank in list of shocking own goals?",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cmvggpk43q1vo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport"
      }
     ]
    }
   ],
-  "stories": 17
+  "stories": 27
  }
 }
