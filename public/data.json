@@ -574,7 +574,7 @@
    ]
   }
  ],
- "updated": "2026-12-27T10:10:17.480Z",
+ "updated": "2026-12-27T11:10:19.781Z",
  "seeded": false,
  "players": [
   {
@@ -609,7 +609,7 @@
      "Repeated on 5 days over 9 days"
     ]
    },
-   "heat": 2.6,
+   "heat": 2.57,
    "trend": "hotter",
    "days": [
     0,
@@ -708,7 +708,7 @@
      "2 original sources, strongest: Leeds Live"
     ]
    },
-   "heat": 1.17,
+   "heat": 1.16,
    "trend": "hotter",
    "days": [
     0,
@@ -770,7 +770,7 @@
      "2 original sources, strongest: Sky Sports"
     ]
    },
-   "heat": 1.14,
+   "heat": 1.13,
    "trend": "colder",
    "days": [
     0,
@@ -839,7 +839,7 @@
      "1 original source, strongest: Leeds Live"
     ]
    },
-   "heat": 0.97,
+   "heat": 0.96,
    "trend": "new",
    "days": [
     0,
@@ -970,13 +970,13 @@
      "Repeated on 4 days over 62 days"
     ]
    },
-   "heat": 0.82,
+   "heat": 0.81,
    "trend": "colder",
    "days": [
     0,
     0,
-    0,
     1,
+    0,
     0,
     1,
     0,
@@ -1131,7 +1131,7 @@
      "3 original sources, strongest: Daily Mail"
     ]
    },
-   "heat": 0.65,
+   "heat": 0.64,
    "trend": "colder",
    "days": [
     0,
@@ -1204,7 +1204,7 @@
      "1 original source, strongest: TEAMtalk"
     ]
    },
-   "heat": 0.63,
+   "heat": 0.62,
    "trend": "steady",
    "days": [
     0,
@@ -1266,8 +1266,8 @@
      "1 original source, strongest: Daily Mail"
     ]
    },
-   "heat": 0.46,
-   "trend": "new",
+   "heat": 0.45,
+   "trend": "colder",
    "days": [
     0,
     0,
@@ -1279,8 +1279,8 @@
     0,
     0,
     0,
-    0,
     1,
+    0,
     0,
     0
    ],
@@ -1563,7 +1563,7 @@
      "Repeated on 3 days over 84 days"
     ]
    },
-   "heat": 0.25,
+   "heat": 0.24,
    "trend": "colder",
    "days": [
     0,
@@ -1753,7 +1753,7 @@
      "1 original source, strongest: Sky Sports"
     ]
    },
-   "heat": 0.15,
+   "heat": 0.14,
    "trend": "colder",
    "days": [
     0,
@@ -1820,8 +1820,8 @@
     0,
     0,
     0,
-    0,
     1,
+    0,
     0,
     0,
     0,
@@ -1871,8 +1871,8 @@
    "trend": "quiet",
    "days": [
     0,
-    0,
-    2,
+    1,
+    1,
     0,
     0,
     0,
@@ -2031,6 +2031,14 @@
   }
  ],
  "news": [
+  {
+   "title": "Leeds tick unwanted boxes and don't get away with it - Graham Smyth's Villa Verdict",
+   "url": "https://www.leedsunited.com/en/news/leeds-tick-unwanted-boxes-and-dont-get-away-with-it-graham-smyths-villa-verdict",
+   "source": "Leeds United (official)",
+   "origin": "Yorkshire Evening Post",
+   "date": "2026-12-27T12:00:00.000Z",
+   "category": "Matches"
+  },
   {
    "title": "Andy Townsend spots what left DCL irate with Leeds teammate in loss vs Aston Villa",
    "url": "https://motleedsnews.com/match/andy-townsend-spots-what-left-calvert-lewin-furious-with-leeds-united-teammate-in-loss-vs-aston-villa",
@@ -3237,14 +3245,6 @@
    "origin": "Leeds United (official)",
    "date": "2026-12-21T18:00:05.794Z",
    "category": "Other club news"
-  },
-  {
-   "title": "'Wow' - Adam Pope responds to Leeds reveal as fans told to get passports ready",
-   "url": "https://motleedsnews.com/match/adam-pope-responds-to-leeds-reveal-as-fans-told-to-get-passports-ready-wow",
-   "source": "MOT Leeds News",
-   "origin": "BBC Sport",
-   "date": "2026-12-21T18:00:00.000Z",
-   "category": "Other club news"
   }
  ],
  "sources": [
@@ -3256,8 +3256,8 @@
    "reliability": 1,
    "auto": true,
    "status": "ok",
-   "count": 0,
-   "lastOk": "2026-12-27T10:10:17.480Z",
+   "count": 1,
+   "lastOk": "2026-12-27T11:10:19.781Z",
    "rating": 1,
    "change": 0,
    "judged": 0,
@@ -3272,7 +3272,7 @@
    "auto": true,
    "status": "ok",
    "count": 19,
-   "lastOk": "2026-12-27T10:10:17.480Z",
+   "lastOk": "2026-12-27T11:10:19.781Z",
    "rating": 0.85,
    "change": 0,
    "judged": 0,
@@ -3302,7 +3302,7 @@
    "auto": true,
    "status": "ok",
    "count": 10,
-   "lastOk": "2026-12-27T10:10:17.480Z",
+   "lastOk": "2026-12-27T11:10:19.781Z",
    "rating": 0.5,
    "change": 0,
    "judged": 0,
@@ -3317,7 +3317,7 @@
    "auto": true,
    "status": "ok",
    "count": 88,
-   "lastOk": "2026-12-27T10:10:17.480Z",
+   "lastOk": "2026-12-27T11:10:19.781Z",
    "rating": 0.3,
    "change": 0,
    "judged": 0,
@@ -3331,8 +3331,8 @@
    "reliability": 0.35,
    "auto": true,
    "status": "ok",
-   "count": 78,
-   "lastOk": "2026-12-27T10:10:17.480Z",
+   "count": 79,
+   "lastOk": "2026-12-27T11:10:19.781Z",
    "rating": 0.35,
    "change": 0,
    "judged": 0,
@@ -3347,7 +3347,7 @@
    "auto": true,
    "status": "ok",
    "count": 19,
-   "lastOk": "2026-12-27T10:10:17.480Z",
+   "lastOk": "2026-12-27T11:10:19.781Z",
    "rating": 0.9,
    "change": 0,
    "judged": 0,
@@ -3362,7 +3362,7 @@
    "auto": true,
    "status": "ok",
    "count": 5,
-   "lastOk": "2026-12-27T10:10:17.480Z",
+   "lastOk": "2026-12-27T11:10:19.781Z",
    "rating": 0.88,
    "change": 0,
    "judged": 0,
@@ -3377,7 +3377,7 @@
    "auto": true,
    "status": "ok",
    "count": 20,
-   "lastOk": "2026-12-27T10:10:17.480Z",
+   "lastOk": "2026-12-27T11:10:19.781Z",
    "rating": 0.85,
    "change": 0,
    "judged": 0,
@@ -3392,7 +3392,7 @@
    "auto": true,
    "status": "ok",
    "count": 25,
-   "lastOk": "2026-12-27T10:10:17.480Z",
+   "lastOk": "2026-12-27T11:10:19.781Z",
    "rating": 0.6,
    "change": 0,
    "judged": 0,
@@ -3578,7 +3578,7 @@
    "players": [],
    "from": []
   },
-  "checked": "2026-12-27T10:10:17.480Z",
+  "checked": "2026-12-27T11:10:19.781Z",
   "tvAt": "2026-12-27T08:10:17.749Z",
   "officials": {
    "referee": "Tom Bramall",
@@ -4458,7 +4458,7 @@
     ]
    }
   ],
-  "at": "2026-12-27T10:10:17.480Z",
+  "at": "2026-12-27T11:10:19.781Z",
   "week": {
    "no": 17,
    "matches": [
@@ -5104,7 +5104,7 @@
     "until": "8 January 2027"
    }
   ],
-  "at": "2026-12-27T10:10:17.480Z"
+  "at": "2026-12-27T11:10:19.781Z"
  },
  "window": {
   "name": "January 2027",
@@ -5261,9 +5261,20 @@
   "verdicts": []
  },
  "brief": {
-  "at": "2026-12-27T10:10:23.572Z",
-  "overall": null,
+  "at": "2026-12-27T11:10:24.748Z",
+  "overall": "Leeds United suffered a defeat at Aston Villa following an own goal, while several transfer reports have emerged regarding key players.",
   "points": [
+   {
+    "topic": "Transfers",
+    "text": "Reports suggest Tarik Muharemovic is of interest to Liverpool and Barcelona.",
+    "from": [
+     {
+      "title": "Tarik Muharemovic transfer value 'doubled' as Liverpool and Barcelona interest 'no surprise'",
+      "url": "https://www.leeds-live.co.uk/sport/leeds-united/tarik-muharemovic-transfer-value-doubled-35079245",
+      "source": "Leeds Live"
+     }
+    ]
+   },
    {
     "topic": "Transfers",
     "text": "There are reports regarding the future of Melvin Bard.",
@@ -5277,7 +5288,7 @@
    },
    {
     "topic": "Transfers",
-    "text": "It is reported that Ethan Ampadu's situation may require a long-term transfer aim.",
+    "text": "A long-term transfer aim may be required to address the situation with Ethan Ampadu.",
     "from": [
      {
       "title": "Leeds United's Ethan Ampadu problem might only be fixed by long-term transfer aim",
@@ -5313,6 +5324,6 @@
     ]
    }
   ],
-  "stories": 21
+  "stories": 20
  }
 }
