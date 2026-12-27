@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T19:04:44.302Z",
+ "updated": "2026-12-27T20:10:17.749Z",
  "reports": [
   {
    "title": "Leeds United in line for unexpected capital gain – Transfer cash boost for Whites",
@@ -5259,7 +5259,7 @@
    "auto": true,
    "status": "ok",
    "count": 0,
-   "lastOk": "2026-12-27T19:04:44.302Z",
+   "lastOk": "2026-12-27T20:10:17.749Z",
    "rating": 1,
    "change": 0,
    "judged": 0,
@@ -5274,7 +5274,7 @@
    "auto": true,
    "status": "ok",
    "count": 19,
-   "lastOk": "2026-12-27T19:04:44.302Z",
+   "lastOk": "2026-12-27T20:10:17.749Z",
    "rating": 0.85,
    "change": 0,
    "judged": 0,
@@ -5304,7 +5304,7 @@
    "auto": true,
    "status": "ok",
    "count": 10,
-   "lastOk": "2026-12-27T19:04:44.302Z",
+   "lastOk": "2026-12-27T20:10:17.749Z",
    "rating": 0.5,
    "change": 0,
    "judged": 0,
@@ -5318,8 +5318,8 @@
    "reliability": 0.3,
    "auto": true,
    "status": "ok",
-   "count": 92,
-   "lastOk": "2026-12-27T19:04:44.302Z",
+   "count": 91,
+   "lastOk": "2026-12-27T20:10:17.749Z",
    "rating": 0.3,
    "change": 0,
    "judged": 0,
@@ -5333,8 +5333,8 @@
    "reliability": 0.35,
    "auto": true,
    "status": "ok",
-   "count": 102,
-   "lastOk": "2026-12-27T19:04:44.302Z",
+   "count": 104,
+   "lastOk": "2026-12-27T20:10:17.749Z",
    "rating": 0.35,
    "change": 0,
    "judged": 0,
@@ -5349,7 +5349,7 @@
    "auto": true,
    "status": "ok",
    "count": 18,
-   "lastOk": "2026-12-27T19:04:44.302Z",
+   "lastOk": "2026-12-27T20:10:17.749Z",
    "rating": 0.9,
    "change": 0,
    "judged": 0,
@@ -5364,7 +5364,7 @@
    "auto": true,
    "status": "ok",
    "count": 3,
-   "lastOk": "2026-12-27T19:04:44.302Z",
+   "lastOk": "2026-12-27T20:10:17.749Z",
    "rating": 0.88,
    "change": 0,
    "judged": 0,
@@ -5379,7 +5379,7 @@
    "auto": true,
    "status": "ok",
    "count": 20,
-   "lastOk": "2026-12-27T19:04:44.302Z",
+   "lastOk": "2026-12-27T20:10:17.749Z",
    "rating": 0.85,
    "change": 0,
    "judged": 0,
@@ -5394,7 +5394,7 @@
    "auto": true,
    "status": "ok",
    "count": 25,
-   "lastOk": "2026-12-27T19:04:44.302Z",
+   "lastOk": "2026-12-27T20:10:17.749Z",
    "rating": 0.6,
    "change": 0,
    "judged": 0,
@@ -6515,7 +6515,7 @@
     "tbc": false
    }
   ],
-  "fixturesAt": 1798398284302,
+  "fixturesAt": 1798402217749,
   "lastMatch": 1798296033635,
   "next": "2026-12-29T19:30:00.000ZHull City",
   "squad": [
@@ -6565,24 +6565,29 @@
   }
  },
  "brief": {
-  "key": "v9|Leeds have green light to open talks for new January signing, bid ready - report|Leeds sources share how ‘enormous bid’ could tempt sale of 2025 arrival - report|Ex-Leeds player shares what he knows about James Trafford exit clause at Elland Road|Tarik Muharemovic transfer value 'doubled' as Liverpool and Barcelona interest 'no surprise'|Leeds United's Ethan Ampadu problem might only be fixed by long-term transfer aim|Leeds sniff around attacker who only Yamal & two others are outperforming - report|Muharemovic seen ‘screaming’ at Leeds teammates in unseen moment from Villa Park - Graham Smyth|Leeds United’s next 5 Premier League fixtures compared to Liverpool, Newcastle & other rivals after Aston Villa defeat|Dressing room errand, Muharemović team talk and off-camera Villa moments|‘I'd love to have…’ - Farke makes transfer admission post-Leeds loss vs Aston Villa|Everything Daniel Farke said after Leeds United defeat - January transfers, Conor Gallagher and Melvin Bard|Wayne Rooney congratulated as old footage resurfaces on MOTD after woeful Leeds coverage|'A Christmas gift!' - Gruev scores bizarre own-goal from outside his own box!|Gruev howler condemns Leeds to defeat at Villa|'Shocker' Gruev own goal summed up Leeds in Villa loss, says fan|Owen Hargreaves makes ‘ridiculous’ Aston Villa shout as Leeds pay the price",
-  "at": "2026-12-27T18:10:20.658Z",
-  "overall": "Leeds United face transfer speculation regarding several players following their recent defeat to Aston Villa.",
+  "key": "v9|Leeds have green light to open talks for new January signing, bid ready - report|Leeds sources share how ‘enormous bid’ could tempt sale of 2025 arrival - report|Ex-Leeds player shares what he knows about James Trafford exit clause at Elland Road|Tarik Muharemovic transfer value 'doubled' as Liverpool and Barcelona interest 'no surprise'|Daniel Farke makes Leeds United transfer sale admission amid Tarik Muharemovic talk|Leeds United's Ethan Ampadu problem might only be fixed by long-term transfer aim|Leeds sniff around attacker who only Yamal & two others are outperforming - report|Muharemovic seen ‘screaming’ at Leeds teammates in unseen moment from Villa Park - Graham Smyth|Leeds United’s next 5 Premier League fixtures compared to Liverpool, Newcastle & other rivals after Aston Villa defeat|Dressing room errand, Muharemović team talk and off-camera Villa moments|‘I'd love to have…’ - Farke makes transfer admission post-Leeds loss vs Aston Villa|Everything Daniel Farke said after Leeds United defeat - January transfers, Conor Gallagher and Melvin Bard|Wayne Rooney congratulated as old footage resurfaces on MOTD after woeful Leeds coverage|'A Christmas gift!' - Gruev scores bizarre own-goal from outside his own box!|Gruev howler condemns Leeds to defeat at Villa|'Shocker' Gruev own goal summed up Leeds in Villa loss, says fan|Owen Hargreaves makes ‘ridiculous’ Aston Villa shout as Leeds pay the price|Magical Manzambi produces again as Fulham pushing self-destruct button|'Absolute calamity' - where does Gruev rank in list of shocking own goals?|‘Heartbroken’ - Daniel Farke gives reaction to calamitous Ilia Gruev own goal in Leeds United defeat|Daniel Farke admission on Leeds United defeat to Aston Villa with Ilia Gruev own goal take and reality|Gruev’s comedy long-range own goal sinks Leeds as Aston Villa extend unbeaten run|Daniel Farke live Leeds United reaction to loss at Aston Villa and horror own goal|Aston Villa 2 Leeds United 0: Ilia Gruev nightmare gifts Villa points in poor first-half showing|\"It got away from us\" James Justin's thoughts on defeat at Villa Park|James Justin refuses to play blame game after Leeds United lose to Aston Villa|‘Good teams bounce back’ - Longstaff on Hull City reset after Aston Villa defeat|Full-time report as Leeds United lose festive fixture at Aston Villa|Muharemović explains why he's relishing frenetic festive fixture list ahead of Villa clash|Leeds United star surprises shoppers at popular store|‘Everything is possible’: Returning Leeds United star’s exciting European message ahead of Aston Villa trip|Chris O’Connor: Why 2026 has been the best year to be a Leeds United fan in decades",
+  "at": "2026-12-27T20:10:22.113Z",
+  "overall": null,
   "points": [
    {
     "topic": "Transfers",
-    "text": "Reports suggest Leeds are ready to open talks to sign Louis Page from Leicester City in January.",
+    "text": "Tarik Muharemovic is attracting interest from Liverpool and Barcelona, with reports suggesting his transfer value has doubled.",
     "from": [
      {
-      "title": "Leeds have green light to open talks for new January signing, bid ready - report",
-      "url": "https://motleedsnews.com/transfers/leeds-united-prepare-move-for-teenage-sensation-louis-page-as-leicesters-sale-stance-emerges",
-      "source": "MOT Leeds News"
+      "title": "Tarik Muharemovic transfer value 'doubled' as Liverpool and Barcelona interest 'no surprise'",
+      "url": "https://www.leeds-live.co.uk/sport/leeds-united/tarik-muharemovic-transfer-value-doubled-35079245",
+      "source": "Leeds Live"
+     },
+     {
+      "title": "Daniel Farke makes Leeds United transfer sale admission amid Tarik Muharemovic talk",
+      "url": "https://www.leeds-live.co.uk/sport/leeds-united/daniel-farke-makes-leeds-united-35098875",
+      "source": "Leeds Live"
      }
     ]
    },
    {
     "topic": "Transfers",
-    "text": "Jaka Bijol has been linked with a potential exit from the club this winter.",
+    "text": "Jaka Bijol has been linked with a potential exit from the club in January.",
     "from": [
      {
       "title": "Leeds sources share how ‘enormous bid’ could tempt sale of 2025 arrival - report",
@@ -6593,7 +6598,7 @@
    },
    {
     "topic": "Transfers",
-    "text": "There are reports that Manchester City have a buyback clause for James Trafford.",
+    "text": "Micky Gray believes Manchester City have a buyback clause for James Trafford.",
     "from": [
      {
       "title": "Ex-Leeds player shares what he knows about James Trafford exit clause at Elland Road",
@@ -6604,18 +6609,7 @@
    },
    {
     "topic": "Transfers",
-    "text": "Tarik Muharemovic has attracted interest from Liverpool and Barcelona, with his transfer value reportedly doubled.",
-    "from": [
-     {
-      "title": "Tarik Muharemovic transfer value 'doubled' as Liverpool and Barcelona interest 'no surprise'",
-      "url": "https://www.leeds-live.co.uk/sport/leeds-united/tarik-muharemovic-transfer-value-doubled-35079245",
-      "source": "Leeds Live"
-     }
-    ]
-   },
-   {
-    "topic": "Transfers",
-    "text": "Leeds are reportedly interested in Ajax attacker Oscar Gloukh.",
+    "text": "Ajax's Oscar Gloukh is reportedly on the club's radar as a potential attacking addition.",
     "from": [
      {
       "title": "Leeds sniff around attacker who only Yamal & two others are outperforming - report",
@@ -6623,20 +6617,9 @@
       "source": "MOT Leeds News"
      }
     ]
-   },
-   {
-    "topic": "Transfers",
-    "text": "Ethan Ampadu's situation may require a long-term transfer solution.",
-    "from": [
-     {
-      "title": "Leeds United's Ethan Ampadu problem might only be fixed by long-term transfer aim",
-      "url": "https://www.leeds-live.co.uk/sport/leeds-united/leeds-uniteds-ethan-ampadu-problem-35107498",
-      "source": "Leeds Live"
-     }
-    ]
    }
   ],
-  "stories": 16
+  "stories": 32
  },
  "league": {
   "season": "2026-27",
@@ -7195,6 +7178,10 @@
     0,
     1
    ],
+   "MUN_NFO": [
+    2,
+    0
+   ],
    "MUN_TOT": [
     1,
     1
@@ -7347,7 +7334,7 @@
    "19": "down",
    "20": "down"
   },
-  "at": 1798398284302,
+  "at": 1798402217749,
   "fixtures": [
    {
     "week": 1,
@@ -10132,7 +10119,7 @@
     "date": "2026-12-27T19:00:00.000Z"
    }
   },
-  "oddsAt": 1798398284302,
+  "oddsAt": 1798402217749,
   "played": {
    "ARS_COV": "2026-08-21T19:00:00.000Z",
    "HUL_MUN": "2026-08-22T11:30:00.000Z",
@@ -12015,7 +12002,7 @@
     "r": "L"
    }
   ],
-  "at": 1798398284302
+  "at": 1798402217749
  },
  "rivalsFixed": true,
  "verdicts": [],
