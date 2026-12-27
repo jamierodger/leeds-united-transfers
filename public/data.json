@@ -574,7 +574,7 @@
    ]
   }
  ],
- "updated": "2026-12-27T12:10:15.635Z",
+ "updated": "2026-12-27T13:10:16.935Z",
  "seeded": false,
  "players": [
   {
@@ -609,7 +609,7 @@
      "Repeated on 5 days over 9 days"
     ]
    },
-   "heat": 2.55,
+   "heat": 2.52,
    "trend": "hotter",
    "days": [
     0,
@@ -708,7 +708,7 @@
      "2 original sources, strongest: Leeds Live"
     ]
    },
-   "heat": 1.15,
+   "heat": 1.14,
    "trend": "hotter",
    "days": [
     0,
@@ -720,8 +720,8 @@
     0,
     0,
     0,
-    0,
     1,
+    0,
     0,
     0,
     1
@@ -770,7 +770,7 @@
      "2 original sources, strongest: Sky Sports"
     ]
    },
-   "heat": 1.12,
+   "heat": 1.11,
    "trend": "colder",
    "days": [
     0,
@@ -839,7 +839,7 @@
      "1 original source, strongest: Leeds Live"
     ]
    },
-   "heat": 0.95,
+   "heat": 0.94,
    "trend": "new",
    "days": [
     0,
@@ -903,7 +903,7 @@
      "Someone involved has denied or played it down"
     ]
    },
-   "heat": 0.83,
+   "heat": 0.82,
    "trend": "colder",
    "days": [
     0,
@@ -970,7 +970,7 @@
      "Repeated on 4 days over 62 days"
     ]
    },
-   "heat": 0.8,
+   "heat": 0.79,
    "trend": "colder",
    "days": [
     0,
@@ -981,8 +981,8 @@
     0,
     0,
     0,
-    1,
-    1,
+    2,
+    0,
     0,
     0,
     0,
@@ -1058,7 +1058,7 @@
      "Repeated on 3 days over 25 days"
     ]
    },
-   "heat": 0.66,
+   "heat": 0.65,
    "trend": "hotter",
    "days": [
     0,
@@ -1266,7 +1266,7 @@
      "1 original source, strongest: Daily Mail"
     ]
    },
-   "heat": 0.45,
+   "heat": 0.44,
    "trend": "colder",
    "days": [
     0,
@@ -1325,7 +1325,7 @@
      "1 original source, strongest: Tuttosport"
     ]
    },
-   "heat": 0.36,
+   "heat": 0.35,
    "trend": "colder",
    "days": [
     0,
@@ -1384,7 +1384,7 @@
      "1 original source, strongest: NUFC Blog"
     ]
    },
-   "heat": 0.32,
+   "heat": 0.31,
    "trend": "colder",
    "days": [
     0,
@@ -1443,7 +1443,7 @@
      "1 original source, strongest: NUFC Blog"
     ]
    },
-   "heat": 0.32,
+   "heat": 0.31,
    "trend": "colder",
    "days": [
     0,
@@ -2032,6 +2032,14 @@
  ],
  "news": [
   {
+   "title": "Leeds predicted lineup vs. Hull: Ethan Ampadu returns, Noah Okafor decision",
+   "url": "https://www.sportsmole.co.uk/football/leeds-united/predicted-lineups/ampadu-returns-okafor-call-how-leeds-could-line-up-against-hull_611879.html",
+   "source": "Sports Mole",
+   "origin": "Sports Mole",
+   "date": "2026-12-27T12:24:49.000Z",
+   "category": "Injuries and team news"
+  },
+  {
    "title": "Leeds tick unwanted boxes and don't get away with it - Graham Smyth's Villa Verdict",
    "url": "https://www.leedsunited.com/en/news/leeds-tick-unwanted-boxes-and-dont-get-away-with-it-graham-smyths-villa-verdict",
    "source": "Leeds United (official)",
@@ -2061,6 +2069,14 @@
    "source": "Sports Mole",
    "origin": "Sports Mole",
    "date": "2026-12-27T11:27:09.000Z",
+   "category": "Injuries and team news"
+  },
+  {
+   "title": "Hull City absentees could hit double figures as key Leeds star to return in latest team news",
+   "url": "https://motleedsnews.com/match/hull-city-absentees-could-hit-double-figures-in-latest-leeds-united-boost",
+   "source": "MOT Leeds News",
+   "origin": "MOT Leeds News",
+   "date": "2026-12-27T10:45:00.000Z",
    "category": "Injuries and team news"
   },
   {
@@ -3229,22 +3245,6 @@
    "origin": "talkSPORT",
    "date": "2026-12-22T07:00:00.000Z",
    "category": "Other club news"
-  },
-  {
-   "title": "Leeds United latest injury news and return dates amid Ethan Ampadu blow vs Aston Villa",
-   "url": "https://www.leeds-live.co.uk/sport/leeds-united/leeds-united-latest-injury-news-35085219",
-   "source": "Leeds Live",
-   "origin": "Leeds Live",
-   "date": "2026-12-22T07:00:00.000Z",
-   "category": "Injuries and team news"
-  },
-  {
-   "title": "Disability football club scores a dream Premier League visit",
-   "url": "https://www.bbc.co.uk/news/videos/c5399l09lvp1o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Sport",
-   "origin": "BBC Sport",
-   "date": "2026-12-22T06:52:11.000Z",
-   "category": "Other club news"
   }
  ],
  "sources": [
@@ -3257,7 +3257,7 @@
    "auto": true,
    "status": "ok",
    "count": 0,
-   "lastOk": "2026-12-27T12:10:15.635Z",
+   "lastOk": "2026-12-27T13:10:16.935Z",
    "rating": 1,
    "change": 0,
    "judged": 0,
@@ -3272,7 +3272,7 @@
    "auto": true,
    "status": "ok",
    "count": 19,
-   "lastOk": "2026-12-27T12:10:15.635Z",
+   "lastOk": "2026-12-27T13:10:16.935Z",
    "rating": 0.85,
    "change": 0,
    "judged": 0,
@@ -3302,7 +3302,7 @@
    "auto": true,
    "status": "ok",
    "count": 10,
-   "lastOk": "2026-12-27T12:10:15.635Z",
+   "lastOk": "2026-12-27T13:10:16.935Z",
    "rating": 0.5,
    "change": 0,
    "judged": 0,
@@ -3317,7 +3317,7 @@
    "auto": true,
    "status": "ok",
    "count": 89,
-   "lastOk": "2026-12-27T12:10:15.635Z",
+   "lastOk": "2026-12-27T13:10:16.935Z",
    "rating": 0.3,
    "change": 0,
    "judged": 0,
@@ -3331,8 +3331,8 @@
    "reliability": 0.35,
    "auto": true,
    "status": "ok",
-   "count": 84,
-   "lastOk": "2026-12-27T12:10:15.635Z",
+   "count": 85,
+   "lastOk": "2026-12-27T13:10:16.935Z",
    "rating": 0.35,
    "change": 0,
    "judged": 0,
@@ -3347,7 +3347,7 @@
    "auto": true,
    "status": "ok",
    "count": 19,
-   "lastOk": "2026-12-27T12:10:15.635Z",
+   "lastOk": "2026-12-27T13:10:16.935Z",
    "rating": 0.9,
    "change": 0,
    "judged": 0,
@@ -3362,7 +3362,7 @@
    "auto": true,
    "status": "ok",
    "count": 5,
-   "lastOk": "2026-12-27T12:10:15.635Z",
+   "lastOk": "2026-12-27T13:10:16.935Z",
    "rating": 0.88,
    "change": 0,
    "judged": 0,
@@ -3377,7 +3377,7 @@
    "auto": true,
    "status": "ok",
    "count": 20,
-   "lastOk": "2026-12-27T12:10:15.635Z",
+   "lastOk": "2026-12-27T13:10:16.935Z",
    "rating": 0.85,
    "change": 0,
    "judged": 0,
@@ -3392,7 +3392,7 @@
    "auto": true,
    "status": "ok",
    "count": 25,
-   "lastOk": "2026-12-27T12:10:15.635Z",
+   "lastOk": "2026-12-27T13:10:16.935Z",
    "rating": 0.6,
    "change": 0,
    "judged": 0,
@@ -3571,8 +3571,26 @@
    }
   ],
   "leeds": {
-   "players": [],
-   "from": []
+   "players": [
+    {
+     "name": "Ethan Ampadu",
+     "status": "suspended",
+     "why": null,
+     "source": "Sports Mole",
+     "official": false,
+     "url": "https://www.sportsmole.co.uk/football/leeds-united/predicted-lineups/ampadu-returns-okafor-call-how-leeds-could-line-up-against-hull_611879.html",
+     "date": "2026-12-27T12:24:49.000Z"
+    }
+   ],
+   "from": [
+    {
+     "title": "Leeds predicted lineup vs. Hull: Ethan Ampadu returns, Noah Okafor decision",
+     "url": "https://www.sportsmole.co.uk/football/leeds-united/predicted-lineups/ampadu-returns-okafor-call-how-leeds-could-line-up-against-hull_611879.html",
+     "source": "Sports Mole",
+     "date": "2026-12-27T12:24:49.000Z",
+     "official": false
+    }
+   ]
   },
   "them": {
    "players": [
@@ -3612,7 +3630,7 @@
     }
    ]
   },
-  "checked": "2026-12-27T12:10:15.635Z",
+  "checked": "2026-12-27T13:10:16.935Z",
   "tvAt": "2026-12-27T08:10:17.749Z",
   "officials": {
    "referee": "Tom Bramall",
@@ -4492,7 +4510,7 @@
     ]
    }
   ],
-  "at": "2026-12-27T12:10:15.635Z",
+  "at": "2026-12-27T13:10:16.935Z",
   "week": {
    "no": 17,
    "matches": [
@@ -5138,7 +5156,7 @@
     "until": "8 January 2027"
    }
   ],
-  "at": "2026-12-27T12:10:15.635Z"
+  "at": "2026-12-27T13:10:16.935Z"
  },
  "window": {
   "name": "January 2027",

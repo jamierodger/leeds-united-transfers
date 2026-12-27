@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T12:10:15.635Z",
+ "updated": "2026-12-27T13:10:16.935Z",
  "reports": [
   {
    "title": "Leeds United in line for unexpected capital gain – Transfer cash boost for Whites",
@@ -4246,6 +4246,26 @@
    "category": "Matches",
    "opinion": false,
    "players": []
+  },
+  {
+   "title": "Hull City absentees could hit double figures as key Leeds star to return in latest team news",
+   "url": "https://motleedsnews.com/match/hull-city-absentees-could-hit-double-figures-in-latest-leeds-united-boost",
+   "source": "MOT Leeds News",
+   "origin": "MOT Leeds News",
+   "date": "2026-12-27T10:45:00.000Z",
+   "category": "Injuries and team news",
+   "opinion": false,
+   "players": []
+  },
+  {
+   "title": "Leeds predicted lineup vs. Hull: Ethan Ampadu returns, Noah Okafor decision",
+   "url": "https://www.sportsmole.co.uk/football/leeds-united/predicted-lineups/ampadu-returns-okafor-call-how-leeds-could-line-up-against-hull_611879.html",
+   "source": "Sports Mole",
+   "origin": "Sports Mole",
+   "date": "2026-12-27T12:24:49.000Z",
+   "category": "Injuries and team news",
+   "opinion": false,
+   "players": []
   }
  ],
  "players": {
@@ -5081,7 +5101,7 @@
    "auto": true,
    "status": "ok",
    "count": 0,
-   "lastOk": "2026-12-27T12:10:15.635Z",
+   "lastOk": "2026-12-27T13:10:16.935Z",
    "rating": 1,
    "change": 0,
    "judged": 0,
@@ -5096,7 +5116,7 @@
    "auto": true,
    "status": "ok",
    "count": 19,
-   "lastOk": "2026-12-27T12:10:15.635Z",
+   "lastOk": "2026-12-27T13:10:16.935Z",
    "rating": 0.85,
    "change": 0,
    "judged": 0,
@@ -5126,7 +5146,7 @@
    "auto": true,
    "status": "ok",
    "count": 10,
-   "lastOk": "2026-12-27T12:10:15.635Z",
+   "lastOk": "2026-12-27T13:10:16.935Z",
    "rating": 0.5,
    "change": 0,
    "judged": 0,
@@ -5141,7 +5161,7 @@
    "auto": true,
    "status": "ok",
    "count": 89,
-   "lastOk": "2026-12-27T12:10:15.635Z",
+   "lastOk": "2026-12-27T13:10:16.935Z",
    "rating": 0.3,
    "change": 0,
    "judged": 0,
@@ -5155,8 +5175,8 @@
    "reliability": 0.35,
    "auto": true,
    "status": "ok",
-   "count": 84,
-   "lastOk": "2026-12-27T12:10:15.635Z",
+   "count": 85,
+   "lastOk": "2026-12-27T13:10:16.935Z",
    "rating": 0.35,
    "change": 0,
    "judged": 0,
@@ -5171,7 +5191,7 @@
    "auto": true,
    "status": "ok",
    "count": 19,
-   "lastOk": "2026-12-27T12:10:15.635Z",
+   "lastOk": "2026-12-27T13:10:16.935Z",
    "rating": 0.9,
    "change": 0,
    "judged": 0,
@@ -5186,7 +5206,7 @@
    "auto": true,
    "status": "ok",
    "count": 5,
-   "lastOk": "2026-12-27T12:10:15.635Z",
+   "lastOk": "2026-12-27T13:10:16.935Z",
    "rating": 0.88,
    "change": 0,
    "judged": 0,
@@ -5201,7 +5221,7 @@
    "auto": true,
    "status": "ok",
    "count": 20,
-   "lastOk": "2026-12-27T12:10:15.635Z",
+   "lastOk": "2026-12-27T13:10:16.935Z",
    "rating": 0.85,
    "change": 0,
    "judged": 0,
@@ -5216,7 +5236,7 @@
    "auto": true,
    "status": "ok",
    "count": 25,
-   "lastOk": "2026-12-27T12:10:15.635Z",
+   "lastOk": "2026-12-27T13:10:16.935Z",
    "rating": 0.6,
    "change": 0,
    "judged": 0,
@@ -6141,6 +6161,22 @@
       "why": null
      }
     ]
+   },
+   "leeds|https://www.sportsmole.co.uk/football/leeds-united/predicted-lineups/ampadu-returns-okafor-call-how-leeds-could-line-up-against-hull_611879.html": {
+    "at": 1798377016935,
+    "side": "leeds",
+    "title": "Leeds predicted lineup vs. Hull: Ethan Ampadu returns, Noah Okafor decision",
+    "url": "https://www.sportsmole.co.uk/football/leeds-united/predicted-lineups/ampadu-returns-okafor-call-how-leeds-could-line-up-against-hull_611879.html",
+    "source": "Sports Mole",
+    "official": false,
+    "date": "2026-12-27T12:24:49.000Z",
+    "players": [
+     {
+      "name": "Ethan Ampadu",
+      "status": "suspended",
+      "why": null
+     }
+    ]
    }
   },
   "fixtures": [
@@ -6321,7 +6357,7 @@
     "tbc": false
    }
   ],
-  "fixturesAt": 1798373415635,
+  "fixturesAt": 1798377016935,
   "lastMatch": 1798296033635,
   "next": "2026-12-29T19:30:00.000ZHull City",
   "squad": [
@@ -7152,7 +7188,7 @@
    "19": "down",
    "20": "down"
   },
-  "at": 1798373415635,
+  "at": 1798377016935,
   "fixtures": [
    {
     "week": 1,
@@ -9937,7 +9973,7 @@
     "date": "2026-12-27T19:00:00.000Z"
    }
   },
-  "oddsAt": 1798373415635,
+  "oddsAt": 1798377016935,
   "played": {
    "ARS_COV": "2026-08-21T19:00:00.000Z",
    "HUL_MUN": "2026-08-22T11:30:00.000Z",
@@ -11820,7 +11856,7 @@
     "r": "L"
    }
   ],
-  "at": 1798373415635
+  "at": 1798377016935
  },
  "rivalsFixed": true,
  "verdicts": [],
