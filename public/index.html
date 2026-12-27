@@ -509,6 +509,11 @@ if(d.a){alertSet(d.a,t.checked);return}if(d.set)S[d.set]=d.set==='min'?+t.value:
 $('q').addEventListener('input',()=>D&&list());$('sort').addEventListener('change',()=>D&&list());
 document.addEventListener('visibilitychange',()=>{if(!document.hidden&&D&&Date.now()-new Date(D.updated)>18e5)load()});
 if(['localhost','127.0.0.1'].includes(location.hostname)){$('local').hidden=false;$('gob').onclick=async()=>{const b=$('gob');b.disabled=true;b.textContent='Checking, about a minute';try{const r=await fetch('/refresh',{method:'POST',headers:{'x-tracker':'1'}});if(!r.ok)throw 0;await load();b.textContent='Check for news now'}catch{b.textContent='Check failed. Try again'}b.disabled=false}}
-if('serviceWorker' in navigator&&!/claude/.test(location.hostname)&&window===window.top)navigator.serviceWorker.register('sw.js').then(resync).catch(()=>{});
+if('serviceWorker' in navigator&&!/claude/.test(location.hostname)&&window===window.top){const sw=navigator.serviceWorker;let had=!!sw.controller,stale=false,used=false,asked=Date.now();
+const fresh=()=>{if(stale&&!$('fbt')?.value&&!/^(INPUT|TEXTAREA|SELECT)$/.test(document.activeElement?.tagName||'')){stale=false;location.reload()}};
+for(const x of ['pointerdown','keydown'])addEventListener(x,()=>{used=true},{passive:true});
+sw.addEventListener('controllerchange',()=>{if(!had){had=true;return}stale=true;if(!used&&!document.hidden)fresh()});
+document.addEventListener('visibilitychange',()=>{if(document.hidden)return;used=false;fresh();if(Date.now()-asked>6e4){asked=Date.now();sw.getRegistration().then(g=>g?.update()).catch(()=>{})}});
+sw.register('sw.js').then(resync).catch(()=>{})}
 if(!location.hash&&S.tab!=='news'&&TABS[S.tab])history.replaceState(null,'','#'+S.tab);
 load().finally(opened)}</script></body></html>
