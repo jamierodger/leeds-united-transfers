@@ -1,0 +1,585 @@
+{
+ "note": "Everything about the club that is not collected automatically. Facts were checked on the date below. For another club, only this file and the config folder should need changing.",
+ "checked": "2026-12-27",
+ "club": "Leeds United",
+ "short": "Leeds",
+ "season": "2026-27",
+ "finishCloses": "2027-04-30T22:59:00Z",
+ "teams": 20,
+ "ground": {
+  "name": "Elland Road",
+  "capacity": "37,645",
+  "built": "Leeds’ home since 1919",
+  "intro": "Tap a stand to see who sits there, the food and the access.",
+  "stands": [
+   {
+    "id": "north",
+    "name": "Don Revie Stand",
+    "aka": "North Stand, the Kop",
+    "who": "The home end behind the north goal, on one tier. It is where the most vocal Leeds fans tend to sit.",
+    "food": "Loaded fries, chicken burgers, chicken strips, hotdogs, cheeseburgers and pies, with vegetarian and vegan pies.",
+    "access": "Wheelchair bays, plus easier-access seats in area N1 and the lower rows."
+   },
+   {
+    "id": "east",
+    "name": "Jack Charlton Stand",
+    "aka": "East Stand",
+    "who": "The biggest stand, along the side of the pitch on two tiers. Family areas are at each end of the lower tier.",
+    "food": "The widest choice: loaded fries, pizza, burgers, pies, junior snack boxes, doughnuts, coffee and a sweet stall.",
+    "access": "Wheelchair bays, a quiet space on the main concourse and easier-access seats in the family area. The club advises against upper tier seats if you would struggle to leave quickly."
+   },
+   {
+    "id": "south",
+    "name": "Norman Hunter Stand",
+    "aka": "South Stand",
+    "who": "Home fans behind the south goal, on two small tiers with boxes between them.",
+    "food": "Loaded fries, hotdogs, cheeseburgers and pies. Billy’s Bar is on the Elland Road side, for over-18s.",
+    "access": "Wheelchair bays, a sensory room in Box 6 (book ahead) and a lift into Billy’s Bar."
+   },
+   {
+    "id": "west",
+    "name": "John Charles Stand",
+    "aka": "West Stand",
+    "who": "Home fans along the side, with away fans at the south end. The tunnel and directors’ box are here.",
+    "food": "Home section: loaded fries, hotdogs, cheeseburgers and pies.",
+    "access": "Wheelchair bays, and easier-access seats in the Paddock.",
+    "works": "Being rebuilt. Work started in June 2026 and the current stand stays open during 2026/27, but some entrances have moved."
+   }
+  ],
+  "corners": [
+   [
+    "North east",
+    "Home Fan Zone: food, bars and live music. Opens 2 hours before kick-off, with your match ticket."
+   ],
+   [
+    "North west",
+    "Nicky Chapman Lounge, for disabled supporters and their personal assistants."
+   ],
+   [
+    "South west",
+    "Changing Places toilet."
+   ],
+   [
+    "South east",
+    "Club superstore and the Billy Bremner statue."
+   ]
+  ],
+  "know": [
+   "Turnstiles open 90 minutes before kick-off.",
+   "It is cashless inside, so bring a card or phone.",
+   "Bags bigger than A4 and backpacks are not allowed.",
+   "Once you are in, you cannot leave and come back."
+  ],
+  "future": "The club plans to rebuild the West Stand, then the North Stand, taking the ground to about 53,000.",
+  "sources": [
+   [
+    "Leeds United: matchday",
+    "https://www.leedsunited.com/en/matchday"
+   ],
+   [
+    "Leeds United: access",
+    "https://www.leedsunited.com/en/access-statement"
+   ],
+   [
+    "Leeds United: food, February 2025",
+    "https://www.leedsunited.com/en/news/food-options-available-at-elland-road"
+   ],
+   [
+    "BeTheFirst stadium guide",
+    "https://bethefirst.com/stadiums/elland-road/"
+   ]
+  ]
+ },
+ "travel": {
+  "tickets": [
+   "Home tickets are for members only, one each. Membership does not guarantee a ticket: most games go to a ballot.",
+   "Seats returned through the Ticket Exchange can come up until 90 minutes before kick-off.",
+   "Tickets are on your phone. Save yours to Apple or Google Wallet before you set off."
+  ],
+  "ways": [
+   [
+    "Train and walk",
+    "Leeds station is 35 to 40 minutes on foot."
+   ],
+   [
+    "Matchday bus R2",
+    "From Sovereign Street, outside Caffè Nero, starting 2½ hours before kick-off. Runs for most home games."
+   ],
+   [
+    "Park and ride",
+    "From Stourton (M621 J7) or Temple Green (M1 J45). £7 each or £21.50 a car, booked online. Temple Green does not run on Sundays."
+   ],
+   [
+    "Parking at the ground",
+    "£13, and it must be booked for each game. Cars without a booking are turned away."
+   ],
+   [
+    "White Rose Office Park",
+    "£9.50 a game, booked ahead. LS11 0DL."
+   ],
+   [
+    "Blue Badge parking",
+    "132 free spaces for registered disabled supporters. Booking opens a day before general sale."
+   ]
+  ],
+  "roads": "Lowfields Road closes an hour before kick-off. Elland Road closes about 15 minutes before the end and stays shut for at least an hour.",
+  "links": [
+   [
+    "Buy tickets",
+    "https://tickets.leedsunited.com",
+    "Prices and sale dates for each game"
+   ],
+   [
+    "Travel and parking",
+    "https://www.leedsunited.com/en/matchday-travel-and-transport",
+    "The club’s own page, with maps"
+   ],
+   [
+    "Accessibility",
+    "https://www.leedsunited.com/en/access-statement",
+    "Accessible booking line: 0333 130 0505"
+   ],
+   [
+    "Club shop",
+    "https://shop.leedsunited.com",
+    "Shirts and gifts from the official store"
+   ]
+  ]
+ },
+ "clubs": {
+  "source": "https://www.leedsunited.com/en/supporters-groups",
+  "regions": {
+   "UK": [
+    [
+     "England",
+     [
+      "Barnsley Whites",
+      "Blackpool",
+      "Cambridge",
+      "Chiltern",
+      "Cleethorpes",
+      "Crewe",
+      "Doncaster",
+      "Essex",
+      "Hampshire",
+      "Hope Inn (Leeds)",
+      "Invicta Whites (Kent)",
+      "Isle of Wight",
+      "Keighley",
+      "Lancashire Whites",
+      "London City Whites",
+      "Mirfield",
+      "Morecambe",
+      "Nottingham",
+      "Preston",
+      "Shropshire",
+      "South Kirkby and District",
+      "South Leeds Independent",
+      "South West Whites",
+      "Thames Valley",
+      "Thatcham",
+      "Warwickshire",
+      "West Midland Whites",
+      "West Riding Whites (Spen Valley)",
+      "Whitworth Whites"
+     ]
+    ],
+    [
+     "Scotland",
+     [
+      "Aberdeen",
+      "Glasgow",
+      "Kilmarnock"
+     ]
+    ],
+    [
+     "Northern Ireland",
+     [
+      "Ards and District",
+      "Belfast",
+      "Belfast (Ebbies McMullan)",
+      "Enniskillen Whites"
+     ]
+    ],
+    [
+     "Wales",
+     [
+      "Conwy County",
+      "Llangollen and District Whites"
+     ]
+    ]
+   ],
+   "Europe": [
+    [
+     "Norway",
+     [
+      "Agder Whites",
+      "Bergen Whites",
+      "Holmsnes Whites",
+      "Sørlandet Whites",
+      "Tananger Whites",
+      "Vennesla Whites"
+     ]
+    ],
+    [
+     "Sweden",
+     [
+      "Karlstad"
+     ]
+    ],
+    [
+     "Denmark",
+     [
+      "Leeds Nordjylland"
+     ]
+    ],
+    [
+     "Finland",
+     [
+      "Finland Whites"
+     ]
+    ],
+    [
+     "Iceland",
+     [
+      "Iceland"
+     ]
+    ],
+    [
+     "Scandinavia",
+     [
+      "Scandinavian"
+     ]
+    ],
+    [
+     "Republic of Ireland",
+     [
+      "Cork (Mallow)",
+      "County Offaly",
+      "Dublin",
+      "Ennis",
+      "Farney Whites",
+      "Kildare",
+      "Laois Whites",
+      "Meath",
+      "Navan Whites",
+      "Tipperary Whites",
+      "Donegal"
+     ]
+    ],
+    [
+     "Spain",
+     [
+      "Calahonda Whites",
+      "Malaga Whites",
+      "Tenerife",
+      "Fuerteventura"
+     ]
+    ],
+    [
+     "Gibraltar",
+     [
+      "Gibraltar Supporters Club"
+     ]
+    ],
+    [
+     "Malta",
+     [
+      "Malta Supporters Group",
+      "Real Leeds Malta 2006"
+     ]
+    ],
+    [
+     "Netherlands",
+     [
+      "Leeds United NL"
+     ]
+    ],
+    [
+     "Belgium",
+     [
+      "South Belgium Fans Club"
+     ]
+    ],
+    [
+     "France",
+     [
+      "France Supporters Group"
+     ]
+    ],
+    [
+     "Monaco",
+     [
+      "Monaco"
+     ]
+    ],
+    [
+     "Italy",
+     [
+      "Milan Supporters Club"
+     ]
+    ],
+    [
+     "Poland",
+     [
+      "Poland"
+     ]
+    ],
+    [
+     "Hungary",
+     [
+      "Hungary"
+     ]
+    ],
+    [
+     "Romania",
+     [
+      "Romania"
+     ]
+    ],
+    [
+     "Bulgaria",
+     [
+      "Bulgarian White Peacocks"
+     ]
+    ],
+    [
+     "North Macedonia",
+     [
+      "North Macedonia"
+     ]
+    ],
+    [
+     "Turkey",
+     [
+      "Didim Whites"
+     ]
+    ],
+    [
+     "Russia and CIS",
+     [
+      "CIS Whites"
+     ]
+    ]
+   ],
+   "North America": [
+    [
+     "United States",
+     [
+      "Arizona",
+      "Austin",
+      "Baltimore",
+      "Bay Area",
+      "Boston",
+      "Charlotte",
+      "Charlottesville",
+      "Chicago",
+      "Colorado",
+      "Connecticut",
+      "Dallas",
+      "DC",
+      "Florida",
+      "Fort Worth",
+      "Fresno",
+      "Houston",
+      "Jacksonville",
+      "Kansas City",
+      "Knoxville",
+      "Las Vegas",
+      "Los Angeles",
+      "Nashville",
+      "New Orleans",
+      "New York",
+      "Ohio",
+      "Orlando",
+      "Philadelphia",
+      "Pittsburgh",
+      "Portland",
+      "San Diego",
+      "Seattle",
+      "South Florida",
+      "St Louis",
+      "Tampa Bay",
+      "Texas",
+      "Upstate New York",
+      "Wisconsin"
+     ]
+    ],
+    [
+     "Canada",
+     [
+      "Canada",
+      "Toronto",
+      "Vancouver"
+     ]
+    ],
+    [
+     "Mexico",
+     [
+      "Mexico",
+      "Mexico City"
+     ]
+    ]
+   ],
+   "Asia": [
+    [
+     "Bahrain",
+     [
+      "Bahrain"
+     ]
+    ],
+    [
+     "Qatar",
+     [
+      "Doha"
+     ]
+    ],
+    [
+     "United Arab Emirates",
+     [
+      "Dubai"
+     ]
+    ],
+    [
+     "Hong Kong",
+     [
+      "Hong Kong Whites"
+     ]
+    ],
+    [
+     "India",
+     [
+      "Leeds India"
+     ]
+    ],
+    [
+     "Indonesia",
+     [
+      "IndoLeedsUtd"
+     ]
+    ],
+    [
+     "Malaysia",
+     [
+      "Malaysia"
+     ]
+    ],
+    [
+     "Nepal",
+     [
+      "Nepal"
+     ]
+    ],
+    [
+     "South Korea",
+     [
+      "South Korea",
+      "The Peacocks"
+     ]
+    ],
+    [
+     "Thailand",
+     [
+      "Thailand"
+     ]
+    ]
+   ],
+   "Oceania": [
+    [
+     "Australia",
+     [
+      "Whites Down Under",
+      "New South Wales",
+      "Perth",
+      "Queensland",
+      "Tasmania"
+     ]
+    ],
+    [
+     "New Zealand",
+     [
+      "Kiwi Whites"
+     ]
+    ]
+   ],
+   "Africa": [
+    [
+     "Ghana",
+     [
+      "Ghana Whites"
+     ]
+    ],
+    [
+     "South Africa",
+     [
+      "Johannesburg"
+     ]
+    ]
+   ],
+   "South America": [
+    [
+     "Brazil",
+     [
+      "Brazil"
+     ]
+    ]
+   ]
+  },
+  "links": {
+   "Tananger Whites": "https://www.facebook.com/groups/421700960449394",
+   "Sørlandet Whites": "https://www.facebook.com/SorlandetWhites/",
+   "Calahonda Whites": "https://www.facebook.com/groups/863895361241960",
+   "South Belgium Fans Club": "https://www.facebook.com/leedsunitedsouthbelgium",
+   "Arizona": "https://www.facebook.com/groups/leedsunitedaz",
+   "Chicago": "https://www.facebook.com/groups/ChicagoWhites",
+   "Los Angeles": "https://www.facebook.com/leedsunitedLA",
+   "New York": "https://www.facebook.com/groups/Leedsunitednyc",
+   "Philadelphia": "https://www.facebook.com/groups/PhiladelphiaWhites",
+   "Toronto": "https://www.facebook.com/groups/745698962502767",
+   "Vancouver": "https://www.facebook.com/groups/3702706429741374",
+   "Mexico City": "https://www.facebook.com/groups/1233824833309777",
+   "Kiwi Whites": "https://www.facebook.com/groups/kiwiwhites",
+   "Doha": "https://www.facebook.com/qatarwhites",
+   "The Peacocks": "https://cafe.naver.com/leeds1",
+   "Thailand": "https://www.facebook.com/luscthailand"
+  }
+ },
+ "famous": {
+  "source": "https://www.premierleague.com/en/news/4567591/robert-pattinson-and-other-famous-fans-of-premier-league-clubs",
+  "people": [
+   [
+    "Russell Crowe",
+    "A fan since childhood, after watching Leeds on TV in the 1970s. He narrated the club’s documentary series and owns a small stake."
+   ],
+   [
+    "Will Ferrell",
+    "Bought into the club as an investor in 2024.",
+    "https://www.lbc.co.uk/news/will-ferrell-buys-large-stake-leeds-united"
+   ],
+   [
+    "Matthew Lewis",
+    ""
+   ],
+   [
+    "Ralph Ineson",
+    ""
+   ],
+   [
+    "Ricky Wilson",
+    ""
+   ],
+   [
+    "Kelly Jones",
+    ""
+   ],
+   [
+    "Sir Nick Faldo",
+    ""
+   ],
+   [
+    "Colin Montgomerie",
+    ""
+   ]
+  ]
+ }
+}
