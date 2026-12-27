@@ -574,7 +574,7 @@
    ]
   }
  ],
- "updated": "2026-12-27T16:10:18.232Z",
+ "updated": "2026-12-27T17:10:15.717Z",
  "seeded": false,
  "players": [
   {
@@ -609,15 +609,15 @@
      "Repeated on 5 days over 9 days"
     ]
    },
-   "heat": 2.45,
+   "heat": 2.43,
    "trend": "hotter",
    "days": [
     0,
     0,
     0,
     0,
-    0,
     1,
+    0,
     0,
     1,
     2,
@@ -711,7 +711,7 @@
      "Repeated on 5 days over 67 days"
     ]
    },
-   "heat": 1.25,
+   "heat": 1.24,
    "trend": "steady",
    "days": [
     0,
@@ -801,7 +801,7 @@
      "1 original source, strongest: The Athletic"
     ]
    },
-   "heat": 1.2,
+   "heat": 1.19,
    "trend": "new",
    "days": [
     0,
@@ -858,7 +858,7 @@
      "2 original sources, strongest: Leeds Live"
     ]
    },
-   "heat": 1.11,
+   "heat": 1.09,
    "trend": "hotter",
    "days": [
     0,
@@ -920,7 +920,7 @@
      "2 original sources, strongest: Sky Sports"
     ]
    },
-   "heat": 1.07,
+   "heat": 1.06,
    "trend": "colder",
    "days": [
     0,
@@ -993,7 +993,7 @@
      "2 original sources, strongest: talkSPORT"
     ]
    },
-   "heat": 0.99,
+   "heat": 0.98,
    "trend": "hotter",
    "days": [
     0,
@@ -1055,7 +1055,7 @@
      "1 original source, strongest: Leeds Live"
     ]
    },
-   "heat": 0.92,
+   "heat": 0.91,
    "trend": "new",
    "days": [
     0,
@@ -1119,7 +1119,7 @@
      "Someone involved has denied or played it down"
     ]
    },
-   "heat": 0.8,
+   "heat": 0.79,
    "trend": "colder",
    "days": [
     0,
@@ -1259,7 +1259,7 @@
      "3 original sources, strongest: Daily Mail"
     ]
    },
-   "heat": 0.61,
+   "heat": 0.6,
    "trend": "colder",
    "days": [
     0,
@@ -1332,7 +1332,7 @@
      "1 original source, strongest: TEAMtalk"
     ]
    },
-   "heat": 0.59,
+   "heat": 0.58,
    "trend": "steady",
    "days": [
     0,
@@ -1465,8 +1465,8 @@
     0,
     0,
     0,
-    0,
     1,
+    0,
     0,
     0,
     0
@@ -1643,8 +1643,8 @@
     0,
     0,
     0,
-    0,
     1,
+    0,
     0,
     0,
     0
@@ -1854,68 +1854,6 @@
    ]
   },
   {
-   "id": "zaidu-sanusi",
-   "name": "Zaidu Sanusi",
-   "done": null,
-   "dir": "in",
-   "no": null,
-   "clubs": [
-    "FC Porto"
-   ],
-   "age": 29,
-   "pos": "left-back",
-   "stats": null,
-   "wiki": "https://en.wikipedia.org/wiki/Zaidu_Sanusi",
-   "verified": true,
-   "stage": "Interest",
-   "firm": [
-    "FC Porto"
-   ],
-   "cred": {
-    "score": 49,
-    "label": "Credible",
-    "why": [
-     "2 original sources, strongest: Record"
-    ]
-   },
-   "heat": 0.1,
-   "trend": "quiet",
-   "days": [
-    0,
-    2,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0
-   ],
-   "first": "2026-12-15T10:36:58.000Z",
-   "last": "2026-12-15T15:32:08.000Z",
-   "reports": [
-    {
-     "title": "Player's friend confirms interest from Leeds United, Qatar and Saudi Arabia",
-     "url": "https://sportwitness.co.uk/players-friend-confirms-interest-from-leeds-united-qatar-and-saudi-arabia/",
-     "source": "Sport Witness",
-     "origin": "Footy-Africa",
-     "date": "2026-12-15T15:32:08.000Z"
-    },
-    {
-     "title": "Leeds United's transfer gamble looks to have backfired – Waited too long",
-     "url": "https://sportwitness.co.uk/leeds-uniteds-transfer-gamble-looks-to-have-backfired-waited-too-long/",
-     "source": "Sport Witness",
-     "origin": "Record",
-     "date": "2026-12-15T10:36:58.000Z"
-    }
-   ]
-  },
-  {
    "id": "mika-biereth",
    "name": "Mika Biereth",
    "done": null,
@@ -1971,6 +1909,68 @@
      "source": "Sport Witness",
      "origin": "Foot En France",
      "date": "2026-12-19T11:10:29.000Z"
+    }
+   ]
+  },
+  {
+   "id": "zaidu-sanusi",
+   "name": "Zaidu Sanusi",
+   "done": null,
+   "dir": "in",
+   "no": null,
+   "clubs": [
+    "FC Porto"
+   ],
+   "age": 29,
+   "pos": "left-back",
+   "stats": null,
+   "wiki": "https://en.wikipedia.org/wiki/Zaidu_Sanusi",
+   "verified": true,
+   "stage": "Interest",
+   "firm": [
+    "FC Porto"
+   ],
+   "cred": {
+    "score": 49,
+    "label": "Credible",
+    "why": [
+     "2 original sources, strongest: Record"
+    ]
+   },
+   "heat": 0.09,
+   "trend": "quiet",
+   "days": [
+    0,
+    2,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "first": "2026-12-15T10:36:58.000Z",
+   "last": "2026-12-15T15:32:08.000Z",
+   "reports": [
+    {
+     "title": "Player's friend confirms interest from Leeds United, Qatar and Saudi Arabia",
+     "url": "https://sportwitness.co.uk/players-friend-confirms-interest-from-leeds-united-qatar-and-saudi-arabia/",
+     "source": "Sport Witness",
+     "origin": "Footy-Africa",
+     "date": "2026-12-15T15:32:08.000Z"
+    },
+    {
+     "title": "Leeds United's transfer gamble looks to have backfired – Waited too long",
+     "url": "https://sportwitness.co.uk/leeds-uniteds-transfer-gamble-looks-to-have-backfired-waited-too-long/",
+     "source": "Sport Witness",
+     "origin": "Record",
+     "date": "2026-12-15T10:36:58.000Z"
     }
    ]
   },
@@ -2102,6 +2102,14 @@
  ],
  "news": [
   {
+   "title": "Muharemovic seen ‘screaming’ at Leeds teammates in unseen moment from Villa Park - Graham Smyth",
+   "url": "https://motleedsnews.com/match/why-tarik-muharemovic-was-spotted-screaming-at-leeds-teammates-in-unseen-aston-villa-moment",
+   "source": "MOT Leeds News",
+   "origin": "Yorkshire Evening Post",
+   "date": "2026-12-27T16:00:00.000Z",
+   "category": "Other club news"
+  },
+  {
    "title": "Leeds United’s next 5 Premier League fixtures compared to Liverpool, Newcastle & other rivals after Aston Villa defeat",
    "url": "https://www.yorkshireeveningpost.co.uk/sport/football/leeds-united/leeds-united-premier-league-fixtures-liverpool-newcastle-aston-villa-9527432",
    "source": "Yorkshire Evening Post",
@@ -2140,6 +2148,14 @@
    "origin": "MOT Leeds News",
    "date": "2026-12-27T12:00:00.000Z",
    "category": "Matches"
+  },
+  {
+   "title": "Dressing room errand, Muharemović team talk and off-camera Villa moments",
+   "url": "https://www.leedsunited.com/en/news/dressing-room-errand-muharemovic-team-talk-and-off-camera-villa-moments",
+   "source": "Leeds United (official)",
+   "origin": "Leeds United (official)",
+   "date": "2026-12-27T12:00:00.000Z",
+   "category": "Other club news"
   },
   {
    "title": "Hull predicted lineup vs. Leeds: New Mohamed Belloumi role in triple change",
@@ -3299,22 +3315,6 @@
    "origin": "Leeds Live",
    "date": "2026-12-22T11:11:06.000Z",
    "category": "Other club news"
-  },
-  {
-   "title": "Leeds United left in no doubt about European danger as Daniel Farke warning unanimously backed",
-   "url": "https://www.leeds-live.co.uk/sport/leeds-united/leeds-united-left-no-doubt-35089280",
-   "source": "Leeds Live",
-   "origin": "Leeds Live",
-   "date": "2026-12-22T10:23:31.000Z",
-   "category": "Other club news"
-  },
-  {
-   "title": "'Unbelievable' - Ian Wright reacts to Leeds as Gary Neville remembers Daniel Farke rumours",
-   "url": "https://motleedsnews.com/match/ian-wright-calls-leeds-united-unbelievable-as-gary-neville-reacts-to-daniel-farke-rumours",
-   "source": "MOT Leeds News",
-   "origin": "Sky Sports",
-   "date": "2026-12-22T10:00:00.000Z",
-   "category": "Other club news"
   }
  ],
  "sources": [
@@ -3326,8 +3326,8 @@
    "reliability": 1,
    "auto": true,
    "status": "ok",
-   "count": 0,
-   "lastOk": "2026-12-27T16:10:18.232Z",
+   "count": 1,
+   "lastOk": "2026-12-27T17:10:15.717Z",
    "rating": 1,
    "change": 0,
    "judged": 0,
@@ -3342,7 +3342,7 @@
    "auto": true,
    "status": "ok",
    "count": 19,
-   "lastOk": "2026-12-27T16:10:18.232Z",
+   "lastOk": "2026-12-27T17:10:15.717Z",
    "rating": 0.85,
    "change": 0,
    "judged": 0,
@@ -3372,7 +3372,7 @@
    "auto": true,
    "status": "ok",
    "count": 10,
-   "lastOk": "2026-12-27T16:10:18.232Z",
+   "lastOk": "2026-12-27T17:10:15.717Z",
    "rating": 0.5,
    "change": 0,
    "judged": 0,
@@ -3387,7 +3387,7 @@
    "auto": true,
    "status": "ok",
    "count": 91,
-   "lastOk": "2026-12-27T16:10:18.232Z",
+   "lastOk": "2026-12-27T17:10:15.717Z",
    "rating": 0.3,
    "change": 0,
    "judged": 0,
@@ -3401,8 +3401,8 @@
    "reliability": 0.35,
    "auto": true,
    "status": "ok",
-   "count": 95,
-   "lastOk": "2026-12-27T16:10:18.232Z",
+   "count": 100,
+   "lastOk": "2026-12-27T17:10:15.717Z",
    "rating": 0.35,
    "change": 0,
    "judged": 0,
@@ -3416,8 +3416,8 @@
    "reliability": 0.9,
    "auto": true,
    "status": "ok",
-   "count": 19,
-   "lastOk": "2026-12-27T16:10:18.232Z",
+   "count": 18,
+   "lastOk": "2026-12-27T17:10:15.717Z",
    "rating": 0.9,
    "change": 0,
    "judged": 0,
@@ -3432,7 +3432,7 @@
    "auto": true,
    "status": "ok",
    "count": 3,
-   "lastOk": "2026-12-27T16:10:18.232Z",
+   "lastOk": "2026-12-27T17:10:15.717Z",
    "rating": 0.88,
    "change": 0,
    "judged": 0,
@@ -3447,7 +3447,7 @@
    "auto": true,
    "status": "ok",
    "count": 20,
-   "lastOk": "2026-12-27T16:10:18.232Z",
+   "lastOk": "2026-12-27T17:10:15.717Z",
    "rating": 0.85,
    "change": 0,
    "judged": 0,
@@ -3462,7 +3462,7 @@
    "auto": true,
    "status": "ok",
    "count": 25,
-   "lastOk": "2026-12-27T16:10:18.232Z",
+   "lastOk": "2026-12-27T17:10:15.717Z",
    "rating": 0.6,
    "change": 0,
    "judged": 0,
@@ -3700,7 +3700,7 @@
     }
    ]
   },
-  "checked": "2026-12-27T16:10:18.232Z",
+  "checked": "2026-12-27T17:10:15.717Z",
   "tvAt": "2026-12-27T15:10:15.316Z",
   "officials": {
    "referee": "Tom Bramall",
@@ -4580,7 +4580,7 @@
     ]
    }
   ],
-  "at": "2026-12-27T16:10:18.232Z",
+  "at": "2026-12-27T17:10:15.717Z",
   "week": {
    "no": 17,
    "matches": [
@@ -5229,7 +5229,7 @@
     "until": "8 January 2027"
    }
   ],
-  "at": "2026-12-27T16:10:18.232Z"
+  "at": "2026-12-27T17:10:15.717Z"
  },
  "window": {
   "name": "January 2027",
@@ -5400,12 +5400,12 @@
   "verdicts": []
  },
  "brief": {
-  "at": "2026-12-27T16:10:26.182Z",
-  "overall": "Leeds United face transfer speculation regarding several players following a defeat to Aston Villa.",
+  "at": "2026-12-27T17:10:20.522Z",
+  "overall": null,
   "points": [
    {
     "topic": "Transfers",
-    "text": "Reports suggest Tarik Muharemovic is attracting interest from Liverpool and Barcelona, with his transfer value having doubled.",
+    "text": "Tarik Muharemovic has seen his transfer value double amid interest from Liverpool and Barcelona. Daniel Farke has also addressed transfer talk regarding the defender.",
     "from": [
      {
       "title": "Tarik Muharemovic transfer value 'doubled' as Liverpool and Barcelona interest 'no surprise'",
@@ -5421,7 +5421,7 @@
    },
    {
     "topic": "Transfers",
-    "text": "Jaka Bijol has been linked with a potential exit from Elland Road in January.",
+    "text": "Reports suggest Jaka Bijol could leave Leeds in January, with Manchester United mentioned as a potential destination.",
     "from": [
      {
       "title": "Leeds sources share how ‘enormous bid’ could tempt sale of 2025 arrival - report",
@@ -5432,7 +5432,7 @@
    },
    {
     "topic": "Transfers",
-    "text": "There are reports that Manchester City hold a buyback clause for James Trafford.",
+    "text": "Micky Gray believes Manchester City have a buyback clause for James Trafford.",
     "from": [
      {
       "title": "Ex-Leeds player shares what he knows about James Trafford exit clause at Elland Road",
@@ -5443,7 +5443,7 @@
    },
    {
     "topic": "Transfers",
-    "text": "Melvin Bard has been linked with a move to the club.",
+    "text": "Melvin Bard has been linked with a move to Leeds United.",
     "from": [
      {
       "title": "Everything Daniel Farke said after Leeds United defeat - January transfers, Conor Gallagher and Melvin Bard",
@@ -5451,34 +5451,8 @@
       "source": "Leeds Live"
      }
     ]
-   },
-   {
-    "topic": "Other",
-    "text": "Ilia Gruev scored an own goal during the match against Aston Villa.",
-    "from": [
-     {
-      "title": "'A Christmas gift!' - Gruev scores bizarre own-goal from outside his own box!",
-      "url": "https://www.skysports.com/watch/video/13627688/premier-league-ilia-gruev-scores-bizarre-own-goal-from-outside-his-own-box",
-      "source": "Sky Sports"
-     },
-     {
-      "title": "Gruev howler condemns Leeds to defeat at Villa",
-      "url": "https://www.bbc.co.uk/sport/football/videos/c65y1wwpkdyno?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Sport"
-     },
-     {
-      "title": "'Shocker' Gruev own goal summed up Leeds in Villa loss, says fan",
-      "url": "https://www.bbc.co.uk/sport/football/videos/cmx22wz0r3jgo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Sport"
-     },
-     {
-      "title": "'Absolute calamity' - where does Gruev rank in list of shocking own goals?",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cmvggpk43q1vo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Sport"
-     }
-    ]
    }
   ],
-  "stories": 29
+  "stories": 31
  }
 }
