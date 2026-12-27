@@ -574,7 +574,7 @@
    ]
   }
  ],
- "updated": "2026-12-26T23:10:16.706Z",
+ "updated": "2026-12-27T00:08:41.684Z",
  "seeded": false,
  "players": [
   {
@@ -608,7 +608,7 @@
      "Repeated on 4 days over 8 days"
     ]
    },
-   "heat": 1.78,
+   "heat": 1.76,
    "trend": "steady",
    "days": [
     0,
@@ -698,7 +698,7 @@
      "2 original sources, strongest: Sky Sports"
     ]
    },
-   "heat": 1.26,
+   "heat": 1.25,
    "trend": "colder",
    "days": [
     0,
@@ -776,7 +776,7 @@
      "Someone involved has denied or played it down"
     ]
    },
-   "heat": 0.94,
+   "heat": 0.93,
    "trend": "steady",
    "days": [
     0,
@@ -843,7 +843,7 @@
      "Repeated on 4 days over 62 days"
     ]
    },
-   "heat": 0.91,
+   "heat": 0.9,
    "trend": "colder",
    "days": [
     0,
@@ -931,7 +931,7 @@
      "Repeated on 3 days over 25 days"
     ]
    },
-   "heat": 0.75,
+   "heat": 0.74,
    "trend": "hotter",
    "days": [
     0,
@@ -1004,7 +1004,7 @@
      "3 original sources, strongest: Daily Mail"
     ]
    },
-   "heat": 0.72,
+   "heat": 0.71,
    "trend": "colder",
    "days": [
     0,
@@ -1139,7 +1139,7 @@
      "1 original source, strongest: Daily Mail"
     ]
    },
-   "heat": 0.51,
+   "heat": 0.5,
    "trend": "new",
    "days": [
     0,
@@ -1257,7 +1257,7 @@
      "1 original source, strongest: NUFC Blog"
     ]
    },
-   "heat": 0.36,
+   "heat": 0.35,
    "trend": "new",
    "days": [
     0,
@@ -1316,7 +1316,7 @@
      "1 original source, strongest: NUFC Blog"
     ]
    },
-   "heat": 0.36,
+   "heat": 0.35,
    "trend": "new",
    "days": [
     0,
@@ -1625,7 +1625,7 @@
      "Opinion pieces only, so scored low"
     ]
    },
-   "heat": 0.19,
+   "heat": 0.18,
    "trend": "colder",
    "days": [
     0,
@@ -1962,6 +1962,14 @@
   }
  ],
  "news": [
+  {
+   "title": "'A Christmas gift!' - Gruev scores bizarre own-goal from outside his own box!",
+   "url": "https://www.skysports.com/watch/video/13627688/premier-league-ilia-gruev-scores-bizarre-own-goal-from-outside-his-own-box",
+   "source": "Sky Sports",
+   "origin": "Sky Sports",
+   "date": "2026-12-27T00:00:00.000Z",
+   "category": "Other club news"
+  },
   {
    "title": "Gruev howler condemns Leeds to defeat at Villa",
    "url": "https://www.bbc.co.uk/sport/football/videos/c65y1wwpkdyno?at_medium=RSS&at_campaign=rss",
@@ -3168,18 +3176,6 @@
    "origin": "Leeds United (official)",
    "date": "2026-12-21T16:40:44.611Z",
    "category": "Injuries and team news"
-  },
-  {
-   "title": "Tim Sherwood adamant on Leeds ever-present as exit clause highlighted on Sky Sports",
-   "url": "https://motleedsnews.com/transfers/tim-sherwood-adamant-on-leeds-favourite-james-trafford-as-man-city-contract-clause-highlighted",
-   "source": "MOT Leeds News",
-   "origin": "Sky Sports",
-   "date": "2026-12-21T16:00:00.000Z",
-   "category": "Transfer talk",
-   "contract": true,
-   "who": [
-    "james-trafford"
-   ]
   }
  ],
  "sources": [
@@ -3192,7 +3188,7 @@
    "auto": true,
    "status": "ok",
    "count": 0,
-   "lastOk": "2026-12-26T23:10:16.706Z",
+   "lastOk": "2026-12-27T00:08:41.684Z",
    "rating": 1,
    "change": 0,
    "judged": 0,
@@ -3207,7 +3203,7 @@
    "auto": true,
    "status": "ok",
    "count": 19,
-   "lastOk": "2026-12-26T23:10:16.706Z",
+   "lastOk": "2026-12-27T00:08:41.684Z",
    "rating": 0.85,
    "change": 0,
    "judged": 0,
@@ -3237,7 +3233,7 @@
    "auto": true,
    "status": "ok",
    "count": 10,
-   "lastOk": "2026-12-26T23:10:16.706Z",
+   "lastOk": "2026-12-27T00:08:41.684Z",
    "rating": 0.5,
    "change": 0,
    "judged": 0,
@@ -3252,7 +3248,7 @@
    "auto": true,
    "status": "ok",
    "count": 89,
-   "lastOk": "2026-12-26T23:10:16.706Z",
+   "lastOk": "2026-12-27T00:08:41.684Z",
    "rating": 0.3,
    "change": 0,
    "judged": 0,
@@ -3267,7 +3263,7 @@
    "auto": true,
    "status": "ok",
    "count": 78,
-   "lastOk": "2026-12-26T23:10:16.706Z",
+   "lastOk": "2026-12-27T00:08:41.684Z",
    "rating": 0.35,
    "change": 0,
    "judged": 0,
@@ -3282,7 +3278,7 @@
    "auto": true,
    "status": "ok",
    "count": 19,
-   "lastOk": "2026-12-26T23:10:16.706Z",
+   "lastOk": "2026-12-27T00:08:41.684Z",
    "rating": 0.9,
    "change": 0,
    "judged": 0,
@@ -3297,7 +3293,7 @@
    "auto": true,
    "status": "ok",
    "count": 7,
-   "lastOk": "2026-12-26T23:10:16.706Z",
+   "lastOk": "2026-12-27T00:08:41.684Z",
    "rating": 0.88,
    "change": 0,
    "judged": 0,
@@ -3312,7 +3308,7 @@
    "auto": true,
    "status": "ok",
    "count": 20,
-   "lastOk": "2026-12-26T23:10:16.706Z",
+   "lastOk": "2026-12-27T00:08:41.684Z",
    "rating": 0.85,
    "change": 0,
    "judged": 0,
@@ -3327,7 +3323,7 @@
    "auto": true,
    "status": "ok",
    "count": 25,
-   "lastOk": "2026-12-26T23:10:16.706Z",
+   "lastOk": "2026-12-27T00:08:41.684Z",
    "rating": 0.6,
    "change": 0,
    "judged": 0,
@@ -3513,7 +3509,7 @@
    "players": [],
    "from": []
   },
-  "checked": "2026-12-26T23:10:16.706Z",
+  "checked": "2026-12-27T00:08:41.684Z",
   "tvAt": "2026-12-26T18:10:17.609Z",
   "officials": {
    "referee": "Tom Bramall",
@@ -4393,7 +4389,7 @@
     ]
    }
   ],
-  "at": "2026-12-26T23:10:16.706Z",
+  "at": "2026-12-27T00:08:41.684Z",
   "week": {
    "no": 17,
    "matches": [
@@ -5039,7 +5035,7 @@
     "until": "8 January 2027"
    }
   ],
-  "at": "2026-12-26T23:10:16.706Z"
+  "at": "2026-12-27T00:08:41.684Z"
  },
  "window": {
   "name": "January 2027",
@@ -5196,13 +5192,18 @@
   "verdicts": []
  },
  "brief": {
-  "at": "2026-12-26T23:10:23.920Z",
+  "at": "2026-12-27T00:08:45.919Z",
   "overall": null,
   "points": [
    {
     "topic": "Other",
-    "text": "Ilia Gruev scored an own goal during the match against Aston Villa, which contributed to the defeat.",
+    "text": "Ilia Gruev scored an own goal during the match against Aston Villa.",
     "from": [
+     {
+      "title": "'A Christmas gift!' - Gruev scores bizarre own-goal from outside his own box!",
+      "url": "https://www.skysports.com/watch/video/13627688/premier-league-ilia-gruev-scores-bizarre-own-goal-from-outside-his-own-box",
+      "source": "Sky Sports"
+     },
      {
       "title": "Gruev howler condemns Leeds to defeat at Villa",
       "url": "https://www.bbc.co.uk/sport/football/videos/c65y1wwpkdyno?at_medium=RSS&at_campaign=rss",
@@ -5217,17 +5218,12 @@
       "title": "Owen Hargreaves makes ‘ridiculous’ Aston Villa shout as Leeds pay the price",
       "url": "https://motleedsnews.com/match/owen-hargreaves-makes-ridiculous-aston-villa-shout-as-leeds-united-pay-the-price",
       "source": "MOT Leeds News"
-     },
-     {
-      "title": "'Absolute calamity' - where does Gruev rank in list of shocking own goals?",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cmvggpk43q1vo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Sport"
      }
     ]
    },
    {
     "topic": "Other",
-    "text": "James Justin has refused to play the blame game following the loss at Villa Park.",
+    "text": "James Justin refused to play the blame game following the loss at Villa Park.",
     "from": [
      {
       "title": "\"It got away from us\" James Justin's thoughts on defeat at Villa Park",
@@ -5242,6 +5238,6 @@
     ]
    }
   ],
-  "stories": 19
+  "stories": 20
  }
 }
