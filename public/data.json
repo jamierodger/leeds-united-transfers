@@ -574,7 +574,7 @@
    ]
   }
  ],
- "updated": "2026-12-27T08:10:17.749Z",
+ "updated": "2026-12-27T09:10:22.099Z",
  "seeded": false,
  "players": [
   {
@@ -608,7 +608,7 @@
      "Repeated on 4 days over 8 days"
     ]
    },
-   "heat": 1.63,
+   "heat": 1.61,
    "trend": "steady",
    "days": [
     0,
@@ -700,7 +700,7 @@
      "2 original sources, strongest: Leeds Live"
     ]
    },
-   "heat": 1.19,
+   "heat": 1.18,
    "trend": "hotter",
    "days": [
     0,
@@ -762,7 +762,7 @@
      "2 original sources, strongest: Sky Sports"
     ]
    },
-   "heat": 1.16,
+   "heat": 1.15,
    "trend": "colder",
    "days": [
     0,
@@ -831,7 +831,7 @@
      "1 original source, strongest: Leeds Live"
     ]
    },
-   "heat": 0.99,
+   "heat": 0.98,
    "trend": "new",
    "days": [
     0,
@@ -895,7 +895,7 @@
      "Someone involved has denied or played it down"
     ]
    },
-   "heat": 0.86,
+   "heat": 0.85,
    "trend": "colder",
    "days": [
     0,
@@ -962,7 +962,7 @@
      "Repeated on 4 days over 62 days"
     ]
    },
-   "heat": 0.83,
+   "heat": 0.82,
    "trend": "colder",
    "days": [
     0,
@@ -1050,7 +1050,7 @@
      "Repeated on 3 days over 25 days"
     ]
    },
-   "heat": 0.69,
+   "heat": 0.68,
    "trend": "hotter",
    "days": [
     0,
@@ -1123,7 +1123,7 @@
      "3 original sources, strongest: Daily Mail"
     ]
    },
-   "heat": 0.66,
+   "heat": 0.65,
    "trend": "colder",
    "days": [
     0,
@@ -1196,7 +1196,7 @@
      "1 original source, strongest: TEAMtalk"
     ]
    },
-   "heat": 0.64,
+   "heat": 0.63,
    "trend": "steady",
    "days": [
     0,
@@ -1258,7 +1258,7 @@
      "1 original source, strongest: Daily Mail"
     ]
    },
-   "heat": 0.47,
+   "heat": 0.46,
    "trend": "new",
    "days": [
     0,
@@ -1376,8 +1376,8 @@
      "1 original source, strongest: NUFC Blog"
     ]
    },
-   "heat": 0.33,
-   "trend": "new",
+   "heat": 0.32,
+   "trend": "colder",
    "days": [
     0,
     0,
@@ -1389,8 +1389,8 @@
     0,
     0,
     0,
-    0,
     1,
+    0,
     0,
     0
    ],
@@ -1435,8 +1435,8 @@
      "1 original source, strongest: NUFC Blog"
     ]
    },
-   "heat": 0.33,
-   "trend": "new",
+   "heat": 0.32,
+   "trend": "colder",
    "days": [
     0,
     0,
@@ -1448,8 +1448,8 @@
     0,
     0,
     0,
-    0,
     1,
+    0,
     0,
     0
    ],
@@ -1752,8 +1752,8 @@
     0,
     0,
     0,
-    0,
     1,
+    0,
     0,
     0,
     0,
@@ -3249,7 +3249,7 @@
    "auto": true,
    "status": "ok",
    "count": 0,
-   "lastOk": "2026-12-27T08:10:17.749Z",
+   "lastOk": "2026-12-27T09:10:22.099Z",
    "rating": 1,
    "change": 0,
    "judged": 0,
@@ -3264,7 +3264,7 @@
    "auto": true,
    "status": "ok",
    "count": 19,
-   "lastOk": "2026-12-27T08:10:17.749Z",
+   "lastOk": "2026-12-27T09:10:22.099Z",
    "rating": 0.85,
    "change": 0,
    "judged": 0,
@@ -3294,7 +3294,7 @@
    "auto": true,
    "status": "ok",
    "count": 10,
-   "lastOk": "2026-12-27T08:10:17.749Z",
+   "lastOk": "2026-12-27T09:10:22.099Z",
    "rating": 0.5,
    "change": 0,
    "judged": 0,
@@ -3309,7 +3309,7 @@
    "auto": true,
    "status": "ok",
    "count": 88,
-   "lastOk": "2026-12-27T08:10:17.749Z",
+   "lastOk": "2026-12-27T09:10:22.099Z",
    "rating": 0.3,
    "change": 0,
    "judged": 0,
@@ -3323,8 +3323,8 @@
    "reliability": 0.35,
    "auto": true,
    "status": "ok",
-   "count": 75,
-   "lastOk": "2026-12-27T08:10:17.749Z",
+   "count": 77,
+   "lastOk": "2026-12-27T09:10:22.099Z",
    "rating": 0.35,
    "change": 0,
    "judged": 0,
@@ -3339,7 +3339,7 @@
    "auto": true,
    "status": "ok",
    "count": 19,
-   "lastOk": "2026-12-27T08:10:17.749Z",
+   "lastOk": "2026-12-27T09:10:22.099Z",
    "rating": 0.9,
    "change": 0,
    "judged": 0,
@@ -3353,8 +3353,8 @@
    "reliability": 0.88,
    "auto": true,
    "status": "ok",
-   "count": 6,
-   "lastOk": "2026-12-27T08:10:17.749Z",
+   "count": 5,
+   "lastOk": "2026-12-27T09:10:22.099Z",
    "rating": 0.88,
    "change": 0,
    "judged": 0,
@@ -3369,7 +3369,7 @@
    "auto": true,
    "status": "ok",
    "count": 20,
-   "lastOk": "2026-12-27T08:10:17.749Z",
+   "lastOk": "2026-12-27T09:10:22.099Z",
    "rating": 0.85,
    "change": 0,
    "judged": 0,
@@ -3384,7 +3384,7 @@
    "auto": true,
    "status": "ok",
    "count": 25,
-   "lastOk": "2026-12-27T08:10:17.749Z",
+   "lastOk": "2026-12-27T09:10:22.099Z",
    "rating": 0.6,
    "change": 0,
    "judged": 0,
@@ -3570,7 +3570,7 @@
    "players": [],
    "from": []
   },
-  "checked": "2026-12-27T08:10:17.749Z",
+  "checked": "2026-12-27T09:10:22.099Z",
   "tvAt": "2026-12-27T08:10:17.749Z",
   "officials": {
    "referee": "Tom Bramall",
@@ -4450,7 +4450,7 @@
     ]
    }
   ],
-  "at": "2026-12-27T08:10:17.749Z",
+  "at": "2026-12-27T09:10:22.099Z",
   "week": {
    "no": 17,
    "matches": [
@@ -5096,7 +5096,7 @@
     "until": "8 January 2027"
    }
   ],
-  "at": "2026-12-27T08:10:17.749Z"
+  "at": "2026-12-27T09:10:22.099Z"
  },
  "window": {
   "name": "January 2027",
