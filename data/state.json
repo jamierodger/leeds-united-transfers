@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T07:10:16.342Z",
+ "updated": "2026-12-27T08:10:17.749Z",
  "reports": [
   {
    "title": "Leeds United in line for unexpected capital gain – Transfer cash boost for Whites",
@@ -4158,6 +4158,26 @@
      "denied": false
     }
    ]
+  },
+  {
+   "title": "Andy Townsend spots what left DCL irate with Leeds teammate in loss vs Aston Villa",
+   "url": "https://motleedsnews.com/match/andy-townsend-spots-what-left-calvert-lewin-furious-with-leeds-united-teammate-in-loss-vs-aston-villa",
+   "source": "MOT Leeds News",
+   "origin": "MOT Leeds News",
+   "date": "2026-12-27T07:46:21.000Z",
+   "category": "Matches",
+   "opinion": false,
+   "players": []
+  },
+  {
+   "title": "Wayne Rooney congratulated as old footage resurfaces on MOTD after woeful Leeds coverage",
+   "url": "https://motleedsnews.com/match/wayne-rooney-congratulated-after-woeful-leeds-united-coverage-on-match-of-the-day",
+   "source": "MOT Leeds News",
+   "origin": "MOT Leeds News",
+   "date": "2026-12-27T07:00:00.000Z",
+   "category": "Other club news",
+   "opinion": false,
+   "players": []
   }
  ],
  "players": {
@@ -4196,8 +4216,8 @@
    "parent": null,
    "stats": {
     "club": "Leeds United",
-    "apps": 75,
-    "goals": 0
+    "apps": 78,
+    "goals": 1
    }
   },
   "mateo-joseph": {
@@ -4224,8 +4244,7 @@
     "club": "Leeds United",
     "apps": 120,
     "goals": 1
-   },
-   "known": true
+   }
   },
   "lucas-perri": {
    "name": "Lucas Perri",
@@ -4288,7 +4307,7 @@
    "parent": null,
    "stats": {
     "club": "Tottenham Hotspur",
-    "apps": 27,
+    "apps": 28,
     "goals": 2
    }
   },
@@ -4328,7 +4347,7 @@
    "parent": null,
    "stats": {
     "club": "Celtic",
-    "apps": 18,
+    "apps": 19,
     "goals": 13
    }
   },
@@ -4354,7 +4373,7 @@
    "parent": null,
    "stats": {
     "club": "Leeds United",
-    "apps": 16,
+    "apps": 17,
     "goals": 0
    }
   },
@@ -4393,7 +4412,7 @@
    "parent": null,
    "stats": {
     "club": "Leeds United",
-    "apps": 16,
+    "apps": 17,
     "goals": 0
    }
   },
@@ -4564,8 +4583,7 @@
     "club": "Leeds United",
     "apps": 3,
     "goals": 0
-   },
-   "known": true
+   }
   },
   "nico-elvedi": {
    "name": "Nico Elvedi",
@@ -4628,7 +4646,7 @@
    "parent": null,
    "stats": {
     "club": "West Ham United",
-    "apps": 20,
+    "apps": 21,
     "goals": 4
    }
   },
@@ -4732,7 +4750,7 @@
    "parent": null,
    "stats": {
     "club": "Sheffield Wednesday",
-    "apps": 14,
+    "apps": 15,
     "goals": 1
    }
   },
@@ -4752,131 +4770,131 @@
  },
  "lookups": {
   "james trafford": {
-   "at": 1798285218384,
+   "at": 1798359017749,
    "id": "james-trafford"
   },
   "jayden bogle": {
-   "at": 1798285218384,
+   "at": 1798359017749,
    "id": "jayden-bogle"
   },
   "gabriel gudmundsson": {
-   "at": 1798285218384,
+   "at": 1798359017749,
    "id": "gabriel-gudmundsson"
   },
   "ethan ampadu": {
-   "at": 1798285218384,
+   "at": 1798359017749,
    "id": "ethan-ampadu"
   },
   "tarik muharemovic": {
-   "at": 1798285218384,
+   "at": 1798359017749,
    "id": "tarik-muharemovic"
   },
   "joe rodon": {
-   "at": 1798285218384,
+   "at": 1798359017749,
    "id": "joe-rodon"
   },
   "daniel james": {
-   "at": 1798285218384,
+   "at": 1798359017749,
    "id": "daniel-james"
   },
   "sean longstaff": {
-   "at": 1798285218384,
+   "at": 1798359017749,
    "id": "sean-longstaff"
   },
   "dominic calvert lewin": {
-   "at": 1798285218384,
+   "at": 1798359017749,
    "id": "dominic-calvert-lewin"
   },
   "harry wilson": {
-   "at": 1798285218384,
+   "at": 1798359017749,
    "id": "harry-wilson"
   },
   "brenden aaronson": {
-   "at": 1798285218384,
+   "at": 1798359017749,
    "id": "brenden-aaronson"
   },
   "lukas nmecha": {
-   "at": 1798285218384,
+   "at": 1798359017749,
    "id": "lukas-nmecha"
   },
   "jaka bijol": {
-   "at": 1798285218384,
+   "at": 1798359017749,
    "id": "jaka-bijol"
   },
   "michael zetterer": {
-   "at": 1798285218384,
+   "at": 1798359017749,
    "id": "michael-zetterer"
   },
   "anton stach": {
-   "at": 1798285218384,
+   "at": 1798359017749,
    "id": "anton-stach"
   },
   "noah okafor": {
-   "at": 1798285218384,
+   "at": 1798359017749,
    "id": "noah-okafor"
   },
   "alex cairns": {
-   "at": 1798285218384,
+   "at": 1798359017749,
    "id": "alex-cairns"
   },
   "ao tanaka": {
-   "at": 1798285218384,
+   "at": 1798359017749,
    "id": "ao-tanaka"
   },
   "jean matteo bahoya": {
-   "at": 1798285218384,
+   "at": 1798359017749,
    "id": "jean-matteo-bahoya"
   },
   "james justin": {
-   "at": 1798285218384,
+   "at": 1798359017749,
    "id": "james-justin"
   },
   "melvin bard": {
-   "at": 1798285218384,
+   "at": 1798359017749,
    "id": "melvin-bard"
   },
   "nico elvedi": {
-   "at": 1798285218384,
+   "at": 1798359017749,
    "id": "nico-elvedi"
   },
   "ilia gruev": {
-   "at": 1798285218384,
+   "at": 1798359017749,
    "id": "ilia-gruev"
   },
   "jayden lienou": {
-   "at": 1798285218384,
+   "at": 1798359017749,
    "id": "jayden-lienou"
   },
   "lucas perri": {
-   "at": 1798285218384,
+   "at": 1798359017749,
    "id": "lucas-perri"
   },
   "wilfried gnonto": {
-   "at": 1798285218384,
+   "at": 1798359017749,
    "id": "wilfried-gnonto"
   },
   "sebastiaan bornauw": {
-   "at": 1798285218384,
+   "at": 1798359017749,
    "id": "sebastiaan-bornauw"
   },
   "joel piroe": {
-   "at": 1798285218384,
+   "at": 1798359017749,
    "id": "joel-piroe"
   },
   "largie ramazani": {
-   "at": 1798285218384,
+   "at": 1798359017749,
    "id": "largie-ramazani"
   },
   "mateo joseph": {
-   "at": 1798285218384,
+   "at": 1798359017749,
    "id": "mateo-joseph"
   },
   "mika biereth": {
-   "at": 1798285218384,
+   "at": 1798359017749,
    "id": "mika-biereth"
   },
   "zaidu sanusi": {
-   "at": 1798285218384,
+   "at": 1798359017749,
    "id": "zaidu-sanusi"
   },
   "mo missanga": {
@@ -4884,19 +4902,19 @@
    "id": null
   },
   "georginio rutter": {
-   "at": 1798285218384,
+   "at": 1798359017749,
    "id": "georginio-rutter"
   },
   "bilal el khannouss": {
-   "at": 1798285218384,
+   "at": 1798359017749,
    "id": "bilal-el-khannouss"
   },
   "conor gallagher": {
-   "at": 1798285218384,
+   "at": 1798359017749,
    "id": "conor-gallagher"
   },
   "camilo duran": {
-   "at": 1798285218384,
+   "at": 1798359017749,
    "id": "camilo-duran"
   },
   "dion beljo": {
@@ -4904,7 +4922,7 @@
    "id": "dion-drena-beljo"
   },
   "prosper peter": {
-   "at": 1798285218384,
+   "at": 1798359017749,
    "id": "prosper-peter"
   },
   "adam pope": {
@@ -4928,19 +4946,19 @@
    "id": null
   },
   "wilson isidor": {
-   "at": 1798285218384,
+   "at": 1798359017749,
    "id": "wilson-isidor"
   },
   "jack rudoni": {
-   "at": 1798285218384,
+   "at": 1798359017749,
    "id": "jack-rudoni"
   },
   "sam chambers": {
-   "at": 1798285218384,
+   "at": 1798359017749,
    "id": "sam-chambers"
   },
   "dion drena beljo": {
-   "at": 1798285218384,
+   "at": 1798359017749,
    "id": "dion-drena-beljo"
   },
   "rewatch raphinha": {
@@ -4968,11 +4986,11 @@
    "id": null
   },
   "harry gray": {
-   "at": 1798285218384,
+   "at": 1798359017749,
    "id": "harry-gray"
   },
   "charlie crew": {
-   "at": 1798285218384,
+   "at": 1798359017749,
    "id": "charlie-crew"
   },
   "hristo stoichkov": {
@@ -4994,7 +5012,7 @@
    "auto": true,
    "status": "ok",
    "count": 0,
-   "lastOk": "2026-12-27T07:10:16.342Z",
+   "lastOk": "2026-12-27T08:10:17.749Z",
    "rating": 1,
    "change": 0,
    "judged": 0,
@@ -5009,7 +5027,7 @@
    "auto": true,
    "status": "ok",
    "count": 19,
-   "lastOk": "2026-12-27T07:10:16.342Z",
+   "lastOk": "2026-12-27T08:10:17.749Z",
    "rating": 0.85,
    "change": 0,
    "judged": 0,
@@ -5039,7 +5057,7 @@
    "auto": true,
    "status": "ok",
    "count": 10,
-   "lastOk": "2026-12-27T07:10:16.342Z",
+   "lastOk": "2026-12-27T08:10:17.749Z",
    "rating": 0.5,
    "change": 0,
    "judged": 0,
@@ -5054,7 +5072,7 @@
    "auto": true,
    "status": "ok",
    "count": 88,
-   "lastOk": "2026-12-27T07:10:16.342Z",
+   "lastOk": "2026-12-27T08:10:17.749Z",
    "rating": 0.3,
    "change": 0,
    "judged": 0,
@@ -5069,7 +5087,7 @@
    "auto": true,
    "status": "ok",
    "count": 75,
-   "lastOk": "2026-12-27T07:10:16.342Z",
+   "lastOk": "2026-12-27T08:10:17.749Z",
    "rating": 0.35,
    "change": 0,
    "judged": 0,
@@ -5084,7 +5102,7 @@
    "auto": true,
    "status": "ok",
    "count": 19,
-   "lastOk": "2026-12-27T07:10:16.342Z",
+   "lastOk": "2026-12-27T08:10:17.749Z",
    "rating": 0.9,
    "change": 0,
    "judged": 0,
@@ -5099,7 +5117,7 @@
    "auto": true,
    "status": "ok",
    "count": 6,
-   "lastOk": "2026-12-27T07:10:16.342Z",
+   "lastOk": "2026-12-27T08:10:17.749Z",
    "rating": 0.88,
    "change": 0,
    "judged": 0,
@@ -5114,7 +5132,7 @@
    "auto": true,
    "status": "ok",
    "count": 20,
-   "lastOk": "2026-12-27T07:10:16.342Z",
+   "lastOk": "2026-12-27T08:10:17.749Z",
    "rating": 0.85,
    "change": 0,
    "judged": 0,
@@ -5129,7 +5147,7 @@
    "auto": true,
    "status": "ok",
    "count": 25,
-   "lastOk": "2026-12-27T07:10:16.342Z",
+   "lastOk": "2026-12-27T08:10:17.749Z",
    "rating": 0.6,
    "change": 0,
    "judged": 0,
@@ -5700,7 +5718,7 @@
    "active": false
   }
  },
- "detailsAt": 1798285218384,
+ "detailsAt": 1798359017749,
  "matchday": {
   "read": {
    "leeds|https://www.leedsunited.com/en/news/watch-daniel-farkes-pre-aston-villa-press-conference-now": {
@@ -6197,7 +6215,7 @@
     "tbc": false
    }
   ],
-  "fixturesAt": 1798355416342,
+  "fixturesAt": 1798359017749,
   "lastMatch": 1798296033635,
   "next": "2026-12-29T19:30:00.000ZHull City",
   "squad": [
@@ -6247,32 +6265,10 @@
   }
  },
  "brief": {
-  "key": "v8|Everything Daniel Farke said after Leeds United defeat - January transfers, Conor Gallagher and Melvin Bard|Leeds United's Ethan Ampadu problem might only be fixed by long-term transfer aim|'A Christmas gift!' - Gruev scores bizarre own-goal from outside his own box!|Gruev howler condemns Leeds to defeat at Villa|'Shocker' Gruev own goal summed up Leeds in Villa loss, says fan|Owen Hargreaves makes ‘ridiculous’ Aston Villa shout as Leeds pay the price|Magical Manzambi produces again as Fulham pushing self-destruct button|'Absolute calamity' - where does Gruev rank in list of shocking own goals?|‘Heartbroken’ - Daniel Farke gives reaction to calamitous Ilia Gruev own goal in Leeds United defeat|Daniel Farke admission on Leeds United defeat to Aston Villa with Ilia Gruev own goal take and reality|Gruev’s comedy long-range own goal sinks Leeds as Aston Villa extend unbeaten run|Daniel Farke live Leeds United reaction to loss at Aston Villa and horror own goal|Aston Villa 2 Leeds United 0: Ilia Gruev nightmare gifts Villa points in poor first-half showing|\"It got away from us\" James Justin's thoughts on defeat at Villa Park|James Justin refuses to play blame game after Leeds United lose to Aston Villa|‘Good teams bounce back’ - Longstaff on Hull City reset after Aston Villa defeat|Full-time report as Leeds United lose festive fixture at Aston Villa|Muharemović explains why he's relishing frenetic festive fixture list ahead of Villa clash|Leeds United star surprises shoppers at popular store",
-  "at": "2026-12-27T07:10:24.500Z",
-  "overall": "Leeds United suffered a defeat at Aston Villa following a calamitous own goal from Ilia Gruev.",
+  "key": "v8|Everything Daniel Farke said after Leeds United defeat - January transfers, Conor Gallagher and Melvin Bard|Leeds United's Ethan Ampadu problem might only be fixed by long-term transfer aim|Wayne Rooney congratulated as old footage resurfaces on MOTD after woeful Leeds coverage|'A Christmas gift!' - Gruev scores bizarre own-goal from outside his own box!|Gruev howler condemns Leeds to defeat at Villa|'Shocker' Gruev own goal summed up Leeds in Villa loss, says fan|Owen Hargreaves makes ‘ridiculous’ Aston Villa shout as Leeds pay the price|Magical Manzambi produces again as Fulham pushing self-destruct button|'Absolute calamity' - where does Gruev rank in list of shocking own goals?|‘Heartbroken’ - Daniel Farke gives reaction to calamitous Ilia Gruev own goal in Leeds United defeat|Daniel Farke admission on Leeds United defeat to Aston Villa with Ilia Gruev own goal take and reality|Gruev’s comedy long-range own goal sinks Leeds as Aston Villa extend unbeaten run|Daniel Farke live Leeds United reaction to loss at Aston Villa and horror own goal|Aston Villa 2 Leeds United 0: Ilia Gruev nightmare gifts Villa points in poor first-half showing|\"It got away from us\" James Justin's thoughts on defeat at Villa Park|James Justin refuses to play blame game after Leeds United lose to Aston Villa|‘Good teams bounce back’ - Longstaff on Hull City reset after Aston Villa defeat|Full-time report as Leeds United lose festive fixture at Aston Villa|Muharemović explains why he's relishing frenetic festive fixture list ahead of Villa clash|Leeds United star surprises shoppers at popular store",
+  "at": "2026-12-27T08:10:22.681Z",
+  "overall": null,
   "points": [
-   {
-    "topic": "Transfers",
-    "text": "There are reports regarding the future of Melvin Bard.",
-    "from": [
-     {
-      "title": "Everything Daniel Farke said after Leeds United defeat - January transfers, Conor Gallagher and Melvin Bard",
-      "url": "https://www.leeds-live.co.uk/sport/leeds-united/everything-daniel-farke-said-after-35107579",
-      "source": "Leeds Live"
-     }
-    ]
-   },
-   {
-    "topic": "Transfers",
-    "text": "It is credibly reported that Ethan Ampadu's situation may require a long-term transfer aim.",
-    "from": [
-     {
-      "title": "Leeds United's Ethan Ampadu problem might only be fixed by long-term transfer aim",
-      "url": "https://www.leeds-live.co.uk/sport/leeds-united/leeds-uniteds-ethan-ampadu-problem-35107498",
-      "source": "Leeds Live"
-     }
-    ]
-   },
    {
     "topic": "Other",
     "text": "Ilia Gruev scored an own goal during the match against Aston Villa.",
@@ -6293,30 +6289,14 @@
       "source": "BBC Sport"
      },
      {
-      "title": "Owen Hargreaves makes ‘ridiculous’ Aston Villa shout as Leeds pay the price",
-      "url": "https://motleedsnews.com/match/owen-hargreaves-makes-ridiculous-aston-villa-shout-as-leeds-united-pay-the-price",
-      "source": "MOT Leeds News"
-     }
-    ]
-   },
-   {
-    "topic": "Other",
-    "text": "James Justin spoke about the defeat at Villa Park.",
-    "from": [
-     {
-      "title": "\"It got away from us\" James Justin's thoughts on defeat at Villa Park",
-      "url": "https://www.leedsunited.com/en/news/it-got-away-from-us-james-justins-thoughts-on-defeat-at-villa-park",
-      "source": "Leeds United (official)"
-     },
-     {
-      "title": "James Justin refuses to play blame game after Leeds United lose to Aston Villa",
-      "url": "https://www.leedsunited.com/en/news/james-justin-refuses-to-play-blame-game-after-leeds-united-lose-to-aston-villa",
-      "source": "Leeds United (official)"
+      "title": "Magical Manzambi produces again as Fulham pushing self-destruct button",
+      "url": "https://www.skysports.com/football/news/11715/13627465/johan-manzambi-becoming-the-assist-king-liverpool-finishing-costly-and-fulham-self-destructing-premier-league-hits-and-misses",
+      "source": "Sky Sports"
      }
     ]
    }
   ],
-  "stories": 19
+  "stories": 20
  },
  "league": {
   "season": "2026-27",
@@ -7023,7 +7003,7 @@
    "19": "down",
    "20": "down"
   },
-  "at": 1798355416342,
+  "at": 1798359017749,
   "fixtures": [
    {
     "week": 1,
@@ -9808,7 +9788,7 @@
     "date": "2026-12-27T19:00:00.000Z"
    }
   },
-  "oddsAt": 1798355416342,
+  "oddsAt": 1798359017749,
   "played": {
    "ARS_COV": "2026-08-21T19:00:00.000Z",
    "HUL_MUN": "2026-08-22T11:30:00.000Z",
@@ -11691,7 +11671,7 @@
     "r": "L"
    }
   ],
-  "at": 1798355416342
+  "at": 1798359017749
  },
  "rivalsFixed": true,
  "verdicts": [],
@@ -11772,7 +11752,7 @@
     ]
    }
   ],
-  "at": 1798333820525
+  "at": 1798359017749
  },
  "officials": {
   "id": "2026-12-29-hull-city",

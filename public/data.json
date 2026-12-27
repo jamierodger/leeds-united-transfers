@@ -11,7 +11,7 @@
    "age": 24,
    "stats": {
     "club": "Leeds United",
-    "apps": 16,
+    "apps": 17,
     "goals": 0
    },
    "wiki": "https://en.wikipedia.org/wiki/James_Trafford",
@@ -79,7 +79,7 @@
    "age": 23,
    "stats": {
     "club": "Leeds United",
-    "apps": 16,
+    "apps": 17,
     "goals": 0
    },
    "wiki": "https://en.wikipedia.org/wiki/Tarik_Muharemovi%C4%87",
@@ -385,8 +385,8 @@
    "age": 26,
    "stats": {
     "club": "Leeds United",
-    "apps": 75,
-    "goals": 0
+    "apps": 78,
+    "goals": 1
    },
    "wiki": "https://en.wikipedia.org/wiki/Ilia_Gruev_(footballer%2C_born_2000)",
    "link": "ilia-gruev"
@@ -471,7 +471,7 @@
    "age": 27,
    "stats": {
     "club": "West Ham United",
-    "apps": 20,
+    "apps": 21,
     "goals": 4
    },
    "wiki": "https://en.wikipedia.org/wiki/Jo%C3%ABl_Piroe",
@@ -574,7 +574,7 @@
    ]
   }
  ],
- "updated": "2026-12-27T07:10:16.342Z",
+ "updated": "2026-12-27T08:10:17.749Z",
  "seeded": false,
  "players": [
   {
@@ -591,7 +591,7 @@
    "pos": "centre-back",
    "stats": {
     "club": "Leeds United",
-    "apps": 16,
+    "apps": 17,
     "goals": 0
    },
    "wiki": "https://en.wikipedia.org/wiki/Tarik_Muharemovi%C4%87",
@@ -608,7 +608,7 @@
      "Repeated on 4 days over 8 days"
     ]
    },
-   "heat": 1.64,
+   "heat": 1.63,
    "trend": "steady",
    "days": [
     0,
@@ -700,7 +700,7 @@
      "2 original sources, strongest: Leeds Live"
     ]
    },
-   "heat": 1.21,
+   "heat": 1.19,
    "trend": "hotter",
    "days": [
     0,
@@ -748,8 +748,8 @@
    "pos": "defensive midfielder",
    "stats": {
     "club": "Leeds United",
-    "apps": 75,
-    "goals": 0
+    "apps": 78,
+    "goals": 1
    },
    "wiki": "https://en.wikipedia.org/wiki/Ilia_Gruev_(footballer%2C_born_2000)",
    "verified": true,
@@ -762,7 +762,7 @@
      "2 original sources, strongest: Sky Sports"
     ]
    },
-   "heat": 1.17,
+   "heat": 1.16,
    "trend": "colder",
    "days": [
     0,
@@ -831,7 +831,7 @@
      "1 original source, strongest: Leeds Live"
     ]
    },
-   "heat": 1,
+   "heat": 0.99,
    "trend": "new",
    "days": [
     0,
@@ -895,7 +895,7 @@
      "Someone involved has denied or played it down"
     ]
    },
-   "heat": 0.87,
+   "heat": 0.86,
    "trend": "colder",
    "days": [
     0,
@@ -962,7 +962,7 @@
      "Repeated on 4 days over 62 days"
     ]
    },
-   "heat": 0.84,
+   "heat": 0.83,
    "trend": "colder",
    "days": [
     0,
@@ -1033,7 +1033,7 @@
    "pos": "forward",
    "stats": {
     "club": "Celtic",
-    "apps": 18,
+    "apps": 19,
     "goals": 13
    },
    "wiki": "https://en.wikipedia.org/wiki/Camilo_Dur%C3%A1n",
@@ -1123,7 +1123,7 @@
      "3 original sources, strongest: Daily Mail"
     ]
    },
-   "heat": 0.67,
+   "heat": 0.66,
    "trend": "colder",
    "days": [
     0,
@@ -1180,7 +1180,7 @@
    "pos": "midfielder",
    "stats": {
     "club": "Tottenham Hotspur",
-    "apps": 27,
+    "apps": 28,
     "goals": 2
    },
    "wiki": "https://en.wikipedia.org/wiki/Conor_Gallagher",
@@ -1495,7 +1495,7 @@
      "Opinion pieces only, so scored low"
     ]
    },
-   "heat": 0.28,
+   "heat": 0.27,
    "trend": "colder",
    "days": [
     0,
@@ -1671,7 +1671,7 @@
    "pos": "goalkeeper",
    "stats": {
     "club": "Leeds United",
-    "apps": 16,
+    "apps": 17,
     "goals": 0
    },
    "wiki": "https://en.wikipedia.org/wiki/James_Trafford",
@@ -2023,6 +2023,22 @@
   }
  ],
  "news": [
+  {
+   "title": "Andy Townsend spots what left DCL irate with Leeds teammate in loss vs Aston Villa",
+   "url": "https://motleedsnews.com/match/andy-townsend-spots-what-left-calvert-lewin-furious-with-leeds-united-teammate-in-loss-vs-aston-villa",
+   "source": "MOT Leeds News",
+   "origin": "MOT Leeds News",
+   "date": "2026-12-27T07:46:21.000Z",
+   "category": "Matches"
+  },
+  {
+   "title": "Wayne Rooney congratulated as old footage resurfaces on MOTD after woeful Leeds coverage",
+   "url": "https://motleedsnews.com/match/wayne-rooney-congratulated-after-woeful-leeds-united-coverage-on-match-of-the-day",
+   "source": "MOT Leeds News",
+   "origin": "MOT Leeds News",
+   "date": "2026-12-27T07:00:00.000Z",
+   "category": "Other club news"
+  },
   {
    "title": "Kyle Newbould: I watched Leeds United’s 2-0 defeat vs Aston Villa - first-half woes won’t dampen incredible 2026",
    "url": "https://www.yorkshireeveningpost.co.uk/sport/football/leeds-united/leeds-united-aston-villa-lessons-learned-9527437",
@@ -3221,22 +3237,6 @@
    "origin": "BBC Sport",
    "date": "2026-12-21T18:00:00.000Z",
    "category": "Other club news"
-  },
-  {
-   "title": "The Premier League table, going to war and bromance - another proper James Trafford interview",
-   "url": "https://www.leedsunited.com/en/news/the-premier-league-table-going-to-war-and-bromance-another-proper-james-trafford-interview",
-   "source": "Leeds United (official)",
-   "origin": "Leeds United (official)",
-   "date": "2026-12-21T17:44:19.211Z",
-   "category": "Other club news"
-  },
-  {
-   "title": "Leeds learn outcome of striker enquiry as medical scheduled - report",
-   "url": "https://motleedsnews.com/transfers/leeds-united-learn-outcome-of-richarlison-enquiry-as-10m-deal-agreed",
-   "source": "MOT Leeds News",
-   "origin": "David Ornstein",
-   "date": "2026-12-21T17:00:00.000Z",
-   "category": "Transfer talk"
   }
  ],
  "sources": [
@@ -3249,7 +3249,7 @@
    "auto": true,
    "status": "ok",
    "count": 0,
-   "lastOk": "2026-12-27T07:10:16.342Z",
+   "lastOk": "2026-12-27T08:10:17.749Z",
    "rating": 1,
    "change": 0,
    "judged": 0,
@@ -3264,7 +3264,7 @@
    "auto": true,
    "status": "ok",
    "count": 19,
-   "lastOk": "2026-12-27T07:10:16.342Z",
+   "lastOk": "2026-12-27T08:10:17.749Z",
    "rating": 0.85,
    "change": 0,
    "judged": 0,
@@ -3294,7 +3294,7 @@
    "auto": true,
    "status": "ok",
    "count": 10,
-   "lastOk": "2026-12-27T07:10:16.342Z",
+   "lastOk": "2026-12-27T08:10:17.749Z",
    "rating": 0.5,
    "change": 0,
    "judged": 0,
@@ -3309,7 +3309,7 @@
    "auto": true,
    "status": "ok",
    "count": 88,
-   "lastOk": "2026-12-27T07:10:16.342Z",
+   "lastOk": "2026-12-27T08:10:17.749Z",
    "rating": 0.3,
    "change": 0,
    "judged": 0,
@@ -3324,7 +3324,7 @@
    "auto": true,
    "status": "ok",
    "count": 75,
-   "lastOk": "2026-12-27T07:10:16.342Z",
+   "lastOk": "2026-12-27T08:10:17.749Z",
    "rating": 0.35,
    "change": 0,
    "judged": 0,
@@ -3339,7 +3339,7 @@
    "auto": true,
    "status": "ok",
    "count": 19,
-   "lastOk": "2026-12-27T07:10:16.342Z",
+   "lastOk": "2026-12-27T08:10:17.749Z",
    "rating": 0.9,
    "change": 0,
    "judged": 0,
@@ -3354,7 +3354,7 @@
    "auto": true,
    "status": "ok",
    "count": 6,
-   "lastOk": "2026-12-27T07:10:16.342Z",
+   "lastOk": "2026-12-27T08:10:17.749Z",
    "rating": 0.88,
    "change": 0,
    "judged": 0,
@@ -3369,7 +3369,7 @@
    "auto": true,
    "status": "ok",
    "count": 20,
-   "lastOk": "2026-12-27T07:10:16.342Z",
+   "lastOk": "2026-12-27T08:10:17.749Z",
    "rating": 0.85,
    "change": 0,
    "judged": 0,
@@ -3384,7 +3384,7 @@
    "auto": true,
    "status": "ok",
    "count": 25,
-   "lastOk": "2026-12-27T07:10:16.342Z",
+   "lastOk": "2026-12-27T08:10:17.749Z",
    "rating": 0.6,
    "change": 0,
    "judged": 0,
@@ -3570,8 +3570,8 @@
    "players": [],
    "from": []
   },
-  "checked": "2026-12-27T07:10:16.342Z",
-  "tvAt": "2026-12-27T01:10:20.525Z",
+  "checked": "2026-12-27T08:10:17.749Z",
+  "tvAt": "2026-12-27T08:10:17.749Z",
   "officials": {
    "referee": "Tom Bramall",
    "var": "Constantine Hatzidakis",
@@ -4450,7 +4450,7 @@
     ]
    }
   ],
-  "at": "2026-12-27T07:10:16.342Z",
+  "at": "2026-12-27T08:10:17.749Z",
   "week": {
    "no": 17,
    "matches": [
@@ -4968,7 +4968,7 @@
     "age": 18,
     "stats": {
      "club": "Sheffield Wednesday",
-     "apps": 14,
+     "apps": 15,
      "goals": 1
     },
     "wiki": "https://en.wikipedia.org/wiki/Harry_Gray_(footballer%2C_born_2008)"
@@ -5002,7 +5002,7 @@
     "age": 27,
     "stats": {
      "club": "West Ham United",
-     "apps": 20,
+     "apps": 21,
      "goals": 4
     },
     "wiki": "https://en.wikipedia.org/wiki/Jo%C3%ABl_Piroe"
@@ -5096,7 +5096,7 @@
     "until": "8 January 2027"
    }
   ],
-  "at": "2026-12-27T07:10:16.342Z"
+  "at": "2026-12-27T08:10:17.749Z"
  },
  "window": {
   "name": "January 2027",
@@ -5253,31 +5253,9 @@
   "verdicts": []
  },
  "brief": {
-  "at": "2026-12-27T07:10:24.500Z",
-  "overall": "Leeds United suffered a defeat at Aston Villa following a calamitous own goal from Ilia Gruev.",
+  "at": "2026-12-27T08:10:22.681Z",
+  "overall": null,
   "points": [
-   {
-    "topic": "Transfers",
-    "text": "There are reports regarding the future of Melvin Bard.",
-    "from": [
-     {
-      "title": "Everything Daniel Farke said after Leeds United defeat - January transfers, Conor Gallagher and Melvin Bard",
-      "url": "https://www.leeds-live.co.uk/sport/leeds-united/everything-daniel-farke-said-after-35107579",
-      "source": "Leeds Live"
-     }
-    ]
-   },
-   {
-    "topic": "Transfers",
-    "text": "It is credibly reported that Ethan Ampadu's situation may require a long-term transfer aim.",
-    "from": [
-     {
-      "title": "Leeds United's Ethan Ampadu problem might only be fixed by long-term transfer aim",
-      "url": "https://www.leeds-live.co.uk/sport/leeds-united/leeds-uniteds-ethan-ampadu-problem-35107498",
-      "source": "Leeds Live"
-     }
-    ]
-   },
    {
     "topic": "Other",
     "text": "Ilia Gruev scored an own goal during the match against Aston Villa.",
@@ -5298,29 +5276,13 @@
       "source": "BBC Sport"
      },
      {
-      "title": "Owen Hargreaves makes ‘ridiculous’ Aston Villa shout as Leeds pay the price",
-      "url": "https://motleedsnews.com/match/owen-hargreaves-makes-ridiculous-aston-villa-shout-as-leeds-united-pay-the-price",
-      "source": "MOT Leeds News"
-     }
-    ]
-   },
-   {
-    "topic": "Other",
-    "text": "James Justin spoke about the defeat at Villa Park.",
-    "from": [
-     {
-      "title": "\"It got away from us\" James Justin's thoughts on defeat at Villa Park",
-      "url": "https://www.leedsunited.com/en/news/it-got-away-from-us-james-justins-thoughts-on-defeat-at-villa-park",
-      "source": "Leeds United (official)"
-     },
-     {
-      "title": "James Justin refuses to play blame game after Leeds United lose to Aston Villa",
-      "url": "https://www.leedsunited.com/en/news/james-justin-refuses-to-play-blame-game-after-leeds-united-lose-to-aston-villa",
-      "source": "Leeds United (official)"
+      "title": "Magical Manzambi produces again as Fulham pushing self-destruct button",
+      "url": "https://www.skysports.com/football/news/11715/13627465/johan-manzambi-becoming-the-assist-king-liverpool-finishing-costly-and-fulham-self-destructing-premier-league-hits-and-misses",
+      "source": "Sky Sports"
      }
     ]
    }
   ],
-  "stories": 19
+  "stories": 20
  }
 }
