@@ -574,7 +574,7 @@
    ]
   }
  ],
- "updated": "2026-12-27T05:10:23.372Z",
+ "updated": "2026-12-27T06:10:15.325Z",
  "seeded": false,
  "players": [
   {
@@ -608,7 +608,7 @@
      "Repeated on 4 days over 8 days"
     ]
    },
-   "heat": 1.68,
+   "heat": 1.66,
    "trend": "steady",
    "days": [
     0,
@@ -700,7 +700,7 @@
      "2 original sources, strongest: Leeds Live"
     ]
    },
-   "heat": 1.23,
+   "heat": 1.22,
    "trend": "hotter",
    "days": [
     0,
@@ -762,7 +762,7 @@
      "2 original sources, strongest: Sky Sports"
     ]
    },
-   "heat": 1.19,
+   "heat": 1.18,
    "trend": "colder",
    "days": [
     0,
@@ -840,7 +840,7 @@
      "Someone involved has denied or played it down"
     ]
    },
-   "heat": 0.89,
+   "heat": 0.88,
    "trend": "steady",
    "days": [
     0,
@@ -907,7 +907,7 @@
      "Repeated on 4 days over 62 days"
     ]
    },
-   "heat": 0.86,
+   "heat": 0.85,
    "trend": "colder",
    "days": [
     0,
@@ -995,7 +995,7 @@
      "Repeated on 3 days over 25 days"
     ]
    },
-   "heat": 0.71,
+   "heat": 0.7,
    "trend": "hotter",
    "days": [
     0,
@@ -1068,7 +1068,7 @@
      "3 original sources, strongest: Daily Mail"
     ]
    },
-   "heat": 0.68,
+   "heat": 0.67,
    "trend": "colder",
    "days": [
     0,
@@ -1141,7 +1141,7 @@
      "1 original source, strongest: TEAMtalk"
     ]
    },
-   "heat": 0.66,
+   "heat": 0.65,
    "trend": "steady",
    "days": [
     0,
@@ -1203,7 +1203,7 @@
      "1 original source, strongest: Daily Mail"
     ]
    },
-   "heat": 0.48,
+   "heat": 0.47,
    "trend": "new",
    "days": [
     0,
@@ -1321,7 +1321,7 @@
      "1 original source, strongest: NUFC Blog"
     ]
    },
-   "heat": 0.34,
+   "heat": 0.33,
    "trend": "new",
    "days": [
     0,
@@ -1380,7 +1380,7 @@
      "1 original source, strongest: NUFC Blog"
     ]
    },
-   "heat": 0.34,
+   "heat": 0.33,
    "trend": "new",
    "days": [
     0,
@@ -1573,7 +1573,7 @@
      "1 original source, strongest: MOT Leeds News"
     ]
    },
-   "heat": 0.24,
+   "heat": 0.23,
    "trend": "colder",
    "days": [
     0,
@@ -1631,7 +1631,7 @@
      "Opinion pieces only, so scored low"
     ]
    },
-   "heat": 0.18,
+   "heat": 0.17,
    "trend": "colder",
    "days": [
     0,
@@ -1721,65 +1721,6 @@
    ]
   },
   {
-   "id": "mika-biereth",
-   "name": "Mika Biereth",
-   "done": null,
-   "dir": "in",
-   "no": null,
-   "clubs": [
-    "Monaco"
-   ],
-   "age": 23,
-   "pos": "striker",
-   "stats": {
-    "club": "Monaco",
-    "apps": 51,
-    "goals": 15
-   },
-   "wiki": "https://en.wikipedia.org/wiki/Mika_Biereth",
-   "verified": true,
-   "stage": "Interest",
-   "firm": [
-    "Monaco"
-   ],
-   "cred": {
-    "score": 16,
-    "label": "Long shot",
-    "why": [
-     "1 original source, strongest: Foot En France"
-    ]
-   },
-   "heat": 0.11,
-   "trend": "colder",
-   "days": [
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    1,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0
-   ],
-   "first": "2026-12-19T11:10:29.000Z",
-   "last": "2026-12-19T11:10:29.000Z",
-   "reports": [
-    {
-     "title": "Fulham have 'sounded out' return – Cottagers can beat Leeds United and Bournemouth",
-     "url": "https://sportwitness.co.uk/fulham-have-sounded-out-return-cottagers-can-beat-leeds-united-and-bournemouth/",
-     "source": "Sport Witness",
-     "origin": "Foot En France",
-     "date": "2026-12-19T11:10:29.000Z"
-    }
-   ]
-  },
-  {
    "id": "zaidu-sanusi",
    "name": "Zaidu Sanusi",
    "done": null,
@@ -1842,6 +1783,65 @@
    ]
   },
   {
+   "id": "mika-biereth",
+   "name": "Mika Biereth",
+   "done": null,
+   "dir": "in",
+   "no": null,
+   "clubs": [
+    "Monaco"
+   ],
+   "age": 23,
+   "pos": "striker",
+   "stats": {
+    "club": "Monaco",
+    "apps": 51,
+    "goals": 15
+   },
+   "wiki": "https://en.wikipedia.org/wiki/Mika_Biereth",
+   "verified": true,
+   "stage": "Interest",
+   "firm": [
+    "Monaco"
+   ],
+   "cred": {
+    "score": 16,
+    "label": "Long shot",
+    "why": [
+     "1 original source, strongest: Foot En France"
+    ]
+   },
+   "heat": 0.1,
+   "trend": "colder",
+   "days": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "first": "2026-12-19T11:10:29.000Z",
+   "last": "2026-12-19T11:10:29.000Z",
+   "reports": [
+    {
+     "title": "Fulham have 'sounded out' return – Cottagers can beat Leeds United and Bournemouth",
+     "url": "https://sportwitness.co.uk/fulham-have-sounded-out-return-cottagers-can-beat-leeds-united-and-bournemouth/",
+     "source": "Sport Witness",
+     "origin": "Foot En France",
+     "date": "2026-12-19T11:10:29.000Z"
+    }
+   ]
+  },
+  {
    "id": "wilson-isidor",
    "name": "Wilson Isidor",
    "done": null,
@@ -1870,7 +1870,7 @@
      "1 original source, strongest: MOT Leeds News"
     ]
    },
-   "heat": 0.07,
+   "heat": 0.06,
    "trend": "colder",
    "days": [
     0,
@@ -1968,6 +1968,14 @@
   }
  ],
  "news": [
+  {
+   "title": "Kyle Newbould: I watched Leeds United’s 2-0 defeat vs Aston Villa - first-half woes won’t dampen incredible 2026",
+   "url": "https://www.yorkshireeveningpost.co.uk/sport/football/leeds-united/leeds-united-aston-villa-lessons-learned-9527437",
+   "source": "Yorkshire Evening Post",
+   "origin": "Yorkshire Evening Post",
+   "date": "2026-12-27T05:59:58.000Z",
+   "category": "Matches"
+  },
   {
    "title": "'A Christmas gift!' - Gruev scores bizarre own-goal from outside his own box!",
    "url": "https://www.skysports.com/watch/video/13627688/premier-league-ilia-gruev-scores-bizarre-own-goal-from-outside-his-own-box",
@@ -3174,14 +3182,6 @@
    "origin": "David Ornstein",
    "date": "2026-12-21T17:00:00.000Z",
    "category": "Transfer talk"
-  },
-  {
-   "title": "Daniel Farke hints at line-up changes during Leeds United's hectic festive schedule",
-   "url": "https://www.leedsunited.com/en/news/daniel-farke-hints-at-line-up-changes-during-leeds-uniteds-hectic-festive-schedule",
-   "source": "Leeds United (official)",
-   "origin": "Leeds United (official)",
-   "date": "2026-12-21T16:40:44.611Z",
-   "category": "Injuries and team news"
   }
  ],
  "sources": [
@@ -3194,7 +3194,7 @@
    "auto": true,
    "status": "ok",
    "count": 0,
-   "lastOk": "2026-12-27T05:10:23.372Z",
+   "lastOk": "2026-12-27T06:10:15.325Z",
    "rating": 1,
    "change": 0,
    "judged": 0,
@@ -3209,7 +3209,7 @@
    "auto": true,
    "status": "ok",
    "count": 19,
-   "lastOk": "2026-12-27T05:10:23.372Z",
+   "lastOk": "2026-12-27T06:10:15.325Z",
    "rating": 0.85,
    "change": 0,
    "judged": 0,
@@ -3239,7 +3239,7 @@
    "auto": true,
    "status": "ok",
    "count": 10,
-   "lastOk": "2026-12-27T05:10:23.372Z",
+   "lastOk": "2026-12-27T06:10:15.325Z",
    "rating": 0.5,
    "change": 0,
    "judged": 0,
@@ -3254,7 +3254,7 @@
    "auto": true,
    "status": "ok",
    "count": 89,
-   "lastOk": "2026-12-27T05:10:23.372Z",
+   "lastOk": "2026-12-27T06:10:15.325Z",
    "rating": 0.3,
    "change": 0,
    "judged": 0,
@@ -3268,8 +3268,8 @@
    "reliability": 0.35,
    "auto": true,
    "status": "ok",
-   "count": 76,
-   "lastOk": "2026-12-27T05:10:23.372Z",
+   "count": 78,
+   "lastOk": "2026-12-27T06:10:15.325Z",
    "rating": 0.35,
    "change": 0,
    "judged": 0,
@@ -3284,7 +3284,7 @@
    "auto": true,
    "status": "ok",
    "count": 19,
-   "lastOk": "2026-12-27T05:10:23.372Z",
+   "lastOk": "2026-12-27T06:10:15.325Z",
    "rating": 0.9,
    "change": 0,
    "judged": 0,
@@ -3299,7 +3299,7 @@
    "auto": true,
    "status": "ok",
    "count": 6,
-   "lastOk": "2026-12-27T05:10:23.372Z",
+   "lastOk": "2026-12-27T06:10:15.325Z",
    "rating": 0.88,
    "change": 0,
    "judged": 0,
@@ -3314,7 +3314,7 @@
    "auto": true,
    "status": "ok",
    "count": 20,
-   "lastOk": "2026-12-27T05:10:23.372Z",
+   "lastOk": "2026-12-27T06:10:15.325Z",
    "rating": 0.85,
    "change": 0,
    "judged": 0,
@@ -3329,7 +3329,7 @@
    "auto": true,
    "status": "ok",
    "count": 25,
-   "lastOk": "2026-12-27T05:10:23.372Z",
+   "lastOk": "2026-12-27T06:10:15.325Z",
    "rating": 0.6,
    "change": 0,
    "judged": 0,
@@ -3515,7 +3515,7 @@
    "players": [],
    "from": []
   },
-  "checked": "2026-12-27T05:10:23.372Z",
+  "checked": "2026-12-27T06:10:15.325Z",
   "tvAt": "2026-12-27T01:10:20.525Z",
   "officials": {
    "referee": "Tom Bramall",
@@ -4395,7 +4395,7 @@
     ]
    }
   ],
-  "at": "2026-12-27T05:10:23.372Z",
+  "at": "2026-12-27T06:10:15.325Z",
   "week": {
    "no": 17,
    "matches": [
@@ -5041,7 +5041,7 @@
     "until": "8 January 2027"
    }
   ],
-  "at": "2026-12-27T05:10:23.372Z"
+  "at": "2026-12-27T06:10:15.325Z"
  },
  "window": {
   "name": "January 2027",
@@ -5198,7 +5198,7 @@
   "verdicts": []
  },
  "brief": {
-  "at": "2026-12-27T05:10:30.310Z",
+  "at": "2026-12-27T06:10:20.614Z",
   "overall": null,
   "points": [
    {
@@ -5244,6 +5244,6 @@
     ]
    }
   ],
-  "stories": 19
+  "stories": 18
  }
 }
