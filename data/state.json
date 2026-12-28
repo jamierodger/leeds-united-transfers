@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T16:04:54.783Z",
+ "updated": "2026-12-28T17:10:17.277Z",
  "reports": [
   {
    "title": "Premier League transfer news: What every club plans to do in 2027 January window",
@@ -2722,11 +2722,11 @@
    "source": "Sky Sports",
    "date": "2026-12-26T17:15:00.000Z",
    "category": "Matches",
-   "unsure": true,
    "origin": "Sky Sports",
    "kind": "report",
    "opinion": false,
-   "players": []
+   "players": [],
+   "ai": 1
   },
   {
    "title": "Premier League predictor - play and see how the table could look!",
@@ -2938,11 +2938,11 @@
    "source": "The Square Ball",
    "date": "2026-12-26T16:25:00.000Z",
    "category": "Matches",
-   "unsure": true,
    "origin": "The Square Ball",
    "kind": "report",
    "opinion": false,
-   "players": []
+   "players": [],
+   "ai": 1
   },
   {
    "title": "Simon Grayson | The Phil Hay Years",
@@ -3562,12 +3562,12 @@
    "url": "https://motleedsnews.com/match/harry-wilson-truth-at-leeds-united-clear-to-see-after-events-vs-aston-villa",
    "source": "MOT Leeds News",
    "date": "2026-12-26T18:30:00.000Z",
-   "category": "Matches",
-   "unsure": true,
+   "category": "Players",
    "origin": "MOT Leeds News",
    "kind": "opinion",
    "opinion": true,
-   "players": []
+   "players": [],
+   "ai": 1
   },
   {
    "title": "‘Reckless’ - Keith Hackett reacts to Aston Villa vs Leeds moment Stuart Pearce couldn’t believe",
@@ -3623,11 +3623,11 @@
    "source": "MOT Leeds News",
    "date": "2026-12-26T14:29:11.000Z",
    "category": "Matches",
-   "unsure": true,
    "origin": "MOT Leeds News",
    "kind": "opinion",
    "opinion": true,
-   "players": []
+   "players": [],
+   "ai": 1
   },
   {
    "title": "View: 2/10 has nightmare, 7/10 deserved more - Leeds player ratings vs Aston Villa",
@@ -3635,11 +3635,11 @@
    "source": "MOT Leeds News",
    "date": "2026-12-26T14:14:06.000Z",
    "category": "Matches",
-   "unsure": true,
    "origin": "MOT Leeds News",
    "kind": "opinion",
    "opinion": true,
-   "players": []
+   "players": [],
+   "ai": 1
   },
   {
    "title": "Matterface shares why Farke was ‘furious’ with Leeds player in 1st-half horror show vs Aston Villa",
@@ -3781,7 +3781,8 @@
      "stage": "Interest",
      "denied": false
     }
-   ]
+   ],
+   "ai": 1
   },
   {
    "title": "View: Two suspensions that will change everything ahead of Aston Villa v Leeds",
@@ -4618,24 +4619,24 @@
    "url": "https://www.bbc.co.uk/sport/football/articles/cmvggpk43q1vo?at_medium=RSS&at_campaign=rss",
    "source": "BBC Sport",
    "date": "2026-12-26T16:28:27.000Z",
-   "category": "Matches",
-   "unsure": true,
+   "category": "Players",
    "origin": "BBC Sport",
    "kind": "report",
    "opinion": false,
-   "players": []
+   "players": [],
+   "ai": 1
   },
   {
    "title": "'Never play blind passes' - 'Coach Dion' reacts to Gruev own goal",
    "url": "https://www.bbc.co.uk/sport/football/videos/ckg552pp9800o?at_medium=RSS&at_campaign=rss",
    "source": "BBC Sport",
    "date": "2026-12-26T15:55:12.000Z",
-   "category": "Matches",
-   "unsure": true,
+   "category": "Players",
    "origin": "BBC Sport",
    "kind": "opinion",
    "opinion": true,
-   "players": []
+   "players": [],
+   "ai": 1
   },
   {
    "title": "Sutton's predictions v Everything Everything drummer Michael Spearman",
@@ -4859,11 +4860,11 @@
    "source": "The Guardian",
    "date": "2026-12-26T14:50:09.000Z",
    "category": "Matches",
-   "unsure": true,
    "origin": "The Guardian",
    "kind": "report",
    "opinion": false,
-   "players": []
+   "players": [],
+   "ai": 1
   },
   {
    "title": "Gruev’s comedy long-range own goal sinks Leeds as Aston Villa extend unbeaten run",
@@ -4871,11 +4872,11 @@
    "source": "The Guardian",
    "date": "2026-12-26T14:49:08.000Z",
    "category": "Matches",
-   "unsure": true,
    "origin": "The Guardian",
    "kind": "report",
    "opinion": false,
-   "players": []
+   "players": [],
+   "ai": 1
   },
   {
    "title": "‘That’s why we’re everyone’s second team’: Premier League fans assess the season so far",
@@ -4883,11 +4884,11 @@
    "source": "The Guardian",
    "date": "2026-12-25T08:00:48.000Z",
    "category": "Premier League",
-   "unsure": true,
    "origin": "The Guardian",
    "kind": "report",
    "opinion": false,
-   "players": []
+   "players": [],
+   "ai": 1
   },
   {
    "title": "Premier League: 10 talking points from the weekend’s action",
@@ -5202,24 +5203,24 @@
    "url": "https://www.leeds-live.co.uk/sport/leeds-united/daniel-farke-live-leeds-united-35099140",
    "source": "Leeds Live",
    "date": "2026-12-26T18:56:59.000Z",
-   "category": "Matches",
-   "unsure": true,
+   "category": "Manager and staff",
    "origin": "Leeds Live",
    "kind": "report",
    "opinion": false,
-   "players": []
+   "players": [],
+   "ai": 1
   },
   {
    "title": "‘Heartbroken’ - Daniel Farke gives reaction to calamitous Ilia Gruev own goal in Leeds United defeat",
    "url": "https://www.leeds-live.co.uk/sport/leeds-united/heartbroken-daniel-farke-gives-reaction-35107135",
    "source": "Leeds Live",
    "date": "2026-12-26T16:04:33.000Z",
-   "category": "Matches",
-   "unsure": true,
+   "category": "Manager and staff",
    "origin": "Leeds Live",
    "kind": "report",
    "opinion": false,
-   "players": []
+   "players": [],
+   "ai": 1
   },
   {
    "title": "Leeds United player ratings vs Aston Villa as Ilia Gruev a 2 and many others struggle",
@@ -5227,11 +5228,11 @@
    "source": "Leeds Live",
    "date": "2026-12-26T14:25:00.000Z",
    "category": "Matches",
-   "unsure": true,
    "origin": "Leeds Live",
    "kind": "report",
    "opinion": false,
-   "players": []
+   "players": [],
+   "ai": 1
   },
   {
    "title": "Aston Villa v Leeds United highlights as comedy Ilia Gruev own goal aids side's downfall",
@@ -5239,11 +5240,11 @@
    "source": "Leeds Live",
    "date": "2026-12-26T14:23:36.000Z",
    "category": "Matches",
-   "unsure": true,
    "origin": "Leeds Live",
    "kind": "report",
    "opinion": false,
-   "players": []
+   "players": [],
+   "ai": 1
   },
   {
    "title": "Leeds United star surprises shoppers at popular store",
@@ -5834,6 +5835,42 @@
    "kind": "report",
    "opinion": false,
    "players": []
+  },
+  {
+   "title": "Farke seeks talks with Leeds medical team after 'what happened' today, reveals changes to XI vs Hull",
+   "url": "https://motleedsnews.com/match/daniel-farke-seeks-talks-with-leeds-medical-team-after-what-happened-on-monday",
+   "source": "MOT Leeds News",
+   "date": "2026-12-28T15:55:43.000Z",
+   "category": "Injuries and team news",
+   "unsure": false,
+   "origin": "MOT Leeds News",
+   "kind": "report",
+   "opinion": false,
+   "players": []
+  },
+  {
+   "title": "Sutton's predictions v superstar DJ Paul Oakenfold",
+   "url": "https://www.bbc.co.uk/sport/football/articles/c6700jl72718o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Sport",
+   "date": "2026-12-28T16:21:26.000Z",
+   "category": "Matches",
+   "unsure": false,
+   "origin": "BBC Sport",
+   "kind": "report",
+   "opinion": false,
+   "players": []
+  },
+  {
+   "title": "Leeds United hosts Hull City needing ‘count up’ after fresh triple blow and particular position shortage",
+   "url": "https://www.yorkshireeveningpost.co.uk/sport/football/leeds-united/leeds-united-hull-city-nobel-mendy-brooke-norton-cuffy-lucas-gourna-douath-lewie-coyle-ryan-giles-9529367",
+   "source": "Yorkshire Evening Post",
+   "date": "2026-12-28T16:35:56.000Z",
+   "category": "Injuries and team news",
+   "origin": "Yorkshire Evening Post",
+   "kind": "report",
+   "opinion": false,
+   "players": [],
+   "ai": 1
   }
  ],
  "players": {
@@ -6889,7 +6926,7 @@
    "auto": true,
    "status": "ok",
    "count": 2,
-   "lastOk": "2026-12-28T16:04:54.783Z",
+   "lastOk": "2026-12-28T17:10:17.277Z",
    "rating": 1,
    "change": 0,
    "judged": 0,
@@ -6904,7 +6941,7 @@
    "auto": true,
    "status": "ok",
    "count": 19,
-   "lastOk": "2026-12-28T16:04:54.783Z",
+   "lastOk": "2026-12-28T17:10:17.277Z",
    "rating": 0.85,
    "change": 0,
    "judged": 0,
@@ -6919,7 +6956,7 @@
    "auto": true,
    "status": "ok",
    "count": 15,
-   "lastOk": "2026-12-28T16:04:54.783Z",
+   "lastOk": "2026-12-28T17:10:17.277Z",
    "rating": 0.75,
    "change": 0,
    "judged": 0,
@@ -6934,7 +6971,7 @@
    "auto": true,
    "status": "ok",
    "count": 10,
-   "lastOk": "2026-12-28T16:04:54.783Z",
+   "lastOk": "2026-12-28T17:10:17.277Z",
    "rating": 0.5,
    "change": 0,
    "judged": 0,
@@ -6949,14 +6986,14 @@
    "auto": true,
    "status": "ok",
    "count": 85,
-   "lastOk": "2026-12-28T16:04:54.783Z",
-   "rating": 0.26666666666666666,
-   "change": -3,
+   "lastOk": "2026-12-28T17:10:17.277Z",
+   "rating": 0.2636363636363636,
+   "change": -4,
    "judged": 0,
    "right": 0,
    "headlines": 14,
    "misleading": 2,
-   "lost": 3
+   "lost": 4
   },
   {
    "id": "sports-mole",
@@ -6966,8 +7003,8 @@
    "reliability": 0.35,
    "auto": true,
    "status": "ok",
-   "count": 132,
-   "lastOk": "2026-12-28T16:04:54.783Z",
+   "count": 131,
+   "lastOk": "2026-12-28T17:10:17.277Z",
    "rating": 0.35,
    "change": 0,
    "judged": 0,
@@ -6981,8 +7018,8 @@
    "reliability": 0.9,
    "auto": true,
    "status": "ok",
-   "count": 16,
-   "lastOk": "2026-12-28T16:04:54.783Z",
+   "count": 17,
+   "lastOk": "2026-12-28T17:10:17.277Z",
    "rating": 0.9,
    "change": 0,
    "judged": 0,
@@ -6996,8 +7033,8 @@
    "reliability": 0.88,
    "auto": true,
    "status": "ok",
-   "count": 6,
-   "lastOk": "2026-12-28T16:04:54.783Z",
+   "count": 7,
+   "lastOk": "2026-12-28T17:10:17.277Z",
    "rating": 0.88,
    "change": 0,
    "judged": 0,
@@ -7012,7 +7049,7 @@
    "auto": true,
    "status": "ok",
    "count": 20,
-   "lastOk": "2026-12-28T16:04:54.783Z",
+   "lastOk": "2026-12-28T17:10:17.277Z",
    "rating": 0.85,
    "change": 0,
    "judged": 0,
@@ -7027,7 +7064,7 @@
    "auto": true,
    "status": "ok",
    "count": 25,
-   "lastOk": "2026-12-28T16:04:54.783Z",
+   "lastOk": "2026-12-28T17:10:17.277Z",
    "rating": 0.6,
    "change": 0,
    "judged": 0,
@@ -7042,7 +7079,7 @@
    "auto": true,
    "status": "ok",
    "count": 100,
-   "lastOk": "2026-12-28T16:04:54.783Z",
+   "lastOk": "2026-12-28T17:10:17.277Z",
    "rating": 0.9,
    "change": 0,
    "judged": 0,
@@ -7056,8 +7093,8 @@
    "reliability": 0.85,
    "auto": true,
    "status": "ok",
-   "count": 2,
-   "lastOk": "2026-12-28T16:04:54.783Z",
+   "count": 1,
+   "lastOk": "2026-12-28T17:10:17.277Z",
    "rating": 0.85,
    "change": 0,
    "judged": 0,
@@ -7072,7 +7109,7 @@
    "auto": true,
    "status": "ok",
    "count": 23,
-   "lastOk": "2026-12-28T16:04:54.783Z",
+   "lastOk": "2026-12-28T17:10:17.277Z",
    "rating": 0.9,
    "change": 0,
    "judged": 0,
@@ -7087,7 +7124,7 @@
    "auto": true,
    "status": "ok",
    "count": 10,
-   "lastOk": "2026-12-28T16:04:54.783Z",
+   "lastOk": "2026-12-28T17:10:17.277Z",
    "rating": 0.7,
    "change": 0,
    "judged": 0,
@@ -7102,7 +7139,7 @@
    "auto": true,
    "status": "ok",
    "count": 10,
-   "lastOk": "2026-12-28T16:04:54.783Z",
+   "lastOk": "2026-12-28T17:10:17.277Z",
    "rating": 0.8,
    "change": 0,
    "judged": 0,
@@ -7117,7 +7154,7 @@
    "auto": true,
    "status": "ok",
    "count": 100,
-   "lastOk": "2026-12-28T16:04:54.783Z",
+   "lastOk": "2026-12-28T17:10:17.277Z",
    "rating": 0.55,
    "change": 0,
    "judged": 0,
@@ -7132,7 +7169,7 @@
    "auto": true,
    "status": "ok",
    "count": 50,
-   "lastOk": "2026-12-28T16:04:54.783Z",
+   "lastOk": "2026-12-28T17:10:17.277Z",
    "rating": 0.6,
    "change": 0,
    "judged": 0,
@@ -8504,6 +8541,14 @@
    "them|https://www.yorkshireeveningpost.co.uk/sport/football/leeds-united/leeds-united-premier-league-aston-villa-hull-city-man-united-chelsea-tottenham-9529249": {
     "at": 1798472420962,
     "players": []
+   },
+   "leeds|https://www.yorkshireeveningpost.co.uk/sport/football/leeds-united/leeds-united-hull-city-nobel-mendy-brooke-norton-cuffy-lucas-gourna-douath-lewie-coyle-ryan-giles-9529367": {
+    "at": 1798477817277,
+    "players": []
+   },
+   "them|https://www.yorkshireeveningpost.co.uk/sport/football/leeds-united/leeds-united-hull-city-nobel-mendy-brooke-norton-cuffy-lucas-gourna-douath-lewie-coyle-ryan-giles-9529367": {
+    "at": 1798477817277,
+    "players": []
    }
   },
   "fixtures": [
@@ -8684,7 +8729,7 @@
     "tbc": false
    }
   ],
-  "fixturesAt": 1798473894783,
+  "fixturesAt": 1798477817277,
   "lastMatch": 1798296033635,
   "next": "2026-12-29T19:30:00.000ZHull City",
   "squad": [
@@ -8982,9 +9027,9 @@
   }
  },
  "brief": {
-  "key": "v10|Leeds want 'highly-rated' midfielder who has same agent as Lamine Yamal - report|Leeds United transfer news: Whites 'prepare move' for Leicester City youngster|Leeds have green light to open talks for new January signing, bid ready - report|Leeds United transfer news: Whites join 'eight-team race' for Ajax sensation|Leeds sniff around attacker who only Yamal & two others are outperforming - report|Leeds sources share how ‘enormous bid’ could tempt sale of 2025 arrival - report|Tarik Muharemovic transfer value 'doubled' as Liverpool and Barcelona interest 'no surprise'|ETHAN AMPADU INTERVIEW: Leeds United's inspirational captain on being his own harshest critic, upholding standards at Thorp Arch, why he got 'a bit too drunk' at their promotion parade - and his dream to emulate Billy Bremner|‘Done more to help’ - Sean Longstaff’s message to Leeds United squad after Ilia Gruev own goal|Leeds United transfer news: Jaka Bijol stance 'revealed' amid Man Utd links|“Nowhere near” - Leeds United fans on Aston Villa defeat, Ilia Gruev own goal and squad declaration|Former Leeds United striker reveals broken £1m promise and explains Elland Road love|Leeds United face transfer gamble as goals dilemma sparks attack question|‘I'd love to have…’ - Farke makes transfer admission post-Leeds loss vs Aston Villa|Magical Manzambi produces again as Fulham push self-destruct button|Leeds United's Ethan Ampadu problem might only be fixed by long-term transfer aim|Exiled Alejandro Garnacho 'wants to leave', declares Aston Villa boss Unai Emery: TOM COLLOMOSSE on their win over Leeds - and the player who makes winning easier|'Shocker' Gruev own goal summed up Leeds in Villa loss, says fan",
-  "at": "2026-12-28T16:05:52.799Z",
-  "overall": null,
+  "key": "v10|Leeds want 'highly-rated' midfielder who has same agent as Lamine Yamal - report|Leeds United transfer news: Whites 'prepare move' for Leicester City youngster|Leeds have green light to open talks for new January signing, bid ready - report|Leeds United transfer news: Whites join 'eight-team race' for Ajax sensation|Leeds sniff around attacker who only Yamal & two others are outperforming - report|Leeds sources share how ‘enormous bid’ could tempt sale of 2025 arrival - report|Tarik Muharemovic transfer value 'doubled' as Liverpool and Barcelona interest 'no surprise'|ETHAN AMPADU INTERVIEW: Leeds United's inspirational captain on being his own harshest critic, upholding standards at Thorp Arch, why he got 'a bit too drunk' at their promotion parade - and his dream to emulate Billy Bremner|‘Done more to help’ - Sean Longstaff’s message to Leeds United squad after Ilia Gruev own goal|Leeds United transfer news: Jaka Bijol stance 'revealed' amid Man Utd links|“Nowhere near” - Leeds United fans on Aston Villa defeat, Ilia Gruev own goal and squad declaration|Former Leeds United striker reveals broken £1m promise and explains Elland Road love|Leeds United face transfer gamble as goals dilemma sparks attack question|‘I'd love to have…’ - Farke makes transfer admission post-Leeds loss vs Aston Villa|Magical Manzambi produces again as Fulham push self-destruct button|Leeds United's Ethan Ampadu problem might only be fixed by long-term transfer aim|Exiled Alejandro Garnacho 'wants to leave', declares Aston Villa boss Unai Emery: TOM COLLOMOSSE on their win over Leeds - and the player who makes winning easier|'Shocker' Gruev own goal summed up Leeds in Villa loss, says fan|What Daniel Farke said on Ilia Gruev own goal, Leeds United defeat and transfers",
+  "at": "2026-12-28T17:10:54.861Z",
+  "overall": "Leeds United are linked with several new signings while facing questions regarding player departures and recent squad performances.",
   "points": [
    {
     "topic": "Transfers",
@@ -9020,7 +9065,7 @@
    },
    {
     "topic": "Transfers",
-    "text": "Leeds United are reportedly linked with Viking FK midfielder Tobias Moi.",
+    "text": "Leeds United are reportedly interested in signing Viking FK midfielder Tobias Moi.",
     "from": [
      {
       "title": "Leeds want 'highly-rated' midfielder who has same agent as Lamine Yamal - report",
@@ -9030,23 +9075,34 @@
     ]
    },
    {
-    "topic": "Manager",
-    "text": "Daniel Farke has expressed a desire to welcome quality players to the squad during the January transfer window.",
+    "topic": "Transfers",
+    "text": "Jaka Bijol has been linked with a potential exit in January, though there is no plan for it to happen.",
     "from": [
      {
-      "title": "Leeds have green light to open talks for new January signing, bid ready - report",
-      "url": "https://motleedsnews.com/transfers/leeds-united-prepare-move-for-teenage-sensation-louis-page-as-leicesters-sale-stance-emerges",
+      "title": "Leeds sources share how ‘enormous bid’ could tempt sale of 2025 arrival - report",
+      "url": "https://motleedsnews.com/transfers/what-leeds-united-sources-have-said-as-enormous-bid-update-drops-on-jaka-bijol",
       "source": "MOT Leeds News"
      },
      {
-      "title": "‘I'd love to have…’ - Farke makes transfer admission post-Leeds loss vs Aston Villa",
-      "url": "https://motleedsnews.com/transfers/what-daniel-farkes-latest-january-transfer-admission-means-for-leeds-united",
-      "source": "MOT Leeds News"
+      "title": "Leeds United transfer news: Jaka Bijol stance 'revealed' amid Man Utd links",
+      "url": "https://www.sportsmole.co.uk/football/leeds-united/transfer-talk/news/enormous-bid-leeds-reveal-bijol-stance-amid-man-utd-links_611946.html",
+      "source": "Sports Mole"
+     }
+    ]
+   },
+   {
+    "topic": "Transfers",
+    "text": "Tarik Muharemovic is reportedly attracting interest from Liverpool and Barcelona.",
+    "from": [
+     {
+      "title": "Tarik Muharemovic transfer value 'doubled' as Liverpool and Barcelona interest 'no surprise'",
+      "url": "https://www.leeds-live.co.uk/sport/leeds-united/tarik-muharemovic-transfer-value-doubled-35079245",
+      "source": "Leeds Live"
      }
     ]
    }
   ],
-  "stories": 18
+  "stories": 19
  },
  "league": {
   "season": "2026-27",
@@ -9765,7 +9821,7 @@
    "19": "down",
    "20": "down"
   },
-  "at": 1798473894783,
+  "at": 1798477817277,
   "fixtures": [
    {
     "week": 1,
@@ -12550,7 +12606,7 @@
     "date": "2026-12-27T19:00:00.000Z"
    }
   },
-  "oddsAt": 1798473894783,
+  "oddsAt": 1798477817277,
   "played": {
    "ARS_COV": "2026-08-21T19:00:00.000Z",
    "HUL_MUN": "2026-08-22T11:30:00.000Z",
@@ -14433,7 +14489,7 @@
     "r": "L"
    }
   ],
-  "at": 1798473894783
+  "at": 1798477817277
  },
  "rivalsFixed": true,
  "verdicts": [],
@@ -14552,6 +14608,51 @@
  "reader": 3,
  "lessons": [
   {
+   "title": "‘That’s why we’re everyone’s second team’: Premier League fans assess the season so far",
+   "topic": "Premier League",
+   "by": "ai"
+  },
+  {
+   "title": "View: 2/10 has nightmare, 7/10 deserved more - Leeds player ratings vs Aston Villa",
+   "topic": "Matches",
+   "by": "ai"
+  },
+  {
+   "title": "Aston Villa v Leeds United highlights as comedy Ilia Gruev own goal aids side's downfall",
+   "topic": "Matches",
+   "by": "ai"
+  },
+  {
+   "title": "Leeds United player ratings vs Aston Villa as Ilia Gruev a 2 and many others struggle",
+   "topic": "Matches",
+   "by": "ai"
+  },
+  {
+   "title": "Verdict: Rooney unfortunately hits Leeds nail on head after what he saw vs Aston Villa",
+   "topic": "Matches",
+   "by": "ai"
+  },
+  {
+   "title": "Gruev’s comedy long-range own goal sinks Leeds as Aston Villa extend unbeaten run",
+   "topic": "Matches",
+   "by": "ai"
+  },
+  {
+   "title": "Aston Villa 2-0 Leeds United: Premier League – as it happened",
+   "topic": "Matches",
+   "by": "ai"
+  },
+  {
+   "title": "The Match Ball: Aston Villa 2-0 Leeds United",
+   "topic": "Matches",
+   "by": "ai"
+  },
+  {
+   "title": "Leeds concede calamitous own goal as Villa cruise to Boxing Day win",
+   "topic": "Matches",
+   "by": "ai"
+  },
+  {
    "title": "Boxing Day football RECAP: Jeremy Doku and Erling Haaland spare blushes of Gianluigi Donnarumma after yet another nightmare error from goalkeeper, as Man City earn gritty win at Newcastle",
    "topic": "Premier League",
    "by": "ai"
@@ -14597,42 +14698,7 @@
    "by": "ai"
   },
   {
-   "title": "‘That’s why we’re everyone’s second team’: Premier League fans assess the season so far",
-   "topic": "Premier League",
-   "by": "ai"
-  },
-  {
-   "title": "Aston Villa v Leeds United highlights as comedy Ilia Gruev own goal aids side's downfall",
-   "topic": "Matches",
-   "by": "ai"
-  },
-  {
-   "title": "Verdict: Rooney unfortunately hits Leeds nail on head after what he saw vs Aston Villa",
-   "topic": "Matches",
-   "by": "ai"
-  },
-  {
-   "title": "Gruev’s comedy long-range own goal sinks Leeds as Aston Villa extend unbeaten run",
-   "topic": "Matches",
-   "by": "ai"
-  },
-  {
-   "title": "Aston Villa 2-0 Leeds United: Premier League – as it happened",
-   "topic": "Matches",
-   "by": "ai"
-  },
-  {
    "title": "Aston Villa 2-0 Leeds United: Unai Emery claims side 'lacking confidence' despite extending Premier League run to 13 games",
-   "topic": "Matches",
-   "by": "ai"
-  },
-  {
-   "title": "The Match Ball: Aston Villa 2-0 Leeds United",
-   "topic": "Matches",
-   "by": "ai"
-  },
-  {
-   "title": "Leeds concede calamitous own goal as Villa cruise to Boxing Day win",
    "topic": "Matches",
    "by": "ai"
   },
