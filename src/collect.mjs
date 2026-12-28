@@ -126,7 +126,7 @@ export async function run(state, { f = fetch, now = Date.now(), log = console.lo
   await updateMatchday(state, results.flatMap(r => (r.items || []).map(i => ({ ...i, source: r.s.name }))), { f, now, log });
   await updateLeague(state, { f, now, log }).catch(e => log('✗ League: ' + e.message));
   await updateSheets(state, { f, now, log }).catch(e => log('✗ Team sheets: ' + e.message));
-  await updateVideos(state, leagueView(state, now)?.results || [], { f, now, log }).catch(e => log('✗ Videos: ' + e.message));
+  await updateVideos(state, leagueView(state, now)?.results || [], { items: results.flatMap(r => r.items || []), f, now, log }).catch(e => log('✗ Videos: ' + e.message));
   await updateDetails(state, { f, now, log }).catch(e => log('✗ Match details: ' + e.message));
   state.reports = state.reports.filter(r => now - new Date(r.date) < 120 * DAY);
   state.sources = [...sources.feeds.map(s => ({ id: s.id, name: s.name, site: s.site, note: s.note || '', reliability: s.reliability, auto: true, ...health[s.id], ...sourceNotes(state, s.name) })), ...sources.links.map(s => ({ ...s, auto: false, ...sourceNotes(state, s.name) })),
