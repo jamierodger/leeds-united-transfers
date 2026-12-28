@@ -1,19 +1,15 @@
-import { readPage, robotsAllows, UA } from './src/feeds.mjs';
-const P = (...a) => console.log('P| ' + a.join(' '));
-const strip = h => h.replace(/<(script|style|svg)[\s\S]*?<\/\1>/gi, ' ').replace(/<[^>]+>/g, '|').replace(/&nbsp;/g, ' ').replace(/(\|\s*)+/g, '|');
-const names = ['Trafford', 'Bogle', 'Longstaff', 'Okafor', 'Cresswell', 'Mills', 'Zetterer', 'Bijol'];
-async function look(url, tag) {
-  try { const h = await readPage(url); P('OK', tag, url, h.length, names.map(n => n + ':' + h.split(n).length).join(' ')); return h; } catch (e) { P('NO', tag, url, e.message); return ''; }
-}
-const links = (h, base, re) => [...new Set([...h.matchAll(/href="([^"#]+)"/g)].map(m => { try { return new URL(m[1], base).href; } catch { return ''; } }))].filter(u => re.test(u));
-const near = (h, w, n = 260, max = 2) => { const t = strip(h); let i = -1, k = 0; while ((i = t.indexOf(w, i + 1)) >= 0 && k++ < max) P('   …', t.slice(Math.max(0, i - n / 2), i + n).replace(/\s+/g, ' ')); };
-let h = await look('https://www.leedsunited.com/en/matches/mens/results', 'leeds results');
-let l = links(h, 'https://www.leedsunited.com', /match/i); P('links', l.slice(0, 25).join(' , '));
-h = await look('https://www.leedsunited.com/en/matches/mens/fixtures', 'leeds fixtures'); l = links(h, 'https://www.leedsunited.com', /match/i); P('links', l.slice(0, 25).join(' , '));
-h = await look('https://www.leedsunited.com/sitemaps/sitemap/0.xml', 'sitemap'); const locs = [...h.matchAll(/<loc>([^<]+)/g)].map(m => m[1]); const vil = locs.filter(u => /villa|line-?up|team-news|full-time|match-report|starting/i.test(u)).slice(-0); P('sitemap', locs.length, vil.filter(u => /aston-villa/i.test(u)).slice(0, 30).join(' , ')); P('matchlike', locs.filter(u => /\/matches\//.test(u)).slice(0, 12).join(' , '));
-h = await look('https://www.skysports.com/football/aston-villa-vs-leeds-united/teams/5619626684301403232', 'sky teams'); near(h, 'Trafford', 700, 1); near(h, 'Okafor', 500, 1); { const i = h.indexOf('Okafor'); P('   raw', h.slice(i - 900, i + 500).replace(/\s+/g, ' ')); }
-h = await look('https://www.skysports.com/leeds-united-results', 'sky results'); P('links', links(h, 'https://www.skysports.com', /-vs-/).slice(0, 8).join(' , '));
-h = await look('https://www.skysports.com/leeds-united-fixtures', 'sky fixtures'); P('links', links(h, 'https://www.skysports.com', /-vs-/).slice(0, 8).join(' , '));
-h = await look('https://www.bbc.co.uk/sport/football/teams/leeds-united/scores-fixtures', 'bbc'); l = links(h, 'https://www.bbc.co.uk', /football\/(?:live|articles|\d)/); P('links', l.slice(0, 12).join(' , '));
-for (const u of l.slice(0, 2)) { h = await look(u, 'bbc match'); const i = h.indexOf('Trafford'); P('   raw', h.slice(Math.max(0, i - 300), i + 700).replace(/\s+/g, ' ')); const j = h.search(/substitut/i); P('   sub', h.slice(j - 100, j + 500).replace(/\s+/g, ' ')); }
-for (const u of ['https://www.leedsunited.com/en/news', 'https://www.sportsmole.co.uk/football/aston-villa/news/aston-villa-leeds-starting-lineups-confirmed-how-have-emery-farke-replaced-suspended-duo_611790.html', 'https://www.premierleague.com/en/matches', 'https://www.myfootballfacts.com/match/english-premier-league-2026-2027-aston-villa-vs-leeds-united-2026-12-26/', 'https://www.avfc.co.uk/news/2026/december/26/report-villa-v-leeds/']) { h = await look(u, 'other'); near(h, 'Zetterer', 700, 1); }
+import { readPage } from './src/feeds.mjs';
+const P = (...a) => console.log('P| ' + a.join(' ')), get = async u => { try { return await readPage(u); } catch (e) { P('NO', u, e.message); return ''; } };
+const raw = (h, w, b = 500, a = 700, max = 2) => { let i = -1, k = 0; while ((i = h.indexOf(w, i + 1)) >= 0 && k++ < max) P('  @' + i, h.slice(Math.max(0, i - b), i + a).replace(/\s+/g, ' ')); };
+let h = await get('https://www.leedsunited.com/en/matches/mens/aston-villa-fc-v-leeds-united-fc-premier-league-20261226');
+P('MATCH PAGE', h.length, ['Zetterer', 'Okafor', 'Trafford', 'Bijol', 'Longstaff', 'Ampadu'].map(n => n + (h.split(n).length - 1)).join(' ')); raw(h, 'Zetterer', 400, 500, 2); raw(h, 'Okafor', 300, 500, 3);
+P('match links', [...new Set([...h.matchAll(/href="([^"]*20261226[^"]*)"/g)].map(m => m[1]))].join(' '));
+for (const t of ['line-ups', 'lineups', 'line-up', 'team']) { const q = await get('https://www.leedsunited.com/en/matches/mens/aston-villa-fc-v-leeds-united-fc-premier-league-20261226/' + t); if (q) P('sub', t, q.length, 'Zetterer' + (q.split('Zetterer').length - 1)); }
+h = await get('https://www.leedsunited.com/en/news/full-time-report-as-leeds-united-lose-festive-fixture-at-aston-villa');
+for (const m of h.matchAll(/<(p|li|h[234])(?:\s[^>]*)?>([\s\S]*?)<\/\1>/gi)) { const t = m[2].replace(/<[^>]+>/g, '').replace(/\s+/g, ' ').trim(); if (/^(?:Leeds United|United|Subs|Substitutes|Aston Villa|Unused|Referee|Leeds)\b.{0,12}:/i.test(t) || /\bSubs\b/.test(t)) P('REPORT', t.slice(0, 700)); }
+h = await get('https://www.leedsunited.com/sitemaps/sitemap/0.xml'); const u = [...h.matchAll(/<loc>([^<]+)<\/loc>\s*(?:<lastmod>([^<]+))?/g)].filter(m => /2026-12-26|2026-12-19|2026-12-12/.test(m[2] || '')).map(m => m[1] + ' ' + m[2]); P('NEWS THAT DAY', u.slice(0, 40).join(' , '));
+h = await get('https://www.skysports.com/football/aston-villa-vs-leeds-united/teams/5619626684301403232');
+const s = h.indexOf('sdc-site-team-lineup'), body = h.slice(s - 200).replace(/\s+/g, ' '); const cls = {}; for (const m of body.matchAll(/class="([^"]*sdc-site-team-lineup[^"]*)"/g)) cls[m[1].trim()] = (cls[m[1].trim()] || 0) + 1; P('SKY CLASSES', JSON.stringify(cls));
+P('SKY START', body.slice(0, 2600)); { const i = body.indexOf('Substitutes'); P('SKY SUBS', body.slice(i - 700, i + 900)); } { const i = body.lastIndexOf('Okafor'); P('SKY OKAFOR', body.slice(i - 500, i + 1500)); }
+P('SKY WARMUP', [...new Set([...body.matchAll(/item-event-icon--([a-z-]+)/g)].map(m => m[1]))].join(' '));
+h = await get('https://www.skysports.com/football/hull-city-vs-leeds-united/teams/5102089058151289232'); P('SKY HULL', h.length, h.split('sdc-site-team-lineup').length, (h.match(/(?:not (?:yet )?available|announced)[^<]{0,120}/i) || [''])[0]);
