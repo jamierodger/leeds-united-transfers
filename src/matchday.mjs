@@ -9,7 +9,7 @@ import { readWikiSquad } from './squad.mjs';
 const DAY = 864e5, FIXTURES = 'https://www.leedsunited.com/en/matches/mens/fixtures';
 const clubs = JSON.parse(readFileSync(new URL('../config/opponents.json', import.meta.url)));
 export const clubInfo = name => { const k = Object.keys(clubs).find(c => c !== '_help' && norm(name).includes(norm(c))); return k ? clubs[k] : { bbc: norm(name).replace(/ /g, '-'), wiki: name + ' F.C.' }; };
-const RULES = 10; // raise this when the reading rules change, so pages are read again
+const RULES = 12; // raise this when the reading rules change, so pages are read again
 const MONTHS = ['jan', 'feb', 'mar', 'apr', 'may', 'jun', 'jul', 'aug', 'sep', 'oct', 'nov', 'dec'];
 
 export function parseFixtures(html) {
@@ -54,8 +54,12 @@ const CONTEXT = /injur|fitness|doubt|\btraining\b|available|recover|surgery|susp
 // official = the club's own article. Other outlets are held to a stricter test: one player in the sentence, and the status in that same sentence.
 export function readStatus(paras, squad, official = true) {
   const names = squad.map(n => ({ n, s: last(n), tail: norm(n).split(' ').at(-1) })), dup = s => names.filter(x => x.tail === s).length > 1;
-  const who = t => names.filter(x => has(t, norm(x.n)) || (x.s !== x.tail && has(t, x.s)) || (!dup(x.tail) && x.tail.length > 3 && has(t, x.tail)));
+  // A surname alone must stand alone: "Wilson Odobert" and "James Maddison" are not our Harry Wilson and Daniel James.
+  const alone = (t, n) => { const end = n.split(' ').at(-1), first = n.split(' ')[0]; return [...t.matchAll(new RegExp(`(?<![\\p{L}'’-])${end.replace(/[^\p{L}'’-]/gu, '.')}(?![\\p{L}-])`, 'gu'))].some(m => { const next = t.slice(m.index + end.length), prev = t.slice(0, m.index).match(/(\S+)\s+(\p{Lu}[\p{Ll}'’-]+)\s+$/u); return !/^ \p{Lu}\p{Ll}/u.test(next) && !(prev && norm(prev[2]).slice(0, 2) !== norm(first).slice(0, 2) && !/[.!?:"“]$/.test(prev[1])); }); };
+  const who = t => names.filter(x => has(t, norm(x.n)) || (x.s !== x.tail && has(t, x.s)) || (!dup(x.tail) && x.tail.length > 3 && has(t, x.tail) && alone(t, x.n)));
   const lines = paras.flatMap(p => p.split(/(?<=[.!?]["”’']?)\s+(?=["“‘']?\p{Lu})/u)).flatMap(s => {
+    // "With Ampadu missing through suspension, Longstaff may drop deeper": the second half is about someone else.
+    const w = s.match(/^((?:With|Without)\b.*?\b(?:suspen\w+|ban|banned|injur\w+|out|absent|absence|unavailable|sidelined)),\s+(.+)$/s); if (w && who(w[1]).length && who(w[2]).length) return [w[1], w[2]];
     // "without A and B, while C is suspended": treat each part separately when both parts name someone.
     const parts = s.split(/,?\s+(?:while|whereas|but|although|and there are)\s+/i); return parts.length > 1 && parts.every(p => who(p).length) ? parts : [s];
   });
@@ -110,16 +114,16 @@ export async function updateMatchday(state, items, { f = fetch, now = Date.now()
   if (M.next !== next.date + next.opponent) { M.lastMatch = M.next ? now : null; M.next = next.date + next.opponent; for (const k in M.read) if (now - M.read[k].at > 25 * DAY) delete M.read[k]; }
   const since = now - KEEP, soon = new Date(next.date) - now < 6 * DAY, info = clubInfo(next.opponent), tag = norm(next.opponent).split(' ')[0];
   const look = async (side, squad, cands, max) => {
-    let got = 0; // new pages opened in this run
+    let got = 0, failed = 0; // new pages opened in this run. A blocked page does not use up the limit
     for (const c of cands) {
       const key = side + '|' + c.url; if (got >= max) break;
       if (!M.read[key]) try {
         got++;
         const a = await readPage(c.url, f).then(articleOf).catch(e => { if (!c.text || c.text.length < 200) throw e; return { title: c.title, paras: c.text.split(/\n+/), date: null }; }), text = a.paras.join(' ');
-        if (side !== 'leeds' && c.official && !/\bLeeds\b/.test(text)) { M.read[key] = { at: now, players: [] }; continue; }
+        if ((side !== 'leeds' && c.official && !/\bLeeds\b/.test(text)) || (side === 'leeds' && !c.official && (text.match(/\bLeeds\b/g) || []).length < 2)) { M.read[key] = { at: now, players: [] }; continue; }
         M.read[key] = { at: now, side, title: c.title || a.title.replace(/\s*[-|]\s*(?:Leeds United|Aston Villa).*$/, ''), url: c.url, source: c.source, official: !!c.official, date: a.date || c.date || new Date(now).toISOString(), players: readStatus(a.paras, squad, !!c.official) };
         log(`  Team news (${side}): ${M.read[key].players.map(p => p.name + ' ' + p.status).join(', ') || 'nobody listed'} [${c.source}]`);
-      } catch (e) { log(`  Team news: ${c.source} ${e.message}`); if (/answered 4|automatically/.test(e.message)) M.read[key] = { at: now, players: [] }; }
+      } catch (e) { if (failed++ < 8) got--; log(`  Team news: ${c.source} ${e.message}`); if (/answered 4|automatically/.test(e.message)) M.read[key] = { at: now, players: [] }; }
     }
   };
   const ours = Object.values(state.book).filter(e => e.status === 'here').map(e => e.name);
@@ -128,7 +132,7 @@ export async function updateMatchday(state, items, { f = fetch, now = Date.now()
   const about = [...seen.values()].filter(r => +new Date(r.date) > since && NEWSY.test(r.title) && !NOT.test(r.title)).map(r => ({ url: r.url, title: r.title, source: r.source, date: new Date(r.date).toISOString(), text: text(r), official: r.source === 'Leeds United (official)' })).sort((a, b) => b.date.localeCompare(a.date));
   // The manager's press conference is the best single source, but every outlet with a decent record is read as well.
   await look('leeds', ours, about.filter(r => r.official), 5);
-  await look('leeds', ours, about.filter(r => !r.official && (reliability(r.source) >= 0.5 || r.source === 'Sports Mole') && (/leeds|farke/i.test(r.title) || ours.some(n => has(r.title, last(n)))) && !new RegExp(`^(?:triple )?${tag}|${tag}[\\p{L} ]* predicted`, 'iu').test(r.title)), 8);
+  await look('leeds', ours, about.filter(r => !r.official && (reliability(r.source) >= 0.5 || r.source === 'Sports Mole') && (/leeds|farke/i.test(r.title) || ours.some(n => has(r.title, norm(n)))) && !new RegExp(`^(?:triple )?${tag}|${tag}[\\p{L} ]* predicted`, 'iu').test(r.title)).sort((a, b) => /injur|team news|suspension list/i.test(b.title) - /injur|team news|suspension list/i.test(a.title)), 8);
   if (soon) {
     if (M.squadOf !== next.opponent) try { const rows = await readWikiSquad(f, info.wiki); M.squad = rows.filter(x => x.status === 'here').map(x => x.name); M.squadOf = next.opponent; log(`✓ ${next.opponent} squad: ${M.squad.length}`); } catch (e) { log(`✗ ${next.opponent} squad: ${e.message}`); }
     if (M.squadOf === next.opponent) {
@@ -162,7 +166,8 @@ export function weighNews(state, side, team, asOf) {
     if (p.status === 'back' && games.length) continue; // old news
     if (sheet && [...sheet.us.xi, ...sheet.us.subs].some(q => norm(q.name) === norm(p.name))) continue; // he was in the squad since
     const w = (r.official ? 1.2 : reliability(r.source)) * 0.5 ** ((asOf - at) / HALF) * (round && r !== round && r.date < round.date && !round.players.some(q => q.name === p.name) ? 0.4 : 1);
-    if (!by.has(p.name)) by.set(p.name, []); by.get(p.name).push({ ...p, w, r, missed: !!sheet });
+    if (!by.has(p.name)) by.set(p.name, []); if (by.get(p.name).some(x => x.r.source === r.source)) continue; // each outlet's newest word only
+    by.get(p.name).push({ ...p, w, r, missed: !!sheet });
   }
   const rank = { suspended: 0, out: 1, doubt: 2, back: 3 }, players = [];
   for (const [name, all] of by) {

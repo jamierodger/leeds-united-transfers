@@ -61,6 +61,10 @@ test('team news: lists, stand-ins and players back from a ban', async () => {
   assert.deepEqual(go(hull, 'Lucas Gourna-Douath and Brooke Norton-Cuffy are definitely unavailable through suspension.'), { 'Gourna-Douath': 'suspended', 'Norton-Cuffy': 'suspended' });
   assert.deepEqual(go(hull, 'Nobel Mendy limped off with a suspected hamstring injury.'), { Mendy: 'doubt' });
   assert.deepEqual(go(leeds, 'Brenden Aaronson and Mateo Joseph are long-term absentees.'), { Aaronson: 'out', Joseph: 'out' });
+  assert.deepEqual(go(['Harry Wilson', 'Daniel James'], 'Wilson Odobert is ruled out with a knee injury and James Maddison is doubtful with a knock.'), {}); assert.deepEqual(go(['Harry Wilson', 'Daniel James'], 'Leeds will be without Wilson, who has a knee injury.'), { Wilson: 'out' });
+  assert.deepEqual(go(leeds, 'The boss said Gabi Gudmundsson is ruled out with a groin injury.'), { Gudmundsson: 'out' });
+  assert.deepEqual(go(['Harry Wilson'], 'For Spurs, Callum Wilson is ruled out with a knee injury.'), {});
+  assert.deepEqual(go(leeds, 'With Ethan Ampadu missing out through suspension, Sean Longstaff may drop deeper.'), { Ampadu: 'suspended' });
   assert.deepEqual(go(leeds, 'Sean Longstaff comes in for the suspended captain.'), {});
   assert.deepEqual(readStatus(['Ethan Ampadu will return from suspension on Tuesday.'], leeds, false), [{ name: 'Ethan Ampadu', status: 'back', why: 'suspension' }]);
   assert.deepEqual(readStatus(['Given the absences of Lewie Coyle (concussion), Matt Targett (ankle) and Elliot Stroud (calf), and with Ryan Giles a doubt with a thigh concern, Hull are short.'], hull, false).map(p => [p.name.split(' ')[1], p.status, p.why].join(' ')).sort(), ['Coyle out concussion', 'Giles doubt thigh', 'Stroud out calf', 'Targett out ankle']);
@@ -75,5 +79,6 @@ test('team news: a served ban ends, and anyone in the last matchday squad is fit
   assert.deepEqual(get([club]).map(p => [p.name, p.status, p.missed]), [['Anton Stach', 'doubt', true]]);
   assert.equal(get([r('2026-12-23T12:00:00.000Z', 'BBC Sport', [P('Ethan Ampadu', 'suspended', null, { games: 3 })])])[0].status, 'suspended'); // three-match ban
   assert.equal(get([club, r('2026-12-27T12:00:00.000Z', 'BBC Sport', [P('Anton Stach', 'out', 'rib')]), r('2026-12-28T08:00:00.000Z', 'Sky Sports', [P('Anton Stach', 'out')])])[0].status, 'out'); // newer reports agree
+  assert.equal(get([club, ...['25', '26', '27'].map(d => r(`2026-12-${d}T12:00:00.000Z`, 'Sports Mole', [P('Anton Stach', 'out', 'rib')]))])[0].status, 'doubt'); // one outlet repeating itself does not outvote the club
   assert.equal(get([r('2026-12-28T08:00:00.000Z', 'Some Blog', [P('Ao Tanaka', 'out')])]).length, 0); // one weak outlet is not enough
 });
