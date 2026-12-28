@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T14:40:19.815Z",
+ "updated": "2026-12-28T15:40:20.962Z",
  "reports": [
   {
    "title": "Premier League transfer news: What every club plans to do in 2027 January window",
@@ -5839,6 +5839,30 @@
    "opinion": true,
    "players": [],
    "ai": 1
+  },
+  {
+   "title": "Leeds United change v Man Utd, Chelsea, Hull in bookies’ predicted final Premier League table after Villa loss",
+   "url": "https://www.yorkshireeveningpost.co.uk/sport/football/leeds-united/leeds-united-premier-league-aston-villa-hull-city-man-united-chelsea-tottenham-9529249",
+   "source": "Yorkshire Evening Post",
+   "date": "2026-12-28T15:19:09.000Z",
+   "category": "Matches",
+   "unsure": false,
+   "origin": "Yorkshire Evening Post",
+   "kind": "report",
+   "opinion": false,
+   "players": []
+  },
+  {
+   "title": "Daniel Farke delivers instruction to Leeds United attackers ahead of ‘spicy’ Hull City clash",
+   "url": "https://www.leeds-live.co.uk/sport/leeds-united/daniel-farke-delivers-instruction-leeds-35110924",
+   "source": "Leeds Live",
+   "date": "2026-12-28T14:00:00.000Z",
+   "category": "Injuries and team news",
+   "unsure": false,
+   "origin": "Leeds Live",
+   "kind": "report",
+   "opinion": false,
+   "players": []
   }
  ],
  "players": {
@@ -6826,7 +6850,7 @@
    "auto": true,
    "status": "ok",
    "count": 2,
-   "lastOk": "2026-12-28T14:40:19.815Z",
+   "lastOk": "2026-12-28T15:40:20.962Z",
    "rating": 1,
    "change": 0,
    "judged": 0,
@@ -6841,7 +6865,7 @@
    "auto": true,
    "status": "ok",
    "count": 19,
-   "lastOk": "2026-12-28T14:40:19.815Z",
+   "lastOk": "2026-12-28T15:40:20.962Z",
    "rating": 0.85,
    "change": 0,
    "judged": 0,
@@ -6856,7 +6880,7 @@
    "auto": true,
    "status": "ok",
    "count": 15,
-   "lastOk": "2026-12-28T14:40:19.815Z",
+   "lastOk": "2026-12-28T15:40:20.962Z",
    "rating": 0.75,
    "change": 0,
    "judged": 0,
@@ -6871,7 +6895,7 @@
    "auto": true,
    "status": "ok",
    "count": 10,
-   "lastOk": "2026-12-28T14:40:19.815Z",
+   "lastOk": "2026-12-28T15:40:20.962Z",
    "rating": 0.5,
    "change": 0,
    "judged": 0,
@@ -6886,7 +6910,7 @@
    "auto": true,
    "status": "ok",
    "count": 85,
-   "lastOk": "2026-12-28T14:40:19.815Z",
+   "lastOk": "2026-12-28T15:40:20.962Z",
    "rating": 0.26666666666666666,
    "change": -3,
    "judged": 0,
@@ -6903,8 +6927,8 @@
    "reliability": 0.35,
    "auto": true,
    "status": "ok",
-   "count": 129,
-   "lastOk": "2026-12-28T14:40:19.815Z",
+   "count": 130,
+   "lastOk": "2026-12-28T15:40:20.962Z",
    "rating": 0.35,
    "change": 0,
    "judged": 0,
@@ -6919,7 +6943,7 @@
    "auto": true,
    "status": "ok",
    "count": 16,
-   "lastOk": "2026-12-28T14:40:19.815Z",
+   "lastOk": "2026-12-28T15:40:20.962Z",
    "rating": 0.9,
    "change": 0,
    "judged": 0,
@@ -6933,8 +6957,8 @@
    "reliability": 0.88,
    "auto": true,
    "status": "ok",
-   "count": 6,
-   "lastOk": "2026-12-28T14:40:19.815Z",
+   "count": 7,
+   "lastOk": "2026-12-28T15:40:20.962Z",
    "rating": 0.88,
    "change": 0,
    "judged": 0,
@@ -6949,7 +6973,7 @@
    "auto": true,
    "status": "ok",
    "count": 20,
-   "lastOk": "2026-12-28T14:40:19.815Z",
+   "lastOk": "2026-12-28T15:40:20.962Z",
    "rating": 0.85,
    "change": 0,
    "judged": 0,
@@ -6962,9 +6986,9 @@
    "note": "",
    "reliability": 0.6,
    "auto": true,
-   "status": "failed",
-   "error": "Site answered 403",
-   "lastOk": "2026-12-28T13:40:23.345Z",
+   "status": "ok",
+   "count": 25,
+   "lastOk": "2026-12-28T15:40:20.962Z",
    "rating": 0.6,
    "change": 0,
    "judged": 0,
@@ -6979,7 +7003,7 @@
    "auto": true,
    "status": "ok",
    "count": 100,
-   "lastOk": "2026-12-28T14:40:19.815Z",
+   "lastOk": "2026-12-28T15:40:20.962Z",
    "rating": 0.9,
    "change": 0,
    "judged": 0,
@@ -6994,7 +7018,7 @@
    "auto": true,
    "status": "ok",
    "count": 2,
-   "lastOk": "2026-12-28T14:40:19.815Z",
+   "lastOk": "2026-12-28T15:40:20.962Z",
    "rating": 0.85,
    "change": 0,
    "judged": 0,
@@ -7009,7 +7033,7 @@
    "auto": true,
    "status": "ok",
    "count": 23,
-   "lastOk": "2026-12-28T14:40:19.815Z",
+   "lastOk": "2026-12-28T15:40:20.962Z",
    "rating": 0.9,
    "change": 0,
    "judged": 0,
@@ -7024,7 +7048,7 @@
    "auto": true,
    "status": "ok",
    "count": 10,
-   "lastOk": "2026-12-28T14:40:19.815Z",
+   "lastOk": "2026-12-28T15:40:20.962Z",
    "rating": 0.7,
    "change": 0,
    "judged": 0,
@@ -7039,7 +7063,7 @@
    "auto": true,
    "status": "ok",
    "count": 10,
-   "lastOk": "2026-12-28T14:40:19.815Z",
+   "lastOk": "2026-12-28T15:40:20.962Z",
    "rating": 0.8,
    "change": 0,
    "judged": 0,
@@ -7054,7 +7078,7 @@
    "auto": true,
    "status": "ok",
    "count": 100,
-   "lastOk": "2026-12-28T14:40:19.815Z",
+   "lastOk": "2026-12-28T15:40:20.962Z",
    "rating": 0.55,
    "change": 0,
    "judged": 0,
@@ -7069,7 +7093,7 @@
    "auto": true,
    "status": "ok",
    "count": 50,
-   "lastOk": "2026-12-28T14:40:19.815Z",
+   "lastOk": "2026-12-28T15:40:20.962Z",
    "rating": 0.6,
    "change": 0,
    "judged": 0,
@@ -8433,6 +8457,14 @@
    "them|https://www.yorkshireeveningpost.co.uk/sport/football/leeds-united/leeds-united-hull-city-gabi-gudmundsson-anton-stach-noah-okafor-dan-james-ethan-ampadu-9528750": {
     "at": 1798461621886,
     "players": []
+   },
+   "leeds|https://www.yorkshireeveningpost.co.uk/sport/football/leeds-united/leeds-united-premier-league-aston-villa-hull-city-man-united-chelsea-tottenham-9529249": {
+    "at": 1798472420962,
+    "players": []
+   },
+   "them|https://www.yorkshireeveningpost.co.uk/sport/football/leeds-united/leeds-united-premier-league-aston-villa-hull-city-man-united-chelsea-tottenham-9529249": {
+    "at": 1798472420962,
+    "players": []
    }
   },
   "fixtures": [
@@ -8613,7 +8645,7 @@
     "tbc": false
    }
   ],
-  "fixturesAt": 1798468819815,
+  "fixturesAt": 1798472420962,
   "lastMatch": 1798296033635,
   "next": "2026-12-29T19:30:00.000ZHull City",
   "squad": [
@@ -9715,7 +9747,7 @@
    "19": "down",
    "20": "down"
   },
-  "at": 1798468819815,
+  "at": 1798472420962,
   "fixtures": [
    {
     "week": 1,
@@ -12500,7 +12532,7 @@
     "date": "2026-12-27T19:00:00.000Z"
    }
   },
-  "oddsAt": 1798468819815,
+  "oddsAt": 1798472420962,
   "played": {
    "ARS_COV": "2026-08-21T19:00:00.000Z",
    "HUL_MUN": "2026-08-22T11:30:00.000Z",
@@ -14383,7 +14415,7 @@
     "r": "L"
    }
   ],
-  "at": 1798468819815
+  "at": 1798472420962
  },
  "rivalsFixed": true,
  "verdicts": [],
@@ -14464,7 +14496,7 @@
     ]
    }
   ],
-  "at": 1798450820253
+  "at": 1798472420962
  },
  "officials": {
   "id": "2026-12-29-hull-city",
@@ -14478,7 +14510,7 @@
  },
  "roundupsFixed": true,
  "instagram": {
-  "at": 1798398284302,
+  "at": 1798472420962,
   "found": {}
  },
  "honesty": {
