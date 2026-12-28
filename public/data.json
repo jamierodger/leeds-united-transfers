@@ -651,7 +651,7 @@
   }
  ],
  "moves": [],
- "updated": "2026-12-28T21:10:18.731Z",
+ "updated": "2026-12-28T21:24:12.870Z",
  "seeded": false,
  "players": [
   {
@@ -687,7 +687,7 @@
      "Repeated on 5 days over 9 days"
     ]
    },
-   "heat": 1.7,
+   "heat": 1.69,
    "trend": "hotter",
    "days": [
     0,
@@ -3440,7 +3440,7 @@
    "auto": true,
    "status": "ok",
    "count": 2,
-   "lastOk": "2026-12-28T21:10:18.731Z",
+   "lastOk": "2026-12-28T21:24:12.870Z",
    "rating": 1,
    "change": 0,
    "judged": 0,
@@ -3455,7 +3455,7 @@
    "auto": true,
    "status": "ok",
    "count": 19,
-   "lastOk": "2026-12-28T21:10:18.731Z",
+   "lastOk": "2026-12-28T21:24:12.870Z",
    "rating": 0.85,
    "change": 0,
    "judged": 0,
@@ -3470,7 +3470,7 @@
    "auto": true,
    "status": "ok",
    "count": 15,
-   "lastOk": "2026-12-28T21:10:18.731Z",
+   "lastOk": "2026-12-28T21:24:12.870Z",
    "rating": 0.75,
    "change": 0,
    "judged": 0,
@@ -3485,7 +3485,7 @@
    "auto": true,
    "status": "ok",
    "count": 10,
-   "lastOk": "2026-12-28T21:10:18.731Z",
+   "lastOk": "2026-12-28T21:24:12.870Z",
    "rating": 0.5,
    "change": 0,
    "judged": 0,
@@ -3500,7 +3500,7 @@
    "auto": true,
    "status": "ok",
    "count": 82,
-   "lastOk": "2026-12-28T21:10:18.731Z",
+   "lastOk": "2026-12-28T21:24:12.870Z",
    "rating": 0.2636363636363636,
    "change": -4,
    "judged": 0,
@@ -3518,7 +3518,7 @@
    "auto": true,
    "status": "ok",
    "count": 137,
-   "lastOk": "2026-12-28T21:10:18.731Z",
+   "lastOk": "2026-12-28T21:24:12.870Z",
    "rating": 0.35,
    "change": 0,
    "judged": 0,
@@ -3533,7 +3533,7 @@
    "auto": true,
    "status": "ok",
    "count": 17,
-   "lastOk": "2026-12-28T21:10:18.731Z",
+   "lastOk": "2026-12-28T21:24:12.870Z",
    "rating": 0.9,
    "change": 0,
    "judged": 0,
@@ -3548,7 +3548,7 @@
    "auto": true,
    "status": "ok",
    "count": 8,
-   "lastOk": "2026-12-28T21:10:18.731Z",
+   "lastOk": "2026-12-28T21:24:12.870Z",
    "rating": 0.88,
    "change": 0,
    "judged": 0,
@@ -3563,7 +3563,7 @@
    "auto": true,
    "status": "ok",
    "count": 20,
-   "lastOk": "2026-12-28T21:10:18.731Z",
+   "lastOk": "2026-12-28T21:24:12.870Z",
    "rating": 0.85,
    "change": 0,
    "judged": 0,
@@ -3578,7 +3578,7 @@
    "auto": true,
    "status": "ok",
    "count": 25,
-   "lastOk": "2026-12-28T21:10:18.731Z",
+   "lastOk": "2026-12-28T21:24:12.870Z",
    "rating": 0.6,
    "change": 0,
    "judged": 0,
@@ -3593,7 +3593,7 @@
    "auto": true,
    "status": "ok",
    "count": 100,
-   "lastOk": "2026-12-28T21:10:18.731Z",
+   "lastOk": "2026-12-28T21:24:12.870Z",
    "rating": 0.9,
    "change": 0,
    "judged": 0,
@@ -3608,7 +3608,7 @@
    "auto": true,
    "status": "ok",
    "count": 2,
-   "lastOk": "2026-12-28T21:10:18.731Z",
+   "lastOk": "2026-12-28T21:24:12.870Z",
    "rating": 0.85,
    "change": 0,
    "judged": 0,
@@ -3623,7 +3623,7 @@
    "auto": true,
    "status": "ok",
    "count": 23,
-   "lastOk": "2026-12-28T21:10:18.731Z",
+   "lastOk": "2026-12-28T21:24:12.870Z",
    "rating": 0.9,
    "change": 0,
    "judged": 0,
@@ -3638,7 +3638,7 @@
    "auto": true,
    "status": "ok",
    "count": 10,
-   "lastOk": "2026-12-28T21:10:18.731Z",
+   "lastOk": "2026-12-28T21:24:12.870Z",
    "rating": 0.7,
    "change": 0,
    "judged": 0,
@@ -3653,7 +3653,7 @@
    "auto": true,
    "status": "ok",
    "count": 10,
-   "lastOk": "2026-12-28T21:10:18.731Z",
+   "lastOk": "2026-12-28T21:24:12.870Z",
    "rating": 0.8,
    "change": 0,
    "judged": 0,
@@ -3668,7 +3668,7 @@
    "auto": true,
    "status": "ok",
    "count": 100,
-   "lastOk": "2026-12-28T21:10:18.731Z",
+   "lastOk": "2026-12-28T21:24:12.870Z",
    "rating": 0.55,
    "change": 0,
    "judged": 0,
@@ -3683,7 +3683,7 @@
    "auto": true,
    "status": "ok",
    "count": 50,
-   "lastOk": "2026-12-28T21:10:18.731Z",
+   "lastOk": "2026-12-28T21:24:12.870Z",
    "rating": 0.6,
    "change": 0,
    "judged": 0,
@@ -4235,7 +4235,7 @@
     }
    ]
   },
-  "checked": "2026-12-28T21:10:18.731Z",
+  "checked": "2026-12-28T21:24:12.870Z",
   "tvAt": "2026-12-28T15:40:20.962Z",
   "officials": {
    "referee": "Tom Bramall",
@@ -5359,7 +5359,7 @@
     ]
    }
   ],
-  "at": "2026-12-28T21:10:18.731Z",
+  "at": "2026-12-28T21:24:12.870Z",
   "week": {
    "no": 18,
    "matches": [
@@ -5976,7 +5976,7 @@
     "until": "8 January 2027"
    }
   ],
-  "at": "2026-12-28T21:10:18.731Z"
+  "at": "2026-12-28T21:24:12.870Z"
  },
  "window": {
   "name": "January 2027",
@@ -6119,6 +6119,115 @@
    }
   ],
   "verdicts": []
+ },
+ "videos": {
+  "matches": [
+   {
+    "id": "2026-12-26",
+    "date": "2026-12-26T12:30:00.000Z",
+    "opponent": "Aston Villa",
+    "home": false,
+    "us": 0,
+    "them": 2,
+    "comp": "Premier League",
+    "short": [
+     {
+      "id": "XXqqHfTys1s",
+      "by": "Leeds United"
+     }
+    ],
+    "long": [
+     {
+      "id": "UBu4InaV-7o",
+      "by": "NBC Sports"
+     }
+    ]
+   },
+   {
+    "id": "2026-12-19",
+    "date": "2026-12-19T15:00:00.000Z",
+    "opponent": "Fulham",
+    "home": true,
+    "us": 3,
+    "them": 0,
+    "comp": "Premier League",
+    "short": [
+     {
+      "id": "Zd9LD0wdTfs",
+      "by": "Sky Sports"
+     },
+     {
+      "id": "11SEUgriauI",
+      "by": "Leeds United"
+     }
+    ],
+    "long": [
+     {
+      "id": "7HMnRcndZrs",
+      "by": "NBC Sports"
+     }
+    ]
+   },
+   {
+    "id": "2026-12-12",
+    "date": "2026-12-12T15:00:00.000Z",
+    "opponent": "Liverpool",
+    "home": false,
+    "us": 0,
+    "them": 0,
+    "comp": "Premier League",
+    "short": [
+     {
+      "id": "oitp70hNr-Y",
+      "by": "Leeds United"
+     }
+    ],
+    "long": [
+     {
+      "id": "AkmqbRpRQJc",
+      "by": "NBC Sports"
+     }
+    ]
+   },
+   {
+    "id": "2026-12-05",
+    "date": "2026-12-05T15:00:00.000Z",
+    "opponent": "Ipswich",
+    "home": true,
+    "us": 2,
+    "them": 1,
+    "comp": "Premier League",
+    "short": [
+     {
+      "id": "lhodVnPYiNM",
+      "by": "Leeds United"
+     }
+    ],
+    "long": [
+     {
+      "id": "oSRgmT-S3zM",
+      "by": "NBC Sports"
+     }
+    ]
+   },
+   {
+    "id": "2026-12-02",
+    "date": "2026-12-02T19:30:00.000Z",
+    "opponent": "Man City",
+    "home": false,
+    "us": 0,
+    "them": 2,
+    "comp": "Premier League",
+    "short": [
+     {
+      "id": "JlrQXI2ra9k",
+      "by": "Leeds United"
+     }
+    ],
+    "long": []
+   }
+  ],
+  "club": []
  },
  "brief": {
   "at": "2026-12-28T21:10:29.028Z",
