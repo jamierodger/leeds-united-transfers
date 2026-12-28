@@ -651,7 +651,7 @@
   }
  ],
  "moves": [],
- "updated": "2026-12-28T20:10:20.160Z",
+ "updated": "2026-12-28T21:10:18.731Z",
  "seeded": false,
  "players": [
   {
@@ -687,7 +687,7 @@
      "Repeated on 5 days over 9 days"
     ]
    },
-   "heat": 1.72,
+   "heat": 1.7,
    "trend": "hotter",
    "days": [
     0,
@@ -787,7 +787,7 @@
      "2 original sources, strongest: Leicestershire Live"
     ]
    },
-   "heat": 1.38,
+   "heat": 1.36,
    "trend": "new",
    "days": [
     0,
@@ -856,7 +856,7 @@
      "2 original sources, strongest: Sports Mole"
     ]
    },
-   "heat": 1.16,
+   "heat": 1.15,
    "trend": "new",
    "days": [
     0,
@@ -922,7 +922,7 @@
      "The Athletic reports no plan for this to happen"
     ]
    },
-   "heat": 0.92,
+   "heat": 0.91,
    "trend": "new",
    "days": [
     0,
@@ -984,7 +984,7 @@
      "Repeated on 4 days over 62 days"
     ]
    },
-   "heat": 0.59,
+   "heat": 0.58,
    "trend": "colder",
    "days": [
     0,
@@ -1072,7 +1072,7 @@
      "1 original source, strongest: Sky Sports"
     ]
    },
-   "heat": 0.58,
+   "heat": 0.57,
    "trend": "colder",
    "days": [
     0,
@@ -1140,7 +1140,7 @@
      "1 original source, strongest: MOT Leeds News"
     ]
    },
-   "heat": 0.55,
+   "heat": 0.54,
    "trend": "new",
    "days": [
     0,
@@ -1275,7 +1275,7 @@
      "Only opinion or pundit talk, so scored low"
     ]
    },
-   "heat": 0.46,
+   "heat": 0.45,
    "trend": "hotter",
    "days": [
     0,
@@ -1790,7 +1790,7 @@
     "Sheffield United"
    ],
    "cred": {
-    "score": 50,
+    "score": 49,
     "label": "Credible",
     "why": [
      "3 original sources, strongest: TEAMtalk",
@@ -1994,7 +1994,7 @@
      "1 original source, strongest: Sky Sports"
     ]
    },
-   "heat": 0.11,
+   "heat": 0.1,
    "trend": "quiet",
    "days": [
     0,
@@ -3440,7 +3440,7 @@
    "auto": true,
    "status": "ok",
    "count": 2,
-   "lastOk": "2026-12-28T20:10:20.160Z",
+   "lastOk": "2026-12-28T21:10:18.731Z",
    "rating": 1,
    "change": 0,
    "judged": 0,
@@ -3455,7 +3455,7 @@
    "auto": true,
    "status": "ok",
    "count": 19,
-   "lastOk": "2026-12-28T20:10:20.160Z",
+   "lastOk": "2026-12-28T21:10:18.731Z",
    "rating": 0.85,
    "change": 0,
    "judged": 0,
@@ -3470,7 +3470,7 @@
    "auto": true,
    "status": "ok",
    "count": 15,
-   "lastOk": "2026-12-28T20:10:20.160Z",
+   "lastOk": "2026-12-28T21:10:18.731Z",
    "rating": 0.75,
    "change": 0,
    "judged": 0,
@@ -3485,7 +3485,7 @@
    "auto": true,
    "status": "ok",
    "count": 10,
-   "lastOk": "2026-12-28T20:10:20.160Z",
+   "lastOk": "2026-12-28T21:10:18.731Z",
    "rating": 0.5,
    "change": 0,
    "judged": 0,
@@ -3500,7 +3500,7 @@
    "auto": true,
    "status": "ok",
    "count": 82,
-   "lastOk": "2026-12-28T20:10:20.160Z",
+   "lastOk": "2026-12-28T21:10:18.731Z",
    "rating": 0.2636363636363636,
    "change": -4,
    "judged": 0,
@@ -3517,8 +3517,8 @@
    "reliability": 0.35,
    "auto": true,
    "status": "ok",
-   "count": 138,
-   "lastOk": "2026-12-28T20:10:20.160Z",
+   "count": 137,
+   "lastOk": "2026-12-28T21:10:18.731Z",
    "rating": 0.35,
    "change": 0,
    "judged": 0,
@@ -3533,7 +3533,7 @@
    "auto": true,
    "status": "ok",
    "count": 17,
-   "lastOk": "2026-12-28T20:10:20.160Z",
+   "lastOk": "2026-12-28T21:10:18.731Z",
    "rating": 0.9,
    "change": 0,
    "judged": 0,
@@ -3548,7 +3548,7 @@
    "auto": true,
    "status": "ok",
    "count": 8,
-   "lastOk": "2026-12-28T20:10:20.160Z",
+   "lastOk": "2026-12-28T21:10:18.731Z",
    "rating": 0.88,
    "change": 0,
    "judged": 0,
@@ -3563,7 +3563,7 @@
    "auto": true,
    "status": "ok",
    "count": 20,
-   "lastOk": "2026-12-28T20:10:20.160Z",
+   "lastOk": "2026-12-28T21:10:18.731Z",
    "rating": 0.85,
    "change": 0,
    "judged": 0,
@@ -3578,7 +3578,7 @@
    "auto": true,
    "status": "ok",
    "count": 25,
-   "lastOk": "2026-12-28T20:10:20.160Z",
+   "lastOk": "2026-12-28T21:10:18.731Z",
    "rating": 0.6,
    "change": 0,
    "judged": 0,
@@ -3593,7 +3593,7 @@
    "auto": true,
    "status": "ok",
    "count": 100,
-   "lastOk": "2026-12-28T20:10:20.160Z",
+   "lastOk": "2026-12-28T21:10:18.731Z",
    "rating": 0.9,
    "change": 0,
    "judged": 0,
@@ -3608,7 +3608,7 @@
    "auto": true,
    "status": "ok",
    "count": 2,
-   "lastOk": "2026-12-28T20:10:20.160Z",
+   "lastOk": "2026-12-28T21:10:18.731Z",
    "rating": 0.85,
    "change": 0,
    "judged": 0,
@@ -3623,7 +3623,7 @@
    "auto": true,
    "status": "ok",
    "count": 23,
-   "lastOk": "2026-12-28T20:10:20.160Z",
+   "lastOk": "2026-12-28T21:10:18.731Z",
    "rating": 0.9,
    "change": 0,
    "judged": 0,
@@ -3638,7 +3638,7 @@
    "auto": true,
    "status": "ok",
    "count": 10,
-   "lastOk": "2026-12-28T20:10:20.160Z",
+   "lastOk": "2026-12-28T21:10:18.731Z",
    "rating": 0.7,
    "change": 0,
    "judged": 0,
@@ -3653,7 +3653,7 @@
    "auto": true,
    "status": "ok",
    "count": 10,
-   "lastOk": "2026-12-28T20:10:20.160Z",
+   "lastOk": "2026-12-28T21:10:18.731Z",
    "rating": 0.8,
    "change": 0,
    "judged": 0,
@@ -3668,7 +3668,7 @@
    "auto": true,
    "status": "ok",
    "count": 100,
-   "lastOk": "2026-12-28T20:10:20.160Z",
+   "lastOk": "2026-12-28T21:10:18.731Z",
    "rating": 0.55,
    "change": 0,
    "judged": 0,
@@ -3683,7 +3683,7 @@
    "auto": true,
    "status": "ok",
    "count": 50,
-   "lastOk": "2026-12-28T20:10:20.160Z",
+   "lastOk": "2026-12-28T21:10:18.731Z",
    "rating": 0.6,
    "change": 0,
    "judged": 0,
@@ -4235,7 +4235,7 @@
     }
    ]
   },
-  "checked": "2026-12-28T20:10:20.160Z",
+  "checked": "2026-12-28T21:10:18.731Z",
   "tvAt": "2026-12-28T15:40:20.962Z",
   "officials": {
    "referee": "Tom Bramall",
@@ -5359,7 +5359,7 @@
     ]
    }
   ],
-  "at": "2026-12-28T20:10:20.160Z",
+  "at": "2026-12-28T21:10:18.731Z",
   "week": {
    "no": 18,
    "matches": [
@@ -5976,7 +5976,7 @@
     "until": "8 January 2027"
    }
   ],
-  "at": "2026-12-28T20:10:20.160Z"
+  "at": "2026-12-28T21:10:18.731Z"
  },
  "window": {
   "name": "January 2027",
@@ -6121,12 +6121,12 @@
   "verdicts": []
  },
  "brief": {
-  "at": "2026-12-28T19:10:26.179Z",
-  "overall": "Leeds United are linked with several new signings ahead of the January transfer window as the club evaluates its attacking options.",
+  "at": "2026-12-28T21:10:29.028Z",
+  "overall": "Leeds United are linked with several new signings ahead of the January transfer window while facing questions over squad depth.",
   "points": [
    {
     "topic": "Transfers",
-    "text": "Leeds United are reportedly in the race to sign Leicester City teenager Louis Page.",
+    "text": "Leeds United are reportedly preparing a move for Leicester City youngster Louis Page and have the green light to open talks for the attacking midfielder.",
     "from": [
      {
       "title": "Leeds United transfer news: Whites 'prepare move' for Leicester City youngster",
@@ -6142,7 +6142,7 @@
    },
    {
     "topic": "Transfers",
-    "text": "Reports suggest Leeds are interested in Ajax winger Oscar Gloukh.",
+    "text": "Reports suggest Leeds are in the hunt for Ajax winger Oscar Gloukh.",
     "from": [
      {
       "title": "Leeds United transfer news: Whites join 'eight-team race' for Ajax sensation",
@@ -6158,7 +6158,7 @@
    },
    {
     "topic": "Transfers",
-    "text": "The club is reportedly interested in signing Viking FK midfielder Tobias Moi.",
+    "text": "Viking FK midfielder Tobias Moi is reported to be a potential target for the recruitment department.",
     "from": [
      {
       "title": "Leeds want 'highly-rated' midfielder who has same agent as Lamine Yamal - report",
@@ -6169,7 +6169,7 @@
    },
    {
     "topic": "Transfers",
-    "text": "There are reports regarding Jaka Bijol's future, though there is no plan for him to leave the club in January.",
+    "text": "There is no plan for Jaka Bijol to leave the club in January despite links to Manchester United.",
     "from": [
      {
       "title": "Leeds sources share how ‘enormous bid’ could tempt sale of 2025 arrival - report",
@@ -6185,7 +6185,7 @@
    },
    {
     "topic": "Transfers",
-    "text": "Tarik Muharemovic has reportedly seen his transfer value double amid interest from Liverpool and Barcelona.",
+    "text": "Tarik Muharemovic is attracting interest from Liverpool and Barcelona as his transfer value has doubled.",
     "from": [
      {
       "title": "Tarik Muharemovic transfer value 'doubled' as Liverpool and Barcelona interest 'no surprise'",
@@ -6193,8 +6193,24 @@
       "source": "Leeds Live"
      }
     ]
+   },
+   {
+    "topic": "Manager",
+    "text": "Daniel Farke has admitted he would love to welcome quality players to the squad during the January window.",
+    "from": [
+     {
+      "title": "Leeds have green light to open talks for new January signing, bid ready - report",
+      "url": "https://motleedsnews.com/transfers/leeds-united-prepare-move-for-teenage-sensation-louis-page-as-leicesters-sale-stance-emerges",
+      "source": "MOT Leeds News"
+     },
+     {
+      "title": "‘I'd love to have…’ - Farke makes transfer admission post-Leeds loss vs Aston Villa",
+      "url": "https://motleedsnews.com/transfers/what-daniel-farkes-latest-january-transfer-admission-means-for-leeds-united",
+      "source": "MOT Leeds News"
+     }
+    ]
    }
   ],
-  "stories": 21
+  "stories": 20
  }
 }
