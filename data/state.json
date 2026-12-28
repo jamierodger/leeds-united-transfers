@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T08:10:35.534Z",
+ "updated": "2026-12-28T08:45:35.357Z",
  "reports": [
   {
    "title": "Premier League transfer news: What every club plans to do in 2027 January window",
@@ -5650,6 +5650,18 @@
    "opinion": false,
    "players": [],
    "ai": 1
+  },
+  {
+   "title": "MOT View: talkSPORT post is the most ridiculous Leeds take of the season so far",
+   "url": "https://motleedsnews.com/match/utter-nonsense-talksport-couldnt-be-more-wrong-with-leeds-transfer-regret-over-pascal-struijk",
+   "source": "MOT Leeds News",
+   "date": "2026-12-28T08:00:00.000Z",
+   "category": "Players",
+   "unsure": false,
+   "origin": "talkSPORT",
+   "kind": "opinion",
+   "opinion": true,
+   "players": []
   }
  ],
  "players": {
@@ -6602,7 +6614,7 @@
    "auto": true,
    "status": "ok",
    "count": 2,
-   "lastOk": "2026-12-28T08:10:35.534Z",
+   "lastOk": "2026-12-28T08:45:35.357Z",
    "rating": 1,
    "change": 0,
    "judged": 0,
@@ -6617,7 +6629,7 @@
    "auto": true,
    "status": "ok",
    "count": 19,
-   "lastOk": "2026-12-28T08:10:35.534Z",
+   "lastOk": "2026-12-28T08:45:35.357Z",
    "rating": 0.85,
    "change": 0,
    "judged": 0,
@@ -6632,7 +6644,7 @@
    "auto": true,
    "status": "ok",
    "count": 15,
-   "lastOk": "2026-12-28T08:10:35.534Z",
+   "lastOk": "2026-12-28T08:45:35.357Z",
    "rating": 0.75,
    "change": 0,
    "judged": 0,
@@ -6647,7 +6659,7 @@
    "auto": true,
    "status": "ok",
    "count": 10,
-   "lastOk": "2026-12-28T08:10:35.534Z",
+   "lastOk": "2026-12-28T08:45:35.357Z",
    "rating": 0.5,
    "change": 0,
    "judged": 0,
@@ -6662,7 +6674,7 @@
    "auto": true,
    "status": "ok",
    "count": 90,
-   "lastOk": "2026-12-28T08:10:35.534Z",
+   "lastOk": "2026-12-28T08:45:35.357Z",
    "rating": 0.2652173913043478,
    "change": -3,
    "judged": 0,
@@ -6680,7 +6692,7 @@
    "auto": true,
    "status": "ok",
    "count": 119,
-   "lastOk": "2026-12-28T08:10:35.534Z",
+   "lastOk": "2026-12-28T08:45:35.357Z",
    "rating": 0.35,
    "change": 0,
    "judged": 0,
@@ -6695,7 +6707,7 @@
    "auto": true,
    "status": "ok",
    "count": 18,
-   "lastOk": "2026-12-28T08:10:35.534Z",
+   "lastOk": "2026-12-28T08:45:35.357Z",
    "rating": 0.9,
    "change": 0,
    "judged": 0,
@@ -6710,7 +6722,7 @@
    "auto": true,
    "status": "ok",
    "count": 3,
-   "lastOk": "2026-12-28T08:10:35.534Z",
+   "lastOk": "2026-12-28T08:45:35.357Z",
    "rating": 0.88,
    "change": 0,
    "judged": 0,
@@ -6725,7 +6737,7 @@
    "auto": true,
    "status": "ok",
    "count": 20,
-   "lastOk": "2026-12-28T08:10:35.534Z",
+   "lastOk": "2026-12-28T08:45:35.357Z",
    "rating": 0.85,
    "change": 0,
    "judged": 0,
@@ -6740,7 +6752,7 @@
    "auto": true,
    "status": "ok",
    "count": 25,
-   "lastOk": "2026-12-28T08:10:35.534Z",
+   "lastOk": "2026-12-28T08:45:35.357Z",
    "rating": 0.6,
    "change": 0,
    "judged": 0,
@@ -6755,7 +6767,7 @@
    "auto": true,
    "status": "ok",
    "count": 100,
-   "lastOk": "2026-12-28T08:10:35.534Z",
+   "lastOk": "2026-12-28T08:45:35.357Z",
    "rating": 0.9,
    "change": 0,
    "judged": 0,
@@ -6770,7 +6782,7 @@
    "auto": true,
    "status": "ok",
    "count": 1,
-   "lastOk": "2026-12-28T08:10:35.534Z",
+   "lastOk": "2026-12-28T08:45:35.357Z",
    "rating": 0.85,
    "change": 0,
    "judged": 0,
@@ -6785,7 +6797,7 @@
    "auto": true,
    "status": "ok",
    "count": 24,
-   "lastOk": "2026-12-28T08:10:35.534Z",
+   "lastOk": "2026-12-28T08:45:35.357Z",
    "rating": 0.9,
    "change": 0,
    "judged": 0,
@@ -6800,7 +6812,7 @@
    "auto": true,
    "status": "ok",
    "count": 10,
-   "lastOk": "2026-12-28T08:10:35.534Z",
+   "lastOk": "2026-12-28T08:45:35.357Z",
    "rating": 0.7,
    "change": 0,
    "judged": 0,
@@ -6815,7 +6827,7 @@
    "auto": true,
    "status": "ok",
    "count": 10,
-   "lastOk": "2026-12-28T08:10:35.534Z",
+   "lastOk": "2026-12-28T08:45:35.357Z",
    "rating": 0.8,
    "change": 0,
    "judged": 0,
@@ -6830,7 +6842,7 @@
    "auto": true,
    "status": "ok",
    "count": 100,
-   "lastOk": "2026-12-28T08:10:35.534Z",
+   "lastOk": "2026-12-28T08:45:35.357Z",
    "rating": 0.55,
    "change": 0,
    "judged": 0,
@@ -6845,7 +6857,7 @@
    "auto": true,
    "status": "ok",
    "count": 50,
-   "lastOk": "2026-12-28T08:10:35.534Z",
+   "lastOk": "2026-12-28T08:45:35.357Z",
    "rating": 0.6,
    "change": 0,
    "judged": 0,
@@ -7450,8 +7462,24 @@
  "detailsAt": 1798431018991,
  "matchday": {
   "read": {
+   "leeds|https://www.leedsunited.com/en/news/daniel-farke-makes-two-changes-at-villa-due-to-injury-and-suspension": {
+    "at": 1798447535357,
+    "side": "leeds",
+    "title": "Daniel Farke makes two changes at Villa due to injury and suspension",
+    "url": "https://www.leedsunited.com/en/news/daniel-farke-makes-two-changes-at-villa-due-to-injury-and-suspension",
+    "source": "Leeds United (official)",
+    "official": true,
+    "date": "2026-12-26T12:00:00.000Z",
+    "players": [
+     {
+      "name": "Ethan Ampadu",
+      "status": "suspended",
+      "why": null
+     }
+    ]
+   },
    "leeds|https://www.leedsunited.com/en/news/watch-daniel-farkes-pre-aston-villa-press-conference-now": {
-    "at": 1798153637291,
+    "at": 1798447535357,
     "side": "leeds",
     "title": "\"We're on a good path\" Daniel Farke previews Boxing day clash with Villa",
     "url": "https://www.leedsunited.com/en/news/watch-daniel-farkes-pre-aston-villa-press-conference-now",
@@ -7461,7 +7489,7 @@
     "players": []
    },
    "leeds|https://www.leedsunited.com/en/news/daniel-farke-reveals-fresh-injury-doubts-along-with-possible-good-news-for-aston-villa-clash": {
-    "at": 1798153637291,
+    "at": 1798447535357,
     "side": "leeds",
     "title": "Daniel Farke reveals fresh injury doubts along with possible good news for Aston Villa clash",
     "url": "https://www.leedsunited.com/en/news/daniel-farke-reveals-fresh-injury-doubts-along-with-possible-good-news-for-aston-villa-clash",
@@ -7502,7 +7530,7 @@
     ]
    },
    "leeds|https://www.leedsunited.com/en/news/aston-villa-vs-leeds-united-team-news-key-stats-and-everything-you-need-to-know": {
-    "at": 1798153637291,
+    "at": 1798447535357,
     "side": "leeds",
     "title": "Aston Villa vs Leeds United: Team news, key stats and everything you need to know",
     "url": "https://www.leedsunited.com/en/news/aston-villa-vs-leeds-united-team-news-key-stats-and-everything-you-need-to-know",
@@ -7511,237 +7539,66 @@
     "date": "2026-12-23T12:00:00.000Z",
     "players": []
    },
-   "leeds|https://www.yorkshireeveningpost.co.uk/sport/football/leeds-united/leeds-united-fans-jury-aston-villa-predictions-team-news-9526477": {
-    "at": 1798153637291,
+   "leeds|https://www.leedsunited.com/en/news/daniel-farke-hints-at-line-up-changes-during-leeds-uniteds-hectic-festive-schedule": {
+    "at": 1798447535357,
+    "side": "leeds",
+    "title": "Daniel Farke hints at line-up changes during Leeds United's hectic festive schedule",
+    "url": "https://www.leedsunited.com/en/news/daniel-farke-hints-at-line-up-changes-during-leeds-uniteds-hectic-festive-schedule",
+    "source": "Leeds United (official)",
+    "official": true,
+    "date": "2026-12-21T12:00:00.000Z",
     "players": []
    },
-   "leeds|https://www.sportsmole.co.uk/football/leeds-united/predicted-lineups/james-starts-in-double-change-how-leeds-could-line-up-against-villa_611732.html": {
-    "at": 1798153637291,
+   "leeds|https://www.sportsmole.co.uk/football/chelsea/injury-news/injuries-and-suspensions/joao-pedro-knee-scare-chelsea-injury-suspension-list-vs-ipswich_611928.html": {
+    "at": 1798447535357,
     "side": "leeds",
-    "title": "Leeds predicted lineup vs. Aston Villa: Daniel James starts in double change",
-    "url": "https://www.sportsmole.co.uk/football/leeds-united/predicted-lineups/james-starts-in-double-change-how-leeds-could-line-up-against-villa_611732.html",
+    "title": "Chelsea injury, suspension list and return dates vs. Ipswich: Joao Pedro, Reece James latest",
+    "url": "https://www.sportsmole.co.uk/football/chelsea/injury-news/injuries-and-suspensions/joao-pedro-knee-scare-chelsea-injury-suspension-list-vs-ipswich_611928.html",
     "source": "Sports Mole",
     "official": false,
-    "date": "2026-12-24T11:25:46.000Z",
+    "date": "2026-12-27T22:52:45.000Z",
+    "players": []
+   },
+   "leeds|https://www.sportsmole.co.uk/football/spurs/predicted-lineups/could-maddisons-minutes-be-managed-how-spurs-could-line-up-against-brighton_611904.html": {
+    "at": 1798447535357,
+    "side": "leeds",
+    "title": "Spurs predicted lineup vs. Brighton: James Maddison decision, Lucas Bergvall to return?",
+    "url": "https://www.sportsmole.co.uk/football/spurs/predicted-lineups/could-maddisons-minutes-be-managed-how-spurs-could-line-up-against-brighton_611904.html",
+    "source": "Sports Mole",
+    "official": false,
+    "date": "2026-12-27T16:41:11.000Z",
     "players": [
+     {
+      "name": "Harry Wilson",
+      "status": "out",
+      "why": null
+     }
+    ]
+   },
+   "leeds|https://www.sportsmole.co.uk/football/leeds-united/predicted-lineups/ampadu-returns-okafor-call-how-leeds-could-line-up-against-hull_611879.html": {
+    "at": 1798447535357,
+    "side": "leeds",
+    "title": "Leeds predicted lineup vs. Hull: Ethan Ampadu returns, Noah Okafor decision",
+    "url": "https://www.sportsmole.co.uk/football/leeds-united/predicted-lineups/ampadu-returns-okafor-call-how-leeds-could-line-up-against-hull_611879.html",
+    "source": "Sports Mole",
+    "official": false,
+    "date": "2026-12-27T12:24:49.000Z",
+    "players": [
+     {
+      "name": "Gabriel Gudmundsson",
+      "status": "out",
+      "why": "adductor"
+     },
      {
       "name": "Ethan Ampadu",
-      "status": "suspended",
-      "why": null
-     },
-     {
-      "name": "Noah Okafor",
       "status": "back",
-      "why": "groin"
+      "why": "suspension"
      }
     ]
    },
-   "leeds|https://www.yorkshireeveningpost.co.uk/sport/football/leeds-united/leeds-united-predicted-xi-aston-villa-premier-league-9525250": {
-    "at": 1798153637291,
-    "players": []
-   },
-   "leeds|https://www.skysports.com/football/live-blog/11715/13353569/leeds-united-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts": {
-    "at": 1798153637291,
+   "leeds|https://www.sportsmole.co.uk/football/aston-villa/news/aston-villa-leeds-starting-lineups-confirmed-how-have-emery-farke-replaced-suspended-duo_611831.html": {
+    "at": 1798447535357,
     "side": "leeds",
-    "title": "Leeds latest: Gudmundsson and Stach big doubts for Villa trip",
-    "url": "https://www.skysports.com/football/live-blog/11715/13353569/leeds-united-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
-    "source": "Sky Sports",
-    "official": false,
-    "date": "2026-12-23T14:38:00.000Z",
-    "players": []
-   },
-   "leeds|https://www.leeds-live.co.uk/sport/leeds-united/daniel-farke-live-leeds-united-35092476": {
-    "at": 1798153637291,
-    "side": "leeds",
-    "title": "What Daniel Farke said on Leeds United injury news, Ilia Gruev and contract",
-    "url": "https://www.leeds-live.co.uk/sport/leeds-united/daniel-farke-live-leeds-united-35092476",
-    "source": "Leeds Live",
-    "official": false,
-    "date": "2026-12-23T14:03:26.000Z",
-    "players": [
-     {
-      "name": "Ethan Ampadu",
-      "status": "suspended",
-      "why": null
-     }
-    ]
-   },
-   "them|https://www.avfc.co.uk/news/2026/december/24/prematch-team-news-for-leeds-encounter/": {
-    "at": 1798153637291,
-    "side": "them",
-    "title": "Team news for Leeds encounter",
-    "url": "https://www.avfc.co.uk/news/2026/december/24/prematch-team-news-for-leeds-encounter/",
-    "source": "Aston Villa (official)",
-    "official": true,
-    "date": "2026-12-24T23:07:17.291Z",
-    "players": [
-     {
-      "name": "Victor Lindelöf",
-      "status": "out",
-      "why": null
-     },
-     {
-      "name": "Amadou Onana",
-      "status": "out",
-      "why": null
-     },
-     {
-      "name": "Leon Goretzka",
-      "status": "out",
-      "why": null
-     },
-     {
-      "name": "João Gomes",
-      "status": "suspended",
-      "why": null
-     }
-    ]
-   },
-   "them|https://www.avfc.co.uk/news/2026/december/24/prematch-emery-on-boxing-day-bout-against-leeds/": {
-    "at": 1798153637291,
-    "side": "them",
-    "title": "Unai Emery on Boxing Day bout against Leeeds",
-    "url": "https://www.avfc.co.uk/news/2026/december/24/prematch-emery-on-boxing-day-bout-against-leeds/",
-    "source": "Aston Villa (official)",
-    "official": true,
-    "date": "2026-12-24T23:07:17.291Z",
-    "players": []
-   },
-   "them|https://www.bbc.co.uk/sport/football/articles/cmdxxr2yzkj9o?at_medium=RSS&at_campaign=rss": {
-    "at": 1798153637291,
-    "side": "them",
-    "title": "Watkins has 'no interest' in Premier League return",
-    "url": "https://www.bbc.co.uk/sport/football/articles/cmdxxr2yzkj9o?at_medium=RSS&at_campaign=rss",
-    "source": "BBC Sport",
-    "official": false,
-    "date": "2026-12-22T10:12:36.000Z",
-    "players": []
-   },
-   "them|https://www.bbc.co.uk/sport/football/videos/cqgmmgyp78dko?at_medium=RSS&at_campaign=rss": {
-    "at": 1798153637291,
-    "side": "them",
-    "title": "'Felt like the ref was on Chelsea's side' - Villa fan",
-    "url": "https://www.bbc.co.uk/sport/football/videos/cqgmmgyp78dko?at_medium=RSS&at_campaign=rss",
-    "source": "BBC Sport",
-    "official": false,
-    "date": "2026-12-22T07:57:31.000Z",
-    "players": []
-   },
-   "them|https://www.bbc.co.uk/sport/football/articles/ck0jjpj3d238o?at_medium=RSS&at_campaign=rss": {
-    "at": 1798153637291,
-    "side": "them",
-    "title": "Alysson outshines Estevao as Villa's £10m Brazilian find impresses again",
-    "url": "https://www.bbc.co.uk/sport/football/articles/ck0jjpj3d238o?at_medium=RSS&at_campaign=rss",
-    "source": "BBC Sport",
-    "official": false,
-    "date": "2026-12-22T00:07:19.000Z",
-    "players": []
-   },
-   "them|https://www.sportsmole.co.uk/football/aston-villa/predicted-lineups/who-replaces-suspended-gomes-predicted-villa-xi-vs-leeds_611731.html": {
-    "at": 1798153637291,
-    "side": "them",
-    "title": "Aston Villa predicted lineup vs. Leeds: Joao Gomes replacement decided",
-    "url": "https://www.sportsmole.co.uk/football/aston-villa/predicted-lineups/who-replaces-suspended-gomes-predicted-villa-xi-vs-leeds_611731.html",
-    "source": "Sports Mole",
-    "official": false,
-    "date": "2026-12-24T11:14:00.000Z",
-    "players": [
-     {
-      "name": "João Gomes",
-      "status": "suspended",
-      "why": null
-     }
-    ]
-   },
-   "them|https://www.sportsmole.co.uk/football/aston-villa/preview/aston-villa-vs-leeds-prediction-team-news-lineups_611728.html": {
-    "at": 1798153637291,
-    "side": "them",
-    "title": "Aston Villa vs Leeds United - prediction, team news, lineups",
-    "url": "https://www.sportsmole.co.uk/football/aston-villa/preview/aston-villa-vs-leeds-prediction-team-news-lineups_611728.html",
-    "source": "Sports Mole",
-    "official": false,
-    "date": "2026-12-24T11:00:00.000Z",
-    "players": [
-     {
-      "name": "João Gomes",
-      "status": "suspended",
-      "why": null
-     },
-     {
-      "name": "Victor Lindelöf",
-      "status": "back",
-      "why": "thigh"
-     }
-    ]
-   },
-   "leeds|https://www.yorkshireeveningpost.co.uk/sport/football/leeds-united/leeds-united-opta-premier-league-man-united-chelsea-aston-villa-9523481": {
-    "at": 1798206562790,
-    "players": []
-   },
-   "them|https://www.sportsmole.co.uk/football/aston-villa/injury-news/team-news/aston-villa-vs-leeds-injury-suspension-list-predicted-xis_611734.html": {
-    "at": 1798206562790,
-    "side": "them",
-    "title": "Aston Villa vs. Leeds injury, suspension list, predicted XIs",
-    "url": "https://www.sportsmole.co.uk/football/aston-villa/injury-news/team-news/aston-villa-vs-leeds-injury-suspension-list-predicted-xis_611734.html",
-    "source": "Sports Mole",
-    "official": false,
-    "date": "2026-12-25T12:30:00.000Z",
-    "players": []
-   },
-   "them|https://www.avfc.co.uk/news/2026/december/26/prematch-boxing-day-in-b6/": {
-    "at": 1798270815463,
-    "side": "them",
-    "title": "Boxing Day in B6",
-    "url": "https://www.avfc.co.uk/news/2026/december/26/prematch-boxing-day-in-b6/",
-    "source": "Aston Villa (official)",
-    "official": true,
-    "date": "2026-12-26T07:40:15.463Z",
-    "players": [
-     {
-      "name": "João Gomes",
-      "status": "suspended",
-      "why": null
-     },
-     {
-      "name": "Victor Lindelöf",
-      "status": "out",
-      "why": null
-     },
-     {
-      "name": "Amadou Onana",
-      "status": "out",
-      "why": null
-     },
-     {
-      "name": "Leon Goretzka",
-      "status": "out",
-      "why": null
-     }
-    ]
-   },
-   "leeds|https://www.yorkshireeveningpost.co.uk/sport/football/leeds-united/leeds-united-team-news-aston-villa-9527209": {
-    "at": 1798285218384,
-    "players": []
-   },
-   "them|https://www.avfc.co.uk/news/2026/december/26/prematch-villa-v-leeds-team-news/": {
-    "at": 1798285218384,
-    "side": "them",
-    "title": "Three changes to face Leeds",
-    "url": "https://www.avfc.co.uk/news/2026/december/26/prematch-villa-v-leeds-team-news/",
-    "source": "Aston Villa (official)",
-    "official": true,
-    "date": "2026-12-26T11:40:18.384Z",
-    "players": [
-     {
-      "name": "João Gomes",
-      "status": "suspended",
-      "why": null
-     }
-    ]
-   },
-   "them|https://www.sportsmole.co.uk/football/aston-villa/news/aston-villa-leeds-starting-lineups-confirmed-how-have-emery-farke-replaced-suspended-duo_611831.html": {
-    "at": 1798288815114,
-    "side": "them",
     "title": "Aston Villa vs. Leeds United team news: Unai Emery, Daniel Farke replace key suspended duo for Boxing Day fixture",
     "url": "https://www.sportsmole.co.uk/football/aston-villa/news/aston-villa-leeds-starting-lineups-confirmed-how-have-emery-farke-replaced-suspended-duo_611831.html",
     "source": "Sports Mole",
@@ -7749,47 +7606,171 @@
     "date": "2026-12-26T11:20:00.000Z",
     "players": [
      {
-      "name": "João Gomes",
+      "name": "Sean Longstaff",
       "status": "suspended",
       "why": null
      }
     ]
    },
-   "them|https://www.sportsmole.co.uk/football/liverpool/news/no-barcola-wirtz-benched-hull-liverpool-team-news-confirmed_611842.html": {
-    "at": 1798304439371,
+   "leeds|https://www.yorkshireeveningpost.co.uk/sport/football/leeds-united/leeds-united-team-news-aston-villa-9527209": {
+    "at": 1798447535357,
+    "players": []
+   },
+   "leeds|https://www.skysports.com/football/aston-villa-vs-leeds-united/live/559604": {
+    "at": 1798447535357,
+    "side": "leeds",
+    "title": "Aston Villa vs Leeds team news LIVE!",
+    "url": "https://www.skysports.com/football/aston-villa-vs-leeds-united/live/559604",
+    "source": "Sky Sports",
+    "official": false,
+    "date": "2026-12-26T11:00:00.000Z",
+    "players": []
+   },
+   "leeds|https://www.yorkshireeveningpost.co.uk/sport/football/leeds-united/leeds-united-aston-villa-gabi-gudmundsson-anton-stach-noah-okafor-ethan-ampadu-9526950": {
+    "at": 1798447535357,
+    "players": []
+   },
+   "leeds|https://www.leeds-live.co.uk/sport/leeds-united/six-leeds-united-players-could-35098692": {
+    "at": 1798447535357,
+    "side": "leeds",
+    "title": "Six Leeds United players could miss Boxing Day clash with Aston Villa including three starters",
+    "url": "https://www.leeds-live.co.uk/sport/leeds-united/six-leeds-united-players-could-35098692",
+    "source": "Leeds Live",
+    "official": false,
+    "date": "2026-12-26T07:00:00.000Z",
+    "players": [
+     {
+      "name": "Noah Okafor",
+      "status": "back",
+      "why": "adductor"
+     },
+     {
+      "name": "Ethan Ampadu",
+      "status": "suspended",
+      "why": null
+     },
+     {
+      "name": "Anton Stach",
+      "status": "doubt",
+      "why": "knock"
+     },
+     {
+      "name": "Gabriel Gudmundsson",
+      "status": "doubt",
+      "why": "adductor"
+     }
+    ]
+   },
+   "them|https://www.sportsmole.co.uk/football/leeds-united/predicted-lineups/ampadu-returns-okafor-call-how-leeds-could-line-up-against-hull_611879.html": {
+    "at": 1798447535357,
     "side": "them",
-    "title": "Hull vs. Liverpool lineups confirmed: No Barcola or Gakpo, Florian Wirtz benched",
-    "url": "https://www.sportsmole.co.uk/football/liverpool/news/no-barcola-wirtz-benched-hull-liverpool-team-news-confirmed_611842.html",
+    "title": "Leeds predicted lineup vs. Hull: Ethan Ampadu returns, Noah Okafor decision",
+    "url": "https://www.sportsmole.co.uk/football/leeds-united/predicted-lineups/ampadu-returns-okafor-call-how-leeds-could-line-up-against-hull_611879.html",
     "source": "Sports Mole",
     "official": false,
-    "date": "2026-12-26T16:20:00.000Z",
+    "date": "2026-12-27T12:24:49.000Z",
     "players": []
    },
    "them|https://www.sportsmole.co.uk/football/hull-city/predicted-lineups/triple-blow-triple-change-how-hull-could-line-up-against-leeds_611877.html": {
-    "at": 1798373415635,
+    "at": 1798447535357,
     "side": "them",
     "title": "Hull predicted lineup vs. Leeds: New Mohamed Belloumi role in triple change",
     "url": "https://www.sportsmole.co.uk/football/hull-city/predicted-lineups/triple-blow-triple-change-how-hull-could-line-up-against-leeds_611877.html",
     "source": "Sports Mole",
     "official": false,
-    "date": "2026-12-27T11:48:03.000Z",
+    "date": "2026-12-27T11:48:00.000Z",
     "players": [
+     {
+      "name": "Elliot Stroud",
+      "status": "out",
+      "why": "calf"
+     },
+     {
+      "name": "Matt Targett",
+      "status": "out",
+      "why": "ankle"
+     },
+     {
+      "name": "Lewie Coyle",
+      "status": "out",
+      "why": "concussion"
+     },
+     {
+      "name": "Nobel Mendy",
+      "status": "doubt",
+      "why": "hamstring"
+     },
+     {
+      "name": "Brooke Norton-Cuffy",
+      "status": "suspended",
+      "why": null
+     },
      {
       "name": "Lucas Gourna-Douath",
       "status": "suspended",
       "why": null
+     },
+     {
+      "name": "Ryan Giles",
+      "status": "doubt",
+      "why": "calf"
      }
     ]
    },
    "them|https://www.sportsmole.co.uk/football/hull-city/preview/hull-city-vs-leeds-prediction-team-news-lineups_611875.html": {
-    "at": 1798373415635,
+    "at": 1798447535357,
     "side": "them",
     "title": "Hull City vs Leeds United - prediction, team news, lineups",
     "url": "https://www.sportsmole.co.uk/football/hull-city/preview/hull-city-vs-leeds-prediction-team-news-lineups_611875.html",
     "source": "Sports Mole",
     "official": false,
-    "date": "2026-12-27T11:27:09.000Z",
+    "date": "2026-12-27T11:27:00.000Z",
     "players": [
+     {
+      "name": "Ryan Giles",
+      "status": "doubt",
+      "why": "calf"
+     },
+     {
+      "name": "Elliot Stroud",
+      "status": "out",
+      "why": "calf"
+     },
+     {
+      "name": "Matt Targett",
+      "status": "out",
+      "why": "ankle"
+     },
+     {
+      "name": "Lewie Coyle",
+      "status": "out",
+      "why": "concussion"
+     },
+     {
+      "name": "Tim Iroegbunam",
+      "status": "out",
+      "why": "thigh"
+     },
+     {
+      "name": "Eliot Matazo",
+      "status": "out",
+      "why": "knee"
+     },
+     {
+      "name": "Oli McBurnie",
+      "status": "out",
+      "why": "thigh"
+     },
+     {
+      "name": "Hidemasa Morita",
+      "status": "out",
+      "why": "calf"
+     },
+     {
+      "name": "Nobel Mendy",
+      "status": "doubt",
+      "why": "hamstring"
+     },
      {
       "name": "Brooke Norton-Cuffy",
       "status": "suspended",
@@ -7802,21 +7783,15 @@
      }
     ]
    },
-   "leeds|https://www.sportsmole.co.uk/football/leeds-united/predicted-lineups/ampadu-returns-okafor-call-how-leeds-could-line-up-against-hull_611879.html": {
-    "at": 1798377016935,
-    "side": "leeds",
-    "title": "Leeds predicted lineup vs. Hull: Ethan Ampadu returns, Noah Okafor decision",
-    "url": "https://www.sportsmole.co.uk/football/leeds-united/predicted-lineups/ampadu-returns-okafor-call-how-leeds-could-line-up-against-hull_611879.html",
+   "them|https://www.sportsmole.co.uk/football/liverpool/news/no-barcola-wirtz-benched-hull-liverpool-team-news-confirmed_611842.html": {
+    "at": 1798447535357,
+    "side": "them",
+    "title": "Hull vs. Liverpool lineups confirmed: No Barcola or Gakpo, Florian Wirtz benched",
+    "url": "https://www.sportsmole.co.uk/football/liverpool/news/no-barcola-wirtz-benched-hull-liverpool-team-news-confirmed_611842.html",
     "source": "Sports Mole",
     "official": false,
-    "date": "2026-12-27T12:24:49.000Z",
-    "players": [
-     {
-      "name": "Ethan Ampadu",
-      "status": "suspended",
-      "why": null
-     }
-    ]
+    "date": "2026-12-26T16:20:00.000Z",
+    "players": []
    }
   },
   "fixtures": [
@@ -7997,7 +7972,7 @@
     "tbc": false
    }
   ],
-  "fixturesAt": 1798445435534,
+  "fixturesAt": 1798447535357,
   "lastMatch": 1798296033635,
   "next": "2026-12-29T19:30:00.000ZHull City",
   "squad": [
@@ -8036,7 +8011,7 @@
    "Mohamed-Ali Cho"
   ],
   "squadOf": "Hull City",
-  "rules": 7,
+  "rules": 10,
   "last": {
    "opponent": "Aston Villa",
    "home": false,
@@ -8044,6 +8019,254 @@
    "comp": "Premier League",
    "date": "2026-12-26T12:30:00.000Z",
    "tbc": false
+  },
+  "pages": {
+   "20260725": "/en/matches/mens/wrexham-fc-v-leeds-united-fc-club-friendlies-20260725",
+   "20260730": "/en/matches/mens/sunderland-afc-v-leeds-united-fc-club-friendlies-20260730",
+   "20260802": "/en/matches/mens/liverpool-fc-v-leeds-united-fc-club-friendlies-20260802",
+   "20260808": "/en/matches/mens/leeds-united-fc-v-rasenballsport-leipzig-club-friendlies-20260808",
+   "20260812": "/en/matches/mens/manchester-united-fc-v-leeds-united-fc-club-friendlies-20260812",
+   "20260815": "/en/matches/mens/leeds-united-fc-v-fc-augsburg-club-friendlies-20260815",
+   "20260822": "/en/matches/mens/nottingham-forest-fc-v-leeds-united-fc-premier-league-20260822",
+   "20260825": "/en/matches/mens/nottingham-forest-fc-v-leeds-united-fc-league-cup-20260825",
+   "20260830": "/en/matches/mens/leeds-united-fc-v-brentford-fc-premier-league-20260830",
+   "20260905": "/en/matches/mens/brighton-hove-albion-fc-v-leeds-united-fc-premier-league-20260905",
+   "20260909": "/en/matches/mens/chelsea-fc-v-leeds-united-fc-league-cup-20260909",
+   "20260914": "/en/matches/mens/leeds-united-fc-v-newcastle-united-fc-premier-league-20260914",
+   "20260920": "/en/matches/mens/leeds-united-fc-v-crystal-palace-fc-premier-league-20260920",
+   "20261010": "/en/matches/mens/arsenal-fc-v-leeds-united-fc-premier-league-20261010",
+   "20261018": "/en/matches/mens/leeds-united-fc-v-manchester-united-fc-premier-league-20261018",
+   "20261025": "/en/matches/mens/sunderland-afc-v-leeds-united-fc-premier-league-20261025",
+   "20261031": "/en/matches/mens/afc-bournemouth-v-leeds-united-fc-premier-league-20261031",
+   "20261107": "/en/matches/mens/leeds-united-fc-v-tottenham-hotspur-fc-premier-league-20261107",
+   "20261121": "/en/matches/mens/chelsea-fc-v-leeds-united-fc-premier-league-20261121",
+   "20261128": "/en/matches/mens/leeds-united-fc-v-coventry-city-fc-premier-league-20261128",
+   "20261202": "/en/matches/mens/manchester-city-fc-v-leeds-united-fc-premier-league-20261202",
+   "20261205": "/en/matches/mens/leeds-united-fc-v-ipswich-town-fc-premier-league-20261205",
+   "20261212": "/en/matches/mens/liverpool-fc-v-leeds-united-fc-premier-league-20261212",
+   "20261219": "/en/matches/mens/leeds-united-fc-v-fulham-fc-premier-league-20261219",
+   "20261226": "/en/matches/mens/aston-villa-fc-v-leeds-united-fc-premier-league-20261226",
+   "20261229": "/en/matches/mens/hull-city-afc-v-leeds-united-fc-premier-league-20261229",
+   "20270101": "/en/matches/mens/leeds-united-fc-v-everton-fc-premier-league-20270101",
+   "20270106": "/en/matches/mens/leeds-united-fc-v-manchester-city-fc-premier-league-20270106",
+   "20270109": "/en/matches/mens/leeds-united-fc-v-crystal-palace-fc-fa-cup-20270109",
+   "20270117": "/en/matches/mens/tottenham-hotspur-fc-v-leeds-united-fc-premier-league-20270117",
+   "20270125": "/en/matches/mens/leeds-united-fc-v-chelsea-fc-premier-league-20270125",
+   "20270131": "/en/matches/mens/coventry-city-fc-v-leeds-united-fc-premier-league-20270131",
+   "20270205": "/en/matches/mens/leeds-united-fc-v-afc-bournemouth-premier-league-20270205",
+   "20270210": "/en/matches/mens/everton-fc-v-leeds-united-fc-premier-league-20270210",
+   "20270220": "/en/matches/mens/leeds-united-fc-v-aston-villa-fc-premier-league-20270220",
+   "20270226": "/en/matches/mens/fulham-fc-v-leeds-united-fc-premier-league-20270226",
+   "20270303": "/en/matches/mens/leeds-united-fc-v-hull-city-afc-premier-league-20270303",
+   "20270313": "/en/matches/mens/leeds-united-fc-v-brighton-hove-albion-fc-premier-league-20270313",
+   "20270320": "/en/matches/mens/newcastle-united-fc-v-leeds-united-fc-premier-league-20270320",
+   "20270410": "/en/matches/mens/leeds-united-fc-v-nottingham-forest-fc-premier-league-20270410",
+   "20270417": "/en/matches/mens/brentford-fc-v-leeds-united-fc-premier-league-20270417",
+   "20270424": "/en/matches/mens/leeds-united-fc-v-liverpool-fc-premier-league-20270424",
+   "20270501": "/en/matches/mens/ipswich-town-fc-v-leeds-united-fc-premier-league-20270501",
+   "20270508": "/en/matches/mens/leeds-united-fc-v-arsenal-fc-premier-league-20270508",
+   "20270515": "/en/matches/mens/manchester-united-fc-v-leeds-united-fc-premier-league-20270515",
+   "20270523": "/en/matches/mens/leeds-united-fc-v-sunderland-afc-premier-league-20270523",
+   "20270530": "/en/matches/mens/crystal-palace-fc-v-leeds-united-fc-premier-league-20270530"
+  },
+  "sheets": {
+   "2026-12-26-aston-villa": {
+    "at": 1798447535357,
+    "final": true,
+    "date": "2026-12-26T12:30:00.000Z",
+    "by": [
+     "Leeds United (official)",
+     "Sky Sports"
+    ],
+    "us": {
+     "xi": [
+      {
+       "name": "James Trafford",
+       "no": 1
+      },
+      {
+       "name": "Tarik Muharemović",
+       "no": 5
+      },
+      {
+       "name": "James Justin",
+       "no": 24
+      },
+      {
+       "name": "Nico Elvedi",
+       "no": 30
+      },
+      {
+       "name": "Jayden Bogle",
+       "no": 2
+      },
+      {
+       "name": "Ao Tanaka",
+       "no": 22
+      },
+      {
+       "name": "Melvin Bard",
+       "no": 26,
+       "off": "62"
+      },
+      {
+       "name": "Ilia Gruev",
+       "no": 44,
+       "off": "62"
+      },
+      {
+       "name": "Sean Longstaff",
+       "no": 8
+      },
+      {
+       "name": "Harry Wilson",
+       "no": 10,
+       "off": "74"
+      },
+      {
+       "name": "Dominic Calvert-Lewin",
+       "no": 9
+      }
+     ],
+     "subs": [
+      {
+       "name": "Joe Rodon",
+       "no": 6
+      },
+      {
+       "name": "Daniel James",
+       "no": 7,
+       "on": "62"
+      },
+      {
+       "name": "Lukas Nmecha",
+       "no": 14,
+       "on": "74"
+      },
+      {
+       "name": "Jaka Bijol",
+       "no": 15
+      },
+      {
+       "name": "Michael Zetterer",
+       "no": 16
+      },
+      {
+       "name": "Noah Okafor",
+       "no": 19,
+       "on": "62"
+      },
+      {
+       "name": "Jean-Mattéo Bahoya",
+       "no": 23
+      },
+      {
+       "name": "Alfie Cresswell",
+       "no": 50
+      },
+      {
+       "name": "Callum Mills",
+       "no": 72
+      }
+     ]
+    },
+    "them": {
+     "xi": [
+      {
+       "name": "Zion Suzuki",
+       "no": 1
+      },
+      {
+       "name": "Matty Cash",
+       "no": 2,
+       "off": "66"
+      },
+      {
+       "name": "Taylor Harwood-Bellis",
+       "no": 4
+      },
+      {
+       "name": "Tyrone Mings",
+       "no": 5
+      },
+      {
+       "name": "Ian Maatsen",
+       "no": 22,
+       "off": "90+2"
+      },
+      {
+       "name": "Ross Barkley",
+       "no": 6
+      },
+      {
+       "name": "Boubacar Kamara",
+       "no": 8
+      },
+      {
+       "name": "John McGinn",
+       "no": 7,
+       "off": "90+2"
+      },
+      {
+       "name": "Emiliano Buendía",
+       "no": 10,
+       "off": "66"
+      },
+      {
+       "name": "Johan Manzambi",
+       "no": 44
+      },
+      {
+       "name": "Nicolas Jackson",
+       "no": 11,
+       "off": "77"
+      }
+     ],
+     "subs": [
+      {
+       "name": "Matteo Ruggeri",
+       "no": 13,
+       "on": "90+2"
+      },
+      {
+       "name": "Pau Torres",
+       "no": 14
+      },
+      {
+       "name": "Ibrahim Mbaye",
+       "no": 19,
+       "on": "66"
+      },
+      {
+       "name": "Lamare Bogarde",
+       "no": 26
+      },
+      {
+       "name": "Aaron Wan-Bissaka",
+       "no": 29,
+       "on": "66"
+      },
+      {
+       "name": "Brian Madjo",
+       "no": 39,
+       "on": "77"
+      },
+      {
+       "name": "Marco Bizot",
+       "no": 40
+      },
+      {
+       "name": "Modou Kéba Cissé",
+       "no": 48
+      },
+      {
+       "name": "George Hemmings",
+       "no": 53,
+       "on": "90+2"
+      }
+     ]
+    }
+   }
   }
  },
  "brief": {
@@ -8841,7 +9064,7 @@
    "19": "down",
    "20": "down"
   },
-  "at": 1798445435534,
+  "at": 1798447535357,
   "fixtures": [
    {
     "week": 1,
@@ -11626,7 +11849,7 @@
     "date": "2026-12-27T19:00:00.000Z"
    }
   },
-  "oddsAt": 1798445435534,
+  "oddsAt": 1798447535357,
   "played": {
    "ARS_COV": "2026-08-21T19:00:00.000Z",
    "HUL_MUN": "2026-08-22T11:30:00.000Z",
@@ -13509,7 +13732,7 @@
     "r": "L"
    }
   ],
-  "at": 1798445435534
+  "at": 1798447535357
  },
  "rivalsFixed": true,
  "verdicts": [],
