@@ -9,6 +9,7 @@
    "until": null,
    "loanFrom": null,
    "age": 24,
+   "nat": "English",
    "stats": {
     "club": "Leeds United",
     "apps": 17,
@@ -27,6 +28,7 @@
    "until": null,
    "loanFrom": null,
    "age": 26,
+   "nat": "English",
    "stats": {
     "club": "Leeds United",
     "apps": 93,
@@ -45,6 +47,7 @@
    "until": null,
    "loanFrom": null,
    "age": 27,
+   "nat": "Swedish",
    "stats": {
     "club": "Leeds United",
     "apps": 33,
@@ -63,6 +66,7 @@
    "until": null,
    "loanFrom": null,
    "age": 26,
+   "nat": "Welsh",
    "stats": {
     "club": "Leeds United",
     "apps": 120,
@@ -81,6 +85,7 @@
    "until": null,
    "loanFrom": null,
    "age": 23,
+   "nat": "Bosnian",
    "stats": {
     "club": "Leeds United",
     "apps": 17,
@@ -99,6 +104,7 @@
    "until": null,
    "loanFrom": null,
    "age": 29,
+   "nat": "Welsh",
    "stats": {
     "club": "Leeds United",
     "apps": 81,
@@ -117,6 +123,7 @@
    "until": null,
    "loanFrom": null,
    "age": 29,
+   "nat": "Welsh",
    "stats": {
     "club": "Leeds United",
     "apps": 137,
@@ -135,6 +142,7 @@
    "until": null,
    "loanFrom": null,
    "age": 29,
+   "nat": "English",
    "stats": {
     "club": "Leeds United",
     "apps": 31,
@@ -153,6 +161,7 @@
    "until": null,
    "loanFrom": null,
    "age": 29,
+   "nat": "English",
    "stats": {
     "club": "Leeds United",
     "apps": 51,
@@ -171,6 +180,7 @@
    "until": null,
    "loanFrom": null,
    "age": 29,
+   "nat": "Welsh",
    "stats": {
     "club": "Leeds United",
     "apps": 13,
@@ -189,6 +199,7 @@
    "until": null,
    "loanFrom": null,
    "age": 26,
+   "nat": "American",
    "stats": {
     "club": "Leeds United",
     "apps": 131,
@@ -207,6 +218,7 @@
    "until": null,
    "loanFrom": null,
    "age": 28,
+   "nat": "German",
    "stats": {
     "club": "Leeds United",
     "apps": 31,
@@ -225,6 +237,7 @@
    "until": null,
    "loanFrom": null,
    "age": 27,
+   "nat": "Slovenian",
    "stats": {
     "club": "Leeds United",
     "apps": 31,
@@ -243,6 +256,7 @@
    "until": null,
    "loanFrom": null,
    "age": 31,
+   "nat": "German",
    "stats": {
     "club": "Leeds United",
     "apps": 0,
@@ -261,6 +275,7 @@
    "until": null,
    "loanFrom": null,
    "age": 28,
+   "nat": "German",
    "stats": {
     "club": "Leeds United",
     "apps": 41,
@@ -279,6 +294,7 @@
    "until": null,
    "loanFrom": null,
    "age": 26,
+   "nat": "Swiss",
    "stats": {
     "club": "Leeds United",
     "apps": 38,
@@ -297,6 +313,7 @@
    "until": null,
    "loanFrom": null,
    "age": 33,
+   "nat": "English",
    "stats": {
     "club": "Leeds United",
     "apps": 0,
@@ -315,6 +332,7 @@
    "until": null,
    "loanFrom": null,
    "age": 28,
+   "nat": "Japanese",
    "stats": {
     "club": "Leeds United",
     "apps": 83,
@@ -333,6 +351,7 @@
    "until": null,
    "loanFrom": "Eintracht Frankfurt",
    "age": 21,
+   "nat": "French",
    "stats": {
     "club": "Leeds United",
     "apps": 3,
@@ -351,6 +370,7 @@
    "until": null,
    "loanFrom": null,
    "age": 28,
+   "nat": "English",
    "stats": {
     "club": "Leeds United",
     "apps": 40,
@@ -369,6 +389,7 @@
    "until": null,
    "loanFrom": "Nice",
    "age": 26,
+   "nat": "French",
    "stats": {
     "club": "Leeds United",
     "apps": 3,
@@ -387,9 +408,10 @@
    "until": null,
    "loanFrom": null,
    "age": 30,
+   "nat": "Swiss",
    "stats": {
     "club": "Leeds United",
-    "apps": 10,
+    "apps": 15,
     "goals": 0
    },
    "wiki": "https://en.wikipedia.org/wiki/Nico_Elvedi",
@@ -405,6 +427,7 @@
    "until": null,
    "loanFrom": null,
    "age": 26,
+   "nat": "Bulgarian",
    "stats": {
     "club": "Leeds United",
     "apps": 78,
@@ -423,6 +446,7 @@
    "until": null,
    "loanFrom": null,
    "age": null,
+   "nat": null,
    "stats": null,
    "wiki": null,
    "ig": null,
@@ -437,6 +461,7 @@
    "until": null,
    "loanFrom": null,
    "age": null,
+   "nat": null,
    "stats": null,
    "wiki": null,
    "ig": null,
@@ -451,6 +476,7 @@
    "until": null,
    "loanFrom": null,
    "age": null,
+   "nat": null,
    "stats": null,
    "wiki": null,
    "ig": null,
@@ -465,6 +491,7 @@
    "until": null,
    "loanFrom": null,
    "age": 18,
+   "nat": "Welsh",
    "stats": {
     "club": "Leeds United",
     "apps": 0,
@@ -483,6 +510,7 @@
    "until": null,
    "loanFrom": null,
    "age": null,
+   "nat": null,
    "stats": null,
    "wiki": null,
    "ig": null,
@@ -497,6 +525,7 @@
    "until": "30 June 2027",
    "loanFrom": null,
    "age": 27,
+   "nat": "Surinamese",
    "stats": {
     "club": "West Ham United",
     "apps": 21,
@@ -515,6 +544,7 @@
    "until": "30 June 2027",
    "loanFrom": null,
    "age": 25,
+   "nat": "Belgian",
    "stats": {
     "club": "Burnley",
     "apps": 19,
@@ -533,6 +563,7 @@
    "until": "30 June 2027",
    "loanFrom": null,
    "age": 29,
+   "nat": "Brazilian",
    "stats": {
     "club": "Torino",
     "apps": 13,
@@ -551,6 +582,7 @@
    "until": null,
    "loanFrom": null,
    "age": 23,
+   "nat": "Spanish",
    "stats": {
     "club": "Leeds United",
     "apps": 62,
@@ -569,6 +601,7 @@
    "until": "30 June 2027",
    "loanFrom": null,
    "age": 19,
+   "nat": "Scottish",
    "stats": {
     "club": "Northampton Town",
     "apps": 5,
@@ -587,6 +620,7 @@
    "until": "30 June 2027",
    "loanFrom": null,
    "age": 27,
+   "nat": "Belgian",
    "stats": {
     "club": "Hamburger SV",
     "apps": 11,
@@ -605,6 +639,7 @@
    "until": "30 June 2027",
    "loanFrom": null,
    "age": 23,
+   "nat": "Italian",
    "stats": {
     "club": "Fiorentina",
     "apps": 10,
@@ -616,7 +651,7 @@
   }
  ],
  "moves": [],
- "updated": "2026-12-28T15:40:20.962Z",
+ "updated": "2026-12-28T16:04:54.783Z",
  "seeded": false,
  "players": [
   {
@@ -630,6 +665,7 @@
     "Barcelona"
    ],
    "age": 23,
+   "nat": "Bosnian",
    "pos": "centre-back",
    "stats": {
     "club": "Leeds United",
@@ -651,7 +687,7 @@
      "Repeated on 5 days over 9 days"
     ]
    },
-   "heat": 1.79,
+   "heat": 1.78,
    "trend": "hotter",
    "days": [
     0,
@@ -731,6 +767,7 @@
     "Leicester City"
    ],
    "age": 18,
+   "nat": "English",
    "pos": "midfielder",
    "stats": {
     "club": "Leicester City",
@@ -750,7 +787,7 @@
      "2 original sources, strongest: Leicestershire Live"
     ]
    },
-   "heat": 1.44,
+   "heat": 1.43,
    "trend": "new",
    "days": [
     0,
@@ -799,6 +836,7 @@
     "Ajax"
    ],
    "age": 22,
+   "nat": "Israeli",
    "pos": "attacking midfielder, winger",
    "stats": {
     "club": "Ajax",
@@ -818,7 +856,7 @@
      "2 original sources, strongest: Sports Mole"
     ]
    },
-   "heat": 1.22,
+   "heat": 1.21,
    "trend": "new",
    "days": [
     0,
@@ -865,6 +903,7 @@
    "no": 15,
    "clubs": [],
    "age": 27,
+   "nat": "Slovenian",
    "pos": "centre-back, defensive midfielder",
    "stats": {
     "club": "Leeds United",
@@ -924,6 +963,7 @@
     "FC Köln"
    ],
    "age": 28,
+   "nat": "German",
    "pos": "forward",
    "stats": {
     "club": "Leeds United",
@@ -1014,6 +1054,7 @@
    "no": 44,
    "clubs": [],
    "age": 26,
+   "nat": "Bulgarian",
    "pos": "defensive midfielder",
    "stats": {
     "club": "Leeds United",
@@ -1041,8 +1082,8 @@
     0,
     0,
     0,
-    1,
-    1,
+    2,
+    0,
     0,
     0,
     0,
@@ -1079,6 +1120,7 @@
     "Viking"
    ],
    "age": 20,
+   "nat": "Norwegian",
    "pos": "midfielder",
    "stats": {
     "club": "Viking",
@@ -1124,66 +1166,8 @@
      "url": "https://motleedsnews.com/transfers/meet-leeds-united-target-tobias-moi-the-midfielder-with-the-same-agent-as-lamine-yamal",
      "source": "MOT Leeds News",
      "origin": "MOT Leeds News",
-     "date": "2026-12-28T08:30:51.000Z"
-    }
-   ]
-  },
-  {
-   "id": "lamine-yamal",
-   "name": "Lamine Yamal",
-   "done": null,
-   "dir": "in",
-   "no": null,
-   "clubs": [
-    "Barcelona"
-   ],
-   "age": 19,
-   "pos": "right winger",
-   "stats": {
-    "club": "Barcelona",
-    "apps": 116,
-    "goals": 42
-   },
-   "wiki": "https://en.wikipedia.org/wiki/Lamine_Yamal",
-   "verified": true,
-   "stage": "Interest",
-   "firm": [
-    "Barcelona"
-   ],
-   "cred": {
-    "score": 15,
-    "label": "Long shot",
-    "why": [
-     "1 original source, strongest: MOT Leeds News"
-    ]
-   },
-   "heat": 0.57,
-   "trend": "new",
-   "days": [
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    1
-   ],
-   "first": "2026-12-28T08:30:51.000Z",
-   "last": "2026-12-28T08:30:51.000Z",
-   "reports": [
-    {
-     "title": "Leeds want 'highly-rated' midfielder who has same agent as Lamine Yamal - report",
-     "url": "https://motleedsnews.com/transfers/meet-leeds-united-target-tobias-moi-the-midfielder-with-the-same-agent-as-lamine-yamal",
-     "source": "MOT Leeds News",
-     "origin": "MOT Leeds News",
-     "date": "2026-12-28T08:30:51.000Z"
+     "date": "2026-12-28T08:30:51.000Z",
+     "note": "This is about Tobias Moi"
     }
    ]
   },
@@ -1197,6 +1181,7 @@
     "VfB Stuttgart"
    ],
    "age": 22,
+   "nat": "Moroccan",
    "pos": "attacking midfielder",
    "stats": {
     "club": "VfB Stuttgart",
@@ -1227,8 +1212,8 @@
     0,
     2,
     0,
-    0,
     1,
+    0,
     0,
     0,
     0,
@@ -1271,6 +1256,7 @@
     "Manchester City"
    ],
    "age": 24,
+   "nat": "English",
    "pos": "goalkeeper",
    "stats": {
     "club": "Leeds United",
@@ -1289,7 +1275,7 @@
      "Only opinion or pundit talk, so scored low"
     ]
    },
-   "heat": 0.48,
+   "heat": 0.47,
    "trend": "hotter",
    "days": [
     0,
@@ -1298,8 +1284,8 @@
     0,
     0,
     0,
-    0,
     1,
+    0,
     0,
     0,
     0,
@@ -1330,81 +1316,6 @@
    ]
   },
   {
-   "id": "camilo-duran",
-   "name": "Camilo Durán",
-   "done": null,
-   "dir": "in",
-   "no": null,
-   "clubs": [
-    "Celtic"
-   ],
-   "age": 24,
-   "pos": "forward",
-   "stats": {
-    "club": "Celtic",
-    "apps": 19,
-    "goals": 13
-   },
-   "wiki": "https://en.wikipedia.org/wiki/Camilo_Dur%C3%A1n",
-   "verified": true,
-   "stage": "Interest",
-   "firm": [
-    "Celtic"
-   ],
-   "cred": {
-    "score": 63,
-    "label": "Credible",
-    "why": [
-     "3 original sources, strongest: Daily Mail",
-     "Repeated on 3 days over 25 days"
-    ]
-   },
-   "heat": 0.47,
-   "trend": "colder",
-   "days": [
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    1,
-    0,
-    0,
-    0,
-    1,
-    0,
-    0,
-    0
-   ],
-   "first": "2026-11-30T12:00:00.000Z",
-   "last": "2026-12-25T10:00:00.000Z",
-   "reports": [
-    {
-     "title": "‘Decisive’ conditions for Leeds to seal record-breaking deal for £30m striker - report",
-     "url": "https://motleedsnews.com/transfers/what-could-be-decisive-for-leeds-to-seal-record-breaking-camilo-duran-transfer-from-celtic",
-     "source": "MOT Leeds News",
-     "origin": "MOT Leeds News",
-     "date": "2026-12-25T10:00:00.000Z",
-     "note": "This is about Camilo Durán"
-    },
-    {
-     "title": "Leeds may now be tempted to sign summer targets they've already identified in January - report",
-     "url": "https://motleedsnews.com/transfers/leeds-may-want-to-trigger-early-bilal-el-khannouss-or-camilo-duran-transfer-for-special-feat",
-     "source": "MOT Leeds News",
-     "origin": "Daily Mail",
-     "date": "2026-12-21T12:00:00.000Z"
-    },
-    {
-     "title": "‘Finished’ £25m Elland Road player could leave in January",
-     "url": "https://www.sportsmole.co.uk/football/leeds-united/transfer-talk/news/finished-elland-roads-gbp25m-leeds-star-could-leave-in-january_610196.html",
-     "source": "Sports Mole",
-     "origin": "Sports Mole",
-     "date": "2026-11-30T12:00:00.000Z"
-    }
-   ]
-  },
-  {
    "id": "conor-gallagher",
    "name": "Conor Gallagher",
    "done": null,
@@ -1414,6 +1325,7 @@
     "Tottenham Hotspur"
    ],
    "age": 26,
+   "nat": "English",
    "pos": "midfielder",
    "stats": {
     "club": "Tottenham Hotspur",
@@ -1474,6 +1386,82 @@
    ]
   },
   {
+   "id": "camilo-duran",
+   "name": "Camilo Durán",
+   "done": null,
+   "dir": "in",
+   "no": null,
+   "clubs": [
+    "Celtic"
+   ],
+   "age": 24,
+   "nat": "Colombian",
+   "pos": "forward",
+   "stats": {
+    "club": "Celtic",
+    "apps": 19,
+    "goals": 13
+   },
+   "wiki": "https://en.wikipedia.org/wiki/Camilo_Dur%C3%A1n",
+   "verified": true,
+   "stage": "Interest",
+   "firm": [
+    "Celtic"
+   ],
+   "cred": {
+    "score": 63,
+    "label": "Credible",
+    "why": [
+     "3 original sources, strongest: Daily Mail",
+     "Repeated on 3 days over 25 days"
+    ]
+   },
+   "heat": 0.46,
+   "trend": "colder",
+   "days": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0
+   ],
+   "first": "2026-11-30T12:00:00.000Z",
+   "last": "2026-12-25T10:00:00.000Z",
+   "reports": [
+    {
+     "title": "‘Decisive’ conditions for Leeds to seal record-breaking deal for £30m striker - report",
+     "url": "https://motleedsnews.com/transfers/what-could-be-decisive-for-leeds-to-seal-record-breaking-camilo-duran-transfer-from-celtic",
+     "source": "MOT Leeds News",
+     "origin": "MOT Leeds News",
+     "date": "2026-12-25T10:00:00.000Z",
+     "note": "This is about Camilo Durán"
+    },
+    {
+     "title": "Leeds may now be tempted to sign summer targets they've already identified in January - report",
+     "url": "https://motleedsnews.com/transfers/leeds-may-want-to-trigger-early-bilal-el-khannouss-or-camilo-duran-transfer-for-special-feat",
+     "source": "MOT Leeds News",
+     "origin": "Daily Mail",
+     "date": "2026-12-21T12:00:00.000Z"
+    },
+    {
+     "title": "‘Finished’ £25m Elland Road player could leave in January",
+     "url": "https://www.sportsmole.co.uk/football/leeds-united/transfer-talk/news/finished-elland-roads-gbp25m-leeds-star-could-leave-in-january_610196.html",
+     "source": "Sports Mole",
+     "origin": "Sports Mole",
+     "date": "2026-11-30T12:00:00.000Z"
+    }
+   ]
+  },
+  {
    "id": "mateo-joseph",
    "name": "Mateo Joseph",
    "done": null,
@@ -1483,6 +1471,7 @@
     "Getafe"
    ],
    "age": 23,
+   "nat": "Spanish",
    "pos": "forward",
    "stats": {
     "club": "Leeds United",
@@ -1544,6 +1533,7 @@
     "Torino"
    ],
    "age": 29,
+   "nat": "Brazilian",
    "pos": "goalkeeper",
    "stats": {
     "club": "Torino",
@@ -1603,6 +1593,7 @@
     "Dinamo Zagreb"
    ],
    "age": 24,
+   "nat": "Croatian",
    "pos": "striker",
    "stats": {
     "club": "Dinamo Zagreb",
@@ -1662,6 +1653,7 @@
     "Angers"
    ],
    "age": 19,
+   "nat": "French",
    "pos": "forward",
    "stats": {
     "club": "Angers",
@@ -1721,6 +1713,7 @@
     "Brighton & Hove Albion"
    ],
    "age": 24,
+   "nat": "French",
    "pos": "striker, attacking midfielder",
    "stats": {
     "club": "Brighton & Hove Albion",
@@ -1783,6 +1776,7 @@
     "Sheffield United"
    ],
    "age": 29,
+   "nat": "Welsh",
    "pos": "right winger, right wing-back",
    "stats": {
     "club": "Leeds United",
@@ -1803,7 +1797,7 @@
      "Repeated on 3 days over 84 days"
     ]
    },
-   "heat": 0.19,
+   "heat": 0.18,
    "trend": "colder",
    "days": [
     0,
@@ -1858,6 +1852,7 @@
     "Trabzonspor"
    ],
    "age": 29,
+   "nat": "Brazilian",
    "pos": "forward",
    "stats": {
     "club": "Trabzonspor",
@@ -1919,6 +1914,7 @@
     "Burnley"
    ],
    "age": 25,
+   "nat": "Belgian",
    "pos": "wide midfielder",
    "stats": {
     "club": "Burnley",
@@ -1978,6 +1974,7 @@
     "Coventry City"
    ],
    "age": 25,
+   "nat": "English",
    "pos": "midfielder",
    "stats": {
     "club": "Coventry City",
@@ -2037,6 +2034,7 @@
     "FC Porto"
    ],
    "age": 29,
+   "nat": "Nigerian",
    "pos": "left-back",
    "stats": null,
    "wiki": "https://en.wikipedia.org/wiki/Zaidu_Sanusi",
@@ -2101,6 +2099,7 @@
     "Sunderland"
    ],
    "age": 26,
+   "nat": "Haitian",
    "pos": "striker",
    "stats": {
     "club": "Sunderland",
@@ -2168,6 +2167,7 @@
     "Eintracht Frankfurt"
    ],
    "age": 21,
+   "nat": "French",
    "pos": "left winger, attacking midfielder",
    "stats": {
     "club": "Leeds United",
@@ -2229,6 +2229,14 @@
    "category": "Matches"
   },
   {
+   "title": "ETHAN AMPADU INTERVIEW: Leeds United's inspirational captain on being his own harshest critic, upholding standards at Thorp Arch, why he got 'a bit too drunk' at their promotion parade - and his dream to emulate Billy Bremner",
+   "url": "https://www.dailymail.com/sport/football/article-16395947/ethan-ampadu-leeds-united-captain-interview.html?ns_mchannel=rss&ito=1490&ns_campaign=1490",
+   "source": "Daily Mail",
+   "origin": "Daily Mail",
+   "date": "2026-12-28T14:54:48.000Z",
+   "category": "Women and academy"
+  },
+  {
    "title": "Daniel Farke delivers instruction to Leeds United attackers ahead of ‘spicy’ Hull City clash",
    "url": "https://www.leeds-live.co.uk/sport/leeds-united/daniel-farke-delivers-instruction-leeds-35110924",
    "source": "Leeds Live",
@@ -2243,14 +2251,6 @@
    "origin": "MOT Leeds News",
    "date": "2026-12-28T12:58:56.000Z",
    "category": "Matches"
-  },
-  {
-   "title": "ETHAN AMPADU INTERVIEW: Leeds United's inspirational captain on being his own harshest critic, upholding standards at Thorp Arch, why he got 'a bit too drunk' at their promotion parade - and his dream to emulate Billy Bremner",
-   "url": "https://www.dailymail.com/sport/football/article-16395947/ethan-ampadu-leeds-united-captain-interview.html?ns_mchannel=rss&ito=1490&ns_campaign=1490",
-   "source": "Daily Mail",
-   "origin": "Daily Mail",
-   "date": "2026-12-28T12:08:48.000Z",
-   "category": "Women and academy"
   },
   {
    "title": "“Thirty per cent” - Daniel Farke’s brave Leeds United call in pre-Hull City press conference every word",
@@ -2341,7 +2341,7 @@
    "source": "MOT Leeds News",
    "origin": "talkSPORT",
    "date": "2026-12-28T08:00:00.000Z",
-   "category": "Players"
+   "category": "Other club news"
   },
   {
    "title": "Supercomputer predicts tight Leeds clash v Hull after Boxing Day events",
@@ -2622,7 +2622,8 @@
    "source": "Leeds Live",
    "origin": "Leeds Live",
    "date": "2026-12-26T18:56:59.000Z",
-   "category": "Manager and staff"
+   "category": "Matches",
+   "unsure": true
   },
   {
    "title": "Verdict: 0% Leeds strugglers must be dropped, Farke can't ignore what happened vs Aston Villa",
@@ -2630,7 +2631,8 @@
    "source": "MOT Leeds News",
    "origin": "MOT Leeds News",
    "date": "2026-12-26T18:30:00.000Z",
-   "category": "Matches"
+   "category": "Matches",
+   "unsure": true
   },
   {
    "title": "‘Reckless’ - Keith Hackett reacts to Aston Villa vs Leeds moment Stuart Pearce couldn’t believe",
@@ -2646,7 +2648,8 @@
    "source": "Sky Sports",
    "origin": "Sky Sports",
    "date": "2026-12-26T17:15:00.000Z",
-   "category": "Matches"
+   "category": "Matches",
+   "unsure": true
   },
   {
    "title": "View: Pearce right as ‘poor’ Leeds player just not good enough vs Aston Villa",
@@ -2662,7 +2665,8 @@
    "source": "BBC Sport",
    "origin": "BBC Sport",
    "date": "2026-12-26T16:28:27.000Z",
-   "category": "Players"
+   "category": "Matches",
+   "unsure": true
   },
   {
    "title": "The Match Ball: Aston Villa 2-0 Leeds United",
@@ -2670,7 +2674,8 @@
    "source": "The Square Ball",
    "origin": "The Square Ball",
    "date": "2026-12-26T16:25:00.000Z",
-   "category": "Matches"
+   "category": "Matches",
+   "unsure": true
   },
   {
    "title": "‘Heartbroken’ - Daniel Farke gives reaction to calamitous Ilia Gruev own goal in Leeds United defeat",
@@ -2678,7 +2683,8 @@
    "source": "Leeds Live",
    "origin": "Leeds Live",
    "date": "2026-12-26T16:04:33.000Z",
-   "category": "Manager and staff"
+   "category": "Matches",
+   "unsure": true
   },
   {
    "title": "'Never play blind passes' - 'Coach Dion' reacts to Gruev own goal",
@@ -2686,7 +2692,8 @@
    "source": "BBC Sport",
    "origin": "BBC Sport",
    "date": "2026-12-26T15:55:12.000Z",
-   "category": "Players"
+   "category": "Matches",
+   "unsure": true
   },
   {
    "title": "Daniel Farke admission on Leeds United defeat to Aston Villa with Ilia Gruev own goal take and reality",
@@ -2713,7 +2720,7 @@
    "category": "Matches"
   },
   {
-   "title": "Leeds latest: Farke on 'heartbreaking' Gruev error at Villa",
+   "title": "Leeds latest: Ampadu return 'big bonus' as Farke predicts spicy Hull clash",
    "url": "https://www.skysports.com/football/live-blog/11715/13353569/leeds-united-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
    "source": "Sky Sports",
    "origin": "Sky Sports",
@@ -2726,7 +2733,8 @@
    "source": "The Guardian",
    "origin": "The Guardian",
    "date": "2026-12-26T14:50:09.000Z",
-   "category": "Matches"
+   "category": "Matches",
+   "unsure": true
   },
   {
    "title": "Glenn Hoddle uses bizarre excuse for Leeds player after 'catastrophic' moment vs Aston Villa",
@@ -2742,7 +2750,8 @@
    "source": "The Guardian",
    "origin": "The Guardian",
    "date": "2026-12-26T14:49:08.000Z",
-   "category": "Matches"
+   "category": "Matches",
+   "unsure": true
   },
   {
    "title": "Verdict: Rooney unfortunately hits Leeds nail on head after what he saw vs Aston Villa",
@@ -2750,7 +2759,8 @@
    "source": "MOT Leeds News",
    "origin": "MOT Leeds News",
    "date": "2026-12-26T14:29:11.000Z",
-   "category": "Matches"
+   "category": "Matches",
+   "unsure": true
   },
   {
    "title": "Aston Villa 2 Leeds United 0: Ilia Gruev nightmare gifts Villa points in poor first-half showing",
@@ -2766,7 +2776,8 @@
    "source": "Leeds Live",
    "origin": "Leeds Live",
    "date": "2026-12-26T14:25:00.000Z",
-   "category": "Players"
+   "category": "Matches",
+   "unsure": true
   },
   {
    "title": "Lee Sobot’s Leeds United player ratings v Aston Villa with 3s and 4s in disappointing defeat, pair score 7/10",
@@ -2782,7 +2793,8 @@
    "source": "Leeds Live",
    "origin": "Leeds Live",
    "date": "2026-12-26T14:23:36.000Z",
-   "category": "Matches"
+   "category": "Matches",
+   "unsure": true
   },
   {
    "title": "View: 2/10 has nightmare, 7/10 deserved more - Leeds player ratings vs Aston Villa",
@@ -3083,7 +3095,8 @@
    "source": "The Guardian",
    "origin": "The Guardian",
    "date": "2026-12-25T08:00:48.000Z",
-   "category": "Premier League"
+   "category": "Premier League",
+   "unsure": true
   },
   {
    "title": "Leeds fans' Christmas list - Proven striker to join in early January & Elland Rd record preserved",
@@ -3446,7 +3459,7 @@
    "auto": true,
    "status": "ok",
    "count": 2,
-   "lastOk": "2026-12-28T15:40:20.962Z",
+   "lastOk": "2026-12-28T16:04:54.783Z",
    "rating": 1,
    "change": 0,
    "judged": 0,
@@ -3461,7 +3474,7 @@
    "auto": true,
    "status": "ok",
    "count": 19,
-   "lastOk": "2026-12-28T15:40:20.962Z",
+   "lastOk": "2026-12-28T16:04:54.783Z",
    "rating": 0.85,
    "change": 0,
    "judged": 0,
@@ -3476,7 +3489,7 @@
    "auto": true,
    "status": "ok",
    "count": 15,
-   "lastOk": "2026-12-28T15:40:20.962Z",
+   "lastOk": "2026-12-28T16:04:54.783Z",
    "rating": 0.75,
    "change": 0,
    "judged": 0,
@@ -3491,7 +3504,7 @@
    "auto": true,
    "status": "ok",
    "count": 10,
-   "lastOk": "2026-12-28T15:40:20.962Z",
+   "lastOk": "2026-12-28T16:04:54.783Z",
    "rating": 0.5,
    "change": 0,
    "judged": 0,
@@ -3506,12 +3519,12 @@
    "auto": true,
    "status": "ok",
    "count": 85,
-   "lastOk": "2026-12-28T15:40:20.962Z",
+   "lastOk": "2026-12-28T16:04:54.783Z",
    "rating": 0.26666666666666666,
    "change": -3,
    "judged": 0,
    "right": 0,
-   "headlines": 16,
+   "headlines": 14,
    "misleading": 2,
    "lost": 3
   },
@@ -3523,8 +3536,8 @@
    "reliability": 0.35,
    "auto": true,
    "status": "ok",
-   "count": 130,
-   "lastOk": "2026-12-28T15:40:20.962Z",
+   "count": 132,
+   "lastOk": "2026-12-28T16:04:54.783Z",
    "rating": 0.35,
    "change": 0,
    "judged": 0,
@@ -3539,7 +3552,7 @@
    "auto": true,
    "status": "ok",
    "count": 16,
-   "lastOk": "2026-12-28T15:40:20.962Z",
+   "lastOk": "2026-12-28T16:04:54.783Z",
    "rating": 0.9,
    "change": 0,
    "judged": 0,
@@ -3553,8 +3566,8 @@
    "reliability": 0.88,
    "auto": true,
    "status": "ok",
-   "count": 7,
-   "lastOk": "2026-12-28T15:40:20.962Z",
+   "count": 6,
+   "lastOk": "2026-12-28T16:04:54.783Z",
    "rating": 0.88,
    "change": 0,
    "judged": 0,
@@ -3569,7 +3582,7 @@
    "auto": true,
    "status": "ok",
    "count": 20,
-   "lastOk": "2026-12-28T15:40:20.962Z",
+   "lastOk": "2026-12-28T16:04:54.783Z",
    "rating": 0.85,
    "change": 0,
    "judged": 0,
@@ -3584,7 +3597,7 @@
    "auto": true,
    "status": "ok",
    "count": 25,
-   "lastOk": "2026-12-28T15:40:20.962Z",
+   "lastOk": "2026-12-28T16:04:54.783Z",
    "rating": 0.6,
    "change": 0,
    "judged": 0,
@@ -3599,7 +3612,7 @@
    "auto": true,
    "status": "ok",
    "count": 100,
-   "lastOk": "2026-12-28T15:40:20.962Z",
+   "lastOk": "2026-12-28T16:04:54.783Z",
    "rating": 0.9,
    "change": 0,
    "judged": 0,
@@ -3614,7 +3627,7 @@
    "auto": true,
    "status": "ok",
    "count": 2,
-   "lastOk": "2026-12-28T15:40:20.962Z",
+   "lastOk": "2026-12-28T16:04:54.783Z",
    "rating": 0.85,
    "change": 0,
    "judged": 0,
@@ -3629,7 +3642,7 @@
    "auto": true,
    "status": "ok",
    "count": 23,
-   "lastOk": "2026-12-28T15:40:20.962Z",
+   "lastOk": "2026-12-28T16:04:54.783Z",
    "rating": 0.9,
    "change": 0,
    "judged": 0,
@@ -3644,7 +3657,7 @@
    "auto": true,
    "status": "ok",
    "count": 10,
-   "lastOk": "2026-12-28T15:40:20.962Z",
+   "lastOk": "2026-12-28T16:04:54.783Z",
    "rating": 0.7,
    "change": 0,
    "judged": 0,
@@ -3659,7 +3672,7 @@
    "auto": true,
    "status": "ok",
    "count": 10,
-   "lastOk": "2026-12-28T15:40:20.962Z",
+   "lastOk": "2026-12-28T16:04:54.783Z",
    "rating": 0.8,
    "change": 0,
    "judged": 0,
@@ -3674,7 +3687,7 @@
    "auto": true,
    "status": "ok",
    "count": 100,
-   "lastOk": "2026-12-28T15:40:20.962Z",
+   "lastOk": "2026-12-28T16:04:54.783Z",
    "rating": 0.55,
    "change": 0,
    "judged": 0,
@@ -3689,7 +3702,7 @@
    "auto": true,
    "status": "ok",
    "count": 50,
-   "lastOk": "2026-12-28T15:40:20.962Z",
+   "lastOk": "2026-12-28T16:04:54.783Z",
    "rating": 0.6,
    "change": 0,
    "judged": 0,
@@ -4248,7 +4261,7 @@
     }
    ]
   },
-  "checked": "2026-12-28T15:40:20.962Z",
+  "checked": "2026-12-28T16:04:54.783Z",
   "tvAt": "2026-12-28T15:40:20.962Z",
   "officials": {
    "referee": "Tom Bramall",
@@ -5372,7 +5385,7 @@
     ]
    }
   ],
-  "at": "2026-12-28T15:40:20.962Z",
+  "at": "2026-12-28T16:04:54.783Z",
   "week": {
    "no": 18,
    "matches": [
@@ -5857,6 +5870,7 @@
     "until": "30 June 2027",
     "id": "harry-gray",
     "age": 18,
+    "nat": "English",
     "stats": {
      "club": "Sheffield Wednesday",
      "apps": 15,
@@ -5871,6 +5885,7 @@
     "until": "30 June 2027",
     "id": "charlie-crew",
     "age": 20,
+    "nat": "Welsh",
     "stats": {
      "club": "Walsall",
      "apps": 19,
@@ -5891,6 +5906,7 @@
     "until": "30 June 2027",
     "id": "joel-piroe",
     "age": 27,
+    "nat": "Surinamese",
     "stats": {
      "club": "West Ham United",
      "apps": 21,
@@ -5905,6 +5921,7 @@
     "until": "30 June 2027",
     "id": "sebastiaan-bornauw",
     "age": 27,
+    "nat": "Belgian",
     "stats": {
      "club": "Hamburger SV",
      "apps": 11,
@@ -5919,6 +5936,7 @@
     "until": "30 June 2027",
     "id": "lucas-perri",
     "age": 29,
+    "nat": "Brazilian",
     "stats": {
      "club": "Torino",
      "apps": 13,
@@ -5933,6 +5951,7 @@
     "until": "30 June 2027",
     "id": "sam-chambers",
     "age": 19,
+    "nat": "Scottish",
     "stats": {
      "club": "Northampton Town",
      "apps": 5,
@@ -5947,6 +5966,7 @@
     "until": "30 June 2027",
     "id": "wilfried-gnonto",
     "age": 23,
+    "nat": "Italian",
     "stats": {
      "club": "Fiorentina",
      "apps": 10,
@@ -5961,6 +5981,7 @@
     "until": "30 June 2027",
     "id": "largie-ramazani",
     "age": 25,
+    "nat": "Belgian",
     "stats": {
      "club": "Burnley",
      "apps": 19,
@@ -5981,7 +6002,7 @@
     "until": "8 January 2027"
    }
   ],
-  "at": "2026-12-28T15:40:20.962Z"
+  "at": "2026-12-28T16:04:54.783Z"
  },
  "window": {
   "name": "January 2027",
@@ -6035,7 +6056,7 @@
     "name": "MOT Leeds News",
     "right": 0,
     "judged": 0,
-    "open": 7,
+    "open": 6,
     "rating": 27
    },
    {
@@ -6126,12 +6147,12 @@
   "verdicts": []
  },
  "brief": {
-  "at": "2026-12-28T14:40:41.470Z",
-  "overall": "Leeds United are linked with several new signings ahead of the January window while facing questions over player departures.",
+  "at": "2026-12-28T16:05:52.799Z",
+  "overall": null,
   "points": [
    {
     "topic": "Transfers",
-    "text": "Reports suggest Leeds are in the race to sign Leicester City teenager Louis Page.",
+    "text": "Leeds United are reportedly in the race to sign Leicester City teenager Louis Page.",
     "from": [
      {
       "title": "Leeds United transfer news: Whites 'prepare move' for Leicester City youngster",
@@ -6147,7 +6168,7 @@
    },
    {
     "topic": "Transfers",
-    "text": "Leeds have been reported to join the hunt for Ajax winger Oscar Gloukh.",
+    "text": "Reports suggest Leeds are interested in Ajax winger Oscar Gloukh.",
     "from": [
      {
       "title": "Leeds United transfer news: Whites join 'eight-team race' for Ajax sensation",
@@ -6163,7 +6184,7 @@
    },
    {
     "topic": "Transfers",
-    "text": "Reports indicate Leeds are interested in Viking FK midfielder Tobias Moi.",
+    "text": "Leeds United are reportedly linked with Viking FK midfielder Tobias Moi.",
     "from": [
      {
       "title": "Leeds want 'highly-rated' midfielder who has same agent as Lamine Yamal - report",
@@ -6173,43 +6194,22 @@
     ]
    },
    {
-    "topic": "Transfers",
-    "text": "There are reports regarding Jaka Bijol's future, though there is no plan for him to leave the club.",
+    "topic": "Manager",
+    "text": "Daniel Farke has expressed a desire to welcome quality players to the squad during the January transfer window.",
     "from": [
      {
-      "title": "Leeds sources share how ‘enormous bid’ could tempt sale of 2025 arrival - report",
-      "url": "https://motleedsnews.com/transfers/what-leeds-united-sources-have-said-as-enormous-bid-update-drops-on-jaka-bijol",
+      "title": "Leeds have green light to open talks for new January signing, bid ready - report",
+      "url": "https://motleedsnews.com/transfers/leeds-united-prepare-move-for-teenage-sensation-louis-page-as-leicesters-sale-stance-emerges",
       "source": "MOT Leeds News"
      },
-     {
-      "title": "Leeds United transfer news: Jaka Bijol stance 'revealed' amid Man Utd links",
-      "url": "https://www.sportsmole.co.uk/football/leeds-united/transfer-talk/news/enormous-bid-leeds-reveal-bijol-stance-amid-man-utd-links_611946.html",
-      "source": "Sports Mole"
-     }
-    ]
-   },
-   {
-    "topic": "Manager",
-    "text": "Daniel Farke has commented on the club's defeat to Aston Villa and the upcoming transfer window.",
-    "from": [
      {
       "title": "‘I'd love to have…’ - Farke makes transfer admission post-Leeds loss vs Aston Villa",
       "url": "https://motleedsnews.com/transfers/what-daniel-farkes-latest-january-transfer-admission-means-for-leeds-united",
       "source": "MOT Leeds News"
-     },
-     {
-      "title": "What Daniel Farke said on Ilia Gruev own goal, Leeds United defeat and transfers",
-      "url": "https://www.leeds-live.co.uk/sport/leeds-united/daniel-farke-live-leeds-united-35099140",
-      "source": "Leeds Live"
-     },
-     {
-      "title": "‘Heartbroken’ - Daniel Farke gives reaction to calamitous Ilia Gruev own goal in Leeds United defeat",
-      "url": "https://www.leeds-live.co.uk/sport/leeds-united/heartbroken-daniel-farke-gives-reaction-35107135",
-      "source": "Leeds Live"
      }
     ]
    }
   ],
-  "stories": 21
+  "stories": 18
  }
 }
