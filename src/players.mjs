@@ -7,7 +7,7 @@ const PEOPLE = Object.fromEntries(`England English|Scotland Scottish|Wales Welsh
 const WORDS = new Set(Object.values(PEOPLE).map(w => w.toLowerCase()));
 // His senior country first, as players can be born in one and play for another. Then the opening line, then a youth team.
 function nationality(raw, text) {
-  const rows = []; for (let n = 1; raw['nationalteam' + n] !== undefined && n < 20; n++) { const t = strip(raw['nationalteam' + n]).replace(/\s*\(.*?\)/g, '').replace(/ national (?:football|soccer) team.*/i, '').trim(); if (t) rows.push(t); }
+  const rows = []; for (let n = 1; n < 20; n++) { const t = strip(raw['national_team' + n] || raw['nationalteam' + n] || '').replace(/\s*\(.*?\)/g, '').replace(/ national (?:football|soccer) team.*/i, '').trim(); if (t) rows.push(t); }
   const youth = t => /\bU-?\d\d\b|\bunder-?\s?\d\d\b|\bOlympic|\b[BC]$|\bXI\b|futsal/i.test(t), senior = rows.filter(t => !youth(t)).at(-1); if (PEOPLE[senior?.toLowerCase()]) return PEOPLE[senior.toLowerCase()];
   const lead = strip(text.slice(text.search(/\n'''/) + 1).slice(0, 4000)).match(/\b(?:is|was) an? ((?:[\p{Lu}][\p{L}-]+ ?){1,3})(?:former |retired )?(?:international )?(?:professional |association )?(?:foot|soccer)/u)?.[1].trim();
   if (lead && WORDS.has(lead.toLowerCase())) return lead;

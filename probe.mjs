@@ -1,3 +1,3 @@
-import { wikiApi } from './src/players.mjs';
-const q = await wikiApi({ titles: 'Ethan Ampadu|Tarik Muharemović|Mika Biereth|Joël Piroe|Jayden Lienou|Sam Chambers (footballer, born 2007)|Wilson Isidor', rvsection: '0' });
-for (const p of q.pages) { const t = p.revisions?.[0].slots.main.content || ''; console.log('P| ' + p.title + ' ## ' + (t.match(/[^\n]*national[^\n]{0,160}/gi) || []).map(x => x.slice(-260)).join(' ~ ').slice(0, 1300)); }
+import { readFileSync } from 'node:fs'; import { lookupPages } from './src/players.mjs';
+const s = JSON.parse(readFileSync('data/state.json')), want = Object.values(s.players).filter(p => p.wiki).map(p => decodeURIComponent(p.wiki.split('/wiki/')[1]).replace(/_/g, ' ')), got = await lookupPages(want);
+console.log('P| ' + want.map(w => (got.get(w)?.name || w) + ': ' + got.get(w)?.nat).join(' ; '));
