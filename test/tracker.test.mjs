@@ -161,3 +161,10 @@ test('a match opponent is not a buying club, and real links still count', () => 
   assert.equal(c('Sheffield United eye another Leeds player to reunite with Phillips & Bamford - report'), 'Sheffield United'); assert.equal(c('Leeds beat Sunderland as James scores twice'), null);
   assert.equal(c('What Leeds United need to know about Ramazani deal', ['Burnley hold an option to buy Ramazani in the summer.']), 'Burnley');
 });
+
+test('nationality: the country he plays for, not where he was born', () => {
+  const nat = (teams, lead) => parseInfobox(`{{Infobox football biography\n| birth_date = {{birth date and age|2003|1|1}}\n${teams.map((t, i) => `| national_team${i + 1} = ${t}`).join('\n')}\n}}\n'''A Player''' (born 1 January 2003) is ${lead} who plays for [[Leeds United]].`).nat;
+  assert.equal(nat(['[[Slovenia national under-19 football team|Slovenia U19]]', '[[Bosnia and Herzegovina national football team|Bosnia and Herzegovina]]'], 'a [[Slovenians|Slovenian]] professional [[Association football|footballer]]'), 'Bosnian');
+  assert.equal(nat(['[[England national under-21 football team|England U21]]'], 'an English professional footballer'), 'English');
+  assert.equal(nat([], 'a Northern Irish professional footballer'), 'Northern Irish'); assert.equal(nat(['Norway U21'], 'a professional footballer'), 'Norwegian'); assert.equal(nat([], 'a professional footballer'), null);
+});

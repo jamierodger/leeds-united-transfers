@@ -57,7 +57,7 @@ export function seasonView(state, now) {
   const deals = (state.season?.deals || []).map(({ page, ...d }) => ({ ...d, by: 'Wikipedia' }));
   // Deals the tracker confirmed itself, until the season page catches up.
   for (const m of state.moves || []) { const type = KIND[m.type]; if (new Date(m.date) > new Date(+season(now).dash.slice(0, 4), 5, 1) && !deals.some(d => norm(d.name) === norm(m.name) && (d.type === type || (type === 'in' && d.type === 'loan-in')) && Math.abs(new Date(d.date) - new Date(m.date)) < 45 * DAY)) deals.push({ name: m.name, type, club: m.club, fee: null, date: m.date, until: null, url: null, by: m.by.join(' and ') }); }
-  const info = n => { const id = state.lookups?.[norm(n)]?.id, p = id && state.players?.[id]; return p ? { id, age: ageOn(p.dob, now), stats: p.stats || null, wiki: p.wiki || null } : {}; };
+  const info = n => { const id = state.lookups?.[norm(n)]?.id, p = id && state.players?.[id]; return p ? { id, age: ageOn(p.dob, now), nat: p.nat || null, stats: p.stats || null, wiki: p.wiki || null } : {}; };
   const loans = loansOut(state, now).map(d => ({ name: d.name, pos: d.pos, club: d.club, until: d.until, ...info(d.name) }));
   return { deals: deals.sort((a, b) => b.date.localeCompare(a.date)), loans, at: state.season?.at ? new Date(state.season.at).toISOString() : null };
 }
