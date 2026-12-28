@@ -4,23 +4,33 @@ import { reliability, squadNo, norm, isContract } from './extract.mjs';
 import { ageOn } from './players.mjs';
 import { instagramFor } from './socials.mjs';
 const DAY = 864e5, HALF = 3 * DAY;
-const weight = r => reliability(r.origin) * (r.origin === r.source ? 1 : 0.92) * (r.opinion ? 0.3 : 1);
-export function credibility(reports) {
+// Opinion, pundit chat and "what if" pieces count for little. "Report" with no source named counts for less than a named one.
+const KIND = { opinion: 0.3, chat: 0.35, if: 0.35 };
+const weight = r => reliability(r.origin) * (r.origin === r.source ? 1 : 0.92) * (KIND[r.kind] ?? (r.opinion ? 0.3 : 1)) * (r.vague ? 0.8 : 1);
+// Old news fades: full strength for three weeks, then half as strong every 45 days.
+const aged = (r, now) => now ? 0.5 ** (Math.max(0, (now - new Date(r.date)) / DAY - 21) / 45) : 1;
+const talk = r => r.opinion || r.kind === 'chat' || r.kind === 'if';
+export function credibility(reports, now) {
   if (reports.some(r => r.stage === 'Confirmed')) return { score: 100, label: 'Confirmed', why: ['Announced by the club'] };
   const doneBy = [...new Set(reports.filter(r => r.done && reliability(r.origin) >= 0.7).map(r => r.origin))];
   if (doneBy.length > 1) return { score: 95, label: 'Near certain', why: [`Reported as done by ${doneBy.slice(0, 3).join(' and ')}`] };
-  const best = new Map(); for (const r of reports) best.set(r.origin, Math.max(best.get(r.origin) || 0, weight(r)));
+  const best = new Map(); for (const r of reports) best.set(r.origin, Math.max(best.get(r.origin) || 0, weight(r) * aged(r, now)));
   let miss = 1; for (const w of best.values()) miss *= 1 - 0.7 * w;
   let s = 100 * (1 - miss);
   const days = new Set(reports.map(r => r.date.slice(0, 10))), ts = reports.map(r => +new Date(r.date)), span = (Math.max(...ts) - Math.min(...ts)) / DAY;
   const top = [...best].sort((a, b) => b[1] - a[1])[0], why = [`${best.size} original source${best.size > 1 ? 's' : ''}, strongest: ${top[0]}`];
   if (days.size >= 3 && span >= 7) { s += 6; why.push(`Repeated on ${days.size} days over ${Math.round(span)} days`); }
   const latest = [...reports].sort((a, b) => b.date.localeCompare(a.date)), recent = latest.filter(r => +new Date(latest[0].date) - new Date(r.date) < 14 * DAY);
-  const adv = recent.find(r => ['Medical', 'Deal agreed'].includes(r.stage)); if (adv) { s += 10; why.push(`Reported stage: ${adv.stage.toLowerCase()}`); }
-  if (recent.some(r => r.denied)) { s *= 0.55; why.push('Someone involved has denied or played it down'); }
-  if (reports.every(r => r.opinion)) why.push('Opinion pieces only, so scored low');
+  const adv = recent.find(r => !r.denied && !talk(r) && ['Medical', 'Deal agreed'].includes(r.stage)); if (adv) { s += 10; why.push(`Reported stage: ${adv.stage.toLowerCase()}`); }
+  // Shut down: the last solid word is that he is staying put or going elsewhere. Anything newer that says otherwise reopens it.
+  const shut = latest.find(r => r.denied && !talk(r)), after = shut ? latest.filter(r => r.date > shut.date && !r.denied && !talk(r) && reliability(r.origin) >= reliability(shut.origin)) : [];
+  const over = shut && !after.length && ['staying', 'elsewhere'].includes(shut.why) && recent.includes(shut);
+  if (over) { s = Math.min(s * 0.25, 12); why.push(shut.why === 'staying' ? `${shut.origin} says he is staying where he is` : `${shut.origin} says he is going to another club`); }
+  else if (shut && recent.includes(shut)) { const no = ['no-plan', 'not-for-sale'].includes(shut.why); s *= no ? 0.3 : 0.55; why.push(no ? `${shut.origin} reports no plan for this to happen` : 'Someone involved has denied or played it down'); }
+  if (reports.every(talk)) why.push('Only opinion or pundit talk, so scored low');
+  else if (now && now - new Date(latest[0].date) > 21 * DAY) why.push('Nothing new for over three weeks, so the score is fading');
   s = Math.round(Math.max(3, Math.min(95, s)));
-  return { score: s, label: s < 25 ? 'Long shot' : s < 45 ? 'Rumour' : s < 65 ? 'Credible' : s < 85 ? 'Strong' : 'Near certain', why };
+  return { score: s, label: over ? 'Looks over' : s < 25 ? 'Long shot' : s < 45 ? 'Rumour' : s < 65 ? 'Credible' : s < 85 ? 'Strong' : 'Near certain', why };
 }
 export function heat(reports, now) {
   const seen = new Map(); for (const r of reports) { const k = r.source + r.origin + r.date.slice(0, 10); if (!seen.has(k)) seen.set(k, r); }
@@ -44,11 +54,11 @@ export function build(state, now) {
     const order = ['Confirmed', 'Reported done', 'Medical', 'Deal agreed', 'Bid', 'Contract talks', 'Talks', 'Interest'], recent = reps.filter(r => new Date(reps[0].date) - new Date(r.date) < 14 * DAY);
     return { id, name: info.name, done, dir: reps[0].dir, no: reps[0].dir !== 'in' ? squadNo(info.name) : null, ...(reps[0].dir === 'stay' && { loanFrom: reps[0].club }), clubs: reps[0].dir === 'in' && info.club && !/^Leeds/i.test(info.club) ? [info.club] : Object.entries(tally).sort((a, b) => b[1] - a[1]).slice(0, 2).map(x => x[0]),
       age: ageOn(info.dob, now), pos: info.pos || null, stats: info.stats || null, wiki: info.wiki || null, verified: !!info.wiki || !!info.known,
-      stage: order.find(s => (recent.some(r => !r.opinion) ? recent.filter(r => !r.opinion) : recent).some(r => r.stage === s)),
-      firm: reps[0].dir === 'in' && info.club && !/^Leeds/i.test(info.club) ? [info.club] : [...new Set(reps.filter(r => r.club && !r.opinion).map(r => r.club))].slice(0, 3), cred: credibility(reps), ...heat(reps, now), first: reps.at(-1).date, last: reps[0].date,
-      reports: reps.map(({ title, url, source, origin, date }) => ({ title, url, source, origin, date })) };
+      stage: order.find(s => (recent.some(r => !talk(r)) ? recent.filter(r => !talk(r)) : recent).some(r => r.stage === s)),
+      firm: reps[0].dir === 'in' && info.club && !/^Leeds/i.test(info.club) ? [info.club] : [...new Set(reps.filter(r => r.club && !talk(r)).map(r => r.club))].slice(0, 3), cred: credibility(reps, now), ...heat(reps, now), first: reps.at(-1).date, last: reps[0].date,
+      reports: reps.map(({ title, url, source, origin, date, note, kind }) => ({ title, url, source, origin, date, ...(note && { note }), ...(kind && kind !== 'report' && { kind }) })) };
   }).filter(Boolean).sort((a, b) => b.heat - a.heat);
-  const news = state.reports.filter(r => !r.players.length || isContract(r)).sort((a, b) => b.date.localeCompare(a.date)).slice(0, 150).map(({ title, url, source, origin, date, category, players }) => ({ title, url, source, origin, date, category, ...(isContract({ title, url }) && { contract: true }), ...(players.length && { who: players.map(p => p.id) }) }));
+  const news = state.reports.filter(r => !r.players.length || isContract(r)).sort((a, b) => b.date.localeCompare(a.date)).slice(0, 150).map(({ title, url, source, origin, date, category, players, about, note, unsure }) => ({ title, url, source, origin, date, category, ...(note && { note }), ...(unsure && { unsure: true }), ...(isContract({ title, url }) && { contract: true }), ...((players.length || about?.length) && { who: [...players.map(p => p.id), ...(about || [])] }) }));
   const squad = Object.entries(state.book || {}).filter(([, e]) => e.status !== 'left').map(([k, e]) => { const i = state.players[e.id] || Object.values(state.players).find(p => norm(p.name) === k) || {};
     return { name: e.name, no: e.status === 'here' ? e.no : null, pos: e.pos, out: e.status === 'loan-out', club: e.club, until: e.until, loanFrom: e.loanFrom, age: ageOn(i.dob, now), stats: i.stats || null, wiki: i.wiki || null, ig: instagramFor(e, state, now), link: players.find(p => norm(p.name) === norm(i.name || e.name))?.id || null }; })
     .sort((a, b) => (a.no ?? 999) - (b.no ?? 999) || a.name.localeCompare(b.name));

@@ -1,6 +1,6 @@
 // Learning from each run: (1) how often each outlet turns out right, (2) outlets it had not heard of before.
 import { counts, lastClosed } from './window.mjs';
-import { norm, slug, reliability, baseReliability, setLearned, setFound, isKnownOutlet, looksLikeOutlet } from './extract.mjs';
+import { norm, slug, reliability, baseReliability, setLearned, setHonesty, headlinePenalty, setFound, isKnownOutlet, looksLikeOutlet } from './extract.mjs';
 const DAY = 864e5, EXPECT = { Medical: 0.9, 'Deal agreed': 0.9, Bid: 0.5, Talks: 0.4 }; // how often a claim at this stage should come true
 const TYPE = { joined: 'in', left: 'out', loaned: 'out' };
 
@@ -26,6 +26,11 @@ export function learnResults(state, now) {
   for (const [k, t] of Object.entries(S)) if (now - t > 200 * DAY) delete S[k];
   setLearned(Object.fromEntries(Object.entries(T).map(([o, t]) => [o, Math.max(-0.15, Math.min(0.15, t.delta / (t.n + 8)))])));
 }
+// (3) How often a site's transfer headlines match what the story says. Only counted when there was text to compare.
+export function noteHeadline(state, source, bad) { const h = (state.honesty ??= {})[source] ??= { n: 0, bad: 0 }; h.n++; if (bad) h.bad++; if (h.n > 200) { h.n /= 2; h.bad /= 2; } }
+export const useHonesty = state => setHonesty(state.honesty ??= {});
+// (4) Topics: the owner's corrections, and headlines where the AI reader and the word model agreed. Newest 400 kept.
+export function learnTopic(state, l) { const L = state.lessons ??= [], i = L.findIndex(x => x.title === l.title); if (i >= 0) { if (L[i].by === 'owner' && l.by !== 'owner') return; L.splice(i, 1); } L.unshift(l); const ai = L.filter(x => x.by !== 'owner').slice(0, 400); state.lessons = [...L.filter(x => x.by === 'owner'), ...ai]; }
 const CREDIT = /(?:[Aa]ccording to|[Aa]s per|[Rr]eported by|[Vv]ia|[Rr]eports? (?:from|in|by)|[Cc]laims? (?:from|by)|[Ss]peaking to)\s+(?:the\s+)?(?:(?:German|French|Spanish|Italian|Portuguese|Dutch|Turkish|Belgian|Brazilian|British|Danish|Swedish|Austrian)\s+)?(?:(?:transfer|football|sports|media|news)\s+)*(?:(?:newspaper|outlet|publication|website|journalist|insider|reporter|expert|paper|broadcaster)\s+)?(\p{Lu}[\p{L}\d'’&-]+(?:\s+\p{Lu}[\p{L}\d'’&-]+){0,2})/gu;
 export function spotOutlets(state, item, now) {
   const F = state.found ??= {}, names = new Set([...[item.title, item.desc, item.body.slice(0, 2500)].join('. ').matchAll(CREDIT)].map(m => m[1].replace(/[’']s$/, '')));
@@ -41,4 +46,4 @@ export function useFoundOutlets(state, now) {
   for (const [k, e] of Object.entries(state.found ??= {})) { if (now - e.last > 120 * DAY) delete state.found[k]; else e.active = e.seen >= 3 && e.days.length >= 2; }
   setFound(Object.values(state.found).filter(e => e.active).map(e => e.name));
 }
-export const sourceNotes = (state, name) => { const t = state.track?.[name], b = baseReliability(name), r = reliability(name); return { rating: r, change: Math.round(r * 100) - Math.round(b * 100), judged: t?.n || 0, right: t?.right || 0 }; };
+export const sourceNotes = (state, name) => { const t = state.track?.[name], b = baseReliability(name), r = reliability(name); return { rating: r, change: Math.round(r * 100) - Math.round(b * 100), judged: t?.n || 0, right: t?.right || 0, ...((h => h?.n >= 10 && { headlines: Math.round(h.n), misleading: Math.round(h.bad), lost: Math.round(headlinePenalty(name) * 100) })(state.honesty?.[name])) }; };
