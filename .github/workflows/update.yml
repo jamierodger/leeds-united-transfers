@@ -26,6 +26,8 @@ jobs:
         run: node --test
       - if: steps.due.outputs.go == 'yes'
         run: node src/collect.mjs
+        env:
+          YOUTUBE_KEY: ${{ secrets.YOUTUBE_KEY }}   # finds match highlights. Without it, only the hand-picked list is used
       - name: Save the results
         if: steps.due.outputs.go == 'yes'
         run: |

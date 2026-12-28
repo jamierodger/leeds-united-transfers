@@ -35,7 +35,7 @@ test('nickname: kept until changed, one each, moved with a code, and forgotten o
   assert.equal((await go('name', { voter: id(2), name: 'marching-ON' })).status, 409); const b = await go('name', { voter: id(1), name: 'Marcher' }); assert.equal(b.name, 'Marcher'); assert.equal(b.code, undefined); assert.equal((await go('name', { voter: id(2), name: 'Marching On' })).status, 200);
   const r = await go('restore', { code: a.code.toLowerCase().replace(/-/g, ' ') }); assert.equal(r.voter, id(1)); assert.deepEqual((await go('me', { voter: r.voter })).picks.score, { '2026-12-29-hull-city': '2-1' });
   assert.equal((await go('restore', { code: 'AAAA-AAAA-AAAA' })).status, 404); assert.equal((await go('restore', { code: 'AAAA' })).status, 400); assert.equal(tidyCode('oil1'), '0111');
-  const c = await go('code', { voter: id(1) }); assert.equal((await go('restore', { code: a.code })).status, 404); assert.equal((await go('restore', { code: c.code })).voter, id(1)); assert.equal((await go('code', { voter: id(5) })).status, 404);
+  const c = await go('code', { voter: id(1) }); assert.equal((await go('restore', { code: a.code })).status, 404); assert.equal((await go('restore', { code: c.code })).voter, id(1)); assert.equal((await go('code', { voter: 'x' })).status, 400);
   assert.ok(!JSON.stringify([await go('table'), await names(env)]).includes(id(1))); // the device number is private
   await go('forget', { voter: id(1) }); assert.deepEqual(await go('me', { voter: id(1) }), { status: 200, name: null, removed: false });
   for (const [p, x, h] of [['name', { voter: 'x', name: 'Bob' }], ['me', {}], ['name', [1]]]) assert.equal((await go(p, x, undefined, h)).status, 400);
@@ -55,3 +55,23 @@ test('nickname: rude, copied and odd names are turned away, ordinary ones are no
   assert.equal(keyOf('Zoë-B'), 'zoeb'); assert.ok(!rude('Leeds till I die')); assert.ok(!/fuck|cunt(?!horpe)/i.test(readFileSync(new URL('../worker/names.js', import.meta.url), 'utf8')));
 });
 test('votes: still work when the league does not', async () => { const { env, pick } = setup(); env.LEAGUE = { idFromName: x => x, get: () => ({ fetch: async () => { throw new Error('down'); } }) }; const r = await pick(1, '2-1'); assert.equal(r.status, 200); assert.deepEqual((await r.json()).score, { '2-1': 1 }); });
+
+test('devices: one code keeps settings, nickname and picks in step, with or without a nickname', async () => {
+  const { go, pick } = setup(), set = { size: 'large', theme: 'retro', cards: 'compact', tab: 'match', min: 45, mute: ['Sky Sports'], skip: [], rivals: ['mu'], spoil: true, insta: false, video: true };
+  assert.deepEqual(await go('sync', { voter: id(1), rev: 0, settings: set }), { status: 200, off: true }); // nothing is kept until someone asks for a code
+  const c = await go('code', { voter: id(1) }); assert.match(c.code, /^[0-9A-Z]{4}-[0-9A-Z]{4}-[0-9A-Z]{4}$/);
+  let r = await go('sync', { voter: id(1), rev: 0, settings: { ...set, email: 'a@b.c', theme: 'pink', tab: '<b>', mute: 'all' } }); assert.equal(r.rev, 1); assert.equal(r.settings, null);
+  const b = await go('restore', { code: c.code }); assert.deepEqual([b.voter, b.name], [id(1), null]);
+  r = await go('sync', { voter: b.voter, rev: 0 }); assert.deepEqual(r.settings, { size: 'large', cards: 'compact', min: 45, skip: [], rivals: ['mu'], spoil: true, insta: false, video: true }); // odd values are dropped
+  assert.equal((await go('sync', { voter: id(1), rev: 1 })).settings, null); // already up to date
+  await go('sync', { voter: id(1), rev: 1, settings: set }); r = await go('sync', { voter: id(1), rev: 1 }); assert.deepEqual([r.rev, r.settings], [2, set]);
+  await pick(1, '2-1'); const n = await go('name', { voter: id(1), name: 'Emma' }); assert.equal(n.code, undefined); // the code she already has stays the same
+  assert.equal((await go('restore', { code: c.code })).name, 'Emma'); r = await go('sync', { voter: id(1), rev: 2 }); assert.equal(r.name, 'Emma'); assert.deepEqual(r.picks.score, { '2026-12-29-hull-city': '2-1' });
+  await go('forget', { voter: id(1) }); assert.equal((await go('restore', { code: c.code })).name, null); await go('unsync', { voter: id(1) }); assert.equal((await go('restore', { code: c.code })).status, 404); assert.equal((await go('sync', { voter: id(1), rev: 2 })).off, true);
+  let last; for (let i = 0; i < 21; i++) last = await go('code', { voter: `${30000000 + i}-1000-4000-8000-100000000000` }, undefined, { 'cf-connecting-ip': '1.2.3.4' }); assert.equal(last.status, 429);
+});
+test('devices: people who already had a nickname and code get this without doing anything', async () => {
+  const { go, env } = setup(), a = await go('name', { voter: id(1), name: 'Emma' }); await go('unsync', { voter: id(1) }); // as it was before
+  let r = await go('sync', { voter: id(1), rev: 0, settings: { theme: 'dark' } }); assert.equal(r.rev, 1); assert.equal((await go('restore', { code: a.code })).voter, id(1)); assert.deepEqual((await go('sync', { voter: id(1), rev: 0 })).settings, { theme: 'dark' });
+  assert.equal((await go('sync', { voter: id(1), rev: 1, settings: { mute: Array(61).fill('x') } })).rev, 2); assert.equal((await go('sync', { voter: id(1), settings: { x: 'y'.repeat(7000) } })).status, 400);
+});

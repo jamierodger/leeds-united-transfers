@@ -9,7 +9,9 @@ const off = () => Response.json({ error: 'Switched off in the test version' }, {
 export function preview(env, get = fetch) {
   const news = async () => {
     const r = await get(NEWS, { cf: { cacheTtl: 120, cacheEverything: true } }).catch(() => null);
-    return r?.ok ? new Response(r.body, { headers: { 'content-type': 'application/json; charset=utf-8', 'cache-control': 'no-cache' } }) : env.ASSETS.fetch('https://assets.local/data.json');
+    // Anything new that the live copy does not have yet comes from this version's own copy.
+    const own = r?.ok && await env.ASSETS.fetch('https://assets.local/data.json').then(x => x.json()).catch(() => ({}));
+    return r?.ok ? new Response(JSON.stringify({ ...own, ...await r.json() }), { headers: { 'content-type': 'application/json; charset=utf-8', 'cache-control': 'no-cache' } }) : env.ASSETS.fetch('https://assets.local/data.json');
   };
   return { VOTES: env.VOTES, LEAGUE: env.LEAGUE, LEAGUE_LIMIT: env.LEAGUE_LIMIT, ASSETS: { fetch: r => new URL(r.url || r).pathname === '/data.json' ? news() : env.ASSETS.fetch(r) } };
 }
