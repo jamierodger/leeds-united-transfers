@@ -71,6 +71,8 @@ export const sentences = t => t.split(/(?<=[.!?])\s+(?=\p{Lu}|['‘“"])/u);
 
 // Names used only to compare ("a better record than Lamine Yamal", "like Raphinha") are not what the story is about.
 const COMPARED = n => new RegExp(`(?:\\b(?:than|like|only|alongside|such as|similar to|compared (?:to|with)|behind|the next|ahead of|replac(?:e|ing))\\s+(?:\\p{L}+\\s+){0,2}?)${esc(n)}`, 'iu');
+// "Same agent as Lamine Yamal", "as good as Saka": named in the headline, but only to describe someone else.
+const SAME = n => new RegExp(`\\b(?:(?:same|shares?|shared)\\b[^.,:]{0,30}\\b(?:as|with)|as \\p{L}+ as|agent (?:of|to|for)|(?:brother|cousin|son|friend|team-?mate|compatriot) of)\\s+(?:\\p{L}+\\s+){0,2}?${esc(n)}`, 'iu');
 // Players known by one name ("Richarlison"): in the address, and written with a capital several times in the text.
 const mononyms = item => { const path = norm(decodeURIComponent(new URL(item.url).pathname.split('/').filter(Boolean).pop() || '')).split(' '), text = `${item.desc} ${item.body}`;
   return [...new Set(path)].filter(w => w.length > 5 && !STOP.has(w)).map(w => w[0].toUpperCase() + w.slice(1)).filter(w => (text.match(new RegExp(`(?<!\\p{Lu}[\\p{L}'’-]+ )(?<![\\p{L}])${w}(?![\\p{L}]| \\p{Lu})`, 'gu')) || []).length >= 3 && !new RegExp(`(?<![\\p{L}])${w.toLowerCase()}(?![\\p{L}])`, 'u').test(text) && !isClubText(w) && !cited.some(c => c.re.test(w))); };
@@ -86,6 +88,7 @@ export function subjects(item, known = []) {
     const s = surname(name), full = has(T, k) || has(D, k) || has(U, k) || has(B, k) || G.includes(k);
     const rare = s.length > 4 && !['james', 'wilson', 'joseph', 'johnson', 'smith', 'brown', 'jones', 'williams', 'page', 'young', 'taylor', 'white', 'green', 'king'].includes(s);
     if (!full && !(rare && (has(T, s) || has(U, s)))) continue;
+    if (SAME(name).test(item.title) || SAME(name.split(' ').slice(1).join(' ') || name).test(item.title)) continue;
     // Someone else with the same surname: "Danny Mills" is not our Callum Mills.
     if (!full && [...item.title.matchAll(new RegExp(`(\\p{Lu}[\\p{L}'’-]+)\\s+${esc(name.split(' ').slice(1).join(' ') || name)}(?![\\p{L}])`, 'gu'))].some(m => !STOP.has(bare(m[1])) && !isClubText(m[1]) && norm(m[1]) !== k.split(' ')[0] && k.split(' ').length > 1)) continue;
     // Someone else with the same surname in this story, such as Daniel James and Lebron James.
@@ -97,7 +100,7 @@ export function subjects(item, known = []) {
   const ranked = res.sort((a, b) => b.score - a.score).filter((x, i, a) => !a.slice(0, i).some(y => norm(y.name).includes(norm(x.name)) || norm(x.name).includes(norm(y.name))));
   // Named in the headline or address: those are the subjects. Otherwise accept one clear favourite, if the headline teases a player.
   // A headline that already names someone ("Garnacho wants to leave") is not hiding a name, so nobody else in the text is its subject.
-  const said = namesIn(item.title).some(n => !/Farke/.test(n)) && !isOpinion(item);
+  const said = namesIn(item.title).some(n => !/Farke/.test(n) && !SAME(n).test(item.title)) && !isOpinion(item);
   // Match reports often carry a scorer's name in the address. If the headline names someone else, a sentence must link him with a move.
   const named = ranked.filter(x => x.chance && (!said || has(T, surname(x.name)) || x.near.some(y => HEADLINE.test(y))));
   if (named.length) return named.slice(0, 3);

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T08:45:35.357Z",
+ "updated": "2026-12-28T14:40:19.815Z",
  "reports": [
   {
    "title": "Premier League transfer news: What every club plans to do in 2027 January window",
@@ -5662,6 +5662,183 @@
    "kind": "opinion",
    "opinion": true,
    "players": []
+  },
+  {
+   "title": "Leeds want 'highly-rated' midfielder who has same agent as Lamine Yamal - report",
+   "url": "https://motleedsnews.com/transfers/meet-leeds-united-target-tobias-moi-the-midfielder-with-the-same-agent-as-lamine-yamal",
+   "source": "MOT Leeds News",
+   "date": "2026-12-28T08:30:51.000Z",
+   "category": "Transfer talk",
+   "unsure": false,
+   "origin": "MOT Leeds News",
+   "vague": true,
+   "kind": "report",
+   "opinion": false,
+   "players": [
+    {
+     "id": "tobias-moi",
+     "dir": "in",
+     "club": "Viking",
+     "stage": "Interest",
+     "denied": false
+    },
+    {
+     "id": "lamine-yamal",
+     "dir": "in",
+     "club": "Barcelona",
+     "stage": "Interest",
+     "denied": false
+    }
+   ],
+   "ai": 1
+  },
+  {
+   "title": "“Nowhere near” - Leeds United fans on Aston Villa defeat, Ilia Gruev own goal and squad declaration",
+   "url": "https://www.yorkshireeveningpost.co.uk/sport/football/leeds-united/leeds-united-yep-jury-aston-villa-ilia-gruev-ethan-ampadu-9528611",
+   "source": "Yorkshire Evening Post",
+   "date": "2026-12-28T09:03:09.000Z",
+   "category": "Fans and community",
+   "origin": "Yorkshire Evening Post",
+   "kind": "report",
+   "opinion": false,
+   "players": [],
+   "ai": 1
+  },
+  {
+   "title": "Leeds United transfer news: Jaka Bijol stance 'revealed' amid Man Utd links",
+   "url": "https://www.sportsmole.co.uk/football/leeds-united/transfer-talk/news/enormous-bid-leeds-reveal-bijol-stance-amid-man-utd-links_611946.html",
+   "source": "Sports Mole",
+   "date": "2026-12-28T09:42:31.000Z",
+   "category": "Transfer talk",
+   "unsure": false,
+   "origin": "Sports Mole",
+   "kind": "report",
+   "opinion": false,
+   "about": [
+    "jaka-bijol"
+   ],
+   "players": [],
+   "ai": 1
+  },
+  {
+   "title": "Hull City & Leeds United early injury & team news as blows leave 11 out and 3 doubtful but star now back",
+   "url": "https://www.yorkshireeveningpost.co.uk/sport/football/leeds-united/leeds-united-hull-city-gabi-gudmundsson-anton-stach-ethan-ampadu-noah-okafor-oli-mcburnie-9528641",
+   "source": "Yorkshire Evening Post",
+   "date": "2026-12-28T10:00:00.000Z",
+   "category": "Injuries and team news",
+   "unsure": false,
+   "origin": "Yorkshire Evening Post",
+   "kind": "report",
+   "opinion": false,
+   "players": []
+  },
+  {
+   "title": "Officials appointed for Yorkshire derby",
+   "url": "https://www.leedsunited.com/en/news/officials-appointed-for-yorkshire-derby",
+   "source": "Leeds United (official)",
+   "date": "2026-12-28T12:00:00.000Z",
+   "category": "Matches",
+   "origin": "Leeds United (official)",
+   "kind": "report",
+   "opinion": false,
+   "players": [],
+   "ai": 1
+  },
+  {
+   "title": "‘Done more to help’ - Sean Longstaff’s message to Leeds United squad after Ilia Gruev own goal",
+   "url": "https://www.leeds-live.co.uk/sport/leeds-united/done-more-help-sean-longstaffs-35110486",
+   "source": "Leeds Live",
+   "date": "2026-12-28T10:33:55.000Z",
+   "category": "Players",
+   "origin": "Leeds Live",
+   "kind": "report",
+   "opinion": false,
+   "players": [],
+   "ai": 1
+  },
+  {
+   "title": "McNulty's Premier League half-term report: How have teams fared so far?",
+   "url": "https://www.bbc.co.uk/sport/football/articles/c64gg9rz24pxo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Sport",
+   "date": "2026-12-28T12:02:20.000Z",
+   "category": "Premier League",
+   "origin": "BBC Sport",
+   "kind": "report",
+   "opinion": false,
+   "players": [],
+   "ai": 1
+  },
+  {
+   "title": "“Thirty per cent” - Daniel Farke’s brave Leeds United call in pre-Hull City press conference every word",
+   "url": "https://www.yorkshireeveningpost.co.uk/sport/football/leeds-united/leeds-united-hull-city-daniel-farke-9528937",
+   "source": "Yorkshire Evening Post",
+   "date": "2026-12-28T12:06:39.000Z",
+   "category": "Matches",
+   "unsure": false,
+   "origin": "Yorkshire Evening Post",
+   "kind": "report",
+   "opinion": false,
+   "players": []
+  },
+  {
+   "title": "Daniel Farke’s Leeds United injury news v Hull City with Gabi Gudmundsson, Anton Stach, Noah Okafor latest",
+   "url": "https://www.yorkshireeveningpost.co.uk/sport/football/leeds-united/leeds-united-hull-city-gabi-gudmundsson-anton-stach-noah-okafor-dan-james-ethan-ampadu-9528750",
+   "source": "Yorkshire Evening Post",
+   "date": "2026-12-28T11:59:02.000Z",
+   "category": "Injuries and team news",
+   "unsure": false,
+   "origin": "Yorkshire Evening Post",
+   "kind": "report",
+   "opinion": false,
+   "players": []
+  },
+  {
+   "title": "Daniel Farke gives double Leeds United injury update on Anton Stach and Gabriel Gudmundsson",
+   "url": "https://www.leeds-live.co.uk/sport/leeds-united/daniel-farke-gives-double-leeds-35110760",
+   "source": "Leeds Live",
+   "date": "2026-12-28T12:00:00.000Z",
+   "category": "Injuries and team news",
+   "unsure": false,
+   "origin": "Leeds Live",
+   "kind": "report",
+   "opinion": false,
+   "players": []
+  },
+  {
+   "title": "Premier League table predicted with Leeds United, Hull City, Liverpool, Aston Villa & AFC Bournemouth verdicts",
+   "url": "https://www.yorkshirepost.co.uk/sport/football/premier-league-table-predicted-leeds-united-hull-city-liverpool-aston-villa-afc-bournemouth-9528893",
+   "source": "Yorkshire Post",
+   "date": "2026-12-28T12:00:53.000Z",
+   "category": "Premier League",
+   "unsure": false,
+   "origin": "Yorkshire Post",
+   "kind": "report",
+   "opinion": false,
+   "players": []
+  },
+  {
+   "title": "ETHAN AMPADU INTERVIEW: Leeds United's inspirational captain on being his own harshest critic, upholding standards at Thorp Arch, why he got 'a bit too drunk' at their promotion parade - and his dream to emulate Billy Bremner",
+   "url": "https://www.dailymail.com/sport/football/article-16395947/ethan-ampadu-leeds-united-captain-interview.html?ns_mchannel=rss&ito=1490&ns_campaign=1490",
+   "source": "Daily Mail",
+   "date": "2026-12-28T12:08:48.000Z",
+   "category": "Women and academy",
+   "unsure": false,
+   "origin": "Daily Mail",
+   "kind": "report",
+   "opinion": false,
+   "players": []
+  },
+  {
+   "title": "MOT View: Daniel Farke will fume at PL announcement for Hull v Leeds, he's got history",
+   "url": "https://motleedsnews.com/match/daniel-farke-will-fume-as-premier-league-make-announcement-for-hull-vs-leeds-united",
+   "source": "MOT Leeds News",
+   "date": "2026-12-28T12:58:56.000Z",
+   "category": "Matches",
+   "origin": "MOT Leeds News",
+   "kind": "opinion",
+   "opinion": true,
+   "players": [],
+   "ai": 1
   }
  ],
  "players": {
@@ -5976,7 +6153,8 @@
     "club": "Leeds United",
     "apps": 31,
     "goals": 1
-   }
+   },
+   "known": true
   },
   "michael-zetterer": {
    "name": "Michael Zetterer",
@@ -6324,6 +6502,32 @@
    "club": null,
    "parent": null,
    "stats": null
+  },
+  "tobias-moi": {
+   "name": "Tobias Moi",
+   "wiki": "https://en.wikipedia.org/wiki/Tobias_Moi",
+   "dob": "2006-03-03",
+   "pos": "midfielder",
+   "club": "Viking",
+   "parent": null,
+   "stats": {
+    "club": "Viking",
+    "apps": 24,
+    "goals": 1
+   }
+  },
+  "lamine-yamal": {
+   "name": "Lamine Yamal",
+   "wiki": "https://en.wikipedia.org/wiki/Lamine_Yamal",
+   "dob": "2007-07-13",
+   "pos": "right winger",
+   "club": "Barcelona",
+   "parent": null,
+   "stats": {
+    "club": "Barcelona",
+    "apps": 116,
+    "goals": 42
+   }
   }
  },
  "lookups": {
@@ -6602,6 +6806,14 @@
   "danny mills": {
    "at": 1798416605760,
    "id": "danny-mills"
+  },
+  "tobias moi": {
+   "at": 1798447770887,
+   "id": "tobias-moi"
+  },
+  "lamine yamal": {
+   "at": 1798447770887,
+   "id": "lamine-yamal"
   }
  },
  "sources": [
@@ -6614,7 +6826,7 @@
    "auto": true,
    "status": "ok",
    "count": 2,
-   "lastOk": "2026-12-28T08:45:35.357Z",
+   "lastOk": "2026-12-28T14:40:19.815Z",
    "rating": 1,
    "change": 0,
    "judged": 0,
@@ -6629,7 +6841,7 @@
    "auto": true,
    "status": "ok",
    "count": 19,
-   "lastOk": "2026-12-28T08:45:35.357Z",
+   "lastOk": "2026-12-28T14:40:19.815Z",
    "rating": 0.85,
    "change": 0,
    "judged": 0,
@@ -6644,7 +6856,7 @@
    "auto": true,
    "status": "ok",
    "count": 15,
-   "lastOk": "2026-12-28T08:45:35.357Z",
+   "lastOk": "2026-12-28T14:40:19.815Z",
    "rating": 0.75,
    "change": 0,
    "judged": 0,
@@ -6659,7 +6871,7 @@
    "auto": true,
    "status": "ok",
    "count": 10,
-   "lastOk": "2026-12-28T08:45:35.357Z",
+   "lastOk": "2026-12-28T14:40:19.815Z",
    "rating": 0.5,
    "change": 0,
    "judged": 0,
@@ -6673,13 +6885,13 @@
    "reliability": 0.3,
    "auto": true,
    "status": "ok",
-   "count": 90,
-   "lastOk": "2026-12-28T08:45:35.357Z",
-   "rating": 0.2652173913043478,
+   "count": 85,
+   "lastOk": "2026-12-28T14:40:19.815Z",
+   "rating": 0.26666666666666666,
    "change": -3,
    "judged": 0,
    "right": 0,
-   "headlines": 15,
+   "headlines": 16,
    "misleading": 2,
    "lost": 3
   },
@@ -6691,8 +6903,8 @@
    "reliability": 0.35,
    "auto": true,
    "status": "ok",
-   "count": 119,
-   "lastOk": "2026-12-28T08:45:35.357Z",
+   "count": 129,
+   "lastOk": "2026-12-28T14:40:19.815Z",
    "rating": 0.35,
    "change": 0,
    "judged": 0,
@@ -6706,8 +6918,8 @@
    "reliability": 0.9,
    "auto": true,
    "status": "ok",
-   "count": 18,
-   "lastOk": "2026-12-28T08:45:35.357Z",
+   "count": 16,
+   "lastOk": "2026-12-28T14:40:19.815Z",
    "rating": 0.9,
    "change": 0,
    "judged": 0,
@@ -6721,8 +6933,8 @@
    "reliability": 0.88,
    "auto": true,
    "status": "ok",
-   "count": 3,
-   "lastOk": "2026-12-28T08:45:35.357Z",
+   "count": 6,
+   "lastOk": "2026-12-28T14:40:19.815Z",
    "rating": 0.88,
    "change": 0,
    "judged": 0,
@@ -6737,7 +6949,7 @@
    "auto": true,
    "status": "ok",
    "count": 20,
-   "lastOk": "2026-12-28T08:45:35.357Z",
+   "lastOk": "2026-12-28T14:40:19.815Z",
    "rating": 0.85,
    "change": 0,
    "judged": 0,
@@ -6750,9 +6962,9 @@
    "note": "",
    "reliability": 0.6,
    "auto": true,
-   "status": "ok",
-   "count": 25,
-   "lastOk": "2026-12-28T08:45:35.357Z",
+   "status": "failed",
+   "error": "Site answered 403",
+   "lastOk": "2026-12-28T13:40:23.345Z",
    "rating": 0.6,
    "change": 0,
    "judged": 0,
@@ -6767,7 +6979,7 @@
    "auto": true,
    "status": "ok",
    "count": 100,
-   "lastOk": "2026-12-28T08:45:35.357Z",
+   "lastOk": "2026-12-28T14:40:19.815Z",
    "rating": 0.9,
    "change": 0,
    "judged": 0,
@@ -6781,8 +6993,8 @@
    "reliability": 0.85,
    "auto": true,
    "status": "ok",
-   "count": 1,
-   "lastOk": "2026-12-28T08:45:35.357Z",
+   "count": 2,
+   "lastOk": "2026-12-28T14:40:19.815Z",
    "rating": 0.85,
    "change": 0,
    "judged": 0,
@@ -6796,8 +7008,8 @@
    "reliability": 0.9,
    "auto": true,
    "status": "ok",
-   "count": 24,
-   "lastOk": "2026-12-28T08:45:35.357Z",
+   "count": 23,
+   "lastOk": "2026-12-28T14:40:19.815Z",
    "rating": 0.9,
    "change": 0,
    "judged": 0,
@@ -6812,7 +7024,7 @@
    "auto": true,
    "status": "ok",
    "count": 10,
-   "lastOk": "2026-12-28T08:45:35.357Z",
+   "lastOk": "2026-12-28T14:40:19.815Z",
    "rating": 0.7,
    "change": 0,
    "judged": 0,
@@ -6827,7 +7039,7 @@
    "auto": true,
    "status": "ok",
    "count": 10,
-   "lastOk": "2026-12-28T08:45:35.357Z",
+   "lastOk": "2026-12-28T14:40:19.815Z",
    "rating": 0.8,
    "change": 0,
    "judged": 0,
@@ -6842,7 +7054,7 @@
    "auto": true,
    "status": "ok",
    "count": 100,
-   "lastOk": "2026-12-28T08:45:35.357Z",
+   "lastOk": "2026-12-28T14:40:19.815Z",
    "rating": 0.55,
    "change": 0,
    "judged": 0,
@@ -6857,7 +7069,7 @@
    "auto": true,
    "status": "ok",
    "count": 50,
-   "lastOk": "2026-12-28T08:45:35.357Z",
+   "lastOk": "2026-12-28T14:40:19.815Z",
    "rating": 0.6,
    "change": 0,
    "judged": 0,
@@ -7457,13 +7669,23 @@
    "first": "2026-12-28T08:10:35.534Z",
    "last": 1798443000000,
    "active": false
+  },
+  "ontheminute": {
+   "name": "Ontheminute",
+   "seen": 1,
+   "days": [
+    "2026-12-28"
+   ],
+   "first": "2026-12-28T08:49:30.887Z",
+   "last": 1798446651000,
+   "active": false
   }
  },
  "detailsAt": 1798431018991,
  "matchday": {
   "read": {
    "leeds|https://www.leedsunited.com/en/news/daniel-farke-makes-two-changes-at-villa-due-to-injury-and-suspension": {
-    "at": 1798447535357,
+    "at": 1798447770887,
     "side": "leeds",
     "title": "Daniel Farke makes two changes at Villa due to injury and suspension",
     "url": "https://www.leedsunited.com/en/news/daniel-farke-makes-two-changes-at-villa-due-to-injury-and-suspension",
@@ -7479,7 +7701,7 @@
     ]
    },
    "leeds|https://www.leedsunited.com/en/news/watch-daniel-farkes-pre-aston-villa-press-conference-now": {
-    "at": 1798447535357,
+    "at": 1798447770887,
     "side": "leeds",
     "title": "\"We're on a good path\" Daniel Farke previews Boxing day clash with Villa",
     "url": "https://www.leedsunited.com/en/news/watch-daniel-farkes-pre-aston-villa-press-conference-now",
@@ -7489,7 +7711,7 @@
     "players": []
    },
    "leeds|https://www.leedsunited.com/en/news/daniel-farke-reveals-fresh-injury-doubts-along-with-possible-good-news-for-aston-villa-clash": {
-    "at": 1798447535357,
+    "at": 1798447770887,
     "side": "leeds",
     "title": "Daniel Farke reveals fresh injury doubts along with possible good news for Aston Villa clash",
     "url": "https://www.leedsunited.com/en/news/daniel-farke-reveals-fresh-injury-doubts-along-with-possible-good-news-for-aston-villa-clash",
@@ -7530,7 +7752,7 @@
     ]
    },
    "leeds|https://www.leedsunited.com/en/news/aston-villa-vs-leeds-united-team-news-key-stats-and-everything-you-need-to-know": {
-    "at": 1798447535357,
+    "at": 1798447770887,
     "side": "leeds",
     "title": "Aston Villa vs Leeds United: Team news, key stats and everything you need to know",
     "url": "https://www.leedsunited.com/en/news/aston-villa-vs-leeds-united-team-news-key-stats-and-everything-you-need-to-know",
@@ -7540,7 +7762,7 @@
     "players": []
    },
    "leeds|https://www.leedsunited.com/en/news/daniel-farke-hints-at-line-up-changes-during-leeds-uniteds-hectic-festive-schedule": {
-    "at": 1798447535357,
+    "at": 1798447770887,
     "side": "leeds",
     "title": "Daniel Farke hints at line-up changes during Leeds United's hectic festive schedule",
     "url": "https://www.leedsunited.com/en/news/daniel-farke-hints-at-line-up-changes-during-leeds-uniteds-hectic-festive-schedule",
@@ -7549,34 +7771,146 @@
     "date": "2026-12-21T12:00:00.000Z",
     "players": []
    },
-   "leeds|https://www.sportsmole.co.uk/football/chelsea/injury-news/injuries-and-suspensions/joao-pedro-knee-scare-chelsea-injury-suspension-list-vs-ipswich_611928.html": {
-    "at": 1798447535357,
+   "leeds|https://www.sportsmole.co.uk/football/aston-villa/news/aston-villa-leeds-starting-lineups-confirmed-how-have-emery-farke-replaced-suspended-duo_611831.html": {
+    "at": 1798447770887,
     "side": "leeds",
-    "title": "Chelsea injury, suspension list and return dates vs. Ipswich: Joao Pedro, Reece James latest",
-    "url": "https://www.sportsmole.co.uk/football/chelsea/injury-news/injuries-and-suspensions/joao-pedro-knee-scare-chelsea-injury-suspension-list-vs-ipswich_611928.html",
+    "title": "Aston Villa vs. Leeds United team news: Unai Emery, Daniel Farke replace key suspended duo for Boxing Day fixture",
+    "url": "https://www.sportsmole.co.uk/football/aston-villa/news/aston-villa-leeds-starting-lineups-confirmed-how-have-emery-farke-replaced-suspended-duo_611831.html",
     "source": "Sports Mole",
     "official": false,
-    "date": "2026-12-27T22:52:45.000Z",
-    "players": []
-   },
-   "leeds|https://www.sportsmole.co.uk/football/spurs/predicted-lineups/could-maddisons-minutes-be-managed-how-spurs-could-line-up-against-brighton_611904.html": {
-    "at": 1798447535357,
-    "side": "leeds",
-    "title": "Spurs predicted lineup vs. Brighton: James Maddison decision, Lucas Bergvall to return?",
-    "url": "https://www.sportsmole.co.uk/football/spurs/predicted-lineups/could-maddisons-minutes-be-managed-how-spurs-could-line-up-against-brighton_611904.html",
-    "source": "Sports Mole",
-    "official": false,
-    "date": "2026-12-27T16:41:11.000Z",
+    "date": "2026-12-26T11:20:00.000Z",
     "players": [
      {
-      "name": "Harry Wilson",
-      "status": "out",
+      "name": "Ethan Ampadu",
+      "status": "suspended",
       "why": null
      }
     ]
    },
+   "leeds|https://www.yorkshireeveningpost.co.uk/sport/football/leeds-united/leeds-united-team-news-aston-villa-9527209": {
+    "at": 1798447770887,
+    "players": []
+   },
+   "leeds|https://www.skysports.com/football/aston-villa-vs-leeds-united/live/559604": {
+    "at": 1798447770887,
+    "players": []
+   },
+   "leeds|https://www.yorkshireeveningpost.co.uk/sport/football/leeds-united/leeds-united-aston-villa-gabi-gudmundsson-anton-stach-noah-okafor-ethan-ampadu-9526950": {
+    "at": 1798447770887,
+    "players": []
+   },
+   "leeds|https://www.sportsmole.co.uk/football/aston-villa/injury-news/team-news/aston-villa-vs-leeds-injury-suspension-list-predicted-xis_611734.html": {
+    "at": 1798447770887,
+    "players": []
+   },
+   "leeds|https://www.yorkshireeveningpost.co.uk/sport/football/leeds-united/leeds-united-aston-villa-unai-emery-team-injury-news-9526737": {
+    "at": 1798447770887,
+    "players": []
+   },
+   "leeds|https://www.yorkshireeveningpost.co.uk/sport/football/leeds-united/leeds-united-fans-jury-aston-villa-predictions-team-news-9526477": {
+    "at": 1798447770887,
+    "players": []
+   },
+   "leeds|https://www.sportsmole.co.uk/football/aston-villa/preview/aston-villa-vs-leeds-prediction-team-news-lineups_611728.html": {
+    "at": 1798447770887,
+    "side": "leeds",
+    "title": "Aston Villa vs Leeds United - prediction, team news, lineups",
+    "url": "https://www.sportsmole.co.uk/football/aston-villa/preview/aston-villa-vs-leeds-prediction-team-news-lineups_611728.html",
+    "source": "Sports Mole",
+    "official": false,
+    "date": "2026-12-24T11:00:00.000Z",
+    "players": [
+     {
+      "name": "Gabriel Gudmundsson",
+      "status": "out",
+      "why": "adductor"
+     },
+     {
+      "name": "Jean-Mattéo Bahoya",
+      "status": "out",
+      "why": "groin"
+     },
+     {
+      "name": "Noah Okafor",
+      "status": "out",
+      "why": "groin"
+     },
+     {
+      "name": "Mateo Joseph",
+      "status": "out",
+      "why": "knee"
+     },
+     {
+      "name": "Brenden Aaronson",
+      "status": "out",
+      "why": "ankle"
+     },
+     {
+      "name": "Ethan Ampadu",
+      "status": "suspended",
+      "why": null
+     }
+    ]
+   },
+   "leeds|https://www.yorkshireeveningpost.co.uk/sport/football/leeds-united/leeds-united-predicted-xi-aston-villa-premier-league-9525250": {
+    "at": 1798447770887,
+    "players": []
+   },
+   "leeds|https://www.leeds-live.co.uk/sport/leeds-united/daniel-farke-live-leeds-united-35092476": {
+    "at": 1798447770887,
+    "side": "leeds",
+    "title": "What Daniel Farke said on Leeds United injury news, Ilia Gruev and contract",
+    "url": "https://www.leeds-live.co.uk/sport/leeds-united/daniel-farke-live-leeds-united-35092476",
+    "source": "Leeds Live",
+    "official": false,
+    "date": "2026-12-23T14:03:26.000Z",
+    "players": [
+     {
+      "name": "Ethan Ampadu",
+      "status": "suspended",
+      "why": null
+     }
+    ]
+   },
+   "leeds|https://www.leeds-live.co.uk/sport/leeds-united/leeds-united-latest-injury-news-35085219": {
+    "at": 1798447770887,
+    "side": "leeds",
+    "title": "Leeds United latest injury news and return dates amid Ethan Ampadu blow vs Aston Villa",
+    "url": "https://www.leeds-live.co.uk/sport/leeds-united/leeds-united-latest-injury-news-35085219",
+    "source": "Leeds Live",
+    "official": false,
+    "date": "2026-12-22T07:00:00.000Z",
+    "players": [
+     {
+      "name": "Brenden Aaronson",
+      "status": "out",
+      "why": "surgery"
+     }
+    ]
+   },
+   "leeds|https://www.fourfourtwo.com/person/player/is-dominic-calvert-lewin-injured-this-weekend-premier-league-injury-update": {
+    "at": 1798447770887,
+    "side": "leeds",
+    "title": "Is Dominic Calvert-Lewin injured this weekend? Premier League injury update",
+    "url": "https://www.fourfourtwo.com/person/player/is-dominic-calvert-lewin-injured-this-weekend-premier-league-injury-update",
+    "source": "FourFourTwo",
+    "official": false,
+    "date": "2026-12-18T11:11:51.000Z",
+    "players": [
+     {
+      "name": "Dominic Calvert-Lewin",
+      "status": "doubt",
+      "why": "knock"
+     },
+     {
+      "name": "Brenden Aaronson",
+      "status": "out",
+      "why": "surgery"
+     }
+    ]
+   },
    "leeds|https://www.sportsmole.co.uk/football/leeds-united/predicted-lineups/ampadu-returns-okafor-call-how-leeds-could-line-up-against-hull_611879.html": {
-    "at": 1798447535357,
+    "at": 1798447770887,
     "side": "leeds",
     "title": "Leeds predicted lineup vs. Hull: Ethan Ampadu returns, Noah Okafor decision",
     "url": "https://www.sportsmole.co.uk/football/leeds-united/predicted-lineups/ampadu-returns-okafor-call-how-leeds-could-line-up-against-hull_611879.html",
@@ -7596,73 +7930,8 @@
      }
     ]
    },
-   "leeds|https://www.sportsmole.co.uk/football/aston-villa/news/aston-villa-leeds-starting-lineups-confirmed-how-have-emery-farke-replaced-suspended-duo_611831.html": {
-    "at": 1798447535357,
-    "side": "leeds",
-    "title": "Aston Villa vs. Leeds United team news: Unai Emery, Daniel Farke replace key suspended duo for Boxing Day fixture",
-    "url": "https://www.sportsmole.co.uk/football/aston-villa/news/aston-villa-leeds-starting-lineups-confirmed-how-have-emery-farke-replaced-suspended-duo_611831.html",
-    "source": "Sports Mole",
-    "official": false,
-    "date": "2026-12-26T11:20:00.000Z",
-    "players": [
-     {
-      "name": "Sean Longstaff",
-      "status": "suspended",
-      "why": null
-     }
-    ]
-   },
-   "leeds|https://www.yorkshireeveningpost.co.uk/sport/football/leeds-united/leeds-united-team-news-aston-villa-9527209": {
-    "at": 1798447535357,
-    "players": []
-   },
-   "leeds|https://www.skysports.com/football/aston-villa-vs-leeds-united/live/559604": {
-    "at": 1798447535357,
-    "side": "leeds",
-    "title": "Aston Villa vs Leeds team news LIVE!",
-    "url": "https://www.skysports.com/football/aston-villa-vs-leeds-united/live/559604",
-    "source": "Sky Sports",
-    "official": false,
-    "date": "2026-12-26T11:00:00.000Z",
-    "players": []
-   },
-   "leeds|https://www.yorkshireeveningpost.co.uk/sport/football/leeds-united/leeds-united-aston-villa-gabi-gudmundsson-anton-stach-noah-okafor-ethan-ampadu-9526950": {
-    "at": 1798447535357,
-    "players": []
-   },
-   "leeds|https://www.leeds-live.co.uk/sport/leeds-united/six-leeds-united-players-could-35098692": {
-    "at": 1798447535357,
-    "side": "leeds",
-    "title": "Six Leeds United players could miss Boxing Day clash with Aston Villa including three starters",
-    "url": "https://www.leeds-live.co.uk/sport/leeds-united/six-leeds-united-players-could-35098692",
-    "source": "Leeds Live",
-    "official": false,
-    "date": "2026-12-26T07:00:00.000Z",
-    "players": [
-     {
-      "name": "Noah Okafor",
-      "status": "back",
-      "why": "adductor"
-     },
-     {
-      "name": "Ethan Ampadu",
-      "status": "suspended",
-      "why": null
-     },
-     {
-      "name": "Anton Stach",
-      "status": "doubt",
-      "why": "knock"
-     },
-     {
-      "name": "Gabriel Gudmundsson",
-      "status": "doubt",
-      "why": "adductor"
-     }
-    ]
-   },
    "them|https://www.sportsmole.co.uk/football/leeds-united/predicted-lineups/ampadu-returns-okafor-call-how-leeds-could-line-up-against-hull_611879.html": {
-    "at": 1798447535357,
+    "at": 1798447770887,
     "side": "them",
     "title": "Leeds predicted lineup vs. Hull: Ethan Ampadu returns, Noah Okafor decision",
     "url": "https://www.sportsmole.co.uk/football/leeds-united/predicted-lineups/ampadu-returns-okafor-call-how-leeds-could-line-up-against-hull_611879.html",
@@ -7672,7 +7941,7 @@
     "players": []
    },
    "them|https://www.sportsmole.co.uk/football/hull-city/predicted-lineups/triple-blow-triple-change-how-hull-could-line-up-against-leeds_611877.html": {
-    "at": 1798447535357,
+    "at": 1798447770887,
     "side": "them",
     "title": "Hull predicted lineup vs. Leeds: New Mohamed Belloumi role in triple change",
     "url": "https://www.sportsmole.co.uk/football/hull-city/predicted-lineups/triple-blow-triple-change-how-hull-could-line-up-against-leeds_611877.html",
@@ -7718,7 +7987,7 @@
     ]
    },
    "them|https://www.sportsmole.co.uk/football/hull-city/preview/hull-city-vs-leeds-prediction-team-news-lineups_611875.html": {
-    "at": 1798447535357,
+    "at": 1798447770887,
     "side": "them",
     "title": "Hull City vs Leeds United - prediction, team news, lineups",
     "url": "https://www.sportsmole.co.uk/football/hull-city/preview/hull-city-vs-leeds-prediction-team-news-lineups_611875.html",
@@ -7726,11 +7995,6 @@
     "official": false,
     "date": "2026-12-27T11:27:00.000Z",
     "players": [
-     {
-      "name": "Ryan Giles",
-      "status": "doubt",
-      "why": "calf"
-     },
      {
       "name": "Elliot Stroud",
       "status": "out",
@@ -7745,6 +8009,11 @@
       "name": "Lewie Coyle",
       "status": "out",
       "why": "concussion"
+     },
+     {
+      "name": "Ryan Giles",
+      "status": "doubt",
+      "why": "calf"
      },
      {
       "name": "Tim Iroegbunam",
@@ -7784,13 +8053,385 @@
     ]
    },
    "them|https://www.sportsmole.co.uk/football/liverpool/news/no-barcola-wirtz-benched-hull-liverpool-team-news-confirmed_611842.html": {
-    "at": 1798447535357,
+    "at": 1798447770887,
     "side": "them",
     "title": "Hull vs. Liverpool lineups confirmed: No Barcola or Gakpo, Florian Wirtz benched",
     "url": "https://www.sportsmole.co.uk/football/liverpool/news/no-barcola-wirtz-benched-hull-liverpool-team-news-confirmed_611842.html",
     "source": "Sports Mole",
     "official": false,
     "date": "2026-12-26T16:20:00.000Z",
+    "players": []
+   },
+   "leeds|https://www.leedsunited.com/en/news/daniel-farkes-team-news-after-tricky-week-at-thorp-arch-as-harry-wilson-eyes-another-reunion": {
+    "at": 1798450820253,
+    "side": "leeds",
+    "title": "Daniel Farke issues Anton Stach update and team news after 'tricky' week for key trio",
+    "url": "https://www.leedsunited.com/en/news/daniel-farkes-team-news-after-tricky-week-at-thorp-arch-as-harry-wilson-eyes-another-reunion",
+    "source": "Leeds United (official)",
+    "official": true,
+    "date": "2026-12-17T12:00:00.000Z",
+    "players": [
+     {
+      "name": "Anton Stach",
+      "status": "doubt",
+      "why": "broken toe"
+     },
+     {
+      "name": "Brenden Aaronson",
+      "status": "out",
+      "why": null
+     },
+     {
+      "name": "Noah Okafor",
+      "status": "out",
+      "why": null
+     },
+     {
+      "name": "Gabriel Gudmundsson",
+      "status": "doubt",
+      "why": null
+     },
+     {
+      "name": "Dominic Calvert-Lewin",
+      "status": "doubt",
+      "why": null
+     },
+     {
+      "name": "James Justin",
+      "status": "doubt",
+      "why": null
+     }
+    ]
+   },
+   "leeds|https://www.leedsunited.com/en/news/watch-daniel-farkes-pre-fulham-press-conference-now": {
+    "at": 1798450820253,
+    "side": "leeds",
+    "title": "Updates, January, Fulham! Watch Daniel's pre-match press conference",
+    "url": "https://www.leedsunited.com/en/news/watch-daniel-farkes-pre-fulham-press-conference-now",
+    "source": "Leeds United (official)",
+    "official": true,
+    "date": "2026-12-17T12:00:00.000Z",
+    "players": []
+   },
+   "leeds|https://www.leedsunited.com/en/news/leeds-united-vs-fulham-team-news-key-stats-and-everything-you-need-to-know": {
+    "at": 1798450820253,
+    "side": "leeds",
+    "title": "Leeds United vs Fulham: Team news, key stats and everything you need to know",
+    "url": "https://www.leedsunited.com/en/news/leeds-united-vs-fulham-team-news-key-stats-and-everything-you-need-to-know",
+    "source": "Leeds United (official)",
+    "official": true,
+    "date": "2026-12-18T12:00:00.000Z",
+    "players": []
+   },
+   "leeds|https://www.leedsunited.com/en/news/iconic-meal-deal-1-returns-for-fulham-clash": {
+    "at": 1798450820253,
+    "side": "leeds",
+    "title": "Iconic Meal Deal 1 returns for Fulham clash",
+    "url": "https://www.leedsunited.com/en/news/iconic-meal-deal-1-returns-for-fulham-clash",
+    "source": "Leeds United (official)",
+    "official": true,
+    "date": "2026-12-16T12:00:00.000Z",
+    "players": []
+   },
+   "leeds|https://www.leedsunited.com/en/news/so-glad-to-be-back-goalscorer-jack-morris-on-battling-back-from-injury": {
+    "at": 1798450820253,
+    "side": "leeds",
+    "title": "‘So glad to be back’ - Goalscorer Jack Morris on battling back from injury",
+    "url": "https://www.leedsunited.com/en/news/so-glad-to-be-back-goalscorer-jack-morris-on-battling-back-from-injury",
+    "source": "Leeds United (official)",
+    "official": true,
+    "date": "2026-12-14T12:00:00.000Z",
+    "players": []
+   },
+   "leeds|https://www.leeds-live.co.uk/sport/leeds-united/six-leeds-united-players-could-35098692": {
+    "at": 1798450820253,
+    "side": "leeds",
+    "title": "Six Leeds United players could miss Boxing Day clash with Aston Villa including three starters",
+    "url": "https://www.leeds-live.co.uk/sport/leeds-united/six-leeds-united-players-could-35098692",
+    "source": "Leeds Live",
+    "official": false,
+    "date": "2026-12-26T07:00:00.000Z",
+    "players": [
+     {
+      "name": "Noah Okafor",
+      "status": "back",
+      "why": "adductor"
+     },
+     {
+      "name": "Ethan Ampadu",
+      "status": "suspended",
+      "why": null
+     },
+     {
+      "name": "Anton Stach",
+      "status": "doubt",
+      "why": "knock"
+     },
+     {
+      "name": "Gabriel Gudmundsson",
+      "status": "doubt",
+      "why": "adductor"
+     }
+    ]
+   },
+   "leeds|https://www.yorkshireeveningpost.co.uk/sport/football/leeds-united/leeds-united-aston-villa-noah-okafor-europe-9525933": {
+    "at": 1798450820253,
+    "players": []
+   },
+   "leeds|https://www.yorkshireeveningpost.co.uk/sport/football/leeds-united/leeds-united-opta-premier-league-man-united-chelsea-aston-villa-9523481": {
+    "at": 1798450820253,
+    "players": []
+   },
+   "leeds|https://www.leeds-live.co.uk/sport/leeds-united/leeds-united-can-break-new-35095270": {
+    "at": 1798450820253,
+    "side": "leeds",
+    "title": "Leeds United can break new ground vs Aston Villa with Calvert-Lewin missing one thing from goals haul",
+    "url": "https://www.leeds-live.co.uk/sport/leeds-united/leeds-united-can-break-new-35095270",
+    "source": "Leeds Live",
+    "official": false,
+    "date": "2026-12-25T09:00:00.000Z",
+    "players": [
+     {
+      "name": "Ethan Ampadu",
+      "status": "suspended",
+      "why": null
+     }
+    ]
+   },
+   "leeds|https://www.leeds-live.co.uk/sport/leeds-united/solution-ethan-ampadus-absence-vs-35095798": {
+    "at": 1798450820253,
+    "side": "leeds",
+    "title": "Solution for Ethan Ampadu’s absence vs Aston Villa found in Leeds United predicted XI",
+    "url": "https://www.leeds-live.co.uk/sport/leeds-united/solution-ethan-ampadus-absence-vs-35095798",
+    "source": "Leeds Live",
+    "official": false,
+    "date": "2026-12-24T13:30:00.000Z",
+    "players": [
+     {
+      "name": "Anton Stach",
+      "status": "doubt",
+      "why": "rib"
+     },
+     {
+      "name": "Noah Okafor",
+      "status": "back",
+      "why": "adductor"
+     },
+     {
+      "name": "Gabriel Gudmundsson",
+      "status": "doubt",
+      "why": "adductor"
+     }
+    ]
+   },
+   "leeds|https://www.yorkshireeveningpost.co.uk/sport/football/leeds-united/leeds-united-hull-ban-risks-premier-league-9523992": {
+    "at": 1798450820253,
+    "players": []
+   },
+   "leeds|https://www.sportsmole.co.uk/football/leeds-united/predicted-lineups/james-starts-in-double-change-how-leeds-could-line-up-against-villa_611732.html": {
+    "at": 1798450820253,
+    "side": "leeds",
+    "title": "Leeds predicted lineup vs. Aston Villa: Daniel James starts in double change",
+    "url": "https://www.sportsmole.co.uk/football/leeds-united/predicted-lineups/james-starts-in-double-change-how-leeds-could-line-up-against-villa_611732.html",
+    "source": "Sports Mole",
+    "official": false,
+    "date": "2026-12-24T11:25:46.000Z",
+    "players": [
+     {
+      "name": "Ethan Ampadu",
+      "status": "suspended",
+      "why": null
+     },
+     {
+      "name": "Noah Okafor",
+      "status": "back",
+      "why": "groin"
+     }
+    ]
+   },
+   "leeds|https://www.sportsmole.co.uk/football/aston-villa/predicted-lineups/who-replaces-suspended-gomes-predicted-villa-xi-vs-leeds_611731.html": {
+    "at": 1798450820253,
+    "side": "leeds",
+    "title": "Aston Villa predicted lineup vs. Leeds: Joao Gomes replacement decided",
+    "url": "https://www.sportsmole.co.uk/football/aston-villa/predicted-lineups/who-replaces-suspended-gomes-predicted-villa-xi-vs-leeds_611731.html",
+    "source": "Sports Mole",
+    "official": false,
+    "date": "2026-12-24T11:14:00.000Z",
+    "players": []
+   },
+   "leeds|https://www.leeds-live.co.uk/sport/leeds-united/daniel-farke-addresses-ilia-gruev-35097358": {
+    "at": 1798450820253,
+    "side": "leeds",
+    "title": "Daniel Farke addresses Ilia Gruev obvious question amid Ethan Ampadu absence vs Aston Villa",
+    "url": "https://www.leeds-live.co.uk/sport/leeds-united/daniel-farke-addresses-ilia-gruev-35097358",
+    "source": "Leeds Live",
+    "official": false,
+    "date": "2026-12-23T15:03:39.000Z",
+    "players": [
+     {
+      "name": "Ethan Ampadu",
+      "status": "suspended",
+      "why": null
+     },
+     {
+      "name": "Anton Stach",
+      "status": "doubt",
+      "why": null
+     }
+    ]
+   },
+   "leeds|https://www.leeds-live.co.uk/sport/leeds-united/leeds-united-regular-starter-cusp-35091668": {
+    "at": 1798450820253,
+    "side": "leeds",
+    "title": "Leeds United regular starter on cusp of ban with three-game tightrope to walk",
+    "url": "https://www.leeds-live.co.uk/sport/leeds-united/leeds-united-regular-starter-cusp-35091668",
+    "source": "Leeds Live",
+    "official": false,
+    "date": "2026-12-23T07:00:00.000Z",
+    "players": [
+     {
+      "name": "Ethan Ampadu",
+      "status": "out",
+      "why": null
+     },
+     {
+      "name": "Dominic Calvert-Lewin",
+      "status": "suspended",
+      "why": null
+     },
+     {
+      "name": "Sean Longstaff",
+      "status": "suspended",
+      "why": null,
+      "games": 3
+     }
+    ]
+   },
+   "leeds|https://www.leeds-live.co.uk/sport/leeds-united/leeds-united-left-no-doubt-35089280": {
+    "at": 1798450820253,
+    "side": "leeds",
+    "title": "Leeds United left in no doubt about European danger as Daniel Farke warning unanimously backed",
+    "url": "https://www.leeds-live.co.uk/sport/leeds-united/leeds-united-left-no-doubt-35089280",
+    "source": "Leeds Live",
+    "official": false,
+    "date": "2026-12-22T10:23:31.000Z",
+    "players": [
+     {
+      "name": "Ethan Ampadu",
+      "status": "back",
+      "why": null
+     }
+    ]
+   },
+   "leeds|https://www.leeds-live.co.uk/sport/leeds-united/daniel-farke-intriguing-call-make-35085561": {
+    "at": 1798454419829,
+    "side": "leeds",
+    "title": "Daniel Farke has intriguing call to make for first time vs Aston Villa as Leeds United star missing",
+    "url": "https://www.leeds-live.co.uk/sport/leeds-united/daniel-farke-intriguing-call-make-35085561",
+    "source": "Leeds Live",
+    "official": false,
+    "date": "2026-12-22T05:00:00.000Z",
+    "players": [
+     {
+      "name": "Ethan Ampadu",
+      "status": "suspended",
+      "why": null
+     }
+    ]
+   },
+   "leeds|https://www.leeds-live.co.uk/sport/leeds-united/every-word-daniel-farke-said-35080456": {
+    "at": 1798454419829,
+    "side": "leeds",
+    "title": "Every word Daniel Farke said on Leeds United form, Europe cries and Daniel James confidence",
+    "url": "https://www.leeds-live.co.uk/sport/leeds-united/every-word-daniel-farke-said-35080456",
+    "source": "Leeds Live",
+    "official": false,
+    "date": "2026-12-20T09:00:00.000Z",
+    "players": [
+     {
+      "name": "Ethan Ampadu",
+      "status": "out",
+      "why": null
+     },
+     {
+      "name": "Noah Okafor",
+      "status": "out",
+      "why": null
+     }
+    ]
+   },
+   "leeds|https://sportwitness.co.uk/fulham-have-sounded-out-return-cottagers-can-beat-leeds-united-and-bournemouth/": {
+    "at": 1798454419829,
+    "side": "leeds",
+    "title": "Fulham have ‘sounded out’ return – Cottagers can beat Leeds United and Bournemouth",
+    "url": "https://sportwitness.co.uk/fulham-have-sounded-out-return-cottagers-can-beat-leeds-united-and-bournemouth/",
+    "source": "Sport Witness",
+    "official": false,
+    "date": "2026-12-19T11:10:29.000Z",
+    "players": []
+   },
+   "them|https://www.yorkshireeveningpost.co.uk/sport/football/leeds-united/leeds-united-hull-city-gabi-gudmundsson-anton-stach-ethan-ampadu-noah-okafor-oli-mcburnie-9528641": {
+    "at": 1798454419829,
+    "players": []
+   },
+   "leeds|https://www.leeds-live.co.uk/sport/leeds-united/daniel-farke-gives-double-leeds-35110760": {
+    "at": 1798461621886,
+    "side": "leeds",
+    "title": "Daniel Farke gives double Leeds United injury update on Anton Stach and Gabriel Gudmundsson",
+    "url": "https://www.leeds-live.co.uk/sport/leeds-united/daniel-farke-gives-double-leeds-35110760",
+    "source": "Leeds Live",
+    "official": false,
+    "date": "2026-12-28T12:00:00.000Z",
+    "players": [
+     {
+      "name": "Anton Stach",
+      "status": "doubt",
+      "why": "rib"
+     },
+     {
+      "name": "Gabriel Gudmundsson",
+      "status": "doubt",
+      "why": "adductor"
+     },
+     {
+      "name": "Ethan Ampadu",
+      "status": "suspended",
+      "why": null
+     },
+     {
+      "name": "Noah Okafor",
+      "status": "doubt",
+      "why": "adductor"
+     },
+     {
+      "name": "Daniel James",
+      "status": "doubt",
+      "why": null
+     }
+    ]
+   },
+   "leeds|https://www.yorkshireeveningpost.co.uk/sport/football/leeds-united/leeds-united-hull-city-gabi-gudmundsson-anton-stach-noah-okafor-dan-james-ethan-ampadu-9528750": {
+    "at": 1798461621886,
+    "players": []
+   },
+   "leeds|https://www.yorkshireeveningpost.co.uk/sport/football/leeds-united/leeds-united-hull-city-daniel-farke-9528937": {
+    "at": 1798461621886,
+    "players": []
+   },
+   "leeds|https://www.yorkshirepost.co.uk/sport/football/premier-league-table-predicted-leeds-united-hull-city-liverpool-aston-villa-afc-bournemouth-9528893": {
+    "at": 1798461621886,
+    "players": []
+   },
+   "leeds|https://www.skysports.com/football/live-blog/11715/13353569/leeds-united-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts": {
+    "at": 1798461621886,
+    "players": []
+   },
+   "them|https://www.yorkshirepost.co.uk/sport/football/premier-league-table-predicted-leeds-united-hull-city-liverpool-aston-villa-afc-bournemouth-9528893": {
+    "at": 1798461621886,
+    "players": []
+   },
+   "them|https://www.yorkshireeveningpost.co.uk/sport/football/leeds-united/leeds-united-hull-city-gabi-gudmundsson-anton-stach-noah-okafor-dan-james-ethan-ampadu-9528750": {
+    "at": 1798461621886,
     "players": []
    }
   },
@@ -7972,7 +8613,7 @@
     "tbc": false
    }
   ],
-  "fixturesAt": 1798447535357,
+  "fixturesAt": 1798468819815,
   "lastMatch": 1798296033635,
   "next": "2026-12-29T19:30:00.000ZHull City",
   "squad": [
@@ -8011,7 +8652,7 @@
    "Mohamed-Ali Cho"
   ],
   "squadOf": "Hull City",
-  "rules": 10,
+  "rules": 12,
   "last": {
    "opponent": "Aston Villa",
    "home": false,
@@ -8270,13 +8911,13 @@
   }
  },
  "brief": {
-  "key": "v10|Leeds United transfer news: Whites 'prepare move' for Leicester City youngster|Leeds have green light to open talks for new January signing, bid ready - report|Leeds United transfer news: Whites join 'eight-team race' for Ajax sensation|Leeds sniff around attacker who only Yamal & two others are outperforming - report|Leeds sources share how ‘enormous bid’ could tempt sale of 2025 arrival - report|Tarik Muharemovic transfer value 'doubled' as Liverpool and Barcelona interest 'no surprise'|Former Leeds United striker reveals broken £1m promise and explains Elland Road love|Leeds United face transfer gamble as goals dilemma sparks attack question|‘I'd love to have…’ - Farke makes transfer admission post-Leeds loss vs Aston Villa|Magical Manzambi produces again as Fulham push self-destruct button|Leeds United's Ethan Ampadu problem might only be fixed by long-term transfer aim|Exiled Alejandro Garnacho 'wants to leave', declares Aston Villa boss Unai Emery: TOM COLLOMOSSE on their win over Leeds - and the player who makes winning easier|'Shocker' Gruev own goal summed up Leeds in Villa loss, says fan|What Daniel Farke said on Ilia Gruev own goal, Leeds United defeat and transfers|'Absolute calamity' - where does Gruev rank in list of shocking own goals?|‘Heartbroken’ - Daniel Farke gives reaction to calamitous Ilia Gruev own goal in Leeds United defeat|Leeds United player ratings vs Aston Villa as Ilia Gruev a 2 and many others struggle|Leeds United star surprises shoppers at popular store",
-  "at": "2026-12-28T08:10:45.583Z",
-  "overall": "Leeds United are linked with several new signings while facing questions over player departures and recent performances.",
+  "key": "v10|Leeds want 'highly-rated' midfielder who has same agent as Lamine Yamal - report|Leeds United transfer news: Whites 'prepare move' for Leicester City youngster|Leeds have green light to open talks for new January signing, bid ready - report|Leeds United transfer news: Whites join 'eight-team race' for Ajax sensation|Leeds sniff around attacker who only Yamal & two others are outperforming - report|Leeds sources share how ‘enormous bid’ could tempt sale of 2025 arrival - report|Tarik Muharemovic transfer value 'doubled' as Liverpool and Barcelona interest 'no surprise'|ETHAN AMPADU INTERVIEW: Leeds United's inspirational captain on being his own harshest critic, upholding standards at Thorp Arch, why he got 'a bit too drunk' at their promotion parade - and his dream to emulate Billy Bremner|‘Done more to help’ - Sean Longstaff’s message to Leeds United squad after Ilia Gruev own goal|Leeds United transfer news: Jaka Bijol stance 'revealed' amid Man Utd links|“Nowhere near” - Leeds United fans on Aston Villa defeat, Ilia Gruev own goal and squad declaration|Former Leeds United striker reveals broken £1m promise and explains Elland Road love|Leeds United face transfer gamble as goals dilemma sparks attack question|‘I'd love to have…’ - Farke makes transfer admission post-Leeds loss vs Aston Villa|Magical Manzambi produces again as Fulham push self-destruct button|Leeds United's Ethan Ampadu problem might only be fixed by long-term transfer aim|Exiled Alejandro Garnacho 'wants to leave', declares Aston Villa boss Unai Emery: TOM COLLOMOSSE on their win over Leeds - and the player who makes winning easier|'Shocker' Gruev own goal summed up Leeds in Villa loss, says fan|What Daniel Farke said on Ilia Gruev own goal, Leeds United defeat and transfers|'Absolute calamity' - where does Gruev rank in list of shocking own goals?|‘Heartbroken’ - Daniel Farke gives reaction to calamitous Ilia Gruev own goal in Leeds United defeat",
+  "at": "2026-12-28T14:40:41.470Z",
+  "overall": "Leeds United are linked with several new signings ahead of the January window while facing questions over player departures.",
   "points": [
    {
     "topic": "Transfers",
-    "text": "Reports suggest Leeds are in a race with several clubs to sign Leicester City teenager Louis Page. The club is reportedly ready to open talks for the attacking midfielder in January.",
+    "text": "Reports suggest Leeds are in the race to sign Leicester City teenager Louis Page.",
     "from": [
      {
       "title": "Leeds United transfer news: Whites 'prepare move' for Leicester City youngster",
@@ -8292,7 +8933,7 @@
    },
    {
     "topic": "Transfers",
-    "text": "Leeds are reportedly interested in Ajax winger Oscar Gloukh, who is being tracked by multiple clubs.",
+    "text": "Leeds have been reported to join the hunt for Ajax winger Oscar Gloukh.",
     "from": [
      {
       "title": "Leeds United transfer news: Whites join 'eight-team race' for Ajax sensation",
@@ -8308,44 +8949,54 @@
    },
    {
     "topic": "Transfers",
-    "text": "Tarik Muharemovic has seen his transfer value doubled amid interest from Liverpool and Barcelona.",
+    "text": "Reports indicate Leeds are interested in Viking FK midfielder Tobias Moi.",
     "from": [
      {
-      "title": "Tarik Muharemovic transfer value 'doubled' as Liverpool and Barcelona interest 'no surprise'",
-      "url": "https://www.leeds-live.co.uk/sport/leeds-united/tarik-muharemovic-transfer-value-doubled-35079245",
-      "source": "Leeds Live"
+      "title": "Leeds want 'highly-rated' midfielder who has same agent as Lamine Yamal - report",
+      "url": "https://motleedsnews.com/transfers/meet-leeds-united-target-tobias-moi-the-midfielder-with-the-same-agent-as-lamine-yamal",
+      "source": "MOT Leeds News"
      }
     ]
    },
    {
     "topic": "Transfers",
-    "text": "There is no plan for Jaka Bijol to leave the club in January despite links to an exit.",
+    "text": "There are reports regarding Jaka Bijol's future, though there is no plan for him to leave the club.",
     "from": [
      {
       "title": "Leeds sources share how ‘enormous bid’ could tempt sale of 2025 arrival - report",
       "url": "https://motleedsnews.com/transfers/what-leeds-united-sources-have-said-as-enormous-bid-update-drops-on-jaka-bijol",
       "source": "MOT Leeds News"
+     },
+     {
+      "title": "Leeds United transfer news: Jaka Bijol stance 'revealed' amid Man Utd links",
+      "url": "https://www.sportsmole.co.uk/football/leeds-united/transfer-talk/news/enormous-bid-leeds-reveal-bijol-stance-amid-man-utd-links_611946.html",
+      "source": "Sports Mole"
      }
     ]
    },
    {
     "topic": "Manager",
-    "text": "Daniel Farke has expressed a desire to welcome quality players to the squad during the upcoming transfer window.",
+    "text": "Daniel Farke has commented on the club's defeat to Aston Villa and the upcoming transfer window.",
     "from": [
-     {
-      "title": "Leeds have green light to open talks for new January signing, bid ready - report",
-      "url": "https://motleedsnews.com/transfers/leeds-united-prepare-move-for-teenage-sensation-louis-page-as-leicesters-sale-stance-emerges",
-      "source": "MOT Leeds News"
-     },
      {
       "title": "‘I'd love to have…’ - Farke makes transfer admission post-Leeds loss vs Aston Villa",
       "url": "https://motleedsnews.com/transfers/what-daniel-farkes-latest-january-transfer-admission-means-for-leeds-united",
       "source": "MOT Leeds News"
+     },
+     {
+      "title": "What Daniel Farke said on Ilia Gruev own goal, Leeds United defeat and transfers",
+      "url": "https://www.leeds-live.co.uk/sport/leeds-united/daniel-farke-live-leeds-united-35099140",
+      "source": "Leeds Live"
+     },
+     {
+      "title": "‘Heartbroken’ - Daniel Farke gives reaction to calamitous Ilia Gruev own goal in Leeds United defeat",
+      "url": "https://www.leeds-live.co.uk/sport/leeds-united/heartbroken-daniel-farke-gives-reaction-35107135",
+      "source": "Leeds Live"
      }
     ]
    }
   ],
-  "stories": 18
+  "stories": 21
  },
  "league": {
   "season": "2026-27",
@@ -9064,7 +9715,7 @@
    "19": "down",
    "20": "down"
   },
-  "at": 1798447535357,
+  "at": 1798468819815,
   "fixtures": [
    {
     "week": 1,
@@ -11849,7 +12500,7 @@
     "date": "2026-12-27T19:00:00.000Z"
    }
   },
-  "oddsAt": 1798447535357,
+  "oddsAt": 1798468819815,
   "played": {
    "ARS_COV": "2026-08-21T19:00:00.000Z",
    "HUL_MUN": "2026-08-22T11:30:00.000Z",
@@ -13732,7 +14383,7 @@
     "r": "L"
    }
   ],
-  "at": 1798447535357
+  "at": 1798468819815
  },
  "rivalsFixed": true,
  "verdicts": [],
@@ -13813,7 +14464,7 @@
     ]
    }
   ],
-  "at": 1798427418715
+  "at": 1798450820253
  },
  "officials": {
   "id": "2026-12-29-hull-city",
@@ -13823,7 +14474,7 @@
   "var": "Constantine Hatzidakis",
   "by": "Premier League",
   "url": "https://www.premierleague.com/en/news/4790704/premier-league-referee-appointments-matchweek-18-officials",
-  "at": 1798441816537
+  "at": 1798465223345
  },
  "roundupsFixed": true,
  "instagram": {
@@ -13836,7 +14487,7 @@
    "bad": 1
   },
   "MOT Leeds News": {
-   "n": 15,
+   "n": 16,
    "bad": 2
   },
   "Sports Mole": {
@@ -13850,6 +14501,21 @@
  },
  "reader": 2,
  "lessons": [
+  {
+   "title": "MOT View: Daniel Farke will fume at PL announcement for Hull v Leeds, he's got history",
+   "topic": "Matches",
+   "by": "ai"
+  },
+  {
+   "title": "McNulty's Premier League half-term report: How have teams fared so far?",
+   "topic": "Premier League",
+   "by": "ai"
+  },
+  {
+   "title": "Officials appointed for Yorkshire derby",
+   "topic": "Matches",
+   "by": "ai"
+  },
   {
    "title": "‘That’s why we’re everyone’s second team’: Premier League fans assess the season so far",
    "topic": "Premier League",
