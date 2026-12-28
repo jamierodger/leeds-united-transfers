@@ -1,3 +1,2 @@
-import { readFileSync } from 'node:fs'; import { readFeed, UA } from './src/feeds.mjs';
-const s = JSON.parse(readFileSync('config/sources.json')); const b = s.feeds.filter(x => /bbc/i.test(x.id + x.name + x.feed)); 
-for (const f of b) { console.log('P|', f.id, f.feed); const t = await (await fetch(f.feed, { headers: { 'user-agent': UA } })).text(); for (const m of t.matchAll(/<item>([\s\S]*?)<\/item>/g)) { const g = k => (new RegExp(`<${k}[^>]*>([\\s\\S]*?)</${k}>`).exec(m[1]) || [])[1]?.replace(/<!\[CDATA\[|\]\]>/g, ''); if (/videos?\//.test(g('link'))) console.log('P|', g('pubDate'), '|', g('title'), '|', g('description'), '|', g('link')); } }
+import { UA } from './src/feeds.mjs';
+for (const id of ['3W3EpuqvUyk','UBu4InaV-7o','XXqqHfTys1s']) { const r = await fetch('https://www.youtube.com/oembed?format=json&url=' + encodeURIComponent('https://www.youtube.com/watch?v=' + id), { headers: { 'user-agent': UA } }); console.log('P|', id, r.status, (await r.text()).slice(0, 120)); }
