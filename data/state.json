@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T19:10:17.468Z",
+ "updated": "2026-12-28T20:10:20.160Z",
  "reports": [
   {
    "title": "Premier League transfer news: What every club plans to do in 2027 January window",
@@ -5955,6 +5955,30 @@
    "kind": "report",
    "opinion": false,
    "players": []
+  },
+  {
+   "title": "Hull vs. Leeds injury, suspension list, predicted XIs",
+   "url": "https://www.sportsmole.co.uk/football/hull-city/injury-news/team-news/hull-vs-leeds-injury-suspension-list-predicted-xis_611881.html",
+   "source": "Sports Mole",
+   "date": "2026-12-28T19:30:00.000Z",
+   "category": "Injuries and team news",
+   "unsure": false,
+   "origin": "Sports Mole",
+   "kind": "report",
+   "opinion": false,
+   "players": []
+  },
+  {
+   "title": "Hull City v Leeds United: Daniel Farke calls for bravery in 'spicy atmosphere' of Yorkshire derby",
+   "url": "https://www.yorkshirepost.co.uk/sport/football/leeds-united/hull-city-v-leeds-united-daniel-farke-calls-for-bravery-in-spicy-atmosphere-of-yorkshire-derby-9529118",
+   "source": "Yorkshire Post",
+   "date": "2026-12-28T13:19:28.000Z",
+   "category": "Matches",
+   "unsure": false,
+   "origin": "Yorkshire Post",
+   "kind": "report",
+   "opinion": false,
+   "players": []
   }
  ],
  "players": {
@@ -7010,7 +7034,7 @@
    "auto": true,
    "status": "ok",
    "count": 2,
-   "lastOk": "2026-12-28T19:10:17.468Z",
+   "lastOk": "2026-12-28T20:10:20.160Z",
    "rating": 1,
    "change": 0,
    "judged": 0,
@@ -7025,7 +7049,7 @@
    "auto": true,
    "status": "ok",
    "count": 19,
-   "lastOk": "2026-12-28T19:10:17.468Z",
+   "lastOk": "2026-12-28T20:10:20.160Z",
    "rating": 0.85,
    "change": 0,
    "judged": 0,
@@ -7040,7 +7064,7 @@
    "auto": true,
    "status": "ok",
    "count": 15,
-   "lastOk": "2026-12-28T19:10:17.468Z",
+   "lastOk": "2026-12-28T20:10:20.160Z",
    "rating": 0.75,
    "change": 0,
    "judged": 0,
@@ -7055,7 +7079,7 @@
    "auto": true,
    "status": "ok",
    "count": 10,
-   "lastOk": "2026-12-28T19:10:17.468Z",
+   "lastOk": "2026-12-28T20:10:20.160Z",
    "rating": 0.5,
    "change": 0,
    "judged": 0,
@@ -7069,8 +7093,8 @@
    "reliability": 0.3,
    "auto": true,
    "status": "ok",
-   "count": 84,
-   "lastOk": "2026-12-28T19:10:17.468Z",
+   "count": 82,
+   "lastOk": "2026-12-28T20:10:20.160Z",
    "rating": 0.2636363636363636,
    "change": -4,
    "judged": 0,
@@ -7087,8 +7111,8 @@
    "reliability": 0.35,
    "auto": true,
    "status": "ok",
-   "count": 132,
-   "lastOk": "2026-12-28T19:10:17.468Z",
+   "count": 138,
+   "lastOk": "2026-12-28T20:10:20.160Z",
    "rating": 0.35,
    "change": 0,
    "judged": 0,
@@ -7103,7 +7127,7 @@
    "auto": true,
    "status": "ok",
    "count": 17,
-   "lastOk": "2026-12-28T19:10:17.468Z",
+   "lastOk": "2026-12-28T20:10:20.160Z",
    "rating": 0.9,
    "change": 0,
    "judged": 0,
@@ -7118,7 +7142,7 @@
    "auto": true,
    "status": "ok",
    "count": 8,
-   "lastOk": "2026-12-28T19:10:17.468Z",
+   "lastOk": "2026-12-28T20:10:20.160Z",
    "rating": 0.88,
    "change": 0,
    "judged": 0,
@@ -7133,7 +7157,7 @@
    "auto": true,
    "status": "ok",
    "count": 20,
-   "lastOk": "2026-12-28T19:10:17.468Z",
+   "lastOk": "2026-12-28T20:10:20.160Z",
    "rating": 0.85,
    "change": 0,
    "judged": 0,
@@ -7148,7 +7172,7 @@
    "auto": true,
    "status": "ok",
    "count": 25,
-   "lastOk": "2026-12-28T19:10:17.468Z",
+   "lastOk": "2026-12-28T20:10:20.160Z",
    "rating": 0.6,
    "change": 0,
    "judged": 0,
@@ -7163,7 +7187,7 @@
    "auto": true,
    "status": "ok",
    "count": 100,
-   "lastOk": "2026-12-28T19:10:17.468Z",
+   "lastOk": "2026-12-28T20:10:20.160Z",
    "rating": 0.9,
    "change": 0,
    "judged": 0,
@@ -7177,8 +7201,8 @@
    "reliability": 0.85,
    "auto": true,
    "status": "ok",
-   "count": 1,
-   "lastOk": "2026-12-28T19:10:17.468Z",
+   "count": 2,
+   "lastOk": "2026-12-28T20:10:20.160Z",
    "rating": 0.85,
    "change": 0,
    "judged": 0,
@@ -7193,7 +7217,7 @@
    "auto": true,
    "status": "ok",
    "count": 23,
-   "lastOk": "2026-12-28T19:10:17.468Z",
+   "lastOk": "2026-12-28T20:10:20.160Z",
    "rating": 0.9,
    "change": 0,
    "judged": 0,
@@ -7208,7 +7232,7 @@
    "auto": true,
    "status": "ok",
    "count": 10,
-   "lastOk": "2026-12-28T19:10:17.468Z",
+   "lastOk": "2026-12-28T20:10:20.160Z",
    "rating": 0.7,
    "change": 0,
    "judged": 0,
@@ -7223,7 +7247,7 @@
    "auto": true,
    "status": "ok",
    "count": 10,
-   "lastOk": "2026-12-28T19:10:17.468Z",
+   "lastOk": "2026-12-28T20:10:20.160Z",
    "rating": 0.8,
    "change": 0,
    "judged": 0,
@@ -7238,7 +7262,7 @@
    "auto": true,
    "status": "ok",
    "count": 100,
-   "lastOk": "2026-12-28T19:10:17.468Z",
+   "lastOk": "2026-12-28T20:10:20.160Z",
    "rating": 0.55,
    "change": 0,
    "judged": 0,
@@ -7253,7 +7277,7 @@
    "auto": true,
    "status": "ok",
    "count": 50,
-   "lastOk": "2026-12-28T19:10:17.468Z",
+   "lastOk": "2026-12-28T20:10:20.160Z",
    "rating": 0.6,
    "change": 0,
    "judged": 0,
@@ -8651,6 +8675,72 @@
    "them|https://www.yorkshireeveningpost.co.uk/sport/football/leeds-united/leeds-united-hull-city-ethan-ampadu-gabi-gudmundsson-noah-okafor-9529060": {
     "at": 1798481419746,
     "players": []
+   },
+   "them|https://www.sportsmole.co.uk/football/hull-city/injury-news/team-news/hull-vs-leeds-injury-suspension-list-predicted-xis_611881.html": {
+    "at": 1798488620160,
+    "side": "them",
+    "title": "Hull vs. Leeds injury, suspension list, predicted XIs",
+    "url": "https://www.sportsmole.co.uk/football/hull-city/injury-news/team-news/hull-vs-leeds-injury-suspension-list-predicted-xis_611881.html",
+    "source": "Sports Mole",
+    "official": false,
+    "date": "2026-12-28T19:30:00.000Z",
+    "players": [
+     {
+      "name": "Lewie Coyle",
+      "status": "out",
+      "why": "concussion"
+     },
+     {
+      "name": "Hidemasa Morita",
+      "status": "out",
+      "why": "calf"
+     },
+     {
+      "name": "Eliot Matazo",
+      "status": "out",
+      "why": "knee"
+     },
+     {
+      "name": "Oli McBurnie",
+      "status": "out",
+      "why": "thigh"
+     },
+     {
+      "name": "Brooke Norton-Cuffy",
+      "status": "out",
+      "why": null
+     },
+     {
+      "name": "Elliot Stroud",
+      "status": "out",
+      "why": "calf"
+     },
+     {
+      "name": "Matt Targett",
+      "status": "out",
+      "why": "ankle"
+     },
+     {
+      "name": "Lucas Gourna-Douath",
+      "status": "out",
+      "why": null
+     },
+     {
+      "name": "Tim Iroegbunam",
+      "status": "out",
+      "why": "thigh"
+     },
+     {
+      "name": "Ryan Giles",
+      "status": "doubt",
+      "why": "calf"
+     },
+     {
+      "name": "Nobel Mendy",
+      "status": "doubt",
+      "why": "hamstring"
+     }
+    ]
    }
   },
   "fixtures": [
@@ -8831,7 +8921,7 @@
     "tbc": false
    }
   ],
-  "fixturesAt": 1798485017468,
+  "fixturesAt": 1798488620160,
   "lastMatch": 1798296033635,
   "next": "2026-12-29T19:30:00.000ZHull City",
   "squad": [
@@ -9923,7 +10013,7 @@
    "19": "down",
    "20": "down"
   },
-  "at": 1798485017468,
+  "at": 1798488620160,
   "fixtures": [
    {
     "week": 1,
@@ -12708,7 +12798,7 @@
     "date": "2026-12-27T19:00:00.000Z"
    }
   },
-  "oddsAt": 1798485017468,
+  "oddsAt": 1798488620160,
   "played": {
    "ARS_COV": "2026-08-21T19:00:00.000Z",
    "HUL_MUN": "2026-08-22T11:30:00.000Z",
@@ -14591,7 +14681,7 @@
     "r": "L"
    }
   ],
-  "at": 1798485017468
+  "at": 1798488620160
  },
  "rivalsFixed": true,
  "verdicts": [],
@@ -14682,7 +14772,7 @@
   "var": "Constantine Hatzidakis",
   "by": "Premier League",
   "url": "https://www.premierleague.com/en/news/4790704/premier-league-referee-appointments-matchweek-18-officials",
-  "at": 1798465223345
+  "at": 1798488620160
  },
  "roundupsFixed": true,
  "instagram": {
