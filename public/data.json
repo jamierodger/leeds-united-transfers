@@ -651,7 +651,7 @@
   }
  ],
  "moves": [],
- "updated": "2026-12-28T18:10:19.746Z",
+ "updated": "2026-12-28T19:10:17.468Z",
  "seeded": false,
  "players": [
   {
@@ -687,7 +687,7 @@
      "Repeated on 5 days over 9 days"
     ]
    },
-   "heat": 1.75,
+   "heat": 1.73,
    "trend": "hotter",
    "days": [
     0,
@@ -697,8 +697,8 @@
     0,
     0,
     1,
-    1,
-    1,
+    2,
+    0,
     0,
     0,
     1,
@@ -787,7 +787,7 @@
      "2 original sources, strongest: Leicestershire Live"
     ]
    },
-   "heat": 1.4,
+   "heat": 1.39,
    "trend": "new",
    "days": [
     0,
@@ -856,7 +856,7 @@
      "2 original sources, strongest: Sports Mole"
     ]
    },
-   "heat": 1.19,
+   "heat": 1.18,
    "trend": "new",
    "days": [
     0,
@@ -922,7 +922,7 @@
      "The Athletic reports no plan for this to happen"
     ]
    },
-   "heat": 0.94,
+   "heat": 0.93,
    "trend": "new",
    "days": [
     0,
@@ -984,7 +984,7 @@
      "Repeated on 4 days over 62 days"
     ]
    },
-   "heat": 0.6,
+   "heat": 0.59,
    "trend": "colder",
    "days": [
     0,
@@ -1072,7 +1072,7 @@
      "1 original source, strongest: Sky Sports"
     ]
    },
-   "heat": 0.59,
+   "heat": 0.58,
    "trend": "colder",
    "days": [
     0,
@@ -1140,7 +1140,7 @@
      "1 original source, strongest: MOT Leeds News"
     ]
    },
-   "heat": 0.56,
+   "heat": 0.55,
    "trend": "new",
    "days": [
     0,
@@ -1316,76 +1316,6 @@
    ]
   },
   {
-   "id": "conor-gallagher",
-   "name": "Conor Gallagher",
-   "done": null,
-   "dir": "in",
-   "no": null,
-   "clubs": [
-    "Tottenham Hotspur"
-   ],
-   "age": 26,
-   "nat": "English",
-   "pos": "midfielder",
-   "stats": {
-    "club": "Tottenham Hotspur",
-    "apps": 28,
-    "goals": 2
-   },
-   "wiki": "https://en.wikipedia.org/wiki/Conor_Gallagher",
-   "verified": true,
-   "stage": "Interest",
-   "firm": [
-    "Tottenham Hotspur"
-   ],
-   "cred": {
-    "score": 23,
-    "label": "Long shot",
-    "why": [
-     "1 original source, strongest: TEAMtalk"
-    ]
-   },
-   "heat": 0.46,
-   "trend": "colder",
-   "days": [
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    1,
-    0,
-    1,
-    0,
-    0,
-    0
-   ],
-   "first": "2026-12-23T14:03:22.000Z",
-   "last": "2026-12-25T15:00:00.000Z",
-   "reports": [
-    {
-     "title": "View: Leeds have got greenlight to sign 163 PL app ace after transfer kitty reveal",
-     "url": "https://motleedsnews.com/transfers/how-leeds-united-have-got-greenlight-for-conor-gallagher-after-transfer-kitty-reveal",
-     "source": "MOT Leeds News",
-     "origin": "TEAMtalk",
-     "date": "2026-12-25T15:00:00.000Z",
-     "note": "This is about Conor Gallagher",
-     "kind": "opinion"
-    },
-    {
-     "title": "Leeds kept updated about 'priceless' midfielder with representatives on alert - report",
-     "url": "https://motleedsnews.com/transfers/conor-gallagher-representatives-on-alert-as-contact-made-with-leeds-united",
-     "source": "MOT Leeds News",
-     "origin": "TEAMtalk",
-     "date": "2026-12-23T14:03:22.000Z",
-     "note": "This is about Conor Gallagher"
-    }
-   ]
-  },
-  {
    "id": "camilo-duran",
    "name": "Camilo Durán",
    "done": null,
@@ -1458,6 +1388,76 @@
      "source": "Sports Mole",
      "origin": "Sports Mole",
      "date": "2026-11-30T12:00:00.000Z"
+    }
+   ]
+  },
+  {
+   "id": "conor-gallagher",
+   "name": "Conor Gallagher",
+   "done": null,
+   "dir": "in",
+   "no": null,
+   "clubs": [
+    "Tottenham Hotspur"
+   ],
+   "age": 26,
+   "nat": "English",
+   "pos": "midfielder",
+   "stats": {
+    "club": "Tottenham Hotspur",
+    "apps": 28,
+    "goals": 2
+   },
+   "wiki": "https://en.wikipedia.org/wiki/Conor_Gallagher",
+   "verified": true,
+   "stage": "Interest",
+   "firm": [
+    "Tottenham Hotspur"
+   ],
+   "cred": {
+    "score": 23,
+    "label": "Long shot",
+    "why": [
+     "1 original source, strongest: TEAMtalk"
+    ]
+   },
+   "heat": 0.45,
+   "trend": "colder",
+   "days": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
+    1,
+    0,
+    0,
+    0
+   ],
+   "first": "2026-12-23T14:03:22.000Z",
+   "last": "2026-12-25T15:00:00.000Z",
+   "reports": [
+    {
+     "title": "View: Leeds have got greenlight to sign 163 PL app ace after transfer kitty reveal",
+     "url": "https://motleedsnews.com/transfers/how-leeds-united-have-got-greenlight-for-conor-gallagher-after-transfer-kitty-reveal",
+     "source": "MOT Leeds News",
+     "origin": "TEAMtalk",
+     "date": "2026-12-25T15:00:00.000Z",
+     "note": "This is about Conor Gallagher",
+     "kind": "opinion"
+    },
+    {
+     "title": "Leeds kept updated about 'priceless' midfielder with representatives on alert - report",
+     "url": "https://motleedsnews.com/transfers/conor-gallagher-representatives-on-alert-as-contact-made-with-leeds-united",
+     "source": "MOT Leeds News",
+     "origin": "TEAMtalk",
+     "date": "2026-12-23T14:03:22.000Z",
+     "note": "This is about Conor Gallagher"
     }
    ]
   },
@@ -1553,7 +1553,7 @@
      "1 original source, strongest: Tuttosport"
     ]
    },
-   "heat": 0.27,
+   "heat": 0.26,
    "trend": "colder",
    "days": [
     0,
@@ -1613,7 +1613,7 @@
      "1 original source, strongest: NUFC Blog"
     ]
    },
-   "heat": 0.24,
+   "heat": 0.23,
    "trend": "colder",
    "days": [
     0,
@@ -1673,7 +1673,7 @@
      "1 original source, strongest: NUFC Blog"
     ]
    },
-   "heat": 0.24,
+   "heat": 0.23,
    "trend": "colder",
    "days": [
     0,
@@ -1934,7 +1934,7 @@
      "1 original source, strongest: MOT Leeds News"
     ]
    },
-   "heat": 0.16,
+   "heat": 0.15,
    "trend": "colder",
    "days": [
     0,
@@ -3439,8 +3439,8 @@
    "reliability": 1,
    "auto": true,
    "status": "ok",
-   "count": 8,
-   "lastOk": "2026-12-28T18:10:19.746Z",
+   "count": 2,
+   "lastOk": "2026-12-28T19:10:17.468Z",
    "rating": 1,
    "change": 0,
    "judged": 0,
@@ -3455,7 +3455,7 @@
    "auto": true,
    "status": "ok",
    "count": 19,
-   "lastOk": "2026-12-28T18:10:19.746Z",
+   "lastOk": "2026-12-28T19:10:17.468Z",
    "rating": 0.85,
    "change": 0,
    "judged": 0,
@@ -3470,7 +3470,7 @@
    "auto": true,
    "status": "ok",
    "count": 15,
-   "lastOk": "2026-12-28T18:10:19.746Z",
+   "lastOk": "2026-12-28T19:10:17.468Z",
    "rating": 0.75,
    "change": 0,
    "judged": 0,
@@ -3485,7 +3485,7 @@
    "auto": true,
    "status": "ok",
    "count": 10,
-   "lastOk": "2026-12-28T18:10:19.746Z",
+   "lastOk": "2026-12-28T19:10:17.468Z",
    "rating": 0.5,
    "change": 0,
    "judged": 0,
@@ -3499,8 +3499,8 @@
    "reliability": 0.3,
    "auto": true,
    "status": "ok",
-   "count": 85,
-   "lastOk": "2026-12-28T18:10:19.746Z",
+   "count": 84,
+   "lastOk": "2026-12-28T19:10:17.468Z",
    "rating": 0.2636363636363636,
    "change": -4,
    "judged": 0,
@@ -3517,8 +3517,8 @@
    "reliability": 0.35,
    "auto": true,
    "status": "ok",
-   "count": 131,
-   "lastOk": "2026-12-28T18:10:19.746Z",
+   "count": 132,
+   "lastOk": "2026-12-28T19:10:17.468Z",
    "rating": 0.35,
    "change": 0,
    "judged": 0,
@@ -3533,7 +3533,7 @@
    "auto": true,
    "status": "ok",
    "count": 17,
-   "lastOk": "2026-12-28T18:10:19.746Z",
+   "lastOk": "2026-12-28T19:10:17.468Z",
    "rating": 0.9,
    "change": 0,
    "judged": 0,
@@ -3548,7 +3548,7 @@
    "auto": true,
    "status": "ok",
    "count": 8,
-   "lastOk": "2026-12-28T18:10:19.746Z",
+   "lastOk": "2026-12-28T19:10:17.468Z",
    "rating": 0.88,
    "change": 0,
    "judged": 0,
@@ -3563,7 +3563,7 @@
    "auto": true,
    "status": "ok",
    "count": 20,
-   "lastOk": "2026-12-28T18:10:19.746Z",
+   "lastOk": "2026-12-28T19:10:17.468Z",
    "rating": 0.85,
    "change": 0,
    "judged": 0,
@@ -3578,7 +3578,7 @@
    "auto": true,
    "status": "ok",
    "count": 25,
-   "lastOk": "2026-12-28T18:10:19.746Z",
+   "lastOk": "2026-12-28T19:10:17.468Z",
    "rating": 0.6,
    "change": 0,
    "judged": 0,
@@ -3593,7 +3593,7 @@
    "auto": true,
    "status": "ok",
    "count": 100,
-   "lastOk": "2026-12-28T18:10:19.746Z",
+   "lastOk": "2026-12-28T19:10:17.468Z",
    "rating": 0.9,
    "change": 0,
    "judged": 0,
@@ -3608,7 +3608,7 @@
    "auto": true,
    "status": "ok",
    "count": 1,
-   "lastOk": "2026-12-28T18:10:19.746Z",
+   "lastOk": "2026-12-28T19:10:17.468Z",
    "rating": 0.85,
    "change": 0,
    "judged": 0,
@@ -3623,7 +3623,7 @@
    "auto": true,
    "status": "ok",
    "count": 23,
-   "lastOk": "2026-12-28T18:10:19.746Z",
+   "lastOk": "2026-12-28T19:10:17.468Z",
    "rating": 0.9,
    "change": 0,
    "judged": 0,
@@ -3638,7 +3638,7 @@
    "auto": true,
    "status": "ok",
    "count": 10,
-   "lastOk": "2026-12-28T18:10:19.746Z",
+   "lastOk": "2026-12-28T19:10:17.468Z",
    "rating": 0.7,
    "change": 0,
    "judged": 0,
@@ -3653,7 +3653,7 @@
    "auto": true,
    "status": "ok",
    "count": 10,
-   "lastOk": "2026-12-28T18:10:19.746Z",
+   "lastOk": "2026-12-28T19:10:17.468Z",
    "rating": 0.8,
    "change": 0,
    "judged": 0,
@@ -3668,7 +3668,7 @@
    "auto": true,
    "status": "ok",
    "count": 100,
-   "lastOk": "2026-12-28T18:10:19.746Z",
+   "lastOk": "2026-12-28T19:10:17.468Z",
    "rating": 0.55,
    "change": 0,
    "judged": 0,
@@ -3683,7 +3683,7 @@
    "auto": true,
    "status": "ok",
    "count": 50,
-   "lastOk": "2026-12-28T18:10:19.746Z",
+   "lastOk": "2026-12-28T19:10:17.468Z",
    "rating": 0.6,
    "change": 0,
    "judged": 0,
@@ -4242,7 +4242,7 @@
     }
    ]
   },
-  "checked": "2026-12-28T18:10:19.746Z",
+  "checked": "2026-12-28T19:10:17.468Z",
   "tvAt": "2026-12-28T15:40:20.962Z",
   "officials": {
    "referee": "Tom Bramall",
@@ -5366,7 +5366,7 @@
     ]
    }
   ],
-  "at": "2026-12-28T18:10:19.746Z",
+  "at": "2026-12-28T19:10:17.468Z",
   "week": {
    "no": 18,
    "matches": [
@@ -5983,7 +5983,7 @@
     "until": "8 January 2027"
    }
   ],
-  "at": "2026-12-28T18:10:19.746Z"
+  "at": "2026-12-28T19:10:17.468Z"
  },
  "window": {
   "name": "January 2027",
@@ -6128,12 +6128,12 @@
   "verdicts": []
  },
  "brief": {
-  "at": "2026-12-28T18:10:51.625Z",
-  "overall": "Leeds United are linked with several new signings while facing questions regarding their attacking options and player departures.",
+  "at": "2026-12-28T19:10:26.179Z",
+  "overall": "Leeds United are linked with several new signings ahead of the January transfer window as the club evaluates its attacking options.",
   "points": [
    {
     "topic": "Transfers",
-    "text": "Reports suggest Leeds are in the race to sign Leicester City youngster Louis Page.",
+    "text": "Leeds United are reportedly in the race to sign Leicester City teenager Louis Page.",
     "from": [
      {
       "title": "Leeds United transfer news: Whites 'prepare move' for Leicester City youngster",
@@ -6149,7 +6149,7 @@
    },
    {
     "topic": "Transfers",
-    "text": "Leeds are reportedly interested in Ajax winger Oscar Gloukh.",
+    "text": "Reports suggest Leeds are interested in Ajax winger Oscar Gloukh.",
     "from": [
      {
       "title": "Leeds United transfer news: Whites join 'eight-team race' for Ajax sensation",
@@ -6165,7 +6165,7 @@
    },
    {
     "topic": "Transfers",
-    "text": "Reports indicate Leeds may sign Viking FK midfielder Tobias Moi.",
+    "text": "The club is reportedly interested in signing Viking FK midfielder Tobias Moi.",
     "from": [
      {
       "title": "Leeds want 'highly-rated' midfielder who has same agent as Lamine Yamal - report",
@@ -6176,7 +6176,7 @@
    },
    {
     "topic": "Transfers",
-    "text": "There are reports regarding Jaka Bijol's future, though there is no plan for him to leave the club.",
+    "text": "There are reports regarding Jaka Bijol's future, though there is no plan for him to leave the club in January.",
     "from": [
      {
       "title": "Leeds sources share how ‘enormous bid’ could tempt sale of 2025 arrival - report",
@@ -6191,22 +6191,17 @@
     ]
    },
    {
-    "topic": "Manager",
-    "text": "Daniel Farke has commented on the club's transfer situation and the recent defeat to Aston Villa.",
+    "topic": "Transfers",
+    "text": "Tarik Muharemovic has reportedly seen his transfer value double amid interest from Liverpool and Barcelona.",
     "from": [
      {
-      "title": "‘I'd love to have…’ - Farke makes transfer admission post-Leeds loss vs Aston Villa",
-      "url": "https://motleedsnews.com/transfers/what-daniel-farkes-latest-january-transfer-admission-means-for-leeds-united",
-      "source": "MOT Leeds News"
-     },
-     {
-      "title": "What Daniel Farke said on Ilia Gruev own goal, Leeds United defeat and transfers",
-      "url": "https://www.leeds-live.co.uk/sport/leeds-united/daniel-farke-live-leeds-united-35099140",
+      "title": "Tarik Muharemovic transfer value 'doubled' as Liverpool and Barcelona interest 'no surprise'",
+      "url": "https://www.leeds-live.co.uk/sport/leeds-united/tarik-muharemovic-transfer-value-doubled-35079245",
       "source": "Leeds Live"
      }
     ]
    }
   ],
-  "stories": 22
+  "stories": 21
  }
 }
