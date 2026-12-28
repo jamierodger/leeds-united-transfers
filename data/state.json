@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T17:10:17.277Z",
+ "updated": "2026-12-28T18:10:19.746Z",
  "reports": [
   {
    "title": "Premier League transfer news: What every club plans to do in 2027 January window",
@@ -5871,6 +5871,90 @@
    "opinion": false,
    "players": [],
    "ai": 1
+  },
+  {
+   "title": "Farke on Hull City data defiance and Leeds United's big challenge in derby",
+   "url": "https://www.leedsunited.com/en/news/farke-on-hull-city-data-defiance-and-leeds-uniteds-big-challenge-in-derby",
+   "source": "Leeds United (official)",
+   "date": "2026-12-28T12:00:00.000Z",
+   "category": "Matches",
+   "unsure": false,
+   "origin": "Leeds United (official)",
+   "kind": "report",
+   "opinion": false,
+   "players": []
+  },
+  {
+   "title": "\"A spicy atmosphere\" Farke previews Premier League clash against Hull City",
+   "url": "https://www.leedsunited.com/en/news/a-spicy-atmosphere-farke-previews-premier-league-clash-against-hull-city",
+   "source": "Leeds United (official)",
+   "date": "2026-12-28T12:00:00.000Z",
+   "category": "Matches",
+   "origin": "Leeds United (official)",
+   "kind": "report",
+   "opinion": false,
+   "players": [],
+   "ai": 1
+  },
+  {
+   "title": "Information for supporters travelling to the MKM Stadium",
+   "url": "https://www.leedsunited.com/en/news/information-for-supporters-travelling-to-the-mkm-stadium",
+   "source": "Leeds United (official)",
+   "date": "2026-12-28T12:00:00.000Z",
+   "category": "Fans and community",
+   "unsure": false,
+   "origin": "Leeds United (official)",
+   "kind": "chat",
+   "opinion": false,
+   "players": []
+  },
+  {
+   "title": "Farke gives updates on Ampadu, Okafor & Gudmundsson ahead of Hull trip",
+   "url": "https://www.leedsunited.com/en/news/farke-gives-updates-on-ampadu-okafor-and-gudmundsson-ahead-of-hull-trip",
+   "source": "Leeds United (official)",
+   "date": "2026-12-28T12:00:00.000Z",
+   "category": "Matches",
+   "unsure": false,
+   "origin": "Leeds United (official)",
+   "kind": "report",
+   "opinion": false,
+   "players": []
+  },
+  {
+   "title": "FPL: 31 points in last six games for Swiss star",
+   "url": "https://www.leedsunited.com/en/news/fpl-31-points-in-last-six-games-for-swiss-star",
+   "source": "Leeds United (official)",
+   "date": "2026-12-28T12:00:00.000Z",
+   "category": "Fans and community",
+   "unsure": false,
+   "origin": "Leeds United (official)",
+   "kind": "report",
+   "opinion": false,
+   "players": []
+  },
+  {
+   "title": "Win a mascot experience for Bournemouth fixture",
+   "url": "https://www.leedsunited.com/en/news/win-a-mascot-experience-for-bournemouth-fixture",
+   "source": "Leeds United (official)",
+   "date": "2026-12-28T12:00:00.000Z",
+   "category": "Fans and community",
+   "origin": "Leeds United (official)",
+   "kind": "report",
+   "opinion": false,
+   "players": [],
+   "ai": 1
+  },
+  {
+   "title": "Leeds United predicted line-up vs Hull City with Gabi Gudmundsson, Anton Stach & Noah Okafor decisions",
+   "url": "https://www.yorkshireeveningpost.co.uk/sport/football/leeds-united/leeds-united-hull-city-ethan-ampadu-gabi-gudmundsson-noah-okafor-9529060",
+   "source": "Yorkshire Evening Post",
+   "date": "2026-12-28T17:11:58.000Z",
+   "category": "Injuries and team news",
+   "unsure": false,
+   "origin": "Yorkshire Evening Post",
+   "kind": "report",
+   "opinion": false,
+   "players": []
   }
  ],
  "players": {
@@ -6925,8 +7009,8 @@
    "reliability": 1,
    "auto": true,
    "status": "ok",
-   "count": 2,
-   "lastOk": "2026-12-28T17:10:17.277Z",
+   "count": 8,
+   "lastOk": "2026-12-28T18:10:19.746Z",
    "rating": 1,
    "change": 0,
    "judged": 0,
@@ -6941,7 +7025,7 @@
    "auto": true,
    "status": "ok",
    "count": 19,
-   "lastOk": "2026-12-28T17:10:17.277Z",
+   "lastOk": "2026-12-28T18:10:19.746Z",
    "rating": 0.85,
    "change": 0,
    "judged": 0,
@@ -6956,7 +7040,7 @@
    "auto": true,
    "status": "ok",
    "count": 15,
-   "lastOk": "2026-12-28T17:10:17.277Z",
+   "lastOk": "2026-12-28T18:10:19.746Z",
    "rating": 0.75,
    "change": 0,
    "judged": 0,
@@ -6971,7 +7055,7 @@
    "auto": true,
    "status": "ok",
    "count": 10,
-   "lastOk": "2026-12-28T17:10:17.277Z",
+   "lastOk": "2026-12-28T18:10:19.746Z",
    "rating": 0.5,
    "change": 0,
    "judged": 0,
@@ -6986,7 +7070,7 @@
    "auto": true,
    "status": "ok",
    "count": 85,
-   "lastOk": "2026-12-28T17:10:17.277Z",
+   "lastOk": "2026-12-28T18:10:19.746Z",
    "rating": 0.2636363636363636,
    "change": -4,
    "judged": 0,
@@ -7004,7 +7088,7 @@
    "auto": true,
    "status": "ok",
    "count": 131,
-   "lastOk": "2026-12-28T17:10:17.277Z",
+   "lastOk": "2026-12-28T18:10:19.746Z",
    "rating": 0.35,
    "change": 0,
    "judged": 0,
@@ -7019,7 +7103,7 @@
    "auto": true,
    "status": "ok",
    "count": 17,
-   "lastOk": "2026-12-28T17:10:17.277Z",
+   "lastOk": "2026-12-28T18:10:19.746Z",
    "rating": 0.9,
    "change": 0,
    "judged": 0,
@@ -7033,8 +7117,8 @@
    "reliability": 0.88,
    "auto": true,
    "status": "ok",
-   "count": 7,
-   "lastOk": "2026-12-28T17:10:17.277Z",
+   "count": 8,
+   "lastOk": "2026-12-28T18:10:19.746Z",
    "rating": 0.88,
    "change": 0,
    "judged": 0,
@@ -7049,7 +7133,7 @@
    "auto": true,
    "status": "ok",
    "count": 20,
-   "lastOk": "2026-12-28T17:10:17.277Z",
+   "lastOk": "2026-12-28T18:10:19.746Z",
    "rating": 0.85,
    "change": 0,
    "judged": 0,
@@ -7064,7 +7148,7 @@
    "auto": true,
    "status": "ok",
    "count": 25,
-   "lastOk": "2026-12-28T17:10:17.277Z",
+   "lastOk": "2026-12-28T18:10:19.746Z",
    "rating": 0.6,
    "change": 0,
    "judged": 0,
@@ -7079,7 +7163,7 @@
    "auto": true,
    "status": "ok",
    "count": 100,
-   "lastOk": "2026-12-28T17:10:17.277Z",
+   "lastOk": "2026-12-28T18:10:19.746Z",
    "rating": 0.9,
    "change": 0,
    "judged": 0,
@@ -7094,7 +7178,7 @@
    "auto": true,
    "status": "ok",
    "count": 1,
-   "lastOk": "2026-12-28T17:10:17.277Z",
+   "lastOk": "2026-12-28T18:10:19.746Z",
    "rating": 0.85,
    "change": 0,
    "judged": 0,
@@ -7109,7 +7193,7 @@
    "auto": true,
    "status": "ok",
    "count": 23,
-   "lastOk": "2026-12-28T17:10:17.277Z",
+   "lastOk": "2026-12-28T18:10:19.746Z",
    "rating": 0.9,
    "change": 0,
    "judged": 0,
@@ -7124,7 +7208,7 @@
    "auto": true,
    "status": "ok",
    "count": 10,
-   "lastOk": "2026-12-28T17:10:17.277Z",
+   "lastOk": "2026-12-28T18:10:19.746Z",
    "rating": 0.7,
    "change": 0,
    "judged": 0,
@@ -7139,7 +7223,7 @@
    "auto": true,
    "status": "ok",
    "count": 10,
-   "lastOk": "2026-12-28T17:10:17.277Z",
+   "lastOk": "2026-12-28T18:10:19.746Z",
    "rating": 0.8,
    "change": 0,
    "judged": 0,
@@ -7154,7 +7238,7 @@
    "auto": true,
    "status": "ok",
    "count": 100,
-   "lastOk": "2026-12-28T17:10:17.277Z",
+   "lastOk": "2026-12-28T18:10:19.746Z",
    "rating": 0.55,
    "change": 0,
    "judged": 0,
@@ -7169,7 +7253,7 @@
    "auto": true,
    "status": "ok",
    "count": 50,
-   "lastOk": "2026-12-28T17:10:17.277Z",
+   "lastOk": "2026-12-28T18:10:19.746Z",
    "rating": 0.6,
    "change": 0,
    "judged": 0,
@@ -8549,6 +8633,24 @@
    "them|https://www.yorkshireeveningpost.co.uk/sport/football/leeds-united/leeds-united-hull-city-nobel-mendy-brooke-norton-cuffy-lucas-gourna-douath-lewie-coyle-ryan-giles-9529367": {
     "at": 1798477817277,
     "players": []
+   },
+   "leeds|https://www.leedsunited.com/en/news/a-spicy-atmosphere-farke-previews-premier-league-clash-against-hull-city": {
+    "at": 1798481419746,
+    "side": "leeds",
+    "title": "\"A spicy atmosphere\" Farke previews Premier League clash against Hull City",
+    "url": "https://www.leedsunited.com/en/news/a-spicy-atmosphere-farke-previews-premier-league-clash-against-hull-city",
+    "source": "Leeds United (official)",
+    "official": true,
+    "date": "2026-12-28T12:00:00.000Z",
+    "players": []
+   },
+   "leeds|https://www.yorkshireeveningpost.co.uk/sport/football/leeds-united/leeds-united-hull-city-ethan-ampadu-gabi-gudmundsson-noah-okafor-9529060": {
+    "at": 1798481419746,
+    "players": []
+   },
+   "them|https://www.yorkshireeveningpost.co.uk/sport/football/leeds-united/leeds-united-hull-city-ethan-ampadu-gabi-gudmundsson-noah-okafor-9529060": {
+    "at": 1798481419746,
+    "players": []
    }
   },
   "fixtures": [
@@ -8729,7 +8831,7 @@
     "tbc": false
    }
   ],
-  "fixturesAt": 1798477817277,
+  "fixturesAt": 1798481419746,
   "lastMatch": 1798296033635,
   "next": "2026-12-29T19:30:00.000ZHull City",
   "squad": [
@@ -9027,13 +9129,13 @@
   }
  },
  "brief": {
-  "key": "v10|Leeds want 'highly-rated' midfielder who has same agent as Lamine Yamal - report|Leeds United transfer news: Whites 'prepare move' for Leicester City youngster|Leeds have green light to open talks for new January signing, bid ready - report|Leeds United transfer news: Whites join 'eight-team race' for Ajax sensation|Leeds sniff around attacker who only Yamal & two others are outperforming - report|Leeds sources share how ‘enormous bid’ could tempt sale of 2025 arrival - report|Tarik Muharemovic transfer value 'doubled' as Liverpool and Barcelona interest 'no surprise'|ETHAN AMPADU INTERVIEW: Leeds United's inspirational captain on being his own harshest critic, upholding standards at Thorp Arch, why he got 'a bit too drunk' at their promotion parade - and his dream to emulate Billy Bremner|‘Done more to help’ - Sean Longstaff’s message to Leeds United squad after Ilia Gruev own goal|Leeds United transfer news: Jaka Bijol stance 'revealed' amid Man Utd links|“Nowhere near” - Leeds United fans on Aston Villa defeat, Ilia Gruev own goal and squad declaration|Former Leeds United striker reveals broken £1m promise and explains Elland Road love|Leeds United face transfer gamble as goals dilemma sparks attack question|‘I'd love to have…’ - Farke makes transfer admission post-Leeds loss vs Aston Villa|Magical Manzambi produces again as Fulham push self-destruct button|Leeds United's Ethan Ampadu problem might only be fixed by long-term transfer aim|Exiled Alejandro Garnacho 'wants to leave', declares Aston Villa boss Unai Emery: TOM COLLOMOSSE on their win over Leeds - and the player who makes winning easier|'Shocker' Gruev own goal summed up Leeds in Villa loss, says fan|What Daniel Farke said on Ilia Gruev own goal, Leeds United defeat and transfers",
-  "at": "2026-12-28T17:10:54.861Z",
-  "overall": "Leeds United are linked with several new signings while facing questions regarding player departures and recent squad performances.",
+  "key": "v10|Leeds want 'highly-rated' midfielder who has same agent as Lamine Yamal - report|Leeds United transfer news: Whites 'prepare move' for Leicester City youngster|Leeds have green light to open talks for new January signing, bid ready - report|Leeds United transfer news: Whites join 'eight-team race' for Ajax sensation|Leeds sniff around attacker who only Yamal & two others are outperforming - report|Leeds sources share how ‘enormous bid’ could tempt sale of 2025 arrival - report|Tarik Muharemovic transfer value 'doubled' as Liverpool and Barcelona interest 'no surprise'|ETHAN AMPADU INTERVIEW: Leeds United's inspirational captain on being his own harshest critic, upholding standards at Thorp Arch, why he got 'a bit too drunk' at their promotion parade - and his dream to emulate Billy Bremner|Information for supporters travelling to the MKM Stadium|FPL: 31 points in last six games for Swiss star|Win a mascot experience for Bournemouth fixture|‘Done more to help’ - Sean Longstaff’s message to Leeds United squad after Ilia Gruev own goal|Leeds United transfer news: Jaka Bijol stance 'revealed' amid Man Utd links|“Nowhere near” - Leeds United fans on Aston Villa defeat, Ilia Gruev own goal and squad declaration|Former Leeds United striker reveals broken £1m promise and explains Elland Road love|Leeds United face transfer gamble as goals dilemma sparks attack question|‘I'd love to have…’ - Farke makes transfer admission post-Leeds loss vs Aston Villa|Magical Manzambi produces again as Fulham push self-destruct button|Leeds United's Ethan Ampadu problem might only be fixed by long-term transfer aim|Exiled Alejandro Garnacho 'wants to leave', declares Aston Villa boss Unai Emery: TOM COLLOMOSSE on their win over Leeds - and the player who makes winning easier|'Shocker' Gruev own goal summed up Leeds in Villa loss, says fan|What Daniel Farke said on Ilia Gruev own goal, Leeds United defeat and transfers",
+  "at": "2026-12-28T18:10:51.625Z",
+  "overall": "Leeds United are linked with several new signings while facing questions regarding their attacking options and player departures.",
   "points": [
    {
     "topic": "Transfers",
-    "text": "Leeds United are reportedly in the race to sign Leicester City teenager Louis Page.",
+    "text": "Reports suggest Leeds are in the race to sign Leicester City youngster Louis Page.",
     "from": [
      {
       "title": "Leeds United transfer news: Whites 'prepare move' for Leicester City youngster",
@@ -9049,7 +9151,7 @@
    },
    {
     "topic": "Transfers",
-    "text": "Reports suggest Leeds are interested in Ajax winger Oscar Gloukh.",
+    "text": "Leeds are reportedly interested in Ajax winger Oscar Gloukh.",
     "from": [
      {
       "title": "Leeds United transfer news: Whites join 'eight-team race' for Ajax sensation",
@@ -9065,7 +9167,7 @@
    },
    {
     "topic": "Transfers",
-    "text": "Leeds United are reportedly interested in signing Viking FK midfielder Tobias Moi.",
+    "text": "Reports indicate Leeds may sign Viking FK midfielder Tobias Moi.",
     "from": [
      {
       "title": "Leeds want 'highly-rated' midfielder who has same agent as Lamine Yamal - report",
@@ -9076,7 +9178,7 @@
    },
    {
     "topic": "Transfers",
-    "text": "Jaka Bijol has been linked with a potential exit in January, though there is no plan for it to happen.",
+    "text": "There are reports regarding Jaka Bijol's future, though there is no plan for him to leave the club.",
     "from": [
      {
       "title": "Leeds sources share how ‘enormous bid’ could tempt sale of 2025 arrival - report",
@@ -9091,18 +9193,23 @@
     ]
    },
    {
-    "topic": "Transfers",
-    "text": "Tarik Muharemovic is reportedly attracting interest from Liverpool and Barcelona.",
+    "topic": "Manager",
+    "text": "Daniel Farke has commented on the club's transfer situation and the recent defeat to Aston Villa.",
     "from": [
      {
-      "title": "Tarik Muharemovic transfer value 'doubled' as Liverpool and Barcelona interest 'no surprise'",
-      "url": "https://www.leeds-live.co.uk/sport/leeds-united/tarik-muharemovic-transfer-value-doubled-35079245",
+      "title": "‘I'd love to have…’ - Farke makes transfer admission post-Leeds loss vs Aston Villa",
+      "url": "https://motleedsnews.com/transfers/what-daniel-farkes-latest-january-transfer-admission-means-for-leeds-united",
+      "source": "MOT Leeds News"
+     },
+     {
+      "title": "What Daniel Farke said on Ilia Gruev own goal, Leeds United defeat and transfers",
+      "url": "https://www.leeds-live.co.uk/sport/leeds-united/daniel-farke-live-leeds-united-35099140",
       "source": "Leeds Live"
      }
     ]
    }
   ],
-  "stories": 19
+  "stories": 22
  },
  "league": {
   "season": "2026-27",
@@ -9821,7 +9928,7 @@
    "19": "down",
    "20": "down"
   },
-  "at": 1798477817277,
+  "at": 1798481419746,
   "fixtures": [
    {
     "week": 1,
@@ -12606,7 +12713,7 @@
     "date": "2026-12-27T19:00:00.000Z"
    }
   },
-  "oddsAt": 1798477817277,
+  "oddsAt": 1798481419746,
   "played": {
    "ARS_COV": "2026-08-21T19:00:00.000Z",
    "HUL_MUN": "2026-08-22T11:30:00.000Z",
@@ -14489,7 +14596,7 @@
     "r": "L"
    }
   ],
-  "at": 1798477817277
+  "at": 1798481419746
  },
  "rivalsFixed": true,
  "verdicts": [],
@@ -14607,6 +14714,16 @@
  },
  "reader": 3,
  "lessons": [
+  {
+   "title": "Win a mascot experience for Bournemouth fixture",
+   "topic": "Fans and community",
+   "by": "ai"
+  },
+  {
+   "title": "\"A spicy atmosphere\" Farke previews Premier League clash against Hull City",
+   "topic": "Matches",
+   "by": "ai"
+  },
   {
    "title": "‘That’s why we’re everyone’s second team’: Premier League fans assess the season so far",
    "topic": "Premier League",
