@@ -1,13 +1,19 @@
-import { readFileSync } from 'node:fs'; import { publicEncrypt, randomBytes, createCipheriv } from 'node:crypto'; import { gzipSync } from 'node:zlib';
-import { UA, parseFeed, robotsAllows, aiWelcome } from './src/feeds.mjs';
-const S = JSON.parse(readFileSync('config/sources.json')).feeds.filter(s => s.type !== 'sitemap').map(s => [s.name, s.feed]);
-const X = [['The Square Ball', 'https://thesquareball.net/feed/'], ['Yorkshire Post', 'https://www.yorkshirepost.co.uk/sport/football/leeds-united/rss'], ['Daily Mail', 'https://www.dailymail.co.uk/sport/teampages/leeds-united.rss'], ['The Athletic', 'https://www.nytimes.com/athletic/rss/premier-league/'], ['South Leeds Life', 'https://southleedslife.com/tag/elland-road/feed/'], ['FourFourTwo', 'https://www.fourfourtwo.com/feeds/tag/leeds-united'], ['BBC West Yorkshire', 'https://feeds.bbci.co.uk/news/england/leeds_and_west_yorkshire/rss.xml'], ['Training Ground Guru', 'https://trainingground.guru/feed'], ['The Leeds Press', 'https://theleedspress.com/feed/']];
-const get = u => fetch(u, { headers: { 'user-agent': UA, accept: 'application/rss+xml, application/xml, text/xml' }, signal: AbortSignal.timeout(20000) }), out = {};
-for (const [n, u] of [...S, ...X]) try {
-  const x = new URL(u), rb = await fetch(x.origin + '/robots.txt', { headers: { 'user-agent': UA } }).then(r => r.ok ? r.text() : '').catch(() => ''); if (rb && !robotsAllows(rb, x.pathname + x.search)) continue; const ai = aiWelcome(rb);
-  const r = await get(u); if (!r.ok) { console.log('P| ' + n + ' ' + r.status); continue; }
-  out[n] = { ai, items: parseFeed(await r.text()).map(i => ({ title: i.title, url: i.url, date: i.date, tags: i.tags, desc: ai ? i.desc : '', body: ai ? i.body : '' })) };
-} catch (e) { console.log('P| ' + n + ' ' + e.message.slice(0, 60)); }
-const key = randomBytes(32), iv = randomBytes(12), c = createCipheriv('aes-256-gcm', key, iv), d = Buffer.concat([c.update(gzipSync(JSON.stringify(out))), c.final()]);
-const b = JSON.stringify({ k: publicEncrypt(readFileSync('pub.pem'), key).toString('base64'), iv: iv.toString('base64'), t: c.getAuthTag().toString('base64'), d: d.toString('base64') });
-for (let i = 0; i < b.length; i += 3000) console.log('P|#' + b.slice(i, i + 3000));
+import { readPage, robotsAllows, UA } from './src/feeds.mjs';
+const P = (...a) => console.log('P| ' + a.join(' '));
+const strip = h => h.replace(/<(script|style|svg)[\s\S]*?<\/\1>/gi, ' ').replace(/<[^>]+>/g, '|').replace(/&nbsp;/g, ' ').replace(/(\|\s*)+/g, '|');
+const names = ['Trafford', 'Bogle', 'Longstaff', 'Okafor', 'Cresswell', 'Mills', 'Zetterer', 'Bijol'];
+async function look(url, tag) {
+  try { const h = await readPage(url); P('OK', tag, url, h.length, names.map(n => n + ':' + h.split(n).length).join(' ')); return h; } catch (e) { P('NO', tag, url, e.message); return ''; }
+}
+const links = (h, base, re) => [...new Set([...h.matchAll(/href="([^"#]+)"/g)].map(m => { try { return new URL(m[1], base).href; } catch { return ''; } }))].filter(u => re.test(u));
+const near = (h, w, n = 260, max = 2) => { const t = strip(h); let i = -1, k = 0; while ((i = t.indexOf(w, i + 1)) >= 0 && k++ < max) P('   …', t.slice(Math.max(0, i - n / 2), i + n).replace(/\s+/g, ' ')); };
+let h = await look('https://www.leedsunited.com/en/matches/mens/results', 'leeds results');
+let l = links(h, 'https://www.leedsunited.com', /match/i); P('links', l.slice(0, 25).join(' , '));
+h = await look('https://www.leedsunited.com/en/matches/mens/fixtures', 'leeds fixtures'); l = links(h, 'https://www.leedsunited.com', /match/i); P('links', l.slice(0, 25).join(' , '));
+h = await look('https://www.leedsunited.com/sitemaps/sitemap/0.xml', 'sitemap'); const locs = [...h.matchAll(/<loc>([^<]+)/g)].map(m => m[1]); const vil = locs.filter(u => /villa|line-?up|team-news|full-time|match-report|starting/i.test(u)).slice(-0); P('sitemap', locs.length, vil.filter(u => /aston-villa/i.test(u)).slice(0, 30).join(' , ')); P('matchlike', locs.filter(u => /\/matches\//.test(u)).slice(0, 12).join(' , '));
+h = await look('https://www.skysports.com/football/aston-villa-vs-leeds-united/teams/5619626684301403232', 'sky teams'); near(h, 'Trafford', 700, 1); near(h, 'Okafor', 500, 1); { const i = h.indexOf('Okafor'); P('   raw', h.slice(i - 900, i + 500).replace(/\s+/g, ' ')); }
+h = await look('https://www.skysports.com/leeds-united-results', 'sky results'); P('links', links(h, 'https://www.skysports.com', /-vs-/).slice(0, 8).join(' , '));
+h = await look('https://www.skysports.com/leeds-united-fixtures', 'sky fixtures'); P('links', links(h, 'https://www.skysports.com', /-vs-/).slice(0, 8).join(' , '));
+h = await look('https://www.bbc.co.uk/sport/football/teams/leeds-united/scores-fixtures', 'bbc'); l = links(h, 'https://www.bbc.co.uk', /football\/(?:live|articles|\d)/); P('links', l.slice(0, 12).join(' , '));
+for (const u of l.slice(0, 2)) { h = await look(u, 'bbc match'); const i = h.indexOf('Trafford'); P('   raw', h.slice(Math.max(0, i - 300), i + 700).replace(/\s+/g, ' ')); const j = h.search(/substitut/i); P('   sub', h.slice(j - 100, j + 500).replace(/\s+/g, ' ')); }
+for (const u of ['https://www.leedsunited.com/en/news', 'https://www.sportsmole.co.uk/football/aston-villa/news/aston-villa-leeds-starting-lineups-confirmed-how-have-emery-farke-replaced-suspended-duo_611790.html', 'https://www.premierleague.com/en/matches', 'https://www.myfootballfacts.com/match/english-premier-league-2026-2027-aston-villa-vs-leeds-united-2026-12-26/', 'https://www.avfc.co.uk/news/2026/december/26/report-villa-v-leeds/']) { h = await look(u, 'other'); near(h, 'Zetterer', 700, 1); }
