@@ -616,7 +616,7 @@
   }
  ],
  "moves": [],
- "updated": "2026-12-28T04:10:18.991Z",
+ "updated": "2026-12-28T05:10:17.703Z",
  "seeded": false,
  "players": [
   {
@@ -651,7 +651,7 @@
      "Repeated on 5 days over 9 days"
     ]
    },
-   "heat": 2,
+   "heat": 1.98,
    "trend": "hotter",
    "days": [
     0,
@@ -665,8 +665,8 @@
     2,
     0,
     0,
-    0,
     1,
+    0,
     1
    ],
    "first": "2026-12-18T17:00:00.000Z",
@@ -750,7 +750,7 @@
      "2 original sources, strongest: Leicestershire Live"
     ]
    },
-   "heat": 1.61,
+   "heat": 1.59,
    "trend": "new",
    "days": [
     0,
@@ -818,7 +818,7 @@
      "2 original sources, strongest: Sports Mole"
     ]
    },
-   "heat": 1.36,
+   "heat": 1.35,
    "trend": "new",
    "days": [
     0,
@@ -883,7 +883,7 @@
      "The Athletic reports no plan for this to happen"
     ]
    },
-   "heat": 1.07,
+   "heat": 1.06,
    "trend": "new",
    "days": [
     0,
@@ -1098,7 +1098,7 @@
      "3 original sources, strongest: Daily Mail"
     ]
    },
-   "heat": 0.54,
+   "heat": 0.53,
    "trend": "colder",
    "days": [
     0,
@@ -1240,7 +1240,7 @@
      "1 original source, strongest: TEAMtalk"
     ]
    },
-   "heat": 0.53,
+   "heat": 0.52,
    "trend": "steady",
    "days": [
     0,
@@ -1310,7 +1310,7 @@
      "Repeated on 3 days over 25 days"
     ]
    },
-   "heat": 0.52,
+   "heat": 0.51,
    "trend": "hotter",
    "days": [
     0,
@@ -1385,7 +1385,7 @@
      "Someone involved has denied or played it down"
     ]
    },
-   "heat": 0.39,
+   "heat": 0.38,
    "trend": "colder",
    "days": [
     0,
@@ -1623,7 +1623,7 @@
      "Only opinion or pundit talk, so scored low"
     ]
    },
-   "heat": 0.23,
+   "heat": 0.22,
    "trend": "colder",
    "days": [
     0,
@@ -2102,6 +2102,14 @@
   }
  ],
  "news": [
+  {
+   "title": "Leeds United face transfer gamble as goals dilemma sparks attack question",
+   "url": "https://www.leeds-live.co.uk/sport/leeds-united/leeds-united-face-transfer-gamble-35084697",
+   "source": "Leeds Live",
+   "origin": "Leeds Live",
+   "date": "2026-12-28T05:00:00.000Z",
+   "category": "Transfer talk"
+  },
   {
    "title": "View: The two stats that show Leeds simply must not panic ahead of Hull showdown",
    "url": "https://motleedsnews.com/match/the-two-stats-that-show-how-leeds-united-must-react-to-aston-villa-defeat",
@@ -3309,14 +3317,6 @@
    "origin": "MOT Leeds News",
    "date": "2026-12-22T19:00:00.000Z",
    "category": "Players"
-  },
-  {
-   "title": "Premier League broadcast selections mean Friday night lights in February",
-   "url": "https://www.leedsunited.com/en/news/premier-league-broadcast-selections-mean-friday-night-lights-in-february",
-   "source": "Leeds United (official)",
-   "origin": "Leeds United (official)",
-   "date": "2026-12-22T17:29:23.456Z",
-   "category": "Premier League"
   }
  ],
  "sources": [
@@ -3329,7 +3329,7 @@
    "auto": true,
    "status": "ok",
    "count": 2,
-   "lastOk": "2026-12-28T04:10:18.991Z",
+   "lastOk": "2026-12-28T05:10:17.703Z",
    "rating": 1,
    "change": 0,
    "judged": 0,
@@ -3344,7 +3344,7 @@
    "auto": true,
    "status": "ok",
    "count": 19,
-   "lastOk": "2026-12-28T04:10:18.991Z",
+   "lastOk": "2026-12-28T05:10:17.703Z",
    "rating": 0.85,
    "change": 0,
    "judged": 0,
@@ -3359,7 +3359,7 @@
    "auto": true,
    "status": "ok",
    "count": 15,
-   "lastOk": "2026-12-28T04:10:18.991Z",
+   "lastOk": "2026-12-28T05:10:17.703Z",
    "rating": 0.75,
    "change": 0,
    "judged": 0,
@@ -3374,7 +3374,7 @@
    "auto": true,
    "status": "ok",
    "count": 10,
-   "lastOk": "2026-12-28T04:10:18.991Z",
+   "lastOk": "2026-12-28T05:10:17.703Z",
    "rating": 0.5,
    "change": 0,
    "judged": 0,
@@ -3389,7 +3389,7 @@
    "auto": true,
    "status": "ok",
    "count": 90,
-   "lastOk": "2026-12-28T04:10:18.991Z",
+   "lastOk": "2026-12-28T05:10:17.703Z",
    "rating": 0.2652173913043478,
    "change": -3,
    "judged": 0,
@@ -3407,7 +3407,7 @@
    "auto": true,
    "status": "ok",
    "count": 114,
-   "lastOk": "2026-12-28T04:10:18.991Z",
+   "lastOk": "2026-12-28T05:10:17.703Z",
    "rating": 0.35,
    "change": 0,
    "judged": 0,
@@ -3422,7 +3422,7 @@
    "auto": true,
    "status": "ok",
    "count": 18,
-   "lastOk": "2026-12-28T04:10:18.991Z",
+   "lastOk": "2026-12-28T05:10:17.703Z",
    "rating": 0.9,
    "change": 0,
    "judged": 0,
@@ -3437,7 +3437,7 @@
    "auto": true,
    "status": "ok",
    "count": 3,
-   "lastOk": "2026-12-28T04:10:18.991Z",
+   "lastOk": "2026-12-28T05:10:17.703Z",
    "rating": 0.88,
    "change": 0,
    "judged": 0,
@@ -3452,7 +3452,7 @@
    "auto": true,
    "status": "ok",
    "count": 20,
-   "lastOk": "2026-12-28T04:10:18.991Z",
+   "lastOk": "2026-12-28T05:10:17.703Z",
    "rating": 0.85,
    "change": 0,
    "judged": 0,
@@ -3467,7 +3467,7 @@
    "auto": true,
    "status": "ok",
    "count": 25,
-   "lastOk": "2026-12-28T04:10:18.991Z",
+   "lastOk": "2026-12-28T05:10:17.703Z",
    "rating": 0.6,
    "change": 0,
    "judged": 0,
@@ -3482,7 +3482,7 @@
    "auto": true,
    "status": "ok",
    "count": 100,
-   "lastOk": "2026-12-28T04:10:18.991Z",
+   "lastOk": "2026-12-28T05:10:17.703Z",
    "rating": 0.9,
    "change": 0,
    "judged": 0,
@@ -3497,7 +3497,7 @@
    "auto": true,
    "status": "ok",
    "count": 1,
-   "lastOk": "2026-12-28T04:10:18.991Z",
+   "lastOk": "2026-12-28T05:10:17.703Z",
    "rating": 0.85,
    "change": 0,
    "judged": 0,
@@ -3512,7 +3512,7 @@
    "auto": true,
    "status": "ok",
    "count": 24,
-   "lastOk": "2026-12-28T04:10:18.991Z",
+   "lastOk": "2026-12-28T05:10:17.703Z",
    "rating": 0.9,
    "change": 0,
    "judged": 0,
@@ -3527,7 +3527,7 @@
    "auto": true,
    "status": "ok",
    "count": 10,
-   "lastOk": "2026-12-28T04:10:18.991Z",
+   "lastOk": "2026-12-28T05:10:17.703Z",
    "rating": 0.7,
    "change": 0,
    "judged": 0,
@@ -3542,7 +3542,7 @@
    "auto": true,
    "status": "ok",
    "count": 10,
-   "lastOk": "2026-12-28T04:10:18.991Z",
+   "lastOk": "2026-12-28T05:10:17.703Z",
    "rating": 0.8,
    "change": 0,
    "judged": 0,
@@ -3557,7 +3557,7 @@
    "auto": true,
    "status": "ok",
    "count": 100,
-   "lastOk": "2026-12-28T04:10:18.991Z",
+   "lastOk": "2026-12-28T05:10:17.703Z",
    "rating": 0.55,
    "change": 0,
    "judged": 0,
@@ -3572,7 +3572,7 @@
    "auto": true,
    "status": "ok",
    "count": 50,
-   "lastOk": "2026-12-28T04:10:18.991Z",
+   "lastOk": "2026-12-28T05:10:17.703Z",
    "rating": 0.6,
    "change": 0,
    "judged": 0,
@@ -3810,7 +3810,7 @@
     }
    ]
   },
-  "checked": "2026-12-28T04:10:18.991Z",
+  "checked": "2026-12-28T05:10:17.703Z",
   "tvAt": "2026-12-28T03:10:18.715Z",
   "officials": {
    "referee": "Tom Bramall",
@@ -4701,7 +4701,7 @@
     ]
    }
   ],
-  "at": "2026-12-28T04:10:18.991Z",
+  "at": "2026-12-28T05:10:17.703Z",
   "week": {
    "no": 18,
    "matches": [
@@ -5310,7 +5310,7 @@
     "until": "8 January 2027"
    }
   ],
-  "at": "2026-12-28T04:10:18.991Z"
+  "at": "2026-12-28T05:10:17.703Z"
  },
  "window": {
   "name": "January 2027",
@@ -5455,12 +5455,12 @@
   "verdicts": []
  },
  "brief": {
-  "at": "2026-12-28T01:10:43.674Z",
-  "overall": null,
+  "at": "2026-12-28T05:10:25.852Z",
+  "overall": "Leeds United are linked with several new signings while facing questions over player departures and recent performances.",
   "points": [
    {
     "topic": "Transfers",
-    "text": "Reports suggest Leeds are in a race to sign Leicester City teenager Louis Page and have a bid ready for the January window.",
+    "text": "Reports suggest Leeds United are in a race with several clubs to sign Leicester City teenager Louis Page.",
     "from": [
      {
       "title": "Leeds United transfer news: Whites 'prepare move' for Leicester City youngster",
@@ -5476,7 +5476,7 @@
    },
    {
     "topic": "Transfers",
-    "text": "Leeds are reportedly interested in Ajax winger Oscar Gloukh, who is being tracked by multiple clubs.",
+    "text": "Ajax winger Oscar Gloukh is reportedly on the club's radar as a potential attacking target.",
     "from": [
      {
       "title": "Leeds United transfer news: Whites join 'eight-team race' for Ajax sensation",
@@ -5492,23 +5492,18 @@
    },
    {
     "topic": "Transfers",
-    "text": "Tarik Muharemovic is attracting interest from Liverpool and Barcelona as his transfer value has reportedly doubled.",
+    "text": "There are reports that Tarik Muharemović has seen his transfer value double amid interest from Liverpool and Barcelona.",
     "from": [
      {
       "title": "Tarik Muharemovic transfer value 'doubled' as Liverpool and Barcelona interest 'no surprise'",
       "url": "https://www.leeds-live.co.uk/sport/leeds-united/tarik-muharemovic-transfer-value-doubled-35079245",
-      "source": "Leeds Live"
-     },
-     {
-      "title": "Daniel Farke makes Leeds United transfer sale admission amid Tarik Muharemovic talk",
-      "url": "https://www.leeds-live.co.uk/sport/leeds-united/daniel-farke-makes-leeds-united-35098875",
       "source": "Leeds Live"
      }
     ]
    },
    {
     "topic": "Transfers",
-    "text": "There are reports regarding a potential January exit for Jaka Bijol, though there is no plan for it to happen.",
+    "text": "Despite links to an exit, there is no plan for Jaka Bijol to leave the club in January.",
     "from": [
      {
       "title": "Leeds sources share how ‘enormous bid’ could tempt sale of 2025 arrival - report",
@@ -5516,8 +5511,24 @@
       "source": "MOT Leeds News"
      }
     ]
+   },
+   {
+    "topic": "Manager",
+    "text": "Daniel Farke has expressed a desire to welcome quality players to the squad during the upcoming January window.",
+    "from": [
+     {
+      "title": "Leeds have green light to open talks for new January signing, bid ready - report",
+      "url": "https://motleedsnews.com/transfers/leeds-united-prepare-move-for-teenage-sensation-louis-page-as-leicesters-sale-stance-emerges",
+      "source": "MOT Leeds News"
+     },
+     {
+      "title": "‘I'd love to have…’ - Farke makes transfer admission post-Leeds loss vs Aston Villa",
+      "url": "https://motleedsnews.com/transfers/what-daniel-farkes-latest-january-transfer-admission-means-for-leeds-united",
+      "source": "MOT Leeds News"
+     }
+    ]
    }
   ],
-  "stories": 19
+  "stories": 18
  }
 }
