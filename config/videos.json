@@ -1,5 +1,5 @@
 {
-  "_help": "Whose videos to show, best first. 'channel' is the channel's fixed number on YouTube: names can be copied, numbers cannot. 'found' lists videos found by hand, by match day, and is only needed for matches the finder has not covered.",
+  "_help": "Whose videos to show, best first. 'channel' is the channel's fixed number on YouTube: names can be copied, numbers cannot. 'them' is the opponent's official channel, and only counts for extended highlights. 'found' lists videos found by hand, by match day, and is only needed for matches the finder has not covered.",
   "club": { "name": "Leeds United", "channel": "UCyQcJHDN4uYfPa1DHzKVSnw" },
   "sources": {
     "sky": { "name": "Sky Sports", "channel": "UCNAf1k0yIjyGu3k9BwAg3lg" },
@@ -7,7 +7,7 @@
     "club": { "name": "Leeds United", "channel": "UCyQcJHDN4uYfPa1DHzKVSnw" }
   },
   "short": ["sky", "club"],
-  "long": ["nbc", "club"],
+  "long": ["nbc", "them", "club"],
   "found": {
     "2026-12-26": { "nbc": "UBu4InaV-7o", "club": "XXqqHfTys1s" },
     "2026-12-19": { "sky": "Zd9LD0wdTfs", "nbc": "7HMnRcndZrs", "club": "11SEUgriauI" },

@@ -1,18 +1,18 @@
 import test from 'node:test'; import assert from 'node:assert/strict'; import { readFileSync } from 'node:fs';
 import { updateVideos, videosView, isHighlights, secs, CONFIG } from '../src/videos.mjs';
 const KO = '2026-12-29T19:30:00.000Z', at = h => Date.parse(KO) + h * 36e5, results = [{ date: KO, opponent: 'Hull City', home: false, us: 2, them: 1, comp: 'Premier League' }], html = readFileSync(new URL('../public/index.html', import.meta.url), 'utf8');
-const S = CONFIG.sources, vid = n => n.padEnd(11, '_');
+const HULL = 'UC' + 'h'.repeat(22), S = CONFIG.sources, vid = n => n.padEnd(11, '_');
 // A pretend YouTube. `up` is what has been uploaded.
-const tube = up => { const calls = [], f = async (u, o) => { const x = new URL(u), p = x.pathname.split('/').pop(), q = x.searchParams; calls.push([p, u, o]); let items = [];
+const tube = up => { const calls = [], f = async (u, o) => { const x = new URL(u), p = x.pathname.split('/').pop(), q = x.searchParams; if (/wikidata/.test(u)) return Response.json({ entities: { Q1: { claims: { P2397: [{ rank: 'normal', mainsnak: { datavalue: { value: HULL } } }] } } } }); calls.push([p, u, o]); let items = [];
   if (p === 'playlistItems') items = up.filter(v => v.ch === S.club.channel).map(v => ({ snippet: { title: v.title, publishedAt: v.date }, contentDetails: { videoId: v.id, videoPublishedAt: v.date } }));
   if (p === 'search') items = up.filter(v => v.ch === q.get('channelId')).map(v => ({ id: { videoId: v.id }, snippet: { title: v.title, channelId: v.ch } }));
   if (p === 'videos') items = up.filter(v => !v.gone && q.get('id').split(',').includes(v.id)).map(v => ({ id: v.id, contentDetails: { duration: v.t, ...(v.only && { regionRestriction: { allowed: v.only } }) }, status: { embeddable: !v.noEmbed, privacyStatus: 'public' } }));
   return Response.json({ items }); }; return { f, calls }; };
 const UP = [{ id: vid('sky'), ch: S.sky.channel, t: 'PT3M3S', date: '2026-12-29T21:50:00Z', title: 'Late drama! | Hull 1-2 Leeds | Premier League Highlights' }, { id: vid('nbc'), ch: S.nbc.channel, t: 'PT12M10S', date: '2026-12-29T23:00:00Z', only: ['US'], title: 'Hull City v. Leeds United | PREMIER LEAGUE HIGHLIGHTS | 12/29/2026' },
-  { id: vid('club'), ch: S.club.channel, t: 'PT4M', date: '2026-12-29T22:00:00Z', title: 'Hull City 1-2 Leeds United | Premier League highlights' }, { id: vid('short'), ch: S.club.channel, t: 'PT40S', date: '2026-12-29T21:40:00Z', title: 'Scenes! #shorts' }];
+  { id: vid('club'), ch: S.club.channel, t: 'PT4M', date: '2026-12-29T22:00:00Z', title: 'Hull City 1-2 Leeds United | Premier League highlights' }, { id: vid('them'), ch: HULL, t: 'PT10M5S', date: '2026-12-30T10:00:00Z', title: 'EXTENDED HIGHLIGHTS | Hull City 1-2 Leeds United' }, { id: vid('themshort'), ch: HULL, t: 'PT2M', date: '2026-12-29T22:00:00Z', title: 'Hull City 1-2 Leeds highlights' }, { id: vid('short'), ch: S.club.channel, t: 'PT40S', date: '2026-12-29T21:40:00Z', title: 'Scenes! #shorts' }];
 test('videos: finds the short and extended highlights on official channels, with a stand-in for each', async () => {
   const { f, calls } = tube(UP), s = {}; await updateVideos(s, results, { f, now: at(4), key: 'k3y' }); const v = videosView(s, results), m = v.matches[0];
-  assert.deepEqual(m.short, [{ id: vid('sky'), by: 'Sky Sports', secs: 183 }, { id: vid('club'), by: 'Leeds United', secs: 240 }]); assert.deepEqual(m.long, [{ id: vid('nbc'), by: 'NBC Sports', secs: 730, uk: false }, { id: vid('club'), by: 'Leeds United', secs: 240 }]);
+  assert.deepEqual(m.short, [{ id: vid('sky'), by: 'Sky Sports', secs: 183 }, { id: vid('club'), by: 'Leeds United', secs: 240 }]); assert.deepEqual(m.long, [{ id: vid('nbc'), by: 'NBC Sports', secs: 730, uk: false }, { id: vid('them'), by: 'Hull City', secs: 605 }]); // a short club video never stands in for the extended one
   assert.deepEqual(v.club.map(x => x.id), [vid('club')]); // clips under a minute are left out
   assert.ok(calls.every(([, u, o]) => !u.includes('k3y') && o.headers['x-goog-api-key'] === 'k3y')); assert.ok(!JSON.stringify([s, v]).includes('k3y')); // the key never shows
   const n = calls.length; await updateVideos(s, results, { f, now: at(4.5), key: 'k3y' }); assert.deepEqual(calls.slice(n).map(c => c[0]), ['playlistItems']); // nothing left to find
@@ -24,7 +24,7 @@ test('videos: keeps looking while one is missing, but never often enough to use 
 });
 test('videos: a video that is taken down or cannot be shown here is dropped, and a failure keeps the last list', async () => {
   const s = {}; await updateVideos(s, results, { ...tube(UP), now: at(4), key: 'k' }); await updateVideos(s, results, { f: async () => Response.json({ error: { errors: [{ reason: 'quotaExceeded' }] } }, { status: 403 }), now: at(5), key: 'k' }); assert.equal(videosView(s, results).matches[0].short.length, 2);
-  await updateVideos(s, results, { ...tube(UP.map(v => v.ch === S.sky.channel ? { ...v, gone: true } : v.ch === S.nbc.channel ? { ...v, noEmbed: true } : v)), now: at(30), key: 'k' }); const m = videosView(s, results).matches[0]; assert.deepEqual([m.short.map(x => x.by), m.long.length], [['Leeds United'], 0]); // the same video is not offered twice
+  await updateVideos(s, results, { ...tube(UP.map(v => v.ch === S.sky.channel ? { ...v, gone: true } : v.ch === S.nbc.channel ? { ...v, noEmbed: true } : v)), now: at(30), key: 'k' }); const m = videosView(s, results).matches[0]; assert.deepEqual([m.short.map(x => x.by), m.long.length], [['Leeds United'], 1]);
   await updateVideos(s, results, { ...tube([]), now: at(24 * 29), key: 'k' }); assert.equal(videosView(s, results).matches.length, 0);
 });
 test('videos: works from the hand-picked list when there is no key', async () => {

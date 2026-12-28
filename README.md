@@ -131,6 +131,17 @@ The app itself opens from its saved copy and fetches any newer version in the ba
 
 Club > Instagram shows the club's and players' latest posts in Instagram's own embed window, so there is no key and nothing is copied. Nothing loads from Instagram until a visitor turns it on. `config/instagram.json` holds the accounts checked by eye for the blue tick. Anyone else in the squad is looked up on Wikidata once a day (`src/socials.mjs`), and a name is only used once it has stayed the same for a week. To add or correct one, edit that file. X is left out because reading posts there is charged for.
 
+## Highlights and club videos
+- Match > Highlights and Club > Videos. YouTube plays everything itself, and only after someone taps Show the videos.
+- `src/videos.mjs` looks on official channels only, by fixed channel number (`config/videos.json`). Short: Sky Sports, then Leeds United. Extended: NBC Sports, then the opponent, then Leeds United, and never anything under five minutes. If one is blocked in someone's country, the app tries the next.
+- Finding new videos needs a free YouTube Data API key, saved in GitHub as the Actions secret `YOUTUBE_KEY`. Never put it in the code. Without it, only the list under `found` in `config/videos.json` is shown, and Club > Videos plays the channel's own latest list.
+
+## One code for every device
+- Settings > Your devices gives a code that matches settings, nickname and votes on every device. The last change wins, and each device catches up when it is opened. Alerts stay separate. Only a scrambled copy of the code is stored (`worker/league.js`, `sync`).
+
+## Rival names
+- Settings > News and transfers > Rival names. Off by default. Only club names on screen change (`RV` and `dress` in `public/index.html`). Headlines, the AI summary, alerts and saved data keep the real names.
+
 ## Prediction league and nicknames
 
 `worker/league.js` keeps one list of nicknames and predictions in a Durable Object. Every vote that `votes.js` accepts is copied there, but only people with a nickname are listed.
