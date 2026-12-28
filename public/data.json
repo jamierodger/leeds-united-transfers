@@ -616,7 +616,7 @@
   }
  ],
  "moves": [],
- "updated": "2026-12-28T00:12:54.160Z",
+ "updated": "2026-12-28T01:10:23.528Z",
  "seeded": false,
  "players": [
   {
@@ -651,7 +651,7 @@
      "Repeated on 5 days over 9 days"
     ]
    },
-   "heat": 2.08,
+   "heat": 2.06,
    "trend": "hotter",
    "days": [
     0,
@@ -750,7 +750,7 @@
      "2 original sources, strongest: Leicestershire Live"
     ]
    },
-   "heat": 1.67,
+   "heat": 1.65,
    "trend": "new",
    "days": [
     0,
@@ -818,7 +818,7 @@
      "2 original sources, strongest: Sports Mole"
     ]
    },
-   "heat": 1.41,
+   "heat": 1.4,
    "trend": "new",
    "days": [
     0,
@@ -883,7 +883,7 @@
      "The Athletic reports no plan for this to happen"
     ]
    },
-   "heat": 1.11,
+   "heat": 1.1,
    "trend": "new",
    "days": [
     0,
@@ -944,7 +944,7 @@
      "Repeated on 4 days over 62 days"
     ]
    },
-   "heat": 0.71,
+   "heat": 0.7,
    "trend": "colder",
    "days": [
     0,
@@ -1031,7 +1031,7 @@
      "1 original source, strongest: Sky Sports"
     ]
    },
-   "heat": 0.7,
+   "heat": 0.69,
    "trend": "colder",
    "days": [
     0,
@@ -1098,7 +1098,7 @@
      "3 original sources, strongest: Daily Mail"
     ]
    },
-   "heat": 0.56,
+   "heat": 0.55,
    "trend": "colder",
    "days": [
     0,
@@ -1240,7 +1240,7 @@
      "1 original source, strongest: TEAMtalk"
     ]
    },
-   "heat": 0.55,
+   "heat": 0.54,
    "trend": "steady",
    "days": [
     0,
@@ -1310,7 +1310,7 @@
      "Repeated on 3 days over 25 days"
     ]
    },
-   "heat": 0.54,
+   "heat": 0.53,
    "trend": "hotter",
    "days": [
     0,
@@ -1445,7 +1445,7 @@
      "1 original source, strongest: Tuttosport"
     ]
    },
-   "heat": 0.32,
+   "heat": 0.31,
    "trend": "colder",
    "days": [
     0,
@@ -1685,7 +1685,7 @@
      "Repeated on 3 days over 84 days"
     ]
    },
-   "heat": 0.22,
+   "heat": 0.21,
    "trend": "colder",
    "days": [
     0,
@@ -1820,7 +1820,7 @@
      "1 original source, strongest: MOT Leeds News"
     ]
    },
-   "heat": 0.19,
+   "heat": 0.18,
    "trend": "colder",
    "days": [
     0,
@@ -2413,8 +2413,7 @@
    "source": "BBC Sport",
    "origin": "BBC Sport",
    "date": "2026-12-26T15:55:12.000Z",
-   "category": "Matches",
-   "unsure": true
+   "category": "Players"
   },
   {
    "title": "Daniel Farke admission on Leeds United defeat to Aston Villa with Ilia Gruev own goal take and reality",
@@ -2438,8 +2437,7 @@
    "source": "Sports Mole",
    "origin": "Sports Mole",
    "date": "2026-12-26T15:21:08.000Z",
-   "category": "Matches",
-   "unsure": true
+   "category": "Matches"
   },
   {
    "title": "Leeds latest: Farke on 'heartbreaking' Gruev error at Villa",
@@ -2455,8 +2453,7 @@
    "source": "The Guardian",
    "origin": "The Guardian",
    "date": "2026-12-26T14:50:09.000Z",
-   "category": "Matches",
-   "unsure": true
+   "category": "Matches"
   },
   {
    "title": "Glenn Hoddle uses bizarre excuse for Leeds player after 'catastrophic' moment vs Aston Villa",
@@ -2472,8 +2469,7 @@
    "source": "The Guardian",
    "origin": "The Guardian",
    "date": "2026-12-26T14:49:08.000Z",
-   "category": "Matches",
-   "unsure": true
+   "category": "Matches"
   },
   {
    "title": "Verdict: Rooney unfortunately hits Leeds nail on head after what he saw vs Aston Villa",
@@ -2481,8 +2477,7 @@
    "source": "MOT Leeds News",
    "origin": "MOT Leeds News",
    "date": "2026-12-26T14:29:11.000Z",
-   "category": "Matches",
-   "unsure": true
+   "category": "Matches"
   },
   {
    "title": "Aston Villa 2 Leeds United 0: Ilia Gruev nightmare gifts Villa points in poor first-half showing",
@@ -2498,8 +2493,7 @@
    "source": "Leeds Live",
    "origin": "Leeds Live",
    "date": "2026-12-26T14:25:00.000Z",
-   "category": "Matches",
-   "unsure": true
+   "category": "Players"
   },
   {
    "title": "Lee Sobot’s Leeds United player ratings v Aston Villa with 3s and 4s in disappointing defeat, pair score 7/10",
@@ -2515,8 +2509,7 @@
    "source": "Leeds Live",
    "origin": "Leeds Live",
    "date": "2026-12-26T14:23:36.000Z",
-   "category": "Matches",
-   "unsure": true
+   "category": "Matches"
   },
   {
    "title": "View: 2/10 has nightmare, 7/10 deserved more - Leeds player ratings vs Aston Villa",
@@ -2817,8 +2810,7 @@
    "source": "The Guardian",
    "origin": "The Guardian",
    "date": "2026-12-25T08:00:48.000Z",
-   "category": "Premier League",
-   "unsure": true
+   "category": "Premier League"
   },
   {
    "title": "Leeds fans' Christmas list - Proven striker to join in early January & Elland Rd record preserved",
@@ -3336,8 +3328,8 @@
    "reliability": 1,
    "auto": true,
    "status": "ok",
-   "count": 0,
-   "lastOk": "2026-12-28T00:12:54.160Z",
+   "count": 2,
+   "lastOk": "2026-12-28T01:10:23.528Z",
    "rating": 1,
    "change": 0,
    "judged": 0,
@@ -3352,7 +3344,7 @@
    "auto": true,
    "status": "ok",
    "count": 19,
-   "lastOk": "2026-12-28T00:12:54.160Z",
+   "lastOk": "2026-12-28T01:10:23.528Z",
    "rating": 0.85,
    "change": 0,
    "judged": 0,
@@ -3367,7 +3359,7 @@
    "auto": true,
    "status": "ok",
    "count": 15,
-   "lastOk": "2026-12-28T00:12:54.160Z",
+   "lastOk": "2026-12-28T01:10:23.528Z",
    "rating": 0.75,
    "change": 0,
    "judged": 0,
@@ -3382,7 +3374,7 @@
    "auto": true,
    "status": "ok",
    "count": 10,
-   "lastOk": "2026-12-28T00:12:54.160Z",
+   "lastOk": "2026-12-28T01:10:23.528Z",
    "rating": 0.5,
    "change": 0,
    "judged": 0,
@@ -3397,7 +3389,7 @@
    "auto": true,
    "status": "ok",
    "count": 90,
-   "lastOk": "2026-12-28T00:12:54.160Z",
+   "lastOk": "2026-12-28T01:10:23.528Z",
    "rating": 0.2652173913043478,
    "change": -3,
    "judged": 0,
@@ -3414,8 +3406,8 @@
    "reliability": 0.35,
    "auto": true,
    "status": "ok",
-   "count": 109,
-   "lastOk": "2026-12-28T00:12:54.160Z",
+   "count": 111,
+   "lastOk": "2026-12-28T01:10:23.528Z",
    "rating": 0.35,
    "change": 0,
    "judged": 0,
@@ -3430,7 +3422,7 @@
    "auto": true,
    "status": "ok",
    "count": 18,
-   "lastOk": "2026-12-28T00:12:54.160Z",
+   "lastOk": "2026-12-28T01:10:23.528Z",
    "rating": 0.9,
    "change": 0,
    "judged": 0,
@@ -3445,7 +3437,7 @@
    "auto": true,
    "status": "ok",
    "count": 3,
-   "lastOk": "2026-12-28T00:12:54.160Z",
+   "lastOk": "2026-12-28T01:10:23.528Z",
    "rating": 0.88,
    "change": 0,
    "judged": 0,
@@ -3460,7 +3452,7 @@
    "auto": true,
    "status": "ok",
    "count": 20,
-   "lastOk": "2026-12-28T00:12:54.160Z",
+   "lastOk": "2026-12-28T01:10:23.528Z",
    "rating": 0.85,
    "change": 0,
    "judged": 0,
@@ -3475,7 +3467,7 @@
    "auto": true,
    "status": "ok",
    "count": 25,
-   "lastOk": "2026-12-28T00:12:54.160Z",
+   "lastOk": "2026-12-28T01:10:23.528Z",
    "rating": 0.6,
    "change": 0,
    "judged": 0,
@@ -3490,7 +3482,7 @@
    "auto": true,
    "status": "ok",
    "count": 100,
-   "lastOk": "2026-12-28T00:12:54.160Z",
+   "lastOk": "2026-12-28T01:10:23.528Z",
    "rating": 0.9,
    "change": 0,
    "judged": 0,
@@ -3505,7 +3497,7 @@
    "auto": true,
    "status": "ok",
    "count": 1,
-   "lastOk": "2026-12-28T00:12:54.160Z",
+   "lastOk": "2026-12-28T01:10:23.528Z",
    "rating": 0.85,
    "change": 0,
    "judged": 0,
@@ -3520,7 +3512,7 @@
    "auto": true,
    "status": "ok",
    "count": 24,
-   "lastOk": "2026-12-28T00:12:54.160Z",
+   "lastOk": "2026-12-28T01:10:23.528Z",
    "rating": 0.9,
    "change": 0,
    "judged": 0,
@@ -3535,7 +3527,7 @@
    "auto": true,
    "status": "ok",
    "count": 10,
-   "lastOk": "2026-12-28T00:12:54.160Z",
+   "lastOk": "2026-12-28T01:10:23.528Z",
    "rating": 0.7,
    "change": 0,
    "judged": 0,
@@ -3550,7 +3542,7 @@
    "auto": true,
    "status": "ok",
    "count": 10,
-   "lastOk": "2026-12-28T00:12:54.160Z",
+   "lastOk": "2026-12-28T01:10:23.528Z",
    "rating": 0.8,
    "change": 0,
    "judged": 0,
@@ -3565,7 +3557,7 @@
    "auto": true,
    "status": "ok",
    "count": 100,
-   "lastOk": "2026-12-28T00:12:54.160Z",
+   "lastOk": "2026-12-28T01:10:23.528Z",
    "rating": 0.55,
    "change": 0,
    "judged": 0,
@@ -3580,7 +3572,7 @@
    "auto": true,
    "status": "ok",
    "count": 50,
-   "lastOk": "2026-12-28T00:12:54.160Z",
+   "lastOk": "2026-12-28T01:10:23.528Z",
    "rating": 0.6,
    "change": 0,
    "judged": 0,
@@ -3818,7 +3810,7 @@
     }
    ]
   },
-  "checked": "2026-12-28T00:12:54.160Z",
+  "checked": "2026-12-28T01:10:23.528Z",
   "tvAt": "2026-12-27T21:10:18.181Z",
   "officials": {
    "referee": "Tom Bramall",
@@ -4709,7 +4701,7 @@
     ]
    }
   ],
-  "at": "2026-12-28T00:12:54.160Z",
+  "at": "2026-12-28T01:10:23.528Z",
   "week": {
    "no": 18,
    "matches": [
@@ -5318,7 +5310,7 @@
     "until": "8 January 2027"
    }
   ],
-  "at": "2026-12-28T00:12:54.160Z"
+  "at": "2026-12-28T01:10:23.528Z"
  },
  "window": {
   "name": "January 2027",
@@ -5463,12 +5455,12 @@
   "verdicts": []
  },
  "brief": {
-  "at": "2026-12-28T00:13:48.628Z",
-  "overall": "Leeds United are linked with several new signings while facing uncertainty regarding the futures of current squad members.",
+  "at": "2026-12-28T01:10:43.674Z",
+  "overall": null,
   "points": [
    {
     "topic": "Transfers",
-    "text": "Reports suggest Leeds United are in a race to sign Leicester City teenager Louis Page. The club is reportedly ready to open talks for the attacking midfielder in January.",
+    "text": "Reports suggest Leeds are in a race to sign Leicester City teenager Louis Page and have a bid ready for the January window.",
     "from": [
      {
       "title": "Leeds United transfer news: Whites 'prepare move' for Leicester City youngster",
@@ -5484,7 +5476,7 @@
    },
    {
     "topic": "Transfers",
-    "text": "Ajax winger Oscar Gloukh is reportedly on the club's radar, with Leeds potentially joining other clubs in the hunt for the versatile player.",
+    "text": "Leeds are reportedly interested in Ajax winger Oscar Gloukh, who is being tracked by multiple clubs.",
     "from": [
      {
       "title": "Leeds United transfer news: Whites join 'eight-team race' for Ajax sensation",
@@ -5500,7 +5492,7 @@
    },
    {
     "topic": "Transfers",
-    "text": "Tarik Muharemovic is reportedly attracting interest from Liverpool and Barcelona, with his transfer value said to have doubled.",
+    "text": "Tarik Muharemovic is attracting interest from Liverpool and Barcelona as his transfer value has reportedly doubled.",
     "from": [
      {
       "title": "Tarik Muharemovic transfer value 'doubled' as Liverpool and Barcelona interest 'no surprise'",
@@ -5516,7 +5508,7 @@
    },
    {
     "topic": "Transfers",
-    "text": "Reports suggest there is no plan for Jaka Bijol to leave the club in January, despite links to an exit.",
+    "text": "There are reports regarding a potential January exit for Jaka Bijol, though there is no plan for it to happen.",
     "from": [
      {
       "title": "Leeds sources share how ‘enormous bid’ could tempt sale of 2025 arrival - report",
@@ -5524,34 +5516,8 @@
       "source": "MOT Leeds News"
      }
     ]
-   },
-   {
-    "topic": "Other",
-    "text": "Ilia Gruev scored an own goal during the defeat to Aston Villa.",
-    "from": [
-     {
-      "title": "'Shocker' Gruev own goal summed up Leeds in Villa loss, says fan",
-      "url": "https://www.bbc.co.uk/sport/football/videos/cmx22wz0r3jgo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Sport"
-     },
-     {
-      "title": "What Daniel Farke said on Ilia Gruev own goal, Leeds United defeat and transfers",
-      "url": "https://www.leeds-live.co.uk/sport/leeds-united/daniel-farke-live-leeds-united-35099140",
-      "source": "Leeds Live"
-     },
-     {
-      "title": "'Absolute calamity' - where does Gruev rank in list of shocking own goals?",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cmvggpk43q1vo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Sport"
-     },
-     {
-      "title": "‘Heartbroken’ - Daniel Farke gives reaction to calamitous Ilia Gruev own goal in Leeds United defeat",
-      "url": "https://www.leeds-live.co.uk/sport/leeds-united/heartbroken-daniel-farke-gives-reaction-35107135",
-      "source": "Leeds Live"
-     }
-    ]
    }
   ],
-  "stories": 18
+  "stories": 19
  }
 }
