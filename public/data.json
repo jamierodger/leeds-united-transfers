@@ -6196,5 +6196,118 @@
    }
   ],
   "stories": 21
+ },
+ "videos": {
+  "matches": [
+   {
+    "id": "2026-12-26",
+    "date": "2026-12-26T12:30:00.000Z",
+    "opponent": "Aston Villa",
+    "home": false,
+    "us": 0,
+    "them": 2,
+    "comp": "Premier League",
+    "short": [
+     {
+      "id": "XXqqHfTys1s",
+      "by": "Leeds United"
+     }
+    ],
+    "long": [
+     {
+      "id": "UBu4InaV-7o",
+      "by": "NBC Sports"
+     }
+    ]
+   },
+   {
+    "id": "2026-12-19",
+    "date": "2026-12-19T15:00:00.000Z",
+    "opponent": "Fulham",
+    "home": true,
+    "us": 3,
+    "them": 0,
+    "comp": "Premier League",
+    "short": [
+     {
+      "id": "Zd9LD0wdTfs",
+      "by": "Sky Sports"
+     },
+     {
+      "id": "11SEUgriauI",
+      "by": "Leeds United"
+     }
+    ],
+    "long": [
+     {
+      "id": "7HMnRcndZrs",
+      "by": "NBC Sports"
+     },
+     {
+      "id": "11SEUgriauI",
+      "by": "Leeds United"
+     }
+    ]
+   },
+   {
+    "id": "2026-12-12",
+    "date": "2026-12-12T15:00:00.000Z",
+    "opponent": "Liverpool",
+    "home": false,
+    "us": 0,
+    "them": 0,
+    "comp": "Premier League",
+    "short": [
+     {
+      "id": "oitp70hNr-Y",
+      "by": "Leeds United"
+     }
+    ],
+    "long": [
+     {
+      "id": "AkmqbRpRQJc",
+      "by": "NBC Sports"
+     }
+    ]
+   },
+   {
+    "id": "2026-12-05",
+    "date": "2026-12-05T15:00:00.000Z",
+    "opponent": "Ipswich",
+    "home": true,
+    "us": 2,
+    "them": 1,
+    "comp": "Premier League",
+    "short": [
+     {
+      "id": "lhodVnPYiNM",
+      "by": "Leeds United"
+     }
+    ],
+    "long": [
+     {
+      "id": "oSRgmT-S3zM",
+      "by": "NBC Sports"
+     }
+    ]
+   },
+   {
+    "id": "2026-12-02",
+    "date": "2026-12-02T19:30:00.000Z",
+    "opponent": "Man City",
+    "home": false,
+    "us": 0,
+    "them": 2,
+    "comp": "Premier League",
+    "short": [
+     {
+      "id": "JlrQXI2ra9k",
+      "by": "Leeds United"
+     }
+    ],
+    "long": []
+   }
+  ],
+  "club": []
  }
 }
