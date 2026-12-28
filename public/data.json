@@ -616,7 +616,7 @@
   }
  ],
  "moves": [],
- "updated": "2026-12-28T13:40:23.345Z",
+ "updated": "2026-12-28T14:40:19.815Z",
  "seeded": false,
  "players": [
   {
@@ -651,7 +651,7 @@
      "Repeated on 5 days over 9 days"
     ]
    },
-   "heat": 1.83,
+   "heat": 1.81,
    "trend": "hotter",
    "days": [
     0,
@@ -750,7 +750,7 @@
      "2 original sources, strongest: Leicestershire Live"
     ]
    },
-   "heat": 1.47,
+   "heat": 1.45,
    "trend": "new",
    "days": [
     0,
@@ -818,7 +818,7 @@
      "2 original sources, strongest: Sports Mole"
     ]
    },
-   "heat": 1.24,
+   "heat": 1.23,
    "trend": "new",
    "days": [
     0,
@@ -883,7 +883,7 @@
      "The Athletic reports no plan for this to happen"
     ]
    },
-   "heat": 0.98,
+   "heat": 0.97,
    "trend": "new",
    "days": [
     0,
@@ -898,8 +898,8 @@
     0,
     0,
     0,
-    0,
-    1
+    1,
+    0
    ],
    "first": "2026-12-27T14:00:00.000Z",
    "last": "2026-12-27T14:00:00.000Z",
@@ -911,69 +911,6 @@
      "origin": "The Athletic",
      "date": "2026-12-27T14:00:00.000Z",
      "note": "This is about Jaka Bijol. The story says there is no plan for it to happen"
-    }
-   ]
-  },
-  {
-   "id": "ilia-gruev",
-   "name": "Ilia Gruev",
-   "done": null,
-   "dir": "out",
-   "no": 44,
-   "clubs": [],
-   "age": 26,
-   "pos": "defensive midfielder",
-   "stats": {
-    "club": "Leeds United",
-    "apps": 78,
-    "goals": 1
-   },
-   "wiki": "https://en.wikipedia.org/wiki/Ilia_Gruev_(footballer%2C_born_2000)",
-   "verified": true,
-   "stage": "Contract talks",
-   "firm": [],
-   "cred": {
-    "score": 60,
-    "label": "Credible",
-    "why": [
-     "1 original source, strongest: Sky Sports"
-    ]
-   },
-   "heat": 0.62,
-   "trend": "colder",
-   "days": [
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    2,
-    0,
-    0,
-    0,
-    0,
-    0
-   ],
-   "first": "2026-12-22T13:51:00.000Z",
-   "last": "2026-12-22T16:00:00.000Z",
-   "reports": [
-    {
-     "title": "Leeds player free to talk to clubs abroad in January despite Farke being 'big admirer' - Sky Sports",
-     "url": "https://motleedsnews.com/transfers/sky-sports-share-ilia-gruev-transfer-update-as-daniel-farkes-admiration-revealed",
-     "source": "MOT Leeds News",
-     "origin": "Sky Sports",
-     "date": "2026-12-22T16:00:00.000Z",
-     "note": "This is about Ilia Gruev"
-    },
-    {
-     "title": "Premier League transfer news: What every club plans to do in 2027 January window",
-     "url": "https://www.skysports.com/football/news/13626605/premier-league-transfer-news-what-every-club-plans-to-do-in-2027-january-window",
-     "source": "Sky Sports",
-     "origin": "Sky Sports",
-     "date": "2026-12-22T13:51:00.000Z"
     }
    ]
   },
@@ -1066,6 +1003,69 @@
      "source": "Sports Mole",
      "origin": "Bild",
      "date": "2026-10-21T12:00:00.000Z"
+    }
+   ]
+  },
+  {
+   "id": "ilia-gruev",
+   "name": "Ilia Gruev",
+   "done": null,
+   "dir": "out",
+   "no": 44,
+   "clubs": [],
+   "age": 26,
+   "pos": "defensive midfielder",
+   "stats": {
+    "club": "Leeds United",
+    "apps": 78,
+    "goals": 1
+   },
+   "wiki": "https://en.wikipedia.org/wiki/Ilia_Gruev_(footballer%2C_born_2000)",
+   "verified": true,
+   "stage": "Contract talks",
+   "firm": [],
+   "cred": {
+    "score": 60,
+    "label": "Credible",
+    "why": [
+     "1 original source, strongest: Sky Sports"
+    ]
+   },
+   "heat": 0.61,
+   "trend": "colder",
+   "days": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "first": "2026-12-22T13:51:00.000Z",
+   "last": "2026-12-22T16:00:00.000Z",
+   "reports": [
+    {
+     "title": "Leeds player free to talk to clubs abroad in January despite Farke being 'big admirer' - Sky Sports",
+     "url": "https://motleedsnews.com/transfers/sky-sports-share-ilia-gruev-transfer-update-as-daniel-farkes-admiration-revealed",
+     "source": "MOT Leeds News",
+     "origin": "Sky Sports",
+     "date": "2026-12-22T16:00:00.000Z",
+     "note": "This is about Ilia Gruev"
+    },
+    {
+     "title": "Premier League transfer news: What every club plans to do in 2027 January window",
+     "url": "https://www.skysports.com/football/news/13626605/premier-league-transfer-news-what-every-club-plans-to-do-in-2027-january-window",
+     "source": "Sky Sports",
+     "origin": "Sky Sports",
+     "date": "2026-12-22T13:51:00.000Z"
     }
    ]
   },
@@ -1289,7 +1289,7 @@
      "Only opinion or pundit talk, so scored low"
     ]
    },
-   "heat": 0.49,
+   "heat": 0.48,
    "trend": "hotter",
    "days": [
     0,
@@ -1369,8 +1369,8 @@
     0,
     0,
     0,
-    0,
     1,
+    0,
     0,
     1,
     0,
@@ -1622,7 +1622,7 @@
      "1 original source, strongest: NUFC Blog"
     ]
    },
-   "heat": 0.25,
+   "heat": 0.24,
    "trend": "colder",
    "days": [
     0,
@@ -1681,7 +1681,7 @@
      "1 original source, strongest: NUFC Blog"
     ]
    },
-   "heat": 0.25,
+   "heat": 0.24,
    "trend": "colder",
    "days": [
     0,
@@ -1741,7 +1741,7 @@
      "Only opinion or pundit talk, so scored low"
     ]
    },
-   "heat": 0.21,
+   "heat": 0.2,
    "trend": "colder",
    "days": [
     0,
@@ -1878,7 +1878,7 @@
      "Diario AS says he is going to another club"
     ]
    },
-   "heat": 0.19,
+   "heat": 0.18,
    "trend": "colder",
    "days": [
     0,
@@ -3446,7 +3446,7 @@
    "auto": true,
    "status": "ok",
    "count": 2,
-   "lastOk": "2026-12-28T13:40:23.345Z",
+   "lastOk": "2026-12-28T14:40:19.815Z",
    "rating": 1,
    "change": 0,
    "judged": 0,
@@ -3461,7 +3461,7 @@
    "auto": true,
    "status": "ok",
    "count": 19,
-   "lastOk": "2026-12-28T13:40:23.345Z",
+   "lastOk": "2026-12-28T14:40:19.815Z",
    "rating": 0.85,
    "change": 0,
    "judged": 0,
@@ -3476,7 +3476,7 @@
    "auto": true,
    "status": "ok",
    "count": 15,
-   "lastOk": "2026-12-28T13:40:23.345Z",
+   "lastOk": "2026-12-28T14:40:19.815Z",
    "rating": 0.75,
    "change": 0,
    "judged": 0,
@@ -3491,7 +3491,7 @@
    "auto": true,
    "status": "ok",
    "count": 10,
-   "lastOk": "2026-12-28T13:40:23.345Z",
+   "lastOk": "2026-12-28T14:40:19.815Z",
    "rating": 0.5,
    "change": 0,
    "judged": 0,
@@ -3505,8 +3505,8 @@
    "reliability": 0.3,
    "auto": true,
    "status": "ok",
-   "count": 86,
-   "lastOk": "2026-12-28T13:40:23.345Z",
+   "count": 85,
+   "lastOk": "2026-12-28T14:40:19.815Z",
    "rating": 0.26666666666666666,
    "change": -3,
    "judged": 0,
@@ -3523,8 +3523,8 @@
    "reliability": 0.35,
    "auto": true,
    "status": "ok",
-   "count": 131,
-   "lastOk": "2026-12-28T13:40:23.345Z",
+   "count": 129,
+   "lastOk": "2026-12-28T14:40:19.815Z",
    "rating": 0.35,
    "change": 0,
    "judged": 0,
@@ -3539,7 +3539,7 @@
    "auto": true,
    "status": "ok",
    "count": 16,
-   "lastOk": "2026-12-28T13:40:23.345Z",
+   "lastOk": "2026-12-28T14:40:19.815Z",
    "rating": 0.9,
    "change": 0,
    "judged": 0,
@@ -3554,7 +3554,7 @@
    "auto": true,
    "status": "ok",
    "count": 6,
-   "lastOk": "2026-12-28T13:40:23.345Z",
+   "lastOk": "2026-12-28T14:40:19.815Z",
    "rating": 0.88,
    "change": 0,
    "judged": 0,
@@ -3569,7 +3569,7 @@
    "auto": true,
    "status": "ok",
    "count": 20,
-   "lastOk": "2026-12-28T13:40:23.345Z",
+   "lastOk": "2026-12-28T14:40:19.815Z",
    "rating": 0.85,
    "change": 0,
    "judged": 0,
@@ -3582,8 +3582,8 @@
    "note": "",
    "reliability": 0.6,
    "auto": true,
-   "status": "ok",
-   "count": 25,
+   "status": "failed",
+   "error": "Site answered 403",
    "lastOk": "2026-12-28T13:40:23.345Z",
    "rating": 0.6,
    "change": 0,
@@ -3599,7 +3599,7 @@
    "auto": true,
    "status": "ok",
    "count": 100,
-   "lastOk": "2026-12-28T13:40:23.345Z",
+   "lastOk": "2026-12-28T14:40:19.815Z",
    "rating": 0.9,
    "change": 0,
    "judged": 0,
@@ -3614,7 +3614,7 @@
    "auto": true,
    "status": "ok",
    "count": 2,
-   "lastOk": "2026-12-28T13:40:23.345Z",
+   "lastOk": "2026-12-28T14:40:19.815Z",
    "rating": 0.85,
    "change": 0,
    "judged": 0,
@@ -3629,7 +3629,7 @@
    "auto": true,
    "status": "ok",
    "count": 23,
-   "lastOk": "2026-12-28T13:40:23.345Z",
+   "lastOk": "2026-12-28T14:40:19.815Z",
    "rating": 0.9,
    "change": 0,
    "judged": 0,
@@ -3644,7 +3644,7 @@
    "auto": true,
    "status": "ok",
    "count": 10,
-   "lastOk": "2026-12-28T13:40:23.345Z",
+   "lastOk": "2026-12-28T14:40:19.815Z",
    "rating": 0.7,
    "change": 0,
    "judged": 0,
@@ -3659,7 +3659,7 @@
    "auto": true,
    "status": "ok",
    "count": 10,
-   "lastOk": "2026-12-28T13:40:23.345Z",
+   "lastOk": "2026-12-28T14:40:19.815Z",
    "rating": 0.8,
    "change": 0,
    "judged": 0,
@@ -3674,7 +3674,7 @@
    "auto": true,
    "status": "ok",
    "count": 100,
-   "lastOk": "2026-12-28T13:40:23.345Z",
+   "lastOk": "2026-12-28T14:40:19.815Z",
    "rating": 0.55,
    "change": 0,
    "judged": 0,
@@ -3689,7 +3689,7 @@
    "auto": true,
    "status": "ok",
    "count": 50,
-   "lastOk": "2026-12-28T13:40:23.345Z",
+   "lastOk": "2026-12-28T14:40:19.815Z",
    "rating": 0.6,
    "change": 0,
    "judged": 0,
@@ -4248,7 +4248,7 @@
     }
    ]
   },
-  "checked": "2026-12-28T13:40:23.345Z",
+  "checked": "2026-12-28T14:40:19.815Z",
   "tvAt": "2026-12-28T09:40:20.253Z",
   "officials": {
    "referee": "Tom Bramall",
@@ -5372,7 +5372,7 @@
     ]
    }
   ],
-  "at": "2026-12-28T13:40:23.345Z",
+  "at": "2026-12-28T14:40:19.815Z",
   "week": {
    "no": 18,
    "matches": [
@@ -5981,7 +5981,7 @@
     "until": "8 January 2027"
    }
   ],
-  "at": "2026-12-28T13:40:23.345Z"
+  "at": "2026-12-28T14:40:19.815Z"
  },
  "window": {
   "name": "January 2027",
@@ -6126,12 +6126,12 @@
   "verdicts": []
  },
  "brief": {
-  "at": "2026-12-28T12:40:32.262Z",
+  "at": "2026-12-28T14:40:41.470Z",
   "overall": "Leeds United are linked with several new signings ahead of the January window while facing questions over player departures.",
   "points": [
    {
     "topic": "Transfers",
-    "text": "Leeds United are reportedly in the race to sign Leicester City teenager Louis Page.",
+    "text": "Reports suggest Leeds are in the race to sign Leicester City teenager Louis Page.",
     "from": [
      {
       "title": "Leeds United transfer news: Whites 'prepare move' for Leicester City youngster",
@@ -6147,7 +6147,7 @@
    },
    {
     "topic": "Transfers",
-    "text": "Reports suggest Leeds are interested in Ajax winger Oscar Gloukh.",
+    "text": "Leeds have been reported to join the hunt for Ajax winger Oscar Gloukh.",
     "from": [
      {
       "title": "Leeds United transfer news: Whites join 'eight-team race' for Ajax sensation",
@@ -6163,7 +6163,7 @@
    },
    {
     "topic": "Transfers",
-    "text": "Leeds United are reportedly interested in Viking FK midfielder Tobias Moi.",
+    "text": "Reports indicate Leeds are interested in Viking FK midfielder Tobias Moi.",
     "from": [
      {
       "title": "Leeds want 'highly-rated' midfielder who has same agent as Lamine Yamal - report",
@@ -6190,7 +6190,7 @@
    },
    {
     "topic": "Manager",
-    "text": "Daniel Farke has commented on the upcoming January transfer window following the defeat to Aston Villa.",
+    "text": "Daniel Farke has commented on the club's defeat to Aston Villa and the upcoming transfer window.",
     "from": [
      {
       "title": "‘I'd love to have…’ - Farke makes transfer admission post-Leeds loss vs Aston Villa",
@@ -6210,6 +6210,6 @@
     ]
    }
   ],
-  "stories": 22
+  "stories": 21
  }
 }

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T13:40:23.345Z",
+ "updated": "2026-12-28T14:40:19.815Z",
  "reports": [
   {
    "title": "Premier League transfer news: What every club plans to do in 2027 January window",
@@ -6826,7 +6826,7 @@
    "auto": true,
    "status": "ok",
    "count": 2,
-   "lastOk": "2026-12-28T13:40:23.345Z",
+   "lastOk": "2026-12-28T14:40:19.815Z",
    "rating": 1,
    "change": 0,
    "judged": 0,
@@ -6841,7 +6841,7 @@
    "auto": true,
    "status": "ok",
    "count": 19,
-   "lastOk": "2026-12-28T13:40:23.345Z",
+   "lastOk": "2026-12-28T14:40:19.815Z",
    "rating": 0.85,
    "change": 0,
    "judged": 0,
@@ -6856,7 +6856,7 @@
    "auto": true,
    "status": "ok",
    "count": 15,
-   "lastOk": "2026-12-28T13:40:23.345Z",
+   "lastOk": "2026-12-28T14:40:19.815Z",
    "rating": 0.75,
    "change": 0,
    "judged": 0,
@@ -6871,7 +6871,7 @@
    "auto": true,
    "status": "ok",
    "count": 10,
-   "lastOk": "2026-12-28T13:40:23.345Z",
+   "lastOk": "2026-12-28T14:40:19.815Z",
    "rating": 0.5,
    "change": 0,
    "judged": 0,
@@ -6885,8 +6885,8 @@
    "reliability": 0.3,
    "auto": true,
    "status": "ok",
-   "count": 86,
-   "lastOk": "2026-12-28T13:40:23.345Z",
+   "count": 85,
+   "lastOk": "2026-12-28T14:40:19.815Z",
    "rating": 0.26666666666666666,
    "change": -3,
    "judged": 0,
@@ -6903,8 +6903,8 @@
    "reliability": 0.35,
    "auto": true,
    "status": "ok",
-   "count": 131,
-   "lastOk": "2026-12-28T13:40:23.345Z",
+   "count": 129,
+   "lastOk": "2026-12-28T14:40:19.815Z",
    "rating": 0.35,
    "change": 0,
    "judged": 0,
@@ -6919,7 +6919,7 @@
    "auto": true,
    "status": "ok",
    "count": 16,
-   "lastOk": "2026-12-28T13:40:23.345Z",
+   "lastOk": "2026-12-28T14:40:19.815Z",
    "rating": 0.9,
    "change": 0,
    "judged": 0,
@@ -6934,7 +6934,7 @@
    "auto": true,
    "status": "ok",
    "count": 6,
-   "lastOk": "2026-12-28T13:40:23.345Z",
+   "lastOk": "2026-12-28T14:40:19.815Z",
    "rating": 0.88,
    "change": 0,
    "judged": 0,
@@ -6949,7 +6949,7 @@
    "auto": true,
    "status": "ok",
    "count": 20,
-   "lastOk": "2026-12-28T13:40:23.345Z",
+   "lastOk": "2026-12-28T14:40:19.815Z",
    "rating": 0.85,
    "change": 0,
    "judged": 0,
@@ -6962,8 +6962,8 @@
    "note": "",
    "reliability": 0.6,
    "auto": true,
-   "status": "ok",
-   "count": 25,
+   "status": "failed",
+   "error": "Site answered 403",
    "lastOk": "2026-12-28T13:40:23.345Z",
    "rating": 0.6,
    "change": 0,
@@ -6979,7 +6979,7 @@
    "auto": true,
    "status": "ok",
    "count": 100,
-   "lastOk": "2026-12-28T13:40:23.345Z",
+   "lastOk": "2026-12-28T14:40:19.815Z",
    "rating": 0.9,
    "change": 0,
    "judged": 0,
@@ -6994,7 +6994,7 @@
    "auto": true,
    "status": "ok",
    "count": 2,
-   "lastOk": "2026-12-28T13:40:23.345Z",
+   "lastOk": "2026-12-28T14:40:19.815Z",
    "rating": 0.85,
    "change": 0,
    "judged": 0,
@@ -7009,7 +7009,7 @@
    "auto": true,
    "status": "ok",
    "count": 23,
-   "lastOk": "2026-12-28T13:40:23.345Z",
+   "lastOk": "2026-12-28T14:40:19.815Z",
    "rating": 0.9,
    "change": 0,
    "judged": 0,
@@ -7024,7 +7024,7 @@
    "auto": true,
    "status": "ok",
    "count": 10,
-   "lastOk": "2026-12-28T13:40:23.345Z",
+   "lastOk": "2026-12-28T14:40:19.815Z",
    "rating": 0.7,
    "change": 0,
    "judged": 0,
@@ -7039,7 +7039,7 @@
    "auto": true,
    "status": "ok",
    "count": 10,
-   "lastOk": "2026-12-28T13:40:23.345Z",
+   "lastOk": "2026-12-28T14:40:19.815Z",
    "rating": 0.8,
    "change": 0,
    "judged": 0,
@@ -7054,7 +7054,7 @@
    "auto": true,
    "status": "ok",
    "count": 100,
-   "lastOk": "2026-12-28T13:40:23.345Z",
+   "lastOk": "2026-12-28T14:40:19.815Z",
    "rating": 0.55,
    "change": 0,
    "judged": 0,
@@ -7069,7 +7069,7 @@
    "auto": true,
    "status": "ok",
    "count": 50,
-   "lastOk": "2026-12-28T13:40:23.345Z",
+   "lastOk": "2026-12-28T14:40:19.815Z",
    "rating": 0.6,
    "change": 0,
    "judged": 0,
@@ -8613,7 +8613,7 @@
     "tbc": false
    }
   ],
-  "fixturesAt": 1798465223345,
+  "fixturesAt": 1798468819815,
   "lastMatch": 1798296033635,
   "next": "2026-12-29T19:30:00.000ZHull City",
   "squad": [
@@ -8911,13 +8911,13 @@
   }
  },
  "brief": {
-  "key": "v10|Leeds want 'highly-rated' midfielder who has same agent as Lamine Yamal - report|Leeds United transfer news: Whites 'prepare move' for Leicester City youngster|Leeds have green light to open talks for new January signing, bid ready - report|Leeds United transfer news: Whites join 'eight-team race' for Ajax sensation|Leeds sniff around attacker who only Yamal & two others are outperforming - report|Leeds sources share how ‘enormous bid’ could tempt sale of 2025 arrival - report|Tarik Muharemovic transfer value 'doubled' as Liverpool and Barcelona interest 'no surprise'|ETHAN AMPADU INTERVIEW: Leeds United's inspirational captain on being his own harshest critic, upholding standards at Thorp Arch, why he got 'a bit too drunk' at their promotion parade - and his dream to emulate Billy Bremner|‘Done more to help’ - Sean Longstaff’s message to Leeds United squad after Ilia Gruev own goal|Leeds United transfer news: Jaka Bijol stance 'revealed' amid Man Utd links|“Nowhere near” - Leeds United fans on Aston Villa defeat, Ilia Gruev own goal and squad declaration|Former Leeds United striker reveals broken £1m promise and explains Elland Road love|Leeds United face transfer gamble as goals dilemma sparks attack question|‘I'd love to have…’ - Farke makes transfer admission post-Leeds loss vs Aston Villa|Magical Manzambi produces again as Fulham push self-destruct button|Leeds United's Ethan Ampadu problem might only be fixed by long-term transfer aim|Exiled Alejandro Garnacho 'wants to leave', declares Aston Villa boss Unai Emery: TOM COLLOMOSSE on their win over Leeds - and the player who makes winning easier|'Shocker' Gruev own goal summed up Leeds in Villa loss, says fan|What Daniel Farke said on Ilia Gruev own goal, Leeds United defeat and transfers|'Absolute calamity' - where does Gruev rank in list of shocking own goals?|‘Heartbroken’ - Daniel Farke gives reaction to calamitous Ilia Gruev own goal in Leeds United defeat|Leeds United player ratings vs Aston Villa as Ilia Gruev a 2 and many others struggle",
-  "at": "2026-12-28T12:40:32.262Z",
+  "key": "v10|Leeds want 'highly-rated' midfielder who has same agent as Lamine Yamal - report|Leeds United transfer news: Whites 'prepare move' for Leicester City youngster|Leeds have green light to open talks for new January signing, bid ready - report|Leeds United transfer news: Whites join 'eight-team race' for Ajax sensation|Leeds sniff around attacker who only Yamal & two others are outperforming - report|Leeds sources share how ‘enormous bid’ could tempt sale of 2025 arrival - report|Tarik Muharemovic transfer value 'doubled' as Liverpool and Barcelona interest 'no surprise'|ETHAN AMPADU INTERVIEW: Leeds United's inspirational captain on being his own harshest critic, upholding standards at Thorp Arch, why he got 'a bit too drunk' at their promotion parade - and his dream to emulate Billy Bremner|‘Done more to help’ - Sean Longstaff’s message to Leeds United squad after Ilia Gruev own goal|Leeds United transfer news: Jaka Bijol stance 'revealed' amid Man Utd links|“Nowhere near” - Leeds United fans on Aston Villa defeat, Ilia Gruev own goal and squad declaration|Former Leeds United striker reveals broken £1m promise and explains Elland Road love|Leeds United face transfer gamble as goals dilemma sparks attack question|‘I'd love to have…’ - Farke makes transfer admission post-Leeds loss vs Aston Villa|Magical Manzambi produces again as Fulham push self-destruct button|Leeds United's Ethan Ampadu problem might only be fixed by long-term transfer aim|Exiled Alejandro Garnacho 'wants to leave', declares Aston Villa boss Unai Emery: TOM COLLOMOSSE on their win over Leeds - and the player who makes winning easier|'Shocker' Gruev own goal summed up Leeds in Villa loss, says fan|What Daniel Farke said on Ilia Gruev own goal, Leeds United defeat and transfers|'Absolute calamity' - where does Gruev rank in list of shocking own goals?|‘Heartbroken’ - Daniel Farke gives reaction to calamitous Ilia Gruev own goal in Leeds United defeat",
+  "at": "2026-12-28T14:40:41.470Z",
   "overall": "Leeds United are linked with several new signings ahead of the January window while facing questions over player departures.",
   "points": [
    {
     "topic": "Transfers",
-    "text": "Leeds United are reportedly in the race to sign Leicester City teenager Louis Page.",
+    "text": "Reports suggest Leeds are in the race to sign Leicester City teenager Louis Page.",
     "from": [
      {
       "title": "Leeds United transfer news: Whites 'prepare move' for Leicester City youngster",
@@ -8933,7 +8933,7 @@
    },
    {
     "topic": "Transfers",
-    "text": "Reports suggest Leeds are interested in Ajax winger Oscar Gloukh.",
+    "text": "Leeds have been reported to join the hunt for Ajax winger Oscar Gloukh.",
     "from": [
      {
       "title": "Leeds United transfer news: Whites join 'eight-team race' for Ajax sensation",
@@ -8949,7 +8949,7 @@
    },
    {
     "topic": "Transfers",
-    "text": "Leeds United are reportedly interested in Viking FK midfielder Tobias Moi.",
+    "text": "Reports indicate Leeds are interested in Viking FK midfielder Tobias Moi.",
     "from": [
      {
       "title": "Leeds want 'highly-rated' midfielder who has same agent as Lamine Yamal - report",
@@ -8976,7 +8976,7 @@
    },
    {
     "topic": "Manager",
-    "text": "Daniel Farke has commented on the upcoming January transfer window following the defeat to Aston Villa.",
+    "text": "Daniel Farke has commented on the club's defeat to Aston Villa and the upcoming transfer window.",
     "from": [
      {
       "title": "‘I'd love to have…’ - Farke makes transfer admission post-Leeds loss vs Aston Villa",
@@ -8996,7 +8996,7 @@
     ]
    }
   ],
-  "stories": 22
+  "stories": 21
  },
  "league": {
   "season": "2026-27",
@@ -9715,7 +9715,7 @@
    "19": "down",
    "20": "down"
   },
-  "at": 1798465223345,
+  "at": 1798468819815,
   "fixtures": [
    {
     "week": 1,
@@ -12500,7 +12500,7 @@
     "date": "2026-12-27T19:00:00.000Z"
    }
   },
-  "oddsAt": 1798465223345,
+  "oddsAt": 1798468819815,
   "played": {
    "ARS_COV": "2026-08-21T19:00:00.000Z",
    "HUL_MUN": "2026-08-22T11:30:00.000Z",
@@ -14383,7 +14383,7 @@
     "r": "L"
    }
   ],
-  "at": 1798465223345
+  "at": 1798468819815
  },
  "rivalsFixed": true,
  "verdicts": [],
