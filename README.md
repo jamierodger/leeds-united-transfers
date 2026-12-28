@@ -57,7 +57,8 @@ GitHub delays or skips many timed runs, so Cloudflare starts the update instead,
 
 ## Match day
 - **Fixtures** come from the official Leeds site.
-- **Team news** for Leeds and the next opponent is read from each club's own site first (the manager's press conference), then BBC Sport and Sports Mole for gaps. It is read with fixed rules in `src/matchday.mjs`, never by AI. Opponents' news pages are in `config/opponents.json`.
+- **Team news** for both sides comes from every trusted source, read with fixed rules in `src/matchday.mjs`, never by AI. The clubs' own sites (above all the manager's press conference) count most, then outlets by their rating. Newer reports count more, a served ban ends, and anyone in the last matchday squad is taken off the list. One weak outlet on its own is not enough. Opponents' news pages are in `config/opponents.json`.
+- **Team sheets** (`src/teams.mjs`): who started, came on or stayed on the bench, from the match page on the club's site, checked against Sky Sports' line-ups page. They replace the guesses in team news before kick-off, and decide who can be voted man of the match. The timer looks about every 15 minutes from 75 minutes before kick-off until the teams are in, and again after the whistle until the substitutions are final.
 
 - **TV**: channels from Live Football On TV's Leeds page, read every six hours.
 - **Referee**: the Premier League's weekly list, then the club's own article. His Leeds record comes from Football-Data.co.uk's results files.

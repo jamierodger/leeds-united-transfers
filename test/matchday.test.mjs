@@ -1,5 +1,5 @@
 import test from 'node:test'; import assert from 'node:assert/strict';
-import { parseFixtures, articleOf, readStatus, matchdayView, clubInfo } from '../src/matchday.mjs';
+import { parseFixtures, articleOf, readStatus, matchdayView, clubInfo, weighNews } from '../src/matchday.mjs';
 import { parseBrief, checkText, briefInput, applyChecks, checkPrompt, prompt } from '../src/brief.mjs';
 import { aiWelcome } from '../src/feeds.mjs';
 import { allowed } from '../worker/index.js';
@@ -19,7 +19,7 @@ test('team news: who is out, doubtful, suspended or returning', () => {
 test('team news: the club beats other outlets, and old news drops off', () => {
   const now = Date.parse('2026-12-24T20:00:00Z'), r = (o, h, s) => ({ side: 'leeds', official: o, source: o ? 'Club' : 'Site', url: 'https://a.co', title: 't', date: new Date(now - h * 36e5).toISOString(), players: [{ name: 'A', status: s, why: null }] });
   const st = x => ({ matchday: { fixtures: [{ opponent: 'Aston Villa', date: '2026-12-26T12:30:00Z' }], read: x } });
-  assert.equal(matchdayView(st({ a: r(true, 30, 'doubt'), b: r(false, 1, 'out') }), now).leeds.players[0].status, 'doubt'); assert.equal(matchdayView(st({ a: r(true, 300, 'out') }), now).leeds.players.length, 0);
+  assert.equal(matchdayView(st({ a: r(true, 30, 'doubt'), b: r(false, 1, 'out') }), now).leeds.players[0].status, 'doubt'); assert.equal(matchdayView(st({ a: r(true, 400, 'out') }), now).leeds.players.length, 0);
 });
 test('AI summary: made-up names and numbers are thrown away', () => {
   const S = [{ id: 1, title: 'Lukas Nmecha wanted by Köln', source: 'Bild', url: 'https://a.co/1' }, { id: 2, title: 'Leeds fined £20,000', source: 'BBC', url: 'https://a.co/2' }, { id: 3, title: 'Farke contract talks', source: 'BBC', url: 'https://a.co/3' }];
@@ -52,4 +52,28 @@ test('AI summary: no opinion pieces, no match opponents as buyers, and a second 
   const b = parseBrief(JSON.stringify({ points: [{ topic: 'Transfers', text: 'Reports indicate Ilia Gruev may leave Leeds United for Aston Villa.', ids: [1] }, { topic: 'Transfers', text: 'Ilia Gruev can talk to clubs abroad in January.', ids: [1] }, { topic: 'Manager', text: 'There is a Farke contract update.', ids: [2] }] }), both, ['Aston Villa']);
   assert.deepEqual(b.points.map(p => p.text), ['Ilia Gruev can talk to clubs abroad in January.', 'There is a Farke contract update.']); assert.match(b.dropped[0], /match opponent/);
   const c = applyChecks('{"checks":[{"point":1,"ok":true},{"point":2,"ok":false,"why":"guessed"}]}', b.points); assert.equal(c.points.length, 1); assert.match(c.failed[0], /guessed/); assert.throws(() => applyChecks('{"checks":[{"point":1,"ok":true}]}', b.points)); assert.match(checkPrompt(b.points)[1].content, /Point 2/);
+});
+test('team news: lists, stand-ins and players back from a ban', async () => {
+  const { readStatus } = await import('../src/matchday.mjs'), hull = ['Lewie Coyle', 'Matt Targett', 'Elliot Stroud', 'Ryan Giles', 'Jens Hjerto-Dahl', 'Lucas Gourna-Douath', 'Brooke Norton-Cuffy', 'Nobel Mendy', 'John Egan'], leeds = ['Ethan Ampadu', 'Brenden Aaronson', 'Mateo Joseph', 'Sean Longstaff', 'Anton Stach', 'Gabriel Gudmundsson'];
+  const go = (l, t) => Object.fromEntries(readStatus([t], l, false).map(p => [p.name.split(' ').at(-1), p.status]));
+  assert.deepEqual(go(hull, 'With Lewie Coyle (concussion), Matt Targett (ankle) and Elliot Stroud (calf) still out and Ryan Giles (calf) a doubt, the hosts are short.'), { Coyle: 'out', Targett: 'out', Stroud: 'out', Giles: 'doubt' });
+  assert.deepEqual(go(hull, 'Jens Hjerto-Dahl should replace the banned Lucas Gourna-Douath.'), { 'Gourna-Douath': 'suspended' });
+  assert.deepEqual(go(hull, 'Lucas Gourna-Douath and Brooke Norton-Cuffy are definitely unavailable through suspension.'), { 'Gourna-Douath': 'suspended', 'Norton-Cuffy': 'suspended' });
+  assert.deepEqual(go(hull, 'Nobel Mendy limped off with a suspected hamstring injury.'), { Mendy: 'doubt' });
+  assert.deepEqual(go(leeds, 'Brenden Aaronson and Mateo Joseph are long-term absentees.'), { Aaronson: 'out', Joseph: 'out' });
+  assert.deepEqual(go(leeds, 'Sean Longstaff comes in for the suspended captain.'), {});
+  assert.deepEqual(readStatus(['Ethan Ampadu will return from suspension on Tuesday.'], leeds, false), [{ name: 'Ethan Ampadu', status: 'back', why: 'suspension' }]);
+  assert.deepEqual(readStatus(['Given the absences of Lewie Coyle (concussion), Matt Targett (ankle) and Elliot Stroud (calf), and with Ryan Giles a doubt with a thigh concern, Hull are short.'], hull, false).map(p => [p.name.split(' ')[1], p.status, p.why].join(' ')).sort(), ['Coyle out concussion', 'Giles doubt thigh', 'Stroud out calf', 'Targett out ankle']);
+  assert.deepEqual(go(leeds, 'Sean Longstaff leads the side with the suspended captain watching on.'), {}); assert.deepEqual(go(leeds, 'The suspended Ethan Ampadu is missing.'), { Ampadu: 'suspended' });
+  assert.deepEqual(go(leeds, 'Ethan Ampadu will miss Saturday before he returns from suspension.'), { Ampadu: 'suspended' });
+  assert.deepEqual(readStatus(['Out: Brenden Aaronson (ankle), Mateo Joseph (knee)', 'Doubtful: Anton Stach (rib)'], leeds, false).map(p => p.name + p.status + p.why), ['Brenden Aaronsonoutankle', 'Mateo Josephoutknee', 'Anton Stachdoubtrib']);
+});
+test('team news: a served ban ends, and anyone in the last matchday squad is fit', () => {
+  const now = Date.parse('2026-12-28T09:00:00Z'), r = (d, source, players, official = false) => ({ side: 'leeds', source, official, url: 'https://a.co/' + d, title: 't', date: d, players }), P = (name, status, why = null, x = {}) => ({ name, status, why, ...x });
+  const state = read => ({ matchday: { last: { opponent: 'Aston Villa', date: '2026-12-26T12:30:00.000Z' }, sheets: { v: { date: '2026-12-26T12:30:00.000Z', us: { xi: [], subs: [{ name: 'Noah Okafor' }] } } }, read: Object.fromEntries(read.map((x, i) => [i, x])) } });
+  const get = read => weighNews(state(read), 'leeds', 'Leeds United', now).players, club = r('2026-12-23T12:00:00.000Z', 'Leeds United (official)', [P('Ethan Ampadu', 'suspended'), P('Noah Okafor', 'doubt', 'groin'), P('Anton Stach', 'doubt', 'knock')], true);
+  assert.deepEqual(get([club]).map(p => [p.name, p.status, p.missed]), [['Anton Stach', 'doubt', true]]);
+  assert.equal(get([r('2026-12-23T12:00:00.000Z', 'BBC Sport', [P('Ethan Ampadu', 'suspended', null, { games: 3 })])])[0].status, 'suspended'); // three-match ban
+  assert.equal(get([club, r('2026-12-27T12:00:00.000Z', 'BBC Sport', [P('Anton Stach', 'out', 'rib')]), r('2026-12-28T08:00:00.000Z', 'Sky Sports', [P('Anton Stach', 'out')])])[0].status, 'out'); // newer reports agree
+  assert.equal(get([r('2026-12-28T08:00:00.000Z', 'Some Blog', [P('Ao Tanaka', 'out')])]).length, 0); // one weak outlet is not enough
 });

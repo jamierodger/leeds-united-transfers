@@ -4,11 +4,15 @@ const HOUR = 36e5, DAY = 24 * HOUR;
 export const OPENS = 105 * 60000, FOR = 5 * DAY; // man of the match opens 1h45 after kick-off and runs until the next kick-off, for at most five days
 const reply = (o, status = 200) => Response.json(o, { status, headers: { 'cache-control': 'no-store' } });
 const flat = s => String(s).normalize('NFD').replace(/\p{M}/gu, '').toLowerCase();
+// Man of the match is for players who played. Until the full team sheet is in, anyone in the squad can be picked.
+export function voteFor(data, m) {
+  const s = m.sheet, played = s ? [...s.started, ...s.on].map(p => p.name) : []; return s?.final ? played : [...new Set([...played, ...(data.squad || []).filter(p => !p.out).map(p => p.name)])];
+}
 // What may be voted on right now, taken from the app's own data.
 export function openFor(data, id, now) {
   const md = data?.matchday, m = [md?.last, md?.next].find(x => x?.id === id); if (!m) return null;
   const ko = +new Date(m.date), after = md.next && md.next.id !== id ? +new Date(md.next.date) : Infinity;
-  return { score: now < ko && !m.tbc, motm: now >= ko + OPENS && now < Math.min(after, ko + FOR), players: (data.squad || []).filter(p => !p.out).map(p => p.name) };
+  return { score: now < ko && !m.tbc, motm: now >= ko + OPENS && now < Math.min(after, ko + FOR), players: voteFor(data, m) };
 }
 // Where will Leeds finish? One prediction each season, open until the date in public/team.json.
 async function finish(req, env, id, now) {

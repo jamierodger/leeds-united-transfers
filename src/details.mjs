@@ -1,13 +1,14 @@
 // Match details: UK TV channels and the match officials. Read with fixed rules, never AI.
 // Officials: the Premier League's weekly list first, then the club's own article. TV: one listings page, read every six hours.
+import { sheetView } from './teams.mjs';
 import { readPage, clean } from './feeds.mjs';
 import { norm, slug } from './extract.mjs';
-import { articleOf } from './matchday.mjs';
+import { articleOf, weighNews } from './matchday.mjs';
 import { codeOf } from './league.mjs';
 const HOUR = 36e5, DAY = 24 * HOUR, OVER = 2.5 * HOUR;
 const TV = 'https://www.live-footballontv.com/leeds-united-on-tv.html', PLMAP = 'https://www.premierleague.com/en/sitemap/news-1.xml';
 const MONTHS = ['january', 'february', 'march', 'april', 'may', 'june', 'july', 'august', 'september', 'october', 'november', 'december'];
-const ukDay = d => new Date(d).toLocaleDateString('en-CA', { timeZone: 'Europe/London' });
+export const ukDay = d => new Date(d).toLocaleDateString('en-CA', { timeZone: 'Europe/London' });
 export const matchId = x => ukDay(x.date) + '-' + slug(x.opponent);
 
 export function parseTv(html) {
@@ -75,5 +76,8 @@ export function addDetails(state, md, league, now) {
   if (last && last.us == null && now - new Date(last.date) > 2 * DAY) last = null; // called off
   if (!last || (res[0] && ukDay(res[0].date) > ukDay(last.date))) last = res[0] || null;
   md.last = last ? { id: matchId(last), opponent: last.opponent, home: last.home, date: last.date, comp: last.comp, us: last.us ?? null, them: last.them ?? null } : null;
+  // Who played, for man of the match and for checking the team news.
+  const ours = Object.values(state.book || {}).filter(e => e.status === 'here').map(e => e.name);
+  for (const x of [md.last, md.next]) if (x) { const sheet = sheetView(state, x, ours, x === md.next ? md.leeds?.players ?? [] : weighNews(state, 'leeds', 'Leeds United', +new Date(x.date)).players); if (sheet) x.sheet = sheet; }
   return md;
 }

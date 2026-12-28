@@ -38,7 +38,7 @@ export function events(d, now) {
   const left = next && !next.tbc ? new Date(next.date) - now : -1;
   if (left > 0 && left <= 65 * MIN) out.push({ key: 'match-' + next.id, type: 'match', name: next.opponent, title: next.home ? `Leeds v ${next.opponent}` : `${next.opponent} v Leeds`, body: `Kick-off at ${clock(next.date)}${next.tv?.length ? ` on ${next.tv.filter(c => !/Ultimate|Ultra HDR/.test(c)).join(', ') || next.tv[0]}` : ''}`, url: '#match' });
   const S = { suspended: 'suspended', out: 'out', doubt: 'doubtful', back: 'could return' };
-  if (left > 0) for (const p of d.matchday.leeds?.players || []) if (S[p.status]) out.push({ key: `team-${next.id}-${slug(p.name)}-${p.status}`, type: 'team', name: `${p.name} ${S[p.status]}`, title: `Team news for ${next.opponent}`, body: `${p.name}: ${S[p.status]}`, url: '#match' });
+  if (left > 0) for (const p of d.matchday.leeds?.players || []) if (S[p.status] && !(p.status === 'back' && p.why === 'suspension')) out.push({ key: `team-${next.id}-${slug(p.name)}-${p.status}`, type: 'team', name: `${p.name} ${S[p.status]}`, title: `Team news for ${next.opponent}`, body: `${p.name}: ${S[p.status]}`, url: '#match' });
   return out;
 }
 // Several of the same kind at once become one alert.
