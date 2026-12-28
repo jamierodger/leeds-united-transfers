@@ -9,7 +9,7 @@ import { readWikiSquad } from './squad.mjs';
 const DAY = 864e5, FIXTURES = 'https://www.leedsunited.com/en/matches/mens/fixtures';
 const clubs = JSON.parse(readFileSync(new URL('../config/opponents.json', import.meta.url)));
 export const clubInfo = name => { const k = Object.keys(clubs).find(c => c !== '_help' && norm(name).includes(norm(c))); return k ? clubs[k] : { bbc: norm(name).replace(/ /g, '-'), wiki: name + ' F.C.' }; };
-const RULES = 11; // raise this when the reading rules change, so pages are read again
+const RULES = 12; // raise this when the reading rules change, so pages are read again
 const MONTHS = ['jan', 'feb', 'mar', 'apr', 'may', 'jun', 'jul', 'aug', 'sep', 'oct', 'nov', 'dec'];
 
 export function parseFixtures(html) {
@@ -58,6 +58,8 @@ export function readStatus(paras, squad, official = true) {
   const alone = (t, n) => { const end = n.split(' ').at(-1), first = n.split(' ')[0]; return [...t.matchAll(new RegExp(`(?<![\\p{L}'’-])${end.replace(/[^\p{L}'’-]/gu, '.')}(?![\\p{L}-])`, 'gu'))].some(m => { const next = t.slice(m.index + end.length), prev = t.slice(0, m.index).match(/(\S+)\s+(\p{Lu}[\p{Ll}'’-]+)\s+$/u); return !/^ \p{Lu}\p{Ll}/u.test(next) && !(prev && norm(prev[2]).slice(0, 2) !== norm(first).slice(0, 2) && !/[.!?:"“]$/.test(prev[1])); }); };
   const who = t => names.filter(x => has(t, norm(x.n)) || (x.s !== x.tail && has(t, x.s)) || (!dup(x.tail) && x.tail.length > 3 && has(t, x.tail) && alone(t, x.n)));
   const lines = paras.flatMap(p => p.split(/(?<=[.!?]["”’']?)\s+(?=["“‘']?\p{Lu})/u)).flatMap(s => {
+    // "With Ampadu missing through suspension, Longstaff may drop deeper": the second half is about someone else.
+    const w = s.match(/^((?:With|Without)\b.*?\b(?:suspen\w+|ban|banned|injur\w+|out|absent|absence|unavailable|sidelined)),\s+(.+)$/s); if (w && who(w[1]).length && who(w[2]).length) return [w[1], w[2]];
     // "without A and B, while C is suspended": treat each part separately when both parts name someone.
     const parts = s.split(/,?\s+(?:while|whereas|but|although|and there are)\s+/i); return parts.length > 1 && parts.every(p => who(p).length) ? parts : [s];
   });
@@ -164,7 +166,8 @@ export function weighNews(state, side, team, asOf) {
     if (p.status === 'back' && games.length) continue; // old news
     if (sheet && [...sheet.us.xi, ...sheet.us.subs].some(q => norm(q.name) === norm(p.name))) continue; // he was in the squad since
     const w = (r.official ? 1.2 : reliability(r.source)) * 0.5 ** ((asOf - at) / HALF) * (round && r !== round && r.date < round.date && !round.players.some(q => q.name === p.name) ? 0.4 : 1);
-    if (!by.has(p.name)) by.set(p.name, []); by.get(p.name).push({ ...p, w, r, missed: !!sheet });
+    if (!by.has(p.name)) by.set(p.name, []); if (by.get(p.name).some(x => x.r.source === r.source)) continue; // each outlet's newest word only
+    by.get(p.name).push({ ...p, w, r, missed: !!sheet });
   }
   const rank = { suspended: 0, out: 1, doubt: 2, back: 3 }, players = [];
   for (const [name, all] of by) {
