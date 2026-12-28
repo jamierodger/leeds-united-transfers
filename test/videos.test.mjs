@@ -1,9 +1,10 @@
 import test from 'node:test'; import assert from 'node:assert/strict'; import { readFileSync } from 'node:fs';
-import { updateVideos, videosView, isHighlights, secs, CONFIG } from '../src/videos.mjs';
+import { updateVideos, videosView, isHighlights, isBBC, channelOf, secs, CONFIG } from '../src/videos.mjs';
 const KO = '2026-12-29T19:30:00.000Z', at = h => Date.parse(KO) + h * 36e5, results = [{ date: KO, opponent: 'Hull City', home: false, us: 2, them: 1, comp: 'Premier League' }], html = readFileSync(new URL('../public/index.html', import.meta.url), 'utf8');
 const HULL = 'UC' + 'h'.repeat(22), S = CONFIG.sources, vid = n => n.padEnd(11, '_');
 // A pretend YouTube. `up` is what has been uploaded.
 const tube = up => { const calls = [], f = async (u, o) => { const x = new URL(u), p = x.pathname.split('/').pop(), q = x.searchParams; if (/wikidata/.test(u)) return Response.json({ entities: { Q1: { claims: { P2397: [{ rank: 'normal', mainsnak: { datavalue: { value: HULL } } }] } } } }); calls.push([p, u, o]); let items = [];
+  if (p === 'channels') items = q.get('forHandle') === '@hullcityofficial' ? [{ id: HULL }] : [];
   if (p === 'playlistItems') items = up.filter(v => v.ch === S.club.channel).map(v => ({ snippet: { title: v.title, publishedAt: v.date }, contentDetails: { videoId: v.id, videoPublishedAt: v.date } }));
   if (p === 'search') items = up.filter(v => v.ch === q.get('channelId')).map(v => ({ id: { videoId: v.id }, snippet: { title: v.title, channelId: v.ch } }));
   if (p === 'videos') items = up.filter(v => !v.gone && q.get('id').split(',').includes(v.id)).map(v => ({ id: v.id, contentDetails: { duration: v.t, ...(v.only && { regionRestriction: { allowed: v.only } }) }, status: { embeddable: !v.noEmbed, privacyStatus: 'public' } }));
@@ -40,3 +41,16 @@ test('screens: rival names, red for out, compact for new people, and videos only
   for (const [k, a] of Object.entries({ mu: ['Man Utd', 'Manchester United', 'Man United'], mc: ['Man City', 'Manchester City'], ht: ['Huddersfield'], sw: ['Sheffield Wednesday', 'Sheff Wed'] })) for (const x of a) assert.ok(RV[k][2].test(x), x); assert.ok(!Object.values(RV).some(v => ['Sheffield United', 'Leeds', 'Manchester City sign striker'].some(x => v[2].test(x))));
   assert.match(html, /\.st\.out,\.st\.suspended\{background:#b91c2c\}/); assert.match(html, /rivals:\[\],spoil:false,insta:false,video:false/); assert.match(html, /cards:localStorage\.getItem\('leeds-seen'\)\?'detailed':'compact'/); assert.ok(!/<(?:iframe|script)[^>]*src="https:\/\/www\.youtube/.test(html)); assert.match(html, /youtube-nocookie/);
 });
+
+test('videos: the BBC link is only ever the match itself, not a fan or pundit clip', async () => {
+  const V = { date: '2026-12-26T12:30:00.000Z', opponent: 'Aston Villa', home: false, us: 0, them: 2 }, b = (title, desc, date = '2026-12-26T22:37:00Z', url = 'https://www.bbc.co.uk/sport/football/videos/c65y1wwpkdyno?at_medium=RSS') => ({ title, desc, date: new Date(date), url });
+  const real = b('Gruev howler condemns Leeds to defeat at Villa', 'Ilia Gruev’s calamitous own goal helps Aston Villa to a 2-0 win over Leeds United at Villa Park.'); assert.ok(isBBC(real, V));
+  for (const x of [b("'Shocker' Gruev own goal summed up Leeds in Villa loss, says fan", "'Shocker' Ilia Gruev own goal summed up Leeds United, says fan"), b("'Never play blind passes' - 'Coach Dion' reacts", 'Dion Dublin believes the own goal for Leeds United against Aston Villa is a symptom of a win at all costs'),
+    { ...real, url: 'https://www.bbc.co.uk/sport/football/articles/cx1' }, { ...real, date: new Date('2026-12-28T09:00Z') }]) assert.ok(!isBBC(x, V), x.title); assert.ok(!isBBC(real, { ...V, opponent: 'Hull City' }));
+  const s = {}; await updateVideos(s, [V], { items: [real], now: Date.parse('2026-12-27T09:00Z'), key: '' }); assert.equal(videosView(s, [V]).matches[0].bbc, 'https://www.bbc.co.uk/sport/football/videos/c65y1wwpkdyno');
+});
+test('videos: an opponent’s official extended highlights are used, and NBC is marked as blocked in the UK', async () => {
+  const C = { date: '2026-12-02T19:30:00.000Z', opponent: 'Man City', home: false, us: 0, them: 2 }, s = {}; await updateVideos(s, [C], { now: Date.parse('2026-12-04T09:00Z'), key: '' }); assert.deepEqual(videosView(s, [C]).matches[0].long, [{ id: '3W3EpuqvUyk', by: 'Man City' }]);
+  assert.equal(CONFIG.sources.nbc.uk, false); assert.equal(await channelOf('Hull City', () => assert.fail('no Wikidata needed'), async (p, q) => [{ id: q.forHandle }]), '@hullcityofficial');
+});
+test('screens: a video window is never resized by the text size setting', () => { for (const [k, z] of [['small', '.9'], ['large', '1.15'], ['xl', '1.3']]) { assert.ok(html.includes(`[data-size=${k}] main{zoom:${z}}`)); assert.ok(html.includes(`[data-size=${k}] .ytf{zoom:calc(1/${z})`)); } });

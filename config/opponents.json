@@ -10,13 +10,13 @@
   "Crystal Palace": { "news": "https://www.cpfc.co.uk/news", "bbc": "crystal-palace", "wiki": "Crystal Palace F.C." },
   "Everton": { "news": "https://www.evertonfc.com/news", "bbc": "everton", "wiki": "Everton F.C." },
   "Fulham": { "news": "https://www.fulhamfc.com/news", "bbc": "fulham", "wiki": "Fulham F.C." },
-  "Hull": { "news": "https://www.wearehullcity.co.uk/news", "bbc": "hull-city", "wiki": "Hull City A.F.C." },
+  "Hull": { "youtube": "@hullcityofficial", "news": "https://www.wearehullcity.co.uk/news", "bbc": "hull-city", "wiki": "Hull City A.F.C." },
   "Ipswich": { "news": "https://www.itfc.co.uk/news", "bbc": "ipswich-town", "wiki": "Ipswich Town F.C." },
   "Liverpool": { "news": "https://www.liverpoolfc.com/news", "bbc": "liverpool", "wiki": "Liverpool F.C." },
   "Manchester City": { "news": "https://www.mancity.com/news", "bbc": "manchester-city", "wiki": "Manchester City F.C." },
   "Manchester United": { "news": "https://www.manutd.com/en/news", "bbc": "manchester-united", "wiki": "Manchester United F.C." },
   "Newcastle": { "news": "https://www.newcastleunited.com/en/news", "bbc": "newcastle-united", "wiki": "Newcastle United F.C." },
-  "Nottingham Forest": { "news": "https://www.nottinghamforest.co.uk/news", "bbc": "nottingham-forest", "wiki": "Nottingham Forest F.C." },
+  "Nottingham Forest": { "youtube": "@NottinghamForestFC", "news": "https://www.nottinghamforest.co.uk/news", "bbc": "nottingham-forest", "wiki": "Nottingham Forest F.C." },
   "Sunderland": { "news": "https://www.safc.com/news", "bbc": "sunderland", "wiki": "Sunderland A.F.C." },
   "Tottenham": { "news": "https://www.tottenhamhotspur.com/news", "bbc": "tottenham-hotspur", "wiki": "Tottenham Hotspur F.C." }
 }

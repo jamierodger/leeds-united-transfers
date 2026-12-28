@@ -133,7 +133,7 @@ Club > Instagram shows the club's and players' latest posts in Instagram's own e
 
 ## Highlights and club videos
 - Match > Highlights and Club > Videos. YouTube plays everything itself, and only after someone taps Show the videos.
-- `src/videos.mjs` looks on official channels only, by fixed channel number (`config/videos.json`). Short: Sky Sports, then Leeds United. Extended: NBC Sports, then the opponent, then Leeds United, and never anything under five minutes. If one is blocked in someone's country, the app tries the next.
+- `src/videos.mjs` looks on official channels only, by fixed channel number (`config/videos.json`). Short: Sky Sports, then Leeds United. Extended: NBC Sports, then the opponent, then Leeds United, and never anything under five minutes. If one is blocked in someone's country, the app tries the next. If no extended one can play, it links to the match on BBC Sport (found in the BBC's Leeds feed) and to LUTV. `youtube` in `config/opponents.json` is only for clubs whose channel Wikidata does not list.
 - Finding new videos needs a free YouTube Data API key, saved in GitHub as the Actions secret `YOUTUBE_KEY`. Never put it in the code. Without it, only the list under `found` in `config/videos.json` is shown, and Club > Videos plays the channel's own latest list.
 
 ## One code for every device
