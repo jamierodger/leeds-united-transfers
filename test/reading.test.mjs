@@ -26,6 +26,10 @@ test('a teaser with no name: finds who it is about, not who he is compared with'
   const r = await read('Leeds sniff around attacker who only Yamal is outperforming - report', 'why-fans-should-be-excited-amid-oscar-gloukh-development', "Ajax's Oscar Gloukh is on the radar of Leeds. According to TEAMtalk, scouts have watched Gloukh. Only Lamine Yamal has more assists.");
   assert.deepEqual([r.players.map(p => p.id), r.players[0].dir, r.players[0].club, r.note], [['oscar-gloukh'], 'in', 'Ajax', 'This is about Oscar Gloukh']);
 });
+test('a headline about someone else does not make a link for one of ours', async () => {
+  const r = await read("Exiled Alejandro Garnacho 'wants to leave', declares Villa boss as star man shines against Leeds", 'exiled-garnacho-wants-to-leave', 'Ilia Gruev scored an own goal for Leeds. Gruev was left out of the second half and will want to move on.', { url: 'https://d.co/sport/football/article-1/Ilia-Gruev-goal-Leeds-Villa-report.html' });
+  assert.deepEqual(r.players, []);
+});
 test('cover for a player, and talk of his new contract, are not him leaving', async () => {
   assert.deepEqual((await read("Leeds United's Ethan Ampadu problem might only be fixed by transfer", 'leeds-ethan-ampadu-problem', 'Leeds lack cover for Ethan Ampadu. They may sign a midfielder.')).players, []);
   const r = await read('Leeds open contract talks with Ilia Gruev', 'leeds-open-contract-talks-with-ilia-gruev', 'Leeds have opened talks over a new contract for Ilia Gruev.'); assert.deepEqual([r.players, r.about, r.category], [[], ['ilia-gruev'], 'Transfer talk']);

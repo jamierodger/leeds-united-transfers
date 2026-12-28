@@ -35,7 +35,7 @@ const LEEDS = /\bLeeds\b|\bLUFC\b|\bElland Road\b/;
 const CONTRACT = /\bcontract(?:s|ual)?\b|\bnew (?:deal|terms)\b|\brenewals?\b|\bextends? (?:his|her)? ?(?:stay|deal)\b|\bpre-?contract\b|\bfree agents?\b|\bout of contract\b|\b(?:speak|talk) to (?:\w+ )?clubs\b|\bcommits? (?:his )?future\b/i;
 export const isContract = r => CONTRACT.test(r.title) || /-contract(?:-|$|\/)/.test(r.url);
 // strict: a feed of local or national news, where "Leeds" usually means the city. noise: adverts dressed up as stories.
-const CLUB = /\bLeeds United\b|\bLUFC\b|\bElland Road\b/, NOISE = /^watch .{0,90}\b(?:free|live streams?|tv channels?)\b|\blive streams?\b|\bhow to watch\b|\b(?:free bets?|betting (?:tips|offers?)|bet builder|promo code|sign-up offer)\b/i;
+const CLUB = /\bLeeds United\b|\bLUFC\b|\bElland Road\b/, NOISE = /^watch .{0,90}\b(?:free|live streams?|tv channels?)\b|\blive streams?\b|\bhow to watch\b|\bcan i watch\b|\b(?:free bets?|betting (?:tips|offers?)|bet builder|promo code|sign-up offer)\b/i;
 export const isNoise = item => NOISE.test(item.title);
 export const aboutLeeds = (item, src) => !isNoise(item) && (src.leedsOnly || (src.strict ? CLUB.test(item.title) || CLUB.test(item.desc) : LEEDS.test(item.title) || LEEDS.test(item.desc) || item.tags.some(t => LEEDS.test(t))));
 export const namesClub = item => LEEDS.test(item.title) || /\bWhites\b|\bFarke\b/.test(item.title) || squad.players.some(p => has(norm(item.title), surname(p)));
@@ -96,9 +96,12 @@ export function subjects(item, known = []) {
   }
   const ranked = res.sort((a, b) => b.score - a.score).filter((x, i, a) => !a.slice(0, i).some(y => norm(y.name).includes(norm(x.name)) || norm(x.name).includes(norm(y.name))));
   // Named in the headline or address: those are the subjects. Otherwise accept one clear favourite, if the headline teases a player.
-  const named = ranked.filter(x => x.chance);
+  // A headline that already names someone ("Garnacho wants to leave") is not hiding a name, so nobody else in the text is its subject.
+  const said = namesIn(item.title).some(n => !/Farke/.test(n)) && !isOpinion(item);
+  // Match reports often carry a scorer's name in the address. If the headline names someone else, a sentence must link him with a move.
+  const named = ranked.filter(x => x.chance && (!said || has(T, surname(x.name)) || x.near.some(y => HEADLINE.test(y))));
   if (named.length) return named.slice(0, 3);
-  return (isTease(item.title) || (ranked[0]?.first && G.includes(norm(ranked[0].name)) && !namesIn(item.title).some(n => !/Farke/.test(n)))) && ranked[0] && ranked[0].score >= (ranked[0].first && G.includes(norm(ranked[0].name)) ? 1.1 : 1.4) * (ranked[1]?.score ?? 0) ? [ranked[0]] : [];
+  return !said && (isTease(item.title) || (ranked[0]?.first && G.includes(norm(ranked[0].name)) && !namesIn(item.title).some(n => !/Farke/.test(n)))) && ranked[0] && ranked[0].score >= (ranked[0].first && G.includes(norm(ranked[0].name)) ? 1.1 : 1.4) * (ranked[1]?.score ?? 0) ? [ranked[0]] : [];
 }
 export const isTease = t => /\b(?:attacker|striker|forward|midfielder|defender|winger|goalkeeper|keeper|(?:left|right|full|centre)-back|player|star|ace|loanee|target|playmaker|sensation|youngster|teenager|wonderkid|starlet|signing|arrival|figure|man)\b/i.test(t);
 // For someone who is not ours, the text must tie them to Leeds as a possible signing.

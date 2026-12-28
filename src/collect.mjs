@@ -1,7 +1,7 @@
 import { readFile, writeFile, rename } from 'node:fs/promises';
 import { pathToFileURL } from 'node:url';
 import { readFeed, readPage, findFeed } from './feeds.mjs';
-import { sources, squad, norm, slug, aboutLeeds, isOpinion, clubFor, inSquad, squadFrom, bookEntry, isRoundup, mayStay } from './extract.mjs';
+import { sources, squad, norm, slug, aboutLeeds, isNoise, isOpinion, clubFor, inSquad, squadFrom, bookEntry, isRoundup, mayStay } from './extract.mjs';
 import { lookup, lookupPages } from './players.mjs';
 import { build } from './score.mjs';
 import { updateMatchday, matchdayView } from './matchday.mjs';
@@ -82,12 +82,13 @@ export async function run(state, { f = fetch, now = Date.now(), log = console.lo
     }
   } catch (e) { return { s, error: e.name === 'TimeoutError' ? 'Timed out' : e.message }; } }));
   // Once: read every story still in the feeds again with the new rules, and re-sort the older ones from their headlines.
-  if (state.reader !== 1) {
+  if (state.reader !== 2) {
+    state.honesty = {}; // counted afresh as the stories are read again
     const fresh = new Map(results.flatMap(({ s, items }) => (items || []).filter(i => aboutLeeds(i, s)).map(i => [i.url, 1])));
-    state.reports = state.reports.filter(r => { if (!fresh.has(r.url)) return true; urls.delete(r.url); return false; });
+    state.reports = state.reports.filter(r => { if (isNoise(r)) return false; if (!fresh.has(r.url)) return true; urls.delete(r.url); return false; });
     for (const r of state.reports) { const it = { ...r, desc: '', body: '', tags: [] }, t = topicFor(it); delete r.unsure; r.kind = r.kind || (isOpinion(it) ? 'opinion' : IF_TITLE.test(r.title) ? 'if' : 'report'); r.opinion = r.kind === 'opinion';
       r.players = r.players.filter(p => p.done || p.dir !== 'out' || !aboutCover(r, state.players[p.id]?.name ?? p.id)); r.category = r.players.length ? 'Transfer talk' : t.topic === 'Transfer talk' || t.topic !== 'Other club news' ? t.topic : r.category === 'Transfer talk' ? 'Other club news' : r.category; }
-    state.reader = 1; log(`  Reading ${fresh.size} stories again with the new rules`);
+    state.reader = 2; log(`  Reading ${fresh.size} stories again with the new rules`);
   }
   const titles = new Map(state.reports.map(r => [norm(r.title), r.source]));
   for (const { s, items, error } of results) {
