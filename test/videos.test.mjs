@@ -26,6 +26,7 @@ test('videos: keeps looking while one is missing, but never often enough to use 
 test('videos: a video that is taken down or cannot be shown here is dropped, and a failure keeps the last list', async () => {
   const s = {}; await updateVideos(s, results, { ...tube(UP), now: at(4), key: 'k' }); await updateVideos(s, results, { f: async () => Response.json({ error: { errors: [{ reason: 'quotaExceeded' }] } }, { status: 403 }), now: at(5), key: 'k' }); assert.equal(videosView(s, results).matches[0].short.length, 2);
   await updateVideos(s, results, { ...tube(UP.map(v => v.ch === S.sky.channel ? { ...v, gone: true } : v.ch === S.nbc.channel ? { ...v, noEmbed: true } : v)), now: at(30), key: 'k' }); const m = videosView(s, results).matches[0]; assert.deepEqual([m.short.map(x => x.by), m.long.length], [['Leeds United'], 1]);
+  const o = {}; await updateVideos(o, results, { ...tube(UP.map(v => v.ch === HULL ? { ...v, noEmbed: true } : v)), now: at(4), key: 'k' }); const q = videosView(o, results).matches[0]; assert.deepEqual([q.out, q.long.map(x => x.by)], [[{ id: vid('them'), by: 'Hull City', secs: 605 }], ['NBC Sports']]); // a club that does not allow it in other apps gets a link
   await updateVideos(s, results, { ...tube([]), now: at(24 * 29), key: 'k' }); assert.equal(videosView(s, results).matches.length, 0);
 });
 test('videos: works from the hand-picked list when there is no key', async () => {
