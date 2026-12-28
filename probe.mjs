@@ -8,3 +8,6 @@ const L = leagueView(s, now), md = addDetails(s, matchdayView(s, now), L, now);
 for (const k in s.matchday.read) { const r = s.matchday.read[k]; if (r.players.length) P('READ', r.side, r.source, r.date.slice(0, 16), r.title.slice(0, 80), JSON.stringify(r.players)); }
 for (const w of ['leeds', 'them']) for (const p of md[w].players) P('NEWS', w, JSON.stringify(p));
 writeFileSync('md.json', JSON.stringify(md)); P('SHEET', md.last.sheet.by.join()); P('FIXTURES', md.fixtures.length, md.fixtures.at(-1).date); P('MD', Buffer.from(JSON.stringify(md)).toString('base64'));
+
+import { readPage } from './src/feeds.mjs'; import { articleOf } from './src/matchday.mjs';
+try { const a = articleOf(await readPage('https://www.sportsmole.co.uk/football/aston-villa/news/aston-villa-leeds-starting-lineups-confirmed-how-have-emery-farke-replaced-suspended-duo_611831.html')); for (const l of a.paras.join(' ').split(/(?<=[.!?])\s+/)) { const i = l.search(/Longstaff/); if (i >= 0) P('WHYLONG', l.length, l.slice(Math.max(0, i - 90), i + 90)); } } catch (e) { P('WHYLONG', e.message); }

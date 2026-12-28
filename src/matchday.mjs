@@ -55,7 +55,7 @@ const CONTEXT = /injur|fitness|doubt|\btraining\b|available|recover|surgery|susp
 export function readStatus(paras, squad, official = true) {
   const names = squad.map(n => ({ n, s: last(n), tail: norm(n).split(' ').at(-1) })), dup = s => names.filter(x => x.tail === s).length > 1;
   // A surname alone must stand alone: "Wilson Odobert" and "James Maddison" are not our Harry Wilson and Daniel James.
-  const alone = (t, n) => { const end = n.split(' ').at(-1), first = n.split(' ')[0]; return [...t.matchAll(new RegExp(`(?<![\\p{L}'’-])${end.replace(/[^\p{L}'’-]/gu, '.')}(?![\\p{L}-])`, 'gu'))].some(m => { const next = t.slice(m.index + end.length), prev = t.slice(0, m.index).match(/(\S+)\s+(\p{Lu}[\p{Ll}'’-]+)\s+$/u); return !/^ \p{Lu}\p{Ll}/u.test(next) && !(prev && prev[2] !== first && !/[.!?:"“]$/.test(prev[1])); }); };
+  const alone = (t, n) => { const end = n.split(' ').at(-1), first = n.split(' ')[0]; return [...t.matchAll(new RegExp(`(?<![\\p{L}'’-])${end.replace(/[^\p{L}'’-]/gu, '.')}(?![\\p{L}-])`, 'gu'))].some(m => { const next = t.slice(m.index + end.length), prev = t.slice(0, m.index).match(/(\S+)\s+(\p{Lu}[\p{Ll}'’-]+)\s+$/u); return !/^ \p{Lu}\p{Ll}/u.test(next) && !(prev && norm(prev[2]).slice(0, 2) !== norm(first).slice(0, 2) && !/[.!?:"“]$/.test(prev[1])); }); };
   const who = t => names.filter(x => has(t, norm(x.n)) || (x.s !== x.tail && has(t, x.s)) || (!dup(x.tail) && x.tail.length > 3 && has(t, x.tail) && alone(t, x.n)));
   const lines = paras.flatMap(p => p.split(/(?<=[.!?]["”’']?)\s+(?=["“‘']?\p{Lu})/u)).flatMap(s => {
     // "without A and B, while C is suspended": treat each part separately when both parts name someone.
@@ -112,7 +112,7 @@ export async function updateMatchday(state, items, { f = fetch, now = Date.now()
   if (M.next !== next.date + next.opponent) { M.lastMatch = M.next ? now : null; M.next = next.date + next.opponent; for (const k in M.read) if (now - M.read[k].at > 25 * DAY) delete M.read[k]; }
   const since = now - KEEP, soon = new Date(next.date) - now < 6 * DAY, info = clubInfo(next.opponent), tag = norm(next.opponent).split(' ')[0];
   const look = async (side, squad, cands, max) => {
-    let got = 0; // new pages opened in this run
+    let got = 0, failed = 0; // new pages opened in this run. A blocked page does not use up the limit
     for (const c of cands) {
       const key = side + '|' + c.url; if (got >= max) break;
       if (!M.read[key]) try {
@@ -121,7 +121,7 @@ export async function updateMatchday(state, items, { f = fetch, now = Date.now()
         if ((side !== 'leeds' && c.official && !/\bLeeds\b/.test(text)) || (side === 'leeds' && !c.official && (text.match(/\bLeeds\b/g) || []).length < 2)) { M.read[key] = { at: now, players: [] }; continue; }
         M.read[key] = { at: now, side, title: c.title || a.title.replace(/\s*[-|]\s*(?:Leeds United|Aston Villa).*$/, ''), url: c.url, source: c.source, official: !!c.official, date: a.date || c.date || new Date(now).toISOString(), players: readStatus(a.paras, squad, !!c.official) };
         log(`  Team news (${side}): ${M.read[key].players.map(p => p.name + ' ' + p.status).join(', ') || 'nobody listed'} [${c.source}]`);
-      } catch (e) { log(`  Team news: ${c.source} ${e.message}`); if (/answered 4|automatically/.test(e.message)) M.read[key] = { at: now, players: [] }; }
+      } catch (e) { if (failed++ < 8) got--; log(`  Team news: ${c.source} ${e.message}`); if (/answered 4|automatically/.test(e.message)) M.read[key] = { at: now, players: [] }; }
     }
   };
   const ours = Object.values(state.book).filter(e => e.status === 'here').map(e => e.name);
