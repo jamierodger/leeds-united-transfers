@@ -616,7 +616,7 @@
   }
  ],
  "moves": [],
- "updated": "2026-12-28T08:49:30.887Z",
+ "updated": "2026-12-28T09:40:20.253Z",
  "seeded": false,
  "players": [
   {
@@ -651,7 +651,7 @@
      "Repeated on 5 days over 9 days"
     ]
    },
-   "heat": 1.91,
+   "heat": 1.9,
    "trend": "hotter",
    "days": [
     0,
@@ -750,7 +750,7 @@
      "2 original sources, strongest: Leicestershire Live"
     ]
    },
-   "heat": 1.54,
+   "heat": 1.52,
    "trend": "new",
    "days": [
     0,
@@ -818,7 +818,7 @@
      "2 original sources, strongest: Sports Mole"
     ]
    },
-   "heat": 1.3,
+   "heat": 1.29,
    "trend": "new",
    "days": [
     0,
@@ -1289,7 +1289,7 @@
      "Only opinion or pundit talk, so scored low"
     ]
    },
-   "heat": 0.51,
+   "heat": 0.5,
    "trend": "hotter",
    "days": [
     0,
@@ -1326,81 +1326,6 @@
      "origin": "MOT Leeds News",
      "date": "2026-12-21T16:00:00.000Z",
      "kind": "opinion"
-    }
-   ]
-  },
-  {
-   "id": "camilo-duran",
-   "name": "Camilo Durán",
-   "done": null,
-   "dir": "in",
-   "no": null,
-   "clubs": [
-    "Celtic"
-   ],
-   "age": 24,
-   "pos": "forward",
-   "stats": {
-    "club": "Celtic",
-    "apps": 19,
-    "goals": 13
-   },
-   "wiki": "https://en.wikipedia.org/wiki/Camilo_Dur%C3%A1n",
-   "verified": true,
-   "stage": "Interest",
-   "firm": [
-    "Celtic"
-   ],
-   "cred": {
-    "score": 63,
-    "label": "Credible",
-    "why": [
-     "3 original sources, strongest: Daily Mail",
-     "Repeated on 3 days over 25 days"
-    ]
-   },
-   "heat": 0.5,
-   "trend": "hotter",
-   "days": [
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    1,
-    0,
-    0,
-    0,
-    1,
-    0,
-    0
-   ],
-   "first": "2026-11-30T12:00:00.000Z",
-   "last": "2026-12-25T10:00:00.000Z",
-   "reports": [
-    {
-     "title": "‘Decisive’ conditions for Leeds to seal record-breaking deal for £30m striker - report",
-     "url": "https://motleedsnews.com/transfers/what-could-be-decisive-for-leeds-to-seal-record-breaking-camilo-duran-transfer-from-celtic",
-     "source": "MOT Leeds News",
-     "origin": "MOT Leeds News",
-     "date": "2026-12-25T10:00:00.000Z",
-     "note": "This is about Camilo Durán"
-    },
-    {
-     "title": "Leeds may now be tempted to sign summer targets they've already identified in January - report",
-     "url": "https://motleedsnews.com/transfers/leeds-may-want-to-trigger-early-bilal-el-khannouss-or-camilo-duran-transfer-for-special-feat",
-     "source": "MOT Leeds News",
-     "origin": "Daily Mail",
-     "date": "2026-12-21T12:00:00.000Z"
-    },
-    {
-     "title": "‘Finished’ £25m Elland Road player could leave in January",
-     "url": "https://www.sportsmole.co.uk/football/leeds-united/transfer-talk/news/finished-elland-roads-gbp25m-leeds-star-could-leave-in-january_610196.html",
-     "source": "Sports Mole",
-     "origin": "Sports Mole",
-     "date": "2026-11-30T12:00:00.000Z"
     }
    ]
   },
@@ -1470,6 +1395,81 @@
      "origin": "TEAMtalk",
      "date": "2026-12-23T14:03:22.000Z",
      "note": "This is about Conor Gallagher"
+    }
+   ]
+  },
+  {
+   "id": "camilo-duran",
+   "name": "Camilo Durán",
+   "done": null,
+   "dir": "in",
+   "no": null,
+   "clubs": [
+    "Celtic"
+   ],
+   "age": 24,
+   "pos": "forward",
+   "stats": {
+    "club": "Celtic",
+    "apps": 19,
+    "goals": 13
+   },
+   "wiki": "https://en.wikipedia.org/wiki/Camilo_Dur%C3%A1n",
+   "verified": true,
+   "stage": "Interest",
+   "firm": [
+    "Celtic"
+   ],
+   "cred": {
+    "score": 63,
+    "label": "Credible",
+    "why": [
+     "3 original sources, strongest: Daily Mail",
+     "Repeated on 3 days over 25 days"
+    ]
+   },
+   "heat": 0.49,
+   "trend": "hotter",
+   "days": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0
+   ],
+   "first": "2026-11-30T12:00:00.000Z",
+   "last": "2026-12-25T10:00:00.000Z",
+   "reports": [
+    {
+     "title": "‘Decisive’ conditions for Leeds to seal record-breaking deal for £30m striker - report",
+     "url": "https://motleedsnews.com/transfers/what-could-be-decisive-for-leeds-to-seal-record-breaking-camilo-duran-transfer-from-celtic",
+     "source": "MOT Leeds News",
+     "origin": "MOT Leeds News",
+     "date": "2026-12-25T10:00:00.000Z",
+     "note": "This is about Camilo Durán"
+    },
+    {
+     "title": "Leeds may now be tempted to sign summer targets they've already identified in January - report",
+     "url": "https://motleedsnews.com/transfers/leeds-may-want-to-trigger-early-bilal-el-khannouss-or-camilo-duran-transfer-for-special-feat",
+     "source": "MOT Leeds News",
+     "origin": "Daily Mail",
+     "date": "2026-12-21T12:00:00.000Z"
+    },
+    {
+     "title": "‘Finished’ £25m Elland Road player could leave in January",
+     "url": "https://www.sportsmole.co.uk/football/leeds-united/transfer-talk/news/finished-elland-roads-gbp25m-leeds-star-could-leave-in-january_610196.html",
+     "source": "Sports Mole",
+     "origin": "Sports Mole",
+     "date": "2026-11-30T12:00:00.000Z"
     }
    ]
   },
@@ -1634,8 +1634,8 @@
     0,
     0,
     0,
-    0,
     1,
+    0,
     0,
     0,
     0
@@ -1693,8 +1693,8 @@
     0,
     0,
     0,
-    0,
     1,
+    0,
     0,
     0,
     0
@@ -1741,7 +1741,7 @@
      "Only opinion or pundit talk, so scored low"
     ]
    },
-   "heat": 0.22,
+   "heat": 0.21,
    "trend": "colder",
    "days": [
     0,
@@ -1998,13 +1998,13 @@
     ]
    },
    "heat": 0.12,
-   "trend": "colder",
+   "trend": "quiet",
    "days": [
     0,
     0,
     0,
-    0,
     1,
+    0,
     0,
     0,
     0,
@@ -2220,6 +2220,14 @@
   }
  ],
  "news": [
+  {
+   "title": "“Nowhere near” - Leeds United fans on Aston Villa defeat, Ilia Gruev own goal and squad declaration",
+   "url": "https://www.yorkshireeveningpost.co.uk/sport/football/leeds-united/leeds-united-yep-jury-aston-villa-ilia-gruev-ethan-ampadu-9528611",
+   "source": "Yorkshire Evening Post",
+   "origin": "Yorkshire Evening Post",
+   "date": "2026-12-28T09:03:09.000Z",
+   "category": "Fans and community"
+  },
   {
    "title": "MOT View: talkSPORT post is the most ridiculous Leeds take of the season so far",
    "url": "https://motleedsnews.com/match/utter-nonsense-talksport-couldnt-be-more-wrong-with-leeds-transfer-regret-over-pascal-struijk",
@@ -3425,14 +3433,6 @@
    "origin": "The Square Ball",
    "date": "2026-12-23T06:00:00.000Z",
    "category": "Fans and community"
-  },
-  {
-   "title": "Intensity, team spirit and no egos: Inside the Leeds revival",
-   "url": "https://www.nytimes.com/athletic/7883384/2026/12/23/inside-leeds-united-revival-premier-league/",
-   "source": "The Athletic",
-   "origin": "The Athletic",
-   "date": "2026-12-23T05:11:30.000Z",
-   "category": "Players"
   }
  ],
  "sources": [
@@ -3445,7 +3445,7 @@
    "auto": true,
    "status": "ok",
    "count": 2,
-   "lastOk": "2026-12-28T08:49:30.887Z",
+   "lastOk": "2026-12-28T09:40:20.253Z",
    "rating": 1,
    "change": 0,
    "judged": 0,
@@ -3460,7 +3460,7 @@
    "auto": true,
    "status": "ok",
    "count": 19,
-   "lastOk": "2026-12-28T08:49:30.887Z",
+   "lastOk": "2026-12-28T09:40:20.253Z",
    "rating": 0.85,
    "change": 0,
    "judged": 0,
@@ -3475,7 +3475,7 @@
    "auto": true,
    "status": "ok",
    "count": 15,
-   "lastOk": "2026-12-28T08:49:30.887Z",
+   "lastOk": "2026-12-28T09:40:20.253Z",
    "rating": 0.75,
    "change": 0,
    "judged": 0,
@@ -3490,7 +3490,7 @@
    "auto": true,
    "status": "ok",
    "count": 10,
-   "lastOk": "2026-12-28T08:49:30.887Z",
+   "lastOk": "2026-12-28T09:40:20.253Z",
    "rating": 0.5,
    "change": 0,
    "judged": 0,
@@ -3505,7 +3505,7 @@
    "auto": true,
    "status": "ok",
    "count": 90,
-   "lastOk": "2026-12-28T08:49:30.887Z",
+   "lastOk": "2026-12-28T09:40:20.253Z",
    "rating": 0.26666666666666666,
    "change": -3,
    "judged": 0,
@@ -3522,8 +3522,8 @@
    "reliability": 0.35,
    "auto": true,
    "status": "ok",
-   "count": 119,
-   "lastOk": "2026-12-28T08:49:30.887Z",
+   "count": 118,
+   "lastOk": "2026-12-28T09:40:20.253Z",
    "rating": 0.35,
    "change": 0,
    "judged": 0,
@@ -3538,7 +3538,7 @@
    "auto": true,
    "status": "ok",
    "count": 18,
-   "lastOk": "2026-12-28T08:49:30.887Z",
+   "lastOk": "2026-12-28T09:40:20.253Z",
    "rating": 0.9,
    "change": 0,
    "judged": 0,
@@ -3552,8 +3552,8 @@
    "reliability": 0.88,
    "auto": true,
    "status": "ok",
-   "count": 3,
-   "lastOk": "2026-12-28T08:49:30.887Z",
+   "count": 4,
+   "lastOk": "2026-12-28T09:40:20.253Z",
    "rating": 0.88,
    "change": 0,
    "judged": 0,
@@ -3568,7 +3568,7 @@
    "auto": true,
    "status": "ok",
    "count": 20,
-   "lastOk": "2026-12-28T08:49:30.887Z",
+   "lastOk": "2026-12-28T09:40:20.253Z",
    "rating": 0.85,
    "change": 0,
    "judged": 0,
@@ -3583,7 +3583,7 @@
    "auto": true,
    "status": "ok",
    "count": 25,
-   "lastOk": "2026-12-28T08:49:30.887Z",
+   "lastOk": "2026-12-28T09:40:20.253Z",
    "rating": 0.6,
    "change": 0,
    "judged": 0,
@@ -3598,7 +3598,7 @@
    "auto": true,
    "status": "ok",
    "count": 100,
-   "lastOk": "2026-12-28T08:49:30.887Z",
+   "lastOk": "2026-12-28T09:40:20.253Z",
    "rating": 0.9,
    "change": 0,
    "judged": 0,
@@ -3613,7 +3613,7 @@
    "auto": true,
    "status": "ok",
    "count": 1,
-   "lastOk": "2026-12-28T08:49:30.887Z",
+   "lastOk": "2026-12-28T09:40:20.253Z",
    "rating": 0.85,
    "change": 0,
    "judged": 0,
@@ -3628,7 +3628,7 @@
    "auto": true,
    "status": "ok",
    "count": 24,
-   "lastOk": "2026-12-28T08:49:30.887Z",
+   "lastOk": "2026-12-28T09:40:20.253Z",
    "rating": 0.9,
    "change": 0,
    "judged": 0,
@@ -3643,7 +3643,7 @@
    "auto": true,
    "status": "ok",
    "count": 10,
-   "lastOk": "2026-12-28T08:49:30.887Z",
+   "lastOk": "2026-12-28T09:40:20.253Z",
    "rating": 0.7,
    "change": 0,
    "judged": 0,
@@ -3658,7 +3658,7 @@
    "auto": true,
    "status": "ok",
    "count": 10,
-   "lastOk": "2026-12-28T08:49:30.887Z",
+   "lastOk": "2026-12-28T09:40:20.253Z",
    "rating": 0.8,
    "change": 0,
    "judged": 0,
@@ -3673,7 +3673,7 @@
    "auto": true,
    "status": "ok",
    "count": 100,
-   "lastOk": "2026-12-28T08:49:30.887Z",
+   "lastOk": "2026-12-28T09:40:20.253Z",
    "rating": 0.55,
    "change": 0,
    "judged": 0,
@@ -3688,7 +3688,7 @@
    "auto": true,
    "status": "ok",
    "count": 50,
-   "lastOk": "2026-12-28T08:49:30.887Z",
+   "lastOk": "2026-12-28T09:40:20.253Z",
    "rating": 0.6,
    "change": 0,
    "judged": 0,
@@ -4037,7 +4037,9 @@
      "official": true,
      "url": "https://www.leedsunited.com/en/news/daniel-farke-reveals-fresh-injury-doubts-along-with-possible-good-news-for-aston-villa-clash",
      "date": "2026-12-23T12:00:00.000Z",
-     "also": [],
+     "also": [
+      "Leeds Live"
+     ],
      "missed": true
     },
     {
@@ -4048,7 +4050,9 @@
      "official": true,
      "url": "https://www.leedsunited.com/en/news/daniel-farke-reveals-fresh-injury-doubts-along-with-possible-good-news-for-aston-villa-clash",
      "date": "2026-12-23T12:00:00.000Z",
-     "also": [],
+     "also": [
+      "Leeds Live"
+     ],
      "missed": true
     },
     {
@@ -4216,8 +4220,8 @@
     }
    ]
   },
-  "checked": "2026-12-28T08:49:30.887Z",
-  "tvAt": "2026-12-28T03:10:18.715Z",
+  "checked": "2026-12-28T09:40:20.253Z",
+  "tvAt": "2026-12-28T09:40:20.253Z",
   "officials": {
    "referee": "Tom Bramall",
    "var": "Constantine Hatzidakis",
@@ -5340,7 +5344,7 @@
     ]
    }
   ],
-  "at": "2026-12-28T08:49:30.887Z",
+  "at": "2026-12-28T09:40:20.253Z",
   "week": {
    "no": 18,
    "matches": [
@@ -5949,7 +5953,7 @@
     "until": "8 January 2027"
    }
   ],
-  "at": "2026-12-28T08:49:30.887Z"
+  "at": "2026-12-28T09:40:20.253Z"
  },
  "window": {
   "name": "January 2027",
@@ -6094,12 +6098,12 @@
   "verdicts": []
  },
  "brief": {
-  "at": "2026-12-28T08:49:46.650Z",
-  "overall": "Leeds United are linked with several new signings while facing questions regarding player futures and recent performances.",
+  "at": "2026-12-28T09:40:38.788Z",
+  "overall": "Leeds United are linked with several new signings following their defeat to Aston Villa, while some current players face transfer speculation.",
   "points": [
    {
     "topic": "Transfers",
-    "text": "Leeds United are reportedly in the race to sign Leicester City teenager Louis Page and have been given the green light to open talks for the central attacking midfielder.",
+    "text": "Leeds United are reportedly preparing a move for Leicester City teenager Louis Page and have the green light to open talks for him in January.",
     "from": [
      {
       "title": "Leeds United transfer news: Whites 'prepare move' for Leicester City youngster",
@@ -6115,7 +6119,7 @@
    },
    {
     "topic": "Transfers",
-    "text": "Reports suggest Leeds are interested in Ajax winger Oscar Gloukh, who is being tracked by multiple clubs.",
+    "text": "Reports suggest Leeds are in the hunt for Ajax winger Oscar Gloukh.",
     "from": [
      {
       "title": "Leeds United transfer news: Whites join 'eight-team race' for Ajax sensation",
@@ -6131,7 +6135,7 @@
    },
    {
     "topic": "Transfers",
-    "text": "Viking FK midfielder Tobias Moi is a reported target for the recruitment department.",
+    "text": "Leeds are reportedly interested in signing Viking FK midfielder Tobias Moi.",
     "from": [
      {
       "title": "Leeds want 'highly-rated' midfielder who has same agent as Lamine Yamal - report",
@@ -6142,18 +6146,7 @@
    },
    {
     "topic": "Transfers",
-    "text": "There is no plan for Jaka Bijol to leave the club in January despite links to an exit.",
-    "from": [
-     {
-      "title": "Leeds sources share how ‘enormous bid’ could tempt sale of 2025 arrival - report",
-      "url": "https://motleedsnews.com/transfers/what-leeds-united-sources-have-said-as-enormous-bid-update-drops-on-jaka-bijol",
-      "source": "MOT Leeds News"
-     }
-    ]
-   },
-   {
-    "topic": "Transfers",
-    "text": "Tarik Muharemovic is reportedly attracting interest from Liverpool and Barcelona.",
+    "text": "Tarik Muharemovic is attracting interest from Liverpool and Barcelona.",
     "from": [
      {
       "title": "Tarik Muharemovic transfer value 'doubled' as Liverpool and Barcelona interest 'no surprise'",
@@ -6163,17 +6156,38 @@
     ]
    },
    {
+    "topic": "Transfers",
+    "text": "There are reports regarding a potential January exit for Jaka Bijol, though there is no plan for it to happen.",
+    "from": [
+     {
+      "title": "Leeds sources share how ‘enormous bid’ could tempt sale of 2025 arrival - report",
+      "url": "https://motleedsnews.com/transfers/what-leeds-united-sources-have-said-as-enormous-bid-update-drops-on-jaka-bijol",
+      "source": "MOT Leeds News"
+     }
+    ]
+   },
+   {
     "topic": "Manager",
-    "text": "Daniel Farke has made admissions regarding the January transfer window following the defeat to Aston Villa.",
+    "text": "Daniel Farke has made admissions regarding transfers following the loss to Aston Villa.",
     "from": [
      {
       "title": "‘I'd love to have…’ - Farke makes transfer admission post-Leeds loss vs Aston Villa",
       "url": "https://motleedsnews.com/transfers/what-daniel-farkes-latest-january-transfer-admission-means-for-leeds-united",
       "source": "MOT Leeds News"
+     },
+     {
+      "title": "What Daniel Farke said on Ilia Gruev own goal, Leeds United defeat and transfers",
+      "url": "https://www.leeds-live.co.uk/sport/leeds-united/daniel-farke-live-leeds-united-35099140",
+      "source": "Leeds Live"
+     },
+     {
+      "title": "‘Heartbroken’ - Daniel Farke gives reaction to calamitous Ilia Gruev own goal in Leeds United defeat",
+      "url": "https://www.leeds-live.co.uk/sport/leeds-united/heartbroken-daniel-farke-gives-reaction-35107135",
+      "source": "Leeds Live"
      }
     ]
    }
   ],
-  "stories": 19
+  "stories": 20
  }
 }
