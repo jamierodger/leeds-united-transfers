@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T22:40:17.315Z",
+ "updated": "2026-12-28T23:40:17.014Z",
  "reports": [
   {
    "title": "Premier League transfer news: What every club plans to do in 2027 January window",
@@ -5991,6 +5991,18 @@
    "opinion": false,
    "players": [],
    "ai": 1
+  },
+  {
+   "title": "Hull City vs Leeds United: Team news, key stats and everything you need to know",
+   "url": "https://www.leedsunited.com/en/news/hull-city-vs-leeds-united-team-news-key-stats-and-everything-you-need-to-know",
+   "source": "Leeds United (official)",
+   "date": "2026-12-28T12:00:00.000Z",
+   "category": "Injuries and team news",
+   "unsure": false,
+   "origin": "Leeds United (official)",
+   "kind": "report",
+   "opinion": false,
+   "players": []
   }
  ],
  "players": {
@@ -7045,8 +7057,8 @@
    "reliability": 1,
    "auto": true,
    "status": "ok",
-   "count": 2,
-   "lastOk": "2026-12-28T22:40:17.315Z",
+   "count": 3,
+   "lastOk": "2026-12-28T23:40:17.014Z",
    "rating": 1,
    "change": 0,
    "judged": 0,
@@ -7061,7 +7073,7 @@
    "auto": true,
    "status": "ok",
    "count": 19,
-   "lastOk": "2026-12-28T22:40:17.315Z",
+   "lastOk": "2026-12-28T23:40:17.014Z",
    "rating": 0.85,
    "change": 0,
    "judged": 0,
@@ -7076,7 +7088,7 @@
    "auto": true,
    "status": "ok",
    "count": 15,
-   "lastOk": "2026-12-28T22:40:17.315Z",
+   "lastOk": "2026-12-28T23:40:17.014Z",
    "rating": 0.75,
    "change": 0,
    "judged": 0,
@@ -7091,7 +7103,7 @@
    "auto": true,
    "status": "ok",
    "count": 10,
-   "lastOk": "2026-12-28T22:40:17.315Z",
+   "lastOk": "2026-12-28T23:40:17.014Z",
    "rating": 0.5,
    "change": 0,
    "judged": 0,
@@ -7106,7 +7118,7 @@
    "auto": true,
    "status": "ok",
    "count": 81,
-   "lastOk": "2026-12-28T22:40:17.315Z",
+   "lastOk": "2026-12-28T23:40:17.014Z",
    "rating": 0.2636363636363636,
    "change": -4,
    "judged": 0,
@@ -7123,8 +7135,8 @@
    "reliability": 0.35,
    "auto": true,
    "status": "ok",
-   "count": 137,
-   "lastOk": "2026-12-28T22:40:17.315Z",
+   "count": 136,
+   "lastOk": "2026-12-28T23:40:17.014Z",
    "rating": 0.35,
    "change": 0,
    "judged": 0,
@@ -7139,7 +7151,7 @@
    "auto": true,
    "status": "ok",
    "count": 17,
-   "lastOk": "2026-12-28T22:40:17.315Z",
+   "lastOk": "2026-12-28T23:40:17.014Z",
    "rating": 0.9,
    "change": 0,
    "judged": 0,
@@ -7154,7 +7166,7 @@
    "auto": true,
    "status": "ok",
    "count": 8,
-   "lastOk": "2026-12-28T22:40:17.315Z",
+   "lastOk": "2026-12-28T23:40:17.014Z",
    "rating": 0.88,
    "change": 0,
    "judged": 0,
@@ -7169,7 +7181,7 @@
    "auto": true,
    "status": "ok",
    "count": 20,
-   "lastOk": "2026-12-28T22:40:17.315Z",
+   "lastOk": "2026-12-28T23:40:17.014Z",
    "rating": 0.85,
    "change": 0,
    "judged": 0,
@@ -7184,7 +7196,7 @@
    "auto": true,
    "status": "ok",
    "count": 25,
-   "lastOk": "2026-12-28T22:40:17.315Z",
+   "lastOk": "2026-12-28T23:40:17.014Z",
    "rating": 0.6,
    "change": 0,
    "judged": 0,
@@ -7199,7 +7211,7 @@
    "auto": true,
    "status": "ok",
    "count": 100,
-   "lastOk": "2026-12-28T22:40:17.315Z",
+   "lastOk": "2026-12-28T23:40:17.014Z",
    "rating": 0.9,
    "change": 0,
    "judged": 0,
@@ -7214,7 +7226,7 @@
    "auto": true,
    "status": "ok",
    "count": 2,
-   "lastOk": "2026-12-28T22:40:17.315Z",
+   "lastOk": "2026-12-28T23:40:17.014Z",
    "rating": 0.85,
    "change": 0,
    "judged": 0,
@@ -7229,7 +7241,7 @@
    "auto": true,
    "status": "ok",
    "count": 23,
-   "lastOk": "2026-12-28T22:40:17.315Z",
+   "lastOk": "2026-12-28T23:40:17.014Z",
    "rating": 0.9,
    "change": 0,
    "judged": 0,
@@ -7244,7 +7256,7 @@
    "auto": true,
    "status": "ok",
    "count": 10,
-   "lastOk": "2026-12-28T22:40:17.315Z",
+   "lastOk": "2026-12-28T23:40:17.014Z",
    "rating": 0.7,
    "change": 0,
    "judged": 0,
@@ -7259,7 +7271,7 @@
    "auto": true,
    "status": "ok",
    "count": 10,
-   "lastOk": "2026-12-28T22:40:17.315Z",
+   "lastOk": "2026-12-28T23:40:17.014Z",
    "rating": 0.8,
    "change": 0,
    "judged": 0,
@@ -7274,7 +7286,7 @@
    "auto": true,
    "status": "ok",
    "count": 100,
-   "lastOk": "2026-12-28T22:40:17.315Z",
+   "lastOk": "2026-12-28T23:40:17.014Z",
    "rating": 0.55,
    "change": 0,
    "judged": 0,
@@ -7289,7 +7301,7 @@
    "auto": true,
    "status": "ok",
    "count": 50,
-   "lastOk": "2026-12-28T22:40:17.315Z",
+   "lastOk": "2026-12-28T23:40:17.014Z",
    "rating": 0.6,
    "change": 0,
    "judged": 0,
@@ -8753,6 +8765,32 @@
       "why": "hamstring"
      }
     ]
+   },
+   "leeds|https://www.leedsunited.com/en/news/hull-city-vs-leeds-united-team-news-key-stats-and-everything-you-need-to-know": {
+    "at": 1798501217014,
+    "side": "leeds",
+    "title": "Hull City vs Leeds United: Team news, key stats and everything you need to know",
+    "url": "https://www.leedsunited.com/en/news/hull-city-vs-leeds-united-team-news-key-stats-and-everything-you-need-to-know",
+    "source": "Leeds United (official)",
+    "official": true,
+    "date": "2026-12-28T12:00:00.000Z",
+    "players": [
+     {
+      "name": "Ethan Ampadu",
+      "status": "back",
+      "why": "suspension"
+     }
+    ]
+   },
+   "them|https://www.leedsunited.com/en/news/hull-city-vs-leeds-united-team-news-key-stats-and-everything-you-need-to-know": {
+    "at": 1798501217014,
+    "side": "them",
+    "title": "Hull City vs Leeds United: Team news, key stats and everything you need to know",
+    "url": "https://www.leedsunited.com/en/news/hull-city-vs-leeds-united-team-news-key-stats-and-everything-you-need-to-know",
+    "source": "Leeds United (official)",
+    "official": false,
+    "date": "2026-12-28T12:00:00.000Z",
+    "players": []
    }
   },
   "fixtures": [
@@ -8933,7 +8971,7 @@
     "tbc": false
    }
   ],
-  "fixturesAt": 1798497617315,
+  "fixturesAt": 1798501217014,
   "lastMatch": 1798296033635,
   "next": "2026-12-29T19:30:00.000ZHull City",
   "squad": [
@@ -10030,7 +10068,7 @@
    "19": "down",
    "20": "down"
   },
-  "at": 1798497617315,
+  "at": 1798501217014,
   "fixtures": [
    {
     "week": 1,
@@ -12815,7 +12853,7 @@
     "date": "2026-12-27T19:00:00.000Z"
    }
   },
-  "oddsAt": 1798497617315,
+  "oddsAt": 1798501217014,
   "played": {
    "ARS_COV": "2026-08-21T19:00:00.000Z",
    "HUL_MUN": "2026-08-22T11:30:00.000Z",
@@ -12976,7 +13014,17 @@
    "NFO_EVE": "2026-12-20T14:00:00.000Z",
    "SUN_CRY": "2026-12-20T14:00:00.000Z",
    "ARS_MUN": "2026-12-20T16:30:00.000Z",
-   "CHE_AVL": "2026-12-21T20:00:00.000Z"
+   "CHE_AVL": "2026-12-21T20:00:00.000Z",
+   "AVL_LEE": "2026-12-26T12:30:00.000Z",
+   "EVE_SUN": "2026-12-26T15:00:00.000Z",
+   "FUL_BHA": "2026-12-26T15:00:00.000Z",
+   "IPS_BRE": "2026-12-26T15:00:00.000Z",
+   "TOT_BOU": "2026-12-26T15:00:00.000Z",
+   "HUL_LIV": "2026-12-26T17:30:00.000Z",
+   "NEW_MCI": "2026-12-26T20:00:00.000Z",
+   "COV_CHE": "2026-12-27T14:00:00.000Z",
+   "MUN_NFO": "2026-12-27T16:30:00.000Z",
+   "CRY_ARS": "2026-12-27T19:00:00.000Z"
   },
   "past": {
    "v": 2,
@@ -14273,7 +14321,17 @@
    "NFO_EVE": "S Barrott",
    "SUN_CRY": "A Madley",
    "ARS_MUN": "J Gillett",
-   "CHE_AVL": "J Brooks"
+   "CHE_AVL": "J Brooks",
+   "AVL_LEE": "R Jones",
+   "EVE_SUN": "T Harrington",
+   "FUL_BHA": "T Kirk",
+   "IPS_BRE": "C Pawson",
+   "TOT_BOU": "S Barrott",
+   "HUL_LIV": "D England",
+   "NEW_MCI": "S Attwell",
+   "COV_CHE": "F Hallam",
+   "MUN_NFO": "A Madley",
+   "CRY_ARS": "P Tierney"
   }
  },
  "season": {
@@ -14698,7 +14756,7 @@
     "r": "L"
    }
   ],
-  "at": 1798497617315
+  "at": 1798501217014
  },
  "rivalsFixed": true,
  "verdicts": [],
