@@ -9,7 +9,7 @@ import { readWikiSquad } from './squad.mjs';
 const DAY = 864e5, FIXTURES = 'https://www.leedsunited.com/en/matches/mens/fixtures';
 const clubs = JSON.parse(readFileSync(new URL('../config/opponents.json', import.meta.url)));
 export const clubInfo = name => { const k = Object.keys(clubs).find(c => c !== '_help' && norm(name).includes(norm(c))); return k ? clubs[k] : { bbc: norm(name).replace(/ /g, '-'), wiki: name + ' F.C.' }; };
-const RULES = 9; // raise this when the reading rules change, so pages are read again
+const RULES = 10; // raise this when the reading rules change, so pages are read again
 const MONTHS = ['jan', 'feb', 'mar', 'apr', 'may', 'jun', 'jul', 'aug', 'sep', 'oct', 'nov', 'dec'];
 
 export function parseFixtures(html) {
@@ -37,6 +37,8 @@ const SERVED = /\b(?:return\w*|back|available|eligible|welcom\w*|free)\b[^.]{0,6
 const GAMES = /\b(two|three|four|five|six|[2-9])[- ](?:match|game)/i, NUM = { two: 2, three: 3, four: 4, five: 5, six: 6 };
 // A stand-in for a banned player is not banned himself.
 const REPLACES = /\b(?:replac\w*|in place of|instead of|deputis\w*|com(?:es?|ing) in for|step\w* in for|for the (?:suspended|banned))\b/i;
+// "Longstaff leads the side with the suspended captain watching on": the ban is somebody else's.
+const OTHER = (n, tail) => { const m = n.match(/\b(?:the|a|their|his|with|for|key|of) (?:suspended|banned)((?: \w+){1,4})/); return !!m && !m[1].split(' ').includes(tail); };
 const SHARED = [[/^ (?:\w+ ){0,3}(?:unavailable |out |miss(?:ing|es)? |banned |absent )?(?:\w+ ){0,2}(?:suspended|suspension|banned)\b/, 'suspended'], [/^ (?:are|were|remain|all|both|have)\b(?: \w+){0,6} (?:out|absent|absentees|sidelined|injured|unavailable|through injury)\b/, 'out'], [/^ (?:are|remain|both|all)\b(?: \w+){0,4} (?:doubts|doubtful)\b/, 'doubt']];
 const SUSPENDED = /\bsuspen(?:ded|sion)|\bbanned\b|\bban\b|fifth (?:yellow|booking)|sent off/i;
 const OUT = /\bruled out|\bruling [\p{L} ]{0,40}out|\bsidelined|\bwithout\b|\bunavailable|won.t (?:be (?:available|involved|fit)|make it|feature|play)|(?:not|isn.t) (?:be )?(?:available|ready)|\bwill (?:also )?miss|\b(?:is|are|remains?|still) (?:out|missing|absent|injured)\b|\bout (?:for|until|with|injured)|already missing|\bsurgery|\boperation|long[- ]term|(?:same|current) injur|will not (?:feature|play|be)|injur(?:ed|ies)[^.]{0,40}(?:with|:)/iu;
@@ -57,36 +59,38 @@ export function readStatus(paras, squad, official = true) {
     // "without A and B, while C is suspended": treat each part separately when both parts name someone.
     const parts = s.split(/,?\s+(?:while|whereas|but|although|and there are)\s+/i); return parts.length > 1 && parts.every(p => who(p).length) ? parts : [s];
   });
-  const out = new Map();
+  const n0 = p => p.n.split(' ').at(-1).toLowerCase(), out = new Map();
   // Plain lists: "Out: Brenden Aaronson (foot), Daniel James. Doubtful: Anton Stach (ribs)".
   for (const p of paras) for (const m of p.matchAll(/\b(out|injured|doubtful|doubts?|suspended|banned)\s*:\s*([^:]{3,400}?)(?=\s*\b(?:out|injured|doubtful|doubts?|suspended|banned|possible|predicted|returning)\b[^:.]{0,40}:|$)/gi)) {
     const kind = m[1].toLowerCase(), st = /^sus|^ban/.test(kind) ? 'suspended' : /^doubt/.test(kind) ? 'doubt' : 'out';
     for (const x of who(m[2])) { const after = m[2].slice(m[2].toLowerCase().indexOf(x.n.split(' ').at(-1).toLowerCase())).match(/^[^,(]{0,30}\(([^)]{2,30})\)/)?.[1]; out.set(x.n, { name: x.n, status: st, why: st === 'suspended' ? null : after?.match(WHY)?.[1]?.toLowerCase() || null, listed: true }); }
   }
+  const spots = l => who(l).map(p => l.toLowerCase().indexOf(p.n.split(' ').at(-1).toLowerCase())).filter(i => i >= 0); // where each player is named
   // "With Coyle (concussion), Targett (ankle) and Stroud (calf) still out, and Giles (calf) a doubt": each name takes the next status given.
   for (const line of lines) {
     const hits = who(line).map(p => ({ p, m: line.match(new RegExp(`${p.n.split(' ').at(-1).replace(/[^\p{L}'’-]/gu, '.')}\\s*\\(([^)]{2,40})\\)`, 'iu')) })).filter(h => h.m && (WHY.test(h.m[1]) || /suspen|banned/i.test(h.m[1]))).sort((a, b) => a.m.index - b.m.index); let next = null;
-    for (let i = hits.length; i--;) { const h = hits[i], from = h.m.index + h.m[0].length, tail = line.slice(from, hits[i + 1]?.m.index ?? from + 90);
+    for (let i = hits.length; i--;) { const h = hits[i], from = h.m.index + h.m[0].length, tail = line.slice(from, Math.min(from + 90, ...spots(line).filter(x => x >= from)));
       const say = /suspen|banned/i.test(h.m[1]) ? 'suspended' : /\b(?:doubt|question mark|touch and go|late (?:call|test|decision))/i.test(tail) ? 'doubt' : /\b(?:return|back in|fit again|available)/i.test(tail) && !/\bun|\bnot\b|n['’]t/i.test(tail) ? 'back' : /\b(?:out|absent|sidelined|unavailable|injured|miss\w*)\b/i.test(tail) ? 'out' : next || 'out'; next = say === 'suspended' ? next : say;
       if (!out.get(h.p.n)?.listed) out.set(h.p.n, { name: h.p.n, status: say, why: say === 'suspended' ? null : h.m[1].match(WHY)?.[1]?.toLowerCase() || null, listed: true }); }
   }
   lines.forEach((line, i) => {
-    if (/^(?:out|injured|doubtful|doubts?|suspended|banned)\s*:/i.test(line)) return; const here = who(line).filter(p => !out.get(p.n)?.listed); if (!here.length) return;
+    if (/^(?:out|injured|doubtful|doubts?|suspended|banned)\s*:/i.test(line)) return; const everyone = who(line), here = everyone.filter(p => !out.get(p.n)?.listed); if (!here.length) return;
     // "Aaronson and Joseph are long-term absentees": one status for everyone in the list.
     const L = norm(line), order = here.map(p => ({ p, i: L.lastIndexOf(p.tail) })).sort((a, b) => a.i - b.i), end = order.at(-1), joined = order.length > 1 && order.every((o, k) => !k || L.slice(order[k - 1].i + order[k - 1].p.tail.length, o.i).split(' ').every(w => !w || w === 'and' || w === 'both' || norm(o.p.n).split(' ').includes(w)));
     const shared = joined ? SHARED.find(([re]) => re.test(L.slice(end.i + end.p.tail.length)))?.[1] ?? null : null;
     let text = line; // carry on while the manager is still talking about the same player
     if (official && here.length === 1) for (let j = i + 1; j < Math.min(i + 6, lines.length) && !who(lines[j]).length; j++) text += ' ' + lines[j];
     for (const p of here) {
-      const n = p.n, own = line, N = norm(line), box = q => { const full = N.indexOf(norm(q.n)), a = full >= 0 ? full : N.indexOf(q.tail); return [a, a + (full >= 0 ? norm(q.n) : q.tail).length]; };
+      // If others in the sentence are already dealt with, only read the part about him.
+      const at = line.toLowerCase().indexOf(n0(p)), own = here.length < everyone.length && at >= 0 ? line.slice(at, Math.min(line.length, ...spots(line).filter(x => x > at))) : line, n = p.n, N = norm(line), box = q => { const full = N.indexOf(norm(q.n)), a = full >= 0 ? full : N.indexOf(q.tail); return [a, a + (full >= 0 ? norm(q.n) : q.tail).length]; };
       const gap = (q, m) => { const [a, z] = box(q); return m.index >= z ? m.index - z : a - (m.index + m[0].length); };
       // In a sentence with several players, a suspension belongs only to the name nearest the word.
-      const near = REPLACES.test(own) && here.length === 1 ? false : here.length === 1 || shared === 'suspended' || [...N.matchAll(/suspen\w+|banned|\bban\b/g)].some(m => gap(p, m) < ALONE && here.every(q => q === p || gap(q, m) > gap(p, m)));
+      const near = (REPLACES.test(own) || OTHER(N, p.tail)) && here.length === 1 ? false : here.length === 1 || shared === 'suspended' || [...N.matchAll(/suspen\w+|banned|\bban\b/g)].some(m => gap(p, m) < ALONE && here.every(q => q === p || gap(q, m) > gap(p, m)));
       const many = here.length > 1 && !official && !shared, ctx = WHY.test(text) || CONTEXT.test(text);
       const w = N.indexOf('without '), gone = OUT.test(own) && (official || ctx) && (OUT.test(own.replace(/\bwithout\b/gi, '')) || (w >= 0 && box(p)[0] > w && box(p)[0] - w < 70));
-      const st = shared && shared !== 'suspended' ? shared : SERVED.test(own) && !NOT_YET.test(own) && near ? 'served' : SUSPENDED.test(own) && near ? 'suspended' : many ? null : SUSPENDED.test(own) && (here.length > 1 || REPLACES.test(own)) ? null : gone ? 'out' : BAD.test(own) && ctx ? 'bad' : BACK.test(own) && ctx ? 'back' : DOUBT.test(own) && ctx ? 'doubt'
+      const st = shared && shared !== 'suspended' ? shared : SERVED.test(own) && !NOT_YET.test(own) && near ? 'served' : SUSPENDED.test(own) && near ? 'suspended' : many ? null : SUSPENDED.test(own) && (here.length > 1 || REPLACES.test(own) || OTHER(N, p.tail)) ? null : gone ? 'out' : BAD.test(own) && ctx ? 'bad' : BACK.test(own) && ctx ? 'back' : DOUBT.test(own) && ctx ? 'doubt'
         : here.length === 1 && official && ctx ? (BACK.test(text) && !OUT.test(text) && !BAD.test(text) ? 'back' : OUT.test(text) ? 'out' : DOUBT.test(text) ? 'doubt' : null) : null;
-      const why = here.length === 1 ? (own.match(WHY)?.[1] || text.match(WHY)?.[1]) : null, e = out.get(n) ?? { name: n, status: null, why: null };
+      const why = here.length === 1 ? (own.match(WHY)?.[1] || (own === line && text.match(WHY)?.[1])) || null : null, e = out.get(n) ?? { name: n, status: null, why: null };
       const rank = { served: 5, suspended: 4, out: 3, bad: 2.5, back: 2, doubt: 1 }; // back in training outranks "has had a groin problem"
       if (st && (!e.status || rank[st] > rank[e.status])) e.status = st;
       if (st === 'suspended') { const g = own.match(GAMES)?.[1]?.toLowerCase(); if (g) e.games = NUM[g] || +g; }
