@@ -1,2 +1,4 @@
-import { UA } from './src/feeds.mjs';
-for (const id of ['11SEUgriauI','oitp70hNr-Y','AkmqbRpRQJc','lhodVnPYiNM','oSRgmT-S3zM','JlrQXI2ra9k','u2PYghses3k','Zd9LD0wdTfs']) { const r = await fetch('https://www.youtube.com/oembed?format=json&url=' + encodeURIComponent('https://www.youtube.com/watch?v=' + id), { headers: { 'user-agent': UA } }), j = await r.json().catch(() => ({})); console.log('P|', id, r.status, j.title, '|', j.author_name); }
+import { UA } from './src/feeds.mjs'; import { readFileSync } from 'node:fs';
+const c = Object.entries(JSON.parse(readFileSync('config/opponents.json'))).filter(([k]) => k[0] !== '_');
+const j = await (await fetch('https://www.wikidata.org/w/api.php?' + new URLSearchParams({ action: 'wbgetentities', format: 'json', sites: 'enwiki', titles: c.map(x => x[1].wiki).join('|'), props: 'claims|labels', languages: 'en' }), { headers: { 'user-agent': UA } })).json();
+for (const e of Object.values(j.entities)) console.log('P|', e.labels?.en?.value, (e.claims?.P2397 || []).map(x => x.mainsnak.datavalue?.value + ' ' + x.rank + (x.qualifiers?.P582 ? ' ended' : '')).join(' ; '));
