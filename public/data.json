@@ -616,7 +616,7 @@
   }
  ],
  "moves": [],
- "updated": "2026-12-28T00:10:05.760Z",
+ "updated": "2026-12-28T00:12:54.160Z",
  "seeded": false,
  "players": [
   {
@@ -786,77 +786,6 @@
      "origin": "Leicestershire Live",
      "date": "2026-12-27T17:00:00.000Z",
      "note": "This is about Louis Page"
-    }
-   ]
-  },
-  {
-   "id": "ilia-gruev",
-   "name": "Ilia Gruev",
-   "done": null,
-   "dir": "out",
-   "no": 44,
-   "clubs": [],
-   "age": 26,
-   "pos": "defensive midfielder",
-   "stats": {
-    "club": "Leeds United",
-    "apps": 78,
-    "goals": 1
-   },
-   "wiki": "https://en.wikipedia.org/wiki/Ilia_Gruev_(footballer%2C_born_2000)",
-   "verified": true,
-   "stage": "Contract talks",
-   "firm": [],
-   "cred": {
-    "score": 75,
-    "label": "Strong",
-    "why": [
-     "2 original sources, strongest: Sky Sports"
-    ]
-   },
-   "heat": 1.44,
-   "trend": "steady",
-   "days": [
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    2,
-    0,
-    0,
-    0,
-    1,
-    0
-   ],
-   "first": "2026-12-22T13:51:00.000Z",
-   "last": "2026-12-26T22:17:25.000Z",
-   "reports": [
-    {
-     "title": "Exiled Alejandro Garnacho 'wants to leave', declares Aston Villa boss Unai Emery: TOM COLLOMOSSE on their win over Leeds - and the player who makes winning easier",
-     "url": "https://www.dailymail.com/sport/football/article-16388977/Ilia-Gruev-goal-Leeds-United-Aston-Villa-report.html?ns_mchannel=rss&ito=1490&ns_campaign=1490",
-     "source": "Daily Mail",
-     "origin": "Daily Mail",
-     "date": "2026-12-26T22:17:25.000Z",
-     "note": "This is about Ilia Gruev"
-    },
-    {
-     "title": "Leeds player free to talk to clubs abroad in January despite Farke being 'big admirer' - Sky Sports",
-     "url": "https://motleedsnews.com/transfers/sky-sports-share-ilia-gruev-transfer-update-as-daniel-farkes-admiration-revealed",
-     "source": "MOT Leeds News",
-     "origin": "Sky Sports",
-     "date": "2026-12-22T16:00:00.000Z",
-     "note": "This is about Ilia Gruev"
-    },
-    {
-     "title": "Premier League transfer news: What every club plans to do in 2027 January window",
-     "url": "https://www.skysports.com/football/news/13626605/premier-league-transfer-news-what-every-club-plans-to-do-in-2027-january-window",
-     "source": "Sky Sports",
-     "origin": "Sky Sports",
-     "date": "2026-12-22T13:51:00.000Z"
     }
    ]
   },
@@ -1074,6 +1003,69 @@
      "source": "Sports Mole",
      "origin": "Bild",
      "date": "2026-10-21T12:00:00.000Z"
+    }
+   ]
+  },
+  {
+   "id": "ilia-gruev",
+   "name": "Ilia Gruev",
+   "done": null,
+   "dir": "out",
+   "no": 44,
+   "clubs": [],
+   "age": 26,
+   "pos": "defensive midfielder",
+   "stats": {
+    "club": "Leeds United",
+    "apps": 78,
+    "goals": 1
+   },
+   "wiki": "https://en.wikipedia.org/wiki/Ilia_Gruev_(footballer%2C_born_2000)",
+   "verified": true,
+   "stage": "Contract talks",
+   "firm": [],
+   "cred": {
+    "score": 60,
+    "label": "Credible",
+    "why": [
+     "1 original source, strongest: Sky Sports"
+    ]
+   },
+   "heat": 0.7,
+   "trend": "colder",
+   "days": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    2,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "first": "2026-12-22T13:51:00.000Z",
+   "last": "2026-12-22T16:00:00.000Z",
+   "reports": [
+    {
+     "title": "Leeds player free to talk to clubs abroad in January despite Farke being 'big admirer' - Sky Sports",
+     "url": "https://motleedsnews.com/transfers/sky-sports-share-ilia-gruev-transfer-update-as-daniel-farkes-admiration-revealed",
+     "source": "MOT Leeds News",
+     "origin": "Sky Sports",
+     "date": "2026-12-22T16:00:00.000Z",
+     "note": "This is about Ilia Gruev"
+    },
+    {
+     "title": "Premier League transfer news: What every club plans to do in 2027 January window",
+     "url": "https://www.skysports.com/football/news/13626605/premier-league-transfer-news-what-every-club-plans-to-do-in-2027-january-window",
+     "source": "Sky Sports",
+     "origin": "Sky Sports",
+     "date": "2026-12-22T13:51:00.000Z"
     }
    ]
   },
@@ -2253,7 +2245,7 @@
    "source": "MOT Leeds News",
    "origin": "MOT Leeds News",
    "date": "2026-12-27T07:46:21.000Z",
-   "category": "Players"
+   "category": "Matches"
   },
   {
    "title": "Magical Manzambi produces again as Fulham push self-destruct button",
@@ -2301,7 +2293,7 @@
    "source": "Sky Sports",
    "origin": "Sky Sports",
    "date": "2026-12-27T00:00:00.000Z",
-   "category": "Players"
+   "category": "Matches"
   },
   {
    "title": "Boxing Day football RECAP: Jeremy Doku and Erling Haaland spare blushes of Gianluigi Donnarumma after yet another nightmare error from goalkeeper, as Man City earn gritty win at Newcastle",
@@ -2318,6 +2310,14 @@
    "origin": "BBC Sport",
    "date": "2026-12-26T22:37:06.000Z",
    "category": "Matches"
+  },
+  {
+   "title": "Exiled Alejandro Garnacho 'wants to leave', declares Aston Villa boss Unai Emery: TOM COLLOMOSSE on their win over Leeds - and the player who makes winning easier",
+   "url": "https://www.dailymail.com/sport/football/article-16388977/Ilia-Gruev-goal-Leeds-United-Aston-Villa-report.html?ns_mchannel=rss&ito=1490&ns_campaign=1490",
+   "source": "Daily Mail",
+   "origin": "Daily Mail",
+   "date": "2026-12-26T22:17:25.000Z",
+   "category": "Transfer talk"
   },
   {
    "title": "'Shocker' Gruev own goal summed up Leeds in Villa loss, says fan",
@@ -2357,7 +2357,7 @@
    "source": "MOT Leeds News",
    "origin": "MOT Leeds News",
    "date": "2026-12-26T18:30:00.000Z",
-   "category": "Players"
+   "category": "Matches"
   },
   {
    "title": "‘Reckless’ - Keith Hackett reacts to Aston Villa vs Leeds moment Stuart Pearce couldn’t believe",
@@ -2405,8 +2405,7 @@
    "source": "Leeds Live",
    "origin": "Leeds Live",
    "date": "2026-12-26T16:04:33.000Z",
-   "category": "Matches",
-   "unsure": true
+   "category": "Manager and staff"
   },
   {
    "title": "'Never play blind passes' - 'Coach Dion' reacts to Gruev own goal",
@@ -2918,14 +2917,6 @@
    "category": "Matches"
   },
   {
-   "title": "Boxing Day clash! How to watch Aston Villa vs Leeds United",
-   "url": "https://www.leedsunited.com/en/news/boxing-day-clash-how-to-watch-aston-villa-vs-leeds-united",
-   "source": "Leeds United (official)",
-   "origin": "Leeds United (official)",
-   "date": "2026-12-24T13:48:52.388Z",
-   "category": "Matches"
-  },
-  {
    "title": "View: Leeds regular will be treading on eggshells vs Aston Villa after recent scenes",
    "url": "https://motleedsnews.com/match/why-sean-longstaff-will-be-treading-on-eggshells-when-leeds-united-face-aston-villa",
    "source": "MOT Leeds News",
@@ -3346,7 +3337,7 @@
    "auto": true,
    "status": "ok",
    "count": 0,
-   "lastOk": "2026-12-28T00:10:05.760Z",
+   "lastOk": "2026-12-28T00:12:54.160Z",
    "rating": 1,
    "change": 0,
    "judged": 0,
@@ -3361,7 +3352,7 @@
    "auto": true,
    "status": "ok",
    "count": 19,
-   "lastOk": "2026-12-28T00:10:05.760Z",
+   "lastOk": "2026-12-28T00:12:54.160Z",
    "rating": 0.85,
    "change": 0,
    "judged": 0,
@@ -3376,7 +3367,7 @@
    "auto": true,
    "status": "ok",
    "count": 15,
-   "lastOk": "2026-12-28T00:10:05.760Z",
+   "lastOk": "2026-12-28T00:12:54.160Z",
    "rating": 0.75,
    "change": 0,
    "judged": 0,
@@ -3391,7 +3382,7 @@
    "auto": true,
    "status": "ok",
    "count": 10,
-   "lastOk": "2026-12-28T00:10:05.760Z",
+   "lastOk": "2026-12-28T00:12:54.160Z",
    "rating": 0.5,
    "change": 0,
    "judged": 0,
@@ -3406,7 +3397,7 @@
    "auto": true,
    "status": "ok",
    "count": 90,
-   "lastOk": "2026-12-28T00:10:05.760Z",
+   "lastOk": "2026-12-28T00:12:54.160Z",
    "rating": 0.2652173913043478,
    "change": -3,
    "judged": 0,
@@ -3424,7 +3415,7 @@
    "auto": true,
    "status": "ok",
    "count": 109,
-   "lastOk": "2026-12-28T00:10:05.760Z",
+   "lastOk": "2026-12-28T00:12:54.160Z",
    "rating": 0.35,
    "change": 0,
    "judged": 0,
@@ -3439,7 +3430,7 @@
    "auto": true,
    "status": "ok",
    "count": 18,
-   "lastOk": "2026-12-28T00:10:05.760Z",
+   "lastOk": "2026-12-28T00:12:54.160Z",
    "rating": 0.9,
    "change": 0,
    "judged": 0,
@@ -3454,7 +3445,7 @@
    "auto": true,
    "status": "ok",
    "count": 3,
-   "lastOk": "2026-12-28T00:10:05.760Z",
+   "lastOk": "2026-12-28T00:12:54.160Z",
    "rating": 0.88,
    "change": 0,
    "judged": 0,
@@ -3469,7 +3460,7 @@
    "auto": true,
    "status": "ok",
    "count": 20,
-   "lastOk": "2026-12-28T00:10:05.760Z",
+   "lastOk": "2026-12-28T00:12:54.160Z",
    "rating": 0.85,
    "change": 0,
    "judged": 0,
@@ -3484,7 +3475,7 @@
    "auto": true,
    "status": "ok",
    "count": 25,
-   "lastOk": "2026-12-28T00:10:05.760Z",
+   "lastOk": "2026-12-28T00:12:54.160Z",
    "rating": 0.6,
    "change": 0,
    "judged": 0,
@@ -3499,7 +3490,7 @@
    "auto": true,
    "status": "ok",
    "count": 100,
-   "lastOk": "2026-12-28T00:10:05.760Z",
+   "lastOk": "2026-12-28T00:12:54.160Z",
    "rating": 0.9,
    "change": 0,
    "judged": 0,
@@ -3514,7 +3505,7 @@
    "auto": true,
    "status": "ok",
    "count": 1,
-   "lastOk": "2026-12-28T00:10:05.760Z",
+   "lastOk": "2026-12-28T00:12:54.160Z",
    "rating": 0.85,
    "change": 0,
    "judged": 0,
@@ -3529,7 +3520,7 @@
    "auto": true,
    "status": "ok",
    "count": 24,
-   "lastOk": "2026-12-28T00:10:05.760Z",
+   "lastOk": "2026-12-28T00:12:54.160Z",
    "rating": 0.9,
    "change": 0,
    "judged": 0,
@@ -3544,7 +3535,7 @@
    "auto": true,
    "status": "ok",
    "count": 10,
-   "lastOk": "2026-12-28T00:10:05.760Z",
+   "lastOk": "2026-12-28T00:12:54.160Z",
    "rating": 0.7,
    "change": 0,
    "judged": 0,
@@ -3559,7 +3550,7 @@
    "auto": true,
    "status": "ok",
    "count": 10,
-   "lastOk": "2026-12-28T00:10:05.760Z",
+   "lastOk": "2026-12-28T00:12:54.160Z",
    "rating": 0.8,
    "change": 0,
    "judged": 0,
@@ -3574,7 +3565,7 @@
    "auto": true,
    "status": "ok",
    "count": 100,
-   "lastOk": "2026-12-28T00:10:05.760Z",
+   "lastOk": "2026-12-28T00:12:54.160Z",
    "rating": 0.55,
    "change": 0,
    "judged": 0,
@@ -3589,7 +3580,7 @@
    "auto": true,
    "status": "ok",
    "count": 50,
-   "lastOk": "2026-12-28T00:10:05.760Z",
+   "lastOk": "2026-12-28T00:12:54.160Z",
    "rating": 0.6,
    "change": 0,
    "judged": 0,
@@ -3827,7 +3818,7 @@
     }
    ]
   },
-  "checked": "2026-12-28T00:10:05.760Z",
+  "checked": "2026-12-28T00:12:54.160Z",
   "tvAt": "2026-12-27T21:10:18.181Z",
   "officials": {
    "referee": "Tom Bramall",
@@ -4718,7 +4709,7 @@
     ]
    }
   ],
-  "at": "2026-12-28T00:10:05.760Z",
+  "at": "2026-12-28T00:12:54.160Z",
   "week": {
    "no": 18,
    "matches": [
@@ -5327,7 +5318,7 @@
     "until": "8 January 2027"
    }
   ],
-  "at": "2026-12-28T00:10:05.760Z"
+  "at": "2026-12-28T00:12:54.160Z"
  },
  "window": {
   "name": "January 2027",
@@ -5392,13 +5383,6 @@
     "rating": 35
    },
    {
-    "name": "Daily Mail",
-    "right": 0,
-    "judged": 0,
-    "open": 3,
-    "rating": 55
-   },
-   {
     "name": "TEAMtalk",
     "right": 0,
     "judged": 0,
@@ -5418,6 +5402,13 @@
     "judged": 0,
     "open": 2,
     "rating": 70
+   },
+   {
+    "name": "Daily Mail",
+    "right": 0,
+    "judged": 0,
+    "open": 2,
+    "rating": 55
    },
    {
     "name": "NUFC Blog",
@@ -5472,8 +5463,8 @@
   "verdicts": []
  },
  "brief": {
-  "at": "2026-12-28T00:11:16.152Z",
-  "overall": "Leeds United face transfer speculation regarding several players following their recent defeat to Aston Villa.",
+  "at": "2026-12-28T00:13:48.628Z",
+  "overall": "Leeds United are linked with several new signings while facing uncertainty regarding the futures of current squad members.",
   "points": [
    {
     "topic": "Transfers",
@@ -5493,7 +5484,7 @@
    },
    {
     "topic": "Transfers",
-    "text": "Ajax winger Oscar Gloukh is reportedly on the club's radar, with Leeds potentially joining other clubs in the hunt for the player.",
+    "text": "Ajax winger Oscar Gloukh is reportedly on the club's radar, with Leeds potentially joining other clubs in the hunt for the versatile player.",
     "from": [
      {
       "title": "Leeds United transfer news: Whites join 'eight-team race' for Ajax sensation",
@@ -5509,7 +5500,7 @@
    },
    {
     "topic": "Transfers",
-    "text": "Tarik Muharemovic has been linked with potential moves to Liverpool and Barcelona.",
+    "text": "Tarik Muharemovic is reportedly attracting interest from Liverpool and Barcelona, with his transfer value said to have doubled.",
     "from": [
      {
       "title": "Tarik Muharemovic transfer value 'doubled' as Liverpool and Barcelona interest 'no surprise'",
@@ -5525,7 +5516,7 @@
    },
    {
     "topic": "Transfers",
-    "text": "There are reports that Jaka Bijol could leave the club in January, though there is currently no plan for an exit.",
+    "text": "Reports suggest there is no plan for Jaka Bijol to leave the club in January, despite links to an exit.",
     "from": [
      {
       "title": "Leeds sources share how ‘enormous bid’ could tempt sale of 2025 arrival - report",
@@ -5536,13 +5527,8 @@
    },
    {
     "topic": "Other",
-    "text": "Ilia Gruev scored an own goal during the match against Aston Villa.",
+    "text": "Ilia Gruev scored an own goal during the defeat to Aston Villa.",
     "from": [
-     {
-      "title": "'A Christmas gift!' - Gruev scores bizarre own-goal from outside his own box!",
-      "url": "https://www.skysports.com/watch/video/13627688/premier-league-ilia-gruev-scores-bizarre-own-goal-from-outside-his-own-box",
-      "source": "Sky Sports"
-     },
      {
       "title": "'Shocker' Gruev own goal summed up Leeds in Villa loss, says fan",
       "url": "https://www.bbc.co.uk/sport/football/videos/cmx22wz0r3jgo?at_medium=RSS&at_campaign=rss",
@@ -5557,10 +5543,15 @@
       "title": "'Absolute calamity' - where does Gruev rank in list of shocking own goals?",
       "url": "https://www.bbc.co.uk/sport/football/articles/cmvggpk43q1vo?at_medium=RSS&at_campaign=rss",
       "source": "BBC Sport"
+     },
+     {
+      "title": "‘Heartbroken’ - Daniel Farke gives reaction to calamitous Ilia Gruev own goal in Leeds United defeat",
+      "url": "https://www.leeds-live.co.uk/sport/leeds-united/heartbroken-daniel-farke-gives-reaction-35107135",
+      "source": "Leeds Live"
      }
     ]
    }
   ],
-  "stories": 19
+  "stories": 18
  }
 }
