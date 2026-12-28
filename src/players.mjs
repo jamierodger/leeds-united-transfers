@@ -2,6 +2,17 @@
 import { UA } from './feeds.mjs';
 import { norm } from './extract.mjs';
 const strip = s => s.replace(/<ref[^>]*\/>|<ref[\s\S]*?<\/ref>|<!--[\s\S]*?-->/g, '').replace(/\[\[(?:[^\]|]*\|)?([^\]]*)\]\]/g, '$1').replace(/\{\{(?:nowrap|small)\|([^{}]*)\}\}/gi, '$1').replace(/\{\{[^{}]*\}\}/g, '').replace(/<[^>]+>/g, ' ').replace(/'{2,}/g, '').replace(/\s+/g, ' ').trim();
+// The country he plays for, as a word for the person. Anything not listed falls back to the opening line of his page.
+const PEOPLE = Object.fromEntries(`England English|Scotland Scottish|Wales Welsh|Northern Ireland/Northern Irish|Republic of Ireland/Irish|Ireland Irish|France French|Germany German|Spain Spanish|Portugal Portuguese|Italy Italian|Netherlands Dutch|Belgium Belgian|Switzerland Swiss|Austria Austrian|Denmark Danish|Sweden Swedish|Norway Norwegian|Finland Finnish|Iceland Icelandic|Poland Polish|Czech Republic/Czech|Czechia Czech|Slovakia Slovak|Slovenia Slovenian|Croatia Croatian|Serbia Serbian|Bosnia and Herzegovina/Bosnian|Montenegro Montenegrin|North Macedonia/Macedonian|Albania Albanian|Kosovo Kosovan|Greece Greek|Turkey Turkish|Türkiye Turkish|Bulgaria Bulgarian|Romania Romanian|Hungary Hungarian|Ukraine Ukrainian|Russia Russian|Belarus Belarusian|Georgia Georgian|Armenia Armenian|Israel Israeli|Cyprus Cypriot|Luxembourg Luxembourgish|Estonia Estonian|Latvia Latvian|Lithuania Lithuanian|Malta Maltese|Brazil Brazilian|Argentina Argentine|Uruguay Uruguayan|Paraguay Paraguayan|Chile Chilean|Colombia Colombian|Ecuador Ecuadorian|Peru Peruvian|Venezuela Venezuelan|Bolivia Bolivian|Mexico Mexican|United States/American|Canada Canadian|Jamaica Jamaican|Costa Rica/Costa Rican|Panama Panamanian|Honduras Honduran|Haiti Haitian|Trinidad and Tobago/Trinidadian|Curaçao Curaçaoan|Suriname Surinamese|Nigeria Nigerian|Ghana Ghanaian|Ivory Coast/Ivorian|Senegal Senegalese|Mali Malian|Guinea Guinean|Guinea-Bissau/Bissau-Guinean|Gambia Gambian|The Gambia/Gambian|Burkina Faso/Burkinabé|Cameroon Cameroonian|Gabon Gabonese|DR Congo/Congolese|Congo Congolese|Angola Angolan|Cape Verde/Cape Verdean|Morocco Moroccan|Algeria Algerian|Tunisia Tunisian|Egypt Egyptian|South Africa/South African|Zambia Zambian|Zimbabwe Zimbabwean|Sierra Leone/Sierra Leonean|Liberia Liberian|Togo Togolese|Benin Beninese|Equatorial Guinea/Equatorial Guinean|Mozambique Mozambican|Madagascar Malagasy|Comoros Comorian|Japan Japanese|South Korea/South Korean|China Chinese|Australia Australian|New Zealand/New Zealander|Iran Iranian|Iraq Iraqi|Saudi Arabia/Saudi|Uzbekistan Uzbek|Jordan Jordanian|Indonesia Indonesian|Philippines Filipino`.split('|').map(x => { const [c, p] = x.includes('/') ? x.split('/') : x.split(' '); return [c.toLowerCase(), p]; }));
+const WORDS = new Set(Object.values(PEOPLE).map(w => w.toLowerCase()));
+// His senior country first, as players can be born in one and play for another. Then the opening line, then a youth team.
+function nationality(raw, text) {
+  const rows = []; for (let n = 1; n < 20; n++) { const t = strip(raw['national_team' + n] || raw['nationalteam' + n] || '').replace(/\s*\(.*?\)/g, '').replace(/ national (?:football|soccer) team.*/i, '').trim(); if (t) rows.push(t); }
+  const youth = t => /\bU-?\d\d\b|\bunder-?\s?\d\d\b|\bOlympic|\b[BC]$|\bXI\b|futsal/i.test(t), senior = rows.filter(t => !youth(t)).at(-1); if (PEOPLE[senior?.toLowerCase()]) return PEOPLE[senior.toLowerCase()];
+  const lead = strip(text.slice(text.search(/\n'''/) + 1).slice(0, 4000)).match(/\b(?:is|was) an? ((?:[\p{Lu}][\p{L}-]+ ?){1,3})(?:former |retired )?(?:international )?(?:professional |association )?(?:foot|soccer)/u)?.[1].trim();
+  if (lead && WORDS.has(lead.toLowerCase())) return lead;
+  const last = rows.at(-1)?.replace(/\s*\b(?:U-?\d\d|under-?\s?\d\d|Olympic|[BC]|XI).*$/i, '').trim().toLowerCase(); return PEOPLE[last] || null;
+}
 export function parseInfobox(text) {
   if (!/\{\{\s*Infobox (?:football|soccer) (?:biography|player)/i.test(text)) return null;
   const raw = {}; for (const m of text.matchAll(/(?:^|\n)\s*\|\s*([a-z_]+\d*)\s*=([^\n]*)/gi)) raw[m[1].toLowerCase()] ??= m[2];
@@ -18,6 +29,7 @@ export function parseInfobox(text) {
   if (now) for (let n = last; n; n--) if (norm(name(n)) === norm(now)) { i = n; break; }
   return {
     dob: d ? `${d[1]}-${d[2].padStart(2, '0')}-${d[3].padStart(2, '0')}` : null,
+    nat: nationality(raw, text),
     pos: strip(raw.position || '').split(/,|\//).slice(0, 2).map(s => s.trim().toLowerCase()).filter(Boolean).join(', ') || null,
     club: now || (i ? name(i) : null), parent: loan ? tidy(loan[2]) : null,
     stats: i ? { club: name(i), apps: num(raw['caps' + i]), goals: num(raw['goals' + i]) } : null

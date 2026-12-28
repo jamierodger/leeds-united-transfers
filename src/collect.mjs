@@ -55,16 +55,17 @@ export async function run(state, { f = fetch, now = Date.now(), log = console.lo
   // Refresh the whole squad and everyone being talked about in one or two requests, once a day.
   const live = new Set(state.reports.filter(r => now - new Date(r.date) < 30 * DAY).flatMap(r => r.players.map(p => p.id)));
   const lent = loansOut(state, now).filter(d => d.page);
-  if (now - (state.detailsAt || 0) > 20 * 36e5 || lent.some(d => !state.lookups[norm(d.name)])) try {
+  const more = state.details !== 2; // once: add nationality for everyone, not only those in the news
+  if (more || now - (state.detailsAt || 0) > 20 * 36e5 || lent.some(d => !state.lookups[norm(d.name)])) try {
     const want = new Map(); // page -> name we know the player by
     for (const e of Object.values(state.book)) if (e.status !== 'left' && e.page) want.set(e.page, e.name);
     for (const d of lent) want.set(d.page, d.name);
-    for (const id of live) { const p = state.players[id]; if (p?.wiki) want.set(decodeURIComponent(p.wiki.split('/wiki/')[1]).replace(/_/g, ' '), p.name); }
+    for (const id of more ? Object.keys(state.players) : live) { const p = state.players[id]; if (p?.wiki) want.set(decodeURIComponent(p.wiki.split('/wiki/')[1]).replace(/_/g, ' '), p.name); }
     if (want.size) {
       const got = await lookupPages([...want.keys()], f, now);
       for (const [page, name] of want) { const d = got.get(page); if (d) { const id = slug(d.name); state.players[id] = d; state.lookups[norm(name)] = state.lookups[norm(d.name)] = { at: now, id }; } }
       for (const d of lent) state.lookups[norm(d.name)] ??= { at: now, id: null }; // no page: do not ask every run
-      state.detailsAt = now; log(`✓ Player details: ${got.size ? [...want.keys()].filter(p => got.has(p)).length : 0} of ${want.size}`);
+      state.detailsAt = now; state.details = 2; log(`✓ Player details: ${got.size ? [...want.keys()].filter(p => got.has(p)).length : 0} of ${want.size}`);
     }
   } catch (e) { log(`✗ Player details: ${e.message}`); }
   await updateSocials(state, { f, now, log });
@@ -83,13 +84,13 @@ export async function run(state, { f = fetch, now = Date.now(), log = console.lo
     }
   } catch (e) { return { s, error: e.name === 'TimeoutError' ? 'Timed out' : e.message }; } }));
   // Once: read every story still in the feeds again with the new rules, and re-sort the older ones from their headlines.
-  if (state.reader !== 2) {
+  if (state.reader !== 3) {
     state.honesty = {}; // counted afresh as the stories are read again
     const fresh = new Map(results.flatMap(({ s, items }) => (items || []).filter(i => aboutLeeds(i, s)).map(i => [i.url, 1])));
     state.reports = state.reports.filter(r => { if (isNoise(r)) return false; if (!fresh.has(r.url)) return true; urls.delete(r.url); return false; });
     for (const r of state.reports) { const it = { ...r, desc: '', body: '', tags: [] }, t = topicFor(it); delete r.unsure; r.kind = r.kind || (isOpinion(it) ? 'opinion' : IF_TITLE.test(r.title) ? 'if' : 'report'); r.opinion = r.kind === 'opinion';
       r.players = r.players.filter(p => p.done || p.dir !== 'out' || !aboutCover(r, state.players[p.id]?.name ?? p.id)); r.category = r.players.length ? 'Transfer talk' : t.topic === 'Transfer talk' || t.topic !== 'Other club news' ? t.topic : r.category === 'Transfer talk' ? 'Other club news' : r.category; }
-    state.reader = 2; log(`  Reading ${fresh.size} stories again with the new rules`);
+    state.reader = 3; log(`  Reading ${fresh.size} stories again with the new rules`);
   }
   const titles = new Map(state.reports.map(r => [norm(r.title), r.source]));
   for (const { s, items, error } of results) {
