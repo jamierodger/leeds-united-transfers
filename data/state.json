@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T03:10:18.715Z",
+ "updated": "2026-12-28T04:10:18.991Z",
  "reports": [
   {
    "title": "Premier League transfer news: What every club plans to do in 2027 January window",
@@ -5616,8 +5616,7 @@
     "club": "Leeds United",
     "apps": 31,
     "goals": 6
-   },
-   "known": true
+   }
   },
   "daniel-james": {
    "name": "Daniel James",
@@ -5630,8 +5629,7 @@
     "club": "Leeds United",
     "apps": 137,
     "goals": 30
-   },
-   "known": true
+   }
   },
   "ilia-gruev": {
    "name": "Ilia Gruev",
@@ -5644,8 +5642,7 @@
     "club": "Leeds United",
     "apps": 78,
     "goals": 1
-   },
-   "known": true
+   }
   },
   "mateo-joseph": {
    "name": "Mateo Joseph",
@@ -5658,8 +5655,7 @@
     "club": "Leeds United",
     "apps": 62,
     "goals": 4
-   },
-   "known": true
+   }
   },
   "ethan-ampadu": {
    "name": "Ethan Ampadu",
@@ -5672,8 +5668,7 @@
     "club": "Leeds United",
     "apps": 120,
     "goals": 1
-   },
-   "known": true
+   }
   },
   "lucas-perri": {
    "name": "Lucas Perri",
@@ -5686,8 +5681,7 @@
     "club": "Torino",
     "apps": 13,
     "goals": 0
-   },
-   "known": true
+   }
   },
   "jean-matteo-bahoya": {
    "name": "Jean-Mattéo Bahoya",
@@ -5700,8 +5694,7 @@
     "club": "Leeds United",
     "apps": 3,
     "goals": 0
-   },
-   "known": true
+   }
   },
   "georginio-rutter": {
    "name": "Georginio Rutter",
@@ -5806,8 +5799,7 @@
     "club": "Leeds United",
     "apps": 17,
     "goals": 0
-   },
-   "known": true
+   }
   },
   "jayden-bogle": {
    "name": "Jayden Bogle",
@@ -5846,8 +5838,7 @@
     "club": "Leeds United",
     "apps": 17,
     "goals": 0
-   },
-   "known": true
+   }
   },
   "joe-rodon": {
    "name": "Joe Rodon",
@@ -5886,8 +5877,7 @@
     "club": "Leeds United",
     "apps": 51,
     "goals": 24
-   },
-   "known": true
+   }
   },
   "harry-wilson": {
    "name": "Harry Wilson",
@@ -5926,8 +5916,7 @@
     "club": "Leeds United",
     "apps": 31,
     "goals": 1
-   },
-   "known": true
+   }
   },
   "michael-zetterer": {
    "name": "Michael Zetterer",
@@ -6096,8 +6085,7 @@
     "club": "Burnley",
     "apps": 19,
     "goals": 6
-   },
-   "known": true
+   }
   },
   "dion-drena-beljo": {
    "name": "Dion Drena Beljo",
@@ -6173,7 +6161,7 @@
    "parent": null,
    "stats": {
     "club": "Northampton Town",
-    "apps": 3,
+    "apps": 5,
     "goals": 0
    }
   },
@@ -6199,7 +6187,7 @@
    "parent": null,
    "stats": {
     "club": "Walsall",
-    "apps": 15,
+    "apps": 19,
     "goals": 1
    }
   },
@@ -6280,123 +6268,123 @@
  },
  "lookups": {
   "james trafford": {
-   "at": 1798359017749,
+   "at": 1798431018991,
    "id": "james-trafford"
   },
   "jayden bogle": {
-   "at": 1798359017749,
+   "at": 1798431018991,
    "id": "jayden-bogle"
   },
   "gabriel gudmundsson": {
-   "at": 1798359017749,
+   "at": 1798431018991,
    "id": "gabriel-gudmundsson"
   },
   "ethan ampadu": {
-   "at": 1798359017749,
+   "at": 1798431018991,
    "id": "ethan-ampadu"
   },
   "tarik muharemovic": {
-   "at": 1798359017749,
+   "at": 1798431018991,
    "id": "tarik-muharemovic"
   },
   "joe rodon": {
-   "at": 1798359017749,
+   "at": 1798431018991,
    "id": "joe-rodon"
   },
   "daniel james": {
-   "at": 1798359017749,
+   "at": 1798431018991,
    "id": "daniel-james"
   },
   "sean longstaff": {
-   "at": 1798359017749,
+   "at": 1798431018991,
    "id": "sean-longstaff"
   },
   "dominic calvert lewin": {
-   "at": 1798359017749,
+   "at": 1798431018991,
    "id": "dominic-calvert-lewin"
   },
   "harry wilson": {
-   "at": 1798359017749,
+   "at": 1798431018991,
    "id": "harry-wilson"
   },
   "brenden aaronson": {
-   "at": 1798359017749,
+   "at": 1798431018991,
    "id": "brenden-aaronson"
   },
   "lukas nmecha": {
-   "at": 1798359017749,
+   "at": 1798431018991,
    "id": "lukas-nmecha"
   },
   "jaka bijol": {
-   "at": 1798359017749,
+   "at": 1798431018991,
    "id": "jaka-bijol"
   },
   "michael zetterer": {
-   "at": 1798359017749,
+   "at": 1798431018991,
    "id": "michael-zetterer"
   },
   "anton stach": {
-   "at": 1798359017749,
+   "at": 1798431018991,
    "id": "anton-stach"
   },
   "noah okafor": {
-   "at": 1798359017749,
+   "at": 1798431018991,
    "id": "noah-okafor"
   },
   "alex cairns": {
-   "at": 1798359017749,
+   "at": 1798431018991,
    "id": "alex-cairns"
   },
   "ao tanaka": {
-   "at": 1798359017749,
+   "at": 1798431018991,
    "id": "ao-tanaka"
   },
   "jean matteo bahoya": {
-   "at": 1798359017749,
+   "at": 1798431018991,
    "id": "jean-matteo-bahoya"
   },
   "james justin": {
-   "at": 1798359017749,
+   "at": 1798431018991,
    "id": "james-justin"
   },
   "melvin bard": {
-   "at": 1798359017749,
+   "at": 1798431018991,
    "id": "melvin-bard"
   },
   "nico elvedi": {
-   "at": 1798359017749,
+   "at": 1798431018991,
    "id": "nico-elvedi"
   },
   "ilia gruev": {
-   "at": 1798359017749,
+   "at": 1798431018991,
    "id": "ilia-gruev"
   },
   "jayden lienou": {
-   "at": 1798359017749,
+   "at": 1798431018991,
    "id": "jayden-lienou"
   },
   "lucas perri": {
-   "at": 1798359017749,
+   "at": 1798431018991,
    "id": "lucas-perri"
   },
   "wilfried gnonto": {
-   "at": 1798359017749,
+   "at": 1798431018991,
    "id": "wilfried-gnonto"
   },
   "sebastiaan bornauw": {
-   "at": 1798359017749,
+   "at": 1798431018991,
    "id": "sebastiaan-bornauw"
   },
   "joel piroe": {
-   "at": 1798359017749,
+   "at": 1798431018991,
    "id": "joel-piroe"
   },
   "largie ramazani": {
-   "at": 1798359017749,
+   "at": 1798431018991,
    "id": "largie-ramazani"
   },
   "mateo joseph": {
-   "at": 1798359017749,
+   "at": 1798431018991,
    "id": "mateo-joseph"
   },
   "mika biereth": {
@@ -6404,7 +6392,7 @@
    "id": "mika-biereth"
   },
   "zaidu sanusi": {
-   "at": 1798359017749,
+   "at": 1798431018991,
    "id": "zaidu-sanusi"
   },
   "mo missanga": {
@@ -6412,19 +6400,19 @@
    "id": null
   },
   "georginio rutter": {
-   "at": 1798359017749,
+   "at": 1798431018991,
    "id": "georginio-rutter"
   },
   "bilal el khannouss": {
-   "at": 1798359017749,
+   "at": 1798431018991,
    "id": "bilal-el-khannouss"
   },
   "conor gallagher": {
-   "at": 1798359017749,
+   "at": 1798431018991,
    "id": "conor-gallagher"
   },
   "camilo duran": {
-   "at": 1798359017749,
+   "at": 1798431018991,
    "id": "camilo-duran"
   },
   "dion beljo": {
@@ -6432,7 +6420,7 @@
    "id": "dion-drena-beljo"
   },
   "prosper peter": {
-   "at": 1798359017749,
+   "at": 1798431018991,
    "id": "prosper-peter"
   },
   "adam pope": {
@@ -6456,19 +6444,19 @@
    "id": null
   },
   "wilson isidor": {
-   "at": 1798359017749,
+   "at": 1798431018991,
    "id": "wilson-isidor"
   },
   "jack rudoni": {
-   "at": 1798359017749,
+   "at": 1798431018991,
    "id": "jack-rudoni"
   },
   "sam chambers": {
-   "at": 1798359017749,
+   "at": 1798431018991,
    "id": "sam-chambers"
   },
   "dion drena beljo": {
-   "at": 1798359017749,
+   "at": 1798431018991,
    "id": "dion-drena-beljo"
   },
   "rewatch raphinha": {
@@ -6496,11 +6484,11 @@
    "id": null
   },
   "harry gray": {
-   "at": 1798359017749,
+   "at": 1798431018991,
    "id": "harry-gray"
   },
   "charlie crew": {
-   "at": 1798359017749,
+   "at": 1798431018991,
    "id": "charlie-crew"
   },
   "hristo stoichkov": {
@@ -6516,15 +6504,15 @@
    "id": null
   },
   "louis page": {
-   "at": 1798392099673,
+   "at": 1798431018991,
    "id": "louis-page"
   },
   "oscar gloukh": {
-   "at": 1798416605760,
+   "at": 1798431018991,
    "id": "oscar-gloukh"
   },
   "richarlison": {
-   "at": 1798416605760,
+   "at": 1798431018991,
    "id": "richarlison"
   },
   "exiled alejandro garnacho": {
@@ -6566,7 +6554,7 @@
    "auto": true,
    "status": "ok",
    "count": 2,
-   "lastOk": "2026-12-28T03:10:18.715Z",
+   "lastOk": "2026-12-28T04:10:18.991Z",
    "rating": 1,
    "change": 0,
    "judged": 0,
@@ -6581,7 +6569,7 @@
    "auto": true,
    "status": "ok",
    "count": 19,
-   "lastOk": "2026-12-28T03:10:18.715Z",
+   "lastOk": "2026-12-28T04:10:18.991Z",
    "rating": 0.85,
    "change": 0,
    "judged": 0,
@@ -6596,7 +6584,7 @@
    "auto": true,
    "status": "ok",
    "count": 15,
-   "lastOk": "2026-12-28T03:10:18.715Z",
+   "lastOk": "2026-12-28T04:10:18.991Z",
    "rating": 0.75,
    "change": 0,
    "judged": 0,
@@ -6611,7 +6599,7 @@
    "auto": true,
    "status": "ok",
    "count": 10,
-   "lastOk": "2026-12-28T03:10:18.715Z",
+   "lastOk": "2026-12-28T04:10:18.991Z",
    "rating": 0.5,
    "change": 0,
    "judged": 0,
@@ -6626,7 +6614,7 @@
    "auto": true,
    "status": "ok",
    "count": 90,
-   "lastOk": "2026-12-28T03:10:18.715Z",
+   "lastOk": "2026-12-28T04:10:18.991Z",
    "rating": 0.2652173913043478,
    "change": -3,
    "judged": 0,
@@ -6644,7 +6632,7 @@
    "auto": true,
    "status": "ok",
    "count": 114,
-   "lastOk": "2026-12-28T03:10:18.715Z",
+   "lastOk": "2026-12-28T04:10:18.991Z",
    "rating": 0.35,
    "change": 0,
    "judged": 0,
@@ -6659,7 +6647,7 @@
    "auto": true,
    "status": "ok",
    "count": 18,
-   "lastOk": "2026-12-28T03:10:18.715Z",
+   "lastOk": "2026-12-28T04:10:18.991Z",
    "rating": 0.9,
    "change": 0,
    "judged": 0,
@@ -6674,7 +6662,7 @@
    "auto": true,
    "status": "ok",
    "count": 3,
-   "lastOk": "2026-12-28T03:10:18.715Z",
+   "lastOk": "2026-12-28T04:10:18.991Z",
    "rating": 0.88,
    "change": 0,
    "judged": 0,
@@ -6689,7 +6677,7 @@
    "auto": true,
    "status": "ok",
    "count": 20,
-   "lastOk": "2026-12-28T03:10:18.715Z",
+   "lastOk": "2026-12-28T04:10:18.991Z",
    "rating": 0.85,
    "change": 0,
    "judged": 0,
@@ -6704,7 +6692,7 @@
    "auto": true,
    "status": "ok",
    "count": 25,
-   "lastOk": "2026-12-28T03:10:18.715Z",
+   "lastOk": "2026-12-28T04:10:18.991Z",
    "rating": 0.6,
    "change": 0,
    "judged": 0,
@@ -6719,7 +6707,7 @@
    "auto": true,
    "status": "ok",
    "count": 100,
-   "lastOk": "2026-12-28T03:10:18.715Z",
+   "lastOk": "2026-12-28T04:10:18.991Z",
    "rating": 0.9,
    "change": 0,
    "judged": 0,
@@ -6734,7 +6722,7 @@
    "auto": true,
    "status": "ok",
    "count": 1,
-   "lastOk": "2026-12-28T03:10:18.715Z",
+   "lastOk": "2026-12-28T04:10:18.991Z",
    "rating": 0.85,
    "change": 0,
    "judged": 0,
@@ -6749,7 +6737,7 @@
    "auto": true,
    "status": "ok",
    "count": 24,
-   "lastOk": "2026-12-28T03:10:18.715Z",
+   "lastOk": "2026-12-28T04:10:18.991Z",
    "rating": 0.9,
    "change": 0,
    "judged": 0,
@@ -6764,7 +6752,7 @@
    "auto": true,
    "status": "ok",
    "count": 10,
-   "lastOk": "2026-12-28T03:10:18.715Z",
+   "lastOk": "2026-12-28T04:10:18.991Z",
    "rating": 0.7,
    "change": 0,
    "judged": 0,
@@ -6779,7 +6767,7 @@
    "auto": true,
    "status": "ok",
    "count": 10,
-   "lastOk": "2026-12-28T03:10:18.715Z",
+   "lastOk": "2026-12-28T04:10:18.991Z",
    "rating": 0.8,
    "change": 0,
    "judged": 0,
@@ -6794,7 +6782,7 @@
    "auto": true,
    "status": "ok",
    "count": 100,
-   "lastOk": "2026-12-28T03:10:18.715Z",
+   "lastOk": "2026-12-28T04:10:18.991Z",
    "rating": 0.55,
    "change": 0,
    "judged": 0,
@@ -6809,7 +6797,7 @@
    "auto": true,
    "status": "ok",
    "count": 50,
-   "lastOk": "2026-12-28T03:10:18.715Z",
+   "lastOk": "2026-12-28T04:10:18.991Z",
    "rating": 0.6,
    "change": 0,
    "judged": 0,
@@ -7401,7 +7389,7 @@
    "active": false
   }
  },
- "detailsAt": 1798359017749,
+ "detailsAt": 1798431018991,
  "matchday": {
   "read": {
    "leeds|https://www.leedsunited.com/en/news/watch-daniel-farkes-pre-aston-villa-press-conference-now": {
@@ -7951,7 +7939,7 @@
     "tbc": false
    }
   ],
-  "fixturesAt": 1798427418715,
+  "fixturesAt": 1798431018991,
   "lastMatch": 1798296033635,
   "next": "2026-12-29T19:30:00.000ZHull City",
   "squad": [
@@ -8784,7 +8772,7 @@
    "19": "down",
    "20": "down"
   },
-  "at": 1798427418715,
+  "at": 1798431018991,
   "fixtures": [
    {
     "week": 1,
@@ -11569,7 +11557,7 @@
     "date": "2026-12-27T19:00:00.000Z"
    }
   },
-  "oddsAt": 1798427418715,
+  "oddsAt": 1798431018991,
   "played": {
    "ARS_COV": "2026-08-21T19:00:00.000Z",
    "HUL_MUN": "2026-08-22T11:30:00.000Z",
@@ -13452,7 +13440,7 @@
     "r": "L"
    }
   ],
-  "at": 1798427418715
+  "at": 1798431018991
  },
  "rivalsFixed": true,
  "verdicts": [],
