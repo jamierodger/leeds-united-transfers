@@ -651,7 +651,7 @@
   }
  ],
  "moves": [],
- "updated": "2026-12-29T20:42:25.376Z",
+ "updated": "2026-12-29T21:12:20.484Z",
  "seeded": false,
  "players": [
   {
@@ -787,7 +787,7 @@
      "2 original sources, strongest: Leicestershire Live"
     ]
    },
-   "heat": 1.09,
+   "heat": 1.08,
    "trend": "new",
    "days": [
     0,
@@ -856,7 +856,7 @@
      "2 original sources, strongest: Sports Mole"
     ]
    },
-   "heat": 0.92,
+   "heat": 0.91,
    "trend": "new",
    "days": [
     0,
@@ -925,7 +925,7 @@
      "Only opinion or pundit talk, so scored low"
     ]
    },
-   "heat": 0.81,
+   "heat": 0.8,
    "trend": "hotter",
    "days": [
     0,
@@ -1001,7 +1001,7 @@
      "The Athletic reports no plan for this to happen"
     ]
    },
-   "heat": 0.73,
+   "heat": 0.72,
    "trend": "new",
    "days": [
     0,
@@ -1029,70 +1029,6 @@
      "origin": "The Athletic",
      "date": "2026-12-27T14:00:00.000Z",
      "note": "This is about Jaka Bijol. The story says there is no plan for it to happen"
-    }
-   ]
-  },
-  {
-   "id": "ilia-gruev",
-   "name": "Ilia Gruev",
-   "done": null,
-   "dir": "out",
-   "no": 44,
-   "clubs": [],
-   "age": 26,
-   "nat": "Bulgarian",
-   "pos": "defensive midfielder",
-   "stats": {
-    "club": "Leeds United",
-    "apps": 78,
-    "goals": 1
-   },
-   "wiki": "https://en.wikipedia.org/wiki/Ilia_Gruev_(footballer%2C_born_2000)",
-   "verified": true,
-   "stage": "Contract talks",
-   "firm": [],
-   "cred": {
-    "score": 60,
-    "label": "Credible",
-    "why": [
-     "1 original source, strongest: Sky Sports"
-    ]
-   },
-   "heat": 0.46,
-   "trend": "colder",
-   "days": [
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    2,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0
-   ],
-   "first": "2026-12-22T13:51:00.000Z",
-   "last": "2026-12-22T16:00:00.000Z",
-   "reports": [
-    {
-     "title": "Leeds player free to talk to clubs abroad in January despite Farke being 'big admirer' - Sky Sports",
-     "url": "https://motleedsnews.com/transfers/sky-sports-share-ilia-gruev-transfer-update-as-daniel-farkes-admiration-revealed",
-     "source": "MOT Leeds News",
-     "origin": "Sky Sports",
-     "date": "2026-12-22T16:00:00.000Z",
-     "note": "This is about Ilia Gruev"
-    },
-    {
-     "title": "Premier League transfer news: What every club plans to do in 2027 January window",
-     "url": "https://www.skysports.com/football/news/13626605/premier-league-transfer-news-what-every-club-plans-to-do-in-2027-january-window",
-     "source": "Sky Sports",
-     "origin": "Sky Sports",
-     "date": "2026-12-22T13:51:00.000Z"
     }
    ]
   },
@@ -1186,6 +1122,70 @@
      "source": "Sports Mole",
      "origin": "Bild",
      "date": "2026-10-21T12:00:00.000Z"
+    }
+   ]
+  },
+  {
+   "id": "ilia-gruev",
+   "name": "Ilia Gruev",
+   "done": null,
+   "dir": "out",
+   "no": 44,
+   "clubs": [],
+   "age": 26,
+   "nat": "Bulgarian",
+   "pos": "defensive midfielder",
+   "stats": {
+    "club": "Leeds United",
+    "apps": 78,
+    "goals": 1
+   },
+   "wiki": "https://en.wikipedia.org/wiki/Ilia_Gruev_(footballer%2C_born_2000)",
+   "verified": true,
+   "stage": "Contract talks",
+   "firm": [],
+   "cred": {
+    "score": 60,
+    "label": "Credible",
+    "why": [
+     "1 original source, strongest: Sky Sports"
+    ]
+   },
+   "heat": 0.45,
+   "trend": "colder",
+   "days": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    2,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "first": "2026-12-22T13:51:00.000Z",
+   "last": "2026-12-22T16:00:00.000Z",
+   "reports": [
+    {
+     "title": "Leeds player free to talk to clubs abroad in January despite Farke being 'big admirer' - Sky Sports",
+     "url": "https://motleedsnews.com/transfers/sky-sports-share-ilia-gruev-transfer-update-as-daniel-farkes-admiration-revealed",
+     "source": "MOT Leeds News",
+     "origin": "Sky Sports",
+     "date": "2026-12-22T16:00:00.000Z",
+     "note": "This is about Ilia Gruev"
+    },
+    {
+     "title": "Premier League transfer news: What every club plans to do in 2027 January window",
+     "url": "https://www.skysports.com/football/news/13626605/premier-league-transfer-news-what-every-club-plans-to-do-in-2027-january-window",
+     "source": "Sky Sports",
+     "origin": "Sky Sports",
+     "date": "2026-12-22T13:51:00.000Z"
     }
    ]
   },
@@ -1383,76 +1383,6 @@
    ]
   },
   {
-   "id": "conor-gallagher",
-   "name": "Conor Gallagher",
-   "done": null,
-   "dir": "in",
-   "no": null,
-   "clubs": [
-    "Tottenham Hotspur"
-   ],
-   "age": 26,
-   "nat": "English",
-   "pos": "midfielder",
-   "stats": {
-    "club": "Tottenham Hotspur",
-    "apps": 28,
-    "goals": 2
-   },
-   "wiki": "https://en.wikipedia.org/wiki/Conor_Gallagher",
-   "verified": true,
-   "stage": "Interest",
-   "firm": [
-    "Tottenham Hotspur"
-   ],
-   "cred": {
-    "score": 23,
-    "label": "Long shot",
-    "why": [
-     "1 original source, strongest: TEAMtalk"
-    ]
-   },
-   "heat": 0.36,
-   "trend": "colder",
-   "days": [
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    1,
-    0,
-    1,
-    0,
-    0,
-    0,
-    0
-   ],
-   "first": "2026-12-23T14:03:22.000Z",
-   "last": "2026-12-25T15:00:00.000Z",
-   "reports": [
-    {
-     "title": "View: Leeds have got greenlight to sign 163 PL app ace after transfer kitty reveal",
-     "url": "https://motleedsnews.com/transfers/how-leeds-united-have-got-greenlight-for-conor-gallagher-after-transfer-kitty-reveal",
-     "source": "MOT Leeds News",
-     "origin": "TEAMtalk",
-     "date": "2026-12-25T15:00:00.000Z",
-     "note": "This is about Conor Gallagher",
-     "kind": "opinion"
-    },
-    {
-     "title": "Leeds kept updated about 'priceless' midfielder with representatives on alert - report",
-     "url": "https://motleedsnews.com/transfers/conor-gallagher-representatives-on-alert-as-contact-made-with-leeds-united",
-     "source": "MOT Leeds News",
-     "origin": "TEAMtalk",
-     "date": "2026-12-23T14:03:22.000Z",
-     "note": "This is about Conor Gallagher"
-    }
-   ]
-  },
-  {
    "id": "camilo-duran",
    "name": "Camilo Durán",
    "done": null,
@@ -1525,6 +1455,76 @@
      "source": "Sports Mole",
      "origin": "Sports Mole",
      "date": "2026-11-30T12:00:00.000Z"
+    }
+   ]
+  },
+  {
+   "id": "conor-gallagher",
+   "name": "Conor Gallagher",
+   "done": null,
+   "dir": "in",
+   "no": null,
+   "clubs": [
+    "Tottenham Hotspur"
+   ],
+   "age": 26,
+   "nat": "English",
+   "pos": "midfielder",
+   "stats": {
+    "club": "Tottenham Hotspur",
+    "apps": 28,
+    "goals": 2
+   },
+   "wiki": "https://en.wikipedia.org/wiki/Conor_Gallagher",
+   "verified": true,
+   "stage": "Interest",
+   "firm": [
+    "Tottenham Hotspur"
+   ],
+   "cred": {
+    "score": 23,
+    "label": "Long shot",
+    "why": [
+     "1 original source, strongest: TEAMtalk"
+    ]
+   },
+   "heat": 0.35,
+   "trend": "colder",
+   "days": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
+    1,
+    0,
+    0,
+    0,
+    0
+   ],
+   "first": "2026-12-23T14:03:22.000Z",
+   "last": "2026-12-25T15:00:00.000Z",
+   "reports": [
+    {
+     "title": "View: Leeds have got greenlight to sign 163 PL app ace after transfer kitty reveal",
+     "url": "https://motleedsnews.com/transfers/how-leeds-united-have-got-greenlight-for-conor-gallagher-after-transfer-kitty-reveal",
+     "source": "MOT Leeds News",
+     "origin": "TEAMtalk",
+     "date": "2026-12-25T15:00:00.000Z",
+     "note": "This is about Conor Gallagher",
+     "kind": "opinion"
+    },
+    {
+     "title": "Leeds kept updated about 'priceless' midfielder with representatives on alert - report",
+     "url": "https://motleedsnews.com/transfers/conor-gallagher-representatives-on-alert-as-contact-made-with-leeds-united",
+     "source": "MOT Leeds News",
+     "origin": "TEAMtalk",
+     "date": "2026-12-23T14:03:22.000Z",
+     "note": "This is about Conor Gallagher"
     }
    ]
   },
@@ -2294,6 +2294,14 @@
    "origin": "Daily Mail",
    "date": "2026-12-29T20:40:16.000Z",
    "category": "Premier League"
+  },
+  {
+   "title": "Mike Dean immediately reacts to Sorba Thomas controversy in Hull v Leeds",
+   "url": "https://motleedsnews.com/match/mike-dean-immediately-reacts-to-sorba-thomas-controversy-in-leeds-united-vs-hull",
+   "source": "MOT Leeds News",
+   "origin": "MOT Leeds News",
+   "date": "2026-12-29T20:28:09.000Z",
+   "category": "Matches"
   },
   {
    "title": "'Peach of a header!' - Elvedi makes it THREE for Leeds at Hull",
@@ -3488,14 +3496,6 @@
    "category": "Matches"
   },
   {
-   "title": "Leeds United can break new ground vs Aston Villa with Calvert-Lewin missing one thing from goals haul",
-   "url": "https://www.leeds-live.co.uk/sport/leeds-united/leeds-united-can-break-new-35095270",
-   "source": "Leeds Live",
-   "origin": "Leeds Live",
-   "date": "2026-12-25T09:00:00.000Z",
-   "category": "Matches"
-  },
-  {
    "title": "Leeds United 27-28 Home Kit Info Leaked",
    "url": "https://www.footyheadlines.com/1041303232/leeds-united-27-28-home-kit-info-leaked.html",
    "source": "Footy Headlines",
@@ -3530,7 +3530,7 @@
    "auto": true,
    "status": "ok",
    "count": 3,
-   "lastOk": "2026-12-29T20:42:25.376Z",
+   "lastOk": "2026-12-29T21:12:20.484Z",
    "rating": 1,
    "change": 0,
    "judged": 0,
@@ -3545,7 +3545,7 @@
    "auto": true,
    "status": "ok",
    "count": 19,
-   "lastOk": "2026-12-29T20:42:25.376Z",
+   "lastOk": "2026-12-29T21:12:20.484Z",
    "rating": 0.85,
    "change": 0,
    "judged": 0,
@@ -3560,7 +3560,7 @@
    "auto": true,
    "status": "ok",
    "count": 15,
-   "lastOk": "2026-12-29T20:42:25.376Z",
+   "lastOk": "2026-12-29T21:12:20.484Z",
    "rating": 0.75,
    "change": 0,
    "judged": 0,
@@ -3575,7 +3575,7 @@
    "auto": true,
    "status": "ok",
    "count": 10,
-   "lastOk": "2026-12-29T20:42:25.376Z",
+   "lastOk": "2026-12-29T21:12:20.484Z",
    "rating": 0.5,
    "change": 0,
    "judged": 0,
@@ -3590,7 +3590,7 @@
    "auto": true,
    "status": "ok",
    "count": 73,
-   "lastOk": "2026-12-29T20:42:25.376Z",
+   "lastOk": "2026-12-29T21:12:20.484Z",
    "rating": 0.24999999999999997,
    "change": -5,
    "judged": 0,
@@ -3607,8 +3607,8 @@
    "reliability": 0.35,
    "auto": true,
    "status": "ok",
-   "count": 132,
-   "lastOk": "2026-12-29T20:42:25.376Z",
+   "count": 134,
+   "lastOk": "2026-12-29T21:12:20.484Z",
    "rating": 0.35,
    "change": 0,
    "judged": 0,
@@ -3623,7 +3623,7 @@
    "auto": true,
    "status": "ok",
    "count": 17,
-   "lastOk": "2026-12-29T20:42:25.376Z",
+   "lastOk": "2026-12-29T21:12:20.484Z",
    "rating": 0.9,
    "change": 0,
    "judged": 0,
@@ -3638,7 +3638,7 @@
    "auto": true,
    "status": "ok",
    "count": 5,
-   "lastOk": "2026-12-29T20:42:25.376Z",
+   "lastOk": "2026-12-29T21:12:20.484Z",
    "rating": 0.88,
    "change": 0,
    "judged": 0,
@@ -3653,7 +3653,7 @@
    "auto": true,
    "status": "ok",
    "count": 20,
-   "lastOk": "2026-12-29T20:42:25.376Z",
+   "lastOk": "2026-12-29T21:12:20.484Z",
    "rating": 0.85,
    "change": 0,
    "judged": 0,
@@ -3668,7 +3668,7 @@
    "auto": true,
    "status": "ok",
    "count": 25,
-   "lastOk": "2026-12-29T20:42:25.376Z",
+   "lastOk": "2026-12-29T21:12:20.484Z",
    "rating": 0.6,
    "change": 0,
    "judged": 0,
@@ -3683,7 +3683,7 @@
    "auto": true,
    "status": "ok",
    "count": 100,
-   "lastOk": "2026-12-29T20:42:25.376Z",
+   "lastOk": "2026-12-29T21:12:20.484Z",
    "rating": 0.9,
    "change": 0,
    "judged": 0,
@@ -3698,7 +3698,7 @@
    "auto": true,
    "status": "ok",
    "count": 3,
-   "lastOk": "2026-12-29T20:42:25.376Z",
+   "lastOk": "2026-12-29T21:12:20.484Z",
    "rating": 0.85,
    "change": 0,
    "judged": 0,
@@ -3713,7 +3713,7 @@
    "auto": true,
    "status": "ok",
    "count": 23,
-   "lastOk": "2026-12-29T20:42:25.376Z",
+   "lastOk": "2026-12-29T21:12:20.484Z",
    "rating": 0.9,
    "change": 0,
    "judged": 0,
@@ -3728,7 +3728,7 @@
    "auto": true,
    "status": "ok",
    "count": 10,
-   "lastOk": "2026-12-29T20:42:25.376Z",
+   "lastOk": "2026-12-29T21:12:20.484Z",
    "rating": 0.7,
    "change": 0,
    "judged": 0,
@@ -3743,7 +3743,7 @@
    "auto": true,
    "status": "ok",
    "count": 10,
-   "lastOk": "2026-12-29T20:42:25.376Z",
+   "lastOk": "2026-12-29T21:12:20.484Z",
    "rating": 0.8,
    "change": 0,
    "judged": 0,
@@ -3758,7 +3758,7 @@
    "auto": true,
    "status": "ok",
    "count": 100,
-   "lastOk": "2026-12-29T20:42:25.376Z",
+   "lastOk": "2026-12-29T21:12:20.484Z",
    "rating": 0.55,
    "change": 0,
    "judged": 0,
@@ -3773,7 +3773,7 @@
    "auto": true,
    "status": "ok",
    "count": 50,
-   "lastOk": "2026-12-29T20:42:25.376Z",
+   "lastOk": "2026-12-29T21:12:20.484Z",
    "rating": 0.6,
    "change": 0,
    "judged": 0,
@@ -3788,7 +3788,7 @@
    "auto": true,
    "status": "ok",
    "count": 3,
-   "lastOk": "2026-12-29T20:42:25.376Z",
+   "lastOk": "2026-12-29T21:12:20.484Z",
    "rating": 0.75,
    "change": 0,
    "judged": 0,
@@ -3877,7 +3877,8 @@
      },
      {
       "name": "Nico Elvedi",
-      "no": 30
+      "no": 30,
+      "off": "79"
      },
      {
       "name": "Jayden Bogle",
@@ -3889,11 +3890,13 @@
      },
      {
       "name": "Ao Tanaka",
-      "no": 22
+      "no": 22,
+      "off": "61"
      },
      {
       "name": "James Justin",
-      "no": 24
+      "no": 24,
+      "off": "67"
      },
      {
       "name": "Sean Longstaff",
@@ -3901,42 +3904,50 @@
      },
      {
       "name": "Noah Okafor",
-      "no": 19
+      "no": 19,
+      "off": "61"
      },
      {
       "name": "Dominic Calvert-Lewin",
-      "no": 9
+      "no": 9,
+      "off": "67"
      }
     ],
-    "on": [],
-    "unused": [
+    "on": [
      {
       "name": "Gabriel Gudmundsson",
-      "no": 3
+      "no": 3,
+      "on": "67"
      },
+     {
+      "name": "Harry Wilson",
+      "no": 10,
+      "on": "61"
+     },
+     {
+      "name": "Lukas Nmecha",
+      "no": 14,
+      "on": "67"
+     },
+     {
+      "name": "Jaka Bijol",
+      "no": 15,
+      "on": "79"
+     },
+     {
+      "name": "Anton Stach",
+      "no": 18,
+      "on": "61"
+     }
+    ],
+    "unused": [
      {
       "name": "Daniel James",
       "no": 7
      },
      {
-      "name": "Harry Wilson",
-      "no": 10
-     },
-     {
-      "name": "Lukas Nmecha",
-      "no": 14
-     },
-     {
-      "name": "Jaka Bijol",
-      "no": 15
-     },
-     {
       "name": "Michael Zetterer",
       "no": 16
-     },
-     {
-      "name": "Anton Stach",
-      "no": 18
      },
      {
       "name": "Melvin Bard",
@@ -3996,7 +4007,8 @@
       },
       {
        "name": "John Egan",
-       "no": 15
+       "no": 15,
+       "off": "69"
       },
       {
        "name": "Paddy McNair",
@@ -4017,11 +4029,13 @@
       },
       {
        "name": "Mohamed Belloumi",
-       "no": 10
+       "no": 10,
+       "off": "58"
       },
       {
        "name": "Joe Gelhardt",
-       "no": 11
+       "no": 11,
+       "off": "76"
       },
       {
        "name": "Ilyas Ansah",
@@ -4045,11 +4059,13 @@
       },
       {
        "name": "Jens Hjertø-Dahl",
-       "no": 14
+       "no": 14,
+       "on": "58"
       },
       {
        "name": "Lucas Herrington",
-       "no": 22
+       "no": 22,
+       "on": "69"
       },
       {
        "name": "Abdülkadir Ömür",
@@ -4057,7 +4073,8 @@
       },
       {
        "name": "Christos Mouzakitis",
-       "no": 36
+       "no": 36,
+       "on": "76"
       },
       {
        "name": "Mohamed-Ali Cho",
@@ -4106,7 +4123,8 @@
       },
       {
        "name": "Nico Elvedi",
-       "no": 30
+       "no": 30,
+       "off": "79"
       },
       {
        "name": "Jayden Bogle",
@@ -4118,11 +4136,13 @@
       },
       {
        "name": "Ao Tanaka",
-       "no": 22
+       "no": 22,
+       "off": "61"
       },
       {
        "name": "James Justin",
-       "no": 24
+       "no": 24,
+       "off": "67"
       },
       {
        "name": "Sean Longstaff",
@@ -4130,42 +4150,50 @@
       },
       {
        "name": "Noah Okafor",
-       "no": 19
+       "no": 19,
+       "off": "61"
       },
       {
        "name": "Dominic Calvert-Lewin",
-       "no": 9
+       "no": 9,
+       "off": "67"
       }
      ],
-     "on": [],
-     "unused": [
+     "on": [
       {
        "name": "Gabriel Gudmundsson",
-       "no": 3
+       "no": 3,
+       "on": "67"
       },
+      {
+       "name": "Harry Wilson",
+       "no": 10,
+       "on": "61"
+      },
+      {
+       "name": "Lukas Nmecha",
+       "no": 14,
+       "on": "67"
+      },
+      {
+       "name": "Jaka Bijol",
+       "no": 15,
+       "on": "79"
+      },
+      {
+       "name": "Anton Stach",
+       "no": 18,
+       "on": "61"
+      }
+     ],
+     "unused": [
       {
        "name": "Daniel James",
        "no": 7
       },
       {
-       "name": "Harry Wilson",
-       "no": 10
-      },
-      {
-       "name": "Lukas Nmecha",
-       "no": 14
-      },
-      {
-       "name": "Jaka Bijol",
-       "no": 15
-      },
-      {
        "name": "Michael Zetterer",
        "no": 16
-      },
-      {
-       "name": "Anton Stach",
-       "no": 18
       },
       {
        "name": "Melvin Bard",
@@ -4225,7 +4253,8 @@
        },
        {
         "name": "John Egan",
-        "no": 15
+        "no": 15,
+        "off": "69"
        },
        {
         "name": "Paddy McNair",
@@ -4246,11 +4275,13 @@
        },
        {
         "name": "Mohamed Belloumi",
-        "no": 10
+        "no": 10,
+        "off": "58"
        },
        {
         "name": "Joe Gelhardt",
-        "no": 11
+        "no": 11,
+        "off": "76"
        },
        {
         "name": "Ilyas Ansah",
@@ -4274,11 +4305,13 @@
        },
        {
         "name": "Jens Hjertø-Dahl",
-        "no": 14
+        "no": 14,
+        "on": "58"
        },
        {
         "name": "Lucas Herrington",
-        "no": 22
+        "no": 22,
+        "on": "69"
        },
        {
         "name": "Abdülkadir Ömür",
@@ -4286,7 +4319,8 @@
        },
        {
         "name": "Christos Mouzakitis",
-        "no": 36
+        "no": 36,
+        "on": "76"
        },
        {
         "name": "Mohamed-Ali Cho",
@@ -4797,7 +4831,7 @@
     }
    ]
   },
-  "checked": "2026-12-29T20:42:25.376Z",
+  "checked": "2026-12-29T21:12:20.484Z",
   "tvAt": "2026-12-29T17:44:32.399Z",
   "officials": {
    "referee": "Tom Bramall",
@@ -4840,7 +4874,8 @@
      },
      {
       "name": "Nico Elvedi",
-      "no": 30
+      "no": 30,
+      "off": "79"
      },
      {
       "name": "Jayden Bogle",
@@ -4852,11 +4887,13 @@
      },
      {
       "name": "Ao Tanaka",
-      "no": 22
+      "no": 22,
+      "off": "61"
      },
      {
       "name": "James Justin",
-      "no": 24
+      "no": 24,
+      "off": "67"
      },
      {
       "name": "Sean Longstaff",
@@ -4864,42 +4901,50 @@
      },
      {
       "name": "Noah Okafor",
-      "no": 19
+      "no": 19,
+      "off": "61"
      },
      {
       "name": "Dominic Calvert-Lewin",
-      "no": 9
+      "no": 9,
+      "off": "67"
      }
     ],
-    "on": [],
-    "unused": [
+    "on": [
      {
       "name": "Gabriel Gudmundsson",
-      "no": 3
+      "no": 3,
+      "on": "67"
      },
+     {
+      "name": "Harry Wilson",
+      "no": 10,
+      "on": "61"
+     },
+     {
+      "name": "Lukas Nmecha",
+      "no": 14,
+      "on": "67"
+     },
+     {
+      "name": "Jaka Bijol",
+      "no": 15,
+      "on": "79"
+     },
+     {
+      "name": "Anton Stach",
+      "no": 18,
+      "on": "61"
+     }
+    ],
+    "unused": [
      {
       "name": "Daniel James",
       "no": 7
      },
      {
-      "name": "Harry Wilson",
-      "no": 10
-     },
-     {
-      "name": "Lukas Nmecha",
-      "no": 14
-     },
-     {
-      "name": "Jaka Bijol",
-      "no": 15
-     },
-     {
       "name": "Michael Zetterer",
       "no": 16
-     },
-     {
-      "name": "Anton Stach",
-      "no": 18
      },
      {
       "name": "Melvin Bard",
@@ -4959,7 +5004,8 @@
       },
       {
        "name": "John Egan",
-       "no": 15
+       "no": 15,
+       "off": "69"
       },
       {
        "name": "Paddy McNair",
@@ -4980,11 +5026,13 @@
       },
       {
        "name": "Mohamed Belloumi",
-       "no": 10
+       "no": 10,
+       "off": "58"
       },
       {
        "name": "Joe Gelhardt",
-       "no": 11
+       "no": 11,
+       "off": "76"
       },
       {
        "name": "Ilyas Ansah",
@@ -5008,11 +5056,13 @@
       },
       {
        "name": "Jens Hjertø-Dahl",
-       "no": 14
+       "no": 14,
+       "on": "58"
       },
       {
        "name": "Lucas Herrington",
-       "no": 22
+       "no": 22,
+       "on": "69"
       },
       {
        "name": "Abdülkadir Ömür",
@@ -5020,7 +5070,8 @@
       },
       {
        "name": "Christos Mouzakitis",
-       "no": 36
+       "no": 36,
+       "on": "76"
       },
       {
        "name": "Mohamed-Ali Cho",
@@ -5903,7 +5954,7 @@
     ]
    }
   ],
-  "at": "2026-12-29T20:42:25.376Z",
+  "at": "2026-12-29T21:12:20.484Z",
   "week": {
    "no": 18,
    "matches": [
@@ -6027,7 +6078,7 @@
     26,
     53
    ],
-   "at": "2026-12-29T20:42:25.376Z"
+   "at": "2026-12-29T21:12:20.484Z"
   }
  },
  "season": {
@@ -6569,7 +6620,7 @@
     "until": "8 January 2027"
    }
   ],
-  "at": "2026-12-29T20:42:25.376Z"
+  "at": "2026-12-29T21:12:20.484Z"
  },
  "window": {
   "name": "January 2027",

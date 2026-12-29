@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T20:42:25.376Z",
+ "updated": "2026-12-29T21:12:20.484Z",
  "reports": [
   {
    "title": "Premier League transfer news: What every club plans to do in 2027 January window",
@@ -6430,6 +6430,18 @@
    "kind": "report",
    "opinion": false,
    "players": []
+  },
+  {
+   "title": "Mike Dean immediately reacts to Sorba Thomas controversy in Hull v Leeds",
+   "url": "https://motleedsnews.com/match/mike-dean-immediately-reacts-to-sorba-thomas-controversy-in-leeds-united-vs-hull",
+   "source": "MOT Leeds News",
+   "date": "2026-12-29T20:28:09.000Z",
+   "category": "Matches",
+   "unsure": false,
+   "origin": "MOT Leeds News",
+   "kind": "opinion",
+   "opinion": true,
+   "players": []
   }
  ],
  "players": {
@@ -7485,7 +7497,7 @@
    "auto": true,
    "status": "ok",
    "count": 3,
-   "lastOk": "2026-12-29T20:42:25.376Z",
+   "lastOk": "2026-12-29T21:12:20.484Z",
    "rating": 1,
    "change": 0,
    "judged": 0,
@@ -7500,7 +7512,7 @@
    "auto": true,
    "status": "ok",
    "count": 19,
-   "lastOk": "2026-12-29T20:42:25.376Z",
+   "lastOk": "2026-12-29T21:12:20.484Z",
    "rating": 0.85,
    "change": 0,
    "judged": 0,
@@ -7515,7 +7527,7 @@
    "auto": true,
    "status": "ok",
    "count": 15,
-   "lastOk": "2026-12-29T20:42:25.376Z",
+   "lastOk": "2026-12-29T21:12:20.484Z",
    "rating": 0.75,
    "change": 0,
    "judged": 0,
@@ -7530,7 +7542,7 @@
    "auto": true,
    "status": "ok",
    "count": 10,
-   "lastOk": "2026-12-29T20:42:25.376Z",
+   "lastOk": "2026-12-29T21:12:20.484Z",
    "rating": 0.5,
    "change": 0,
    "judged": 0,
@@ -7545,7 +7557,7 @@
    "auto": true,
    "status": "ok",
    "count": 73,
-   "lastOk": "2026-12-29T20:42:25.376Z",
+   "lastOk": "2026-12-29T21:12:20.484Z",
    "rating": 0.24999999999999997,
    "change": -5,
    "judged": 0,
@@ -7562,8 +7574,8 @@
    "reliability": 0.35,
    "auto": true,
    "status": "ok",
-   "count": 132,
-   "lastOk": "2026-12-29T20:42:25.376Z",
+   "count": 134,
+   "lastOk": "2026-12-29T21:12:20.484Z",
    "rating": 0.35,
    "change": 0,
    "judged": 0,
@@ -7578,7 +7590,7 @@
    "auto": true,
    "status": "ok",
    "count": 17,
-   "lastOk": "2026-12-29T20:42:25.376Z",
+   "lastOk": "2026-12-29T21:12:20.484Z",
    "rating": 0.9,
    "change": 0,
    "judged": 0,
@@ -7593,7 +7605,7 @@
    "auto": true,
    "status": "ok",
    "count": 5,
-   "lastOk": "2026-12-29T20:42:25.376Z",
+   "lastOk": "2026-12-29T21:12:20.484Z",
    "rating": 0.88,
    "change": 0,
    "judged": 0,
@@ -7608,7 +7620,7 @@
    "auto": true,
    "status": "ok",
    "count": 20,
-   "lastOk": "2026-12-29T20:42:25.376Z",
+   "lastOk": "2026-12-29T21:12:20.484Z",
    "rating": 0.85,
    "change": 0,
    "judged": 0,
@@ -7623,7 +7635,7 @@
    "auto": true,
    "status": "ok",
    "count": 25,
-   "lastOk": "2026-12-29T20:42:25.376Z",
+   "lastOk": "2026-12-29T21:12:20.484Z",
    "rating": 0.6,
    "change": 0,
    "judged": 0,
@@ -7638,7 +7650,7 @@
    "auto": true,
    "status": "ok",
    "count": 100,
-   "lastOk": "2026-12-29T20:42:25.376Z",
+   "lastOk": "2026-12-29T21:12:20.484Z",
    "rating": 0.9,
    "change": 0,
    "judged": 0,
@@ -7653,7 +7665,7 @@
    "auto": true,
    "status": "ok",
    "count": 3,
-   "lastOk": "2026-12-29T20:42:25.376Z",
+   "lastOk": "2026-12-29T21:12:20.484Z",
    "rating": 0.85,
    "change": 0,
    "judged": 0,
@@ -7668,7 +7680,7 @@
    "auto": true,
    "status": "ok",
    "count": 23,
-   "lastOk": "2026-12-29T20:42:25.376Z",
+   "lastOk": "2026-12-29T21:12:20.484Z",
    "rating": 0.9,
    "change": 0,
    "judged": 0,
@@ -7683,7 +7695,7 @@
    "auto": true,
    "status": "ok",
    "count": 10,
-   "lastOk": "2026-12-29T20:42:25.376Z",
+   "lastOk": "2026-12-29T21:12:20.484Z",
    "rating": 0.7,
    "change": 0,
    "judged": 0,
@@ -7698,7 +7710,7 @@
    "auto": true,
    "status": "ok",
    "count": 10,
-   "lastOk": "2026-12-29T20:42:25.376Z",
+   "lastOk": "2026-12-29T21:12:20.484Z",
    "rating": 0.8,
    "change": 0,
    "judged": 0,
@@ -7713,7 +7725,7 @@
    "auto": true,
    "status": "ok",
    "count": 100,
-   "lastOk": "2026-12-29T20:42:25.376Z",
+   "lastOk": "2026-12-29T21:12:20.484Z",
    "rating": 0.55,
    "change": 0,
    "judged": 0,
@@ -7728,7 +7740,7 @@
    "auto": true,
    "status": "ok",
    "count": 50,
-   "lastOk": "2026-12-29T20:42:25.376Z",
+   "lastOk": "2026-12-29T21:12:20.484Z",
    "rating": 0.6,
    "change": 0,
    "judged": 0,
@@ -7743,7 +7755,7 @@
    "auto": true,
    "status": "ok",
    "count": 3,
-   "lastOk": "2026-12-29T20:42:25.376Z",
+   "lastOk": "2026-12-29T21:12:20.484Z",
    "rating": 0.75,
    "change": 0,
    "judged": 0,
@@ -9561,7 +9573,7 @@
     "tbc": false
    }
   ],
-  "fixturesAt": 1798576945376,
+  "fixturesAt": 1798578740484,
   "lastMatch": 1798296033635,
   "next": "2026-12-29T19:30:00.000ZHull City",
   "squad": [
@@ -9857,7 +9869,7 @@
     }
    },
    "2026-12-29-hull-city": {
-    "at": 1798576945376,
+    "at": 1798578740484,
     "final": false,
     "date": "2026-12-29T19:30:00.000Z",
     "by": [
@@ -9880,7 +9892,8 @@
       },
       {
        "name": "Nico Elvedi",
-       "no": 30
+       "no": 30,
+       "off": "79"
       },
       {
        "name": "Jayden Bogle",
@@ -9892,11 +9905,13 @@
       },
       {
        "name": "Ao Tanaka",
-       "no": 22
+       "no": 22,
+       "off": "61"
       },
       {
        "name": "James Justin",
-       "no": 24
+       "no": 24,
+       "off": "67"
       },
       {
        "name": "Sean Longstaff",
@@ -9904,17 +9919,20 @@
       },
       {
        "name": "Noah Okafor",
-       "no": 19
+       "no": 19,
+       "off": "61"
       },
       {
        "name": "Dominic Calvert-Lewin",
-       "no": 9
+       "no": 9,
+       "off": "67"
       }
      ],
      "subs": [
       {
        "name": "Gabriel Gudmundsson",
-       "no": 3
+       "no": 3,
+       "on": "67"
       },
       {
        "name": "Daniel James",
@@ -9922,15 +9940,18 @@
       },
       {
        "name": "Harry Wilson",
-       "no": 10
+       "no": 10,
+       "on": "61"
       },
       {
        "name": "Lukas Nmecha",
-       "no": 14
+       "no": 14,
+       "on": "67"
       },
       {
        "name": "Jaka Bijol",
-       "no": 15
+       "no": 15,
+       "on": "79"
       },
       {
        "name": "Michael Zetterer",
@@ -9938,7 +9959,8 @@
       },
       {
        "name": "Anton Stach",
-       "no": 18
+       "no": 18,
+       "on": "61"
       },
       {
        "name": "Melvin Bard",
@@ -9966,7 +9988,8 @@
       },
       {
        "name": "John Egan",
-       "no": 15
+       "no": 15,
+       "off": "69"
       },
       {
        "name": "Paddy McNair",
@@ -9987,11 +10010,13 @@
       },
       {
        "name": "Mohamed Belloumi",
-       "no": 10
+       "no": 10,
+       "off": "58"
       },
       {
        "name": "Joe Gelhardt",
-       "no": 11
+       "no": 11,
+       "off": "76"
       },
       {
        "name": "Ilyas Ansah",
@@ -10015,11 +10040,13 @@
       },
       {
        "name": "Jens Hjertø-Dahl",
-       "no": 14
+       "no": 14,
+       "on": "58"
       },
       {
        "name": "Lucas Herrington",
-       "no": 22
+       "no": 22,
+       "on": "69"
       },
       {
        "name": "Abdülkadir Ömür",
@@ -10027,7 +10054,8 @@
       },
       {
        "name": "Christos Mouzakitis",
-       "no": 36
+       "no": 36,
+       "on": "76"
       },
       {
        "name": "Mohamed-Ali Cho",
@@ -10823,7 +10851,7 @@
    "19": "down",
    "20": "down"
   },
-  "at": 1798576945376,
+  "at": 1798578740484,
   "fixtures": [
    {
     "week": 1,
@@ -13608,7 +13636,7 @@
     "date": "2026-12-30T20:15:00.000Z"
    }
   },
-  "oddsAt": 1798576945376,
+  "oddsAt": 1798578740484,
   "played": {
    "ARS_COV": "2026-08-21T19:00:00.000Z",
    "HUL_MUN": "2026-08-22T11:30:00.000Z",
@@ -15511,7 +15539,7 @@
     "r": "L"
    }
   ],
-  "at": 1798576945376
+  "at": 1798578740484
  },
  "rivalsFixed": true,
  "verdicts": [],
@@ -15602,7 +15630,7 @@
   "var": "Constantine Hatzidakis",
   "by": "Premier League",
   "url": "https://www.premierleague.com/en/news/4790704/premier-league-referee-appointments-matchweek-18-officials",
-  "at": 1798557017554
+  "at": 1798578740484
  },
  "roundupsFixed": true,
  "instagram": {
@@ -16327,6 +16355,6 @@
    "Liverpool": "UC9LQwHZoucFT94I2h6JOcjw",
    "Ipswich": "UCjNwxJec96lMWgCXjEDhXgQ"
   },
-  "at": 1798576945376
+  "at": 1798578740484
  }
 }
