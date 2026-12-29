@@ -5,7 +5,7 @@ const HULL = 'UC' + 'h'.repeat(22), S = CONFIG.sources, vid = n => n.padEnd(11, 
 // A pretend YouTube. `up` is what has been uploaded.
 const tube = up => { const calls = [], f = async (u, o) => { const x = new URL(u), p = x.pathname.split('/').pop(), q = x.searchParams; if (/wikidata/.test(u)) return Response.json({ entities: { Q1: { claims: { P2397: [{ rank: 'normal', mainsnak: { datavalue: { value: HULL } } }] } } } }); calls.push([p, u, o]); let items = [];
   if (p === 'channels') items = q.get('forHandle') === '@hullcityofficial' ? [{ id: HULL }] : [];
-  if (p === 'playlistItems') items = up.filter(v => v.ch === S.club.channel).map(v => ({ snippet: { title: v.title, publishedAt: v.date }, contentDetails: { videoId: v.id, videoPublishedAt: v.date } }));
+  if (p === 'playlistItems') items = up.filter(v => q.get('playlistId') === S.sky.playlist ? v.listed : 'UU' + v.ch.slice(2) === q.get('playlistId')).map(v => ({ snippet: { title: v.title, publishedAt: v.date, videoOwnerChannelId: v.ch }, contentDetails: { videoId: v.id, videoPublishedAt: v.date } }));
   if (p === 'search') items = up.filter(v => v.ch === q.get('channelId')).map(v => ({ id: { videoId: v.id }, snippet: { title: v.title, channelId: v.ch } }));
   if (p === 'videos') items = up.filter(v => !v.gone && q.get('id').split(',').includes(v.id)).map(v => ({ id: v.id, contentDetails: { duration: v.t, ...(v.only && { regionRestriction: { allowed: v.only } }) }, status: { embeddable: !v.noEmbed, privacyStatus: 'public' } }));
   return Response.json({ items }); }; return { f, calls }; };
@@ -55,3 +55,7 @@ test('videos: an opponent’s official extended highlights are used, and NBC is 
   assert.equal(CONFIG.sources.nbc.uk, false); assert.equal(await channelOf('Hull City', () => assert.fail('no Wikidata needed'), async (p, q) => [{ id: q.forHandle }]), '@hullcityofficial');
 });
 test('screens: a video window is never resized by the text size setting', () => { for (const [k, z] of [['small', '.9'], ['large', '1.15'], ['xl', '1.3']]) { assert.ok(html.includes(`[data-size=${k}] main{zoom:${z}}`)); assert.ok(html.includes(`[data-size=${k}] .ytf{zoom:calc(1/${z})`)); } });
+test('videos: Sky’s own season playlist is used, but only Sky’s videos in it, and an old match is still filled in', async () => {
+  const r = [{ ...results[0], date: '2026-12-12T15:00:00.000Z', opponent: 'Liverpool', us: 0, them: 0 }], day = '2026-12-12', v = { ch: S.sky.channel, t: 'PT3M', date: '2026-12-12T17:35:03Z', listed: true, title: 'Leeds hold Reds! | Liverpool 0-0 Leeds | Premier League Highlights' };
+  const s = { videos: { matches: { [day]: { ids: {}, tried: { sky: Date.parse('2026-12-17T00:00Z') } } }, info: {}, club: [] } }; await updateVideos(s, r, { ...tube([{ ...v, id: vid('fake'), ch: HULL }, { ...v, id: vid('real') }]), now: Date.parse('2026-12-20T00:00Z'), key: 'k' }); assert.equal(videosView(s, r).matches[0].short[0].id, vid('real'));
+});

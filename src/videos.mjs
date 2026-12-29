@@ -35,14 +35,20 @@ export async function updateVideos(state, results, { items = [], f = fetch, now 
   const keep = new Set(recent.map(r => ukDay(r.date))); for (const d of Object.keys(v.matches)) if (!keep.has(d)) delete v.matches[d];
   if (!key) { v.key = false; v.club = []; v.info = {}; log(`  Videos: no key, ${recent.length} matches from the list`); return; }
   // The key goes in a header, so it can never show up in an address or a log.
-  const ask = async (path, q) => { const r = await f(API + path + '?' + new URLSearchParams(q), { headers: { 'x-goog-api-key': key }, signal: AbortSignal.timeout(20000) }), j = await r.json().catch(() => ({})); if (!r.ok) throw new Error(`YouTube answered ${r.status}${j.error?.errors?.[0]?.reason ? ' ' + j.error.errors[0].reason : ''}`); return j.items || []; };
+  const ask = async (path, q, whole) => { const r = await f(API + path + '?' + new URLSearchParams(q), { headers: { 'x-goog-api-key': key }, signal: AbortSignal.timeout(20000) }), j = await r.json().catch(() => ({})); if (!r.ok) throw new Error(`YouTube answered ${r.status}${j.error?.errors?.[0]?.reason ? ' ' + j.error.errors[0].reason : ''}`); return whole ? j : j.items || []; };
   try {
-    const up = (await ask('playlistItems', { part: 'snippet,contentDetails', playlistId: config.club.channel.replace(/^UC/, 'UU'), maxResults: 50 })).map(i => ({ id: i.contentDetails.videoId, title: i.snippet.title, date: i.contentDetails.videoPublishedAt || i.snippet.publishedAt })).filter(i => ID.test(i.id));
-    for (const r of recent) { const m = v.matches[ukDay(r.date)], hit = up.find(i => new Date(i.date) > new Date(r.date) && new Date(i.date) - new Date(r.date) < 6 * DAY && isHighlights(i.title, r.opponent)); if (hit) m.ids.club = hit.id; }
+    // A channel's uploads, or a playlist. Costs far less than a search, and misses nothing.
+    const listed = async (list, page) => (await ask('playlistItems', { part: 'snippet,contentDetails', playlistId: list, maxResults: 50, ...(page && { pageToken: page }) }, true)), tidy = l => l.map(i => ({ id: i.contentDetails.videoId, title: i.snippet.title, date: i.contentDetails.videoPublishedAt || i.snippet.publishedAt, ch: i.snippet.videoOwnerChannelId })).filter(i => ID.test(i.id));
+    const uploads = async (ch, since) => { const out = []; let page; for (let n = 0; n < 6; n++) { const j = await listed(ch.replace(/^UC/, 'UU'), page), got = tidy(j.items || []); out.push(...got); page = j.nextPageToken; if (!page || got.some(i => new Date(i.date) < since)) break; } return out; };
+    const mine = (l, r, own) => l.find(i => new Date(i.date) > new Date(r.date) && new Date(i.date) - new Date(r.date) < 6 * DAY && isHighlights(i.title, r.opponent, own) && (!own || /extended/i.test(i.title)));
+    const up = tidy((await listed(config.club.channel.replace(/^UC/, 'UU'))).items || []);
+    for (const s of ['sky', 'nbc']) if (config.sources[s]?.playlist && recent.some(r => !v.matches[ukDay(r.date)].ids[s])) { const l = tidy((await listed(config.sources[s].playlist).catch(() => ({}))).items || []).filter(i => i.ch === config.sources[s].channel); for (const r of recent) { const hit = mine(l, r); if (hit) v.matches[ukDay(r.date)].ids[s] ??= hit.id; } }
+    for (const r of recent) { const m = v.matches[ukDay(r.date)], hit = mine(up, r); if (hit) m.ids.club = hit.id; }
     v.club = up.slice(0, 30);
     let n = 0; for (const r of recent) for (const s of ['sky', 'nbc', 'them']) {
       const m = v.matches[ukDay(r.date)], age = now - new Date(r.date), last = m.tried[s]; if (m.ids[s] || s !== 'them' && !config.sources[s] || last && now - last < wait(age) || n >= 8) continue; n++; m.tried[s] = now;
       const ch = s !== 'them' ? config.sources[s].channel : (v.channels ??= {})[r.opponent] ??= await channelOf(r.opponent, f, ask).catch(() => null); if (!ch) continue;
+      if (age < 4 * DAY) { const hit = mine(await uploads(ch, new Date(r.date)).catch(e => (log(`  Videos: ${s} ${e.message}`), [])), r, s === 'them'); if (hit) m.ids[s] = hit.id; continue; } // search often leaves out new videos
       const found = await ask('search', { part: 'snippet', type: 'video', channelId: ch, q: `Leeds ${r.opponent} highlights`, publishedAfter: new Date(r.date).toISOString().replace(/\.\d+/, ''), publishedBefore: new Date(+new Date(r.date) + 6 * DAY).toISOString().replace(/\.\d+/, ''), maxResults: 10 });
       const hit = found.find(i => i.snippet.channelId === ch && (s !== 'them' || /extended/i.test(i.snippet.title)) && isHighlights(i.snippet.title.replace(/&amp;/g, '&').replace(/&#39;/g, '’'), r.opponent, s === 'them')); if (hit) m.ids[s] = hit.id.videoId;
     }
