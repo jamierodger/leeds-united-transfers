@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T11:10:19.392Z",
+ "updated": "2026-12-29T12:10:20.442Z",
  "reports": [
   {
    "title": "Premier League transfer news: What every club plans to do in 2027 January window",
@@ -6111,6 +6111,55 @@
    "opinion": false,
    "players": [],
    "ai": 1
+  },
+  {
+   "title": "Ethan Ampadu assesses Hull City's start to the season and Leeds mentality",
+   "url": "https://www.leedsunited.com/en/news/ethan-ampadu-assesses-hull-citys-start-to-the-season-and-leeds-mentality",
+   "source": "Leeds United (official)",
+   "date": "2026-12-29T12:00:00.000Z",
+   "category": "Players",
+   "unsure": false,
+   "origin": "Leeds United (official)",
+   "kind": "report",
+   "opinion": false,
+   "players": []
+  },
+  {
+   "title": "Leeds star reveals what he needs to get ‘better at’ ahead of return to team vs Hull tonight",
+   "url": "https://motleedsnews.com/match/ethan-ampadu-reveals-what-he-needs-to-get-better-at-for-leeds-united-i-will-always-be-my-harshest-critic",
+   "source": "MOT Leeds News",
+   "date": "2026-12-29T12:00:00.000Z",
+   "category": "Injuries and team news",
+   "unsure": false,
+   "origin": "MOT Leeds News",
+   "kind": "report",
+   "opinion": false,
+   "players": []
+  },
+  {
+   "title": "Daniel Farke on Leeds United January transfer window and squad stance with Tottenham man answer",
+   "url": "https://www.yorkshireeveningpost.co.uk/sport/football/leeds-united/leeds-united-daniel-farke-conor-gallagher-tottenham-hotspur-january-transfer-window-9530121",
+   "source": "Yorkshire Evening Post",
+   "date": "2026-12-29T12:04:19.000Z",
+   "category": "Transfer talk",
+   "unsure": false,
+   "origin": "Yorkshire Evening Post",
+   "kind": "report",
+   "opinion": false,
+   "players": [],
+   "ai": 1
+  },
+  {
+   "title": "Leeds United given big fresh backing ahead of Hull City test after Aston Villa setback",
+   "url": "https://www.yorkshireeveningpost.co.uk/sport/football/leeds-united/leeds-united-hull-city-aston-villa-dominic-calvert-lewin-lukas-nmecha-joe-gelhardt-9529302",
+   "source": "Yorkshire Evening Post",
+   "date": "2026-12-29T11:45:16.000Z",
+   "category": "Matches",
+   "origin": "Yorkshire Evening Post",
+   "kind": "report",
+   "opinion": false,
+   "players": [],
+   "ai": 1
   }
  ],
  "players": {
@@ -6126,8 +6175,7 @@
     "club": "Leeds United",
     "apps": 31,
     "goals": 6
-   },
-   "known": true
+   }
   },
   "daniel-james": {
    "name": "Daniel James",
@@ -6141,8 +6189,7 @@
     "club": "Leeds United",
     "apps": 137,
     "goals": 30
-   },
-   "known": true
+   }
   },
   "ilia-gruev": {
    "name": "Ilia Gruev",
@@ -6156,8 +6203,7 @@
     "club": "Leeds United",
     "apps": 78,
     "goals": 1
-   },
-   "known": true
+   }
   },
   "mateo-joseph": {
    "name": "Mateo Joseph",
@@ -6171,8 +6217,7 @@
     "club": "Leeds United",
     "apps": 62,
     "goals": 4
-   },
-   "known": true
+   }
   },
   "ethan-ampadu": {
    "name": "Ethan Ampadu",
@@ -6186,8 +6231,7 @@
     "club": "Leeds United",
     "apps": 120,
     "goals": 1
-   },
-   "known": true
+   }
   },
   "lucas-perri": {
    "name": "Lucas Perri",
@@ -6201,8 +6245,7 @@
     "club": "Torino",
     "apps": 13,
     "goals": 0
-   },
-   "known": true
+   }
   },
   "jean-matteo-bahoya": {
    "name": "Jean-Mattéo Bahoya",
@@ -6216,8 +6259,7 @@
     "club": "Leeds United",
     "apps": 3,
     "goals": 0
-   },
-   "known": true
+   }
   },
   "georginio-rutter": {
    "name": "Georginio Rutter",
@@ -6330,8 +6372,7 @@
     "club": "Leeds United",
     "apps": 17,
     "goals": 0
-   },
-   "known": true
+   }
   },
   "jayden-bogle": {
    "name": "Jayden Bogle",
@@ -6373,8 +6414,7 @@
     "club": "Leeds United",
     "apps": 17,
     "goals": 0
-   },
-   "known": true
+   }
   },
   "joe-rodon": {
    "name": "Joe Rodon",
@@ -6416,8 +6456,7 @@
     "club": "Leeds United",
     "apps": 51,
     "goals": 24
-   },
-   "known": true
+   }
   },
   "harry-wilson": {
    "name": "Harry Wilson",
@@ -6459,8 +6498,7 @@
     "club": "Leeds United",
     "apps": 31,
     "goals": 1
-   },
-   "known": true
+   }
   },
   "michael-zetterer": {
    "name": "Michael Zetterer",
@@ -6640,10 +6678,9 @@
    "parent": null,
    "stats": {
     "club": "Burnley",
-    "apps": 19,
+    "apps": 20,
     "goals": 6
-   },
-   "known": true
+   }
   },
   "dion-drena-beljo": {
    "name": "Dion Drena Beljo",
@@ -6868,123 +6905,123 @@
  },
  "lookups": {
   "james trafford": {
-   "at": 1798473894783,
+   "at": 1798546220442,
    "id": "james-trafford"
   },
   "jayden bogle": {
-   "at": 1798473894783,
+   "at": 1798546220442,
    "id": "jayden-bogle"
   },
   "gabriel gudmundsson": {
-   "at": 1798473894783,
+   "at": 1798546220442,
    "id": "gabriel-gudmundsson"
   },
   "ethan ampadu": {
-   "at": 1798473894783,
+   "at": 1798546220442,
    "id": "ethan-ampadu"
   },
   "tarik muharemovic": {
-   "at": 1798473894783,
+   "at": 1798546220442,
    "id": "tarik-muharemovic"
   },
   "joe rodon": {
-   "at": 1798473894783,
+   "at": 1798546220442,
    "id": "joe-rodon"
   },
   "daniel james": {
-   "at": 1798473894783,
+   "at": 1798546220442,
    "id": "daniel-james"
   },
   "sean longstaff": {
-   "at": 1798473894783,
+   "at": 1798546220442,
    "id": "sean-longstaff"
   },
   "dominic calvert lewin": {
-   "at": 1798473894783,
+   "at": 1798546220442,
    "id": "dominic-calvert-lewin"
   },
   "harry wilson": {
-   "at": 1798473894783,
+   "at": 1798546220442,
    "id": "harry-wilson"
   },
   "brenden aaronson": {
-   "at": 1798473894783,
+   "at": 1798546220442,
    "id": "brenden-aaronson"
   },
   "lukas nmecha": {
-   "at": 1798473894783,
+   "at": 1798546220442,
    "id": "lukas-nmecha"
   },
   "jaka bijol": {
-   "at": 1798473894783,
+   "at": 1798546220442,
    "id": "jaka-bijol"
   },
   "michael zetterer": {
-   "at": 1798473894783,
+   "at": 1798546220442,
    "id": "michael-zetterer"
   },
   "anton stach": {
-   "at": 1798473894783,
+   "at": 1798546220442,
    "id": "anton-stach"
   },
   "noah okafor": {
-   "at": 1798473894783,
+   "at": 1798546220442,
    "id": "noah-okafor"
   },
   "alex cairns": {
-   "at": 1798473894783,
+   "at": 1798546220442,
    "id": "alex-cairns"
   },
   "ao tanaka": {
-   "at": 1798473894783,
+   "at": 1798546220442,
    "id": "ao-tanaka"
   },
   "jean matteo bahoya": {
-   "at": 1798473894783,
+   "at": 1798546220442,
    "id": "jean-matteo-bahoya"
   },
   "james justin": {
-   "at": 1798473894783,
+   "at": 1798546220442,
    "id": "james-justin"
   },
   "melvin bard": {
-   "at": 1798473894783,
+   "at": 1798546220442,
    "id": "melvin-bard"
   },
   "nico elvedi": {
-   "at": 1798473894783,
+   "at": 1798546220442,
    "id": "nico-elvedi"
   },
   "ilia gruev": {
-   "at": 1798473894783,
+   "at": 1798546220442,
    "id": "ilia-gruev"
   },
   "jayden lienou": {
-   "at": 1798473894783,
+   "at": 1798546220442,
    "id": "jayden-lienou"
   },
   "lucas perri": {
-   "at": 1798473894783,
+   "at": 1798546220442,
    "id": "lucas-perri"
   },
   "wilfried gnonto": {
-   "at": 1798473894783,
+   "at": 1798546220442,
    "id": "wilfried-gnonto"
   },
   "sebastiaan bornauw": {
-   "at": 1798473894783,
+   "at": 1798546220442,
    "id": "sebastiaan-bornauw"
   },
   "joel piroe": {
-   "at": 1798473894783,
+   "at": 1798546220442,
    "id": "joel-piroe"
   },
   "largie ramazani": {
-   "at": 1798473894783,
+   "at": 1798546220442,
    "id": "largie-ramazani"
   },
   "mateo joseph": {
-   "at": 1798473894783,
+   "at": 1798546220442,
    "id": "mateo-joseph"
   },
   "mika biereth": {
@@ -6992,7 +7029,7 @@
    "id": "mika-biereth"
   },
   "zaidu sanusi": {
-   "at": 1798473894783,
+   "at": 1798546220442,
    "id": "zaidu-sanusi"
   },
   "mo missanga": {
@@ -7000,19 +7037,19 @@
    "id": null
   },
   "georginio rutter": {
-   "at": 1798473894783,
+   "at": 1798546220442,
    "id": "georginio-rutter"
   },
   "bilal el khannouss": {
-   "at": 1798473894783,
+   "at": 1798546220442,
    "id": "bilal-el-khannouss"
   },
   "conor gallagher": {
-   "at": 1798473894783,
+   "at": 1798546220442,
    "id": "conor-gallagher"
   },
   "camilo duran": {
-   "at": 1798473894783,
+   "at": 1798546220442,
    "id": "camilo-duran"
   },
   "dion beljo": {
@@ -7020,7 +7057,7 @@
    "id": "dion-drena-beljo"
   },
   "prosper peter": {
-   "at": 1798473894783,
+   "at": 1798546220442,
    "id": "prosper-peter"
   },
   "adam pope": {
@@ -7044,19 +7081,19 @@
    "id": null
   },
   "wilson isidor": {
-   "at": 1798473894783,
+   "at": 1798546220442,
    "id": "wilson-isidor"
   },
   "jack rudoni": {
-   "at": 1798473894783,
+   "at": 1798546220442,
    "id": "jack-rudoni"
   },
   "sam chambers": {
-   "at": 1798473894783,
+   "at": 1798546220442,
    "id": "sam-chambers"
   },
   "dion drena beljo": {
-   "at": 1798473894783,
+   "at": 1798546220442,
    "id": "dion-drena-beljo"
   },
   "rewatch raphinha": {
@@ -7084,11 +7121,11 @@
    "id": null
   },
   "harry gray": {
-   "at": 1798473894783,
+   "at": 1798546220442,
    "id": "harry-gray"
   },
   "charlie crew": {
-   "at": 1798473894783,
+   "at": 1798546220442,
    "id": "charlie-crew"
   },
   "hristo stoichkov": {
@@ -7104,15 +7141,15 @@
    "id": null
   },
   "louis page": {
-   "at": 1798473894783,
+   "at": 1798546220442,
    "id": "louis-page"
   },
   "oscar gloukh": {
-   "at": 1798473894783,
+   "at": 1798546220442,
    "id": "oscar-gloukh"
   },
   "richarlison": {
-   "at": 1798473894783,
+   "at": 1798546220442,
    "id": "richarlison"
   },
   "exiled alejandro garnacho": {
@@ -7144,7 +7181,7 @@
    "id": "danny-mills"
   },
   "tobias moi": {
-   "at": 1798473894783,
+   "at": 1798546220442,
    "id": "tobias-moi"
   },
   "lamine yamal": {
@@ -7165,8 +7202,8 @@
    "reliability": 1,
    "auto": true,
    "status": "ok",
-   "count": 2,
-   "lastOk": "2026-12-29T11:10:19.392Z",
+   "count": 3,
+   "lastOk": "2026-12-29T12:10:20.442Z",
    "rating": 1,
    "change": 0,
    "judged": 0,
@@ -7181,7 +7218,7 @@
    "auto": true,
    "status": "ok",
    "count": 19,
-   "lastOk": "2026-12-29T11:10:19.392Z",
+   "lastOk": "2026-12-29T12:10:20.442Z",
    "rating": 0.85,
    "change": 0,
    "judged": 0,
@@ -7196,7 +7233,7 @@
    "auto": true,
    "status": "ok",
    "count": 15,
-   "lastOk": "2026-12-29T11:10:19.392Z",
+   "lastOk": "2026-12-29T12:10:20.442Z",
    "rating": 0.75,
    "change": 0,
    "judged": 0,
@@ -7211,7 +7248,7 @@
    "auto": true,
    "status": "ok",
    "count": 10,
-   "lastOk": "2026-12-29T11:10:19.392Z",
+   "lastOk": "2026-12-29T12:10:20.442Z",
    "rating": 0.5,
    "change": 0,
    "judged": 0,
@@ -7226,7 +7263,7 @@
    "auto": true,
    "status": "ok",
    "count": 77,
-   "lastOk": "2026-12-29T11:10:19.392Z",
+   "lastOk": "2026-12-29T12:10:20.442Z",
    "rating": 0.2636363636363636,
    "change": -4,
    "judged": 0,
@@ -7243,8 +7280,8 @@
    "reliability": 0.35,
    "auto": true,
    "status": "ok",
-   "count": 139,
-   "lastOk": "2026-12-29T11:10:19.392Z",
+   "count": 134,
+   "lastOk": "2026-12-29T12:10:20.442Z",
    "rating": 0.35,
    "change": 0,
    "judged": 0,
@@ -7259,7 +7296,7 @@
    "auto": true,
    "status": "ok",
    "count": 17,
-   "lastOk": "2026-12-29T11:10:19.392Z",
+   "lastOk": "2026-12-29T12:10:20.442Z",
    "rating": 0.9,
    "change": 0,
    "judged": 0,
@@ -7274,7 +7311,7 @@
    "auto": true,
    "status": "ok",
    "count": 6,
-   "lastOk": "2026-12-29T11:10:19.392Z",
+   "lastOk": "2026-12-29T12:10:20.442Z",
    "rating": 0.88,
    "change": 0,
    "judged": 0,
@@ -7289,7 +7326,7 @@
    "auto": true,
    "status": "ok",
    "count": 20,
-   "lastOk": "2026-12-29T11:10:19.392Z",
+   "lastOk": "2026-12-29T12:10:20.442Z",
    "rating": 0.85,
    "change": 0,
    "judged": 0,
@@ -7304,7 +7341,7 @@
    "auto": true,
    "status": "ok",
    "count": 25,
-   "lastOk": "2026-12-29T11:10:19.392Z",
+   "lastOk": "2026-12-29T12:10:20.442Z",
    "rating": 0.6,
    "change": 0,
    "judged": 0,
@@ -7319,7 +7356,7 @@
    "auto": true,
    "status": "ok",
    "count": 100,
-   "lastOk": "2026-12-29T11:10:19.392Z",
+   "lastOk": "2026-12-29T12:10:20.442Z",
    "rating": 0.9,
    "change": 0,
    "judged": 0,
@@ -7333,8 +7370,8 @@
    "reliability": 0.85,
    "auto": true,
    "status": "ok",
-   "count": 4,
-   "lastOk": "2026-12-29T11:10:19.392Z",
+   "count": 3,
+   "lastOk": "2026-12-29T12:10:20.442Z",
    "rating": 0.85,
    "change": 0,
    "judged": 0,
@@ -7349,7 +7386,7 @@
    "auto": true,
    "status": "ok",
    "count": 23,
-   "lastOk": "2026-12-29T11:10:19.392Z",
+   "lastOk": "2026-12-29T12:10:20.442Z",
    "rating": 0.9,
    "change": 0,
    "judged": 0,
@@ -7364,7 +7401,7 @@
    "auto": true,
    "status": "ok",
    "count": 10,
-   "lastOk": "2026-12-29T11:10:19.392Z",
+   "lastOk": "2026-12-29T12:10:20.442Z",
    "rating": 0.7,
    "change": 0,
    "judged": 0,
@@ -7379,7 +7416,7 @@
    "auto": true,
    "status": "ok",
    "count": 10,
-   "lastOk": "2026-12-29T11:10:19.392Z",
+   "lastOk": "2026-12-29T12:10:20.442Z",
    "rating": 0.8,
    "change": 0,
    "judged": 0,
@@ -7394,7 +7431,7 @@
    "auto": true,
    "status": "ok",
    "count": 100,
-   "lastOk": "2026-12-29T11:10:19.392Z",
+   "lastOk": "2026-12-29T12:10:20.442Z",
    "rating": 0.55,
    "change": 0,
    "judged": 0,
@@ -7409,7 +7446,7 @@
    "auto": true,
    "status": "ok",
    "count": 50,
-   "lastOk": "2026-12-29T11:10:19.392Z",
+   "lastOk": "2026-12-29T12:10:20.442Z",
    "rating": 0.6,
    "change": 0,
    "judged": 0,
@@ -8021,7 +8058,7 @@
    "active": false
   }
  },
- "detailsAt": 1798473894783,
+ "detailsAt": 1798546220442,
  "matchday": {
   "read": {
    "leeds|https://www.leedsunited.com/en/news/daniel-farke-makes-two-changes-at-villa-due-to-injury-and-suspension": {
@@ -9156,7 +9193,7 @@
     "tbc": false
    }
   ],
-  "fixturesAt": 1798542619392,
+  "fixturesAt": 1798546220442,
   "lastMatch": 1798296033635,
   "next": "2026-12-29T19:30:00.000ZHull City",
   "squad": [
@@ -9454,9 +9491,9 @@
   }
  },
  "brief": {
-  "key": "v10|Leeds want 'highly-rated' midfielder who has same agent as Lamine Yamal - report|Leeds United transfer news: Whites 'prepare move' for Leicester City youngster|Leeds have green light to open talks for new January signing, bid ready - report|Leeds United transfer news: Whites join 'eight-team race' for Ajax sensation|Leeds sniff around attacker who only Yamal & two others are outperforming - report|Leeds sources share how ‘enormous bid’ could tempt sale of 2025 arrival - report|Leeds United fan shop to shut with 'closed for good' message issued|'What a tool' - Deeney slams PL manager's comments in 'Unbelievable' admission on Leeds ace|Jamie Redknapp gives 'Nightmare' verdict after Becky Ives annoyed by what she has to say about Leeds|ETHAN AMPADU INTERVIEW: Leeds United's inspirational captain on being his own harshest critic, upholding standards at Thorp Arch, why he got 'a bit too drunk' at their promotion parade - and his dream to emulate Billy Bremner|Information for supporters travelling to the MKM Stadium|FPL: 31 points in last six games for Swiss star|Win a mascot experience for Bournemouth fixture|‘Done more to help’ - Sean Longstaff’s message to Leeds United squad after Ilia Gruev own goal|Leeds United transfer news: Jaka Bijol stance 'revealed' amid Man Utd links|“Nowhere near” - Leeds United fans on Aston Villa defeat, Ilia Gruev own goal and squad declaration|Former Leeds United striker reveals broken £1m promise and explains Elland Road love|Leeds United face transfer gamble as goals dilemma sparks attack question",
-  "at": "2026-12-29T11:10:34.477Z",
-  "overall": null,
+  "key": "v10|Leeds want 'highly-rated' midfielder who has same agent as Lamine Yamal - report|Leeds United transfer news: Whites 'prepare move' for Leicester City youngster|Leeds have green light to open talks for new January signing, bid ready - report|Leeds United transfer news: Whites join 'eight-team race' for Ajax sensation|Leeds sniff around attacker who only Yamal & two others are outperforming - report|Leeds sources share how ‘enormous bid’ could tempt sale of 2025 arrival - report|Daniel Farke on Leeds United January transfer window and squad stance with Tottenham man answer|Ethan Ampadu assesses Hull City's start to the season and Leeds mentality|Leeds United fan shop to shut with 'closed for good' message issued|'What a tool' - Deeney slams PL manager's comments in 'Unbelievable' admission on Leeds ace|Jamie Redknapp gives 'Nightmare' verdict after Becky Ives annoyed by what she has to say about Leeds|ETHAN AMPADU INTERVIEW: Leeds United's inspirational captain on being his own harshest critic, upholding standards at Thorp Arch, why he got 'a bit too drunk' at their promotion parade - and his dream to emulate Billy Bremner|Information for supporters travelling to the MKM Stadium|FPL: 31 points in last six games for Swiss star|Win a mascot experience for Bournemouth fixture|‘Done more to help’ - Sean Longstaff’s message to Leeds United squad after Ilia Gruev own goal|Leeds United transfer news: Jaka Bijol stance 'revealed' amid Man Utd links|“Nowhere near” - Leeds United fans on Aston Villa defeat, Ilia Gruev own goal and squad declaration|Former Leeds United striker reveals broken £1m promise and explains Elland Road love|Leeds United face transfer gamble as goals dilemma sparks attack question",
+  "at": "2026-12-29T12:10:31.762Z",
+  "overall": "Leeds United are linked with several new signings ahead of the January transfer window while preparing for their upcoming match against Hull City.",
   "points": [
    {
     "topic": "Transfers",
@@ -9492,7 +9529,7 @@
    },
    {
     "topic": "Transfers",
-    "text": "Viking FK midfielder Tobias Moi is reported to be a potential target for the club.",
+    "text": "Leeds United are reportedly interested in signing Viking FK midfielder Tobias Moi.",
     "from": [
      {
       "title": "Leeds want 'highly-rated' midfielder who has same agent as Lamine Yamal - report",
@@ -9503,7 +9540,7 @@
    },
    {
     "topic": "Transfers",
-    "text": "Reports indicate Leeds have a stance regarding the potential January departure of Jaka Bijol.",
+    "text": "There is no plan for Jaka Bijol to leave the club in January despite links to Manchester United.",
     "from": [
      {
       "title": "Leeds sources share how ‘enormous bid’ could tempt sale of 2025 arrival - report",
@@ -9519,17 +9556,22 @@
    },
    {
     "topic": "Other",
-    "text": "The Leeds United fan shop has been issued a message stating it is closed for good.",
+    "text": "Captain Ethan Ampadu has provided a preview of the upcoming trip to Hull City.",
     "from": [
      {
-      "title": "Leeds United fan shop to shut with 'closed for good' message issued",
-      "url": "https://www.leeds-live.co.uk/best-in-leeds/whats-on-news/leeds-united-fan-shop-shut-35113222",
-      "source": "Leeds Live"
+      "title": "Ethan Ampadu assesses Hull City's start to the season and Leeds mentality",
+      "url": "https://www.leedsunited.com/en/news/ethan-ampadu-assesses-hull-citys-start-to-the-season-and-leeds-mentality",
+      "source": "Leeds United (official)"
+     },
+     {
+      "title": "ETHAN AMPADU INTERVIEW: Leeds United's inspirational captain on being his own harshest critic, upholding standards at Thorp Arch, why he got 'a bit too drunk' a",
+      "url": "https://www.dailymail.com/sport/football/article-16395947/ethan-ampadu-leeds-united-captain-interview.html?ns_mchannel=rss&ito=1490&ns_campaign=1490",
+      "source": "Daily Mail"
      }
     ]
    }
   ],
-  "stories": 18
+  "stories": 20
  },
  "league": {
   "season": "2026-27",
@@ -10248,7 +10290,7 @@
    "19": "down",
    "20": "down"
   },
-  "at": 1798542619392,
+  "at": 1798546220442,
   "fixtures": [
    {
     "week": 1,
@@ -12532,508 +12574,508 @@
    }
   ],
   "odds": {
-   "AVL_LEE": {
-    "books": [
-     {
-      "name": "Bet365",
-      "odds": [
-       2.15,
-       3.5,
-       3.25
-      ]
-     },
-     {
-      "name": "Paddy Power",
-      "odds": [
-       2.15,
-       3.4,
-       3.2
-      ]
-     },
-     {
-      "name": "Sky Bet",
-      "odds": [
-       2.15,
-       3.4,
-       3.2
-      ]
-     },
-     {
-      "name": "Betfred",
-      "odds": [
-       2.2,
-       3.5,
-       3.2
-      ]
-     },
-     {
-      "name": "BetVictor",
-      "odds": [
-       2.15,
-       3.4,
-       3.2
-      ]
-     }
-    ],
-    "chance": [
-     44,
-     27,
-     29
-    ],
-    "date": "2026-12-26T12:30:00.000Z"
-   },
-   "EVE_SUN": {
-    "books": [
-     {
-      "name": "Bet365",
-      "odds": [
-       1.85,
-       3.5,
-       4.33
-      ]
-     },
-     {
-      "name": "Paddy Power",
-      "odds": [
-       1.85,
-       3.4,
-       4.33
-      ]
-     },
-     {
-      "name": "Sky Bet",
-      "odds": [
-       1.85,
-       3.3,
-       4.33
-      ]
-     },
-     {
-      "name": "Betfred",
-      "odds": [
-       1.9,
-       3.4,
-       4.33
-      ]
-     },
-     {
-      "name": "BetVictor",
-      "odds": [
-       1.83,
-       3.4,
-       4.2
-      ]
-     }
-    ],
-    "chance": [
-     51,
-     27,
-     22
-    ],
-    "date": "2026-12-26T15:00:00.000Z"
-   },
-   "FUL_BHA": {
-    "books": [
-     {
-      "name": "Bet365",
-      "odds": [
-       3.9,
-       3.7,
-       1.91
-      ]
-     },
-     {
-      "name": "Paddy Power",
-      "odds": [
-       4,
-       3.6,
-       1.85
-      ]
-     },
-     {
-      "name": "Sky Bet",
-      "odds": [
-       4,
-       3.6,
-       1.83
-      ]
-     },
-     {
-      "name": "Betfred",
-      "odds": [
-       3.75,
-       3.75,
-       1.9
-      ]
-     },
-     {
-      "name": "BetVictor",
-      "odds": [
-       3.8,
-       3.6,
-       1.87
-      ]
-     }
-    ],
-    "chance": [
-     24,
-     26,
-     50
-    ],
-    "date": "2026-12-26T15:00:00.000Z"
-   },
-   "IPS_BRE": {
+   "HUL_LEE": {
     "books": [
      {
       "name": "Bet365",
       "odds": [
        4.75,
-       4.1,
-       1.65
+       3.6,
+       1.8
       ]
      },
      {
       "name": "Paddy Power",
       "odds": [
-       4.5,
-       4,
-       1.67
+       4.75,
+       3.5,
+       1.75
       ]
      },
      {
       "name": "Sky Bet",
       "odds": [
-       4.5,
-       4,
-       1.67
+       4.75,
+       3.6,
+       1.75
       ]
      },
      {
       "name": "Betfred",
       "odds": [
-       4.6,
-       4,
-       1.7
+       4.5,
+       3.5,
+       1.83
       ]
      },
      {
       "name": "BetVictor",
       "odds": [
-       4.5,
-       4,
-       1.67
+       4.6,
+       3.5,
+       1.75
       ]
      }
     ],
     "chance": [
      21,
-     23,
-     56
+     26,
+     53
     ],
-    "date": "2026-12-26T15:00:00.000Z"
+    "date": "2026-12-29T19:30:00.000Z"
    },
-   "TOT_BOU": {
+   "TOT_BHA": {
     "books": [
      {
       "name": "Bet365",
       "odds": [
-       2.25,
-       3.6,
-       3
+       3.2,
+       3.4,
+       2.25
       ]
      },
      {
       "name": "Paddy Power",
       "odds": [
-       2.2,
-       3.4,
-       3
+       3.2,
+       3.3,
+       2.2
       ]
      },
      {
       "name": "Sky Bet",
       "odds": [
-       2.2,
+       3.1,
        3.4,
-       3
+       2.2
       ]
      },
      {
       "name": "Betfred",
       "odds": [
-       2.25,
-       3.5,
-       3.1
+       3.2,
+       3.4,
+       2.25
       ]
      },
      {
       "name": "BetVictor",
       "odds": [
-       2.2,
+       3,
        3.5,
-       3
+       2.2
       ]
      }
     ],
     "chance": [
-     42,
-     27,
-     31
+     30,
+     28,
+     42
     ],
-    "date": "2026-12-26T15:00:00.000Z"
+    "date": "2026-12-29T19:30:00.000Z"
    },
-   "HUL_LIV": {
+   "EVE_MCI": {
     "books": [
      {
       "name": "Bet365",
       "odds": [
-       5.5,
-       4.5,
+       5,
+       4.33,
        1.57
       ]
      },
      {
       "name": "Paddy Power",
       "odds": [
-       5.5,
-       4.4,
-       1.5
+       5,
+       4.2,
+       1.57
       ]
      },
      {
       "name": "Sky Bet",
       "odds": [
-       5.5,
+       5,
        4.33,
-       1.53
+       1.57
       ]
      },
      {
       "name": "Betfred",
       "odds": [
-       5.5,
-       4.5,
-       1.53
-      ]
-     },
-     {
-      "name": "BetVictor",
-      "odds": [
-       5.5,
+       5,
        4.33,
-       1.5
-      ]
-     }
-    ],
-    "chance": [
-     17,
-     21,
-     62
-    ],
-    "date": "2026-12-26T17:30:00.000Z"
-   },
-   "NEW_MCI": {
-    "books": [
-     {
-      "name": "Bet365",
-      "odds": [
-       3.9,
-       3.9,
-       1.85
-      ]
-     },
-     {
-      "name": "Paddy Power",
-      "odds": [
-       3.8,
-       4,
-       1.8
-      ]
-     },
-     {
-      "name": "Sky Bet",
-      "odds": [
-       3.8,
-       3.9,
-       1.8
-      ]
-     },
-     {
-      "name": "Betfred",
-      "odds": [
-       3.75,
-       4,
-       1.83
+       1.62
       ]
      },
      {
       "name": "BetVictor",
       "odds": [
-       3.7,
-       3.9,
-       1.83
+       5,
+       4.2,
+       1.57
       ]
      }
     ],
     "chance": [
-     25,
-     24,
-     51
-    ],
-    "date": "2026-12-26T20:00:00.000Z"
-   },
-   "COV_CHE": {
-    "books": [
-     {
-      "name": "Bet365",
-      "odds": [
-       4.5,
-       4.5,
-       1.65
-      ]
-     },
-     {
-      "name": "Paddy Power",
-      "odds": [
-       4.75,
-       4.2,
-       1.62
-      ]
-     },
-     {
-      "name": "Sky Bet",
-      "odds": [
-       4.6,
-       4.2,
-       1.62
-      ]
-     },
-     {
-      "name": "Betfred",
-      "odds": [
-       4.6,
-       4.33,
-       1.67
-      ]
-     },
-     {
-      "name": "BetVictor",
-      "odds": [
-       4.6,
-       4.2,
-       1.62
-      ]
-     }
-    ],
-    "chance": [
-     20,
+     19,
      22,
-     58
+     59
     ],
-    "date": "2026-12-27T14:00:00.000Z"
+    "date": "2026-12-29T20:15:00.000Z"
    },
-   "MUN_NFO": {
+   "COV_BRE": {
     "books": [
      {
       "name": "Bet365",
       "odds": [
-       1.95,
-       3.8,
-       3.6
+       4.2,
+       4.1,
+       1.75
       ]
      },
      {
       "name": "Paddy Power",
       "odds": [
-       1.95,
-       3.6,
-       3.5
+       4.33,
+       3.8,
+       1.73
       ]
      },
      {
       "name": "Sky Bet",
       "odds": [
-       2,
-       3.6,
-       3.4
+       4.33,
+       3.9,
+       1.73
       ]
      },
      {
       "name": "Betfred",
       "odds": [
-       2.05,
-       3.6,
-       3.4
+       4.2,
+       4,
+       1.8
       ]
      },
      {
       "name": "BetVictor",
       "odds": [
-       1.95,
-       3.7,
-       3.4
+       4.2,
+       3.9,
+       1.73
       ]
      }
     ],
     "chance": [
-     47,
-     25,
-     28
+     22,
+     24,
+     54
     ],
-    "date": "2026-12-27T16:30:00.000Z"
+    "date": "2026-12-30T19:30:00.000Z"
    },
-   "CRY_ARS": {
+   "CRY_BOU": {
     "books": [
      {
       "name": "Bet365",
       "odds": [
-       7,
-       4.75,
+       3.6,
+       3.75,
+       2
+      ]
+     },
+     {
+      "name": "Paddy Power",
+      "odds": [
+       3.6,
+       3.6,
+       1.95
+      ]
+     },
+     {
+      "name": "Sky Bet",
+      "odds": [
+       3.6,
+       3.6,
+       1.95
+      ]
+     },
+     {
+      "name": "Betfred",
+      "odds": [
+       3.5,
+       3.75,
+       2
+      ]
+     },
+     {
+      "name": "BetVictor",
+      "odds": [
+       3.4,
+       3.7,
+       1.95
+      ]
+     }
+    ],
+    "chance": [
+     27,
+     26,
+     47
+    ],
+    "date": "2026-12-30T19:30:00.000Z"
+   },
+   "FUL_ARS": {
+    "books": [
+     {
+      "name": "Bet365",
+      "odds": [
+       6.5,
+       4.33,
+       1.5
+      ]
+     },
+     {
+      "name": "Paddy Power",
+      "odds": [
+       6.5,
+       4.33,
        1.44
       ]
      },
      {
-      "name": "Paddy Power",
-      "odds": [
-       7,
-       4.75,
-       1.4
-      ]
-     },
-     {
       "name": "Sky Bet",
       "odds": [
-       7,
-       4.75,
-       1.4
+       6.5,
+       4.33,
+       1.44
       ]
      },
      {
       "name": "Betfred",
       "odds": [
        6.5,
-       4.6,
-       1.44
+       4.33,
+       1.5
       ]
      },
      {
       "name": "BetVictor",
       "odds": [
-       7,
-       4.6,
-       1.4
+       6.5,
+       4.33,
+       1.45
       ]
      }
     ],
     "chance": [
-     14,
-     20,
-     66
+     15,
+     21,
+     64
     ],
-    "date": "2026-12-27T19:00:00.000Z"
+    "date": "2026-12-30T19:30:00.000Z"
+   },
+   "MUN_SUN": {
+    "books": [
+     {
+      "name": "Bet365",
+      "odds": [
+       1.57,
+       4.33,
+       5.5
+      ]
+     },
+     {
+      "name": "Paddy Power",
+      "odds": [
+       1.53,
+       4.33,
+       5.5
+      ]
+     },
+     {
+      "name": "Sky Bet",
+      "odds": [
+       1.53,
+       4.2,
+       5.5
+      ]
+     },
+     {
+      "name": "Betfred",
+      "odds": [
+       1.62,
+       4,
+       5.5
+      ]
+     },
+     {
+      "name": "BetVictor",
+      "odds": [
+       1.53,
+       4.1,
+       5.5
+      ]
+     }
+    ],
+    "chance": [
+     61,
+     22,
+     17
+    ],
+    "date": "2026-12-30T19:30:00.000Z"
+   },
+   "NEW_NFO": {
+    "books": [
+     {
+      "name": "Bet365",
+      "odds": [
+       2.1,
+       3.5,
+       3.4
+      ]
+     },
+     {
+      "name": "Paddy Power",
+      "odds": [
+       2.05,
+       3.4,
+       3.5
+      ]
+     },
+     {
+      "name": "Sky Bet",
+      "odds": [
+       2.05,
+       3.4,
+       3.4
+      ]
+     },
+     {
+      "name": "Betfred",
+      "odds": [
+       2.1,
+       3.5,
+       3.4
+      ]
+     },
+     {
+      "name": "BetVictor",
+      "odds": [
+       2.05,
+       3.5,
+       3.3
+      ]
+     }
+    ],
+    "chance": [
+     45,
+     27,
+     28
+    ],
+    "date": "2026-12-30T19:30:00.000Z"
+   },
+   "AVL_LIV": {
+    "books": [
+     {
+      "name": "Bet365",
+      "odds": [
+       2.55,
+       3.8,
+       2.5
+      ]
+     },
+     {
+      "name": "Paddy Power",
+      "odds": [
+       2.5,
+       3.7,
+       2.5
+      ]
+     },
+     {
+      "name": "Sky Bet",
+      "odds": [
+       2.5,
+       3.6,
+       2.45
+      ]
+     },
+     {
+      "name": "Betfred",
+      "odds": [
+       2.63,
+       3.6,
+       2.5
+      ]
+     },
+     {
+      "name": "BetVictor",
+      "odds": [
+       2.5,
+       3.8,
+       2.45
+      ]
+     }
+    ],
+    "chance": [
+     37,
+     25,
+     38
+    ],
+    "date": "2026-12-30T20:15:00.000Z"
+   },
+   "IPS_CHE": {
+    "books": [
+     {
+      "name": "Bet365",
+      "odds": [
+       5.25,
+       4.33,
+       1.6
+      ]
+     },
+     {
+      "name": "Paddy Power",
+      "odds": [
+       5,
+       4.2,
+       1.62
+      ]
+     },
+     {
+      "name": "Sky Bet",
+      "odds": [
+       4.8,
+       4.2,
+       1.6
+      ]
+     },
+     {
+      "name": "Betfred",
+      "odds": [
+       5,
+       4,
+       1.67
+      ]
+     },
+     {
+      "name": "BetVictor",
+      "odds": [
+       5,
+       4.2,
+       1.57
+      ]
+     }
+    ],
+    "chance": [
+     19,
+     23,
+     58
+    ],
+    "date": "2026-12-30T20:15:00.000Z"
    }
   },
-  "oddsAt": 1798542619392,
+  "oddsAt": 1798546220442,
   "played": {
    "ARS_COV": "2026-08-21T19:00:00.000Z",
    "HUL_MUN": "2026-08-22T11:30:00.000Z",
@@ -14936,7 +14978,7 @@
     "r": "L"
    }
   ],
-  "at": 1798542619392
+  "at": 1798546220442
  },
  "rivalsFixed": true,
  "verdicts": [],
@@ -15031,7 +15073,7 @@
  },
  "roundupsFixed": true,
  "instagram": {
-  "at": 1798472420962,
+  "at": 1798546220442,
   "found": {}
  },
  "honesty": {
@@ -15734,6 +15776,6 @@
    "Liverpool": "UC9LQwHZoucFT94I2h6JOcjw",
    "Ipswich": "UCjNwxJec96lMWgCXjEDhXgQ"
   },
-  "at": 1798542619392
+  "at": 1798546220442
  }
 }
