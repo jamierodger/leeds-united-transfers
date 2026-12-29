@@ -5,7 +5,7 @@ import { credit, shutDown, leaving } from '../src/claims.mjs';
 import { readStory } from '../src/read.mjs';
 import { train, topicOf, topicFor, lessons, setLessons } from '../src/topics.mjs';
 import { parseReader, applyReader, applyCorrections, secondRead } from '../src/reader.mjs';
-import { credibility } from '../src/score.mjs';
+import { credibility, build } from '../src/score.mjs'; import { run } from '../src/collect.mjs';
 import { updateSquad } from '../src/squad.mjs';
 const src = id => sources.feeds.find(s => s.id === id), mot = src('mot'), book = Object.fromEntries([['Jaka Bijol'], ['Ethan Ampadu'], ['Lukas Nmecha'], ['James Trafford'], ['Ilia Gruev'], ['Dominic Calvert-Lewin']].map(([name]) => [norm(name), { name, status: 'here' }]));
 const read = async (title, slug, body, more = {}) => { setBook(structuredClone(book)); const state = { players: {}, book }, wiki = async n => /Gloukh|Sanusi|Page|Nmecha|Bijol|Ampadu|Trafford|Gruev|Yamal/.test(n) ? { id: (state.players[norm(n).replace(/ /g, '-')] ??= { name: n, club: /Gloukh/.test(n) ? 'Ajax' : /Sanusi/.test(n) ? 'FC Porto' : null }, norm(n).replace(/ /g, '-')) } : null;
@@ -62,6 +62,16 @@ test('kit news has its own topic, and look-alikes stay out', () => {
   const at = title => topicFor({ title, url: 'https://x.co/news/a', desc: '', body: '', tags: [] }).topic;
   for (const t of ['Adidas to make history at Leeds United with new leak revealed online', "Leaked: Adidas' plans for shock 27/28 Leeds United kit design emerge", 'Adidas set to make bold Leeds United decision for 27/28 away kit', 'Leeds United 27-28 Home Kit Info Leaked', 'Leeds United 27-28 Third Kit Colors Leaked - First-Ever Colorway', 'Leeds United unveil new away shirt', 'Leeds United third kit on sale now', 'Leeds United launch retro jersey']) assert.equal(at(t), 'Kits', t);
   for (const t of ['Leeds United announce new front of shirt sponsor', "Leeds United legend Ian Harte auctioning shirts from club's historic Champions League run", 'Leeds new signing given shirt number', 'Leeds United kit man retires after 30 years', "Leeds transfer kitty revealed", 'Leeds United women reveal new home kit photos at Under-21s game', 'Man Utd new away kit leaked', 'Leeds face Hull at home in new shirt numbers row']) assert.notEqual(at(t), 'Kits', t);
+});
+test('Footy Headlines: Leeds kits only, never a transfer link, updated in place, and kept', async () => {
+  const t0 = Date.parse('2026-12-29T18:00Z'), home = 'https://www.footyheadlines.com/1041303232/leeds-united-27-28-home-kit-info-leaked.html', e = (t, u, d) => `<entry><title>${t}</title><link rel="alternate" href="${u}"/><published>${d}</published><summary>Worn by Leeds United too</summary></entry>`;
+  const web = (...x) => async u => u.includes('footyheadlines.com/feeds') ? new Response(`<feed>${x.join('')}</feed>`) : new Response('', { status: u.includes('robots') ? 404 : 503 }), opts = { now: t0, log() {}, pause: 0 };
+  const s = await run({}, { ...opts, f: web(e('Liverpool 27-28 Home Kit Leaked', 'https://www.footyheadlines.com/1/l.html', '2026-12-29T10:00:00Z'), e('Leeds United sign off new target colours', 'https://www.footyheadlines.com/2/a.html', '2026-12-29T09:00:00Z')) });
+  assert.equal(s.reports.length, 4); assert.ok(s.reports.every(r => r.category === 'Kits' && !r.players.length && /Leeds/.test(r.title))); assert.equal(build(s, t0).players.length, 0);
+  await run(s, { ...opts, f: web(e('Leeds United 27-28 Home Kit Leaked - Real Photos', home, '2026-12-29T17:00:00Z')) }); assert.equal(s.reports.length, 4);
+  assert.deepEqual([s.reports.find(r => r.url === home).title, s.reports.find(r => r.url === home).date], ['Leeds United 27-28 Home Kit Leaked - Real Photos', '2026-12-29T17:00:00.000Z']);
+  for (let i = 0; i < 200; i++) s.reports.push({ title: 'Match ' + i, url: 'https://x.co/' + i, source: 'Sky Sports', origin: 'Sky Sports', category: 'Matches', players: [], date: '2026-12-29T17:30:00.000Z' });
+  const n = build(s, t0).news; assert.deepEqual([n.length, n.filter(x => x.category === 'Kits').length], [154, 4]);
 });
 test('it learns from your corrections, and they win', () => {
   const t = 'Whites duo serve breakfast at Beeston cafe', it = { title: t, url: 'https://x.co/a', desc: '', body: '', tags: [] }, state = { reports: [{ title: t, url: it.url, category: 'Matches', source: 'MOT Leeds News', players: [{ id: 'a' }] }], players: {} };

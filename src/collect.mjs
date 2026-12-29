@@ -84,6 +84,8 @@ export async function run(state, { f = fetch, now = Date.now(), log = console.lo
       const items = await readFeed({ ...src, feed: moved }, f, { seen: urls, now }); (state.feeds ??= {})[s.id] = moved; log(`  ${s.name} has moved to ${moved}`); return { s, items };
     }
   } catch (e) { return { s, error: e.name === 'TimeoutError' ? 'Timed out' : e.message }; } }));
+  // A site about one thing covers every club, so only its Leeds stories go any further.
+  for (const r of results) if (r.s.topic && r.items) r.items = [...r.items, ...(r.s.earlier || []).map(e => ({ desc: '', body: '', tags: [], ...e, date: new Date(e.date) }))].filter(i => aboutLeeds(i, r.s));
   // Once: read every story still in the feeds again with the new rules, and re-sort the older ones from their headlines.
   if (state.reader !== 3) {
     state.honesty = {}; // counted afresh as the stories are read again
@@ -99,6 +101,8 @@ export async function run(state, { f = fetch, now = Date.now(), log = console.lo
     health[s.id] = error ? { status: 'failed', error, lastOk: old?.lastOk || null } : { status: 'ok', count: items.length, lastOk: new Date(now).toISOString() };
     log(error ? `✗ ${s.name}: ${error}` : `✓ ${s.name}: ${items.length} items${items[0]?.ai === false ? ' (headlines only for the AI)' : ''}`);
     for (const it of items || []) {
+      // A leak is often updated in place, such as when a real photo turns up: move it back to the top.
+      if (s.topic && urls.has(it.url)) { const r = state.reports.find(r => r.url === it.url); if (r && it.date > new Date(r.date) && it.date - now < DAY) { r.title = it.title; r.date = it.date.toISOString(); } }
       const age = now - it.date; if (urls.has(it.url) || age > 45 * DAY || age < -DAY || !aboutLeeds(it, s)) continue;
       if (s.sister && titles.get(norm(it.title)) === s.sister) continue; // the same article on a sister site
       const { later, ...r } = await readStory(it, s, { state, wiki, rivals: rivalsAt(state, it.date) });

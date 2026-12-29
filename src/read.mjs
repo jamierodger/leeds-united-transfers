@@ -5,6 +5,7 @@ import { topicFor } from './topics.mjs';
 const leeds = c => /^Leeds United/i.test(c || ''), ROLE = /\b(?:striker|winger|midfielder|defender|goalkeeper|forward|attacker|full-back|centre-back|left-back|right-back|playmaker)\b/i;
 // wiki(name) finds a footballer: { id }, null when there is none, undefined when it could not check.
 export async function readStory(it, s, { state, wiki, rivals = [], hint = null }) {
+  if (s.topic) return { category: s.topic, unsure: false, origin: s.name, kind: 'report', opinion: false, players: [] }; // a site about one thing, such as kits
   const players = [], about = [], reasons = []; let later = false;
   const official = s.id === 'official', topic = topicFor({ ...it, source: s.name }), women = topic.topic === 'Women and academy' && topic.sure;
   const list = women || !(isTransferStory(it) || official) ? [] : subjects(it, Object.values(state.players).map(p => p.name));
