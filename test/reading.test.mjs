@@ -58,6 +58,11 @@ test('topics: right at least three times in four on headlines it has not seen', 
   for (let k = 0; k < K; k++) { const using = train(lessons.filter((_, i) => i % K !== k)); lessons.forEach((l, i) => { if (i % K !== k || !real.includes(l)) return; const it = { title: l.title, url: 'https://x.co/a', desc: '', body: '', tags: [] }; if (topicOf(it, { transfer: isTransferStory(it), ours: true, using }).topic === l.topic) ok++; }); }
   assert.ok(ok / real.length > 0.75, `only ${Math.round(100 * ok / real.length)}%`);
 });
+test('kit news has its own topic, and look-alikes stay out', () => {
+  const at = title => topicFor({ title, url: 'https://x.co/news/a', desc: '', body: '', tags: [] }).topic;
+  for (const t of ['Adidas to make history at Leeds United with new leak revealed online', "Leaked: Adidas' plans for shock 27/28 Leeds United kit design emerge", 'Adidas set to make bold Leeds United decision for 27/28 away kit', 'Leeds United 27-28 Home Kit Info Leaked', 'Leeds United 27-28 Third Kit Colors Leaked - First-Ever Colorway', 'Leeds United unveil new away shirt', 'Leeds United third kit on sale now', 'Leeds United launch retro jersey']) assert.equal(at(t), 'Kits', t);
+  for (const t of ['Leeds United announce new front of shirt sponsor', "Leeds United legend Ian Harte auctioning shirts from club's historic Champions League run", 'Leeds new signing given shirt number', 'Leeds United kit man retires after 30 years', "Leeds transfer kitty revealed", 'Leeds United women reveal new home kit photos at Under-21s game', 'Man Utd new away kit leaked', 'Leeds face Hull at home in new shirt numbers row']) assert.notEqual(at(t), 'Kits', t);
+});
 test('it learns from your corrections, and they win', () => {
   const t = 'Whites duo serve breakfast at Beeston cafe', it = { title: t, url: 'https://x.co/a', desc: '', body: '', tags: [] }, state = { reports: [{ title: t, url: it.url, category: 'Matches', source: 'MOT Leeds News', players: [{ id: 'a' }] }], players: {} };
   applyCorrections(state, [{ url: it.url, title: t, topic: 'Fans and community', at: 'x' }], () => {}); assert.deepEqual([state.reports[0].category, state.reports[0].players], ['Fans and community', []]);

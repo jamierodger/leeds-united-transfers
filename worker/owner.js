@@ -8,7 +8,7 @@ export const tagOf = env => sha('owner:' + env.OWNER_KEY); // marks alerts as be
 const ask = (env, path, body) => env.ALERTS.get(env.ALERTS.idFromName('all')).fetch('https://alerts.local/owner/' + path, { method: 'POST', body: JSON.stringify(body) });
 const cookie = (v, age) => ({ 'set-cookie': `${COOKIE}=${v}; Path=/owner; Max-Age=${age}; HttpOnly; Secure; SameSite=Strict` });
 // Corrections to how stories are sorted. Read by the collector at /ai/lessons. They hold only a story's address, headline and the fix.
-export const SORTS = ['Transfer talk', 'Matches', 'Injuries and team news', 'Players', 'Manager and staff', 'Stadium', 'Ownership and money', 'Women and academy', 'Fans and community', 'Premier League', 'Other club news'];
+export const SORTS = ['Transfer talk', 'Matches', 'Injuries and team news', 'Players', 'Manager and staff', 'Kits', 'Stadium', 'Ownership and money', 'Women and academy', 'Fans and community', 'Premier League', 'Other club news'];
 export async function lessons(env) { return (await env.FEEDBACK.prepare('SELECT url, title, topic, flag, at FROM lessons ORDER BY at DESC LIMIT 500').all().catch(e => { if (/no such table/i.test(e.message)) return { results: [] }; throw e; })).results; }
 const fixed = async env => Object.fromEntries((await lessons(env)).slice(0, 100).map(({ url, topic, flag }) => [url, { topic, flag }]));
 async function sortStory(env, b) {
