@@ -10,3 +10,4 @@ jobs:
       - uses: actions/setup-node@v4
         with: { node-version: 22 }
       - run: node probe.mjs
+        env: { YOUTUBE_KEY: "${{ secrets.YOUTUBE_KEY }}" }
