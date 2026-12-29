@@ -651,7 +651,7 @@
   }
  ],
  "moves": [],
- "updated": "2026-12-29T17:10:18.204Z",
+ "updated": "2026-12-29T17:44:32.399Z",
  "seeded": false,
  "players": [
   {
@@ -687,7 +687,7 @@
      "Repeated on 5 days over 9 days"
     ]
    },
-   "heat": 1.4,
+   "heat": 1.39,
    "trend": "steady",
    "days": [
     0,
@@ -787,7 +787,7 @@
      "2 original sources, strongest: Leicestershire Live"
     ]
    },
-   "heat": 1.13,
+   "heat": 1.12,
    "trend": "new",
    "days": [
     0,
@@ -925,7 +925,7 @@
      "Only opinion or pundit talk, so scored low"
     ]
    },
-   "heat": 0.84,
+   "heat": 0.83,
    "trend": "hotter",
    "days": [
     0,
@@ -1864,7 +1864,7 @@
      "Repeated on 3 days over 84 days"
     ]
    },
-   "heat": 0.15,
+   "heat": 0.14,
    "trend": "colder",
    "days": [
     0,
@@ -2288,6 +2288,14 @@
  ],
  "news": [
   {
+   "title": "Hull City vs Leeds United live goals and updates from final 2026 fixture",
+   "url": "https://www.leeds-live.co.uk/sport/leeds-united/hull-city-vs-leeds-united-35113510",
+   "source": "Leeds Live",
+   "origin": "Leeds Live",
+   "date": "2026-12-29T17:21:01.000Z",
+   "category": "Matches"
+  },
+  {
    "title": "Hull City vs Leeds United: Early team news, Predicted XI, TV & stream details",
    "url": "https://www.yorkshireeveningpost.co.uk/sport/football/leeds-united/leeds-united-hull-city-team-news-score-goals-tv-live-9530753",
    "source": "Yorkshire Evening Post",
@@ -2358,6 +2366,14 @@
    "origin": "MOT Leeds News",
    "date": "2026-12-29T12:00:00.000Z",
    "category": "Injuries and team news"
+  },
+  {
+   "title": "19 games unbeaten: The Yorkshire derby record Leeds want to extend",
+   "url": "https://www.leedsunited.com/en/news/19-games-unbeaten-the-yorkshire-derby-record-leeds-want-to-extend",
+   "source": "Leeds United (official)",
+   "origin": "Leeds United (official)",
+   "date": "2026-12-29T12:00:00.000Z",
+   "category": "Matches"
   },
   {
    "title": "Leeds United given big fresh backing ahead of Hull City test after Aston Villa setback",
@@ -3480,20 +3496,28 @@
    "category": "Matches"
   },
   {
-   "title": "Triple Aston Villa injury update as Unai Emery drops honest verdict on Leeds United and Daniel Farke",
-   "url": "https://www.yorkshireeveningpost.co.uk/sport/football/leeds-united/leeds-united-aston-villa-unai-emery-team-injury-news-9526737",
-   "source": "Yorkshire Evening Post",
-   "origin": "Yorkshire Evening Post",
-   "date": "2026-12-24T15:10:53.000Z",
-   "category": "Matches"
+   "title": "Leeds United 27-28 Home Kit Info Leaked",
+   "url": "https://www.footyheadlines.com/1041303232/leeds-united-27-28-home-kit-info-leaked.html",
+   "source": "Footy Headlines",
+   "origin": "Footy Headlines",
+   "date": "2026-12-19T12:08:00.000Z",
+   "category": "Kits"
   },
   {
-   "title": "Flying form, Christmas prep and unusual exercises - Maisie Adam visits Leeds training!",
-   "url": "https://www.skysports.com/watch/video/13627283/maisie-adams-visits-leeds-training-ground",
-   "source": "Sky Sports",
-   "origin": "Sky Sports",
-   "date": "2026-12-24T14:05:00.000Z",
-   "category": "Fans and community"
+   "title": "Leeds United 27-28 Away Kit Info Leaked - Retro Inspiration",
+   "url": "https://www.footyheadlines.com/0834288306/leeds-united-27-28-away-kit-info-leaked-retro-inspiration.html",
+   "source": "Footy Headlines",
+   "origin": "Footy Headlines",
+   "date": "2026-12-15T11:08:00.000Z",
+   "category": "Kits"
+  },
+  {
+   "title": "Leeds United 27-28 Third Kit Colors Leaked - First-Ever Colorway",
+   "url": "https://www.footyheadlines.com/8095632605/leeds-united-27-28-third-kit-colors-leaked-first-ever-colorway.html",
+   "source": "Footy Headlines",
+   "origin": "Footy Headlines",
+   "date": "2026-12-15T06:06:00.000Z",
+   "category": "Kits"
   }
  ],
  "sources": [
@@ -3505,8 +3529,8 @@
    "reliability": 1,
    "auto": true,
    "status": "ok",
-   "count": 2,
-   "lastOk": "2026-12-29T17:10:18.204Z",
+   "count": 4,
+   "lastOk": "2026-12-29T17:44:32.399Z",
    "rating": 1,
    "change": 0,
    "judged": 0,
@@ -3521,7 +3545,7 @@
    "auto": true,
    "status": "ok",
    "count": 19,
-   "lastOk": "2026-12-29T17:10:18.204Z",
+   "lastOk": "2026-12-29T17:44:32.399Z",
    "rating": 0.85,
    "change": 0,
    "judged": 0,
@@ -3536,7 +3560,7 @@
    "auto": true,
    "status": "ok",
    "count": 15,
-   "lastOk": "2026-12-29T17:10:18.204Z",
+   "lastOk": "2026-12-29T17:44:32.399Z",
    "rating": 0.75,
    "change": 0,
    "judged": 0,
@@ -3551,7 +3575,7 @@
    "auto": true,
    "status": "ok",
    "count": 10,
-   "lastOk": "2026-12-29T17:10:18.204Z",
+   "lastOk": "2026-12-29T17:44:32.399Z",
    "rating": 0.5,
    "change": 0,
    "judged": 0,
@@ -3565,8 +3589,8 @@
    "reliability": 0.3,
    "auto": true,
    "status": "ok",
-   "count": 75,
-   "lastOk": "2026-12-29T17:10:18.204Z",
+   "count": 77,
+   "lastOk": "2026-12-29T17:44:32.399Z",
    "rating": 0.24999999999999997,
    "change": -5,
    "judged": 0,
@@ -3584,7 +3608,7 @@
    "auto": true,
    "status": "ok",
    "count": 123,
-   "lastOk": "2026-12-29T17:10:18.204Z",
+   "lastOk": "2026-12-29T17:44:32.399Z",
    "rating": 0.35,
    "change": 0,
    "judged": 0,
@@ -3599,7 +3623,7 @@
    "auto": true,
    "status": "ok",
    "count": 17,
-   "lastOk": "2026-12-29T17:10:18.204Z",
+   "lastOk": "2026-12-29T17:44:32.399Z",
    "rating": 0.9,
    "change": 0,
    "judged": 0,
@@ -3613,8 +3637,8 @@
    "reliability": 0.88,
    "auto": true,
    "status": "ok",
-   "count": 5,
-   "lastOk": "2026-12-29T17:10:18.204Z",
+   "count": 4,
+   "lastOk": "2026-12-29T17:44:32.399Z",
    "rating": 0.88,
    "change": 0,
    "judged": 0,
@@ -3629,7 +3653,7 @@
    "auto": true,
    "status": "ok",
    "count": 20,
-   "lastOk": "2026-12-29T17:10:18.204Z",
+   "lastOk": "2026-12-29T17:44:32.399Z",
    "rating": 0.85,
    "change": 0,
    "judged": 0,
@@ -3644,7 +3668,7 @@
    "auto": true,
    "status": "ok",
    "count": 25,
-   "lastOk": "2026-12-29T17:10:18.204Z",
+   "lastOk": "2026-12-29T17:44:32.399Z",
    "rating": 0.6,
    "change": 0,
    "judged": 0,
@@ -3659,7 +3683,7 @@
    "auto": true,
    "status": "ok",
    "count": 100,
-   "lastOk": "2026-12-29T17:10:18.204Z",
+   "lastOk": "2026-12-29T17:44:32.399Z",
    "rating": 0.9,
    "change": 0,
    "judged": 0,
@@ -3674,7 +3698,7 @@
    "auto": true,
    "status": "ok",
    "count": 4,
-   "lastOk": "2026-12-29T17:10:18.204Z",
+   "lastOk": "2026-12-29T17:44:32.399Z",
    "rating": 0.85,
    "change": 0,
    "judged": 0,
@@ -3688,8 +3712,8 @@
    "reliability": 0.9,
    "auto": true,
    "status": "ok",
-   "count": 24,
-   "lastOk": "2026-12-29T17:10:18.204Z",
+   "count": 23,
+   "lastOk": "2026-12-29T17:44:32.399Z",
    "rating": 0.9,
    "change": 0,
    "judged": 0,
@@ -3704,7 +3728,7 @@
    "auto": true,
    "status": "ok",
    "count": 10,
-   "lastOk": "2026-12-29T17:10:18.204Z",
+   "lastOk": "2026-12-29T17:44:32.399Z",
    "rating": 0.7,
    "change": 0,
    "judged": 0,
@@ -3719,7 +3743,7 @@
    "auto": true,
    "status": "ok",
    "count": 10,
-   "lastOk": "2026-12-29T17:10:18.204Z",
+   "lastOk": "2026-12-29T17:44:32.399Z",
    "rating": 0.8,
    "change": 0,
    "judged": 0,
@@ -3734,7 +3758,7 @@
    "auto": true,
    "status": "ok",
    "count": 100,
-   "lastOk": "2026-12-29T17:10:18.204Z",
+   "lastOk": "2026-12-29T17:44:32.399Z",
    "rating": 0.55,
    "change": 0,
    "judged": 0,
@@ -3749,8 +3773,23 @@
    "auto": true,
    "status": "ok",
    "count": 50,
-   "lastOk": "2026-12-29T17:10:18.204Z",
+   "lastOk": "2026-12-29T17:44:32.399Z",
    "rating": 0.6,
+   "change": 0,
+   "judged": 0,
+   "right": 0
+  },
+  {
+   "id": "footy-headlines",
+   "name": "Footy Headlines",
+   "site": "https://www.footyheadlines.com",
+   "note": "Kit news and leaks. Most other sites repeat it",
+   "reliability": 0.75,
+   "auto": true,
+   "status": "ok",
+   "count": 3,
+   "lastOk": "2026-12-29T17:44:32.399Z",
+   "rating": 0.75,
    "change": 0,
    "judged": 0,
    "right": 0
@@ -4328,8 +4367,8 @@
     }
    ]
   },
-  "checked": "2026-12-29T17:10:18.204Z",
-  "tvAt": "2026-12-29T11:10:19.392Z",
+  "checked": "2026-12-29T17:44:32.399Z",
+  "tvAt": "2026-12-29T17:44:32.399Z",
   "officials": {
    "referee": "Tom Bramall",
    "var": "Constantine Hatzidakis",
@@ -5452,7 +5491,7 @@
     ]
    }
   ],
-  "at": "2026-12-29T17:10:18.204Z",
+  "at": "2026-12-29T17:44:32.399Z",
   "week": {
    "no": 18,
    "matches": [
@@ -5576,7 +5615,7 @@
     26,
     53
    ],
-   "at": "2026-12-29T17:10:18.204Z"
+   "at": "2026-12-29T17:44:32.399Z"
   }
  },
  "season": {
@@ -6118,7 +6157,7 @@
     "until": "8 January 2027"
    }
   ],
-  "at": "2026-12-29T17:10:18.204Z"
+  "at": "2026-12-29T17:44:32.399Z"
  },
  "window": {
   "name": "January 2027",
