@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T22:42:19.471Z",
+ "updated": "2026-12-29T23:42:20.126Z",
  "reports": [
   {
    "title": "Premier League transfer news: What every club plans to do in 2027 January window",
@@ -6610,6 +6610,184 @@
    "kind": "report",
    "opinion": false,
    "players": []
+  },
+  {
+   "title": "Farke explains why he's 'so proud' of away fans after 5-0 rout of Hull City",
+   "url": "https://www.leedsunited.com/en/news/farke-explains-why-hes-so-proud-of-away-fans-after-5-0-rout-of-hull-city",
+   "source": "Leeds United (official)",
+   "date": "2026-12-29T12:00:00.000Z",
+   "category": "Fans and community",
+   "origin": "Leeds United (official)",
+   "kind": "report",
+   "opinion": false,
+   "players": [],
+   "ai": 1
+  },
+  {
+   "title": "James Justin on how 'best game plan of the season' led to Hull City win",
+   "url": "https://www.leedsunited.com/en/news/james-justin-on-how-best-game-plan-of-the-season-led-to-hull-city-win",
+   "source": "Leeds United (official)",
+   "date": "2026-12-29T12:00:00.000Z",
+   "category": "Players",
+   "unsure": false,
+   "origin": "Leeds United (official)",
+   "kind": "report",
+   "opinion": false,
+   "players": []
+  },
+  {
+   "title": "Anton Stach makes health admission after two-goal cameo in rout of Hull City",
+   "url": "https://www.leedsunited.com/en/news/anton-stach-makes-health-admission-after-two-goal-cameo-in-rout-of-hull-city",
+   "source": "Leeds United (official)",
+   "date": "2026-12-29T12:00:00.000Z",
+   "category": "Injuries and team news",
+   "origin": "Leeds United (official)",
+   "kind": "report",
+   "opinion": false,
+   "players": [],
+   "ai": 1
+  },
+  {
+   "title": "Five-star Whites finish 2026 with ruthless win over Hull City",
+   "url": "https://www.leedsunited.com/en/news/five-star-whites-finish-2026-with-ruthless-win-over-hull-city",
+   "source": "Leeds United (official)",
+   "date": "2026-12-29T12:00:00.000Z",
+   "category": "Matches",
+   "origin": "Leeds United (official)",
+   "kind": "report",
+   "opinion": false,
+   "players": [],
+   "ai": 1
+  },
+  {
+   "title": "Jayden Bogle says Leeds United have put Boxing Day to bed ahead of derby clash",
+   "url": "https://www.leedsunited.com/en/news/jayden-bogle-says-leeds-united-have-put-boxing-day-to-bed-ahead-of-derby-clash",
+   "source": "Leeds United (official)",
+   "date": "2026-12-29T12:00:00.000Z",
+   "category": "Matches",
+   "unsure": false,
+   "origin": "Leeds United (official)",
+   "kind": "report",
+   "opinion": false,
+   "players": []
+  },
+  {
+   "title": "Captain, defender and attacker all return to Daniel Farke’s side for Hull visit",
+   "url": "https://www.leedsunited.com/en/news/captain-defender-and-attacker-all-return-to-daniel-farkes-side-for-hull-visit",
+   "source": "Leeds United (official)",
+   "date": "2026-12-29T12:00:00.000Z",
+   "category": "Injuries and team news",
+   "unsure": false,
+   "origin": "Leeds United (official)",
+   "kind": "report",
+   "opinion": false,
+   "players": []
+  },
+  {
+   "title": "Leeds United transfer news: Whites join Sunderland, Crystal Palace in striker hunt?",
+   "url": "https://www.sportsmole.co.uk/football/leeds-united/transfer-talk/news/which-three-pl-clubs-are-chasing-cardiff-star-moylan_612056.html",
+   "source": "Sports Mole",
+   "date": "2026-12-29T22:49:50.000Z",
+   "category": "Transfer talk",
+   "unsure": false,
+   "origin": "Sports Mole",
+   "kind": "report",
+   "opinion": false,
+   "note": "This is about Jack Moylan",
+   "players": [
+    {
+     "id": "jack-moylan",
+     "dir": "in",
+     "club": "Cardiff City",
+     "stage": "Interest",
+     "denied": false
+    }
+   ],
+   "ai": 1
+  },
+  {
+   "title": "'Passports out for Farke' - why Leeds fans are dreaming of Europe",
+   "url": "https://www.bbc.co.uk/sport/football/articles/cqrkkn8jzlgpo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Sport",
+   "date": "2026-12-29T23:12:26.000Z",
+   "category": "Premier League",
+   "origin": "BBC Sport",
+   "kind": "report",
+   "opinion": false,
+   "players": [],
+   "ai": 1
+  },
+  {
+   "title": "Sergej Jakirovic post-match interview - Hull City 0-5 Leeds United",
+   "url": "https://www.bbc.co.uk/sport/football/videos/ck9ddy5dzwjdo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Sport",
+   "date": "2026-12-29T22:50:18.000Z",
+   "category": "Manager and staff",
+   "origin": "BBC Sport",
+   "kind": "report",
+   "opinion": false,
+   "players": [],
+   "ai": 1
+  },
+  {
+   "title": "Daniel Farke post-match interview - Hull City 0-5 Leeds United",
+   "url": "https://www.bbc.co.uk/sport/football/videos/c3qjjrdlwgl4o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Sport",
+   "date": "2026-12-29T22:47:31.000Z",
+   "category": "Manager and staff",
+   "origin": "BBC Sport",
+   "kind": "report",
+   "opinion": false,
+   "players": [],
+   "ai": 1
+  },
+  {
+   "title": "Hull City boss certain of Leeds United’s European credentials after 5-0 battering",
+   "url": "https://www.yorkshireeveningpost.co.uk/sport/football/leeds-united/leeds-united-hull-city-sergej-jakirovic-reaction-9531483",
+   "source": "Yorkshire Evening Post",
+   "date": "2026-12-29T22:51:18.000Z",
+   "category": "Manager and staff",
+   "origin": "Yorkshire Evening Post",
+   "kind": "report",
+   "opinion": false,
+   "players": [],
+   "ai": 1
+  },
+  {
+   "title": "Daniel Farke picks out unexpected ‘best scene’ of Leeds United’s five-goal Hull City battering",
+   "url": "https://www.yorkshireeveningpost.co.uk/sport/football/leeds-united/leeds-united-hull-city-daniel-farke-9531407",
+   "source": "Yorkshire Evening Post",
+   "date": "2026-12-29T22:38:12.000Z",
+   "category": "Matches",
+   "origin": "Yorkshire Evening Post",
+   "kind": "report",
+   "opinion": false,
+   "players": [],
+   "ai": 1
+  },
+  {
+   "title": "Gulf in Hull City and Leeds United player ratings reflect one-sided game",
+   "url": "https://www.yorkshirepost.co.uk/sport/football/leeds-united/gulf-in-hull-city-and-leeds-united-player-ratings-reflect-one-sided-game-9531563",
+   "source": "Yorkshire Post",
+   "date": "2026-12-29T23:33:37.000Z",
+   "category": "Matches",
+   "origin": "Yorkshire Post",
+   "kind": "report",
+   "opinion": false,
+   "players": [],
+   "ai": 1
+  },
+  {
+   "title": "Daniel Farke pleased to see Leeds United's hunger against 'complicated' Hull City",
+   "url": "https://www.yorkshirepost.co.uk/sport/football/leeds-united/daniel-farke-pleased-to-see-leeds-uniteds-hunger-against-complicated-hull-city-9531498",
+   "source": "Yorkshire Post",
+   "date": "2026-12-29T22:58:57.000Z",
+   "category": "Manager and staff",
+   "origin": "Yorkshire Post",
+   "kind": "report",
+   "opinion": false,
+   "players": [],
+   "ai": 1
   }
  ],
  "players": {
@@ -7355,6 +7533,20 @@
   },
   "sam-matterface": {
    "name": "Sam Matterface"
+  },
+  "jack-moylan": {
+   "name": "Jack Moylan",
+   "wiki": "https://en.wikipedia.org/wiki/Jack_Moylan",
+   "dob": "2001-09-01",
+   "nat": "Irish",
+   "pos": "attacking midfielder, striker",
+   "club": "Cardiff City",
+   "parent": null,
+   "stats": {
+    "club": "Cardiff City",
+    "apps": 24,
+    "goals": 19
+   }
   }
  },
  "lookups": {
@@ -7653,6 +7845,10 @@
   "absolutely fanciful": {
    "at": 1798549818356,
    "id": null
+  },
+  "jack moylan": {
+   "at": 1798587740126,
+   "id": "jack-moylan"
   }
  },
  "sources": [
@@ -7664,8 +7860,8 @@
    "reliability": 1,
    "auto": true,
    "status": "ok",
-   "count": 3,
-   "lastOk": "2026-12-29T22:42:19.471Z",
+   "count": 9,
+   "lastOk": "2026-12-29T23:42:20.126Z",
    "rating": 1,
    "change": 0,
    "judged": 0,
@@ -7680,7 +7876,7 @@
    "auto": true,
    "status": "ok",
    "count": 19,
-   "lastOk": "2026-12-29T22:42:19.471Z",
+   "lastOk": "2026-12-29T23:42:20.126Z",
    "rating": 0.85,
    "change": 0,
    "judged": 0,
@@ -7695,7 +7891,7 @@
    "auto": true,
    "status": "ok",
    "count": 15,
-   "lastOk": "2026-12-29T22:42:19.471Z",
+   "lastOk": "2026-12-29T23:42:20.126Z",
    "rating": 0.75,
    "change": 0,
    "judged": 0,
@@ -7710,7 +7906,7 @@
    "auto": true,
    "status": "ok",
    "count": 10,
-   "lastOk": "2026-12-29T22:42:19.471Z",
+   "lastOk": "2026-12-29T23:42:20.126Z",
    "rating": 0.5,
    "change": 0,
    "judged": 0,
@@ -7725,7 +7921,7 @@
    "auto": true,
    "status": "ok",
    "count": 74,
-   "lastOk": "2026-12-29T22:42:19.471Z",
+   "lastOk": "2026-12-29T23:42:20.126Z",
    "rating": 0.24999999999999997,
    "change": -5,
    "judged": 0,
@@ -7742,8 +7938,8 @@
    "reliability": 0.35,
    "auto": true,
    "status": "ok",
-   "count": 131,
-   "lastOk": "2026-12-29T22:42:19.471Z",
+   "count": 132,
+   "lastOk": "2026-12-29T23:42:20.126Z",
    "rating": 0.35,
    "change": 0,
    "judged": 0,
@@ -7757,8 +7953,8 @@
    "reliability": 0.9,
    "auto": true,
    "status": "ok",
-   "count": 18,
-   "lastOk": "2026-12-29T22:42:19.471Z",
+   "count": 20,
+   "lastOk": "2026-12-29T23:42:20.126Z",
    "rating": 0.9,
    "change": 0,
    "judged": 0,
@@ -7772,8 +7968,8 @@
    "reliability": 0.88,
    "auto": true,
    "status": "ok",
-   "count": 7,
-   "lastOk": "2026-12-29T22:42:19.471Z",
+   "count": 9,
+   "lastOk": "2026-12-29T23:42:20.126Z",
    "rating": 0.88,
    "change": 0,
    "judged": 0,
@@ -7788,7 +7984,7 @@
    "auto": true,
    "status": "ok",
    "count": 20,
-   "lastOk": "2026-12-29T22:42:19.471Z",
+   "lastOk": "2026-12-29T23:42:20.126Z",
    "rating": 0.85,
    "change": 0,
    "judged": 0,
@@ -7803,7 +7999,7 @@
    "auto": true,
    "status": "ok",
    "count": 25,
-   "lastOk": "2026-12-29T22:42:19.471Z",
+   "lastOk": "2026-12-29T23:42:20.126Z",
    "rating": 0.6,
    "change": 0,
    "judged": 0,
@@ -7818,7 +8014,7 @@
    "auto": true,
    "status": "ok",
    "count": 100,
-   "lastOk": "2026-12-29T22:42:19.471Z",
+   "lastOk": "2026-12-29T23:42:20.126Z",
    "rating": 0.9,
    "change": 0,
    "judged": 0,
@@ -7832,8 +8028,8 @@
    "reliability": 0.85,
    "auto": true,
    "status": "ok",
-   "count": 4,
-   "lastOk": "2026-12-29T22:42:19.471Z",
+   "count": 6,
+   "lastOk": "2026-12-29T23:42:20.126Z",
    "rating": 0.85,
    "change": 0,
    "judged": 0,
@@ -7847,8 +8043,8 @@
    "reliability": 0.9,
    "auto": true,
    "status": "ok",
-   "count": 23,
-   "lastOk": "2026-12-29T22:42:19.471Z",
+   "count": 24,
+   "lastOk": "2026-12-29T23:42:20.126Z",
    "rating": 0.9,
    "change": 0,
    "judged": 0,
@@ -7863,7 +8059,7 @@
    "auto": true,
    "status": "ok",
    "count": 10,
-   "lastOk": "2026-12-29T22:42:19.471Z",
+   "lastOk": "2026-12-29T23:42:20.126Z",
    "rating": 0.7,
    "change": 0,
    "judged": 0,
@@ -7878,7 +8074,7 @@
    "auto": true,
    "status": "ok",
    "count": 10,
-   "lastOk": "2026-12-29T22:42:19.471Z",
+   "lastOk": "2026-12-29T23:42:20.126Z",
    "rating": 0.8,
    "change": 0,
    "judged": 0,
@@ -7893,7 +8089,7 @@
    "auto": true,
    "status": "ok",
    "count": 100,
-   "lastOk": "2026-12-29T22:42:19.471Z",
+   "lastOk": "2026-12-29T23:42:20.126Z",
    "rating": 0.55,
    "change": 0,
    "judged": 0,
@@ -7908,7 +8104,7 @@
    "auto": true,
    "status": "ok",
    "count": 50,
-   "lastOk": "2026-12-29T22:42:19.471Z",
+   "lastOk": "2026-12-29T23:42:20.126Z",
    "rating": 0.6,
    "change": 0,
    "judged": 0,
@@ -7923,7 +8119,7 @@
    "auto": true,
    "status": "ok",
    "count": 3,
-   "lastOk": "2026-12-29T22:42:19.471Z",
+   "lastOk": "2026-12-29T23:42:20.126Z",
    "rating": 0.75,
    "change": 0,
    "judged": 0,
@@ -9655,6 +9851,32 @@
    "them|https://www.dailymail.com/sport/football/article-16396207/Everton-vs-Manchester-City-Premier-League-LIVE.html?ns_mchannel=rss&ito=1490&ns_campaign=1490": {
     "at": 1798584139471,
     "players": []
+   },
+   "leeds|https://www.leedsunited.com/en/news/captain-defender-and-attacker-all-return-to-daniel-farkes-side-for-hull-visit": {
+    "at": 1798587740126,
+    "side": "leeds",
+    "title": "Captain, defender and attacker all return to Daniel Farke’s side for Hull visit",
+    "url": "https://www.leedsunited.com/en/news/captain-defender-and-attacker-all-return-to-daniel-farkes-side-for-hull-visit",
+    "source": "Leeds United (official)",
+    "official": true,
+    "date": "2026-12-29T12:00:00.000Z",
+    "players": [
+     {
+      "name": "Ethan Ampadu",
+      "status": "back",
+      "why": "suspension"
+     },
+     {
+      "name": "Gabriel Gudmundsson",
+      "status": "back",
+      "why": null
+     },
+     {
+      "name": "Anton Stach",
+      "status": "back",
+      "why": null
+     }
+    ]
    }
   },
   "fixtures": [
@@ -9827,7 +10049,7 @@
     "tbc": false
    }
   ],
-  "fixturesAt": 1798584139471,
+  "fixturesAt": 1798587740126,
   "lastMatch": 1798579942783,
   "next": "2027-01-01T20:00:00.000ZEverton",
   "squad": [
@@ -10314,23 +10536,33 @@
   }
  },
  "brief": {
-  "key": "v10|Leeds want 'highly-rated' midfielder who has same agent as Lamine Yamal - report|Hull City 0 Leeds United 5: Show of force as mighty Whites hand out Tigers' first mauling of impressive season|Leeds United player ratings vs Hull City as Anton Stach and teammate get 9/10|Stach thumps in FIFTH for Leeds at Hull|'That just pinged in!' - Leeds hit Hull with a FOURTH from Stach|Joe Gelhardt reveals how Leeds made his dreams come true ahead of Hull reunion|Luke Humphries makes 'Cheeky' gesture to anti-Leeds chants at PDC World Darts Championship|Oxford United next manager: Ex-Sheffield United, Hull City and Leeds United men among early favourites|Leeds United legend Ian Harte auctioning shirts from club's historic Champions League run|Daniel Farke on Leeds United January transfer window and squad stance with Tottenham man answer|Ethan Ampadu assesses Hull City's start to the season and Leeds mentality|Leeds United fan shop to shut with 'closed for good' message issued|'What a tool' - Deeney slams PL manager's comments in 'Unbelievable' admission on Leeds ace|Jamie Redknapp gives 'Nightmare' verdict after Becky Ives annoyed by what she has to say about Leeds|ETHAN AMPADU INTERVIEW: Leeds United's inspirational captain on being his own harshest critic, upholding standards at Thorp Arch, why he got 'a bit too drunk' at their promotion parade - and his dream to emulate Billy Bremner|Information for supporters travelling to the MKM Stadium|FPL: 31 points in last six games for Swiss star|Win a mascot experience for Bournemouth fixture|‘Done more to help’ - Sean Longstaff’s message to Leeds United squad after Ilia Gruev own goal|Leeds United transfer news: Jaka Bijol stance 'revealed' amid Man Utd links|“Nowhere near” - Leeds United fans on Aston Villa defeat, Ilia Gruev own goal and squad declaration|Former Leeds United striker reveals broken £1m promise and explains Elland Road love|Leeds United face transfer gamble as goals dilemma sparks attack question",
-  "at": "2026-12-29T22:42:39.167Z",
+  "key": "v10|Leeds United transfer news: Whites join Sunderland, Crystal Palace in striker hunt?|Daniel Farke pleased to see Leeds United's hunger against 'complicated' Hull City|Hull City boss certain of Leeds United’s European credentials after 5-0 battering|Sergej Jakirovic post-match interview - Hull City 0-5 Leeds United|Daniel Farke post-match interview - Hull City 0-5 Leeds United|Hull City 0 Leeds United 5: Show of force as mighty Whites hand out Tigers' first mauling of impressive season|Leeds United player ratings vs Hull City as Anton Stach and teammate get 9/10|Stach thumps in FIFTH for Leeds at Hull|'That just pinged in!' - Leeds hit Hull with a FOURTH from Stach|Joe Gelhardt reveals how Leeds made his dreams come true ahead of Hull reunion|Luke Humphries makes 'Cheeky' gesture to anti-Leeds chants at PDC World Darts Championship|Oxford United next manager: Ex-Sheffield United, Hull City and Leeds United men among early favourites|Leeds United legend Ian Harte auctioning shirts from club's historic Champions League run|Daniel Farke on Leeds United January transfer window and squad stance with Tottenham man answer|Ethan Ampadu assesses Hull City's start to the season and Leeds mentality|Farke explains why he's 'so proud' of away fans after 5-0 rout of Hull City|James Justin on how 'best game plan of the season' led to Hull City win|Leeds United fan shop to shut with 'closed for good' message issued|'What a tool' - Deeney slams PL manager's comments in 'Unbelievable' admission on Leeds ace|Jamie Redknapp gives 'Nightmare' verdict after Becky Ives annoyed by what she has to say about Leeds",
+  "at": "2026-12-29T23:42:45.446Z",
   "overall": null,
   "points": [
    {
-    "topic": "Transfers",
-    "text": "Leeds United are reported to be interested in signing Viking FK midfielder Tobias Moi.",
+    "topic": "Manager",
+    "text": "Daniel Farke expressed his pride in the players' hunger and the away fans following the win at Hull City.",
     "from": [
      {
-      "title": "Leeds want 'highly-rated' midfielder who has same agent as Lamine Yamal - report",
-      "url": "https://motleedsnews.com/transfers/meet-leeds-united-target-tobias-moi-the-midfielder-with-the-same-agent-as-lamine-yamal",
-      "source": "MOT Leeds News"
+      "title": "Daniel Farke pleased to see Leeds United's hunger against 'complicated' Hull City",
+      "url": "https://www.yorkshirepost.co.uk/sport/football/leeds-united/daniel-farke-pleased-to-see-leeds-uniteds-hunger-against-complicated-hull-city-9531498",
+      "source": "Yorkshire Post"
+     },
+     {
+      "title": "Daniel Farke post-match interview - Hull City 0-5 Leeds United",
+      "url": "https://www.bbc.co.uk/sport/football/videos/c3qjjrdlwgl4o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport"
+     },
+     {
+      "title": "Farke explains why he's 'so proud' of away fans after 5-0 rout of Hull City",
+      "url": "https://www.leedsunited.com/en/news/farke-explains-why-hes-so-proud-of-away-fans-after-5-0-rout-of-hull-city",
+      "source": "Leeds United (official)"
      }
     ]
    }
   ],
-  "stories": 23
+  "stories": 20
  },
  "league": {
   "season": "2026-27",
@@ -11061,7 +11293,7 @@
    "19": "down",
    "20": "down"
   },
-  "at": 1798584139471,
+  "at": 1798587740126,
   "fixtures": [
    {
     "week": 1,
@@ -13846,7 +14078,7 @@
     "date": "2026-12-30T20:15:00.000Z"
    }
   },
-  "oddsAt": 1798584139471,
+  "oddsAt": 1798587740126,
   "played": {
    "ARS_COV": "2026-08-21T19:00:00.000Z",
    "HUL_MUN": "2026-08-22T11:30:00.000Z",
@@ -15749,7 +15981,7 @@
     "r": "L"
    }
   ],
-  "at": 1798584139471
+  "at": 1798587740126
  },
  "rivalsFixed": true,
  "verdicts": [],
@@ -15857,7 +16089,7 @@
    "bad": 3
   },
   "Sports Mole": {
-   "n": 2,
+   "n": 3,
    "bad": 0
   },
   "Leeds Live": {
@@ -15867,6 +16099,16 @@
  },
  "reader": 3,
  "lessons": [
+  {
+   "title": "Five-star Whites finish 2026 with ruthless win over Hull City",
+   "topic": "Matches",
+   "by": "ai"
+  },
+  {
+   "title": "Gulf in Hull City and Leeds United player ratings reflect one-sided game",
+   "topic": "Matches",
+   "by": "ai"
+  },
   {
    "title": "MOT View: 6/10 way too sloppy, 9/10 sensational - Leeds player ratings in demolition v Hull",
    "topic": "Matches",
@@ -16050,7 +16292,7 @@
     },
     "tried": {
      "sky": 1798549818356,
-     "them": 1798573340486
+     "them": 1798587740126
     }
    },
    "2026-12-19": {
@@ -16088,12 +16330,13 @@
    "2026-12-29": {
     "ids": {
      "sky": "x4a8Pb9LCJ4",
-     "nbc": "bGn0QqwYMbY"
+     "nbc": "bGn0QqwYMbY",
+     "club": "8h4jz9ScGDw"
     },
     "tried": {
      "sky": 1798579942783,
      "nbc": 1798584139471,
-     "them": 1798584139471
+     "them": 1798587740126
     },
     "bbc": "https://www.bbc.co.uk/sport/football/videos/ck879wwwl4gpo"
    }
@@ -16316,13 +16559,6 @@
     "secs": 106,
     "uk": true
    },
-   "JjU6Jb0v26o": {
-    "at": 1798535616248,
-    "ok": true,
-    "embed": true,
-    "secs": 147,
-    "uk": true
-   },
    "HPXkPNdYqPU": {
     "at": 1798536010602,
     "ok": true,
@@ -16385,9 +16621,22 @@
     "embed": true,
     "secs": 166,
     "uk": true
+   },
+   "8h4jz9ScGDw": {
+    "at": 1798587740126,
+    "ok": true,
+    "embed": true,
+    "secs": 120,
+    "uk": true
    }
   },
   "club": [
+   {
+    "id": "8h4jz9ScGDw",
+    "title": "Hull City 0-5 Leeds United | Premier League highlights | Five-star Whites maul Tigers!",
+    "date": "2026-12-29T23:30:08Z",
+    "ch": "UCyQcJHDN4uYfPa1DHzKVSnw"
+   },
    {
     "id": "_90JPrSCV48",
     "title": "“Terrific from the boys” | Daniel Farke reaction | Hull City 0-5 Leeds United",
@@ -16561,12 +16810,6 @@
     "title": "“Really good point” | Harry Wilson | Liverpool 0-0 Leeds United",
     "date": "2026-12-12T17:53:26Z",
     "ch": "UCyQcJHDN4uYfPa1DHzKVSnw"
-   },
-   {
-    "id": "JjU6Jb0v26o",
-    "title": "“Still a terrific result” | Daniel Farke reaction | Liverpool 0-0 Leeds United",
-    "date": "2026-12-12T17:50:59Z",
-    "ch": "UCyQcJHDN4uYfPa1DHzKVSnw"
    }
   ],
   "key": true,
@@ -16577,6 +16820,6 @@
    "Ipswich": "UCjNwxJec96lMWgCXjEDhXgQ",
    "Hull": "UC8MRV5E-Bi5qWomGjOF0ZQg"
   },
-  "at": 1798584139471
+  "at": 1798587740126
  }
 }
