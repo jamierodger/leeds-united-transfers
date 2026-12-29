@@ -49,7 +49,7 @@ try{if((matchMedia('(display-mode: standalone)').matches||navigator.standalone)&
 <link rel="apple-touch-startup-image" href="start/1878x2670.png" media="(device-width:626px) and (device-height:890px) and (-webkit-device-pixel-ratio:3) and (orientation:portrait)">
 <link rel="apple-touch-startup-image" href="start/2670x1878.png" media="(device-width:626px) and (device-height:890px) and (-webkit-device-pixel-ratio:3) and (orientation:landscape)">
 <!-- /start pictures -->
-<script>try{const r=document.documentElement.dataset;r.cards='compact';let s=JSON.parse(localStorage.getItem('leeds-settings'));if(!s?.cards){s={...s,cards:localStorage.getItem('leeds-seen')?'detailed':'compact'};localStorage.setItem('leeds-settings',JSON.stringify(s))}if(s.theme)r.theme=s.theme;if(s.size)r.size=s.size;if(s.cards)r.cards=s.cards;if(s.theme==='retro')document.querySelector('meta[name=theme-color]').content='#142a66'}catch{}</script>
+<script>/* New people start on Compact, or Detailed on a computer (a big screen with a mouse or trackpad). */const START=screen.width>=1100&&matchMedia('(hover:hover) and (pointer:fine)').matches?'detailed':'compact';try{const r=document.documentElement.dataset;r.cards=START;let s=JSON.parse(localStorage.getItem('leeds-settings'));if(!s?.cards){s={...s,cards:localStorage.getItem('leeds-seen')?'detailed':START};localStorage.setItem('leeds-settings',JSON.stringify(s))}if(s.theme)r.theme=s.theme;if(s.size)r.size=s.size;if(s.cards)r.cards=s.cards;if(s.theme==='retro')document.querySelector('meta[name=theme-color]').content='#142a66'}catch{}</script>
 <style>
 @font-face{font-family:Gabarito;src:url(fonts/gabarito.woff2) format("woff2");font-weight:400 900;font-display:swap}
 @font-face{font-family:Hanken;src:url(fonts/hanken.woff2) format("woff2");font-weight:100 900;font-display:swap}
@@ -243,7 +243,7 @@ const TR={new:'New story',hotter:'Getting hotter',steady:'Steady',colder:'Coolin
 const day=d=>new Date(d).toLocaleDateString('en-GB',{day:'numeric',month:'short',...TZ}),time=d=>new Date(d).toLocaleTimeString('en-GB',{hour:'2-digit',minute:'2-digit',...TZ});
 // Settings and reading history. Kept in this browser only.
 const read=(k,d)=>{try{return {...d,...JSON.parse(localStorage.getItem(k))}}catch{return {...d}}},write=(k,v)=>{try{localStorage.setItem(k,JSON.stringify(v))}catch{}};
-const BASE={size:'standard',theme:'auto',cards:'compact',tab:'news',min:0,mute:[],skip:[],rivals:[],spoil:false,insta:false,video:false,shown:''},TABS={news:'News',in:'Transfers in',out:'Transfers out',match:'Match',table:'Table',fans:'Fans',squad:'Club'},APP='Our End',TEST=/preview/.test(location.hostname);
+const BASE={size:'standard',theme:'auto',cards:START,tab:'news',min:0,mute:[],skip:[],rivals:[],spoil:false,insta:false,video:false,shown:''},TABS={news:'News',in:'Transfers in',out:'Transfers out',match:'Match',table:'Table',fans:'Fans',squad:'Club'},APP='Our End',TEST=/preview/.test(location.hostname);
 let S=read('leeds-settings',BASE),V=read('leeds-seen',{prev:'',seen:'',at:0,read:[]}),A=read('leeds-alerts',{on:false,types:['deals','links','match','team'],endpoint:'',owner:false}),OW=read('leeds-owner',{on:false}).on,OD=null,omsg='',obusy=false,amsg='',abusy=false;
 const look=()=>{const r=document.documentElement.dataset;r.theme=S.theme;r.size=S.size;r.cards=S.cards;document.querySelector('meta[name=theme-color]').content=S.theme==='retro'?'#142a66':'#0b1c55'};
 const saveS=()=>{write('leeds-settings',S);look();stir()},okp=p=>p.cred.score>=S.min;try{localStorage.removeItem('leeds-follow')}catch{}
