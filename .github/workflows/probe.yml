@@ -1,0 +1,14 @@
+name: Probe
+on: { push: { branches: [probe-kits] } }
+permissions: { contents: read }
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 22 }
+      - run: node src/collect.mjs
+      - run: |
+          node -e 'const d=JSON.parse(require("fs").readFileSync("public/data.json"));console.log("PROBE stories",d.news.length,"sources failed:",d.sources.filter(s=>s.status==="failed").map(s=>s.name).join()||"none");for(const n of d.news)if(n.category==="Kits")console.log("PROBE",n.date,n.source,"|",n.title);const s=d.sources.find(s=>s.id==="footy-headlines");console.log("PROBE",JSON.stringify(s))'
