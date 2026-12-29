@@ -651,7 +651,7 @@
   }
  ],
  "moves": [],
- "updated": "2026-12-29T18:22:31.879Z",
+ "updated": "2026-12-29T18:42:41.704Z",
  "seeded": false,
  "players": [
   {
@@ -696,8 +696,8 @@
     0,
     0,
     1,
-    1,
-    1,
+    2,
+    0,
     0,
     0,
     1,
@@ -925,7 +925,7 @@
      "Only opinion or pundit talk, so scored low"
     ]
    },
-   "heat": 0.83,
+   "heat": 0.82,
    "trend": "hotter",
    "days": [
     0,
@@ -2288,6 +2288,22 @@
  ],
  "news": [
   {
+   "title": "Hull City vs Leeds United live goals and updates from final 2026 fixture",
+   "url": "https://www.leeds-live.co.uk/sport/leeds-united/hull-city-v-leeds-live-35113510",
+   "source": "Leeds Live",
+   "origin": "Leeds Live",
+   "date": "2026-12-29T18:27:14.000Z",
+   "category": "Matches"
+  },
+  {
+   "title": "Big defensive change amid quadruple boost as Daniel Farke names Leeds United team vs Hull City",
+   "url": "https://www.yorkshireeveningpost.co.uk/sport/football/leeds-united/leeds-united-hull-city-gabi-gudmundsson-anton-stach-ethan-ampadu-dan-james-9529465",
+   "source": "Yorkshire Evening Post",
+   "origin": "Yorkshire Evening Post",
+   "date": "2026-12-29T18:18:09.000Z",
+   "category": "Injuries and team news"
+  },
+  {
    "title": "Hull City vs Leeds team news LIVE!",
    "url": "https://www.skysports.com/football/hull-city-vs-leeds-united/live/559619",
    "source": "Sky Sports",
@@ -3480,22 +3496,6 @@
    "category": "Matches"
   },
   {
-   "title": "Opinion: Leeds United 2026 awards - 30-yard stunner wins best goal, star finally gets more credit",
-   "url": "https://motleedsnews.com/match/leeds-united-2026-awards-30-yard-stunner-wins-best-goal-star-finally-gets-credit",
-   "source": "MOT Leeds News",
-   "origin": "MOT Leeds News",
-   "date": "2026-12-24T20:00:00.000Z",
-   "category": "Players"
-  },
-  {
-   "title": "'Unbelievable' - talkSPORT pundit blown away by Leeds fans, result predicted vs Aston Villa",
-   "url": "https://motleedsnews.com/match/leeds-united-fans-unbelievable-as-exciting-scoreline-predicted-vs-aston-villa",
-   "source": "MOT Leeds News",
-   "origin": "MOT Leeds News",
-   "date": "2026-12-24T17:00:00.000Z",
-   "category": "Matches"
-  },
-  {
    "title": "Leeds United 27-28 Home Kit Info Leaked",
    "url": "https://www.footyheadlines.com/1041303232/leeds-united-27-28-home-kit-info-leaked.html",
    "source": "Footy Headlines",
@@ -3530,7 +3530,7 @@
    "auto": true,
    "status": "ok",
    "count": 3,
-   "lastOk": "2026-12-29T18:22:31.879Z",
+   "lastOk": "2026-12-29T18:42:41.704Z",
    "rating": 1,
    "change": 0,
    "judged": 0,
@@ -3545,7 +3545,7 @@
    "auto": true,
    "status": "ok",
    "count": 19,
-   "lastOk": "2026-12-29T18:22:31.879Z",
+   "lastOk": "2026-12-29T18:42:41.704Z",
    "rating": 0.85,
    "change": 0,
    "judged": 0,
@@ -3560,7 +3560,7 @@
    "auto": true,
    "status": "ok",
    "count": 15,
-   "lastOk": "2026-12-29T18:22:31.879Z",
+   "lastOk": "2026-12-29T18:42:41.704Z",
    "rating": 0.75,
    "change": 0,
    "judged": 0,
@@ -3575,7 +3575,7 @@
    "auto": true,
    "status": "ok",
    "count": 10,
-   "lastOk": "2026-12-29T18:22:31.879Z",
+   "lastOk": "2026-12-29T18:42:41.704Z",
    "rating": 0.5,
    "change": 0,
    "judged": 0,
@@ -3589,8 +3589,8 @@
    "reliability": 0.3,
    "auto": true,
    "status": "ok",
-   "count": 75,
-   "lastOk": "2026-12-29T18:22:31.879Z",
+   "count": 74,
+   "lastOk": "2026-12-29T18:42:41.704Z",
    "rating": 0.24999999999999997,
    "change": -5,
    "judged": 0,
@@ -3608,7 +3608,7 @@
    "auto": true,
    "status": "ok",
    "count": 123,
-   "lastOk": "2026-12-29T18:22:31.879Z",
+   "lastOk": "2026-12-29T18:42:41.704Z",
    "rating": 0.35,
    "change": 0,
    "judged": 0,
@@ -3623,7 +3623,7 @@
    "auto": true,
    "status": "ok",
    "count": 17,
-   "lastOk": "2026-12-29T18:22:31.879Z",
+   "lastOk": "2026-12-29T18:42:41.704Z",
    "rating": 0.9,
    "change": 0,
    "judged": 0,
@@ -3637,8 +3637,8 @@
    "reliability": 0.88,
    "auto": true,
    "status": "ok",
-   "count": 4,
-   "lastOk": "2026-12-29T18:22:31.879Z",
+   "count": 5,
+   "lastOk": "2026-12-29T18:42:41.704Z",
    "rating": 0.88,
    "change": 0,
    "judged": 0,
@@ -3653,7 +3653,7 @@
    "auto": true,
    "status": "ok",
    "count": 20,
-   "lastOk": "2026-12-29T18:22:31.879Z",
+   "lastOk": "2026-12-29T18:42:41.704Z",
    "rating": 0.85,
    "change": 0,
    "judged": 0,
@@ -3668,7 +3668,7 @@
    "auto": true,
    "status": "ok",
    "count": 25,
-   "lastOk": "2026-12-29T18:22:31.879Z",
+   "lastOk": "2026-12-29T18:42:41.704Z",
    "rating": 0.6,
    "change": 0,
    "judged": 0,
@@ -3683,7 +3683,7 @@
    "auto": true,
    "status": "ok",
    "count": 100,
-   "lastOk": "2026-12-29T18:22:31.879Z",
+   "lastOk": "2026-12-29T18:42:41.704Z",
    "rating": 0.9,
    "change": 0,
    "judged": 0,
@@ -3698,7 +3698,7 @@
    "auto": true,
    "status": "ok",
    "count": 4,
-   "lastOk": "2026-12-29T18:22:31.879Z",
+   "lastOk": "2026-12-29T18:42:41.704Z",
    "rating": 0.85,
    "change": 0,
    "judged": 0,
@@ -3713,7 +3713,7 @@
    "auto": true,
    "status": "ok",
    "count": 23,
-   "lastOk": "2026-12-29T18:22:31.879Z",
+   "lastOk": "2026-12-29T18:42:41.704Z",
    "rating": 0.9,
    "change": 0,
    "judged": 0,
@@ -3728,7 +3728,7 @@
    "auto": true,
    "status": "ok",
    "count": 10,
-   "lastOk": "2026-12-29T18:22:31.879Z",
+   "lastOk": "2026-12-29T18:42:41.704Z",
    "rating": 0.7,
    "change": 0,
    "judged": 0,
@@ -3743,7 +3743,7 @@
    "auto": true,
    "status": "ok",
    "count": 10,
-   "lastOk": "2026-12-29T18:22:31.879Z",
+   "lastOk": "2026-12-29T18:42:41.704Z",
    "rating": 0.8,
    "change": 0,
    "judged": 0,
@@ -3758,7 +3758,7 @@
    "auto": true,
    "status": "ok",
    "count": 100,
-   "lastOk": "2026-12-29T18:22:31.879Z",
+   "lastOk": "2026-12-29T18:42:41.704Z",
    "rating": 0.55,
    "change": 0,
    "judged": 0,
@@ -3773,7 +3773,7 @@
    "auto": true,
    "status": "ok",
    "count": 50,
-   "lastOk": "2026-12-29T18:22:31.879Z",
+   "lastOk": "2026-12-29T18:42:41.704Z",
    "rating": 0.6,
    "change": 0,
    "judged": 0,
@@ -3788,7 +3788,7 @@
    "auto": true,
    "status": "ok",
    "count": 3,
-   "lastOk": "2026-12-29T18:22:31.879Z",
+   "lastOk": "2026-12-29T18:42:41.704Z",
    "rating": 0.75,
    "change": 0,
    "judged": 0,
@@ -3855,7 +3855,217 @@
    "tv": [
     "Sky Sports Ultra HDR",
     "Sky Sports+"
-   ]
+   ],
+   "sheet": {
+    "final": false,
+    "by": [
+     "Leeds United (official)"
+    ],
+    "started": [
+     {
+      "name": "James Trafford",
+      "no": 1
+     },
+     {
+      "name": "Tarik Muharemović",
+      "no": 5
+     },
+     {
+      "name": "Joe Rodon",
+      "no": 6
+     },
+     {
+      "name": "Nico Elvedi",
+      "no": 30
+     },
+     {
+      "name": "Jayden Bogle",
+      "no": 2
+     },
+     {
+      "name": "Ethan Ampadu",
+      "no": 4
+     },
+     {
+      "name": "Ao Tanaka",
+      "no": 22
+     },
+     {
+      "name": "James Justin",
+      "no": 24
+     },
+     {
+      "name": "Sean Longstaff",
+      "no": 8
+     },
+     {
+      "name": "Noah Okafor",
+      "no": 19
+     },
+     {
+      "name": "Dominic Calvert-Lewin",
+      "no": 9
+     }
+    ],
+    "on": [],
+    "unused": [
+     {
+      "name": "Gabriel Gudmundsson",
+      "no": 3
+     },
+     {
+      "name": "Daniel James",
+      "no": 7
+     },
+     {
+      "name": "Harry Wilson",
+      "no": 10
+     },
+     {
+      "name": "Lukas Nmecha",
+      "no": 14
+     },
+     {
+      "name": "Jaka Bijol",
+      "no": 15
+     },
+     {
+      "name": "Michael Zetterer",
+      "no": 16
+     },
+     {
+      "name": "Anton Stach",
+      "no": 18
+     },
+     {
+      "name": "Melvin Bard",
+      "no": 26
+     },
+     {
+      "name": "Ilia Gruev",
+      "no": 44
+     }
+    ],
+    "missing": [
+     {
+      "name": "Brenden Aaronson",
+      "status": "out",
+      "why": "foot"
+     },
+     {
+      "name": "Alex Cairns"
+     },
+     {
+      "name": "Jean-Mattéo Bahoya"
+     },
+     {
+      "name": "Rhys Chadwick"
+     },
+     {
+      "name": "Rory Mahady"
+     },
+     {
+      "name": "Alfie Cresswell"
+     },
+     {
+      "name": "Jayden Lienou"
+     },
+     {
+      "name": "Callum Mills"
+     },
+     {
+      "name": "Mateo Joseph",
+      "status": "out",
+      "why": "knee"
+     }
+    ],
+    "them": {
+     "xi": [
+      {
+       "name": "Konstantinos Tzolakis",
+       "no": 19
+      },
+      {
+       "name": "Ryan Giles",
+       "no": 3
+      },
+      {
+       "name": "Semi Ajayi",
+       "no": 6
+      },
+      {
+       "name": "John Egan",
+       "no": 15
+      },
+      {
+       "name": "Paddy McNair",
+       "no": 17
+      },
+      {
+       "name": "Matt Crooks",
+       "no": 25
+      },
+      {
+       "name": "Regan Slater",
+       "no": 27
+      },
+      {
+       "name": "Sorba Thomas",
+       "no": 7
+      },
+      {
+       "name": "Mohamed Belloumi",
+       "no": 10
+      },
+      {
+       "name": "Joe Gelhardt",
+       "no": 11
+      },
+      {
+       "name": "Ilyas Ansah",
+       "no": 28
+      }
+     ],
+     "subs": [
+      {
+       "name": "Jack Butland",
+       "no": 1
+      },
+      {
+       "name": "Charlie Hughes",
+       "no": 4
+      },
+      {
+       "name": "Dillon Phillips",
+       "no": 12
+      },
+      {
+       "name": "Jens Hjertø-Dahl",
+       "no": 14
+      },
+      {
+       "name": "Lucas Herrington",
+       "no": 22
+      },
+      {
+       "name": "Abdülkadir Ömür",
+       "no": 33
+      },
+      {
+       "name": "Christos Mouzakitis",
+       "no": 36
+      },
+      {
+       "name": "Mohamed-Ali Cho",
+       "no": 50
+      },
+      {
+       "name": "Ben Robinson",
+       "no": 52
+      }
+     ]
+    }
+   }
   },
   "fixtures": [
    {
@@ -3869,7 +4079,217 @@
     "tv": [
      "Sky Sports Ultra HDR",
      "Sky Sports+"
-    ]
+    ],
+    "sheet": {
+     "final": false,
+     "by": [
+      "Leeds United (official)"
+     ],
+     "started": [
+      {
+       "name": "James Trafford",
+       "no": 1
+      },
+      {
+       "name": "Tarik Muharemović",
+       "no": 5
+      },
+      {
+       "name": "Joe Rodon",
+       "no": 6
+      },
+      {
+       "name": "Nico Elvedi",
+       "no": 30
+      },
+      {
+       "name": "Jayden Bogle",
+       "no": 2
+      },
+      {
+       "name": "Ethan Ampadu",
+       "no": 4
+      },
+      {
+       "name": "Ao Tanaka",
+       "no": 22
+      },
+      {
+       "name": "James Justin",
+       "no": 24
+      },
+      {
+       "name": "Sean Longstaff",
+       "no": 8
+      },
+      {
+       "name": "Noah Okafor",
+       "no": 19
+      },
+      {
+       "name": "Dominic Calvert-Lewin",
+       "no": 9
+      }
+     ],
+     "on": [],
+     "unused": [
+      {
+       "name": "Gabriel Gudmundsson",
+       "no": 3
+      },
+      {
+       "name": "Daniel James",
+       "no": 7
+      },
+      {
+       "name": "Harry Wilson",
+       "no": 10
+      },
+      {
+       "name": "Lukas Nmecha",
+       "no": 14
+      },
+      {
+       "name": "Jaka Bijol",
+       "no": 15
+      },
+      {
+       "name": "Michael Zetterer",
+       "no": 16
+      },
+      {
+       "name": "Anton Stach",
+       "no": 18
+      },
+      {
+       "name": "Melvin Bard",
+       "no": 26
+      },
+      {
+       "name": "Ilia Gruev",
+       "no": 44
+      }
+     ],
+     "missing": [
+      {
+       "name": "Brenden Aaronson",
+       "status": "out",
+       "why": "foot"
+      },
+      {
+       "name": "Alex Cairns"
+      },
+      {
+       "name": "Jean-Mattéo Bahoya"
+      },
+      {
+       "name": "Rhys Chadwick"
+      },
+      {
+       "name": "Rory Mahady"
+      },
+      {
+       "name": "Alfie Cresswell"
+      },
+      {
+       "name": "Jayden Lienou"
+      },
+      {
+       "name": "Callum Mills"
+      },
+      {
+       "name": "Mateo Joseph",
+       "status": "out",
+       "why": "knee"
+      }
+     ],
+     "them": {
+      "xi": [
+       {
+        "name": "Konstantinos Tzolakis",
+        "no": 19
+       },
+       {
+        "name": "Ryan Giles",
+        "no": 3
+       },
+       {
+        "name": "Semi Ajayi",
+        "no": 6
+       },
+       {
+        "name": "John Egan",
+        "no": 15
+       },
+       {
+        "name": "Paddy McNair",
+        "no": 17
+       },
+       {
+        "name": "Matt Crooks",
+        "no": 25
+       },
+       {
+        "name": "Regan Slater",
+        "no": 27
+       },
+       {
+        "name": "Sorba Thomas",
+        "no": 7
+       },
+       {
+        "name": "Mohamed Belloumi",
+        "no": 10
+       },
+       {
+        "name": "Joe Gelhardt",
+        "no": 11
+       },
+       {
+        "name": "Ilyas Ansah",
+        "no": 28
+       }
+      ],
+      "subs": [
+       {
+        "name": "Jack Butland",
+        "no": 1
+       },
+       {
+        "name": "Charlie Hughes",
+        "no": 4
+       },
+       {
+        "name": "Dillon Phillips",
+        "no": 12
+       },
+       {
+        "name": "Jens Hjertø-Dahl",
+        "no": 14
+       },
+       {
+        "name": "Lucas Herrington",
+        "no": 22
+       },
+       {
+        "name": "Abdülkadir Ömür",
+        "no": 33
+       },
+       {
+        "name": "Christos Mouzakitis",
+        "no": 36
+       },
+       {
+        "name": "Mohamed-Ali Cho",
+        "no": 50
+       },
+       {
+        "name": "Ben Robinson",
+        "no": 52
+       }
+      ]
+     }
+    }
    },
    {
     "opponent": "Everton",
@@ -4367,7 +4787,7 @@
     }
    ]
   },
-  "checked": "2026-12-29T18:22:31.879Z",
+  "checked": "2026-12-29T18:42:41.704Z",
   "tvAt": "2026-12-29T17:44:32.399Z",
   "officials": {
    "referee": "Tom Bramall",
@@ -5491,7 +5911,7 @@
     ]
    }
   ],
-  "at": "2026-12-29T18:22:31.879Z",
+  "at": "2026-12-29T18:42:41.704Z",
   "week": {
    "no": 18,
    "matches": [
@@ -5615,7 +6035,7 @@
     26,
     53
    ],
-   "at": "2026-12-29T18:22:31.879Z"
+   "at": "2026-12-29T18:42:41.704Z"
   }
  },
  "season": {
@@ -6157,7 +6577,7 @@
     "until": "8 January 2027"
    }
   ],
-  "at": "2026-12-29T18:22:31.879Z"
+  "at": "2026-12-29T18:42:41.704Z"
  },
  "window": {
   "name": "January 2027",

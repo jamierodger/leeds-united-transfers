@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T18:22:31.879Z",
+ "updated": "2026-12-29T18:42:41.704Z",
  "reports": [
   {
    "title": "Premier League transfer news: What every club plans to do in 2027 January window",
@@ -6346,6 +6346,30 @@
    "opinion": false,
    "players": [],
    "ai": 1
+  },
+  {
+   "title": "Big defensive change amid quadruple boost as Daniel Farke names Leeds United team vs Hull City",
+   "url": "https://www.yorkshireeveningpost.co.uk/sport/football/leeds-united/leeds-united-hull-city-gabi-gudmundsson-anton-stach-ethan-ampadu-dan-james-9529465",
+   "source": "Yorkshire Evening Post",
+   "date": "2026-12-29T18:18:09.000Z",
+   "category": "Injuries and team news",
+   "unsure": false,
+   "origin": "Yorkshire Evening Post",
+   "kind": "report",
+   "opinion": false,
+   "players": []
+  },
+  {
+   "title": "Hull City vs Leeds United live goals and updates from final 2026 fixture",
+   "url": "https://www.leeds-live.co.uk/sport/leeds-united/hull-city-v-leeds-live-35113510",
+   "source": "Leeds Live",
+   "date": "2026-12-29T18:27:14.000Z",
+   "category": "Matches",
+   "unsure": false,
+   "origin": "Leeds Live",
+   "kind": "report",
+   "opinion": false,
+   "players": []
   }
  ],
  "players": {
@@ -7401,7 +7425,7 @@
    "auto": true,
    "status": "ok",
    "count": 3,
-   "lastOk": "2026-12-29T18:22:31.879Z",
+   "lastOk": "2026-12-29T18:42:41.704Z",
    "rating": 1,
    "change": 0,
    "judged": 0,
@@ -7416,7 +7440,7 @@
    "auto": true,
    "status": "ok",
    "count": 19,
-   "lastOk": "2026-12-29T18:22:31.879Z",
+   "lastOk": "2026-12-29T18:42:41.704Z",
    "rating": 0.85,
    "change": 0,
    "judged": 0,
@@ -7431,7 +7455,7 @@
    "auto": true,
    "status": "ok",
    "count": 15,
-   "lastOk": "2026-12-29T18:22:31.879Z",
+   "lastOk": "2026-12-29T18:42:41.704Z",
    "rating": 0.75,
    "change": 0,
    "judged": 0,
@@ -7446,7 +7470,7 @@
    "auto": true,
    "status": "ok",
    "count": 10,
-   "lastOk": "2026-12-29T18:22:31.879Z",
+   "lastOk": "2026-12-29T18:42:41.704Z",
    "rating": 0.5,
    "change": 0,
    "judged": 0,
@@ -7460,8 +7484,8 @@
    "reliability": 0.3,
    "auto": true,
    "status": "ok",
-   "count": 75,
-   "lastOk": "2026-12-29T18:22:31.879Z",
+   "count": 74,
+   "lastOk": "2026-12-29T18:42:41.704Z",
    "rating": 0.24999999999999997,
    "change": -5,
    "judged": 0,
@@ -7479,7 +7503,7 @@
    "auto": true,
    "status": "ok",
    "count": 123,
-   "lastOk": "2026-12-29T18:22:31.879Z",
+   "lastOk": "2026-12-29T18:42:41.704Z",
    "rating": 0.35,
    "change": 0,
    "judged": 0,
@@ -7494,7 +7518,7 @@
    "auto": true,
    "status": "ok",
    "count": 17,
-   "lastOk": "2026-12-29T18:22:31.879Z",
+   "lastOk": "2026-12-29T18:42:41.704Z",
    "rating": 0.9,
    "change": 0,
    "judged": 0,
@@ -7508,8 +7532,8 @@
    "reliability": 0.88,
    "auto": true,
    "status": "ok",
-   "count": 4,
-   "lastOk": "2026-12-29T18:22:31.879Z",
+   "count": 5,
+   "lastOk": "2026-12-29T18:42:41.704Z",
    "rating": 0.88,
    "change": 0,
    "judged": 0,
@@ -7524,7 +7548,7 @@
    "auto": true,
    "status": "ok",
    "count": 20,
-   "lastOk": "2026-12-29T18:22:31.879Z",
+   "lastOk": "2026-12-29T18:42:41.704Z",
    "rating": 0.85,
    "change": 0,
    "judged": 0,
@@ -7539,7 +7563,7 @@
    "auto": true,
    "status": "ok",
    "count": 25,
-   "lastOk": "2026-12-29T18:22:31.879Z",
+   "lastOk": "2026-12-29T18:42:41.704Z",
    "rating": 0.6,
    "change": 0,
    "judged": 0,
@@ -7554,7 +7578,7 @@
    "auto": true,
    "status": "ok",
    "count": 100,
-   "lastOk": "2026-12-29T18:22:31.879Z",
+   "lastOk": "2026-12-29T18:42:41.704Z",
    "rating": 0.9,
    "change": 0,
    "judged": 0,
@@ -7569,7 +7593,7 @@
    "auto": true,
    "status": "ok",
    "count": 4,
-   "lastOk": "2026-12-29T18:22:31.879Z",
+   "lastOk": "2026-12-29T18:42:41.704Z",
    "rating": 0.85,
    "change": 0,
    "judged": 0,
@@ -7584,7 +7608,7 @@
    "auto": true,
    "status": "ok",
    "count": 23,
-   "lastOk": "2026-12-29T18:22:31.879Z",
+   "lastOk": "2026-12-29T18:42:41.704Z",
    "rating": 0.9,
    "change": 0,
    "judged": 0,
@@ -7599,7 +7623,7 @@
    "auto": true,
    "status": "ok",
    "count": 10,
-   "lastOk": "2026-12-29T18:22:31.879Z",
+   "lastOk": "2026-12-29T18:42:41.704Z",
    "rating": 0.7,
    "change": 0,
    "judged": 0,
@@ -7614,7 +7638,7 @@
    "auto": true,
    "status": "ok",
    "count": 10,
-   "lastOk": "2026-12-29T18:22:31.879Z",
+   "lastOk": "2026-12-29T18:42:41.704Z",
    "rating": 0.8,
    "change": 0,
    "judged": 0,
@@ -7629,7 +7653,7 @@
    "auto": true,
    "status": "ok",
    "count": 100,
-   "lastOk": "2026-12-29T18:22:31.879Z",
+   "lastOk": "2026-12-29T18:42:41.704Z",
    "rating": 0.55,
    "change": 0,
    "judged": 0,
@@ -7644,7 +7668,7 @@
    "auto": true,
    "status": "ok",
    "count": 50,
-   "lastOk": "2026-12-29T18:22:31.879Z",
+   "lastOk": "2026-12-29T18:42:41.704Z",
    "rating": 0.6,
    "change": 0,
    "judged": 0,
@@ -7659,7 +7683,7 @@
    "auto": true,
    "status": "ok",
    "count": 3,
-   "lastOk": "2026-12-29T18:22:31.879Z",
+   "lastOk": "2026-12-29T18:42:41.704Z",
    "rating": 0.75,
    "change": 0,
    "judged": 0,
@@ -9293,6 +9317,10 @@
     "official": false,
     "date": "2026-12-29T18:16:00.000Z",
     "players": []
+   },
+   "leeds|https://www.yorkshireeveningpost.co.uk/sport/football/leeds-united/leeds-united-hull-city-gabi-gudmundsson-anton-stach-ethan-ampadu-dan-james-9529465": {
+    "at": 1798569761704,
+    "players": []
    }
   },
   "fixtures": [
@@ -9473,7 +9501,7 @@
     "tbc": false
    }
   ],
-  "fixturesAt": 1798568551879,
+  "fixturesAt": 1798569761704,
   "lastMatch": 1798296033635,
   "next": "2026-12-29T19:30:00.000ZHull City",
   "squad": [
@@ -9769,7 +9797,184 @@
     }
    },
    "2026-12-29-hull-city": {
-    "tries": 0
+    "at": 1798569761704,
+    "final": false,
+    "date": "2026-12-29T19:30:00.000Z",
+    "by": [
+     "Leeds United (official)"
+    ],
+    "us": {
+     "xi": [
+      {
+       "name": "James Trafford",
+       "no": 1
+      },
+      {
+       "name": "Tarik Muharemović",
+       "no": 5
+      },
+      {
+       "name": "Joe Rodon",
+       "no": 6
+      },
+      {
+       "name": "Nico Elvedi",
+       "no": 30
+      },
+      {
+       "name": "Jayden Bogle",
+       "no": 2
+      },
+      {
+       "name": "Ethan Ampadu",
+       "no": 4
+      },
+      {
+       "name": "Ao Tanaka",
+       "no": 22
+      },
+      {
+       "name": "James Justin",
+       "no": 24
+      },
+      {
+       "name": "Sean Longstaff",
+       "no": 8
+      },
+      {
+       "name": "Noah Okafor",
+       "no": 19
+      },
+      {
+       "name": "Dominic Calvert-Lewin",
+       "no": 9
+      }
+     ],
+     "subs": [
+      {
+       "name": "Gabriel Gudmundsson",
+       "no": 3
+      },
+      {
+       "name": "Daniel James",
+       "no": 7
+      },
+      {
+       "name": "Harry Wilson",
+       "no": 10
+      },
+      {
+       "name": "Lukas Nmecha",
+       "no": 14
+      },
+      {
+       "name": "Jaka Bijol",
+       "no": 15
+      },
+      {
+       "name": "Michael Zetterer",
+       "no": 16
+      },
+      {
+       "name": "Anton Stach",
+       "no": 18
+      },
+      {
+       "name": "Melvin Bard",
+       "no": 26
+      },
+      {
+       "name": "Ilia Gruev",
+       "no": 44
+      }
+     ]
+    },
+    "them": {
+     "xi": [
+      {
+       "name": "Konstantinos Tzolakis",
+       "no": 19
+      },
+      {
+       "name": "Ryan Giles",
+       "no": 3
+      },
+      {
+       "name": "Semi Ajayi",
+       "no": 6
+      },
+      {
+       "name": "John Egan",
+       "no": 15
+      },
+      {
+       "name": "Paddy McNair",
+       "no": 17
+      },
+      {
+       "name": "Matt Crooks",
+       "no": 25
+      },
+      {
+       "name": "Regan Slater",
+       "no": 27
+      },
+      {
+       "name": "Sorba Thomas",
+       "no": 7
+      },
+      {
+       "name": "Mohamed Belloumi",
+       "no": 10
+      },
+      {
+       "name": "Joe Gelhardt",
+       "no": 11
+      },
+      {
+       "name": "Ilyas Ansah",
+       "no": 28
+      }
+     ],
+     "subs": [
+      {
+       "name": "Jack Butland",
+       "no": 1
+      },
+      {
+       "name": "Charlie Hughes",
+       "no": 4
+      },
+      {
+       "name": "Dillon Phillips",
+       "no": 12
+      },
+      {
+       "name": "Jens Hjertø-Dahl",
+       "no": 14
+      },
+      {
+       "name": "Lucas Herrington",
+       "no": 22
+      },
+      {
+       "name": "Abdülkadir Ömür",
+       "no": 33
+      },
+      {
+       "name": "Christos Mouzakitis",
+       "no": 36
+      },
+      {
+       "name": "Mohamed-Ali Cho",
+       "no": 50
+      },
+      {
+       "name": "Ben Robinson",
+       "no": 52
+      }
+     ]
+    }
    }
   }
  },
@@ -10553,7 +10758,7 @@
    "19": "down",
    "20": "down"
   },
-  "at": 1798568551879,
+  "at": 1798569761704,
   "fixtures": [
    {
     "week": 1,
@@ -13338,7 +13543,7 @@
     "date": "2026-12-30T20:15:00.000Z"
    }
   },
-  "oddsAt": 1798568551879,
+  "oddsAt": 1798569761704,
   "played": {
    "ARS_COV": "2026-08-21T19:00:00.000Z",
    "HUL_MUN": "2026-08-22T11:30:00.000Z",
@@ -15241,7 +15446,7 @@
     "r": "L"
    }
   ],
-  "at": 1798568551879
+  "at": 1798569761704
  },
  "rivalsFixed": true,
  "verdicts": [],
@@ -16057,6 +16262,6 @@
    "Liverpool": "UC9LQwHZoucFT94I2h6JOcjw",
    "Ipswich": "UCjNwxJec96lMWgCXjEDhXgQ"
   },
-  "at": 1798568551879
+  "at": 1798569761704
  }
 }
