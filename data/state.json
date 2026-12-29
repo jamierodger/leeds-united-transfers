@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T21:32:22.783Z",
+ "updated": "2026-12-29T22:42:19.471Z",
  "reports": [
   {
    "title": "Premier League transfer news: What every club plans to do in 2027 January window",
@@ -6514,6 +6514,102 @@
    "kind": "report",
    "opinion": false,
    "players": []
+  },
+  {
+   "title": "Leeds put FIVE past Hull as Stach scores twice in rout",
+   "url": "https://www.skysports.com/watch/video/13628451/hull-city-0-5-leeds-united-premier-league-highlights",
+   "source": "Sky Sports",
+   "date": "2026-12-29T21:46:00.000Z",
+   "category": "Matches",
+   "unsure": false,
+   "origin": "Sky Sports",
+   "kind": "report",
+   "opinion": false,
+   "players": []
+  },
+  {
+   "title": "Leeds score five at Hull in derby demolition",
+   "url": "https://www.skysports.com/football/hull-city-vs-leeds-united/report/559619",
+   "source": "Sky Sports",
+   "date": "2026-12-29T21:30:00.000Z",
+   "category": "Matches",
+   "origin": "Sky Sports",
+   "kind": "report",
+   "opinion": false,
+   "players": [],
+   "ai": 1
+  },
+  {
+   "title": "Keith Hackett: Thomas Bramall spot on despite questions over Leeds controversy vs Hull",
+   "url": "https://motleedsnews.com/match/keith-hackett-squashes-questions-after-leeds-united-controversy-vs-hull-it-was-spot-on",
+   "source": "MOT Leeds News",
+   "date": "2026-12-29T21:41:57.000Z",
+   "category": "Matches",
+   "unsure": false,
+   "origin": "MOT Leeds News",
+   "kind": "report",
+   "opinion": false,
+   "players": []
+  },
+  {
+   "title": "MOT View: 6/10 way too sloppy, 9/10 sensational - Leeds player ratings in demolition v Hull",
+   "url": "https://motleedsnews.com/match/leeds-united-player-ratings-vs-hull-nico-elvedi-sensational-610-way-too-rusty-in-demolition",
+   "source": "MOT Leeds News",
+   "date": "2026-12-29T21:23:07.000Z",
+   "category": "Matches",
+   "origin": "MOT Leeds News",
+   "kind": "opinion",
+   "opinion": true,
+   "players": [],
+   "ai": 1
+  },
+  {
+   "title": "Five star Leeds thrash Hull to move into top four",
+   "url": "https://www.bbc.co.uk/sport/football/videos/ck879wwwl4gpo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Sport",
+   "date": "2026-12-29T22:29:08.000Z",
+   "category": "Matches",
+   "origin": "BBC Sport",
+   "kind": "report",
+   "opinion": false,
+   "players": [],
+   "ai": 1
+  },
+  {
+   "title": "Leeds march up to fourth with crushing win to end Hull’s unbeaten home run",
+   "url": "https://www.theguardian.com/football/2026/dec/29/hull-leeds-premier-league-match-report",
+   "source": "The Guardian",
+   "date": "2026-12-29T21:37:02.000Z",
+   "category": "Matches",
+   "origin": "The Guardian",
+   "kind": "report",
+   "opinion": false,
+   "players": [],
+   "ai": 1
+  },
+  {
+   "title": "Daniel Farke live reaction to Leeds United's thrashing of Hull City after Anton Stach double",
+   "url": "https://www.leeds-live.co.uk/sport/leeds-united/daniel-farke-live-reaction-leeds-35114162",
+   "source": "Leeds Live",
+   "date": "2026-12-29T22:39:29.000Z",
+   "category": "Matches",
+   "unsure": false,
+   "origin": "Leeds Live",
+   "kind": "report",
+   "opinion": false,
+   "players": []
+  },
+  {
+   "title": "Five-star Leeds go fourth: Daniel Farke's men run amok to reduce Hull's unbeaten home record to rubble - and leave fans dreaming of Europe",
+   "url": "https://www.dailymail.com/sport/football/article-16396209/Five-star-Leeds-fourth-Daniel-Farkes-men-run-amok-reduce-Hulls-unbeaten-home-record-rubble-leave-fans-dreaming-Europe.html?ns_mchannel=rss&ito=1490&ns_campaign=1490",
+   "source": "Daily Mail",
+   "date": "2026-12-29T21:39:58.000Z",
+   "category": "Matches",
+   "unsure": false,
+   "origin": "Daily Mail",
+   "kind": "report",
+   "opinion": false,
+   "players": []
   }
  ],
  "players": {
@@ -7569,7 +7665,7 @@
    "auto": true,
    "status": "ok",
    "count": 3,
-   "lastOk": "2026-12-29T21:32:22.783Z",
+   "lastOk": "2026-12-29T22:42:19.471Z",
    "rating": 1,
    "change": 0,
    "judged": 0,
@@ -7584,7 +7680,7 @@
    "auto": true,
    "status": "ok",
    "count": 19,
-   "lastOk": "2026-12-29T21:32:22.783Z",
+   "lastOk": "2026-12-29T22:42:19.471Z",
    "rating": 0.85,
    "change": 0,
    "judged": 0,
@@ -7599,7 +7695,7 @@
    "auto": true,
    "status": "ok",
    "count": 15,
-   "lastOk": "2026-12-29T21:32:22.783Z",
+   "lastOk": "2026-12-29T22:42:19.471Z",
    "rating": 0.75,
    "change": 0,
    "judged": 0,
@@ -7614,7 +7710,7 @@
    "auto": true,
    "status": "ok",
    "count": 10,
-   "lastOk": "2026-12-29T21:32:22.783Z",
+   "lastOk": "2026-12-29T22:42:19.471Z",
    "rating": 0.5,
    "change": 0,
    "judged": 0,
@@ -7628,8 +7724,8 @@
    "reliability": 0.3,
    "auto": true,
    "status": "ok",
-   "count": 72,
-   "lastOk": "2026-12-29T21:32:22.783Z",
+   "count": 74,
+   "lastOk": "2026-12-29T22:42:19.471Z",
    "rating": 0.24999999999999997,
    "change": -5,
    "judged": 0,
@@ -7646,8 +7742,8 @@
    "reliability": 0.35,
    "auto": true,
    "status": "ok",
-   "count": 134,
-   "lastOk": "2026-12-29T21:32:22.783Z",
+   "count": 131,
+   "lastOk": "2026-12-29T22:42:19.471Z",
    "rating": 0.35,
    "change": 0,
    "judged": 0,
@@ -7661,8 +7757,8 @@
    "reliability": 0.9,
    "auto": true,
    "status": "ok",
-   "count": 17,
-   "lastOk": "2026-12-29T21:32:22.783Z",
+   "count": 18,
+   "lastOk": "2026-12-29T22:42:19.471Z",
    "rating": 0.9,
    "change": 0,
    "judged": 0,
@@ -7677,7 +7773,7 @@
    "auto": true,
    "status": "ok",
    "count": 7,
-   "lastOk": "2026-12-29T21:32:22.783Z",
+   "lastOk": "2026-12-29T22:42:19.471Z",
    "rating": 0.88,
    "change": 0,
    "judged": 0,
@@ -7692,7 +7788,7 @@
    "auto": true,
    "status": "ok",
    "count": 20,
-   "lastOk": "2026-12-29T21:32:22.783Z",
+   "lastOk": "2026-12-29T22:42:19.471Z",
    "rating": 0.85,
    "change": 0,
    "judged": 0,
@@ -7707,7 +7803,7 @@
    "auto": true,
    "status": "ok",
    "count": 25,
-   "lastOk": "2026-12-29T21:32:22.783Z",
+   "lastOk": "2026-12-29T22:42:19.471Z",
    "rating": 0.6,
    "change": 0,
    "judged": 0,
@@ -7722,7 +7818,7 @@
    "auto": true,
    "status": "ok",
    "count": 100,
-   "lastOk": "2026-12-29T21:32:22.783Z",
+   "lastOk": "2026-12-29T22:42:19.471Z",
    "rating": 0.9,
    "change": 0,
    "judged": 0,
@@ -7737,7 +7833,7 @@
    "auto": true,
    "status": "ok",
    "count": 4,
-   "lastOk": "2026-12-29T21:32:22.783Z",
+   "lastOk": "2026-12-29T22:42:19.471Z",
    "rating": 0.85,
    "change": 0,
    "judged": 0,
@@ -7752,7 +7848,7 @@
    "auto": true,
    "status": "ok",
    "count": 23,
-   "lastOk": "2026-12-29T21:32:22.783Z",
+   "lastOk": "2026-12-29T22:42:19.471Z",
    "rating": 0.9,
    "change": 0,
    "judged": 0,
@@ -7767,7 +7863,7 @@
    "auto": true,
    "status": "ok",
    "count": 10,
-   "lastOk": "2026-12-29T21:32:22.783Z",
+   "lastOk": "2026-12-29T22:42:19.471Z",
    "rating": 0.7,
    "change": 0,
    "judged": 0,
@@ -7782,7 +7878,7 @@
    "auto": true,
    "status": "ok",
    "count": 10,
-   "lastOk": "2026-12-29T21:32:22.783Z",
+   "lastOk": "2026-12-29T22:42:19.471Z",
    "rating": 0.8,
    "change": 0,
    "judged": 0,
@@ -7797,7 +7893,7 @@
    "auto": true,
    "status": "ok",
    "count": 100,
-   "lastOk": "2026-12-29T21:32:22.783Z",
+   "lastOk": "2026-12-29T22:42:19.471Z",
    "rating": 0.55,
    "change": 0,
    "judged": 0,
@@ -7812,7 +7908,7 @@
    "auto": true,
    "status": "ok",
    "count": 50,
-   "lastOk": "2026-12-29T21:32:22.783Z",
+   "lastOk": "2026-12-29T22:42:19.471Z",
    "rating": 0.6,
    "change": 0,
    "judged": 0,
@@ -7827,7 +7923,7 @@
    "auto": true,
    "status": "ok",
    "count": 3,
-   "lastOk": "2026-12-29T21:32:22.783Z",
+   "lastOk": "2026-12-29T22:42:19.471Z",
    "rating": 0.75,
    "change": 0,
    "judged": 0,
@@ -9551,6 +9647,14 @@
     "official": false,
     "date": "2026-12-27T22:10:00.000Z",
     "players": []
+   },
+   "leeds|https://www.skysports.com/football/hull-city-vs-leeds-united/live/559619": {
+    "at": 1798584139471,
+    "players": []
+   },
+   "them|https://www.dailymail.com/sport/football/article-16396207/Everton-vs-Manchester-City-Premier-League-LIVE.html?ns_mchannel=rss&ito=1490&ns_campaign=1490": {
+    "at": 1798584139471,
+    "players": []
    }
   },
   "fixtures": [
@@ -9723,7 +9827,7 @@
     "tbc": false
    }
   ],
-  "fixturesAt": 1798579942783,
+  "fixturesAt": 1798584139471,
   "lastMatch": 1798579942783,
   "next": "2027-01-01T20:00:00.000ZEverton",
   "squad": [
@@ -10210,34 +10314,23 @@
   }
  },
  "brief": {
-  "key": "v10|Leeds want 'highly-rated' midfielder who has same agent as Lamine Yamal - report|Leeds United transfer news: Whites 'prepare move' for Leicester City youngster|Hull City 0 Leeds United 5: Show of force as mighty Whites hand out Tigers' first mauling of impressive season|Leeds United player ratings vs Hull City as Anton Stach and teammate get 9/10|Stach thumps in FIFTH for Leeds at Hull|'That just pinged in!' - Leeds hit Hull with a FOURTH from Stach|Joe Gelhardt reveals how Leeds made his dreams come true ahead of Hull reunion|Luke Humphries makes 'Cheeky' gesture to anti-Leeds chants at PDC World Darts Championship|Oxford United next manager: Ex-Sheffield United, Hull City and Leeds United men among early favourites|Leeds United legend Ian Harte auctioning shirts from club's historic Champions League run|Daniel Farke on Leeds United January transfer window and squad stance with Tottenham man answer|Ethan Ampadu assesses Hull City's start to the season and Leeds mentality|Leeds United fan shop to shut with 'closed for good' message issued|'What a tool' - Deeney slams PL manager's comments in 'Unbelievable' admission on Leeds ace|Jamie Redknapp gives 'Nightmare' verdict after Becky Ives annoyed by what she has to say about Leeds|ETHAN AMPADU INTERVIEW: Leeds United's inspirational captain on being his own harshest critic, upholding standards at Thorp Arch, why he got 'a bit too drunk' at their promotion parade - and his dream to emulate Billy Bremner|Information for supporters travelling to the MKM Stadium|FPL: 31 points in last six games for Swiss star|Win a mascot experience for Bournemouth fixture|‘Done more to help’ - Sean Longstaff’s message to Leeds United squad after Ilia Gruev own goal|Leeds United transfer news: Jaka Bijol stance 'revealed' amid Man Utd links|“Nowhere near” - Leeds United fans on Aston Villa defeat, Ilia Gruev own goal and squad declaration|Former Leeds United striker reveals broken £1m promise and explains Elland Road love|Leeds United face transfer gamble as goals dilemma sparks attack question",
-  "at": "2026-12-29T21:32:53.797Z",
+  "key": "v10|Leeds want 'highly-rated' midfielder who has same agent as Lamine Yamal - report|Hull City 0 Leeds United 5: Show of force as mighty Whites hand out Tigers' first mauling of impressive season|Leeds United player ratings vs Hull City as Anton Stach and teammate get 9/10|Stach thumps in FIFTH for Leeds at Hull|'That just pinged in!' - Leeds hit Hull with a FOURTH from Stach|Joe Gelhardt reveals how Leeds made his dreams come true ahead of Hull reunion|Luke Humphries makes 'Cheeky' gesture to anti-Leeds chants at PDC World Darts Championship|Oxford United next manager: Ex-Sheffield United, Hull City and Leeds United men among early favourites|Leeds United legend Ian Harte auctioning shirts from club's historic Champions League run|Daniel Farke on Leeds United January transfer window and squad stance with Tottenham man answer|Ethan Ampadu assesses Hull City's start to the season and Leeds mentality|Leeds United fan shop to shut with 'closed for good' message issued|'What a tool' - Deeney slams PL manager's comments in 'Unbelievable' admission on Leeds ace|Jamie Redknapp gives 'Nightmare' verdict after Becky Ives annoyed by what she has to say about Leeds|ETHAN AMPADU INTERVIEW: Leeds United's inspirational captain on being his own harshest critic, upholding standards at Thorp Arch, why he got 'a bit too drunk' at their promotion parade - and his dream to emulate Billy Bremner|Information for supporters travelling to the MKM Stadium|FPL: 31 points in last six games for Swiss star|Win a mascot experience for Bournemouth fixture|‘Done more to help’ - Sean Longstaff’s message to Leeds United squad after Ilia Gruev own goal|Leeds United transfer news: Jaka Bijol stance 'revealed' amid Man Utd links|“Nowhere near” - Leeds United fans on Aston Villa defeat, Ilia Gruev own goal and squad declaration|Former Leeds United striker reveals broken £1m promise and explains Elland Road love|Leeds United face transfer gamble as goals dilemma sparks attack question",
+  "at": "2026-12-29T22:42:39.167Z",
   "overall": null,
   "points": [
    {
-    "topic": "Manager",
-    "text": "Daniel Farke has shared his stance regarding the squad and the upcoming January transfer window.",
+    "topic": "Transfers",
+    "text": "Leeds United are reported to be interested in signing Viking FK midfielder Tobias Moi.",
     "from": [
      {
-      "title": "Daniel Farke on Leeds United January transfer window and squad stance with Tottenham man answer",
-      "url": "https://www.yorkshireeveningpost.co.uk/sport/football/leeds-united/leeds-united-daniel-farke-conor-gallagher-tottenham-hotspur-january-transfer-window-9530121",
-      "source": "Yorkshire Evening Post"
-     }
-    ]
-   },
-   {
-    "topic": "Other",
-    "text": "The Leeds United fan shop is set to close permanently.",
-    "from": [
-     {
-      "title": "Leeds United fan shop to shut with 'closed for good' message issued",
-      "url": "https://www.leeds-live.co.uk/best-in-leeds/whats-on-news/leeds-united-fan-shop-shut-35113222",
-      "source": "Leeds Live"
+      "title": "Leeds want 'highly-rated' midfielder who has same agent as Lamine Yamal - report",
+      "url": "https://motleedsnews.com/transfers/meet-leeds-united-target-tobias-moi-the-midfielder-with-the-same-agent-as-lamine-yamal",
+      "source": "MOT Leeds News"
      }
     ]
    }
   ],
-  "stories": 24
+  "stories": 23
  },
  "league": {
   "season": "2026-27",
@@ -10563,6 +10656,10 @@
    "EVE_LIV": [
     1,
     1
+   ],
+   "EVE_MCI": [
+    0,
+    0
    ],
    "EVE_MUN": [
     2,
@@ -10964,7 +11061,7 @@
    "19": "down",
    "20": "down"
   },
-  "at": 1798579942783,
+  "at": 1798584139471,
   "fixtures": [
    {
     "week": 1,
@@ -13749,7 +13846,7 @@
     "date": "2026-12-30T20:15:00.000Z"
    }
   },
-  "oddsAt": 1798579942783,
+  "oddsAt": 1798584139471,
   "played": {
    "ARS_COV": "2026-08-21T19:00:00.000Z",
    "HUL_MUN": "2026-08-22T11:30:00.000Z",
@@ -15652,7 +15749,7 @@
     "r": "L"
    }
   ],
-  "at": 1798579942783
+  "at": 1798584139471
  },
  "rivalsFixed": true,
  "verdicts": [],
@@ -15770,6 +15867,21 @@
  },
  "reader": 3,
  "lessons": [
+  {
+   "title": "MOT View: 6/10 way too sloppy, 9/10 sensational - Leeds player ratings in demolition v Hull",
+   "topic": "Matches",
+   "by": "ai"
+  },
+  {
+   "title": "Leeds score five at Hull in derby demolition",
+   "topic": "Matches",
+   "by": "ai"
+  },
+  {
+   "title": "Leeds march up to fourth with crushing win to end Hull’s unbeaten home run",
+   "topic": "Matches",
+   "by": "ai"
+  },
   {
    "title": "Hull City 0 Leeds United 5: Defender’s big first as hugely dominant Whites maul Tigers to shatter record",
    "topic": "Matches",
@@ -15974,12 +16086,16 @@
     }
    },
    "2026-12-29": {
-    "ids": {},
+    "ids": {
+     "sky": "x4a8Pb9LCJ4",
+     "nbc": "bGn0QqwYMbY"
+    },
     "tried": {
      "sky": 1798579942783,
-     "nbc": 1798579942783,
-     "them": 1798579942783
-    }
+     "nbc": 1798584139471,
+     "them": 1798584139471
+    },
+    "bbc": "https://www.bbc.co.uk/sport/football/videos/ck879wwwl4gpo"
    }
   },
   "info": {
@@ -16207,20 +16323,6 @@
     "secs": 147,
     "uk": true
    },
-   "KkMEhzbxXVY": {
-    "at": 1798535616248,
-    "ok": true,
-    "embed": true,
-    "secs": 2175,
-    "uk": true
-   },
-   "JlvoLq1yoQw": {
-    "at": 1798535616248,
-    "ok": true,
-    "embed": true,
-    "secs": 1866,
-    "uk": true
-   },
    "HPXkPNdYqPU": {
     "at": 1798536010602,
     "ok": true,
@@ -16255,13 +16357,53 @@
     "embed": true,
     "secs": 0,
     "uk": true
+   },
+   "x4a8Pb9LCJ4": {
+    "at": 1798584139471,
+    "ok": true,
+    "embed": true,
+    "secs": 194,
+    "uk": true
+   },
+   "bGn0QqwYMbY": {
+    "at": 1798584139471,
+    "ok": true,
+    "embed": true,
+    "secs": 571,
+    "uk": false
+   },
+   "_90JPrSCV48": {
+    "at": 1798584139471,
+    "ok": true,
+    "embed": true,
+    "secs": 190,
+    "uk": true
+   },
+   "XTngMShprhQ": {
+    "at": 1798584139471,
+    "ok": true,
+    "embed": true,
+    "secs": 166,
+    "uk": true
    }
   },
   "club": [
    {
+    "id": "_90JPrSCV48",
+    "title": "“Terrific from the boys” | Daniel Farke reaction | Hull City 0-5 Leeds United",
+    "date": "2026-12-29T22:10:20Z",
+    "ch": "UCyQcJHDN4uYfPa1DHzKVSnw"
+   },
+   {
     "id": "LincRPInWQk",
     "title": "Matchday Live: The Verdict | Hull City v Leeds United",
-    "date": "2026-12-29T20:41:49Z",
+    "date": "2026-12-29T22:10:06Z",
+    "ch": "UCyQcJHDN4uYfPa1DHzKVSnw"
+   },
+   {
+    "id": "XTngMShprhQ",
+    "title": "“A really good night to end a good year” | Anton Stach | Hull City 0-5 Leeds United",
+    "date": "2026-12-29T22:08:14Z",
     "ch": "UCyQcJHDN4uYfPa1DHzKVSnw"
    },
    {
@@ -16425,18 +16567,6 @@
     "title": "“Still a terrific result” | Daniel Farke reaction | Liverpool 0-0 Leeds United",
     "date": "2026-12-12T17:50:59Z",
     "ch": "UCyQcJHDN4uYfPa1DHzKVSnw"
-   },
-   {
-    "id": "KkMEhzbxXVY",
-    "title": "Matchday Live: The Verdict | Liverpool v Leeds United",
-    "date": "2026-12-12T17:39:08Z",
-    "ch": "UCyQcJHDN4uYfPa1DHzKVSnw"
-   },
-   {
-    "id": "JlvoLq1yoQw",
-    "title": "Matchday Live | Liverpool v Leeds United",
-    "date": "2026-12-12T14:58:48Z",
-    "ch": "UCyQcJHDN4uYfPa1DHzKVSnw"
    }
   ],
   "key": true,
@@ -16447,6 +16577,6 @@
    "Ipswich": "UCjNwxJec96lMWgCXjEDhXgQ",
    "Hull": "UC8MRV5E-Bi5qWomGjOF0ZQg"
   },
-  "at": 1798579942783
+  "at": 1798584139471
  }
 }
