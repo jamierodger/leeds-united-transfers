@@ -137,7 +137,7 @@ Club > Instagram shows the club's and players' latest posts in Instagram's own e
 - It reads Sky's season playlist of Leeds games (`playlist` in `config/videos.json`, to change each summer) and each channel's newest uploads. YouTube's search leaves out some new videos, so it is only used for matches over four days old. Finding new videos needs a free YouTube Data API key, saved in GitHub as the Actions secret `YOUTUBE_KEY`. Never put it in the code. Without it, only the list under `found` in `config/videos.json` is shown, and Club > Videos plays the channel's own latest list.
 
 ## One code for every device
-- Settings > Your devices gives a code that matches settings, nickname and votes on every device. The last change wins, and each device catches up when it is opened. Alerts stay separate. Only a scrambled copy of the code is stored (`worker/league.js`, `sync`).
+- Settings > Your devices gives a code that matches nickname, votes and news settings on every device. The Look section (text size, colours, lists, opening tab) is kept per device and never sent. The last change wins, and each device catches up when it is opened. Alerts stay separate. Only a scrambled copy of the code is stored (`worker/league.js`, `sync`).
 
 ## Rival names
 - Settings > News and transfers > Rival names. Off by default. Only club names on screen change (`RV` and `dress` in `public/index.html`). Headlines, the AI summary, alerts and saved data keep the real names.

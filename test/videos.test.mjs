@@ -59,3 +59,7 @@ test('videos: Sky’s own season playlist is used, but only Sky’s videos in it
   const r = [{ ...results[0], date: '2026-12-12T15:00:00.000Z', opponent: 'Liverpool', us: 0, them: 0 }], day = '2026-12-12', v = { ch: S.sky.channel, t: 'PT3M', date: '2026-12-12T17:35:03Z', listed: true, title: 'Leeds hold Reds! | Liverpool 0-0 Leeds | Premier League Highlights' };
   const s = { videos: { matches: { [day]: { ids: {}, tried: { sky: Date.parse('2026-12-17T00:00Z') } } }, info: {}, club: [] } }; await updateVideos(s, r, { ...tube([{ ...v, id: vid('fake'), ch: HULL }, { ...v, id: vid('real') }]), now: Date.parse('2026-12-20T00:00Z'), key: 'k' }); assert.equal(videosView(s, r).matches[0].short[0].id, vid('real'));
 });
+test('screens: how the app looks is never shared between devices, and wide screens are filled', () => {
+  const sy = /const SY=(\[[^\]]*\])/.exec(html)[1]; for (const k of ['size', 'theme', 'cards', 'tab']) assert.ok(!sy.includes(`'${k}'`), k); for (const k of ['min', 'mute', 'rivals', 'spoil']) assert.ok(sy.includes(`'${k}'`), k);
+  assert.match(html, /filter\(\(\[k\]\)=>SY\.includes\(k\)\)/); assert.ok(!/max-width:1500px/.test(html));
+});
