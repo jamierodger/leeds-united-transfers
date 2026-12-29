@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T16:10:21.102Z",
+ "updated": "2026-12-29T17:10:18.204Z",
  "reports": [
   {
    "title": "Premier League transfer news: What every club plans to do in 2027 January window",
@@ -6238,6 +6238,30 @@
    "opinion": false,
    "players": [],
    "ai": 1
+  },
+  {
+   "title": "Luke Humphries makes 'Cheeky' gesture to anti-Leeds chants at PDC World Darts Championship",
+   "url": "https://motleedsnews.com/match/how-luke-humphries-reacted-to-anti-leeds-united-chants-at-the-pdc-world-darts-championship",
+   "source": "MOT Leeds News",
+   "date": "2026-12-29T16:00:00.000Z",
+   "category": "Fans and community",
+   "origin": "MOT Leeds News",
+   "kind": "report",
+   "opinion": false,
+   "players": [],
+   "ai": 1
+  },
+  {
+   "title": "Hull City vs Leeds United: Early team news, Predicted XI, TV & stream details",
+   "url": "https://www.yorkshireeveningpost.co.uk/sport/football/leeds-united/leeds-united-hull-city-team-news-score-goals-tv-live-9530753",
+   "source": "Yorkshire Evening Post",
+   "date": "2026-12-29T16:29:04.000Z",
+   "category": "Injuries and team news",
+   "unsure": false,
+   "origin": "Yorkshire Evening Post",
+   "kind": "report",
+   "opinion": false,
+   "players": []
   }
  ],
  "players": {
@@ -7293,7 +7317,7 @@
    "auto": true,
    "status": "ok",
    "count": 2,
-   "lastOk": "2026-12-29T16:10:21.102Z",
+   "lastOk": "2026-12-29T17:10:18.204Z",
    "rating": 1,
    "change": 0,
    "judged": 0,
@@ -7308,7 +7332,7 @@
    "auto": true,
    "status": "ok",
    "count": 19,
-   "lastOk": "2026-12-29T16:10:21.102Z",
+   "lastOk": "2026-12-29T17:10:18.204Z",
    "rating": 0.85,
    "change": 0,
    "judged": 0,
@@ -7323,7 +7347,7 @@
    "auto": true,
    "status": "ok",
    "count": 15,
-   "lastOk": "2026-12-29T16:10:21.102Z",
+   "lastOk": "2026-12-29T17:10:18.204Z",
    "rating": 0.75,
    "change": 0,
    "judged": 0,
@@ -7338,7 +7362,7 @@
    "auto": true,
    "status": "ok",
    "count": 10,
-   "lastOk": "2026-12-29T16:10:21.102Z",
+   "lastOk": "2026-12-29T17:10:18.204Z",
    "rating": 0.5,
    "change": 0,
    "judged": 0,
@@ -7352,8 +7376,8 @@
    "reliability": 0.3,
    "auto": true,
    "status": "ok",
-   "count": 77,
-   "lastOk": "2026-12-29T16:10:21.102Z",
+   "count": 75,
+   "lastOk": "2026-12-29T17:10:18.204Z",
    "rating": 0.24999999999999997,
    "change": -5,
    "judged": 0,
@@ -7370,8 +7394,8 @@
    "reliability": 0.35,
    "auto": true,
    "status": "ok",
-   "count": 126,
-   "lastOk": "2026-12-29T16:10:21.102Z",
+   "count": 123,
+   "lastOk": "2026-12-29T17:10:18.204Z",
    "rating": 0.35,
    "change": 0,
    "judged": 0,
@@ -7386,7 +7410,7 @@
    "auto": true,
    "status": "ok",
    "count": 17,
-   "lastOk": "2026-12-29T16:10:21.102Z",
+   "lastOk": "2026-12-29T17:10:18.204Z",
    "rating": 0.9,
    "change": 0,
    "judged": 0,
@@ -7401,7 +7425,7 @@
    "auto": true,
    "status": "ok",
    "count": 5,
-   "lastOk": "2026-12-29T16:10:21.102Z",
+   "lastOk": "2026-12-29T17:10:18.204Z",
    "rating": 0.88,
    "change": 0,
    "judged": 0,
@@ -7416,7 +7440,7 @@
    "auto": true,
    "status": "ok",
    "count": 20,
-   "lastOk": "2026-12-29T16:10:21.102Z",
+   "lastOk": "2026-12-29T17:10:18.204Z",
    "rating": 0.85,
    "change": 0,
    "judged": 0,
@@ -7431,7 +7455,7 @@
    "auto": true,
    "status": "ok",
    "count": 25,
-   "lastOk": "2026-12-29T16:10:21.102Z",
+   "lastOk": "2026-12-29T17:10:18.204Z",
    "rating": 0.6,
    "change": 0,
    "judged": 0,
@@ -7446,7 +7470,7 @@
    "auto": true,
    "status": "ok",
    "count": 100,
-   "lastOk": "2026-12-29T16:10:21.102Z",
+   "lastOk": "2026-12-29T17:10:18.204Z",
    "rating": 0.9,
    "change": 0,
    "judged": 0,
@@ -7461,7 +7485,7 @@
    "auto": true,
    "status": "ok",
    "count": 4,
-   "lastOk": "2026-12-29T16:10:21.102Z",
+   "lastOk": "2026-12-29T17:10:18.204Z",
    "rating": 0.85,
    "change": 0,
    "judged": 0,
@@ -7476,7 +7500,7 @@
    "auto": true,
    "status": "ok",
    "count": 24,
-   "lastOk": "2026-12-29T16:10:21.102Z",
+   "lastOk": "2026-12-29T17:10:18.204Z",
    "rating": 0.9,
    "change": 0,
    "judged": 0,
@@ -7491,7 +7515,7 @@
    "auto": true,
    "status": "ok",
    "count": 10,
-   "lastOk": "2026-12-29T16:10:21.102Z",
+   "lastOk": "2026-12-29T17:10:18.204Z",
    "rating": 0.7,
    "change": 0,
    "judged": 0,
@@ -7506,7 +7530,7 @@
    "auto": true,
    "status": "ok",
    "count": 10,
-   "lastOk": "2026-12-29T16:10:21.102Z",
+   "lastOk": "2026-12-29T17:10:18.204Z",
    "rating": 0.8,
    "change": 0,
    "judged": 0,
@@ -7521,7 +7545,7 @@
    "auto": true,
    "status": "ok",
    "count": 100,
-   "lastOk": "2026-12-29T16:10:21.102Z",
+   "lastOk": "2026-12-29T17:10:18.204Z",
    "rating": 0.55,
    "change": 0,
    "judged": 0,
@@ -7536,7 +7560,7 @@
    "auto": true,
    "status": "ok",
    "count": 50,
-   "lastOk": "2026-12-29T16:10:21.102Z",
+   "lastOk": "2026-12-29T17:10:18.204Z",
    "rating": 0.6,
    "change": 0,
    "judged": 0,
@@ -9139,6 +9163,27 @@
     "official": false,
     "date": "2026-12-29T13:00:00.000Z",
     "players": []
+   },
+   "them|https://www.yorkshireeveningpost.co.uk/sport/football/leeds-united/leeds-united-hull-city-team-news-score-goals-tv-live-9530753": {
+    "at": 1798564218204,
+    "side": "them",
+    "title": "Hull City vs Leeds United: Early team news, Predicted XI, TV & stream details",
+    "url": "https://www.yorkshireeveningpost.co.uk/sport/football/leeds-united/leeds-united-hull-city-team-news-score-goals-tv-live-9530753",
+    "source": "Yorkshire Evening Post",
+    "official": false,
+    "date": "2026-12-29T16:29:04.000Z",
+    "players": [
+     {
+      "name": "Brooke Norton-Cuffy",
+      "status": "suspended",
+      "why": null
+     },
+     {
+      "name": "Lucas Gourna-Douath",
+      "status": "suspended",
+      "why": null
+     }
+    ]
    }
   },
   "fixtures": [
@@ -9319,7 +9364,7 @@
     "tbc": false
    }
   ],
-  "fixturesAt": 1798560621102,
+  "fixturesAt": 1798564218204,
   "lastMatch": 1798296033635,
   "next": "2026-12-29T19:30:00.000ZHull City",
   "squad": [
@@ -9617,29 +9662,13 @@
   }
  },
  "brief": {
-  "key": "v10|Leeds want 'highly-rated' midfielder who has same agent as Lamine Yamal - report|Leeds United transfer news: Whites 'prepare move' for Leicester City youngster|Leeds have green light to open talks for new January signing, bid ready - report|Leeds United transfer news: Whites join 'eight-team race' for Ajax sensation|Leeds sniff around attacker who only Yamal & two others are outperforming - report|Oxford United next manager: Ex-Sheffield United, Hull City and Leeds United men among early favourites|Leeds United legend Ian Harte auctioning shirts from club's historic Champions League run|Daniel Farke on Leeds United January transfer window and squad stance with Tottenham man answer|Ethan Ampadu assesses Hull City's start to the season and Leeds mentality|Leeds United fan shop to shut with 'closed for good' message issued|'What a tool' - Deeney slams PL manager's comments in 'Unbelievable' admission on Leeds ace|Jamie Redknapp gives 'Nightmare' verdict after Becky Ives annoyed by what she has to say about Leeds|ETHAN AMPADU INTERVIEW: Leeds United's inspirational captain on being his own harshest critic, upholding standards at Thorp Arch, why he got 'a bit too drunk' at their promotion parade - and his dream to emulate Billy Bremner|Information for supporters travelling to the MKM Stadium|FPL: 31 points in last six games for Swiss star|Win a mascot experience for Bournemouth fixture|‘Done more to help’ - Sean Longstaff’s message to Leeds United squad after Ilia Gruev own goal|Leeds United transfer news: Jaka Bijol stance 'revealed' amid Man Utd links|“Nowhere near” - Leeds United fans on Aston Villa defeat, Ilia Gruev own goal and squad declaration|Former Leeds United striker reveals broken £1m promise and explains Elland Road love|Leeds United face transfer gamble as goals dilemma sparks attack question",
-  "at": "2026-12-29T16:10:34.234Z",
+  "key": "v10|Leeds want 'highly-rated' midfielder who has same agent as Lamine Yamal - report|Leeds United transfer news: Whites 'prepare move' for Leicester City youngster|Leeds United transfer news: Whites join 'eight-team race' for Ajax sensation|Leeds sniff around attacker who only Yamal & two others are outperforming - report|Luke Humphries makes 'Cheeky' gesture to anti-Leeds chants at PDC World Darts Championship|Oxford United next manager: Ex-Sheffield United, Hull City and Leeds United men among early favourites|Leeds United legend Ian Harte auctioning shirts from club's historic Champions League run|Daniel Farke on Leeds United January transfer window and squad stance with Tottenham man answer|Ethan Ampadu assesses Hull City's start to the season and Leeds mentality|Leeds United fan shop to shut with 'closed for good' message issued|'What a tool' - Deeney slams PL manager's comments in 'Unbelievable' admission on Leeds ace|Jamie Redknapp gives 'Nightmare' verdict after Becky Ives annoyed by what she has to say about Leeds|ETHAN AMPADU INTERVIEW: Leeds United's inspirational captain on being his own harshest critic, upholding standards at Thorp Arch, why he got 'a bit too drunk' at their promotion parade - and his dream to emulate Billy Bremner|Information for supporters travelling to the MKM Stadium|FPL: 31 points in last six games for Swiss star|Win a mascot experience for Bournemouth fixture|‘Done more to help’ - Sean Longstaff’s message to Leeds United squad after Ilia Gruev own goal|Leeds United transfer news: Jaka Bijol stance 'revealed' amid Man Utd links|“Nowhere near” - Leeds United fans on Aston Villa defeat, Ilia Gruev own goal and squad declaration|Former Leeds United striker reveals broken £1m promise and explains Elland Road love|Leeds United face transfer gamble as goals dilemma sparks attack question",
+  "at": "2026-12-29T17:10:28.335Z",
   "overall": null,
   "points": [
    {
     "topic": "Transfers",
-    "text": "Leeds United are reportedly in the race to sign Leicester City teenager Louis Page.",
-    "from": [
-     {
-      "title": "Leeds United transfer news: Whites 'prepare move' for Leicester City youngster",
-      "url": "https://www.sportsmole.co.uk/football/leeds-united/transfer-talk/news/leeds-prepare-move-for-man-utd-liverpool-linked-youngster_611927.html",
-      "source": "Sports Mole"
-     },
-     {
-      "title": "Leeds have green light to open talks for new January signing, bid ready - report",
-      "url": "https://motleedsnews.com/transfers/leeds-united-prepare-move-for-teenage-sensation-louis-page-as-leicesters-sale-stance-emerges",
-      "source": "MOT Leeds News"
-     }
-    ]
-   },
-   {
-    "topic": "Transfers",
-    "text": "Reports suggest Leeds are interested in Ajax winger Oscar Gloukh.",
+    "text": "Leeds United are reportedly in the race to sign Ajax winger Oscar Gloukh.",
     "from": [
      {
       "title": "Leeds United transfer news: Whites join 'eight-team race' for Ajax sensation",
@@ -9655,23 +9684,23 @@
    },
    {
     "topic": "Transfers",
-    "text": "Leeds United are reportedly interested in signing Viking FK midfielder Tobias Moi.",
+    "text": "The club is reportedly competing with several other clubs for Leicester City youngster Louis Page.",
+    "from": [
+     {
+      "title": "Leeds United transfer news: Whites 'prepare move' for Leicester City youngster",
+      "url": "https://www.sportsmole.co.uk/football/leeds-united/transfer-talk/news/leeds-prepare-move-for-man-utd-liverpool-linked-youngster_611927.html",
+      "source": "Sports Mole"
+     }
+    ]
+   },
+   {
+    "topic": "Transfers",
+    "text": "Reports suggest Leeds United are interested in signing Viking FK midfielder Tobias Moi.",
     "from": [
      {
       "title": "Leeds want 'highly-rated' midfielder who has same agent as Lamine Yamal - report",
       "url": "https://motleedsnews.com/transfers/meet-leeds-united-target-tobias-moi-the-midfielder-with-the-same-agent-as-lamine-yamal",
       "source": "MOT Leeds News"
-     }
-    ]
-   },
-   {
-    "topic": "Manager",
-    "text": "Daniel Farke has shared his views on the squad and the upcoming January transfer window.",
-    "from": [
-     {
-      "title": "Daniel Farke on Leeds United January transfer window and squad stance with Tottenham man answer",
-      "url": "https://www.yorkshireeveningpost.co.uk/sport/football/leeds-united/leeds-united-daniel-farke-conor-gallagher-tottenham-hotspur-january-transfer-window-9530121",
-      "source": "Yorkshire Evening Post"
      }
     ]
    }
@@ -10395,7 +10424,7 @@
    "19": "down",
    "20": "down"
   },
-  "at": 1798560621102,
+  "at": 1798564218204,
   "fixtures": [
    {
     "week": 1,
@@ -13180,7 +13209,7 @@
     "date": "2026-12-30T20:15:00.000Z"
    }
   },
-  "oddsAt": 1798560621102,
+  "oddsAt": 1798564218204,
   "played": {
    "ARS_COV": "2026-08-21T19:00:00.000Z",
    "HUL_MUN": "2026-08-22T11:30:00.000Z",
@@ -15083,7 +15112,7 @@
     "r": "L"
    }
   ],
-  "at": 1798560621102
+  "at": 1798564218204
  },
  "rivalsFixed": true,
  "verdicts": [],
@@ -15201,6 +15230,11 @@
  },
  "reader": 3,
  "lessons": [
+  {
+   "title": "Luke Humphries makes 'Cheeky' gesture to anti-Leeds chants at PDC World Darts Championship",
+   "topic": "Fans and community",
+   "by": "ai"
+  },
   {
    "title": "Hull City v Leeds United: Yorkshire rivals hastily shuffle packs for Premier League derby",
    "topic": "Matches",
@@ -15889,6 +15923,6 @@
    "Liverpool": "UC9LQwHZoucFT94I2h6JOcjw",
    "Ipswich": "UCjNwxJec96lMWgCXjEDhXgQ"
   },
-  "at": 1798560621102
+  "at": 1798564218204
  }
 }

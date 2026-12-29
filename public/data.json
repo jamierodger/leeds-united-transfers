@@ -651,7 +651,7 @@
   }
  ],
  "moves": [],
- "updated": "2026-12-29T16:10:21.102Z",
+ "updated": "2026-12-29T17:10:18.204Z",
  "seeded": false,
  "players": [
   {
@@ -687,13 +687,13 @@
      "Repeated on 5 days over 9 days"
     ]
    },
-   "heat": 1.41,
+   "heat": 1.4,
    "trend": "steady",
    "days": [
     0,
     0,
-    0,
     1,
+    0,
     0,
     1,
     1,
@@ -787,7 +787,7 @@
      "2 original sources, strongest: Leicestershire Live"
     ]
    },
-   "heat": 1.14,
+   "heat": 1.13,
    "trend": "new",
    "days": [
     0,
@@ -801,8 +801,8 @@
     0,
     0,
     0,
-    0,
-    2,
+    1,
+    1,
     0
    ],
    "first": "2026-12-27T17:00:00.000Z",
@@ -856,7 +856,7 @@
      "2 original sources, strongest: Sports Mole"
     ]
    },
-   "heat": 0.96,
+   "heat": 0.95,
    "trend": "new",
    "days": [
     0,
@@ -1001,7 +1001,7 @@
      "The Athletic reports no plan for this to happen"
     ]
    },
-   "heat": 0.76,
+   "heat": 0.75,
    "trend": "new",
    "days": [
     0,
@@ -1029,70 +1029,6 @@
      "origin": "The Athletic",
      "date": "2026-12-27T14:00:00.000Z",
      "note": "This is about Jaka Bijol. The story says there is no plan for it to happen"
-    }
-   ]
-  },
-  {
-   "id": "ilia-gruev",
-   "name": "Ilia Gruev",
-   "done": null,
-   "dir": "out",
-   "no": 44,
-   "clubs": [],
-   "age": 26,
-   "nat": "Bulgarian",
-   "pos": "defensive midfielder",
-   "stats": {
-    "club": "Leeds United",
-    "apps": 78,
-    "goals": 1
-   },
-   "wiki": "https://en.wikipedia.org/wiki/Ilia_Gruev_(footballer%2C_born_2000)",
-   "verified": true,
-   "stage": "Contract talks",
-   "firm": [],
-   "cred": {
-    "score": 60,
-    "label": "Credible",
-    "why": [
-     "1 original source, strongest: Sky Sports"
-    ]
-   },
-   "heat": 0.48,
-   "trend": "colder",
-   "days": [
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    2,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0
-   ],
-   "first": "2026-12-22T13:51:00.000Z",
-   "last": "2026-12-22T16:00:00.000Z",
-   "reports": [
-    {
-     "title": "Leeds player free to talk to clubs abroad in January despite Farke being 'big admirer' - Sky Sports",
-     "url": "https://motleedsnews.com/transfers/sky-sports-share-ilia-gruev-transfer-update-as-daniel-farkes-admiration-revealed",
-     "source": "MOT Leeds News",
-     "origin": "Sky Sports",
-     "date": "2026-12-22T16:00:00.000Z",
-     "note": "This is about Ilia Gruev"
-    },
-    {
-     "title": "Premier League transfer news: What every club plans to do in 2027 January window",
-     "url": "https://www.skysports.com/football/news/13626605/premier-league-transfer-news-what-every-club-plans-to-do-in-2027-january-window",
-     "source": "Sky Sports",
-     "origin": "Sky Sports",
-     "date": "2026-12-22T13:51:00.000Z"
     }
    ]
   },
@@ -1186,6 +1122,70 @@
      "source": "Sports Mole",
      "origin": "Bild",
      "date": "2026-10-21T12:00:00.000Z"
+    }
+   ]
+  },
+  {
+   "id": "ilia-gruev",
+   "name": "Ilia Gruev",
+   "done": null,
+   "dir": "out",
+   "no": 44,
+   "clubs": [],
+   "age": 26,
+   "nat": "Bulgarian",
+   "pos": "defensive midfielder",
+   "stats": {
+    "club": "Leeds United",
+    "apps": 78,
+    "goals": 1
+   },
+   "wiki": "https://en.wikipedia.org/wiki/Ilia_Gruev_(footballer%2C_born_2000)",
+   "verified": true,
+   "stage": "Contract talks",
+   "firm": [],
+   "cred": {
+    "score": 60,
+    "label": "Credible",
+    "why": [
+     "1 original source, strongest: Sky Sports"
+    ]
+   },
+   "heat": 0.47,
+   "trend": "colder",
+   "days": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    2,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "first": "2026-12-22T13:51:00.000Z",
+   "last": "2026-12-22T16:00:00.000Z",
+   "reports": [
+    {
+     "title": "Leeds player free to talk to clubs abroad in January despite Farke being 'big admirer' - Sky Sports",
+     "url": "https://motleedsnews.com/transfers/sky-sports-share-ilia-gruev-transfer-update-as-daniel-farkes-admiration-revealed",
+     "source": "MOT Leeds News",
+     "origin": "Sky Sports",
+     "date": "2026-12-22T16:00:00.000Z",
+     "note": "This is about Ilia Gruev"
+    },
+    {
+     "title": "Premier League transfer news: What every club plans to do in 2027 January window",
+     "url": "https://www.skysports.com/football/news/13626605/premier-league-transfer-news-what-every-club-plans-to-do-in-2027-january-window",
+     "source": "Sky Sports",
+     "origin": "Sky Sports",
+     "date": "2026-12-22T13:51:00.000Z"
     }
    ]
   },
@@ -1337,7 +1337,7 @@
      "3 original sources, strongest: Daily Mail"
     ]
    },
-   "heat": 0.38,
+   "heat": 0.37,
    "trend": "colder",
    "days": [
     0,
@@ -1620,7 +1620,7 @@
      "1 original source, strongest: Tuttosport"
     ]
    },
-   "heat": 0.22,
+   "heat": 0.21,
    "trend": "colder",
    "days": [
     0,
@@ -1630,8 +1630,8 @@
     0,
     0,
     0,
-    0,
     1,
+    0,
     0,
     0,
     0,
@@ -1811,8 +1811,8 @@
     0,
     0,
     0,
-    0,
     1,
+    0,
     0,
     0,
     0,
@@ -1948,8 +1948,8 @@
     0,
     0,
     0,
-    0,
     1,
+    0,
     0,
     0,
     0,
@@ -2118,7 +2118,7 @@
      "Footy-Africa says he is staying where he is"
     ]
    },
-   "heat": 0.07,
+   "heat": 0.06,
    "trend": "quiet",
    "days": [
     0,
@@ -2287,6 +2287,22 @@
   }
  ],
  "news": [
+  {
+   "title": "Hull City vs Leeds United: Early team news, Predicted XI, TV & stream details",
+   "url": "https://www.yorkshireeveningpost.co.uk/sport/football/leeds-united/leeds-united-hull-city-team-news-score-goals-tv-live-9530753",
+   "source": "Yorkshire Evening Post",
+   "origin": "Yorkshire Evening Post",
+   "date": "2026-12-29T16:29:04.000Z",
+   "category": "Injuries and team news"
+  },
+  {
+   "title": "Luke Humphries makes 'Cheeky' gesture to anti-Leeds chants at PDC World Darts Championship",
+   "url": "https://motleedsnews.com/match/how-luke-humphries-reacted-to-anti-leeds-united-chants-at-the-pdc-world-darts-championship",
+   "source": "MOT Leeds News",
+   "origin": "MOT Leeds News",
+   "date": "2026-12-29T16:00:00.000Z",
+   "category": "Fans and community"
+  },
   {
    "title": "Oxford United next manager: Ex-Sheffield United, Hull City and Leeds United men among early favourites",
    "url": "https://www.yorkshirepost.co.uk/sport/football/oxford-united-next-manager-sheffield-united-hull-city-leeds-united-favourites-9530872",
@@ -3478,22 +3494,6 @@
    "origin": "Sky Sports",
    "date": "2026-12-24T14:05:00.000Z",
    "category": "Fans and community"
-  },
-  {
-   "title": "Leeds United fans in full agreement with Aston Villa verdict amid ‘key’ absence and injury question",
-   "url": "https://www.yorkshireeveningpost.co.uk/sport/football/leeds-united/leeds-united-fans-jury-aston-villa-predictions-team-news-9526477",
-   "source": "Yorkshire Evening Post",
-   "origin": "Yorkshire Evening Post",
-   "date": "2026-12-24T13:59:11.000Z",
-   "category": "Matches"
-  },
-  {
-   "title": "Sutton's predictions v Everything Everything drummer Michael Spearman",
-   "url": "https://www.bbc.co.uk/sport/football/articles/cme33101z2pzo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Sport",
-   "origin": "BBC Sport",
-   "date": "2026-12-24T13:56:24.000Z",
-   "category": "Matches"
   }
  ],
  "sources": [
@@ -3506,7 +3506,7 @@
    "auto": true,
    "status": "ok",
    "count": 2,
-   "lastOk": "2026-12-29T16:10:21.102Z",
+   "lastOk": "2026-12-29T17:10:18.204Z",
    "rating": 1,
    "change": 0,
    "judged": 0,
@@ -3521,7 +3521,7 @@
    "auto": true,
    "status": "ok",
    "count": 19,
-   "lastOk": "2026-12-29T16:10:21.102Z",
+   "lastOk": "2026-12-29T17:10:18.204Z",
    "rating": 0.85,
    "change": 0,
    "judged": 0,
@@ -3536,7 +3536,7 @@
    "auto": true,
    "status": "ok",
    "count": 15,
-   "lastOk": "2026-12-29T16:10:21.102Z",
+   "lastOk": "2026-12-29T17:10:18.204Z",
    "rating": 0.75,
    "change": 0,
    "judged": 0,
@@ -3551,7 +3551,7 @@
    "auto": true,
    "status": "ok",
    "count": 10,
-   "lastOk": "2026-12-29T16:10:21.102Z",
+   "lastOk": "2026-12-29T17:10:18.204Z",
    "rating": 0.5,
    "change": 0,
    "judged": 0,
@@ -3565,8 +3565,8 @@
    "reliability": 0.3,
    "auto": true,
    "status": "ok",
-   "count": 77,
-   "lastOk": "2026-12-29T16:10:21.102Z",
+   "count": 75,
+   "lastOk": "2026-12-29T17:10:18.204Z",
    "rating": 0.24999999999999997,
    "change": -5,
    "judged": 0,
@@ -3583,8 +3583,8 @@
    "reliability": 0.35,
    "auto": true,
    "status": "ok",
-   "count": 126,
-   "lastOk": "2026-12-29T16:10:21.102Z",
+   "count": 123,
+   "lastOk": "2026-12-29T17:10:18.204Z",
    "rating": 0.35,
    "change": 0,
    "judged": 0,
@@ -3599,7 +3599,7 @@
    "auto": true,
    "status": "ok",
    "count": 17,
-   "lastOk": "2026-12-29T16:10:21.102Z",
+   "lastOk": "2026-12-29T17:10:18.204Z",
    "rating": 0.9,
    "change": 0,
    "judged": 0,
@@ -3614,7 +3614,7 @@
    "auto": true,
    "status": "ok",
    "count": 5,
-   "lastOk": "2026-12-29T16:10:21.102Z",
+   "lastOk": "2026-12-29T17:10:18.204Z",
    "rating": 0.88,
    "change": 0,
    "judged": 0,
@@ -3629,7 +3629,7 @@
    "auto": true,
    "status": "ok",
    "count": 20,
-   "lastOk": "2026-12-29T16:10:21.102Z",
+   "lastOk": "2026-12-29T17:10:18.204Z",
    "rating": 0.85,
    "change": 0,
    "judged": 0,
@@ -3644,7 +3644,7 @@
    "auto": true,
    "status": "ok",
    "count": 25,
-   "lastOk": "2026-12-29T16:10:21.102Z",
+   "lastOk": "2026-12-29T17:10:18.204Z",
    "rating": 0.6,
    "change": 0,
    "judged": 0,
@@ -3659,7 +3659,7 @@
    "auto": true,
    "status": "ok",
    "count": 100,
-   "lastOk": "2026-12-29T16:10:21.102Z",
+   "lastOk": "2026-12-29T17:10:18.204Z",
    "rating": 0.9,
    "change": 0,
    "judged": 0,
@@ -3674,7 +3674,7 @@
    "auto": true,
    "status": "ok",
    "count": 4,
-   "lastOk": "2026-12-29T16:10:21.102Z",
+   "lastOk": "2026-12-29T17:10:18.204Z",
    "rating": 0.85,
    "change": 0,
    "judged": 0,
@@ -3689,7 +3689,7 @@
    "auto": true,
    "status": "ok",
    "count": 24,
-   "lastOk": "2026-12-29T16:10:21.102Z",
+   "lastOk": "2026-12-29T17:10:18.204Z",
    "rating": 0.9,
    "change": 0,
    "judged": 0,
@@ -3704,7 +3704,7 @@
    "auto": true,
    "status": "ok",
    "count": 10,
-   "lastOk": "2026-12-29T16:10:21.102Z",
+   "lastOk": "2026-12-29T17:10:18.204Z",
    "rating": 0.7,
    "change": 0,
    "judged": 0,
@@ -3719,7 +3719,7 @@
    "auto": true,
    "status": "ok",
    "count": 10,
-   "lastOk": "2026-12-29T16:10:21.102Z",
+   "lastOk": "2026-12-29T17:10:18.204Z",
    "rating": 0.8,
    "change": 0,
    "judged": 0,
@@ -3734,7 +3734,7 @@
    "auto": true,
    "status": "ok",
    "count": 100,
-   "lastOk": "2026-12-29T16:10:21.102Z",
+   "lastOk": "2026-12-29T17:10:18.204Z",
    "rating": 0.55,
    "change": 0,
    "judged": 0,
@@ -3749,7 +3749,7 @@
    "auto": true,
    "status": "ok",
    "count": 50,
-   "lastOk": "2026-12-29T16:10:21.102Z",
+   "lastOk": "2026-12-29T17:10:18.204Z",
    "rating": 0.6,
    "change": 0,
    "judged": 0,
@@ -4187,10 +4187,22 @@
      "name": "Brooke Norton-Cuffy",
      "status": "suspended",
      "why": null,
-     "source": "Leeds Live",
+     "source": "Yorkshire Evening Post",
      "official": false,
-     "url": "https://www.leeds-live.co.uk/sport/leeds-united/14-players-who-could-miss-35111638",
-     "date": "2026-12-29T05:00:00.000Z",
+     "url": "https://www.yorkshireeveningpost.co.uk/sport/football/leeds-united/leeds-united-hull-city-team-news-score-goals-tv-live-9530753",
+     "date": "2026-12-29T16:29:04.000Z",
+     "also": [
+      "Leeds Live"
+     ]
+    },
+    {
+     "name": "Lucas Gourna-Douath",
+     "status": "suspended",
+     "why": null,
+     "source": "Yorkshire Evening Post",
+     "official": false,
+     "url": "https://www.yorkshireeveningpost.co.uk/sport/football/leeds-united/leeds-united-hull-city-team-news-score-goals-tv-live-9530753",
+     "date": "2026-12-29T16:29:04.000Z",
      "also": []
     },
     {
@@ -4217,18 +4229,6 @@
      "name": "Lewie Coyle",
      "status": "out",
      "why": "concussion",
-     "source": "Leeds Live",
-     "official": false,
-     "url": "https://www.leeds-live.co.uk/sport/leeds-united/14-players-who-could-miss-35111638",
-     "date": "2026-12-29T05:00:00.000Z",
-     "also": [
-      "Sports Mole"
-     ]
-    },
-    {
-     "name": "Lucas Gourna-Douath",
-     "status": "out",
-     "why": null,
      "source": "Leeds Live",
      "official": false,
      "url": "https://www.leeds-live.co.uk/sport/leeds-united/14-players-who-could-miss-35111638",
@@ -4306,6 +4306,13 @@
    ],
    "from": [
     {
+     "title": "Hull City vs Leeds United: Early team news, Predicted XI, TV & stream details",
+     "url": "https://www.yorkshireeveningpost.co.uk/sport/football/leeds-united/leeds-united-hull-city-team-news-score-goals-tv-live-9530753",
+     "source": "Yorkshire Evening Post",
+     "date": "2026-12-29T16:29:04.000Z",
+     "official": false
+    },
+    {
      "title": "The 14 players who could miss Leeds United’s trip to Hull City as Daniel Farke faces late calls",
      "url": "https://www.leeds-live.co.uk/sport/leeds-united/14-players-who-could-miss-35111638",
      "source": "Leeds Live",
@@ -4321,7 +4328,7 @@
     }
    ]
   },
-  "checked": "2026-12-29T16:10:21.102Z",
+  "checked": "2026-12-29T17:10:18.204Z",
   "tvAt": "2026-12-29T11:10:19.392Z",
   "officials": {
    "referee": "Tom Bramall",
@@ -5445,7 +5452,7 @@
     ]
    }
   ],
-  "at": "2026-12-29T16:10:21.102Z",
+  "at": "2026-12-29T17:10:18.204Z",
   "week": {
    "no": 18,
    "matches": [
@@ -5569,7 +5576,7 @@
     26,
     53
    ],
-   "at": "2026-12-29T16:10:21.102Z"
+   "at": "2026-12-29T17:10:18.204Z"
   }
  },
  "season": {
@@ -6111,7 +6118,7 @@
     "until": "8 January 2027"
    }
   ],
-  "at": "2026-12-29T16:10:21.102Z"
+  "at": "2026-12-29T17:10:18.204Z"
  },
  "window": {
   "name": "January 2027",
@@ -6531,28 +6538,12 @@
   ]
  },
  "brief": {
-  "at": "2026-12-29T16:10:34.234Z",
+  "at": "2026-12-29T17:10:28.335Z",
   "overall": null,
   "points": [
    {
     "topic": "Transfers",
-    "text": "Leeds United are reportedly in the race to sign Leicester City teenager Louis Page.",
-    "from": [
-     {
-      "title": "Leeds United transfer news: Whites 'prepare move' for Leicester City youngster",
-      "url": "https://www.sportsmole.co.uk/football/leeds-united/transfer-talk/news/leeds-prepare-move-for-man-utd-liverpool-linked-youngster_611927.html",
-      "source": "Sports Mole"
-     },
-     {
-      "title": "Leeds have green light to open talks for new January signing, bid ready - report",
-      "url": "https://motleedsnews.com/transfers/leeds-united-prepare-move-for-teenage-sensation-louis-page-as-leicesters-sale-stance-emerges",
-      "source": "MOT Leeds News"
-     }
-    ]
-   },
-   {
-    "topic": "Transfers",
-    "text": "Reports suggest Leeds are interested in Ajax winger Oscar Gloukh.",
+    "text": "Leeds United are reportedly in the race to sign Ajax winger Oscar Gloukh.",
     "from": [
      {
       "title": "Leeds United transfer news: Whites join 'eight-team race' for Ajax sensation",
@@ -6568,23 +6559,23 @@
    },
    {
     "topic": "Transfers",
-    "text": "Leeds United are reportedly interested in signing Viking FK midfielder Tobias Moi.",
+    "text": "The club is reportedly competing with several other clubs for Leicester City youngster Louis Page.",
+    "from": [
+     {
+      "title": "Leeds United transfer news: Whites 'prepare move' for Leicester City youngster",
+      "url": "https://www.sportsmole.co.uk/football/leeds-united/transfer-talk/news/leeds-prepare-move-for-man-utd-liverpool-linked-youngster_611927.html",
+      "source": "Sports Mole"
+     }
+    ]
+   },
+   {
+    "topic": "Transfers",
+    "text": "Reports suggest Leeds United are interested in signing Viking FK midfielder Tobias Moi.",
     "from": [
      {
       "title": "Leeds want 'highly-rated' midfielder who has same agent as Lamine Yamal - report",
       "url": "https://motleedsnews.com/transfers/meet-leeds-united-target-tobias-moi-the-midfielder-with-the-same-agent-as-lamine-yamal",
       "source": "MOT Leeds News"
-     }
-    ]
-   },
-   {
-    "topic": "Manager",
-    "text": "Daniel Farke has shared his views on the squad and the upcoming January transfer window.",
-    "from": [
-     {
-      "title": "Daniel Farke on Leeds United January transfer window and squad stance with Tottenham man answer",
-      "url": "https://www.yorkshireeveningpost.co.uk/sport/football/leeds-united/leeds-united-daniel-farke-conor-gallagher-tottenham-hotspur-january-transfer-window-9530121",
-      "source": "Yorkshire Evening Post"
      }
     ]
    }
