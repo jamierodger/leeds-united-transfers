@@ -651,7 +651,7 @@
   }
  ],
  "moves": [],
- "updated": "2026-12-29T15:10:17.554Z",
+ "updated": "2026-12-29T16:10:21.102Z",
  "seeded": false,
  "players": [
   {
@@ -687,7 +687,7 @@
      "Repeated on 5 days over 9 days"
     ]
    },
-   "heat": 1.43,
+   "heat": 1.41,
    "trend": "steady",
    "days": [
     0,
@@ -787,7 +787,7 @@
      "2 original sources, strongest: Leicestershire Live"
     ]
    },
-   "heat": 1.15,
+   "heat": 1.14,
    "trend": "new",
    "days": [
     0,
@@ -856,7 +856,7 @@
      "2 original sources, strongest: Sports Mole"
     ]
    },
-   "heat": 0.97,
+   "heat": 0.96,
    "trend": "new",
    "days": [
     0,
@@ -925,7 +925,7 @@
      "Only opinion or pundit talk, so scored low"
     ]
    },
-   "heat": 0.85,
+   "heat": 0.84,
    "trend": "hotter",
    "days": [
     0,
@@ -933,8 +933,8 @@
     0,
     0,
     0,
-    0,
     1,
+    0,
     0,
     0,
     0,
@@ -1033,6 +1033,70 @@
    ]
   },
   {
+   "id": "ilia-gruev",
+   "name": "Ilia Gruev",
+   "done": null,
+   "dir": "out",
+   "no": 44,
+   "clubs": [],
+   "age": 26,
+   "nat": "Bulgarian",
+   "pos": "defensive midfielder",
+   "stats": {
+    "club": "Leeds United",
+    "apps": 78,
+    "goals": 1
+   },
+   "wiki": "https://en.wikipedia.org/wiki/Ilia_Gruev_(footballer%2C_born_2000)",
+   "verified": true,
+   "stage": "Contract talks",
+   "firm": [],
+   "cred": {
+    "score": 60,
+    "label": "Credible",
+    "why": [
+     "1 original source, strongest: Sky Sports"
+    ]
+   },
+   "heat": 0.48,
+   "trend": "colder",
+   "days": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    2,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "first": "2026-12-22T13:51:00.000Z",
+   "last": "2026-12-22T16:00:00.000Z",
+   "reports": [
+    {
+     "title": "Leeds player free to talk to clubs abroad in January despite Farke being 'big admirer' - Sky Sports",
+     "url": "https://motleedsnews.com/transfers/sky-sports-share-ilia-gruev-transfer-update-as-daniel-farkes-admiration-revealed",
+     "source": "MOT Leeds News",
+     "origin": "Sky Sports",
+     "date": "2026-12-22T16:00:00.000Z",
+     "note": "This is about Ilia Gruev"
+    },
+    {
+     "title": "Premier League transfer news: What every club plans to do in 2027 January window",
+     "url": "https://www.skysports.com/football/news/13626605/premier-league-transfer-news-what-every-club-plans-to-do-in-2027-january-window",
+     "source": "Sky Sports",
+     "origin": "Sky Sports",
+     "date": "2026-12-22T13:51:00.000Z"
+    }
+   ]
+  },
+  {
    "id": "lukas-nmecha",
    "name": "Lukas Nmecha",
    "done": null,
@@ -1063,7 +1127,7 @@
      "Repeated on 4 days over 62 days"
     ]
    },
-   "heat": 0.49,
+   "heat": 0.48,
    "trend": "colder",
    "days": [
     1,
@@ -1126,70 +1190,6 @@
    ]
   },
   {
-   "id": "ilia-gruev",
-   "name": "Ilia Gruev",
-   "done": null,
-   "dir": "out",
-   "no": 44,
-   "clubs": [],
-   "age": 26,
-   "nat": "Bulgarian",
-   "pos": "defensive midfielder",
-   "stats": {
-    "club": "Leeds United",
-    "apps": 78,
-    "goals": 1
-   },
-   "wiki": "https://en.wikipedia.org/wiki/Ilia_Gruev_(footballer%2C_born_2000)",
-   "verified": true,
-   "stage": "Contract talks",
-   "firm": [],
-   "cred": {
-    "score": 60,
-    "label": "Credible",
-    "why": [
-     "1 original source, strongest: Sky Sports"
-    ]
-   },
-   "heat": 0.48,
-   "trend": "colder",
-   "days": [
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    1,
-    1,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0
-   ],
-   "first": "2026-12-22T13:51:00.000Z",
-   "last": "2026-12-22T16:00:00.000Z",
-   "reports": [
-    {
-     "title": "Leeds player free to talk to clubs abroad in January despite Farke being 'big admirer' - Sky Sports",
-     "url": "https://motleedsnews.com/transfers/sky-sports-share-ilia-gruev-transfer-update-as-daniel-farkes-admiration-revealed",
-     "source": "MOT Leeds News",
-     "origin": "Sky Sports",
-     "date": "2026-12-22T16:00:00.000Z",
-     "note": "This is about Ilia Gruev"
-    },
-    {
-     "title": "Premier League transfer news: What every club plans to do in 2027 January window",
-     "url": "https://www.skysports.com/football/news/13626605/premier-league-transfer-news-what-every-club-plans-to-do-in-2027-january-window",
-     "source": "Sky Sports",
-     "origin": "Sky Sports",
-     "date": "2026-12-22T13:51:00.000Z"
-    }
-   ]
-  },
-  {
    "id": "sam-matterface",
    "name": "Sam Matterface",
    "done": null,
@@ -1214,7 +1214,7 @@
      "Only opinion or pundit talk, so scored low"
     ]
    },
-   "heat": 0.48,
+   "heat": 0.47,
    "trend": "new",
    "days": [
     0,
@@ -1276,7 +1276,7 @@
      "1 original source, strongest: MOT Leeds News"
     ]
    },
-   "heat": 0.45,
+   "heat": 0.44,
    "trend": "new",
    "days": [
     0,
@@ -1347,8 +1347,8 @@
     0,
     2,
     0,
-    0,
     1,
+    0,
     0,
     0,
     0,
@@ -1412,7 +1412,7 @@
      "1 original source, strongest: TEAMtalk"
     ]
    },
-   "heat": 0.38,
+   "heat": 0.37,
    "trend": "colder",
    "days": [
     0,
@@ -1483,7 +1483,7 @@
      "Repeated on 3 days over 25 days"
     ]
    },
-   "heat": 0.37,
+   "heat": 0.36,
    "trend": "colder",
    "days": [
     0,
@@ -1559,7 +1559,7 @@
      "Someone involved has denied or played it down"
     ]
    },
-   "heat": 0.28,
+   "heat": 0.27,
    "trend": "colder",
    "days": [
     0,
@@ -1940,7 +1940,7 @@
      "Diario AS says he is going to another club"
     ]
    },
-   "heat": 0.15,
+   "heat": 0.14,
    "trend": "colder",
    "days": [
     0,
@@ -2001,7 +2001,7 @@
      "1 original source, strongest: MOT Leeds News"
     ]
    },
-   "heat": 0.13,
+   "heat": 0.12,
    "trend": "colder",
    "days": [
     0,
@@ -2121,7 +2121,7 @@
    "heat": 0.07,
    "trend": "quiet",
    "days": [
-    1,
+    0,
     0,
     0,
     0,
@@ -2287,6 +2287,22 @@
   }
  ],
  "news": [
+  {
+   "title": "Oxford United next manager: Ex-Sheffield United, Hull City and Leeds United men among early favourites",
+   "url": "https://www.yorkshirepost.co.uk/sport/football/oxford-united-next-manager-sheffield-united-hull-city-leeds-united-favourites-9530872",
+   "source": "Yorkshire Post",
+   "origin": "Yorkshire Post",
+   "date": "2026-12-29T15:16:16.000Z",
+   "category": "Manager and staff"
+  },
+  {
+   "title": "Leeds star posts social media hint v Hull after Daniel Farke injury concern",
+   "url": "https://motleedsnews.com/match/anton-stach-posts-leeds-united-hint-on-social-media-for-hull-after-daniel-farke-concern",
+   "source": "MOT Leeds News",
+   "origin": "MOT Leeds News",
+   "date": "2026-12-29T15:10:25.000Z",
+   "category": "Injuries and team news"
+  },
   {
    "title": "Melvin Bard stays in as Sean Longstaff drops out in Leeds United predicted XI vs Hull City",
    "url": "https://www.leeds-live.co.uk/sport/leeds-united/melvin-bard-stays-sean-longstaff-35111172",
@@ -3478,22 +3494,6 @@
    "origin": "BBC Sport",
    "date": "2026-12-24T13:56:24.000Z",
    "category": "Matches"
-  },
-  {
-   "title": "View: Leeds regular will be treading on eggshells vs Aston Villa after recent scenes",
-   "url": "https://motleedsnews.com/match/why-sean-longstaff-will-be-treading-on-eggshells-when-leeds-united-face-aston-villa",
-   "source": "MOT Leeds News",
-   "origin": "MOT Leeds News",
-   "date": "2026-12-24T13:45:00.000Z",
-   "category": "Matches"
-  },
-  {
-   "title": "Solution for Ethan Ampadu’s absence vs Aston Villa found in Leeds United predicted XI",
-   "url": "https://www.leeds-live.co.uk/sport/leeds-united/solution-ethan-ampadus-absence-vs-35095798",
-   "source": "Leeds Live",
-   "origin": "Leeds Live",
-   "date": "2026-12-24T13:30:00.000Z",
-   "category": "Injuries and team news"
   }
  ],
  "sources": [
@@ -3506,7 +3506,7 @@
    "auto": true,
    "status": "ok",
    "count": 2,
-   "lastOk": "2026-12-29T15:10:17.554Z",
+   "lastOk": "2026-12-29T16:10:21.102Z",
    "rating": 1,
    "change": 0,
    "judged": 0,
@@ -3521,7 +3521,7 @@
    "auto": true,
    "status": "ok",
    "count": 19,
-   "lastOk": "2026-12-29T15:10:17.554Z",
+   "lastOk": "2026-12-29T16:10:21.102Z",
    "rating": 0.85,
    "change": 0,
    "judged": 0,
@@ -3536,7 +3536,7 @@
    "auto": true,
    "status": "ok",
    "count": 15,
-   "lastOk": "2026-12-29T15:10:17.554Z",
+   "lastOk": "2026-12-29T16:10:21.102Z",
    "rating": 0.75,
    "change": 0,
    "judged": 0,
@@ -3551,7 +3551,7 @@
    "auto": true,
    "status": "ok",
    "count": 10,
-   "lastOk": "2026-12-29T15:10:17.554Z",
+   "lastOk": "2026-12-29T16:10:21.102Z",
    "rating": 0.5,
    "change": 0,
    "judged": 0,
@@ -3565,8 +3565,8 @@
    "reliability": 0.3,
    "auto": true,
    "status": "ok",
-   "count": 76,
-   "lastOk": "2026-12-29T15:10:17.554Z",
+   "count": 77,
+   "lastOk": "2026-12-29T16:10:21.102Z",
    "rating": 0.24999999999999997,
    "change": -5,
    "judged": 0,
@@ -3583,8 +3583,8 @@
    "reliability": 0.35,
    "auto": true,
    "status": "ok",
-   "count": 128,
-   "lastOk": "2026-12-29T15:10:17.554Z",
+   "count": 126,
+   "lastOk": "2026-12-29T16:10:21.102Z",
    "rating": 0.35,
    "change": 0,
    "judged": 0,
@@ -3599,7 +3599,7 @@
    "auto": true,
    "status": "ok",
    "count": 17,
-   "lastOk": "2026-12-29T15:10:17.554Z",
+   "lastOk": "2026-12-29T16:10:21.102Z",
    "rating": 0.9,
    "change": 0,
    "judged": 0,
@@ -3613,8 +3613,8 @@
    "reliability": 0.88,
    "auto": true,
    "status": "ok",
-   "count": 6,
-   "lastOk": "2026-12-29T15:10:17.554Z",
+   "count": 5,
+   "lastOk": "2026-12-29T16:10:21.102Z",
    "rating": 0.88,
    "change": 0,
    "judged": 0,
@@ -3629,7 +3629,7 @@
    "auto": true,
    "status": "ok",
    "count": 20,
-   "lastOk": "2026-12-29T15:10:17.554Z",
+   "lastOk": "2026-12-29T16:10:21.102Z",
    "rating": 0.85,
    "change": 0,
    "judged": 0,
@@ -3644,7 +3644,7 @@
    "auto": true,
    "status": "ok",
    "count": 25,
-   "lastOk": "2026-12-29T15:10:17.554Z",
+   "lastOk": "2026-12-29T16:10:21.102Z",
    "rating": 0.6,
    "change": 0,
    "judged": 0,
@@ -3659,7 +3659,7 @@
    "auto": true,
    "status": "ok",
    "count": 100,
-   "lastOk": "2026-12-29T15:10:17.554Z",
+   "lastOk": "2026-12-29T16:10:21.102Z",
    "rating": 0.9,
    "change": 0,
    "judged": 0,
@@ -3673,8 +3673,8 @@
    "reliability": 0.85,
    "auto": true,
    "status": "ok",
-   "count": 3,
-   "lastOk": "2026-12-29T15:10:17.554Z",
+   "count": 4,
+   "lastOk": "2026-12-29T16:10:21.102Z",
    "rating": 0.85,
    "change": 0,
    "judged": 0,
@@ -3689,7 +3689,7 @@
    "auto": true,
    "status": "ok",
    "count": 24,
-   "lastOk": "2026-12-29T15:10:17.554Z",
+   "lastOk": "2026-12-29T16:10:21.102Z",
    "rating": 0.9,
    "change": 0,
    "judged": 0,
@@ -3704,7 +3704,7 @@
    "auto": true,
    "status": "ok",
    "count": 10,
-   "lastOk": "2026-12-29T15:10:17.554Z",
+   "lastOk": "2026-12-29T16:10:21.102Z",
    "rating": 0.7,
    "change": 0,
    "judged": 0,
@@ -3719,7 +3719,7 @@
    "auto": true,
    "status": "ok",
    "count": 10,
-   "lastOk": "2026-12-29T15:10:17.554Z",
+   "lastOk": "2026-12-29T16:10:21.102Z",
    "rating": 0.8,
    "change": 0,
    "judged": 0,
@@ -3734,7 +3734,7 @@
    "auto": true,
    "status": "ok",
    "count": 100,
-   "lastOk": "2026-12-29T15:10:17.554Z",
+   "lastOk": "2026-12-29T16:10:21.102Z",
    "rating": 0.55,
    "change": 0,
    "judged": 0,
@@ -3749,7 +3749,7 @@
    "auto": true,
    "status": "ok",
    "count": 50,
-   "lastOk": "2026-12-29T15:10:17.554Z",
+   "lastOk": "2026-12-29T16:10:21.102Z",
    "rating": 0.6,
    "change": 0,
    "judged": 0,
@@ -4321,7 +4321,7 @@
     }
    ]
   },
-  "checked": "2026-12-29T15:10:17.554Z",
+  "checked": "2026-12-29T16:10:21.102Z",
   "tvAt": "2026-12-29T11:10:19.392Z",
   "officials": {
    "referee": "Tom Bramall",
@@ -5445,7 +5445,7 @@
     ]
    }
   ],
-  "at": "2026-12-29T15:10:17.554Z",
+  "at": "2026-12-29T16:10:21.102Z",
   "week": {
    "no": 18,
    "matches": [
@@ -5569,7 +5569,7 @@
     26,
     53
    ],
-   "at": "2026-12-29T15:10:17.554Z"
+   "at": "2026-12-29T16:10:21.102Z"
   }
  },
  "season": {
@@ -6111,7 +6111,7 @@
     "until": "8 January 2027"
    }
   ],
-  "at": "2026-12-29T15:10:17.554Z"
+  "at": "2026-12-29T16:10:21.102Z"
  },
  "window": {
   "name": "January 2027",
@@ -6531,8 +6531,8 @@
   ]
  },
  "brief": {
-  "at": "2026-12-29T14:10:45.872Z",
-  "overall": "Leeds United are linked with several new signings ahead of the January transfer window as Daniel Farke discusses the squad.",
+  "at": "2026-12-29T16:10:34.234Z",
+  "overall": null,
   "points": [
    {
     "topic": "Transfers",
@@ -6552,7 +6552,7 @@
    },
    {
     "topic": "Transfers",
-    "text": "Reports suggest Leeds United are interested in Ajax winger Oscar Gloukh.",
+    "text": "Reports suggest Leeds are interested in Ajax winger Oscar Gloukh.",
     "from": [
      {
       "title": "Leeds United transfer news: Whites join 'eight-team race' for Ajax sensation",
@@ -6568,7 +6568,7 @@
    },
    {
     "topic": "Transfers",
-    "text": "The club is reportedly interested in signing Viking FK midfielder Tobias Moi.",
+    "text": "Leeds United are reportedly interested in signing Viking FK midfielder Tobias Moi.",
     "from": [
      {
       "title": "Leeds want 'highly-rated' midfielder who has same agent as Lamine Yamal - report",
@@ -6579,7 +6579,7 @@
    },
    {
     "topic": "Manager",
-    "text": "Daniel Farke has shared his stance regarding the squad and the upcoming January transfer window.",
+    "text": "Daniel Farke has shared his views on the squad and the upcoming January transfer window.",
     "from": [
      {
       "title": "Daniel Farke on Leeds United January transfer window and squad stance with Tottenham man answer",
@@ -6587,19 +6587,8 @@
       "source": "Yorkshire Evening Post"
      }
     ]
-   },
-   {
-    "topic": "Other",
-    "text": "The Leeds United fan shop has been issued a message stating it is closed for good.",
-    "from": [
-     {
-      "title": "Leeds United fan shop to shut with 'closed for good' message issued",
-      "url": "https://www.leeds-live.co.uk/best-in-leeds/whats-on-news/leeds-united-fan-shop-shut-35113222",
-      "source": "Leeds Live"
-     }
-    ]
    }
   ],
-  "stories": 20
+  "stories": 21
  }
 }
