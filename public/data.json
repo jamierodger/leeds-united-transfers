@@ -651,7 +651,7 @@
   }
  ],
  "moves": [],
- "updated": "2026-12-29T19:42:20.486Z",
+ "updated": "2026-12-29T20:42:25.376Z",
  "seeded": false,
  "players": [
   {
@@ -687,7 +687,7 @@
      "Repeated on 5 days over 9 days"
     ]
    },
-   "heat": 1.37,
+   "heat": 1.35,
    "trend": "steady",
    "days": [
     0,
@@ -787,7 +787,7 @@
      "2 original sources, strongest: Leicestershire Live"
     ]
    },
-   "heat": 1.1,
+   "heat": 1.09,
    "trend": "new",
    "days": [
     0,
@@ -856,7 +856,7 @@
      "2 original sources, strongest: Sports Mole"
     ]
    },
-   "heat": 0.93,
+   "heat": 0.92,
    "trend": "new",
    "days": [
     0,
@@ -925,7 +925,7 @@
      "Only opinion or pundit talk, so scored low"
     ]
    },
-   "heat": 0.82,
+   "heat": 0.81,
    "trend": "hotter",
    "days": [
     0,
@@ -1033,99 +1033,6 @@
    ]
   },
   {
-   "id": "lukas-nmecha",
-   "name": "Lukas Nmecha",
-   "done": null,
-   "dir": "out",
-   "no": 14,
-   "clubs": [
-    "FC Köln"
-   ],
-   "age": 28,
-   "nat": "German",
-   "pos": "forward",
-   "stats": {
-    "club": "Leeds United",
-    "apps": 31,
-    "goals": 6
-   },
-   "wiki": "https://en.wikipedia.org/wiki/Lukas_Nmecha",
-   "verified": true,
-   "stage": "Interest",
-   "firm": [
-    "FC Köln"
-   ],
-   "cred": {
-    "score": 54,
-    "label": "Credible",
-    "why": [
-     "2 original sources, strongest: Bild",
-     "Repeated on 4 days over 62 days"
-    ]
-   },
-   "heat": 0.47,
-   "trend": "colder",
-   "days": [
-    1,
-    0,
-    1,
-    0,
-    0,
-    0,
-    2,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0
-   ],
-   "first": "2026-10-21T12:00:00.000Z",
-   "last": "2026-12-22T12:30:00.000Z",
-   "reports": [
-    {
-     "title": "Leeds attacker wanted on loan ASAP in January - report",
-     "url": "https://motleedsnews.com/transfers/lukas-nmecha-wanted-as-soon-as-possible-as-january-exit-latest-revealed-at-leeds-united",
-     "source": "MOT Leeds News",
-     "origin": "Bild",
-     "date": "2026-12-22T12:30:00.000Z",
-     "note": "This is about Lukas Nmecha"
-    },
-    {
-     "title": "Player keen on leaving Leeds United – Whites renewal makes loan easier",
-     "url": "https://sportwitness.co.uk/player-keen-on-leaving-leeds-united-whites-renewal-gives-hope-to-club-for-january-deal/",
-     "source": "Sport Witness",
-     "origin": "Bild",
-     "date": "2026-12-22T11:37:12.000Z",
-     "note": "This is about Lukas Nmecha"
-    },
-    {
-     "title": "View: 52-app Leeds struggler deserves final chance despite possibility of ‘terrific’ replacement in Jan",
-     "url": "https://motleedsnews.com/transfers/lukas-nmecha-set-for-now-or-never-leeds-united-moment-amid-wilson-isidor-update",
-     "source": "MOT Leeds News",
-     "origin": "MOT Leeds News",
-     "date": "2026-12-18T12:00:00.000Z",
-     "kind": "opinion"
-    },
-    {
-     "title": "Bundesliga club determined over January signing as Leeds United player targeted",
-     "url": "https://sportwitness.co.uk/bundesliga-club-determined-over-january-signing-as-leeds-united-player-targeted/",
-     "source": "Sport Witness",
-     "origin": "Bild",
-     "date": "2026-12-16T11:06:04.000Z",
-     "note": "This is about Lukas Nmecha"
-    },
-    {
-     "title": "Lukas Nmecha has 'opportunities to leave' Elland Road in January",
-     "url": "https://www.sportsmole.co.uk/football/leeds-united/transfer-talk/news/january-switch-nmecha-has-opportunities-to-leave-leeds_607346.html",
-     "source": "Sports Mole",
-     "origin": "Bild",
-     "date": "2026-10-21T12:00:00.000Z"
-    }
-   ]
-  },
-  {
    "id": "ilia-gruev",
    "name": "Ilia Gruev",
    "done": null,
@@ -1190,6 +1097,99 @@
    ]
   },
   {
+   "id": "lukas-nmecha",
+   "name": "Lukas Nmecha",
+   "done": null,
+   "dir": "out",
+   "no": 14,
+   "clubs": [
+    "FC Köln"
+   ],
+   "age": 28,
+   "nat": "German",
+   "pos": "forward",
+   "stats": {
+    "club": "Leeds United",
+    "apps": 31,
+    "goals": 6
+   },
+   "wiki": "https://en.wikipedia.org/wiki/Lukas_Nmecha",
+   "verified": true,
+   "stage": "Interest",
+   "firm": [
+    "FC Köln"
+   ],
+   "cred": {
+    "score": 54,
+    "label": "Credible",
+    "why": [
+     "2 original sources, strongest: Bild",
+     "Repeated on 4 days over 62 days"
+    ]
+   },
+   "heat": 0.46,
+   "trend": "colder",
+   "days": [
+    1,
+    0,
+    1,
+    0,
+    0,
+    0,
+    2,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "first": "2026-10-21T12:00:00.000Z",
+   "last": "2026-12-22T12:30:00.000Z",
+   "reports": [
+    {
+     "title": "Leeds attacker wanted on loan ASAP in January - report",
+     "url": "https://motleedsnews.com/transfers/lukas-nmecha-wanted-as-soon-as-possible-as-january-exit-latest-revealed-at-leeds-united",
+     "source": "MOT Leeds News",
+     "origin": "Bild",
+     "date": "2026-12-22T12:30:00.000Z",
+     "note": "This is about Lukas Nmecha"
+    },
+    {
+     "title": "Player keen on leaving Leeds United – Whites renewal makes loan easier",
+     "url": "https://sportwitness.co.uk/player-keen-on-leaving-leeds-united-whites-renewal-gives-hope-to-club-for-january-deal/",
+     "source": "Sport Witness",
+     "origin": "Bild",
+     "date": "2026-12-22T11:37:12.000Z",
+     "note": "This is about Lukas Nmecha"
+    },
+    {
+     "title": "View: 52-app Leeds struggler deserves final chance despite possibility of ‘terrific’ replacement in Jan",
+     "url": "https://motleedsnews.com/transfers/lukas-nmecha-set-for-now-or-never-leeds-united-moment-amid-wilson-isidor-update",
+     "source": "MOT Leeds News",
+     "origin": "MOT Leeds News",
+     "date": "2026-12-18T12:00:00.000Z",
+     "kind": "opinion"
+    },
+    {
+     "title": "Bundesliga club determined over January signing as Leeds United player targeted",
+     "url": "https://sportwitness.co.uk/bundesliga-club-determined-over-january-signing-as-leeds-united-player-targeted/",
+     "source": "Sport Witness",
+     "origin": "Bild",
+     "date": "2026-12-16T11:06:04.000Z",
+     "note": "This is about Lukas Nmecha"
+    },
+    {
+     "title": "Lukas Nmecha has 'opportunities to leave' Elland Road in January",
+     "url": "https://www.sportsmole.co.uk/football/leeds-united/transfer-talk/news/january-switch-nmecha-has-opportunities-to-leave-leeds_607346.html",
+     "source": "Sports Mole",
+     "origin": "Bild",
+     "date": "2026-10-21T12:00:00.000Z"
+    }
+   ]
+  },
+  {
    "id": "sam-matterface",
    "name": "Sam Matterface",
    "done": null,
@@ -1214,7 +1214,7 @@
      "Only opinion or pundit talk, so scored low"
     ]
    },
-   "heat": 0.46,
+   "heat": 0.45,
    "trend": "new",
    "days": [
     0,
@@ -1276,7 +1276,7 @@
      "1 original source, strongest: MOT Leeds News"
     ]
    },
-   "heat": 0.43,
+   "heat": 0.42,
    "trend": "new",
    "days": [
     0,
@@ -1337,7 +1337,7 @@
      "3 original sources, strongest: Daily Mail"
     ]
    },
-   "heat": 0.37,
+   "heat": 0.36,
    "trend": "colder",
    "days": [
     0,
@@ -1559,7 +1559,7 @@
      "Someone involved has denied or played it down"
     ]
    },
-   "heat": 0.27,
+   "heat": 0.26,
    "trend": "colder",
    "days": [
     0,
@@ -2287,6 +2287,38 @@
   }
  ],
  "news": [
+  {
+   "title": "Premier League: Gianluigi Donnarumma DROPPED for Man City's visit to Everton, Brighton equalise at Spurs and Leeds beating Hull",
+   "url": "https://www.dailymail.com/sport/football/article-16396207/Everton-vs-Manchester-City-Premier-League-LIVE.html?ns_mchannel=rss&ito=1490&ns_campaign=1490",
+   "source": "Daily Mail",
+   "origin": "Daily Mail",
+   "date": "2026-12-29T20:40:16.000Z",
+   "category": "Premier League"
+  },
+  {
+   "title": "'Peach of a header!' - Elvedi makes it THREE for Leeds at Hull",
+   "url": "https://www.skysports.com/watch/video/13628416/goal-n-elvedi-40-hull-0-3-leeds",
+   "source": "Sky Sports",
+   "origin": "Sky Sports",
+   "date": "2026-12-29T20:14:00.000Z",
+   "category": "Matches"
+  },
+  {
+   "title": "'Leeds at the double' - Justin adds to scoresheet at Hull",
+   "url": "https://www.skysports.com/watch/video/13628415/goal-j-justin-37-hull-0-2-leeds",
+   "source": "Sky Sports",
+   "origin": "Sky Sports",
+   "date": "2026-12-29T20:12:00.000Z",
+   "category": "Matches"
+  },
+  {
+   "title": "Leeds lead inside FIVE minutes with Calvert-Lewin pen!",
+   "url": "https://www.skysports.com/watch/video/13628409/goal-d-calvert-lewin-pen-hull-0-1-leeds",
+   "source": "Sky Sports",
+   "origin": "Sky Sports",
+   "date": "2026-12-29T19:53:00.000Z",
+   "category": "Matches"
+  },
   {
    "title": "Hull City vs Leeds United live goals and updates from final 2026 fixture",
    "url": "https://www.leeds-live.co.uk/sport/leeds-united/hull-city-v-leeds-live-35113510",
@@ -3464,38 +3496,6 @@
    "category": "Matches"
   },
   {
-   "title": "‘That’s why we’re everyone’s second team’: Premier League fans assess the season so far",
-   "url": "https://www.theguardian.com/football/2026/dec/25/thats-why-were-everyones-second-team-premier-league-fans-assess-the-season-so-far",
-   "source": "The Guardian",
-   "origin": "The Guardian",
-   "date": "2026-12-25T08:00:48.000Z",
-   "category": "Premier League"
-  },
-  {
-   "title": "Leeds fans' Christmas list - Proven striker to join in early January & Elland Rd record preserved",
-   "url": "https://motleedsnews.com/match/leeds-fans-christmas-list-daniel-farke-makes-key-signing-and-maintain-elland-road-fortress",
-   "source": "MOT Leeds News",
-   "origin": "MOT Leeds News",
-   "date": "2026-12-25T07:00:00.000Z",
-   "category": "Fans and community"
-  },
-  {
-   "title": "Leeds United’s dream January transfer window as Daniel Farke gets his wish",
-   "url": "https://www.leeds-live.co.uk/sport/leeds-united/leeds-january-transfer-window-farke-35095161",
-   "source": "Leeds Live",
-   "origin": "Leeds Live",
-   "date": "2026-12-25T06:00:00.000Z",
-   "category": "Transfer talk"
-  },
-  {
-   "title": "‘Christmas is never cancelled’: How Leeds United stars are spending Christmas Day with Aston Villa in sight",
-   "url": "https://www.yorkshireeveningpost.co.uk/sport/football/leeds-united/leeds-united-christmas-day-aston-villa-9525337",
-   "source": "Yorkshire Evening Post",
-   "origin": "Yorkshire Evening Post",
-   "date": "2026-12-25T05:59:32.000Z",
-   "category": "Fans and community"
-  },
-  {
    "title": "Leeds United 27-28 Home Kit Info Leaked",
    "url": "https://www.footyheadlines.com/1041303232/leeds-united-27-28-home-kit-info-leaked.html",
    "source": "Footy Headlines",
@@ -3530,7 +3530,7 @@
    "auto": true,
    "status": "ok",
    "count": 3,
-   "lastOk": "2026-12-29T19:42:20.486Z",
+   "lastOk": "2026-12-29T20:42:25.376Z",
    "rating": 1,
    "change": 0,
    "judged": 0,
@@ -3545,7 +3545,7 @@
    "auto": true,
    "status": "ok",
    "count": 19,
-   "lastOk": "2026-12-29T19:42:20.486Z",
+   "lastOk": "2026-12-29T20:42:25.376Z",
    "rating": 0.85,
    "change": 0,
    "judged": 0,
@@ -3560,7 +3560,7 @@
    "auto": true,
    "status": "ok",
    "count": 15,
-   "lastOk": "2026-12-29T19:42:20.486Z",
+   "lastOk": "2026-12-29T20:42:25.376Z",
    "rating": 0.75,
    "change": 0,
    "judged": 0,
@@ -3575,7 +3575,7 @@
    "auto": true,
    "status": "ok",
    "count": 10,
-   "lastOk": "2026-12-29T19:42:20.486Z",
+   "lastOk": "2026-12-29T20:42:25.376Z",
    "rating": 0.5,
    "change": 0,
    "judged": 0,
@@ -3590,7 +3590,7 @@
    "auto": true,
    "status": "ok",
    "count": 73,
-   "lastOk": "2026-12-29T19:42:20.486Z",
+   "lastOk": "2026-12-29T20:42:25.376Z",
    "rating": 0.24999999999999997,
    "change": -5,
    "judged": 0,
@@ -3607,8 +3607,8 @@
    "reliability": 0.35,
    "auto": true,
    "status": "ok",
-   "count": 124,
-   "lastOk": "2026-12-29T19:42:20.486Z",
+   "count": 132,
+   "lastOk": "2026-12-29T20:42:25.376Z",
    "rating": 0.35,
    "change": 0,
    "judged": 0,
@@ -3623,7 +3623,7 @@
    "auto": true,
    "status": "ok",
    "count": 17,
-   "lastOk": "2026-12-29T19:42:20.486Z",
+   "lastOk": "2026-12-29T20:42:25.376Z",
    "rating": 0.9,
    "change": 0,
    "judged": 0,
@@ -3638,7 +3638,7 @@
    "auto": true,
    "status": "ok",
    "count": 5,
-   "lastOk": "2026-12-29T19:42:20.486Z",
+   "lastOk": "2026-12-29T20:42:25.376Z",
    "rating": 0.88,
    "change": 0,
    "judged": 0,
@@ -3653,7 +3653,7 @@
    "auto": true,
    "status": "ok",
    "count": 20,
-   "lastOk": "2026-12-29T19:42:20.486Z",
+   "lastOk": "2026-12-29T20:42:25.376Z",
    "rating": 0.85,
    "change": 0,
    "judged": 0,
@@ -3668,7 +3668,7 @@
    "auto": true,
    "status": "ok",
    "count": 25,
-   "lastOk": "2026-12-29T19:42:20.486Z",
+   "lastOk": "2026-12-29T20:42:25.376Z",
    "rating": 0.6,
    "change": 0,
    "judged": 0,
@@ -3683,7 +3683,7 @@
    "auto": true,
    "status": "ok",
    "count": 100,
-   "lastOk": "2026-12-29T19:42:20.486Z",
+   "lastOk": "2026-12-29T20:42:25.376Z",
    "rating": 0.9,
    "change": 0,
    "judged": 0,
@@ -3697,8 +3697,8 @@
    "reliability": 0.85,
    "auto": true,
    "status": "ok",
-   "count": 4,
-   "lastOk": "2026-12-29T19:42:20.486Z",
+   "count": 3,
+   "lastOk": "2026-12-29T20:42:25.376Z",
    "rating": 0.85,
    "change": 0,
    "judged": 0,
@@ -3713,7 +3713,7 @@
    "auto": true,
    "status": "ok",
    "count": 23,
-   "lastOk": "2026-12-29T19:42:20.486Z",
+   "lastOk": "2026-12-29T20:42:25.376Z",
    "rating": 0.9,
    "change": 0,
    "judged": 0,
@@ -3728,7 +3728,7 @@
    "auto": true,
    "status": "ok",
    "count": 10,
-   "lastOk": "2026-12-29T19:42:20.486Z",
+   "lastOk": "2026-12-29T20:42:25.376Z",
    "rating": 0.7,
    "change": 0,
    "judged": 0,
@@ -3743,7 +3743,7 @@
    "auto": true,
    "status": "ok",
    "count": 10,
-   "lastOk": "2026-12-29T19:42:20.486Z",
+   "lastOk": "2026-12-29T20:42:25.376Z",
    "rating": 0.8,
    "change": 0,
    "judged": 0,
@@ -3758,7 +3758,7 @@
    "auto": true,
    "status": "ok",
    "count": 100,
-   "lastOk": "2026-12-29T19:42:20.486Z",
+   "lastOk": "2026-12-29T20:42:25.376Z",
    "rating": 0.55,
    "change": 0,
    "judged": 0,
@@ -3773,7 +3773,7 @@
    "auto": true,
    "status": "ok",
    "count": 50,
-   "lastOk": "2026-12-29T19:42:20.486Z",
+   "lastOk": "2026-12-29T20:42:25.376Z",
    "rating": 0.6,
    "change": 0,
    "judged": 0,
@@ -3788,7 +3788,7 @@
    "auto": true,
    "status": "ok",
    "count": 3,
-   "lastOk": "2026-12-29T19:42:20.486Z",
+   "lastOk": "2026-12-29T20:42:25.376Z",
    "rating": 0.75,
    "change": 0,
    "judged": 0,
@@ -4012,7 +4012,8 @@
       },
       {
        "name": "Sorba Thomas",
-       "no": 7
+       "no": 7,
+       "off": "46"
       },
       {
        "name": "Mohamed Belloumi",
@@ -4024,7 +4025,8 @@
       },
       {
        "name": "Ilyas Ansah",
-       "no": 28
+       "no": 28,
+       "off": "46"
       }
      ],
      "subs": [
@@ -4034,7 +4036,8 @@
       },
       {
        "name": "Charlie Hughes",
-       "no": 4
+       "no": 4,
+       "on": "46"
       },
       {
        "name": "Dillon Phillips",
@@ -4058,7 +4061,8 @@
       },
       {
        "name": "Mohamed-Ali Cho",
-       "no": 50
+       "no": 50,
+       "on": "46"
       },
       {
        "name": "Ben Robinson",
@@ -4237,7 +4241,8 @@
        },
        {
         "name": "Sorba Thomas",
-        "no": 7
+        "no": 7,
+        "off": "46"
        },
        {
         "name": "Mohamed Belloumi",
@@ -4249,7 +4254,8 @@
        },
        {
         "name": "Ilyas Ansah",
-        "no": 28
+        "no": 28,
+        "off": "46"
        }
       ],
       "subs": [
@@ -4259,7 +4265,8 @@
        },
        {
         "name": "Charlie Hughes",
-        "no": 4
+        "no": 4,
+        "on": "46"
        },
        {
         "name": "Dillon Phillips",
@@ -4283,7 +4290,8 @@
        },
        {
         "name": "Mohamed-Ali Cho",
-        "no": 50
+        "no": 50,
+        "on": "46"
        },
        {
         "name": "Ben Robinson",
@@ -4789,7 +4797,7 @@
     }
    ]
   },
-  "checked": "2026-12-29T19:42:20.486Z",
+  "checked": "2026-12-29T20:42:25.376Z",
   "tvAt": "2026-12-29T17:44:32.399Z",
   "officials": {
    "referee": "Tom Bramall",
@@ -4967,7 +4975,8 @@
       },
       {
        "name": "Sorba Thomas",
-       "no": 7
+       "no": 7,
+       "off": "46"
       },
       {
        "name": "Mohamed Belloumi",
@@ -4979,7 +4988,8 @@
       },
       {
        "name": "Ilyas Ansah",
-       "no": 28
+       "no": 28,
+       "off": "46"
       }
      ],
      "subs": [
@@ -4989,7 +4999,8 @@
       },
       {
        "name": "Charlie Hughes",
-       "no": 4
+       "no": 4,
+       "on": "46"
       },
       {
        "name": "Dillon Phillips",
@@ -5013,7 +5024,8 @@
       },
       {
        "name": "Mohamed-Ali Cho",
-       "no": 50
+       "no": 50,
+       "on": "46"
       },
       {
        "name": "Ben Robinson",
@@ -5891,7 +5903,7 @@
     ]
    }
   ],
-  "at": "2026-12-29T19:42:20.486Z",
+  "at": "2026-12-29T20:42:25.376Z",
   "week": {
    "no": 18,
    "matches": [
@@ -6015,7 +6027,7 @@
     26,
     53
    ],
-   "at": "2026-12-29T19:42:20.486Z"
+   "at": "2026-12-29T20:42:25.376Z"
   }
  },
  "season": {
@@ -6557,7 +6569,7 @@
     "until": "8 January 2027"
    }
   ],
-  "at": "2026-12-29T19:42:20.486Z"
+  "at": "2026-12-29T20:42:25.376Z"
  },
  "window": {
   "name": "January 2027",

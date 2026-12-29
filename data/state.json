@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T19:42:20.486Z",
+ "updated": "2026-12-29T20:42:25.376Z",
  "reports": [
   {
    "title": "Premier League transfer news: What every club plans to do in 2027 January window",
@@ -6382,6 +6382,54 @@
    "kind": "report",
    "opinion": false,
    "players": []
+  },
+  {
+   "title": "'Peach of a header!' - Elvedi makes it THREE for Leeds at Hull",
+   "url": "https://www.skysports.com/watch/video/13628416/goal-n-elvedi-40-hull-0-3-leeds",
+   "source": "Sky Sports",
+   "date": "2026-12-29T20:14:00.000Z",
+   "category": "Matches",
+   "origin": "Sky Sports",
+   "kind": "report",
+   "opinion": false,
+   "players": [],
+   "ai": 1
+  },
+  {
+   "title": "'Leeds at the double' - Justin adds to scoresheet at Hull",
+   "url": "https://www.skysports.com/watch/video/13628415/goal-j-justin-37-hull-0-2-leeds",
+   "source": "Sky Sports",
+   "date": "2026-12-29T20:12:00.000Z",
+   "category": "Matches",
+   "origin": "Sky Sports",
+   "kind": "report",
+   "opinion": false,
+   "players": [],
+   "ai": 1
+  },
+  {
+   "title": "Leeds lead inside FIVE minutes with Calvert-Lewin pen!",
+   "url": "https://www.skysports.com/watch/video/13628409/goal-d-calvert-lewin-pen-hull-0-1-leeds",
+   "source": "Sky Sports",
+   "date": "2026-12-29T19:53:00.000Z",
+   "category": "Matches",
+   "origin": "Sky Sports",
+   "kind": "report",
+   "opinion": false,
+   "players": [],
+   "ai": 1
+  },
+  {
+   "title": "Premier League: Gianluigi Donnarumma DROPPED for Man City's visit to Everton, Brighton equalise at Spurs and Leeds beating Hull",
+   "url": "https://www.dailymail.com/sport/football/article-16396207/Everton-vs-Manchester-City-Premier-League-LIVE.html?ns_mchannel=rss&ito=1490&ns_campaign=1490",
+   "source": "Daily Mail",
+   "date": "2026-12-29T20:40:16.000Z",
+   "category": "Premier League",
+   "unsure": false,
+   "origin": "Daily Mail",
+   "kind": "report",
+   "opinion": false,
+   "players": []
   }
  ],
  "players": {
@@ -7437,7 +7485,7 @@
    "auto": true,
    "status": "ok",
    "count": 3,
-   "lastOk": "2026-12-29T19:42:20.486Z",
+   "lastOk": "2026-12-29T20:42:25.376Z",
    "rating": 1,
    "change": 0,
    "judged": 0,
@@ -7452,7 +7500,7 @@
    "auto": true,
    "status": "ok",
    "count": 19,
-   "lastOk": "2026-12-29T19:42:20.486Z",
+   "lastOk": "2026-12-29T20:42:25.376Z",
    "rating": 0.85,
    "change": 0,
    "judged": 0,
@@ -7467,7 +7515,7 @@
    "auto": true,
    "status": "ok",
    "count": 15,
-   "lastOk": "2026-12-29T19:42:20.486Z",
+   "lastOk": "2026-12-29T20:42:25.376Z",
    "rating": 0.75,
    "change": 0,
    "judged": 0,
@@ -7482,7 +7530,7 @@
    "auto": true,
    "status": "ok",
    "count": 10,
-   "lastOk": "2026-12-29T19:42:20.486Z",
+   "lastOk": "2026-12-29T20:42:25.376Z",
    "rating": 0.5,
    "change": 0,
    "judged": 0,
@@ -7497,7 +7545,7 @@
    "auto": true,
    "status": "ok",
    "count": 73,
-   "lastOk": "2026-12-29T19:42:20.486Z",
+   "lastOk": "2026-12-29T20:42:25.376Z",
    "rating": 0.24999999999999997,
    "change": -5,
    "judged": 0,
@@ -7514,8 +7562,8 @@
    "reliability": 0.35,
    "auto": true,
    "status": "ok",
-   "count": 124,
-   "lastOk": "2026-12-29T19:42:20.486Z",
+   "count": 132,
+   "lastOk": "2026-12-29T20:42:25.376Z",
    "rating": 0.35,
    "change": 0,
    "judged": 0,
@@ -7530,7 +7578,7 @@
    "auto": true,
    "status": "ok",
    "count": 17,
-   "lastOk": "2026-12-29T19:42:20.486Z",
+   "lastOk": "2026-12-29T20:42:25.376Z",
    "rating": 0.9,
    "change": 0,
    "judged": 0,
@@ -7545,7 +7593,7 @@
    "auto": true,
    "status": "ok",
    "count": 5,
-   "lastOk": "2026-12-29T19:42:20.486Z",
+   "lastOk": "2026-12-29T20:42:25.376Z",
    "rating": 0.88,
    "change": 0,
    "judged": 0,
@@ -7560,7 +7608,7 @@
    "auto": true,
    "status": "ok",
    "count": 20,
-   "lastOk": "2026-12-29T19:42:20.486Z",
+   "lastOk": "2026-12-29T20:42:25.376Z",
    "rating": 0.85,
    "change": 0,
    "judged": 0,
@@ -7575,7 +7623,7 @@
    "auto": true,
    "status": "ok",
    "count": 25,
-   "lastOk": "2026-12-29T19:42:20.486Z",
+   "lastOk": "2026-12-29T20:42:25.376Z",
    "rating": 0.6,
    "change": 0,
    "judged": 0,
@@ -7590,7 +7638,7 @@
    "auto": true,
    "status": "ok",
    "count": 100,
-   "lastOk": "2026-12-29T19:42:20.486Z",
+   "lastOk": "2026-12-29T20:42:25.376Z",
    "rating": 0.9,
    "change": 0,
    "judged": 0,
@@ -7604,8 +7652,8 @@
    "reliability": 0.85,
    "auto": true,
    "status": "ok",
-   "count": 4,
-   "lastOk": "2026-12-29T19:42:20.486Z",
+   "count": 3,
+   "lastOk": "2026-12-29T20:42:25.376Z",
    "rating": 0.85,
    "change": 0,
    "judged": 0,
@@ -7620,7 +7668,7 @@
    "auto": true,
    "status": "ok",
    "count": 23,
-   "lastOk": "2026-12-29T19:42:20.486Z",
+   "lastOk": "2026-12-29T20:42:25.376Z",
    "rating": 0.9,
    "change": 0,
    "judged": 0,
@@ -7635,7 +7683,7 @@
    "auto": true,
    "status": "ok",
    "count": 10,
-   "lastOk": "2026-12-29T19:42:20.486Z",
+   "lastOk": "2026-12-29T20:42:25.376Z",
    "rating": 0.7,
    "change": 0,
    "judged": 0,
@@ -7650,7 +7698,7 @@
    "auto": true,
    "status": "ok",
    "count": 10,
-   "lastOk": "2026-12-29T19:42:20.486Z",
+   "lastOk": "2026-12-29T20:42:25.376Z",
    "rating": 0.8,
    "change": 0,
    "judged": 0,
@@ -7665,7 +7713,7 @@
    "auto": true,
    "status": "ok",
    "count": 100,
-   "lastOk": "2026-12-29T19:42:20.486Z",
+   "lastOk": "2026-12-29T20:42:25.376Z",
    "rating": 0.55,
    "change": 0,
    "judged": 0,
@@ -7680,7 +7728,7 @@
    "auto": true,
    "status": "ok",
    "count": 50,
-   "lastOk": "2026-12-29T19:42:20.486Z",
+   "lastOk": "2026-12-29T20:42:25.376Z",
    "rating": 0.6,
    "change": 0,
    "judged": 0,
@@ -7695,7 +7743,7 @@
    "auto": true,
    "status": "ok",
    "count": 3,
-   "lastOk": "2026-12-29T19:42:20.486Z",
+   "lastOk": "2026-12-29T20:42:25.376Z",
    "rating": 0.75,
    "change": 0,
    "judged": 0,
@@ -9513,7 +9561,7 @@
     "tbc": false
    }
   ],
-  "fixturesAt": 1798573340486,
+  "fixturesAt": 1798576945376,
   "lastMatch": 1798296033635,
   "next": "2026-12-29T19:30:00.000ZHull City",
   "squad": [
@@ -9809,7 +9857,7 @@
     }
    },
    "2026-12-29-hull-city": {
-    "at": 1798573340486,
+    "at": 1798576945376,
     "final": false,
     "date": "2026-12-29T19:30:00.000Z",
     "by": [
@@ -9934,7 +9982,8 @@
       },
       {
        "name": "Sorba Thomas",
-       "no": 7
+       "no": 7,
+       "off": "46"
       },
       {
        "name": "Mohamed Belloumi",
@@ -9946,7 +9995,8 @@
       },
       {
        "name": "Ilyas Ansah",
-       "no": 28
+       "no": 28,
+       "off": "46"
       }
      ],
      "subs": [
@@ -9956,7 +10006,8 @@
       },
       {
        "name": "Charlie Hughes",
-       "no": 4
+       "no": 4,
+       "on": "46"
       },
       {
        "name": "Dillon Phillips",
@@ -9980,7 +10031,8 @@
       },
       {
        "name": "Mohamed-Ali Cho",
-       "no": 50
+       "no": 50,
+       "on": "46"
       },
       {
        "name": "Ben Robinson",
@@ -10771,7 +10823,7 @@
    "19": "down",
    "20": "down"
   },
-  "at": 1798573340486,
+  "at": 1798576945376,
   "fixtures": [
    {
     "week": 1,
@@ -13556,7 +13608,7 @@
     "date": "2026-12-30T20:15:00.000Z"
    }
   },
-  "oddsAt": 1798573340486,
+  "oddsAt": 1798576945376,
   "played": {
    "ARS_COV": "2026-08-21T19:00:00.000Z",
    "HUL_MUN": "2026-08-22T11:30:00.000Z",
@@ -15459,7 +15511,7 @@
     "r": "L"
    }
   ],
-  "at": 1798573340486
+  "at": 1798576945376
  },
  "rivalsFixed": true,
  "verdicts": [],
@@ -16275,6 +16327,6 @@
    "Liverpool": "UC9LQwHZoucFT94I2h6JOcjw",
    "Ipswich": "UCjNwxJec96lMWgCXjEDhXgQ"
   },
-  "at": 1798573340486
+  "at": 1798576945376
  }
 }
