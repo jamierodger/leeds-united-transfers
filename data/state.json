@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T12:10:20.442Z",
+ "updated": "2026-12-29T13:10:18.356Z",
  "reports": [
   {
    "title": "Premier League transfer news: What every club plans to do in 2027 January window",
@@ -6160,6 +6160,60 @@
    "opinion": false,
    "players": [],
    "ai": 1
+  },
+  {
+   "title": "Matterface speculates on 'Absolutely Fanciful' Leeds exit suggestion after 'Silly' thing that happened",
+   "url": "https://motleedsnews.com/transfers/matterface-speculates-on-absolutely-fanciful-james-trafford-exit-at-leeds-after-silly-thing-that-happened",
+   "source": "MOT Leeds News",
+   "date": "2026-12-29T13:00:00.000Z",
+   "category": "Transfer talk",
+   "unsure": false,
+   "origin": "MOT Leeds News",
+   "kind": "chat",
+   "opinion": false,
+   "players": [
+    {
+     "id": "sam-matterface",
+     "dir": "in",
+     "club": "Manchester City",
+     "stage": "Interest",
+     "denied": false
+    },
+    {
+     "id": "james-trafford",
+     "dir": "out",
+     "club": null,
+     "stage": "Interest",
+     "denied": false
+    }
+   ],
+   "ai": 1,
+   "misleading": true,
+   "note": "A pundit or fan talking, not a report"
+  },
+  {
+   "title": "Melvin Bard stays in as Sean Longstaff drops out in Leeds United predicted XI vs Hull City",
+   "url": "https://www.leeds-live.co.uk/sport/leeds-united/melvin-bard-stays-sean-longstaff-35111172",
+   "source": "Leeds Live",
+   "date": "2026-12-29T13:00:00.000Z",
+   "category": "Injuries and team news",
+   "unsure": false,
+   "origin": "Leeds Live",
+   "kind": "report",
+   "opinion": false,
+   "players": []
+  },
+  {
+   "title": "Leeds United legend Ian Harte auctioning shirts from club's historic Champions League run",
+   "url": "https://www.leeds-live.co.uk/best-in-leeds/whats-on-news/leeds-united-legend-ian-harte-35114053",
+   "source": "Leeds Live",
+   "date": "2026-12-29T12:17:16.000Z",
+   "category": "Fans and community",
+   "unsure": false,
+   "origin": "Leeds Live",
+   "kind": "report",
+   "opinion": false,
+   "players": []
   }
  ],
  "players": {
@@ -6372,7 +6426,8 @@
     "club": "Leeds United",
     "apps": 17,
     "goals": 0
-   }
+   },
+   "known": true
   },
   "jayden-bogle": {
    "name": "Jayden Bogle",
@@ -6901,6 +6956,9 @@
     "apps": 116,
     "goals": 42
    }
+  },
+  "sam-matterface": {
+   "name": "Sam Matterface"
   }
  },
  "lookups": {
@@ -7191,6 +7249,14 @@
   "emiliano martinez": {
    "at": 1798473894783,
    "id": "emiliano-martinez"
+  },
+  "sam matterface": {
+   "at": 1798549818356,
+   "id": null
+  },
+  "absolutely fanciful": {
+   "at": 1798549818356,
+   "id": null
   }
  },
  "sources": [
@@ -7202,8 +7268,8 @@
    "reliability": 1,
    "auto": true,
    "status": "ok",
-   "count": 3,
-   "lastOk": "2026-12-29T12:10:20.442Z",
+   "count": 2,
+   "lastOk": "2026-12-29T13:10:18.356Z",
    "rating": 1,
    "change": 0,
    "judged": 0,
@@ -7218,7 +7284,7 @@
    "auto": true,
    "status": "ok",
    "count": 19,
-   "lastOk": "2026-12-29T12:10:20.442Z",
+   "lastOk": "2026-12-29T13:10:18.356Z",
    "rating": 0.85,
    "change": 0,
    "judged": 0,
@@ -7233,7 +7299,7 @@
    "auto": true,
    "status": "ok",
    "count": 15,
-   "lastOk": "2026-12-29T12:10:20.442Z",
+   "lastOk": "2026-12-29T13:10:18.356Z",
    "rating": 0.75,
    "change": 0,
    "judged": 0,
@@ -7248,7 +7314,7 @@
    "auto": true,
    "status": "ok",
    "count": 10,
-   "lastOk": "2026-12-29T12:10:20.442Z",
+   "lastOk": "2026-12-29T13:10:18.356Z",
    "rating": 0.5,
    "change": 0,
    "judged": 0,
@@ -7263,14 +7329,14 @@
    "auto": true,
    "status": "ok",
    "count": 77,
-   "lastOk": "2026-12-29T12:10:20.442Z",
-   "rating": 0.2636363636363636,
-   "change": -4,
+   "lastOk": "2026-12-29T13:10:18.356Z",
+   "rating": 0.24999999999999997,
+   "change": -5,
    "judged": 0,
    "right": 0,
-   "headlines": 14,
-   "misleading": 2,
-   "lost": 4
+   "headlines": 16,
+   "misleading": 3,
+   "lost": 5
   },
   {
    "id": "sports-mole",
@@ -7280,8 +7346,8 @@
    "reliability": 0.35,
    "auto": true,
    "status": "ok",
-   "count": 134,
-   "lastOk": "2026-12-29T12:10:20.442Z",
+   "count": 131,
+   "lastOk": "2026-12-29T13:10:18.356Z",
    "rating": 0.35,
    "change": 0,
    "judged": 0,
@@ -7296,7 +7362,7 @@
    "auto": true,
    "status": "ok",
    "count": 17,
-   "lastOk": "2026-12-29T12:10:20.442Z",
+   "lastOk": "2026-12-29T13:10:18.356Z",
    "rating": 0.9,
    "change": 0,
    "judged": 0,
@@ -7311,7 +7377,7 @@
    "auto": true,
    "status": "ok",
    "count": 6,
-   "lastOk": "2026-12-29T12:10:20.442Z",
+   "lastOk": "2026-12-29T13:10:18.356Z",
    "rating": 0.88,
    "change": 0,
    "judged": 0,
@@ -7326,7 +7392,7 @@
    "auto": true,
    "status": "ok",
    "count": 20,
-   "lastOk": "2026-12-29T12:10:20.442Z",
+   "lastOk": "2026-12-29T13:10:18.356Z",
    "rating": 0.85,
    "change": 0,
    "judged": 0,
@@ -7341,7 +7407,7 @@
    "auto": true,
    "status": "ok",
    "count": 25,
-   "lastOk": "2026-12-29T12:10:20.442Z",
+   "lastOk": "2026-12-29T13:10:18.356Z",
    "rating": 0.6,
    "change": 0,
    "judged": 0,
@@ -7356,7 +7422,7 @@
    "auto": true,
    "status": "ok",
    "count": 100,
-   "lastOk": "2026-12-29T12:10:20.442Z",
+   "lastOk": "2026-12-29T13:10:18.356Z",
    "rating": 0.9,
    "change": 0,
    "judged": 0,
@@ -7371,7 +7437,7 @@
    "auto": true,
    "status": "ok",
    "count": 3,
-   "lastOk": "2026-12-29T12:10:20.442Z",
+   "lastOk": "2026-12-29T13:10:18.356Z",
    "rating": 0.85,
    "change": 0,
    "judged": 0,
@@ -7385,8 +7451,8 @@
    "reliability": 0.9,
    "auto": true,
    "status": "ok",
-   "count": 23,
-   "lastOk": "2026-12-29T12:10:20.442Z",
+   "count": 24,
+   "lastOk": "2026-12-29T13:10:18.356Z",
    "rating": 0.9,
    "change": 0,
    "judged": 0,
@@ -7401,7 +7467,7 @@
    "auto": true,
    "status": "ok",
    "count": 10,
-   "lastOk": "2026-12-29T12:10:20.442Z",
+   "lastOk": "2026-12-29T13:10:18.356Z",
    "rating": 0.7,
    "change": 0,
    "judged": 0,
@@ -7416,7 +7482,7 @@
    "auto": true,
    "status": "ok",
    "count": 10,
-   "lastOk": "2026-12-29T12:10:20.442Z",
+   "lastOk": "2026-12-29T13:10:18.356Z",
    "rating": 0.8,
    "change": 0,
    "judged": 0,
@@ -7431,7 +7497,7 @@
    "auto": true,
    "status": "ok",
    "count": 100,
-   "lastOk": "2026-12-29T12:10:20.442Z",
+   "lastOk": "2026-12-29T13:10:18.356Z",
    "rating": 0.55,
    "change": 0,
    "judged": 0,
@@ -7446,7 +7512,7 @@
    "auto": true,
    "status": "ok",
    "count": 50,
-   "lastOk": "2026-12-29T12:10:20.442Z",
+   "lastOk": "2026-12-29T13:10:18.356Z",
    "rating": 0.6,
    "change": 0,
    "judged": 0,
@@ -9013,6 +9079,42 @@
       "why": "knee"
      }
     ]
+   },
+   "leeds|https://www.leeds-live.co.uk/sport/leeds-united/melvin-bard-stays-sean-longstaff-35111172": {
+    "at": 1798549818356,
+    "side": "leeds",
+    "title": "Melvin Bard stays in as Sean Longstaff drops out in Leeds United predicted XI vs Hull City",
+    "url": "https://www.leeds-live.co.uk/sport/leeds-united/melvin-bard-stays-sean-longstaff-35111172",
+    "source": "Leeds Live",
+    "official": false,
+    "date": "2026-12-29T13:00:00.000Z",
+    "players": [
+     {
+      "name": "Gabriel Gudmundsson",
+      "status": "doubt",
+      "why": "adductor"
+     },
+     {
+      "name": "Anton Stach",
+      "status": "doubt",
+      "why": "knock"
+     },
+     {
+      "name": "Ethan Ampadu",
+      "status": "back",
+      "why": "suspension"
+     }
+    ]
+   },
+   "them|https://www.leeds-live.co.uk/sport/leeds-united/melvin-bard-stays-sean-longstaff-35111172": {
+    "at": 1798549818356,
+    "side": "them",
+    "title": "Melvin Bard stays in as Sean Longstaff drops out in Leeds United predicted XI vs Hull City",
+    "url": "https://www.leeds-live.co.uk/sport/leeds-united/melvin-bard-stays-sean-longstaff-35111172",
+    "source": "Leeds Live",
+    "official": false,
+    "date": "2026-12-29T13:00:00.000Z",
+    "players": []
    }
   },
   "fixtures": [
@@ -9193,7 +9295,7 @@
     "tbc": false
    }
   ],
-  "fixturesAt": 1798546220442,
+  "fixturesAt": 1798549818356,
   "lastMatch": 1798296033635,
   "next": "2026-12-29T19:30:00.000ZHull City",
   "squad": [
@@ -9491,9 +9593,9 @@
   }
  },
  "brief": {
-  "key": "v10|Leeds want 'highly-rated' midfielder who has same agent as Lamine Yamal - report|Leeds United transfer news: Whites 'prepare move' for Leicester City youngster|Leeds have green light to open talks for new January signing, bid ready - report|Leeds United transfer news: Whites join 'eight-team race' for Ajax sensation|Leeds sniff around attacker who only Yamal & two others are outperforming - report|Leeds sources share how ‘enormous bid’ could tempt sale of 2025 arrival - report|Daniel Farke on Leeds United January transfer window and squad stance with Tottenham man answer|Ethan Ampadu assesses Hull City's start to the season and Leeds mentality|Leeds United fan shop to shut with 'closed for good' message issued|'What a tool' - Deeney slams PL manager's comments in 'Unbelievable' admission on Leeds ace|Jamie Redknapp gives 'Nightmare' verdict after Becky Ives annoyed by what she has to say about Leeds|ETHAN AMPADU INTERVIEW: Leeds United's inspirational captain on being his own harshest critic, upholding standards at Thorp Arch, why he got 'a bit too drunk' at their promotion parade - and his dream to emulate Billy Bremner|Information for supporters travelling to the MKM Stadium|FPL: 31 points in last six games for Swiss star|Win a mascot experience for Bournemouth fixture|‘Done more to help’ - Sean Longstaff’s message to Leeds United squad after Ilia Gruev own goal|Leeds United transfer news: Jaka Bijol stance 'revealed' amid Man Utd links|“Nowhere near” - Leeds United fans on Aston Villa defeat, Ilia Gruev own goal and squad declaration|Former Leeds United striker reveals broken £1m promise and explains Elland Road love|Leeds United face transfer gamble as goals dilemma sparks attack question",
-  "at": "2026-12-29T12:10:31.762Z",
-  "overall": "Leeds United are linked with several new signings ahead of the January transfer window while preparing for their upcoming match against Hull City.",
+  "key": "v10|Leeds want 'highly-rated' midfielder who has same agent as Lamine Yamal - report|Leeds United transfer news: Whites 'prepare move' for Leicester City youngster|Leeds have green light to open talks for new January signing, bid ready - report|Leeds United transfer news: Whites join 'eight-team race' for Ajax sensation|Leeds sniff around attacker who only Yamal & two others are outperforming - report|Leeds sources share how ‘enormous bid’ could tempt sale of 2025 arrival - report|Leeds United legend Ian Harte auctioning shirts from club's historic Champions League run|Daniel Farke on Leeds United January transfer window and squad stance with Tottenham man answer|Ethan Ampadu assesses Hull City's start to the season and Leeds mentality|Leeds United fan shop to shut with 'closed for good' message issued|'What a tool' - Deeney slams PL manager's comments in 'Unbelievable' admission on Leeds ace|Jamie Redknapp gives 'Nightmare' verdict after Becky Ives annoyed by what she has to say about Leeds|ETHAN AMPADU INTERVIEW: Leeds United's inspirational captain on being his own harshest critic, upholding standards at Thorp Arch, why he got 'a bit too drunk' at their promotion parade - and his dream to emulate Billy Bremner|Information for supporters travelling to the MKM Stadium|FPL: 31 points in last six games for Swiss star|Win a mascot experience for Bournemouth fixture|‘Done more to help’ - Sean Longstaff’s message to Leeds United squad after Ilia Gruev own goal|Leeds United transfer news: Jaka Bijol stance 'revealed' amid Man Utd links|“Nowhere near” - Leeds United fans on Aston Villa defeat, Ilia Gruev own goal and squad declaration|Former Leeds United striker reveals broken £1m promise and explains Elland Road love|Leeds United face transfer gamble as goals dilemma sparks attack question",
+  "at": "2026-12-29T13:10:36.745Z",
+  "overall": "Leeds United are linked with several new signings ahead of the January transfer window while updates emerge regarding Jaka Bijol.",
   "points": [
    {
     "topic": "Transfers",
@@ -9529,7 +9631,7 @@
    },
    {
     "topic": "Transfers",
-    "text": "Leeds United are reportedly interested in signing Viking FK midfielder Tobias Moi.",
+    "text": "Leeds United may sign Viking FK midfielder Tobias Moi.",
     "from": [
      {
       "title": "Leeds want 'highly-rated' midfielder who has same agent as Lamine Yamal - report",
@@ -9556,22 +9658,17 @@
    },
    {
     "topic": "Other",
-    "text": "Captain Ethan Ampadu has provided a preview of the upcoming trip to Hull City.",
+    "text": "The Leeds United fan shop is closing.",
     "from": [
      {
-      "title": "Ethan Ampadu assesses Hull City's start to the season and Leeds mentality",
-      "url": "https://www.leedsunited.com/en/news/ethan-ampadu-assesses-hull-citys-start-to-the-season-and-leeds-mentality",
-      "source": "Leeds United (official)"
-     },
-     {
-      "title": "ETHAN AMPADU INTERVIEW: Leeds United's inspirational captain on being his own harshest critic, upholding standards at Thorp Arch, why he got 'a bit too drunk' a",
-      "url": "https://www.dailymail.com/sport/football/article-16395947/ethan-ampadu-leeds-united-captain-interview.html?ns_mchannel=rss&ito=1490&ns_campaign=1490",
-      "source": "Daily Mail"
+      "title": "Leeds United fan shop to shut with 'closed for good' message issued",
+      "url": "https://www.leeds-live.co.uk/best-in-leeds/whats-on-news/leeds-united-fan-shop-shut-35113222",
+      "source": "Leeds Live"
      }
     ]
    }
   ],
-  "stories": 20
+  "stories": 21
  },
  "league": {
   "season": "2026-27",
@@ -10290,7 +10387,7 @@
    "19": "down",
    "20": "down"
   },
-  "at": 1798546220442,
+  "at": 1798549818356,
   "fixtures": [
    {
     "week": 1,
@@ -13075,7 +13172,7 @@
     "date": "2026-12-30T20:15:00.000Z"
    }
   },
-  "oddsAt": 1798546220442,
+  "oddsAt": 1798549818356,
   "played": {
    "ARS_COV": "2026-08-21T19:00:00.000Z",
    "HUL_MUN": "2026-08-22T11:30:00.000Z",
@@ -14978,7 +15075,7 @@
     "r": "L"
    }
   ],
-  "at": 1798546220442
+  "at": 1798549818356
  },
  "rivalsFixed": true,
  "verdicts": [],
@@ -15082,8 +15179,8 @@
    "bad": 1
   },
   "MOT Leeds News": {
-   "n": 14,
-   "bad": 2
+   "n": 16,
+   "bad": 3
   },
   "Sports Mole": {
    "n": 2,
@@ -15239,11 +15336,12 @@
     "ids": {
      "bbc": "https://www.bbc.co.uk/sport/football/videos/c65y1wwpkdyno",
      "nbc": "UBu4InaV-7o",
-     "club": "XXqqHfTys1s"
+     "club": "XXqqHfTys1s",
+     "sky": "G-_ZguFL9rM"
     },
     "tried": {
-     "sky": 1798535616248,
-     "them": 1798535616248
+     "sky": 1798549818356,
+     "them": 1798549818356
     }
    },
    "2026-12-19": {
@@ -15585,6 +15683,13 @@
     "embed": true,
     "secs": 504,
     "uk": false
+   },
+   "G-_ZguFL9rM": {
+    "at": 1798549818356,
+    "ok": true,
+    "embed": true,
+    "secs": 184,
+    "uk": true
    }
   },
   "club": [
@@ -15776,6 +15881,6 @@
    "Liverpool": "UC9LQwHZoucFT94I2h6JOcjw",
    "Ipswich": "UCjNwxJec96lMWgCXjEDhXgQ"
   },
-  "at": 1798546220442
+  "at": 1798549818356
  }
 }
