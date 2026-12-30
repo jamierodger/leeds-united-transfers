@@ -15,9 +15,10 @@ import { updateSquad, readWikiSquad, key } from './squad.mjs';
 import { readStory } from './read.mjs';
 import { setLessons, topicFor } from './topics.mjs';
 import { IF_TITLE, aboutCover } from './claims.mjs';
-import { secondRead, applyCorrections } from './reader.mjs';
+import { secondRead, applyCorrections, applyLessons } from './reader.mjs';
 import { learnResults, noteHeadline, useHonesty, spotOutlets, useFoundOutlets, sourceNotes } from './learn.mjs';
 import { updateSocials } from './socials.mjs';
+import { updateVideos, videosView } from './videos.mjs';
 const STATE = new URL('../data/state.json', import.meta.url), OUT = new URL('../public/data.json', import.meta.url), DAY = 864e5;
 const save = async (u, d) => { const t = new URL(u.href + '.tmp'); await writeFile(t, JSON.stringify(d, null, 1)); await rename(t, u); };
 const leeds = c => /^Leeds United/i.test(c || '');
@@ -83,6 +84,8 @@ export async function run(state, { f = fetch, now = Date.now(), log = console.lo
       const items = await readFeed({ ...src, feed: moved }, f, { seen: urls, now }); (state.feeds ??= {})[s.id] = moved; log(`  ${s.name} has moved to ${moved}`); return { s, items };
     }
   } catch (e) { return { s, error: e.name === 'TimeoutError' ? 'Timed out' : e.message }; } }));
+  // A site about one thing covers every club, so only its Leeds stories go any further.
+  for (const r of results) if (r.s.topic && r.items) r.items = [...r.items, ...(r.s.earlier || []).map(e => ({ desc: '', body: '', tags: [], ...e, date: new Date(e.date) }))].filter(i => aboutLeeds(i, r.s));
   // Once: read every story still in the feeds again with the new rules, and re-sort the older ones from their headlines.
   if (state.reader !== 3) {
     state.honesty = {}; // counted afresh as the stories are read again
@@ -98,6 +101,8 @@ export async function run(state, { f = fetch, now = Date.now(), log = console.lo
     health[s.id] = error ? { status: 'failed', error, lastOk: old?.lastOk || null } : { status: 'ok', count: items.length, lastOk: new Date(now).toISOString() };
     log(error ? `✗ ${s.name}: ${error}` : `✓ ${s.name}: ${items.length} items${items[0]?.ai === false ? ' (headlines only for the AI)' : ''}`);
     for (const it of items || []) {
+      // A leak is often updated in place, such as when a real photo turns up: move it back to the top.
+      if (s.topic && urls.has(it.url)) { const r = state.reports.find(r => r.url === it.url); if (r && it.date > new Date(r.date) && it.date - now < DAY) { r.title = it.title; r.date = it.date.toISOString(); } }
       const age = now - it.date; if (urls.has(it.url) || age > 45 * DAY || age < -DAY || !aboutLeeds(it, s)) continue;
       if (s.sister && titles.get(norm(it.title)) === s.sister) continue; // the same article on a sister site
       const { later, ...r } = await readStory(it, s, { state, wiki, rivals: rivalsAt(state, it.date) });
@@ -108,7 +113,7 @@ export async function run(state, { f = fetch, now = Date.now(), log = console.lo
       urls.add(it.url); added++;
     }
   }
-  applyCorrections(state, fixes, log);
+  applyLessons(state, log); applyCorrections(state, fixes, log);
   for (const { s, items } of results) for (const it of items || []) texts.set(it.url, { it, s });
   await secondRead(state, { ask, texts, now, log, reread: async (r, hint) => {
     const { it, s } = texts.get(r.url), { later, ...n } = await readStory(it, s, { state, wiki, rivals: rivalsAt(state, it.date), hint });
@@ -125,6 +130,7 @@ export async function run(state, { f = fetch, now = Date.now(), log = console.lo
   await updateMatchday(state, results.flatMap(r => (r.items || []).map(i => ({ ...i, source: r.s.name }))), { f, now, log });
   await updateLeague(state, { f, now, log }).catch(e => log('✗ League: ' + e.message));
   await updateSheets(state, { f, now, log }).catch(e => log('✗ Team sheets: ' + e.message));
+  await updateVideos(state, leagueView(state, now)?.results || [], { items: results.flatMap(r => r.items || []), f, now, log }).catch(e => log('✗ Videos: ' + e.message));
   await updateDetails(state, { f, now, log }).catch(e => log('✗ Match details: ' + e.message));
   state.reports = state.reports.filter(r => now - new Date(r.date) < 120 * DAY);
   state.sources = [...sources.feeds.map(s => ({ id: s.id, name: s.name, site: s.site, note: s.note || '', reliability: s.reliability, auto: true, ...health[s.id], ...sourceNotes(state, s.name) })), ...sources.links.map(s => ({ ...s, auto: false, ...sourceNotes(state, s.name) })),
@@ -139,7 +145,7 @@ export async function collect(opts) {
   const gist = new Map(), f = opts?.f || fetch;
   const ask = await asker(f).catch(e => { console.log('✗ AI: ' + e.message); return null; }), fixes = await corrections(f).catch(e => { console.log('  Corrections not read: ' + e.message); return null; });
   await run(state, { ...opts, gist, ask, fixes });
-  const view = () => { const now = Date.now(), league = leagueView(state, now), season = seasonView(state, now); return { ...build(state, now), matchday: addDetails(state, matchdayView(state, now), league, now), league, season, window: windowView(season.deals, season.loans, now), record: recordView(state), brief: state.brief ? { at: state.brief.at, overall: state.brief.overall, points: state.brief.points, stories: state.brief.stories } : null }; };
+  const view = () => { const now = Date.now(), league = leagueView(state, now), season = seasonView(state, now); return { ...build(state, now), matchday: addDetails(state, matchdayView(state, now), league, now), league, season, window: windowView(season.deals, season.loans, now), record: recordView(state), videos: videosView(state, league?.results || []), brief: state.brief ? { at: state.brief.at, overall: state.brief.overall, points: state.brief.points, stories: state.brief.stories } : null }; };
   await writeBrief(state, view(), { gist }).catch(e => console.log('✗ AI summary: ' + e.message));
   await save(STATE, state); await save(OUT, view());
   return state;

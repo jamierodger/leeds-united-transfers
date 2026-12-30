@@ -103,7 +103,7 @@ export function readStatus(paras, squad, official = true) {
   });
   return [...out.values()].filter(e => e.status).map(({ listed, games, ...e }) => ({ ...e, ...(games > 1 && e.status === 'suspended' && { games }), status: e.status === 'bad' ? 'doubt' : e.status === 'served' ? 'back' : e.status, why: e.status === 'suspended' ? null : e.status === 'served' ? 'suspension' : e.why }));
 }
-const NEWSY = /suspen|\bban(?:ned)?\b|ruled out|return|\bmiss(?:es|ing)?\b|\bblow\b|\bboost\b|line-?up|recover|surgery|sidelined|injur|team[- ]?news|squad update|fitness|doubt|press[- ]?conf|pre-?match|previews?\b|predicted|absence|availab|every word|key lines/i;
+const NEWSY = /suspen|\blate (?:calls?|decisions?|checks?)\b|\bban(?:ned)?\b|ruled out|return|\bmiss(?:es|ing)?\b|\bblow\b|\bboost\b|line-?up|recover|surgery|sidelined|injur|team[- ]?news|squad update|fitness|doubt|press[- ]?conf|pre-?match|previews?\b|predicted|absence|availab|every word|key lines/i;
 const NOT = /women|u-?(?:18|21|23)s?\b|under-|academy|youth|fpl|ticket|guide|how-?to-?watch|how to watch|opposite|quiz|gallery|kit|interview|highlights|transfer|on this day|full-?time|player ratings|report\b/i;
 
 const KEEP = 14 * DAY, HALF = 3 * DAY; // how long team news lasts, and how fast it fades
@@ -112,16 +112,19 @@ export async function updateMatchday(state, items, { f = fetch, now = Date.now()
   try { const page = await readPage(FIXTURES, f), x = parseFixtures(page); if (!x.length) throw new Error('no fixtures recognised'); M.last = [M.last, ...(M.fixtures || []), ...x].filter(q => q && +new Date(q.date) < now).sort((a, b) => b.date.localeCompare(a.date))[0]; M.fixtures = x; M.fixturesAt = now; M.pages = Object.fromEntries(Object.entries({ ...M.pages, ...matchPages(page) }).sort().slice(-60)); log(`✓ Fixtures: ${x.length}`); } catch (e) { log(`✗ Fixtures: ${e.message}. Keeping the last list`); }
   const over = x => now - new Date(x.date) > 2.5 * 36e5, next = (M.fixtures || []).find(x => !over(x)); if (!next) return;
   if (M.next !== next.date + next.opponent) { M.lastMatch = M.next ? now : null; M.next = next.date + next.opponent; for (const k in M.read) if (now - M.read[k].at > 25 * DAY) delete M.read[k]; }
+  // Reports about an opponent carry its name, so the last opponent's players can never show as the next one's.
+  // Reports saved before that rule are kept only if every player in them belongs to this opponent.
+  for (const [k, r] of Object.entries(M.read)) if (k.startsWith('them|')) { delete M.read[k]; if (M.squadOf === next.opponent && r.players?.length && r.players.every(p => M.squad.includes(p.name))) M.read[`them:${next.opponent}|${r.url}`] = { ...r, team: next.opponent }; }
   const since = now - KEEP, soon = new Date(next.date) - now < 6 * DAY, info = clubInfo(next.opponent), tag = norm(next.opponent).split(' ')[0];
   const look = async (side, squad, cands, max) => {
     let got = 0, failed = 0; // new pages opened in this run. A blocked page does not use up the limit
     for (const c of cands) {
-      const key = side + '|' + c.url; if (got >= max) break;
+      const key = (side === 'them' ? 'them:' + next.opponent : side) + '|' + c.url; if (got >= max) break;
       if (!M.read[key]) try {
         got++;
         const a = await readPage(c.url, f).then(articleOf).catch(e => { if (!c.text || c.text.length < 200) throw e; return { title: c.title, paras: c.text.split(/\n+/), date: null }; }), text = a.paras.join(' ');
         if ((side !== 'leeds' && c.official && !/\bLeeds\b/.test(text)) || (side === 'leeds' && !c.official && (text.match(/\bLeeds\b/g) || []).length < 2)) { M.read[key] = { at: now, players: [] }; continue; }
-        M.read[key] = { at: now, side, title: c.title || a.title.replace(/\s*[-|]\s*(?:Leeds United|Aston Villa).*$/, ''), url: c.url, source: c.source, official: !!c.official, date: a.date || c.date || new Date(now).toISOString(), players: readStatus(a.paras, squad, !!c.official) };
+        M.read[key] = { at: now, side, ...(side === 'them' && { team: next.opponent }), title: c.title || a.title.replace(/\s*[-|]\s*(?:Leeds United|Aston Villa).*$/, ''), url: c.url, source: c.source, official: !!c.official, date: a.date || c.date || new Date(now).toISOString(), players: readStatus(a.paras, squad, !!c.official) };
         log(`  Team news (${side}): ${M.read[key].players.map(p => p.name + ' ' + p.status).join(', ') || 'nobody listed'} [${c.source}]`);
       } catch (e) { if (failed++ < 8) got--; log(`  Team news: ${c.source} ${e.message}`); if (/answered 4|automatically/.test(e.message)) M.read[key] = { at: now, players: [] }; }
     }
@@ -158,13 +161,14 @@ function playedSince(state, team, from, to) {
   if (m && !d.some(x => Math.abs(x - m) < DAY / 2)) d.push(m); return d.filter(x => x > from && x < to).sort((a, b) => a - b);
 }
 export function weighNews(state, side, team, asOf) {
-  const M = state.matchday, reads = Object.values(M.read || {}).filter(r => r.side === side && r.players?.length && asOf - new Date(r.date) < KEEP && +new Date(r.date) <= asOf).sort((a, b) => b.date.localeCompare(a.date)), by = new Map();
+  const M = state.matchday, reads = Object.values(M.read || {}).filter(r => r.side === side && (side !== 'them' || r.team === team) && r.players?.length && asOf - new Date(r.date) < KEEP && +new Date(r.date) <= asOf).sort((a, b) => b.date.localeCompare(a.date)), by = new Map();
   const round = reads.find(r => r.official && r.players.length > 2); // the club's latest full update
   for (const r of reads) for (const p of r.players) {
-    const at = +new Date(r.date), games = playedSince(state, team, at, asOf), sheet = side === 'leeds' && games.length ? Object.values(M.sheets || {}).find(s => s.us && Math.abs(new Date(s.date) - games.at(-1)) < DAY / 2) : null;
+    if (side === 'them' && !(M.squadOf === team && M.squad.includes(p.name))) continue; // second lock: only players in this club's squad
+    const at = +new Date(r.date), games = playedSince(state, team, at, asOf), on = t => Object.values(M.sheets || {}).find(s => s.us && Math.abs(new Date(s.date) - t) < DAY / 2), sheets = side === 'leeds' ? games.map(on).filter(Boolean) : [], sheet = sheets.length ? on(games.at(-1)) : null;
     if (p.status === 'suspended' && games.length >= (p.games || 1)) continue; // ban served
     if (p.status === 'back' && games.length) continue; // old news
-    if (sheet && [...sheet.us.xi, ...sheet.us.subs].some(q => norm(q.name) === norm(p.name))) continue; // he was in the squad since
+    if (sheets.some(s => [...s.us.xi, ...s.us.subs].some(q => norm(q.name) === norm(p.name)))) continue; // he has been in a matchday squad since
     const w = (r.official ? 1.2 : reliability(r.source)) * 0.5 ** ((asOf - at) / HALF) * (round && r !== round && r.date < round.date && !round.players.some(q => q.name === p.name) ? 0.4 : 1);
     if (!by.has(p.name)) by.set(p.name, []); if (by.get(p.name).some(x => x.r.source === r.source)) continue; // each outlet's newest word only
     by.get(p.name).push({ ...p, w, r, missed: !!sheet });

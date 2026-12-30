@@ -1,12 +1,12 @@
 {
-  "_help": "reliability is 0-1 and is an editorial judgement: change it to suit. 'feeds' are read every run. 'cited' are outlets that other sites credit. 'links' are places to read by hand. strict: a general news feed, so only stories naming Leeds United or Elland Road are kept.",
+  "_help": "reliability is 0-1 and is an editorial judgement: change it to suit. 'feeds' are read every run. 'cited' are outlets that other sites credit. 'links' are places to read by hand. strict: a general news feed, so only stories naming Leeds United or Elland Road are kept. topic: a site about one thing, so only headlines naming Leeds are kept, always under that topic and never as a transfer link. earlier: its stories from before it was added. relays: mostly repeats other outlets, so a transfer story that names nobody else counts for less.",
   "feeds": [
     {"id": "official", "name": "Leeds United (official)", "reliability": 1, "site": "https://www.leedsunited.com/en/news", "note": "No RSS feed, so new articles are found through its sitemap. Only this source can confirm a deal", "leedsOnly": true, "type": "sitemap", "feed": "https://www.leedsunited.com/sitemaps/sitemap/0.xml", "checked": true},
     {"id": "sky", "name": "Sky Sports", "reliability": 0.85, "leedsOnly": true, "feed": "https://www.skysports.com/rss/11715", "site": "https://www.skysports.com/leeds-united", "checked": true, "note": "Leeds United feed"},
     {"id": "square-ball", "name": "The Square Ball", "reliability": 0.75, "leedsOnly": true, "feed": "https://thesquareball.net/feed/", "site": "https://thesquareball.net", "checked": true, "note": "Fan media; strong on club and ownership"},
     {"id": "sport-witness", "name": "Sport Witness", "reliability": 0.5, "leedsOnly": true, "feed": "https://sportwitness.co.uk/category/leeds-united/feed/", "site": "https://sportwitness.co.uk/category/leeds-united/", "checked": true, "note": "Translates the foreign press and names its source"},
     {"id": "mot", "name": "MOT Leeds News", "reliability": 0.3, "leedsOnly": true, "feed": "https://motleedsnews.com/feed/", "site": "https://motleedsnews.com", "checked": true, "note": "High volume; mostly repeats others, so the original source is scored"},
-    {"id": "sports-mole", "name": "Sports Mole", "reliability": 0.35, "leedsOnly": false, "feed": "https://www.sportsmole.co.uk/football/leeds-united.xml", "site": "https://www.sportsmole.co.uk/football/leeds-united/", "checked": true, "note": "Feed covers all football, so it is filtered for Leeds"},
+    {"id": "sports-mole", "relays": true, "name": "Sports Mole", "reliability": 0.35, "leedsOnly": false, "feed": "https://www.sportsmole.co.uk/football/leeds-united.xml", "site": "https://www.sportsmole.co.uk/football/leeds-united/", "checked": true, "note": "Feed covers all football, so it is filtered for Leeds"},
     {"id": "bbc", "name": "BBC Sport", "reliability": 0.9, "leedsOnly": true, "feed": "https://feeds.bbci.co.uk/sport/football/teams/leeds-united/rss.xml", "site": "https://www.bbc.co.uk/sport/football/teams/leeds-united", "checked": false},
     {"id": "yep", "name": "Yorkshire Evening Post", "reliability": 0.88, "leedsOnly": true, "feed": "https://www.yorkshireeveningpost.co.uk/sport/football/leeds-united/rss", "site": "https://www.yorkshireeveningpost.co.uk/sport/football/leeds-united", "checked": false, "note": "Graham Smyth, Lee Sobot and Kyle Newbould"},
     {"id": "guardian", "name": "The Guardian", "reliability": 0.85, "leedsOnly": true, "feed": "https://www.theguardian.com/football/leedsunited/rss", "site": "https://www.theguardian.com/football/leedsunited", "checked": false},
@@ -17,7 +17,12 @@
     {"id": "south-leeds-life", "name": "South Leeds Life", "reliability": 0.7, "leedsOnly": false, "strict": true, "feed": "https://southleedslife.com/tag/elland-road/feed/", "site": "https://southleedslife.com", "checked": true, "note": "Community paper for the area around Elland Road; good on the stadium plans"},
     {"id": "training-ground-guru", "name": "Training Ground Guru", "reliability": 0.8, "leedsOnly": false, "strict": true, "feed": "https://trainingground.guru/feed", "site": "https://trainingground.guru", "checked": true, "note": "Coaches, scouts and other club staff"},
     {"id": "daily-mail", "name": "Daily Mail", "reliability": 0.55, "leedsOnly": false, "feed": "https://www.dailymail.co.uk/sport/teampages/leeds-united.rss", "site": "https://www.dailymail.co.uk/sport/teampages/leeds-united.html", "checked": true, "note": "Tom Collomosse has a good record on Leeds; headlines can be loud"},
-    {"id": "fourfourtwo", "name": "FourFourTwo", "reliability": 0.6, "leedsOnly": false, "feed": "https://www.fourfourtwo.com/feeds/tag/leeds-united", "site": "https://www.fourfourtwo.com/tag/leeds-united", "checked": true, "note": "Football magazine; interviews and features"}
+    {"id": "fourfourtwo", "name": "FourFourTwo", "reliability": 0.6, "leedsOnly": false, "feed": "https://www.fourfourtwo.com/feeds/tag/leeds-united", "site": "https://www.fourfourtwo.com/tag/leeds-united", "checked": true, "note": "Football magazine; interviews and features"},
+    {"id": "footy-headlines", "name": "Footy Headlines", "reliability": 0.75, "leedsOnly": false, "topic": "Kits", "feed": "https://www.footyheadlines.com/feeds/posts/default", "site": "https://www.footyheadlines.com", "checked": true, "note": "Kit news and leaks. Most other sites repeat it", "earlier": [
+      {"title": "Leeds United 27-28 Home Kit Info Leaked", "url": "https://www.footyheadlines.com/1041303232/leeds-united-27-28-home-kit-info-leaked.html", "date": "2026-12-19T12:08:00Z"},
+      {"title": "Leeds United 27-28 Away Kit Info Leaked - Retro Inspiration", "url": "https://www.footyheadlines.com/0834288306/leeds-united-27-28-away-kit-info-leaked-retro-inspiration.html", "date": "2026-12-15T11:08:00Z"},
+      {"title": "Leeds United 27-28 Third Kit Colors Leaked - First-Ever Colorway", "url": "https://www.footyheadlines.com/8095632605/leeds-united-27-28-third-kit-colors-leaked-first-ever-colorway.html", "date": "2026-12-15T06:06:00Z"}
+    ]}
   ],
   "links": [
     {"id": "newsnow", "name": "NewsNow Leeds United", "reliability": 0.3, "site": "https://www.newsnow.co.uk/h/Sport/Football/Premier+League/Leeds+United/Transfer+News", "note": "An aggregator, not a source. Good for a manual sweep"},
@@ -59,6 +64,7 @@
     {"name": "ESPN", "match": "\\bESPN\\b", "reliability": 0.75},
     {"name": "i Paper", "match": "\\bi Paper\\b|\\binews\\b", "reliability": 0.7},
     {"name": "Leicestershire Live", "match": "Leicestershire ?Live|Leicester Mercury", "reliability": 0.65},
+    {"name": "Chronicle Live", "match": "Chronicle ?Live|Newcastle Chronicle", "reliability": 0.6},
     {"name": "Hull Live", "match": "Hull ?Live|Hull Daily Mail", "reliability": 0.65},
     {"name": "Birmingham Live", "match": "Birmingham ?Live|Birmingham Mail", "reliability": 0.55},
     {"name": "Florian Plettenberg", "match": "Plettenberg", "reliability": 0.75},
@@ -85,6 +91,7 @@
     {"name": "TBR Football", "match": "TBR Football|\\bTBR\\b", "reliability": 0.3},
     {"name": "Football League World", "match": "Football League World|\\bFLW\\b", "reliability": 0.3},
     {"name": "Fichajes", "match": "Fichajes", "reliability": 0.15},
+    {"name": "Footy Headlines", "match": "Footy ?Headlines", "reliability": 0.75},
     {"name": "Ekrem Konur", "match": "Konur", "reliability": 0.3}
   ]
 }

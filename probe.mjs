@@ -1,7 +1,7 @@
-import { readFileSync } from 'node:fs'; import { updateVideos, videosView, CONFIG, channelOf } from './src/videos.mjs';
-const R = JSON.parse(readFileSync('results.json')), log = x => console.log('P|', x), show = (s, r) => { for (const m of videosView(s, r).matches) console.log('P|', m.opponent, '| short', m.short.map(x => x.by + ' ' + x.secs), '| long', m.long.map(x => x.by + ' ' + x.secs + (x.uk === false ? ' notUK' : '')), '| out', m.out.map(x => x.by)); };
-let units = 0; const f = (u, o) => { units++; return fetch(u, o); };
-const s = {}; await updateVideos(s, R, { f, log }); show(s, R); console.log('P| calls', units);
-// nothing typed in by hand and no playlist: as it will be for a brand new match (Hull v Liverpool style check uses the Villa game)
-units = 0; const bare = JSON.parse(JSON.stringify(CONFIG)); bare.found = {}; delete bare.sources.sky.playlist; const t = {}, V = R.filter(r => r.opponent === 'Aston Villa'); await updateVideos(t, V, { f, log, config: bare }); show(t, V); console.log('P| fresh calls', units);
-const ask = async (p, q) => (await (await fetch('https://www.googleapis.com/youtube/v3/' + p + '?' + new URLSearchParams(q), { headers: { 'x-goog-api-key': process.env.YOUTUBE_KEY } })).json()).items || []; for (const c of ['Hull City', 'Nott’m Forest']) console.log('P|', c, await channelOf(c, fetch, ask));
+import { readFileSync } from 'node:fs'; import { updateMatchday, matchdayView } from './src/matchday.mjs'; import { readFeed } from './src/feeds.mjs';
+const state = JSON.parse(readFileSync('data/state.json')), log = x => console.log('P|', x), S = JSON.parse(readFileSync('config/sources.json')), list = Array.isArray(S) ? S : S.sources;
+const items = []; for (const s of list) try { const r = await readFeed(s, fetch); items.push(...r.map(i => ({ ...i, source: s.name }))); } catch (e) { log('feed ' + s.name + ' ' + e.message); }
+log('items ' + items.length);
+const show = () => { const v = matchdayView(state, Date.now()); for (const k of ['leeds', 'them']) for (const p of v[k].players) log([k, p.name, p.status, p.why, p.source, p.date.slice(0, 16)].join(' | ')); };
+for (let i = 0; i < 2; i++) { await updateMatchday(state, items, { log }); log('--- after run ' + (i + 1)); show(); }
+for (const [k, r] of Object.entries(state.matchday.read)) if (r.title && +new Date(r.date) > Date.now() - 36 * 36e5) log('read ' + k.split('|')[0] + ' | ' + r.source + ' | ' + r.title + ' | ' + r.players.map(p => p.name + ' ' + p.status).join(', '));
