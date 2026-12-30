@@ -4,7 +4,7 @@
   "name": "leeds-united-transfers",
   "main": "worker/index.js",
   "compatibility_date": "2026-12-01",
-  "assets": { "directory": "./public", "binding": "ASSETS", "run_worker_first": ["/ai/*", "/votes/*", "/league/*", "/alerts/*", "/feedback/*", "/owner/*"] },
+  "assets": { "directory": "./public", "binding": "ASSETS", "run_worker_first": ["/", "/index.html", "/ai/*", "/votes/*", "/league/*", "/alerts/*", "/feedback/*", "/owner/*"] },
   // Fan votes: one small counter per match. Phone alerts: one list of devices. Prediction league: one list of nicknames and predictions. All on the free plan.
   "durable_objects": { "bindings": [{ "name": "VOTES", "class_name": "Votes" }, { "name": "ALERTS", "class_name": "Alerts" }, { "name": "LEAGUE", "class_name": "League" }] },
   "migrations": [{ "tag": "v1", "new_sqlite_classes": ["Votes"] }, { "tag": "v2", "new_sqlite_classes": ["Alerts"] }, { "tag": "v3", "new_sqlite_classes": ["League"] }],
@@ -14,5 +14,9 @@
   "ai": { "binding": "AI" },
   // The timer (UTC). Every 5 minutes it looks for new alerts. At 10 and 40 past it also starts the news update, and skips if the news was checked in the last 45 minutes.
   "triggers": { "crons": ["*/5 * * * *"] },
+  // The app's address. The older workers.dev address stays on: it forwards people here (worker/moved.js) and the news update still uses it.
+  "routes": [{ "pattern": "ourend.violetbirch.co.uk", "custom_domain": true }, { "pattern": "www.ourend.violetbirch.co.uk", "custom_domain": true }],
+  "workers_dev": true,
+  "preview_urls": true,
   "observability": { "enabled": true }
 }

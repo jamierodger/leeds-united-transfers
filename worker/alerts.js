@@ -1,6 +1,6 @@
 // Phone alerts (web push). Off unless someone turns them on. One Durable Object keeps each device's push address and the alert types it
 // chose, and works out what is new each time the app's data changes. No names, accounts or IP addresses are stored.
-const MIN = 60000, DAY = 864e5, BATCH = 40, MAX = 5000, SITE = 'https://leeds-united-transfers.jamierodger-1.workers.dev';
+const MIN = 60000, DAY = 864e5, BATCH = 40, MAX = 5000, SITE = 'https://ourend.violetbirch.co.uk';
 export const TYPES = ['deals', 'links', 'match', 'team'], STRONG = 65; // 65 is where the app's "Strong" label starts
 const reply = (o, status = 200) => Response.json(o, { status, headers: { 'cache-control': 'no-store' } });
 const enc = s => new TextEncoder().encode(s), b64 = b => btoa(String.fromCharCode(...new Uint8Array(b))).replace(/\+/g, '-').replace(/\//g, '_').replace(/=/g, '');
