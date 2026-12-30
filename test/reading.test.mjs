@@ -1,11 +1,11 @@
 // Does the app read a story properly, or fall for the headline? The stories here are made up, but each copies a trick seen in real ones.
 import test from 'node:test'; import assert from 'node:assert/strict'; import { readFileSync } from 'node:fs';
 import { sources, squad, setBook, norm, aboutLeeds, isTransferStory, setHonesty, reliability } from '../src/extract.mjs';
-import { credit, shutDown, leaving } from '../src/claims.mjs';
+import { credit, shutDown, leaving, isSpeaker } from '../src/claims.mjs';
 import { readStory } from '../src/read.mjs';
 import { train, topicOf, topicFor, lessons, setLessons } from '../src/topics.mjs';
-import { parseReader, applyReader, applyCorrections, secondRead } from '../src/reader.mjs';
-import { credibility } from '../src/score.mjs';
+import { parseReader, applyReader, applyCorrections, applyLessons, secondRead } from '../src/reader.mjs';
+import { credibility, build } from '../src/score.mjs'; import { run } from '../src/collect.mjs';
 import { updateSquad } from '../src/squad.mjs';
 const src = id => sources.feeds.find(s => s.id === id), mot = src('mot'), book = Object.fromEntries([['Jaka Bijol'], ['Ethan Ampadu'], ['Lukas Nmecha'], ['James Trafford'], ['Ilia Gruev'], ['Dominic Calvert-Lewin']].map(([name]) => [norm(name), { name, status: 'here' }]));
 const read = async (title, slug, body, more = {}) => { setBook(structuredClone(book)); const state = { players: {}, book }, wiki = async n => /Gloukh|Sanusi|Page|Nmecha|Bijol|Ampadu|Trafford|Gruev|Yamal/.test(n) ? { id: (state.players[norm(n).replace(/ /g, '-')] ??= { name: n, club: /Gloukh/.test(n) ? 'Ajax' : /Sanusi/.test(n) ? 'FC Porto' : null }, norm(n).replace(/ /g, '-')) } : null;
@@ -58,6 +58,21 @@ test('topics: right at least three times in four on headlines it has not seen', 
   for (let k = 0; k < K; k++) { const using = train(lessons.filter((_, i) => i % K !== k)); lessons.forEach((l, i) => { if (i % K !== k || !real.includes(l)) return; const it = { title: l.title, url: 'https://x.co/a', desc: '', body: '', tags: [] }; if (topicOf(it, { transfer: isTransferStory(it), ours: true, using }).topic === l.topic) ok++; }); }
   assert.ok(ok / real.length > 0.75, `only ${Math.round(100 * ok / real.length)}%`);
 });
+test('kit news has its own topic, and look-alikes stay out', () => {
+  const at = title => topicFor({ title, url: 'https://x.co/news/a', desc: '', body: '', tags: [] }).topic;
+  for (const t of ['Adidas to make history at Leeds United with new leak revealed online', "Leaked: Adidas' plans for shock 27/28 Leeds United kit design emerge", 'Adidas set to make bold Leeds United decision for 27/28 away kit', 'Leeds United 27-28 Home Kit Info Leaked', 'Leeds United 27-28 Third Kit Colors Leaked - First-Ever Colorway', 'Leeds United unveil new away shirt', 'Leeds United third kit on sale now', 'Leeds United launch retro jersey']) assert.equal(at(t), 'Kits', t);
+  for (const t of ['Leeds United announce new front of shirt sponsor', "Leeds United legend Ian Harte auctioning shirts from club's historic Champions League run", 'Leeds new signing given shirt number', 'Leeds United kit man retires after 30 years', "Leeds transfer kitty revealed", 'Leeds United women reveal new home kit photos at Under-21s game', 'Man Utd new away kit leaked', 'Leeds face Hull at home in new shirt numbers row']) assert.notEqual(at(t), 'Kits', t);
+});
+test('Footy Headlines: Leeds kits only, never a transfer link, updated in place, and kept', async () => {
+  const t0 = Date.parse('2026-12-29T18:00Z'), home = 'https://www.footyheadlines.com/1041303232/leeds-united-27-28-home-kit-info-leaked.html', e = (t, u, d) => `<entry><title>${t}</title><link rel="alternate" href="${u}"/><published>${d}</published><summary>Worn by Leeds United too</summary></entry>`;
+  const web = (...x) => async u => u.includes('footyheadlines.com/feeds') ? new Response(`<feed>${x.join('')}</feed>`) : new Response('', { status: u.includes('robots') ? 404 : 500 }), opts = { now: t0, log() {}, pause: 0 };
+  const s = await run({}, { ...opts, f: web(e('Liverpool 27-28 Home Kit Leaked', 'https://www.footyheadlines.com/1/l.html', '2026-12-29T10:00:00Z'), e('Leeds United sign off new target colours', 'https://www.footyheadlines.com/2/a.html', '2026-12-29T09:00:00Z')) });
+  assert.equal(s.reports.length, 4); assert.ok(s.reports.every(r => r.category === 'Kits' && !r.players.length && /Leeds/.test(r.title))); assert.equal(build(s, t0).players.length, 0);
+  await run(s, { ...opts, f: web(e('Leeds United 27-28 Home Kit Leaked - Real Photos', home, '2026-12-29T17:00:00Z')) }); assert.equal(s.reports.length, 4);
+  assert.deepEqual([s.reports.find(r => r.url === home).title, s.reports.find(r => r.url === home).date], ['Leeds United 27-28 Home Kit Leaked - Real Photos', '2026-12-29T17:00:00.000Z']);
+  for (let i = 0; i < 200; i++) s.reports.push({ title: 'Match ' + i, url: 'https://x.co/' + i, source: 'Sky Sports', origin: 'Sky Sports', category: 'Matches', players: [], date: '2026-12-29T17:30:00.000Z' });
+  const n = build(s, t0).news; assert.deepEqual([n.length, n.filter(x => x.category === 'Kits').length], [154, 4]);
+});
 test('it learns from your corrections, and they win', () => {
   const t = 'Whites duo serve breakfast at Beeston cafe', it = { title: t, url: 'https://x.co/a', desc: '', body: '', tags: [] }, state = { reports: [{ title: t, url: it.url, category: 'Matches', source: 'MOT Leeds News', players: [{ id: 'a' }] }], players: {} };
   applyCorrections(state, [{ url: it.url, title: t, topic: 'Fans and community', at: 'x' }], () => {}); assert.deepEqual([state.reports[0].category, state.reports[0].players], ['Fans and community', []]);
@@ -81,4 +96,25 @@ test('missing from the squad page is not proof a player has left', () => {
   const now = Date.now(), state = { book: { 'mateo joseph': { name: 'Mateo Joseph', status: 'left', club: null, since: now, id: 'mateo-joseph' } }, players: { 'mateo-joseph': { name: 'Mateo Joseph', club: 'Leeds United' } }, reports: [], moves: [{ name: 'Mateo Joseph', type: 'left', club: null, date: new Date(now - 864e5).toISOString(), by: ['the official squad page'] }] };
   updateSquad(state, { page: null, wiki: null, now, log() {} }); assert.deepEqual([state.book['mateo joseph'].status, state.moves.length], ['here', 0]);
 state.book['mateo joseph'].gone = now - 9 * 864e5; updateSquad(state, { page: ['Lukas Nmecha'], wiki: null, now, log() {} }); assert.equal(state.book['mateo joseph'].status, 'here');
+});
+test('the commentator talking about a move is not the player on the move', async () => {
+  const r = await read("Bramley speculates on 'odd' Leeds exit idea", 'bramley-speculates-on-james-trafford-exit-at-leeds', 'Commentator Ted Bramley was asked if Leeds could lose their goalkeeper. Ted Bramley said Manchester City want James Trafford back from Leeds. Ted Bramley doubts Leeds would sell.');
+  assert.deepEqual(r.players.map(p => p.id), ['james-trafford']);
+  assert.ok(isSpeaker({ title: 'Leeds exit talk' }, 'Ted Bramley', ['The broadcaster Ted Bramley spoke.'])); assert.equal(isSpeaker({ title: 'Leeds want Ted Bramley' }, 'Ted Bramley', ['Striker Ted Bramley is wanted by Leeds, a reporter says.']), false);
+  const link = id => ({ id, dir: 'out' }), state = { reports: [{ title: "Bramley speculates on 'odd' Leeds exit idea", url: 'https://x.co/a', category: 'Transfer talk', players: [link('ted-bramley'), link('james-trafford')] }, { title: 'Leeds want Bo Marsh', url: 'https://x.co/b', category: 'Transfer talk', players: [link('bo-marsh')] }], players: { 'ted-bramley': { name: 'Ted Bramley' }, 'james-trafford': { name: 'James Trafford', wiki: 'w' }, 'bo-marsh': { name: 'Bo Marsh' } } };
+  applyLessons(state, () => {}); assert.deepEqual(state.reports.map(x => x.players.map(p => p.id)), [['james-trafford'], ['bo-marsh']]);
+});
+test('match reports, ratings and post-match words are Matches, whoever is named', () => {
+  const at = title => topicFor({ title, url: 'https://x.co/news/a', desc: '', body: '', tags: [] });
+  for (const t of ['Leeds United player ratings as Okafor gets a perfect ten', 'Burnley 1 Leeds United 3: Okafor shines on a wet night', 'Rival boss post-match interview after Leeds visit', 'Visiting boss in awe of Leeds after 4-0 hammering']) assert.deepEqual([at(t).topic, at(t).sure], ['Matches', true], t);
+  assert.equal(at('Farke gives late updates on Okafor and Stach').topic, 'Injuries and team news'); assert.notEqual(at('Farke gives update on his contract').topic, 'Injuries and team news');
+  assert.notEqual(at('Okafor opens up on daily life at Thorp Arch').topic, 'Women and academy'); // the men train there too
+});
+test('a site that mostly repeats others counts for less when it names nobody', () => {
+  const it = { title: 'Leeds join race for winger', desc: '', body: '' }; assert.equal(credit(it, src('sports-mole'), []).vague, true); assert.equal(credit(it, src('sky'), []).vague, undefined);
+  assert.deepEqual(credit({ ...it, title: 'Leeds want winger - Bild' }, src('sports-mole'), []), { origin: 'Bild' });
+});
+test('hand-sorted headlines mend stories already saved, but never undo the owner', () => {
+  const l = lessons.find(x => x.topic === 'Matches'), r = x => ({ title: l.title, url: 'https://x.co/a', category: 'Players', unsure: true, players: [], ...x }), state = { reports: [r(), r({ fixed: 'x' }), r({ players: [{ id: 'a' }], category: 'Transfer talk' })], players: { a: { name: 'Al Best', wiki: 'w' } } };
+  applyLessons(state, () => {}); assert.deepEqual(state.reports.map(x => x.category), ['Matches', 'Players', 'Transfer talk']);
 });
