@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T12:40:20.426Z",
+ "updated": "2026-12-30T13:40:18.077Z",
  "reports": [
   {
    "title": "Premier League transfer news: What every club plans to do in 2027 January window",
@@ -7129,6 +7129,30 @@
    "opinion": false,
    "players": [],
    "ai": 1
+  },
+  {
+   "title": "Anton Stach makes fitness admission despite fantastic Leeds United brace vs Hull City",
+   "url": "https://www.leeds-live.co.uk/sport/leeds-united/anton-stach-makes-fitness-admission-35117922",
+   "source": "Leeds Live",
+   "date": "2026-12-30T12:30:00.000Z",
+   "category": "Injuries and team news",
+   "unsure": false,
+   "origin": "Leeds Live",
+   "kind": "report",
+   "opinion": false,
+   "players": []
+  },
+  {
+   "title": "Chelsea ramp up interest in 18-year-old Oxford winger Mo Missanga ahead of potential £1million deal - with Arsenal and Leeds circling too",
+   "url": "https://www.dailymail.com/sport/football/article-16402013/Chelsea-ramp-18-year-old-Oxford-winger-Mo-Missanga-ahead-potential-1million-deal-Arsenal-Leeds-circling-too.html?ns_mchannel=rss&ito=1490&ns_campaign=1490",
+   "source": "Daily Mail",
+   "date": "2026-12-30T13:38:36.000Z",
+   "category": "Transfer talk",
+   "unsure": false,
+   "origin": "Daily Mail",
+   "kind": "report",
+   "opinion": false,
+   "players": []
   }
  ],
  "players": {
@@ -8201,7 +8225,7 @@
    "auto": true,
    "status": "ok",
    "count": 3,
-   "lastOk": "2026-12-30T12:40:20.426Z",
+   "lastOk": "2026-12-30T13:40:18.077Z",
    "rating": 1,
    "change": 0,
    "judged": 0,
@@ -8216,7 +8240,7 @@
    "auto": true,
    "status": "ok",
    "count": 19,
-   "lastOk": "2026-12-30T12:40:20.426Z",
+   "lastOk": "2026-12-30T13:40:18.077Z",
    "rating": 0.85,
    "change": 0,
    "judged": 0,
@@ -8231,7 +8255,7 @@
    "auto": true,
    "status": "ok",
    "count": 15,
-   "lastOk": "2026-12-30T12:40:20.426Z",
+   "lastOk": "2026-12-30T13:40:18.077Z",
    "rating": 0.75,
    "change": 0,
    "judged": 0,
@@ -8246,7 +8270,7 @@
    "auto": true,
    "status": "ok",
    "count": 10,
-   "lastOk": "2026-12-30T12:40:20.426Z",
+   "lastOk": "2026-12-30T13:40:18.077Z",
    "rating": 0.5,
    "change": 0,
    "judged": 0,
@@ -8261,7 +8285,7 @@
    "auto": true,
    "status": "ok",
    "count": 72,
-   "lastOk": "2026-12-30T12:40:20.426Z",
+   "lastOk": "2026-12-30T13:40:18.077Z",
    "rating": 0.24999999999999997,
    "change": -5,
    "judged": 0,
@@ -8278,8 +8302,8 @@
    "reliability": 0.35,
    "auto": true,
    "status": "ok",
-   "count": 127,
-   "lastOk": "2026-12-30T12:40:20.426Z",
+   "count": 128,
+   "lastOk": "2026-12-30T13:40:18.077Z",
    "rating": 0.35,
    "change": 0,
    "judged": 0,
@@ -8294,7 +8318,7 @@
    "auto": true,
    "status": "ok",
    "count": 20,
-   "lastOk": "2026-12-30T12:40:20.426Z",
+   "lastOk": "2026-12-30T13:40:18.077Z",
    "rating": 0.9,
    "change": 0,
    "judged": 0,
@@ -8309,7 +8333,7 @@
    "auto": true,
    "status": "ok",
    "count": 10,
-   "lastOk": "2026-12-30T12:40:20.426Z",
+   "lastOk": "2026-12-30T13:40:18.077Z",
    "rating": 0.88,
    "change": 0,
    "judged": 0,
@@ -8324,7 +8348,7 @@
    "auto": true,
    "status": "ok",
    "count": 20,
-   "lastOk": "2026-12-30T12:40:20.426Z",
+   "lastOk": "2026-12-30T13:40:18.077Z",
    "rating": 0.85,
    "change": 0,
    "judged": 0,
@@ -8339,7 +8363,7 @@
    "auto": true,
    "status": "ok",
    "count": 25,
-   "lastOk": "2026-12-30T12:40:20.426Z",
+   "lastOk": "2026-12-30T13:40:18.077Z",
    "rating": 0.6,
    "change": 0,
    "judged": 0,
@@ -8354,7 +8378,7 @@
    "auto": true,
    "status": "ok",
    "count": 100,
-   "lastOk": "2026-12-30T12:40:20.426Z",
+   "lastOk": "2026-12-30T13:40:18.077Z",
    "rating": 0.9,
    "change": 0,
    "judged": 0,
@@ -8369,7 +8393,7 @@
    "auto": true,
    "status": "ok",
    "count": 4,
-   "lastOk": "2026-12-30T12:40:20.426Z",
+   "lastOk": "2026-12-30T13:40:18.077Z",
    "rating": 0.85,
    "change": 0,
    "judged": 0,
@@ -8384,7 +8408,7 @@
    "auto": true,
    "status": "ok",
    "count": 24,
-   "lastOk": "2026-12-30T12:40:20.426Z",
+   "lastOk": "2026-12-30T13:40:18.077Z",
    "rating": 0.9,
    "change": 0,
    "judged": 0,
@@ -8399,7 +8423,7 @@
    "auto": true,
    "status": "ok",
    "count": 10,
-   "lastOk": "2026-12-30T12:40:20.426Z",
+   "lastOk": "2026-12-30T13:40:18.077Z",
    "rating": 0.7,
    "change": 0,
    "judged": 0,
@@ -8414,7 +8438,7 @@
    "auto": true,
    "status": "ok",
    "count": 10,
-   "lastOk": "2026-12-30T12:40:20.426Z",
+   "lastOk": "2026-12-30T13:40:18.077Z",
    "rating": 0.8,
    "change": 0,
    "judged": 0,
@@ -8429,7 +8453,7 @@
    "auto": true,
    "status": "ok",
    "count": 100,
-   "lastOk": "2026-12-30T12:40:20.426Z",
+   "lastOk": "2026-12-30T13:40:18.077Z",
    "rating": 0.55,
    "change": 0,
    "judged": 0,
@@ -8444,7 +8468,7 @@
    "auto": true,
    "status": "ok",
    "count": 50,
-   "lastOk": "2026-12-30T12:40:20.426Z",
+   "lastOk": "2026-12-30T13:40:18.077Z",
    "rating": 0.6,
    "change": 0,
    "judged": 0,
@@ -8459,7 +8483,7 @@
    "auto": true,
    "status": "ok",
    "count": 3,
-   "lastOk": "2026-12-30T12:40:20.426Z",
+   "lastOk": "2026-12-30T13:40:18.077Z",
    "rating": 0.75,
    "change": 0,
    "judged": 0,
@@ -10236,6 +10260,16 @@
    "leeds|https://www.yorkshireeveningpost.co.uk/sport/football/leeds-united/leeds-united-anton-stach-hull-city-premier-league-9531937": {
     "at": 1798630819550,
     "players": []
+   },
+   "leeds|https://www.leeds-live.co.uk/sport/leeds-united/anton-stach-makes-fitness-admission-35117922": {
+    "at": 1798638018077,
+    "side": "leeds",
+    "title": "Anton Stach makes fitness admission despite fantastic Leeds United brace vs Hull City",
+    "url": "https://www.leeds-live.co.uk/sport/leeds-united/anton-stach-makes-fitness-admission-35117922",
+    "source": "Leeds Live",
+    "official": false,
+    "date": "2026-12-30T12:30:00.000Z",
+    "players": []
    }
   },
   "fixtures": [
@@ -10408,7 +10442,7 @@
     "tbc": false
    }
   ],
-  "fixturesAt": 1798634420426,
+  "fixturesAt": 1798638018077,
   "lastMatch": 1798579942783,
   "next": "2027-01-01T20:00:00.000ZEverton",
   "squad": [
@@ -10895,39 +10929,23 @@
   }
  },
  "brief": {
-  "key": "v10|Tottenham transfer news: Spurs 'plan to accept' offers for out-of-favour player this January|Man Utd, Tottenham 'closely monitoring' Leeds United-linked attacker ahead of January transfer window|Leeds United transfer news: Whites join Sunderland, Crystal Palace in striker hunt?|Nico Elvedi on 'very special' first Leeds United goal|Chef loved by Leeds United stars opens new restaurant|‘We can dream big’ - Nico Elvedi makes ambition statement after ‘special moment’ vs Hull|‘Ain't nobody like...’ - Muharemovic sends message to Leeds teammate after dominant win vs Hull|Leeds United fan speaks in 'roars' after losing Hull City bet|'Astonishing' - Cundy amazed by what's happened to DCL at Leeds, O'Hara thinks it's 'unbelievable'|'Passports out for Farke' - why Leeds fans are dreaming of Europe|Joe Gelhardt reveals how Leeds made his dreams come true ahead of Hull reunion|Luke Humphries makes 'Cheeky' gesture to anti-Leeds chants at PDC World Darts Championship|Oxford United next manager: Ex-Sheffield United, Hull City and Leeds United men among early favourites|Leeds United legend Ian Harte auctioning shirts from club's historic Champions League run|Daniel Farke on Leeds United January transfer window and squad stance with Tottenham man answer|Ethan Ampadu assesses Hull City's start to the season and Leeds mentality|Leeds star reveals what he needs to get ‘better at’ ahead of return to team vs Hull tonight|Farke explains why he's 'so proud' of away fans after 5-0 rout of Hull City|James Justin on how 'best game plan of the season' led to Hull City win|Leeds United fan shop to shut with 'closed for good' message issued|'What a tool' - Deeney slams PL manager's comments in 'Unbelievable' admission on Leeds ace|Jamie Redknapp gives 'Nightmare' verdict after Becky Ives annoyed by what she has to say about Leeds|ETHAN AMPADU INTERVIEW: Leeds United's inspirational captain on being his own harshest critic, upholding standards at Thorp Arch, why he got 'a bit too drunk' at their promotion parade - and his dream to emulate Billy Bremner",
-  "at": "2026-12-30T12:40:30.511Z",
+  "key": "v10|Tottenham transfer news: Spurs 'plan to accept' offers for out-of-favour player this January|Man Utd, Tottenham 'closely monitoring' Leeds United-linked attacker ahead of January transfer window|Leeds United transfer news: Whites join Sunderland, Crystal Palace in striker hunt?|Chelsea ramp up interest in 18-year-old Oxford winger Mo Missanga ahead of potential £1million deal - with Arsenal and Leeds circling too|Nico Elvedi on 'very special' first Leeds United goal|Chef loved by Leeds United stars opens new restaurant|‘We can dream big’ - Nico Elvedi makes ambition statement after ‘special moment’ vs Hull|‘Ain't nobody like...’ - Muharemovic sends message to Leeds teammate after dominant win vs Hull|Leeds United fan speaks in 'roars' after losing Hull City bet|'Astonishing' - Cundy amazed by what's happened to DCL at Leeds, O'Hara thinks it's 'unbelievable'|'Passports out for Farke' - why Leeds fans are dreaming of Europe|Joe Gelhardt reveals how Leeds made his dreams come true ahead of Hull reunion|Luke Humphries makes 'Cheeky' gesture to anti-Leeds chants at PDC World Darts Championship|Oxford United next manager: Ex-Sheffield United, Hull City and Leeds United men among early favourites|Leeds United legend Ian Harte auctioning shirts from club's historic Champions League run|Daniel Farke on Leeds United January transfer window and squad stance with Tottenham man answer|Ethan Ampadu assesses Hull City's start to the season and Leeds mentality|Leeds star reveals what he needs to get ‘better at’ ahead of return to team vs Hull tonight|Farke explains why he's 'so proud' of away fans after 5-0 rout of Hull City|James Justin on how 'best game plan of the season' led to Hull City win|Leeds United fan shop to shut with 'closed for good' message issued|'What a tool' - Deeney slams PL manager's comments in 'Unbelievable' admission on Leeds ace|Jamie Redknapp gives 'Nightmare' verdict after Becky Ives annoyed by what she has to say about Leeds|ETHAN AMPADU INTERVIEW: Leeds United's inspirational captain on being his own harshest critic, upholding standards at Thorp Arch, why he got 'a bit too drunk' at their promotion parade - and his dream to emulate Billy Bremner",
+  "at": "2026-12-30T13:40:28.869Z",
   "overall": null,
   "points": [
    {
     "topic": "Transfers",
-    "text": "Leeds United, Sunderland, and Crystal Palace are reportedly interested in signing Cardiff City player Jack Moylan this January.",
+    "text": "Chelsea, Arsenal, and Leeds United are reportedly interested in 18-year-old winger Mo Missanga.",
     "from": [
      {
-      "title": "Leeds United transfer news: Whites join Sunderland, Crystal Palace in striker hunt?",
-      "url": "https://www.sportsmole.co.uk/football/leeds-united/transfer-talk/news/which-three-pl-clubs-are-chasing-cardiff-star-moylan_612056.html",
-      "source": "Sports Mole"
-     }
-    ]
-   },
-   {
-    "topic": "Other",
-    "text": "Nico Elvedi has spoken about his special first goal for the club and his big ambitions.",
-    "from": [
-     {
-      "title": "Nico Elvedi on 'very special' first Leeds United goal",
-      "url": "https://www.leedsunited.com/en/news/nico-elvedi-on-very-special-first-leeds-united-goal",
-      "source": "Leeds United (official)"
-     },
-     {
-      "title": "‘We can dream big’ - Nico Elvedi makes ambition statement after ‘special moment’ vs Hull",
-      "url": "https://www.leeds-live.co.uk/sport/leeds-united/we-can-dream-big-nico-35117530",
-      "source": "Leeds Live"
+      "title": "Chelsea ramp up interest in 18-year-old Oxford winger Mo Missanga ahead of potential £1million deal - with Arsenal and Leeds circling too",
+      "url": "https://www.dailymail.com/sport/football/article-16402013/Chelsea-ramp-18-year-old-Oxford-winger-Mo-Missanga-ahead-potential-1million-deal-Arsenal-Leeds-circling-too.html?ns_mchannel=rss&ito=1490&ns_campaign=1490",
+      "source": "Daily Mail"
      }
     ]
    }
   ],
-  "stories": 23
+  "stories": 24
  },
  "league": {
   "season": "2026-27",
@@ -11658,7 +11676,7 @@
    "19": "down",
    "20": "down"
   },
-  "at": 1798634420426,
+  "at": 1798638018077,
   "fixtures": [
    {
     "week": 1,
@@ -14443,7 +14461,7 @@
     "date": "2026-12-30T20:15:00.000Z"
    }
   },
-  "oddsAt": 1798634420426,
+  "oddsAt": 1798638018077,
   "played": {
    "ARS_COV": "2026-08-21T19:00:00.000Z",
    "HUL_MUN": "2026-08-22T11:30:00.000Z",
@@ -16346,7 +16364,7 @@
     "r": "L"
    }
   ],
-  "at": 1798634420426
+  "at": 1798638018077
  },
  "rivalsFixed": true,
  "verdicts": [],
@@ -16730,7 +16748,7 @@
     "tried": {
      "sky": 1798579942783,
      "nbc": 1798584139471,
-     "them": 1798623739220
+     "them": 1798638018077
     },
     "bbc": "https://www.bbc.co.uk/sport/football/videos/ck879wwwl4gpo"
    }
@@ -17214,6 +17232,6 @@
    "Ipswich": "UCjNwxJec96lMWgCXjEDhXgQ",
    "Hull": "UC8MRV5E-Bi5qWomGjOF0ZQg"
   },
-  "at": 1798634420426
+  "at": 1798638018077
  }
 }

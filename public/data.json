@@ -651,7 +651,7 @@
   }
  ],
  "moves": [],
- "updated": "2026-12-30T12:40:20.426Z",
+ "updated": "2026-12-30T13:40:18.077Z",
  "seeded": false,
  "players": [
   {
@@ -687,7 +687,7 @@
      "Repeated on 5 days over 9 days"
     ]
    },
-   "heat": 1.16,
+   "heat": 1.15,
    "trend": "colder",
    "days": [
     0,
@@ -787,7 +787,7 @@
      "2 original sources, strongest: TEAMtalk"
     ]
    },
-   "heat": 0.98,
+   "heat": 0.97,
    "trend": "hotter",
    "days": [
     0,
@@ -866,7 +866,7 @@
      "Repeated on 4 days over 30 days"
     ]
    },
-   "heat": 0.97,
+   "heat": 0.96,
    "trend": "hotter",
    "days": [
     0,
@@ -949,7 +949,7 @@
      "2 original sources, strongest: Leicestershire Live"
     ]
    },
-   "heat": 0.93,
+   "heat": 0.92,
    "trend": "new",
    "days": [
     0,
@@ -1018,7 +1018,7 @@
      "2 original sources, strongest: Sports Mole"
     ]
    },
-   "heat": 0.79,
+   "heat": 0.78,
    "trend": "new",
    "days": [
     0,
@@ -1088,7 +1088,7 @@
     ]
    },
    "heat": 0.69,
-   "trend": "hotter",
+   "trend": "steady",
    "days": [
     0,
     0,
@@ -1100,10 +1100,10 @@
     0,
     0,
     0,
-    0,
     1,
     0,
-    1
+    1,
+    0
    ],
    "first": "2026-12-21T16:00:00.000Z",
    "last": "2026-12-29T13:00:00.000Z",
@@ -1166,7 +1166,7 @@
      "1 original source, strongest: Sports Mole"
     ]
    },
-   "heat": 0.66,
+   "heat": 0.65,
    "trend": "new",
    "days": [
     0,
@@ -1256,99 +1256,6 @@
    ]
   },
   {
-   "id": "lukas-nmecha",
-   "name": "Lukas Nmecha",
-   "done": null,
-   "dir": "out",
-   "no": 14,
-   "clubs": [
-    "FC Köln"
-   ],
-   "age": 28,
-   "nat": "German",
-   "pos": "forward",
-   "stats": {
-    "club": "Leeds United",
-    "apps": 31,
-    "goals": 6
-   },
-   "wiki": "https://en.wikipedia.org/wiki/Lukas_Nmecha",
-   "verified": true,
-   "stage": "Interest",
-   "firm": [
-    "FC Köln"
-   ],
-   "cred": {
-    "score": 54,
-    "label": "Credible",
-    "why": [
-     "2 original sources, strongest: Bild",
-     "Repeated on 4 days over 62 days"
-    ]
-   },
-   "heat": 0.4,
-   "trend": "colder",
-   "days": [
-    0,
-    1,
-    0,
-    0,
-    0,
-    2,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0
-   ],
-   "first": "2026-10-21T12:00:00.000Z",
-   "last": "2026-12-22T12:30:00.000Z",
-   "reports": [
-    {
-     "title": "Leeds attacker wanted on loan ASAP in January - report",
-     "url": "https://motleedsnews.com/transfers/lukas-nmecha-wanted-as-soon-as-possible-as-january-exit-latest-revealed-at-leeds-united",
-     "source": "MOT Leeds News",
-     "origin": "Bild",
-     "date": "2026-12-22T12:30:00.000Z",
-     "note": "This is about Lukas Nmecha"
-    },
-    {
-     "title": "Player keen on leaving Leeds United – Whites renewal makes loan easier",
-     "url": "https://sportwitness.co.uk/player-keen-on-leaving-leeds-united-whites-renewal-gives-hope-to-club-for-january-deal/",
-     "source": "Sport Witness",
-     "origin": "Bild",
-     "date": "2026-12-22T11:37:12.000Z",
-     "note": "This is about Lukas Nmecha"
-    },
-    {
-     "title": "View: 52-app Leeds struggler deserves final chance despite possibility of ‘terrific’ replacement in Jan",
-     "url": "https://motleedsnews.com/transfers/lukas-nmecha-set-for-now-or-never-leeds-united-moment-amid-wilson-isidor-update",
-     "source": "MOT Leeds News",
-     "origin": "MOT Leeds News",
-     "date": "2026-12-18T12:00:00.000Z",
-     "kind": "opinion"
-    },
-    {
-     "title": "Bundesliga club determined over January signing as Leeds United player targeted",
-     "url": "https://sportwitness.co.uk/bundesliga-club-determined-over-january-signing-as-leeds-united-player-targeted/",
-     "source": "Sport Witness",
-     "origin": "Bild",
-     "date": "2026-12-16T11:06:04.000Z",
-     "note": "This is about Lukas Nmecha"
-    },
-    {
-     "title": "Lukas Nmecha has 'opportunities to leave' Elland Road in January",
-     "url": "https://www.sportsmole.co.uk/football/leeds-united/transfer-talk/news/january-switch-nmecha-has-opportunities-to-leave-leeds_607346.html",
-     "source": "Sports Mole",
-     "origin": "Bild",
-     "date": "2026-10-21T12:00:00.000Z"
-    }
-   ]
-  },
-  {
    "id": "ilia-gruev",
    "name": "Ilia Gruev",
    "done": null,
@@ -1409,6 +1316,99 @@
      "source": "Sky Sports",
      "origin": "Sky Sports",
      "date": "2026-12-22T13:51:00.000Z"
+    }
+   ]
+  },
+  {
+   "id": "lukas-nmecha",
+   "name": "Lukas Nmecha",
+   "done": null,
+   "dir": "out",
+   "no": 14,
+   "clubs": [
+    "FC Köln"
+   ],
+   "age": 28,
+   "nat": "German",
+   "pos": "forward",
+   "stats": {
+    "club": "Leeds United",
+    "apps": 31,
+    "goals": 6
+   },
+   "wiki": "https://en.wikipedia.org/wiki/Lukas_Nmecha",
+   "verified": true,
+   "stage": "Interest",
+   "firm": [
+    "FC Köln"
+   ],
+   "cred": {
+    "score": 54,
+    "label": "Credible",
+    "why": [
+     "2 original sources, strongest: Bild",
+     "Repeated on 4 days over 62 days"
+    ]
+   },
+   "heat": 0.39,
+   "trend": "colder",
+   "days": [
+    0,
+    1,
+    0,
+    0,
+    0,
+    2,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "first": "2026-10-21T12:00:00.000Z",
+   "last": "2026-12-22T12:30:00.000Z",
+   "reports": [
+    {
+     "title": "Leeds attacker wanted on loan ASAP in January - report",
+     "url": "https://motleedsnews.com/transfers/lukas-nmecha-wanted-as-soon-as-possible-as-january-exit-latest-revealed-at-leeds-united",
+     "source": "MOT Leeds News",
+     "origin": "Bild",
+     "date": "2026-12-22T12:30:00.000Z",
+     "note": "This is about Lukas Nmecha"
+    },
+    {
+     "title": "Player keen on leaving Leeds United – Whites renewal makes loan easier",
+     "url": "https://sportwitness.co.uk/player-keen-on-leaving-leeds-united-whites-renewal-gives-hope-to-club-for-january-deal/",
+     "source": "Sport Witness",
+     "origin": "Bild",
+     "date": "2026-12-22T11:37:12.000Z",
+     "note": "This is about Lukas Nmecha"
+    },
+    {
+     "title": "View: 52-app Leeds struggler deserves final chance despite possibility of ‘terrific’ replacement in Jan",
+     "url": "https://motleedsnews.com/transfers/lukas-nmecha-set-for-now-or-never-leeds-united-moment-amid-wilson-isidor-update",
+     "source": "MOT Leeds News",
+     "origin": "MOT Leeds News",
+     "date": "2026-12-18T12:00:00.000Z",
+     "kind": "opinion"
+    },
+    {
+     "title": "Bundesliga club determined over January signing as Leeds United player targeted",
+     "url": "https://sportwitness.co.uk/bundesliga-club-determined-over-january-signing-as-leeds-united-player-targeted/",
+     "source": "Sport Witness",
+     "origin": "Bild",
+     "date": "2026-12-16T11:06:04.000Z",
+     "note": "This is about Lukas Nmecha"
+    },
+    {
+     "title": "Lukas Nmecha has 'opportunities to leave' Elland Road in January",
+     "url": "https://www.sportsmole.co.uk/football/leeds-united/transfer-talk/news/january-switch-nmecha-has-opportunities-to-leave-leeds_607346.html",
+     "source": "Sports Mole",
+     "origin": "Bild",
+     "date": "2026-10-21T12:00:00.000Z"
     }
    ]
   },
@@ -1579,7 +1579,7 @@
      "Someone involved has denied or played it down"
     ]
    },
-   "heat": 0.23,
+   "heat": 0.22,
    "trend": "colder",
    "days": [
     0,
@@ -2307,6 +2307,22 @@
   }
  ],
  "news": [
+  {
+   "title": "Chelsea ramp up interest in 18-year-old Oxford winger Mo Missanga ahead of potential £1million deal - with Arsenal and Leeds circling too",
+   "url": "https://www.dailymail.com/sport/football/article-16402013/Chelsea-ramp-18-year-old-Oxford-winger-Mo-Missanga-ahead-potential-1million-deal-Arsenal-Leeds-circling-too.html?ns_mchannel=rss&ito=1490&ns_campaign=1490",
+   "source": "Daily Mail",
+   "origin": "Daily Mail",
+   "date": "2026-12-30T13:38:36.000Z",
+   "category": "Transfer talk"
+  },
+  {
+   "title": "Anton Stach makes fitness admission despite fantastic Leeds United brace vs Hull City",
+   "url": "https://www.leeds-live.co.uk/sport/leeds-united/anton-stach-makes-fitness-admission-35117922",
+   "source": "Leeds Live",
+   "origin": "Leeds Live",
+   "date": "2026-12-30T12:30:00.000Z",
+   "category": "Injuries and team news"
+  },
   {
    "title": "Mauled the Tigers! Watch Leeds' 5-0 win away to Hull City",
    "url": "https://www.leedsunited.com/en/news/mauled-the-tigers-watch-leeds-5-0-win-away-to-hull-city",
@@ -3496,22 +3512,6 @@
    "category": "Matches"
   },
   {
-   "title": "The Match Ball: Aston Villa 2-0 Leeds United",
-   "url": "https://thesquareball.net/leeds-united/the-match-ball-aston-villa-2-0-leeds-united-26th-december-2026/",
-   "source": "The Square Ball",
-   "origin": "The Square Ball",
-   "date": "2026-12-26T16:25:00.000Z",
-   "category": "Matches"
-  },
-  {
-   "title": "‘Heartbroken’ - Daniel Farke gives reaction to calamitous Ilia Gruev own goal in Leeds United defeat",
-   "url": "https://www.leeds-live.co.uk/sport/leeds-united/heartbroken-daniel-farke-gives-reaction-35107135",
-   "source": "Leeds Live",
-   "origin": "Leeds Live",
-   "date": "2026-12-26T16:04:33.000Z",
-   "category": "Matches"
-  },
-  {
    "title": "Leeds United 27-28 Home Kit Info Leaked",
    "url": "https://www.footyheadlines.com/1041303232/leeds-united-27-28-home-kit-info-leaked.html",
    "source": "Footy Headlines",
@@ -3546,7 +3546,7 @@
    "auto": true,
    "status": "ok",
    "count": 3,
-   "lastOk": "2026-12-30T12:40:20.426Z",
+   "lastOk": "2026-12-30T13:40:18.077Z",
    "rating": 1,
    "change": 0,
    "judged": 0,
@@ -3561,7 +3561,7 @@
    "auto": true,
    "status": "ok",
    "count": 19,
-   "lastOk": "2026-12-30T12:40:20.426Z",
+   "lastOk": "2026-12-30T13:40:18.077Z",
    "rating": 0.85,
    "change": 0,
    "judged": 0,
@@ -3576,7 +3576,7 @@
    "auto": true,
    "status": "ok",
    "count": 15,
-   "lastOk": "2026-12-30T12:40:20.426Z",
+   "lastOk": "2026-12-30T13:40:18.077Z",
    "rating": 0.75,
    "change": 0,
    "judged": 0,
@@ -3591,7 +3591,7 @@
    "auto": true,
    "status": "ok",
    "count": 10,
-   "lastOk": "2026-12-30T12:40:20.426Z",
+   "lastOk": "2026-12-30T13:40:18.077Z",
    "rating": 0.5,
    "change": 0,
    "judged": 0,
@@ -3606,7 +3606,7 @@
    "auto": true,
    "status": "ok",
    "count": 72,
-   "lastOk": "2026-12-30T12:40:20.426Z",
+   "lastOk": "2026-12-30T13:40:18.077Z",
    "rating": 0.24999999999999997,
    "change": -5,
    "judged": 0,
@@ -3623,8 +3623,8 @@
    "reliability": 0.35,
    "auto": true,
    "status": "ok",
-   "count": 127,
-   "lastOk": "2026-12-30T12:40:20.426Z",
+   "count": 128,
+   "lastOk": "2026-12-30T13:40:18.077Z",
    "rating": 0.35,
    "change": 0,
    "judged": 0,
@@ -3639,7 +3639,7 @@
    "auto": true,
    "status": "ok",
    "count": 20,
-   "lastOk": "2026-12-30T12:40:20.426Z",
+   "lastOk": "2026-12-30T13:40:18.077Z",
    "rating": 0.9,
    "change": 0,
    "judged": 0,
@@ -3654,7 +3654,7 @@
    "auto": true,
    "status": "ok",
    "count": 10,
-   "lastOk": "2026-12-30T12:40:20.426Z",
+   "lastOk": "2026-12-30T13:40:18.077Z",
    "rating": 0.88,
    "change": 0,
    "judged": 0,
@@ -3669,7 +3669,7 @@
    "auto": true,
    "status": "ok",
    "count": 20,
-   "lastOk": "2026-12-30T12:40:20.426Z",
+   "lastOk": "2026-12-30T13:40:18.077Z",
    "rating": 0.85,
    "change": 0,
    "judged": 0,
@@ -3684,7 +3684,7 @@
    "auto": true,
    "status": "ok",
    "count": 25,
-   "lastOk": "2026-12-30T12:40:20.426Z",
+   "lastOk": "2026-12-30T13:40:18.077Z",
    "rating": 0.6,
    "change": 0,
    "judged": 0,
@@ -3699,7 +3699,7 @@
    "auto": true,
    "status": "ok",
    "count": 100,
-   "lastOk": "2026-12-30T12:40:20.426Z",
+   "lastOk": "2026-12-30T13:40:18.077Z",
    "rating": 0.9,
    "change": 0,
    "judged": 0,
@@ -3714,7 +3714,7 @@
    "auto": true,
    "status": "ok",
    "count": 4,
-   "lastOk": "2026-12-30T12:40:20.426Z",
+   "lastOk": "2026-12-30T13:40:18.077Z",
    "rating": 0.85,
    "change": 0,
    "judged": 0,
@@ -3729,7 +3729,7 @@
    "auto": true,
    "status": "ok",
    "count": 24,
-   "lastOk": "2026-12-30T12:40:20.426Z",
+   "lastOk": "2026-12-30T13:40:18.077Z",
    "rating": 0.9,
    "change": 0,
    "judged": 0,
@@ -3744,7 +3744,7 @@
    "auto": true,
    "status": "ok",
    "count": 10,
-   "lastOk": "2026-12-30T12:40:20.426Z",
+   "lastOk": "2026-12-30T13:40:18.077Z",
    "rating": 0.7,
    "change": 0,
    "judged": 0,
@@ -3759,7 +3759,7 @@
    "auto": true,
    "status": "ok",
    "count": 10,
-   "lastOk": "2026-12-30T12:40:20.426Z",
+   "lastOk": "2026-12-30T13:40:18.077Z",
    "rating": 0.8,
    "change": 0,
    "judged": 0,
@@ -3774,7 +3774,7 @@
    "auto": true,
    "status": "ok",
    "count": 100,
-   "lastOk": "2026-12-30T12:40:20.426Z",
+   "lastOk": "2026-12-30T13:40:18.077Z",
    "rating": 0.55,
    "change": 0,
    "judged": 0,
@@ -3789,7 +3789,7 @@
    "auto": true,
    "status": "ok",
    "count": 50,
-   "lastOk": "2026-12-30T12:40:20.426Z",
+   "lastOk": "2026-12-30T13:40:18.077Z",
    "rating": 0.6,
    "change": 0,
    "judged": 0,
@@ -3804,7 +3804,7 @@
    "auto": true,
    "status": "ok",
    "count": 3,
-   "lastOk": "2026-12-30T12:40:20.426Z",
+   "lastOk": "2026-12-30T13:40:18.077Z",
    "rating": 0.75,
    "change": 0,
    "judged": 0,
@@ -4337,7 +4337,7 @@
     }
    ]
   },
-  "checked": "2026-12-30T12:40:20.426Z",
+  "checked": "2026-12-30T13:40:18.077Z",
   "tvAt": "2026-12-30T07:42:19.200Z",
   "officials": {
    "referee": "Farai Hallam",
@@ -5480,7 +5480,7 @@
     ]
    }
   ],
-  "at": "2026-12-30T12:40:20.426Z",
+  "at": "2026-12-30T13:40:18.077Z",
   "week": {
    "no": 18,
    "matches": [
@@ -6106,7 +6106,7 @@
     "until": "8 January 2027"
    }
   ],
-  "at": "2026-12-30T12:40:20.426Z"
+  "at": "2026-12-30T13:40:18.077Z"
  },
  "window": {
   "name": "January 2027",
@@ -6521,37 +6521,21 @@
   ]
  },
  "brief": {
-  "at": "2026-12-30T12:40:30.511Z",
+  "at": "2026-12-30T13:40:28.869Z",
   "overall": null,
   "points": [
    {
     "topic": "Transfers",
-    "text": "Leeds United, Sunderland, and Crystal Palace are reportedly interested in signing Cardiff City player Jack Moylan this January.",
+    "text": "Chelsea, Arsenal, and Leeds United are reportedly interested in 18-year-old winger Mo Missanga.",
     "from": [
      {
-      "title": "Leeds United transfer news: Whites join Sunderland, Crystal Palace in striker hunt?",
-      "url": "https://www.sportsmole.co.uk/football/leeds-united/transfer-talk/news/which-three-pl-clubs-are-chasing-cardiff-star-moylan_612056.html",
-      "source": "Sports Mole"
-     }
-    ]
-   },
-   {
-    "topic": "Other",
-    "text": "Nico Elvedi has spoken about his special first goal for the club and his big ambitions.",
-    "from": [
-     {
-      "title": "Nico Elvedi on 'very special' first Leeds United goal",
-      "url": "https://www.leedsunited.com/en/news/nico-elvedi-on-very-special-first-leeds-united-goal",
-      "source": "Leeds United (official)"
-     },
-     {
-      "title": "‘We can dream big’ - Nico Elvedi makes ambition statement after ‘special moment’ vs Hull",
-      "url": "https://www.leeds-live.co.uk/sport/leeds-united/we-can-dream-big-nico-35117530",
-      "source": "Leeds Live"
+      "title": "Chelsea ramp up interest in 18-year-old Oxford winger Mo Missanga ahead of potential £1million deal - with Arsenal and Leeds circling too",
+      "url": "https://www.dailymail.com/sport/football/article-16402013/Chelsea-ramp-18-year-old-Oxford-winger-Mo-Missanga-ahead-potential-1million-deal-Arsenal-Leeds-circling-too.html?ns_mchannel=rss&ito=1490&ns_campaign=1490",
+      "source": "Daily Mail"
      }
     ]
    }
   ],
-  "stories": 23
+  "stories": 24
  }
 }
