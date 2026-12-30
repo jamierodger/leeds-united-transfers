@@ -88,7 +88,7 @@
    "nat": "Bosnian",
    "stats": {
     "club": "Leeds United",
-    "apps": 17,
+    "apps": 18,
     "goals": 0
    },
    "wiki": "https://en.wikipedia.org/wiki/Tarik_Muharemovi%C4%87",
@@ -164,8 +164,8 @@
    "nat": "English",
    "stats": {
     "club": "Leeds United",
-    "apps": 51,
-    "goals": 24
+    "apps": 53,
+    "goals": 25
    },
    "wiki": "https://en.wikipedia.org/wiki/Dominic_Calvert-Lewin",
    "ig": "dcl",
@@ -240,7 +240,7 @@
    "nat": "Slovenian",
    "stats": {
     "club": "Leeds United",
-    "apps": 31,
+    "apps": 32,
     "goals": 1
    },
    "wiki": "https://en.wikipedia.org/wiki/Jaka_Bijol",
@@ -278,8 +278,8 @@
    "nat": "German",
    "stats": {
     "club": "Leeds United",
-    "apps": 41,
-    "goals": 6
+    "apps": 44,
+    "goals": 8
    },
    "wiki": "https://en.wikipedia.org/wiki/Anton_Stach",
    "ig": "anton_stach",
@@ -373,8 +373,8 @@
    "nat": "English",
    "stats": {
     "club": "Leeds United",
-    "apps": 40,
-    "goals": 3
+    "apps": 47,
+    "goals": 4
    },
    "wiki": "https://en.wikipedia.org/wiki/James_Justin",
    "ig": "jamesjustin7",
@@ -411,8 +411,8 @@
    "nat": "Swiss",
    "stats": {
     "club": "Leeds United",
-    "apps": 15,
-    "goals": 0
+    "apps": 16,
+    "goals": 1
    },
    "wiki": "https://en.wikipedia.org/wiki/Nico_Elvedi",
    "ig": null,
@@ -431,7 +431,7 @@
    "stats": {
     "club": "Leeds United",
     "apps": 78,
-    "goals": 1
+    "goals": 0
    },
    "wiki": "https://en.wikipedia.org/wiki/Ilia_Gruev_(footballer%2C_born_2000)",
    "ig": "ilia_gruev",
@@ -528,7 +528,7 @@
    "nat": "Surinamese",
    "stats": {
     "club": "West Ham United",
-    "apps": 21,
+    "apps": 22,
     "goals": 4
    },
    "wiki": "https://en.wikipedia.org/wiki/Jo%C3%ABl_Piroe",
@@ -651,7 +651,7 @@
   }
  ],
  "moves": [],
- "updated": "2026-12-30T07:42:19.200Z",
+ "updated": "2026-12-30T08:26:59.430Z",
  "seeded": false,
  "players": [
   {
@@ -669,7 +669,7 @@
    "pos": "centre-back",
    "stats": {
     "club": "Leeds United",
-    "apps": 17,
+    "apps": 18,
     "goals": 0
    },
    "wiki": "https://en.wikipedia.org/wiki/Tarik_Muharemovi%C4%87",
@@ -687,7 +687,7 @@
      "Repeated on 5 days over 9 days"
     ]
    },
-   "heat": 1.22,
+   "heat": 1.21,
    "trend": "steady",
    "days": [
     0,
@@ -787,7 +787,7 @@
      "2 original sources, strongest: Leicestershire Live"
     ]
    },
-   "heat": 0.98,
+   "heat": 0.97,
    "trend": "new",
    "days": [
     0,
@@ -856,7 +856,7 @@
      "2 original sources, strongest: Sports Mole"
     ]
    },
-   "heat": 0.83,
+   "heat": 0.82,
    "trend": "new",
    "days": [
     0,
@@ -925,7 +925,7 @@
      "Only opinion or pundit talk, so scored low"
     ]
    },
-   "heat": 0.73,
+   "heat": 0.72,
    "trend": "hotter",
    "days": [
     0,
@@ -1004,7 +1004,7 @@
      "1 original source, strongest: Sports Mole"
     ]
    },
-   "heat": 0.69,
+   "heat": 0.68,
    "trend": "new",
    "days": [
     0,
@@ -1047,7 +1047,7 @@
    "pos": "centre-back, defensive midfielder",
    "stats": {
     "club": "Leeds United",
-    "apps": 31,
+    "apps": 32,
     "goals": 1
    },
    "wiki": "https://en.wikipedia.org/wiki/Jaka_Bijol",
@@ -1094,6 +1094,70 @@
    ]
   },
   {
+   "id": "ilia-gruev",
+   "name": "Ilia Gruev",
+   "done": null,
+   "dir": "out",
+   "no": 44,
+   "clubs": [],
+   "age": 26,
+   "nat": "Bulgarian",
+   "pos": "defensive midfielder",
+   "stats": {
+    "club": "Leeds United",
+    "apps": 78,
+    "goals": 0
+   },
+   "wiki": "https://en.wikipedia.org/wiki/Ilia_Gruev_(footballer%2C_born_2000)",
+   "verified": true,
+   "stage": "Contract talks",
+   "firm": [],
+   "cred": {
+    "score": 60,
+    "label": "Credible",
+    "why": [
+     "1 original source, strongest: Sky Sports"
+    ]
+   },
+   "heat": 0.41,
+   "trend": "colder",
+   "days": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    2,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "first": "2026-12-22T13:51:00.000Z",
+   "last": "2026-12-22T16:00:00.000Z",
+   "reports": [
+    {
+     "title": "Leeds player free to talk to clubs abroad in January despite Farke being 'big admirer' - Sky Sports",
+     "url": "https://motleedsnews.com/transfers/sky-sports-share-ilia-gruev-transfer-update-as-daniel-farkes-admiration-revealed",
+     "source": "MOT Leeds News",
+     "origin": "Sky Sports",
+     "date": "2026-12-22T16:00:00.000Z",
+     "note": "This is about Ilia Gruev"
+    },
+    {
+     "title": "Premier League transfer news: What every club plans to do in 2027 January window",
+     "url": "https://www.skysports.com/football/news/13626605/premier-league-transfer-news-what-every-club-plans-to-do-in-2027-january-window",
+     "source": "Sky Sports",
+     "origin": "Sky Sports",
+     "date": "2026-12-22T13:51:00.000Z"
+    }
+   ]
+  },
+  {
    "id": "lukas-nmecha",
    "name": "Lukas Nmecha",
    "done": null,
@@ -1124,7 +1188,7 @@
      "Repeated on 4 days over 62 days"
     ]
    },
-   "heat": 0.42,
+   "heat": 0.41,
    "trend": "colder",
    "days": [
     1,
@@ -1187,70 +1251,6 @@
    ]
   },
   {
-   "id": "ilia-gruev",
-   "name": "Ilia Gruev",
-   "done": null,
-   "dir": "out",
-   "no": 44,
-   "clubs": [],
-   "age": 26,
-   "nat": "Bulgarian",
-   "pos": "defensive midfielder",
-   "stats": {
-    "club": "Leeds United",
-    "apps": 78,
-    "goals": 1
-   },
-   "wiki": "https://en.wikipedia.org/wiki/Ilia_Gruev_(footballer%2C_born_2000)",
-   "verified": true,
-   "stage": "Contract talks",
-   "firm": [],
-   "cred": {
-    "score": 60,
-    "label": "Credible",
-    "why": [
-     "1 original source, strongest: Sky Sports"
-    ]
-   },
-   "heat": 0.41,
-   "trend": "colder",
-   "days": [
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    2,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0
-   ],
-   "first": "2026-12-22T13:51:00.000Z",
-   "last": "2026-12-22T16:00:00.000Z",
-   "reports": [
-    {
-     "title": "Leeds player free to talk to clubs abroad in January despite Farke being 'big admirer' - Sky Sports",
-     "url": "https://motleedsnews.com/transfers/sky-sports-share-ilia-gruev-transfer-update-as-daniel-farkes-admiration-revealed",
-     "source": "MOT Leeds News",
-     "origin": "Sky Sports",
-     "date": "2026-12-22T16:00:00.000Z",
-     "note": "This is about Ilia Gruev"
-    },
-    {
-     "title": "Premier League transfer news: What every club plans to do in 2027 January window",
-     "url": "https://www.skysports.com/football/news/13626605/premier-league-transfer-news-what-every-club-plans-to-do-in-2027-january-window",
-     "source": "Sky Sports",
-     "origin": "Sky Sports",
-     "date": "2026-12-22T13:51:00.000Z"
-    }
-   ]
-  },
-  {
    "id": "sam-matterface",
    "name": "Sam Matterface",
    "done": null,
@@ -1275,7 +1275,7 @@
      "Only opinion or pundit talk, so scored low"
     ]
    },
-   "heat": 0.41,
+   "heat": 0.4,
    "trend": "new",
    "days": [
     0,
@@ -1398,7 +1398,7 @@
      "3 original sources, strongest: Daily Mail"
     ]
    },
-   "heat": 0.33,
+   "heat": 0.32,
    "trend": "colder",
    "days": [
     0,
@@ -1620,7 +1620,7 @@
      "Someone involved has denied or played it down"
     ]
    },
-   "heat": 0.24,
+   "heat": 0.23,
    "trend": "colder",
    "days": [
     0,
@@ -1681,7 +1681,7 @@
      "1 original source, strongest: Tuttosport"
     ]
    },
-   "heat": 0.19,
+   "heat": 0.18,
    "trend": "colder",
    "days": [
     0,
@@ -2231,7 +2231,7 @@
    "pos": "striker",
    "stats": {
     "club": "Sunderland",
-    "apps": 62,
+    "apps": 63,
     "goals": 12
    },
    "wiki": "https://en.wikipedia.org/wiki/Wilson_Isidor",
@@ -2355,6 +2355,14 @@
    "origin": "Leeds United (official)",
    "date": "2026-12-30T12:00:00.000Z",
    "category": "Matches"
+  },
+  {
+   "title": "‘Ain't nobody like...’ - Muharemovic sends message to Leeds teammate after dominant win vs Hull",
+   "url": "https://motleedsnews.com/match/tarik-muharemovic-sends-nico-elvedi-message-after-leeds-united-win-vs-hull-city",
+   "source": "MOT Leeds News",
+   "origin": "MOT Leeds News",
+   "date": "2026-12-30T08:03:26.000Z",
+   "category": "Players"
   },
   {
    "title": "Every word Daniel Farke said on Leeds United rout, Anton Stach and Ilia Gruev chants",
@@ -3545,14 +3553,6 @@
    "category": "Matches"
   },
   {
-   "title": "Aston Villa 2 Leeds United 0: Ilia Gruev nightmare gifts Villa points in poor first-half showing",
-   "url": "https://www.yorkshireeveningpost.co.uk/sport/football/leeds-united/leeds-united-aston-villa-report-goals-highlights-9527261",
-   "source": "Yorkshire Evening Post",
-   "origin": "Yorkshire Evening Post",
-   "date": "2026-12-26T14:25:48.000Z",
-   "category": "Matches"
-  },
-  {
    "title": "Leeds United 27-28 Home Kit Info Leaked",
    "url": "https://www.footyheadlines.com/1041303232/leeds-united-27-28-home-kit-info-leaked.html",
    "source": "Footy Headlines",
@@ -3587,7 +3587,7 @@
    "auto": true,
    "status": "ok",
    "count": 3,
-   "lastOk": "2026-12-30T07:42:19.200Z",
+   "lastOk": "2026-12-30T08:26:59.430Z",
    "rating": 1,
    "change": 0,
    "judged": 0,
@@ -3602,7 +3602,7 @@
    "auto": true,
    "status": "ok",
    "count": 19,
-   "lastOk": "2026-12-30T07:42:19.200Z",
+   "lastOk": "2026-12-30T08:26:59.430Z",
    "rating": 0.85,
    "change": 0,
    "judged": 0,
@@ -3617,7 +3617,7 @@
    "auto": true,
    "status": "ok",
    "count": 15,
-   "lastOk": "2026-12-30T07:42:19.200Z",
+   "lastOk": "2026-12-30T08:26:59.430Z",
    "rating": 0.75,
    "change": 0,
    "judged": 0,
@@ -3632,7 +3632,7 @@
    "auto": true,
    "status": "ok",
    "count": 10,
-   "lastOk": "2026-12-30T07:42:19.200Z",
+   "lastOk": "2026-12-30T08:26:59.430Z",
    "rating": 0.5,
    "change": 0,
    "judged": 0,
@@ -3647,7 +3647,7 @@
    "auto": true,
    "status": "ok",
    "count": 73,
-   "lastOk": "2026-12-30T07:42:19.200Z",
+   "lastOk": "2026-12-30T08:26:59.430Z",
    "rating": 0.24999999999999997,
    "change": -5,
    "judged": 0,
@@ -3665,7 +3665,7 @@
    "auto": true,
    "status": "ok",
    "count": 128,
-   "lastOk": "2026-12-30T07:42:19.200Z",
+   "lastOk": "2026-12-30T08:26:59.430Z",
    "rating": 0.35,
    "change": 0,
    "judged": 0,
@@ -3680,7 +3680,7 @@
    "auto": true,
    "status": "ok",
    "count": 21,
-   "lastOk": "2026-12-30T07:42:19.200Z",
+   "lastOk": "2026-12-30T08:26:59.430Z",
    "rating": 0.9,
    "change": 0,
    "judged": 0,
@@ -3695,7 +3695,7 @@
    "auto": true,
    "status": "ok",
    "count": 9,
-   "lastOk": "2026-12-30T07:42:19.200Z",
+   "lastOk": "2026-12-30T08:26:59.430Z",
    "rating": 0.88,
    "change": 0,
    "judged": 0,
@@ -3710,7 +3710,7 @@
    "auto": true,
    "status": "ok",
    "count": 20,
-   "lastOk": "2026-12-30T07:42:19.200Z",
+   "lastOk": "2026-12-30T08:26:59.430Z",
    "rating": 0.85,
    "change": 0,
    "judged": 0,
@@ -3725,7 +3725,7 @@
    "auto": true,
    "status": "ok",
    "count": 25,
-   "lastOk": "2026-12-30T07:42:19.200Z",
+   "lastOk": "2026-12-30T08:26:59.430Z",
    "rating": 0.6,
    "change": 0,
    "judged": 0,
@@ -3740,7 +3740,7 @@
    "auto": true,
    "status": "ok",
    "count": 100,
-   "lastOk": "2026-12-30T07:42:19.200Z",
+   "lastOk": "2026-12-30T08:26:59.430Z",
    "rating": 0.9,
    "change": 0,
    "judged": 0,
@@ -3754,8 +3754,8 @@
    "reliability": 0.85,
    "auto": true,
    "status": "ok",
-   "count": 5,
-   "lastOk": "2026-12-30T07:42:19.200Z",
+   "count": 4,
+   "lastOk": "2026-12-30T08:26:59.430Z",
    "rating": 0.85,
    "change": 0,
    "judged": 0,
@@ -3770,7 +3770,7 @@
    "auto": true,
    "status": "ok",
    "count": 24,
-   "lastOk": "2026-12-30T07:42:19.200Z",
+   "lastOk": "2026-12-30T08:26:59.430Z",
    "rating": 0.9,
    "change": 0,
    "judged": 0,
@@ -3785,7 +3785,7 @@
    "auto": true,
    "status": "ok",
    "count": 10,
-   "lastOk": "2026-12-30T07:42:19.200Z",
+   "lastOk": "2026-12-30T08:26:59.430Z",
    "rating": 0.7,
    "change": 0,
    "judged": 0,
@@ -3800,7 +3800,7 @@
    "auto": true,
    "status": "ok",
    "count": 10,
-   "lastOk": "2026-12-30T07:42:19.200Z",
+   "lastOk": "2026-12-30T08:26:59.430Z",
    "rating": 0.8,
    "change": 0,
    "judged": 0,
@@ -3815,7 +3815,7 @@
    "auto": true,
    "status": "ok",
    "count": 100,
-   "lastOk": "2026-12-30T07:42:19.200Z",
+   "lastOk": "2026-12-30T08:26:59.430Z",
    "rating": 0.55,
    "change": 0,
    "judged": 0,
@@ -3830,7 +3830,7 @@
    "auto": true,
    "status": "ok",
    "count": 50,
-   "lastOk": "2026-12-30T07:42:19.200Z",
+   "lastOk": "2026-12-30T08:26:59.430Z",
    "rating": 0.6,
    "change": 0,
    "judged": 0,
@@ -3845,7 +3845,7 @@
    "auto": true,
    "status": "ok",
    "count": 3,
-   "lastOk": "2026-12-30T07:42:19.200Z",
+   "lastOk": "2026-12-30T08:26:59.430Z",
    "rating": 0.75,
    "change": 0,
    "judged": 0,
@@ -4378,7 +4378,7 @@
     }
    ]
   },
-  "checked": "2026-12-30T07:42:19.200Z",
+  "checked": "2026-12-30T08:26:59.430Z",
   "tvAt": "2026-12-30T07:42:19.200Z",
   "officials": {
    "referee": "Farai Hallam",
@@ -5521,7 +5521,7 @@
     ]
    }
   ],
-  "at": "2026-12-30T07:42:19.200Z",
+  "at": "2026-12-30T08:26:59.430Z",
   "week": {
    "no": 18,
    "matches": [
@@ -6018,7 +6018,7 @@
     "nat": "English",
     "stats": {
      "club": "Sheffield Wednesday",
-     "apps": 15,
+     "apps": 16,
      "goals": 1
     },
     "wiki": "https://en.wikipedia.org/wiki/Harry_Gray_(footballer%2C_born_2008)"
@@ -6054,7 +6054,7 @@
     "nat": "Surinamese",
     "stats": {
      "club": "West Ham United",
-     "apps": 21,
+     "apps": 22,
      "goals": 4
     },
     "wiki": "https://en.wikipedia.org/wiki/Jo%C3%ABl_Piroe"
@@ -6147,7 +6147,7 @@
     "until": "8 January 2027"
    }
   ],
-  "at": "2026-12-30T07:42:19.200Z"
+  "at": "2026-12-30T08:26:59.430Z"
  },
  "window": {
   "name": "January 2027",
@@ -6562,12 +6562,12 @@
   ]
  },
  "brief": {
-  "at": "2026-12-30T07:42:29.255Z",
+  "at": "2026-12-30T08:27:09.012Z",
   "overall": null,
   "points": [
    {
     "topic": "Manager",
-    "text": "Daniel Farke expressed his pride in the players' hunger and the away supporters following the win at Hull City.",
+    "text": "Daniel Farke expressed his pride in the away fans and praised the players' hunger during the win at Hull City.",
     "from": [
      {
       "title": "Daniel Farke pleased to see Leeds United's hunger against 'complicated' Hull City",
@@ -6583,6 +6583,17 @@
       "title": "Farke explains why he's 'so proud' of away fans after 5-0 rout of Hull City",
       "url": "https://www.leedsunited.com/en/news/farke-explains-why-hes-so-proud-of-away-fans-after-5-0-rout-of-hull-city",
       "source": "Leeds United (official)"
+     }
+    ]
+   },
+   {
+    "topic": "Other",
+    "text": "Nico Elvedi scored a header from a corner during the match at the MKM Stadium.",
+    "from": [
+     {
+      "title": "‘Ain't nobody like...’ - Muharemovic sends message to Leeds teammate after dominant win vs Hull",
+      "url": "https://motleedsnews.com/match/tarik-muharemovic-sends-nico-elvedi-message-after-leeds-united-win-vs-hull-city",
+      "source": "MOT Leeds News"
      }
     ]
    }
