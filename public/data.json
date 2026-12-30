@@ -651,7 +651,7 @@
   }
  ],
  "moves": [],
- "updated": "2026-12-29T23:42:20.126Z",
+ "updated": "2026-12-30T00:42:20.416Z",
  "seeded": false,
  "players": [
   {
@@ -687,7 +687,7 @@
      "Repeated on 5 days over 9 days"
     ]
    },
-   "heat": 1.31,
+   "heat": 1.3,
    "trend": "steady",
    "days": [
     0,
@@ -787,7 +787,7 @@
      "2 original sources, strongest: Leicestershire Live"
     ]
    },
-   "heat": 1.06,
+   "heat": 1.05,
    "trend": "new",
    "days": [
     0,
@@ -856,7 +856,7 @@
      "2 original sources, strongest: Sports Mole"
     ]
    },
-   "heat": 0.89,
+   "heat": 0.88,
    "trend": "new",
    "days": [
     0,
@@ -925,7 +925,7 @@
      "Only opinion or pundit talk, so scored low"
     ]
    },
-   "heat": 0.79,
+   "heat": 0.78,
    "trend": "hotter",
    "days": [
     0,
@@ -1473,7 +1473,7 @@
      "1 original source, strongest: TEAMtalk"
     ]
    },
-   "heat": 0.35,
+   "heat": 0.34,
    "trend": "colder",
    "days": [
     0,
@@ -1544,7 +1544,7 @@
      "Repeated on 3 days over 25 days"
     ]
    },
-   "heat": 0.34,
+   "heat": 0.33,
    "trend": "colder",
    "days": [
     0,
@@ -1620,7 +1620,7 @@
      "Someone involved has denied or played it down"
     ]
    },
-   "heat": 0.26,
+   "heat": 0.25,
    "trend": "colder",
    "days": [
     0,
@@ -2062,7 +2062,7 @@
      "1 original source, strongest: MOT Leeds News"
     ]
    },
-   "heat": 0.12,
+   "heat": 0.11,
    "trend": "colder",
    "days": [
     0,
@@ -2348,6 +2348,14 @@
   }
  ],
  "news": [
+  {
+   "title": "The Match Ball: Hull City 0-5 Leeds United",
+   "url": "https://thesquareball.net/leeds-united/the-match-ball-hull-city-0-5-leeds-united-29th-december-2026/",
+   "source": "The Square Ball",
+   "origin": "The Square Ball",
+   "date": "2026-12-29T23:40:00.000Z",
+   "category": "Matches"
+  },
   {
    "title": "Gulf in Hull City and Leeds United player ratings reflect one-sided game",
    "url": "https://www.yorkshirepost.co.uk/sport/football/leeds-united/gulf-in-hull-city-and-leeds-united-player-ratings-reflect-one-sided-game-9531563",
@@ -3545,14 +3553,6 @@
    "category": "Matches"
   },
   {
-   "title": "Full-time report as Leeds United lose festive fixture at Aston Villa",
-   "url": "https://www.leedsunited.com/en/news/full-time-report-as-leeds-united-lose-festive-fixture-at-aston-villa",
-   "source": "Leeds United (official)",
-   "origin": "Leeds United (official)",
-   "date": "2026-12-26T12:00:00.000Z",
-   "category": "Matches"
-  },
-  {
    "title": "Leeds United 27-28 Home Kit Info Leaked",
    "url": "https://www.footyheadlines.com/1041303232/leeds-united-27-28-home-kit-info-leaked.html",
    "source": "Footy Headlines",
@@ -3586,8 +3586,8 @@
    "reliability": 1,
    "auto": true,
    "status": "ok",
-   "count": 9,
-   "lastOk": "2026-12-29T23:42:20.126Z",
+   "count": 3,
+   "lastOk": "2026-12-30T00:42:20.416Z",
    "rating": 1,
    "change": 0,
    "judged": 0,
@@ -3602,7 +3602,7 @@
    "auto": true,
    "status": "ok",
    "count": 19,
-   "lastOk": "2026-12-29T23:42:20.126Z",
+   "lastOk": "2026-12-30T00:42:20.416Z",
    "rating": 0.85,
    "change": 0,
    "judged": 0,
@@ -3617,7 +3617,7 @@
    "auto": true,
    "status": "ok",
    "count": 15,
-   "lastOk": "2026-12-29T23:42:20.126Z",
+   "lastOk": "2026-12-30T00:42:20.416Z",
    "rating": 0.75,
    "change": 0,
    "judged": 0,
@@ -3632,7 +3632,7 @@
    "auto": true,
    "status": "ok",
    "count": 10,
-   "lastOk": "2026-12-29T23:42:20.126Z",
+   "lastOk": "2026-12-30T00:42:20.416Z",
    "rating": 0.5,
    "change": 0,
    "judged": 0,
@@ -3647,7 +3647,7 @@
    "auto": true,
    "status": "ok",
    "count": 74,
-   "lastOk": "2026-12-29T23:42:20.126Z",
+   "lastOk": "2026-12-30T00:42:20.416Z",
    "rating": 0.24999999999999997,
    "change": -5,
    "judged": 0,
@@ -3665,7 +3665,7 @@
    "auto": true,
    "status": "ok",
    "count": 132,
-   "lastOk": "2026-12-29T23:42:20.126Z",
+   "lastOk": "2026-12-30T00:42:20.416Z",
    "rating": 0.35,
    "change": 0,
    "judged": 0,
@@ -3680,7 +3680,7 @@
    "auto": true,
    "status": "ok",
    "count": 20,
-   "lastOk": "2026-12-29T23:42:20.126Z",
+   "lastOk": "2026-12-30T00:42:20.416Z",
    "rating": 0.9,
    "change": 0,
    "judged": 0,
@@ -3695,7 +3695,7 @@
    "auto": true,
    "status": "ok",
    "count": 9,
-   "lastOk": "2026-12-29T23:42:20.126Z",
+   "lastOk": "2026-12-30T00:42:20.416Z",
    "rating": 0.88,
    "change": 0,
    "judged": 0,
@@ -3710,7 +3710,7 @@
    "auto": true,
    "status": "ok",
    "count": 20,
-   "lastOk": "2026-12-29T23:42:20.126Z",
+   "lastOk": "2026-12-30T00:42:20.416Z",
    "rating": 0.85,
    "change": 0,
    "judged": 0,
@@ -3725,7 +3725,7 @@
    "auto": true,
    "status": "ok",
    "count": 25,
-   "lastOk": "2026-12-29T23:42:20.126Z",
+   "lastOk": "2026-12-30T00:42:20.416Z",
    "rating": 0.6,
    "change": 0,
    "judged": 0,
@@ -3740,7 +3740,7 @@
    "auto": true,
    "status": "ok",
    "count": 100,
-   "lastOk": "2026-12-29T23:42:20.126Z",
+   "lastOk": "2026-12-30T00:42:20.416Z",
    "rating": 0.9,
    "change": 0,
    "judged": 0,
@@ -3755,7 +3755,7 @@
    "auto": true,
    "status": "ok",
    "count": 6,
-   "lastOk": "2026-12-29T23:42:20.126Z",
+   "lastOk": "2026-12-30T00:42:20.416Z",
    "rating": 0.85,
    "change": 0,
    "judged": 0,
@@ -3770,7 +3770,7 @@
    "auto": true,
    "status": "ok",
    "count": 24,
-   "lastOk": "2026-12-29T23:42:20.126Z",
+   "lastOk": "2026-12-30T00:42:20.416Z",
    "rating": 0.9,
    "change": 0,
    "judged": 0,
@@ -3785,7 +3785,7 @@
    "auto": true,
    "status": "ok",
    "count": 10,
-   "lastOk": "2026-12-29T23:42:20.126Z",
+   "lastOk": "2026-12-30T00:42:20.416Z",
    "rating": 0.7,
    "change": 0,
    "judged": 0,
@@ -3800,7 +3800,7 @@
    "auto": true,
    "status": "ok",
    "count": 10,
-   "lastOk": "2026-12-29T23:42:20.126Z",
+   "lastOk": "2026-12-30T00:42:20.416Z",
    "rating": 0.8,
    "change": 0,
    "judged": 0,
@@ -3815,7 +3815,7 @@
    "auto": true,
    "status": "ok",
    "count": 100,
-   "lastOk": "2026-12-29T23:42:20.126Z",
+   "lastOk": "2026-12-30T00:42:20.416Z",
    "rating": 0.55,
    "change": 0,
    "judged": 0,
@@ -3830,7 +3830,7 @@
    "auto": true,
    "status": "ok",
    "count": 50,
-   "lastOk": "2026-12-29T23:42:20.126Z",
+   "lastOk": "2026-12-30T00:42:20.416Z",
    "rating": 0.6,
    "change": 0,
    "judged": 0,
@@ -3845,7 +3845,7 @@
    "auto": true,
    "status": "ok",
    "count": 3,
-   "lastOk": "2026-12-29T23:42:20.126Z",
+   "lastOk": "2026-12-30T00:42:20.416Z",
    "rating": 0.75,
    "change": 0,
    "judged": 0,
@@ -3939,7 +3939,8 @@
     "tbc": false,
     "id": "2027-01-06-manchester-city",
     "tv": [
-     "Sky Sports Premier League"
+     "Sky Sports Premier League",
+     "Sky Sports Ultra HDR"
     ]
    },
    {
@@ -4377,8 +4378,8 @@
     }
    ]
   },
-  "checked": "2026-12-29T23:42:20.126Z",
-  "tvAt": "2026-12-29T17:44:32.399Z",
+  "checked": "2026-12-30T00:42:20.416Z",
+  "tvAt": "2026-12-30T00:42:20.416Z",
   "officials": {
    "referee": "Farai Hallam",
    "var": "John Brooks",
@@ -5520,7 +5521,7 @@
     ]
    }
   ],
-  "at": "2026-12-29T23:42:20.126Z",
+  "at": "2026-12-30T00:42:20.416Z",
   "week": {
    "no": 18,
    "matches": [
@@ -6146,7 +6147,7 @@
     "until": "8 January 2027"
    }
   ],
-  "at": "2026-12-29T23:42:20.126Z"
+  "at": "2026-12-30T00:42:20.416Z"
  },
  "window": {
   "name": "January 2027",

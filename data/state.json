@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T23:42:20.126Z",
+ "updated": "2026-12-30T00:42:20.416Z",
  "reports": [
   {
    "title": "Premier League transfer news: What every club plans to do in 2027 January window",
@@ -6788,6 +6788,18 @@
    "opinion": false,
    "players": [],
    "ai": 1
+  },
+  {
+   "title": "The Match Ball: Hull City 0-5 Leeds United",
+   "url": "https://thesquareball.net/leeds-united/the-match-ball-hull-city-0-5-leeds-united-29th-december-2026/",
+   "source": "The Square Ball",
+   "date": "2026-12-29T23:40:00.000Z",
+   "category": "Matches",
+   "origin": "The Square Ball",
+   "kind": "report",
+   "opinion": false,
+   "players": [],
+   "ai": 1
   }
  ],
  "players": {
@@ -7860,8 +7872,8 @@
    "reliability": 1,
    "auto": true,
    "status": "ok",
-   "count": 9,
-   "lastOk": "2026-12-29T23:42:20.126Z",
+   "count": 3,
+   "lastOk": "2026-12-30T00:42:20.416Z",
    "rating": 1,
    "change": 0,
    "judged": 0,
@@ -7876,7 +7888,7 @@
    "auto": true,
    "status": "ok",
    "count": 19,
-   "lastOk": "2026-12-29T23:42:20.126Z",
+   "lastOk": "2026-12-30T00:42:20.416Z",
    "rating": 0.85,
    "change": 0,
    "judged": 0,
@@ -7891,7 +7903,7 @@
    "auto": true,
    "status": "ok",
    "count": 15,
-   "lastOk": "2026-12-29T23:42:20.126Z",
+   "lastOk": "2026-12-30T00:42:20.416Z",
    "rating": 0.75,
    "change": 0,
    "judged": 0,
@@ -7906,7 +7918,7 @@
    "auto": true,
    "status": "ok",
    "count": 10,
-   "lastOk": "2026-12-29T23:42:20.126Z",
+   "lastOk": "2026-12-30T00:42:20.416Z",
    "rating": 0.5,
    "change": 0,
    "judged": 0,
@@ -7921,7 +7933,7 @@
    "auto": true,
    "status": "ok",
    "count": 74,
-   "lastOk": "2026-12-29T23:42:20.126Z",
+   "lastOk": "2026-12-30T00:42:20.416Z",
    "rating": 0.24999999999999997,
    "change": -5,
    "judged": 0,
@@ -7939,7 +7951,7 @@
    "auto": true,
    "status": "ok",
    "count": 132,
-   "lastOk": "2026-12-29T23:42:20.126Z",
+   "lastOk": "2026-12-30T00:42:20.416Z",
    "rating": 0.35,
    "change": 0,
    "judged": 0,
@@ -7954,7 +7966,7 @@
    "auto": true,
    "status": "ok",
    "count": 20,
-   "lastOk": "2026-12-29T23:42:20.126Z",
+   "lastOk": "2026-12-30T00:42:20.416Z",
    "rating": 0.9,
    "change": 0,
    "judged": 0,
@@ -7969,7 +7981,7 @@
    "auto": true,
    "status": "ok",
    "count": 9,
-   "lastOk": "2026-12-29T23:42:20.126Z",
+   "lastOk": "2026-12-30T00:42:20.416Z",
    "rating": 0.88,
    "change": 0,
    "judged": 0,
@@ -7984,7 +7996,7 @@
    "auto": true,
    "status": "ok",
    "count": 20,
-   "lastOk": "2026-12-29T23:42:20.126Z",
+   "lastOk": "2026-12-30T00:42:20.416Z",
    "rating": 0.85,
    "change": 0,
    "judged": 0,
@@ -7999,7 +8011,7 @@
    "auto": true,
    "status": "ok",
    "count": 25,
-   "lastOk": "2026-12-29T23:42:20.126Z",
+   "lastOk": "2026-12-30T00:42:20.416Z",
    "rating": 0.6,
    "change": 0,
    "judged": 0,
@@ -8014,7 +8026,7 @@
    "auto": true,
    "status": "ok",
    "count": 100,
-   "lastOk": "2026-12-29T23:42:20.126Z",
+   "lastOk": "2026-12-30T00:42:20.416Z",
    "rating": 0.9,
    "change": 0,
    "judged": 0,
@@ -8029,7 +8041,7 @@
    "auto": true,
    "status": "ok",
    "count": 6,
-   "lastOk": "2026-12-29T23:42:20.126Z",
+   "lastOk": "2026-12-30T00:42:20.416Z",
    "rating": 0.85,
    "change": 0,
    "judged": 0,
@@ -8044,7 +8056,7 @@
    "auto": true,
    "status": "ok",
    "count": 24,
-   "lastOk": "2026-12-29T23:42:20.126Z",
+   "lastOk": "2026-12-30T00:42:20.416Z",
    "rating": 0.9,
    "change": 0,
    "judged": 0,
@@ -8059,7 +8071,7 @@
    "auto": true,
    "status": "ok",
    "count": 10,
-   "lastOk": "2026-12-29T23:42:20.126Z",
+   "lastOk": "2026-12-30T00:42:20.416Z",
    "rating": 0.7,
    "change": 0,
    "judged": 0,
@@ -8074,7 +8086,7 @@
    "auto": true,
    "status": "ok",
    "count": 10,
-   "lastOk": "2026-12-29T23:42:20.126Z",
+   "lastOk": "2026-12-30T00:42:20.416Z",
    "rating": 0.8,
    "change": 0,
    "judged": 0,
@@ -8089,7 +8101,7 @@
    "auto": true,
    "status": "ok",
    "count": 100,
-   "lastOk": "2026-12-29T23:42:20.126Z",
+   "lastOk": "2026-12-30T00:42:20.416Z",
    "rating": 0.55,
    "change": 0,
    "judged": 0,
@@ -8104,7 +8116,7 @@
    "auto": true,
    "status": "ok",
    "count": 50,
-   "lastOk": "2026-12-29T23:42:20.126Z",
+   "lastOk": "2026-12-30T00:42:20.416Z",
    "rating": 0.6,
    "change": 0,
    "judged": 0,
@@ -8119,7 +8131,7 @@
    "auto": true,
    "status": "ok",
    "count": 3,
-   "lastOk": "2026-12-29T23:42:20.126Z",
+   "lastOk": "2026-12-30T00:42:20.416Z",
    "rating": 0.75,
    "change": 0,
    "judged": 0,
@@ -10049,7 +10061,7 @@
     "tbc": false
    }
   ],
-  "fixturesAt": 1798587740126,
+  "fixturesAt": 1798591340416,
   "lastMatch": 1798579942783,
   "next": "2027-01-01T20:00:00.000ZEverton",
   "squad": [
@@ -11293,7 +11305,7 @@
    "19": "down",
    "20": "down"
   },
-  "at": 1798587740126,
+  "at": 1798591340416,
   "fixtures": [
    {
     "week": 1,
@@ -14078,7 +14090,7 @@
     "date": "2026-12-30T20:15:00.000Z"
    }
   },
-  "oddsAt": 1798587740126,
+  "oddsAt": 1798591340416,
   "played": {
    "ARS_COV": "2026-08-21T19:00:00.000Z",
    "HUL_MUN": "2026-08-22T11:30:00.000Z",
@@ -15981,19 +15993,12 @@
     "r": "L"
    }
   ],
-  "at": 1798587740126
+  "at": 1798591340416
  },
  "rivalsFixed": true,
  "verdicts": [],
  "tv": {
   "list": [
-   {
-    "day": "2026-12-29",
-    "channels": [
-     "Sky Sports Ultra HDR",
-     "Sky Sports+"
-    ]
-   },
    {
     "day": "2027-01-01",
     "channels": [
@@ -16005,7 +16010,8 @@
    {
     "day": "2027-01-06",
     "channels": [
-     "Sky Sports Premier League"
+     "Sky Sports Premier League",
+     "Sky Sports Ultra HDR"
     ]
    },
    {
@@ -16062,7 +16068,7 @@
     ]
    }
   ],
-  "at": 1798566272399
+  "at": 1798591340416
  },
  "officials": {
   "id": "2027-01-01-everton",
@@ -16099,6 +16105,11 @@
  },
  "reader": 3,
  "lessons": [
+  {
+   "title": "The Match Ball: Hull City 0-5 Leeds United",
+   "topic": "Matches",
+   "by": "ai"
+  },
   {
    "title": "Five-star Whites finish 2026 with ruthless win over Hull City",
    "topic": "Matches",
@@ -16336,7 +16347,7 @@
     "tried": {
      "sky": 1798579942783,
      "nbc": 1798584139471,
-     "them": 1798587740126
+     "them": 1798591340416
     },
     "bbc": "https://www.bbc.co.uk/sport/football/videos/ck879wwwl4gpo"
    }
@@ -16820,6 +16831,6 @@
    "Ipswich": "UCjNwxJec96lMWgCXjEDhXgQ",
    "Hull": "UC8MRV5E-Bi5qWomGjOF0ZQg"
   },
-  "at": 1798587740126
+  "at": 1798591340416
  }
 }
