@@ -651,7 +651,7 @@
   }
  ],
  "moves": [],
- "updated": "2026-12-30T10:40:16.424Z",
+ "updated": "2026-12-30T11:40:19.550Z",
  "seeded": false,
  "players": [
   {
@@ -687,15 +687,15 @@
      "Repeated on 5 days over 9 days"
     ]
    },
-   "heat": 1.18,
+   "heat": 1.17,
    "trend": "colder",
    "days": [
     0,
     0,
     1,
     0,
-    0,
     1,
+    0,
     2,
     0,
     0,
@@ -787,7 +787,7 @@
      "2 original sources, strongest: Leicestershire Live"
     ]
    },
-   "heat": 0.95,
+   "heat": 0.94,
    "trend": "new",
    "days": [
     0,
@@ -925,7 +925,7 @@
      "Only opinion or pundit talk, so scored low"
     ]
    },
-   "heat": 0.71,
+   "heat": 0.7,
    "trend": "hotter",
    "days": [
     0,
@@ -1004,7 +1004,7 @@
      "1 original source, strongest: Sports Mole"
     ]
    },
-   "heat": 0.67,
+   "heat": 0.66,
    "trend": "new",
    "days": [
     0,
@@ -1191,13 +1191,13 @@
    "heat": 0.4,
    "trend": "colder",
    "days": [
+    0,
+    0,
     1,
     0,
+    0,
     1,
-    0,
-    0,
-    0,
-    2,
+    1,
     0,
     0,
     0,
@@ -1341,7 +1341,7 @@
      "3 original sources, strongest: Daily Mail"
     ]
    },
-   "heat": 0.32,
+   "heat": 0.31,
    "trend": "colder",
    "days": [
     0,
@@ -2297,6 +2297,54 @@
    "source": "Leeds United (official)",
    "origin": "Leeds United (official)",
    "date": "2026-12-30T12:00:00.000Z",
+   "category": "Matches"
+  },
+  {
+   "title": "Nico Elvedi on 'very special' first Leeds United goal",
+   "url": "https://www.leedsunited.com/en/news/nico-elvedi-on-very-special-first-leeds-united-goal",
+   "source": "Leeds United (official)",
+   "origin": "Leeds United (official)",
+   "date": "2026-12-30T12:00:00.000Z",
+   "category": "Players"
+  },
+  {
+   "title": "Perfect balance, contrasting approaches and a send-off to remember - Graham Smyth's Hull Verdict",
+   "url": "https://www.leedsunited.com/en/news/perfect-balance-contrasting-approaches-and-a-send-off-to-remember-graham-smyths-hull-verdict",
+   "source": "Leeds United (official)",
+   "origin": "Leeds United (official)",
+   "date": "2026-12-30T12:00:00.000Z",
+   "category": "Matches"
+  },
+  {
+   "title": "Where bookies think Leeds United will finish in new predicted final Premier League table after Hull City romp",
+   "url": "https://www.yorkshireeveningpost.co.uk/sport/football/leeds-united/leeds-united-hull-city-9531508",
+   "source": "Yorkshire Evening Post",
+   "origin": "Yorkshire Evening Post",
+   "date": "2026-12-30T11:30:48.000Z",
+   "category": "Matches"
+  },
+  {
+   "title": "Anton Stach’s amazing praise with fitness update, admission and Leeds United new year hope",
+   "url": "https://www.yorkshireeveningpost.co.uk/sport/football/leeds-united/leeds-united-anton-stach-hull-city-premier-league-9531937",
+   "source": "Yorkshire Evening Post",
+   "origin": "Yorkshire Evening Post",
+   "date": "2026-12-30T10:54:19.000Z",
+   "category": "Injuries and team news"
+  },
+  {
+   "title": "‘We can dream big’ - Nico Elvedi makes ambition statement after ‘special moment’ vs Hull",
+   "url": "https://www.leeds-live.co.uk/sport/leeds-united/we-can-dream-big-nico-35117530",
+   "source": "Leeds Live",
+   "origin": "Leeds Live",
+   "date": "2026-12-30T10:51:27.000Z",
+   "category": "Players"
+  },
+  {
+   "title": "‘Very special’ moment for Leeds United star as dominant Hull City gameplan works to perfection",
+   "url": "https://www.yorkshireeveningpost.co.uk/sport/football/leeds-united/leeds-united-hull-city-nico-elvedi-9531871",
+   "source": "Yorkshire Evening Post",
+   "origin": "Yorkshire Evening Post",
+   "date": "2026-12-30T10:40:07.000Z",
    "category": "Matches"
   },
   {
@@ -3448,54 +3496,6 @@
    "category": "Matches"
   },
   {
-   "title": "Daniel Farke admission on Leeds United defeat to Aston Villa with Ilia Gruev own goal take and reality",
-   "url": "https://www.yorkshireeveningpost.co.uk/sport/football/leeds-united/leeds-united-daniel-farke-aston-villa-ilia-gruev-9527478",
-   "source": "Yorkshire Evening Post",
-   "origin": "Yorkshire Evening Post",
-   "date": "2026-12-26T15:49:03.000Z",
-   "category": "Matches"
-  },
-  {
-   "title": "‘Wow’ - TNT Sports pundit amazed at what Leeds player so nearly pulled off vs Aston Villa",
-   "url": "https://motleedsnews.com/match/noah-okafor-causes-amazement-with-so-nearly-moment-in-leeds-loss-vs-aston-villa-wow",
-   "source": "MOT Leeds News",
-   "origin": "MOT Leeds News",
-   "date": "2026-12-26T15:40:00.000Z",
-   "category": "Matches"
-  },
-  {
-   "title": "Aston Villa 2-0 Leeds United: Unai Emery claims side 'lacking confidence' despite extending Premier League run to 13 games",
-   "url": "https://www.sportsmole.co.uk/football/aston-villa/news/emery-claims-villa-lacking-confidence-despite-dominant-leeds-win_611839.html",
-   "source": "Sports Mole",
-   "origin": "Sports Mole",
-   "date": "2026-12-26T15:21:08.000Z",
-   "category": "Matches"
-  },
-  {
-   "title": "Leeds latest: Ampadu return 'big bonus' as Farke predicts spicy Hull clash",
-   "url": "https://www.skysports.com/football/live-blog/11715/13353569/leeds-united-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
-   "source": "Sky Sports",
-   "origin": "Sky Sports",
-   "date": "2026-12-26T15:11:00.000Z",
-   "category": "Injuries and team news"
-  },
-  {
-   "title": "Aston Villa 2-0 Leeds United: Premier League – as it happened",
-   "url": "https://www.theguardian.com/football/live/2026/dec/26/aston-villa-v-leeds-united-premier-league-live",
-   "source": "The Guardian",
-   "origin": "The Guardian",
-   "date": "2026-12-26T14:50:09.000Z",
-   "category": "Matches"
-  },
-  {
-   "title": "Glenn Hoddle uses bizarre excuse for Leeds player after 'catastrophic' moment vs Aston Villa",
-   "url": "https://motleedsnews.com/match/how-glenn-hoddle-defended-ilia-gruev-with-bizarre-excuse-after-catastrophic-leeds-error-vs-aston-villa",
-   "source": "MOT Leeds News",
-   "origin": "MOT Leeds News",
-   "date": "2026-12-26T14:50:00.000Z",
-   "category": "Matches"
-  },
-  {
    "title": "Leeds United 27-28 Home Kit Info Leaked",
    "url": "https://www.footyheadlines.com/1041303232/leeds-united-27-28-home-kit-info-leaked.html",
    "source": "Footy Headlines",
@@ -3529,8 +3529,8 @@
    "reliability": 1,
    "auto": true,
    "status": "ok",
-   "count": 3,
-   "lastOk": "2026-12-30T10:40:16.424Z",
+   "count": 5,
+   "lastOk": "2026-12-30T11:40:19.550Z",
    "rating": 1,
    "change": 0,
    "judged": 0,
@@ -3545,7 +3545,7 @@
    "auto": true,
    "status": "ok",
    "count": 19,
-   "lastOk": "2026-12-30T10:40:16.424Z",
+   "lastOk": "2026-12-30T11:40:19.550Z",
    "rating": 0.85,
    "change": 0,
    "judged": 0,
@@ -3560,7 +3560,7 @@
    "auto": true,
    "status": "ok",
    "count": 15,
-   "lastOk": "2026-12-30T10:40:16.424Z",
+   "lastOk": "2026-12-30T11:40:19.550Z",
    "rating": 0.75,
    "change": 0,
    "judged": 0,
@@ -3575,7 +3575,7 @@
    "auto": true,
    "status": "ok",
    "count": 10,
-   "lastOk": "2026-12-30T10:40:16.424Z",
+   "lastOk": "2026-12-30T11:40:19.550Z",
    "rating": 0.5,
    "change": 0,
    "judged": 0,
@@ -3590,7 +3590,7 @@
    "auto": true,
    "status": "ok",
    "count": 73,
-   "lastOk": "2026-12-30T10:40:16.424Z",
+   "lastOk": "2026-12-30T11:40:19.550Z",
    "rating": 0.24999999999999997,
    "change": -5,
    "judged": 0,
@@ -3607,8 +3607,8 @@
    "reliability": 0.35,
    "auto": true,
    "status": "ok",
-   "count": 129,
-   "lastOk": "2026-12-30T10:40:16.424Z",
+   "count": 126,
+   "lastOk": "2026-12-30T11:40:19.550Z",
    "rating": 0.35,
    "change": 0,
    "judged": 0,
@@ -3622,8 +3622,8 @@
    "reliability": 0.9,
    "auto": true,
    "status": "ok",
-   "count": 21,
-   "lastOk": "2026-12-30T10:40:16.424Z",
+   "count": 20,
+   "lastOk": "2026-12-30T11:40:19.550Z",
    "rating": 0.9,
    "change": 0,
    "judged": 0,
@@ -3637,8 +3637,8 @@
    "reliability": 0.88,
    "auto": true,
    "status": "ok",
-   "count": 9,
-   "lastOk": "2026-12-30T10:40:16.424Z",
+   "count": 12,
+   "lastOk": "2026-12-30T11:40:19.550Z",
    "rating": 0.88,
    "change": 0,
    "judged": 0,
@@ -3653,7 +3653,7 @@
    "auto": true,
    "status": "ok",
    "count": 20,
-   "lastOk": "2026-12-30T10:40:16.424Z",
+   "lastOk": "2026-12-30T11:40:19.550Z",
    "rating": 0.85,
    "change": 0,
    "judged": 0,
@@ -3668,7 +3668,7 @@
    "auto": true,
    "status": "ok",
    "count": 25,
-   "lastOk": "2026-12-30T10:40:16.424Z",
+   "lastOk": "2026-12-30T11:40:19.550Z",
    "rating": 0.6,
    "change": 0,
    "judged": 0,
@@ -3683,7 +3683,7 @@
    "auto": true,
    "status": "ok",
    "count": 100,
-   "lastOk": "2026-12-30T10:40:16.424Z",
+   "lastOk": "2026-12-30T11:40:19.550Z",
    "rating": 0.9,
    "change": 0,
    "judged": 0,
@@ -3698,7 +3698,7 @@
    "auto": true,
    "status": "ok",
    "count": 4,
-   "lastOk": "2026-12-30T10:40:16.424Z",
+   "lastOk": "2026-12-30T11:40:19.550Z",
    "rating": 0.85,
    "change": 0,
    "judged": 0,
@@ -3713,7 +3713,7 @@
    "auto": true,
    "status": "ok",
    "count": 24,
-   "lastOk": "2026-12-30T10:40:16.424Z",
+   "lastOk": "2026-12-30T11:40:19.550Z",
    "rating": 0.9,
    "change": 0,
    "judged": 0,
@@ -3728,7 +3728,7 @@
    "auto": true,
    "status": "ok",
    "count": 10,
-   "lastOk": "2026-12-30T10:40:16.424Z",
+   "lastOk": "2026-12-30T11:40:19.550Z",
    "rating": 0.7,
    "change": 0,
    "judged": 0,
@@ -3743,7 +3743,7 @@
    "auto": true,
    "status": "ok",
    "count": 10,
-   "lastOk": "2026-12-30T10:40:16.424Z",
+   "lastOk": "2026-12-30T11:40:19.550Z",
    "rating": 0.8,
    "change": 0,
    "judged": 0,
@@ -3758,7 +3758,7 @@
    "auto": true,
    "status": "ok",
    "count": 100,
-   "lastOk": "2026-12-30T10:40:16.424Z",
+   "lastOk": "2026-12-30T11:40:19.550Z",
    "rating": 0.55,
    "change": 0,
    "judged": 0,
@@ -3773,7 +3773,7 @@
    "auto": true,
    "status": "ok",
    "count": 50,
-   "lastOk": "2026-12-30T10:40:16.424Z",
+   "lastOk": "2026-12-30T11:40:19.550Z",
    "rating": 0.6,
    "change": 0,
    "judged": 0,
@@ -3788,7 +3788,7 @@
    "auto": true,
    "status": "ok",
    "count": 3,
-   "lastOk": "2026-12-30T10:40:16.424Z",
+   "lastOk": "2026-12-30T11:40:19.550Z",
    "rating": 0.75,
    "change": 0,
    "judged": 0,
@@ -4321,7 +4321,7 @@
     }
    ]
   },
-  "checked": "2026-12-30T10:40:16.424Z",
+  "checked": "2026-12-30T11:40:19.550Z",
   "tvAt": "2026-12-30T07:42:19.200Z",
   "officials": {
    "referee": "Farai Hallam",
@@ -5464,7 +5464,7 @@
     ]
    }
   ],
-  "at": "2026-12-30T10:40:16.424Z",
+  "at": "2026-12-30T11:40:19.550Z",
   "week": {
    "no": 18,
    "matches": [
@@ -6090,7 +6090,7 @@
     "until": "8 January 2027"
    }
   ],
-  "at": "2026-12-30T10:40:16.424Z"
+  "at": "2026-12-30T11:40:19.550Z"
  },
  "window": {
   "name": "January 2027",
@@ -6505,32 +6505,53 @@
   ]
  },
  "brief": {
-  "at": "2026-12-30T10:40:24.416Z",
+  "at": "2026-12-30T11:40:30.607Z",
   "overall": null,
   "points": [
    {
     "topic": "Other",
-    "text": "The club's fan shop is set to shut with a message stating it is closed for good.",
+    "text": "Nico Elvedi reflected on his special first goal for the club during the victory against Hull City.",
     "from": [
      {
-      "title": "Leeds United fan shop to shut with 'closed for good' message issued",
-      "url": "https://www.leeds-live.co.uk/best-in-leeds/whats-on-news/leeds-united-fan-shop-shut-35113222",
+      "title": "Nico Elvedi on 'very special' first Leeds United goal",
+      "url": "https://www.leedsunited.com/en/news/nico-elvedi-on-very-special-first-leeds-united-goal",
+      "source": "Leeds United (official)"
+     },
+     {
+      "title": "‘We can dream big’ - Nico Elvedi makes ambition statement after ‘special moment’ vs Hull",
+      "url": "https://www.leeds-live.co.uk/sport/leeds-united/we-can-dream-big-nico-35117530",
       "source": "Leeds Live"
+     },
+     {
+      "title": "‘Ain't nobody like...’ - Muharemovic sends message to Leeds teammate after dominant win vs Hull",
+      "url": "https://motleedsnews.com/match/tarik-muharemovic-sends-nico-elvedi-message-after-leeds-united-win-vs-hull-city",
+      "source": "MOT Leeds News"
      }
     ]
    },
    {
     "topic": "Other",
-    "text": "Legend Ian Harte is auctioning off shirts from the club's historic Champions League campaign.",
+    "text": "Dominic Calvert-Lewin opened the scoring from the penalty spot in the win over Hull City.",
     "from": [
      {
-      "title": "Leeds United legend Ian Harte auctioning shirts from club's historic Champions League run",
-      "url": "https://www.leeds-live.co.uk/best-in-leeds/whats-on-news/leeds-united-legend-ian-harte-35114053",
-      "source": "Leeds Live"
+      "title": "'Astonishing' - Cundy amazed by what's happened to DCL at Leeds, O'Hara thinks it's 'unbelievable'",
+      "url": "https://motleedsnews.com/match/jason-cundy-astonished-by-whats-happened-to-dominic-calvert-lewin-at-leeds-ohara-thinks-its-unbelievable",
+      "source": "MOT Leeds News"
+     }
+    ]
+   },
+   {
+    "topic": "Other",
+    "text": "Anton Stach scored twice late in the match against Hull City.",
+    "from": [
+     {
+      "title": "'Astonishing' - Cundy amazed by what's happened to DCL at Leeds, O'Hara thinks it's 'unbelievable'",
+      "url": "https://motleedsnews.com/match/jason-cundy-astonished-by-whats-happened-to-dominic-calvert-lewin-at-leeds-ohara-thinks-its-unbelievable",
+      "source": "MOT Leeds News"
      }
     ]
    }
   ],
-  "stories": 21
+  "stories": 16
  }
 }
