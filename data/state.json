@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T13:40:18.077Z",
+ "updated": "2026-12-30T14:40:19.288Z",
  "reports": [
   {
    "title": "Premier League transfer news: What every club plans to do in 2027 January window",
@@ -7153,6 +7153,42 @@
    "kind": "report",
    "opinion": false,
    "players": []
+  },
+  {
+   "title": "Hull City 0-5 Leeds United: Claws Out",
+   "url": "https://thesquareball.net/leeds-united/hull-city-0-5-leeds-united-claws-out/",
+   "source": "The Square Ball",
+   "date": "2026-12-30T13:58:40.000Z",
+   "category": "Matches",
+   "origin": "The Square Ball",
+   "kind": "report",
+   "opinion": false,
+   "players": [],
+   "ai": 1
+  },
+  {
+   "title": "Alex Crook shares ‘hot take’ on Leeds ace for 2027, talkSPORT host agrees",
+   "url": "https://motleedsnews.com/match/alex-crook-shares-hot-take-on-leeds-ace-james-trafford-sam-matterface-agrees",
+   "source": "MOT Leeds News",
+   "date": "2026-12-30T12:30:00.000Z",
+   "category": "Players",
+   "origin": "MOT Leeds News",
+   "kind": "report",
+   "opinion": false,
+   "players": [],
+   "ai": 1
+  },
+  {
+   "title": "Matterface fires back at Agbonlahor's DCL comments, he thinks he's anti-Leeds",
+   "url": "https://motleedsnews.com/match/sam-matterface-fires-back-at-gabby-agbonlahor-over-calvert-lewin-comments-he-thinks-hes-anti-leeds",
+   "source": "MOT Leeds News",
+   "date": "2026-12-30T11:30:00.000Z",
+   "category": "Players",
+   "unsure": false,
+   "origin": "MOT Leeds News",
+   "kind": "report",
+   "opinion": false,
+   "players": []
   }
  ],
  "players": {
@@ -8225,7 +8261,7 @@
    "auto": true,
    "status": "ok",
    "count": 3,
-   "lastOk": "2026-12-30T13:40:18.077Z",
+   "lastOk": "2026-12-30T14:40:19.288Z",
    "rating": 1,
    "change": 0,
    "judged": 0,
@@ -8240,7 +8276,7 @@
    "auto": true,
    "status": "ok",
    "count": 19,
-   "lastOk": "2026-12-30T13:40:18.077Z",
+   "lastOk": "2026-12-30T14:40:19.288Z",
    "rating": 0.85,
    "change": 0,
    "judged": 0,
@@ -8255,7 +8291,7 @@
    "auto": true,
    "status": "ok",
    "count": 15,
-   "lastOk": "2026-12-30T13:40:18.077Z",
+   "lastOk": "2026-12-30T14:40:19.288Z",
    "rating": 0.75,
    "change": 0,
    "judged": 0,
@@ -8270,7 +8306,7 @@
    "auto": true,
    "status": "ok",
    "count": 10,
-   "lastOk": "2026-12-30T13:40:18.077Z",
+   "lastOk": "2026-12-30T14:40:19.288Z",
    "rating": 0.5,
    "change": 0,
    "judged": 0,
@@ -8284,8 +8320,8 @@
    "reliability": 0.3,
    "auto": true,
    "status": "ok",
-   "count": 72,
-   "lastOk": "2026-12-30T13:40:18.077Z",
+   "count": 69,
+   "lastOk": "2026-12-30T14:40:19.288Z",
    "rating": 0.24999999999999997,
    "change": -5,
    "judged": 0,
@@ -8302,8 +8338,8 @@
    "reliability": 0.35,
    "auto": true,
    "status": "ok",
-   "count": 128,
-   "lastOk": "2026-12-30T13:40:18.077Z",
+   "count": 129,
+   "lastOk": "2026-12-30T14:40:19.288Z",
    "rating": 0.35,
    "change": 0,
    "judged": 0,
@@ -8318,7 +8354,7 @@
    "auto": true,
    "status": "ok",
    "count": 20,
-   "lastOk": "2026-12-30T13:40:18.077Z",
+   "lastOk": "2026-12-30T14:40:19.288Z",
    "rating": 0.9,
    "change": 0,
    "judged": 0,
@@ -8333,7 +8369,7 @@
    "auto": true,
    "status": "ok",
    "count": 10,
-   "lastOk": "2026-12-30T13:40:18.077Z",
+   "lastOk": "2026-12-30T14:40:19.288Z",
    "rating": 0.88,
    "change": 0,
    "judged": 0,
@@ -8348,7 +8384,7 @@
    "auto": true,
    "status": "ok",
    "count": 20,
-   "lastOk": "2026-12-30T13:40:18.077Z",
+   "lastOk": "2026-12-30T14:40:19.288Z",
    "rating": 0.85,
    "change": 0,
    "judged": 0,
@@ -8363,7 +8399,7 @@
    "auto": true,
    "status": "ok",
    "count": 25,
-   "lastOk": "2026-12-30T13:40:18.077Z",
+   "lastOk": "2026-12-30T14:40:19.288Z",
    "rating": 0.6,
    "change": 0,
    "judged": 0,
@@ -8378,7 +8414,7 @@
    "auto": true,
    "status": "ok",
    "count": 100,
-   "lastOk": "2026-12-30T13:40:18.077Z",
+   "lastOk": "2026-12-30T14:40:19.288Z",
    "rating": 0.9,
    "change": 0,
    "judged": 0,
@@ -8393,7 +8429,7 @@
    "auto": true,
    "status": "ok",
    "count": 4,
-   "lastOk": "2026-12-30T13:40:18.077Z",
+   "lastOk": "2026-12-30T14:40:19.288Z",
    "rating": 0.85,
    "change": 0,
    "judged": 0,
@@ -8408,7 +8444,7 @@
    "auto": true,
    "status": "ok",
    "count": 24,
-   "lastOk": "2026-12-30T13:40:18.077Z",
+   "lastOk": "2026-12-30T14:40:19.288Z",
    "rating": 0.9,
    "change": 0,
    "judged": 0,
@@ -8423,7 +8459,7 @@
    "auto": true,
    "status": "ok",
    "count": 10,
-   "lastOk": "2026-12-30T13:40:18.077Z",
+   "lastOk": "2026-12-30T14:40:19.288Z",
    "rating": 0.7,
    "change": 0,
    "judged": 0,
@@ -8438,7 +8474,7 @@
    "auto": true,
    "status": "ok",
    "count": 10,
-   "lastOk": "2026-12-30T13:40:18.077Z",
+   "lastOk": "2026-12-30T14:40:19.288Z",
    "rating": 0.8,
    "change": 0,
    "judged": 0,
@@ -8453,7 +8489,7 @@
    "auto": true,
    "status": "ok",
    "count": 100,
-   "lastOk": "2026-12-30T13:40:18.077Z",
+   "lastOk": "2026-12-30T14:40:19.288Z",
    "rating": 0.55,
    "change": 0,
    "judged": 0,
@@ -8468,7 +8504,7 @@
    "auto": true,
    "status": "ok",
    "count": 50,
-   "lastOk": "2026-12-30T13:40:18.077Z",
+   "lastOk": "2026-12-30T14:40:19.288Z",
    "rating": 0.6,
    "change": 0,
    "judged": 0,
@@ -8483,7 +8519,7 @@
    "auto": true,
    "status": "ok",
    "count": 3,
-   "lastOk": "2026-12-30T13:40:18.077Z",
+   "lastOk": "2026-12-30T14:40:19.288Z",
    "rating": 0.75,
    "change": 0,
    "judged": 0,
@@ -10442,7 +10478,7 @@
     "tbc": false
    }
   ],
-  "fixturesAt": 1798638018077,
+  "fixturesAt": 1798641619288,
   "lastMatch": 1798579942783,
   "next": "2027-01-01T20:00:00.000ZEverton",
   "squad": [
@@ -10929,13 +10965,46 @@
   }
  },
  "brief": {
-  "key": "v10|Tottenham transfer news: Spurs 'plan to accept' offers for out-of-favour player this January|Man Utd, Tottenham 'closely monitoring' Leeds United-linked attacker ahead of January transfer window|Leeds United transfer news: Whites join Sunderland, Crystal Palace in striker hunt?|Chelsea ramp up interest in 18-year-old Oxford winger Mo Missanga ahead of potential £1million deal - with Arsenal and Leeds circling too|Nico Elvedi on 'very special' first Leeds United goal|Chef loved by Leeds United stars opens new restaurant|‘We can dream big’ - Nico Elvedi makes ambition statement after ‘special moment’ vs Hull|‘Ain't nobody like...’ - Muharemovic sends message to Leeds teammate after dominant win vs Hull|Leeds United fan speaks in 'roars' after losing Hull City bet|'Astonishing' - Cundy amazed by what's happened to DCL at Leeds, O'Hara thinks it's 'unbelievable'|'Passports out for Farke' - why Leeds fans are dreaming of Europe|Joe Gelhardt reveals how Leeds made his dreams come true ahead of Hull reunion|Luke Humphries makes 'Cheeky' gesture to anti-Leeds chants at PDC World Darts Championship|Oxford United next manager: Ex-Sheffield United, Hull City and Leeds United men among early favourites|Leeds United legend Ian Harte auctioning shirts from club's historic Champions League run|Daniel Farke on Leeds United January transfer window and squad stance with Tottenham man answer|Ethan Ampadu assesses Hull City's start to the season and Leeds mentality|Leeds star reveals what he needs to get ‘better at’ ahead of return to team vs Hull tonight|Farke explains why he's 'so proud' of away fans after 5-0 rout of Hull City|James Justin on how 'best game plan of the season' led to Hull City win|Leeds United fan shop to shut with 'closed for good' message issued|'What a tool' - Deeney slams PL manager's comments in 'Unbelievable' admission on Leeds ace|Jamie Redknapp gives 'Nightmare' verdict after Becky Ives annoyed by what she has to say about Leeds|ETHAN AMPADU INTERVIEW: Leeds United's inspirational captain on being his own harshest critic, upholding standards at Thorp Arch, why he got 'a bit too drunk' at their promotion parade - and his dream to emulate Billy Bremner",
-  "at": "2026-12-30T13:40:28.869Z",
+  "key": "v10|Tottenham transfer news: Spurs 'plan to accept' offers for out-of-favour player this January|Man Utd, Tottenham 'closely monitoring' Leeds United-linked attacker ahead of January transfer window|Leeds United transfer news: Whites join Sunderland, Crystal Palace in striker hunt?|Chelsea ramp up interest in 18-year-old Oxford winger Mo Missanga ahead of potential £1million deal - with Arsenal and Leeds circling too|Alex Crook shares ‘hot take’ on Leeds ace for 2027, talkSPORT host agrees|Nico Elvedi on 'very special' first Leeds United goal|Chef loved by Leeds United stars opens new restaurant|Matterface fires back at Agbonlahor's DCL comments, he thinks he's anti-Leeds|‘We can dream big’ - Nico Elvedi makes ambition statement after ‘special moment’ vs Hull|‘Ain't nobody like...’ - Muharemovic sends message to Leeds teammate after dominant win vs Hull|Leeds United fan speaks in 'roars' after losing Hull City bet|'Astonishing' - Cundy amazed by what's happened to DCL at Leeds, O'Hara thinks it's 'unbelievable'|'Passports out for Farke' - why Leeds fans are dreaming of Europe|Joe Gelhardt reveals how Leeds made his dreams come true ahead of Hull reunion|Luke Humphries makes 'Cheeky' gesture to anti-Leeds chants at PDC World Darts Championship|Oxford United next manager: Ex-Sheffield United, Hull City and Leeds United men among early favourites",
+  "at": "2026-12-30T14:40:43.746Z",
   "overall": null,
   "points": [
    {
     "topic": "Transfers",
-    "text": "Chelsea, Arsenal, and Leeds United are reportedly interested in 18-year-old winger Mo Missanga.",
+    "text": "Reports suggest Leeds United, Manchester United, and Crystal Palace are all interested in signing midfielder Conor Gallagher from Tottenham Hotspur.",
+    "from": [
+     {
+      "title": "Tottenham transfer news: Spurs 'plan to accept' offers for out-of-favour player this January",
+      "url": "https://www.sportsmole.co.uk/football/spurs/transfer-talk/news/spurs-plan-to-accept-offers-for-midfield-outcast-in-january-window_612082.html",
+      "source": "Sports Mole"
+     }
+    ]
+   },
+   {
+    "topic": "Transfers",
+    "text": "Leeds United, Manchester United, and Tottenham are reportedly eyeing a move for Celtic attacker Camilo Duran.",
+    "from": [
+     {
+      "title": "Man Utd, Tottenham 'closely monitoring' Leeds United-linked attacker ahead of January transfer window",
+      "url": "https://www.sportsmole.co.uk/football/celtic/transfer-talk/news/man-utd-tottenham-monitoring-leeds-linked-attacker-ahead-of-january-window_612080.html",
+      "source": "Sports Mole"
+     }
+    ]
+   },
+   {
+    "topic": "Transfers",
+    "text": "Leeds United, Sunderland, and Crystal Palace are reportedly interested in signing Cardiff City player Jack Moylan this January.",
+    "from": [
+     {
+      "title": "Leeds United transfer news: Whites join Sunderland, Crystal Palace in striker hunt?",
+      "url": "https://www.sportsmole.co.uk/football/leeds-united/transfer-talk/news/which-three-pl-clubs-are-chasing-cardiff-star-moylan_612056.html",
+      "source": "Sports Mole"
+     }
+    ]
+   },
+   {
+    "topic": "Transfers",
+    "text": "Chelsea, Arsenal, and Leeds United are reportedly interested in Oxford winger Mo Missanga.",
     "from": [
      {
       "title": "Chelsea ramp up interest in 18-year-old Oxford winger Mo Missanga ahead of potential £1million deal - with Arsenal and Leeds circling too",
@@ -10945,7 +11014,7 @@
     ]
    }
   ],
-  "stories": 24
+  "stories": 16
  },
  "league": {
   "season": "2026-27",
@@ -11676,7 +11745,7 @@
    "19": "down",
    "20": "down"
   },
-  "at": 1798638018077,
+  "at": 1798641619288,
   "fixtures": [
    {
     "week": 1,
@@ -14461,7 +14530,7 @@
     "date": "2026-12-30T20:15:00.000Z"
    }
   },
-  "oddsAt": 1798638018077,
+  "oddsAt": 1798641619288,
   "played": {
    "ARS_COV": "2026-08-21T19:00:00.000Z",
    "HUL_MUN": "2026-08-22T11:30:00.000Z",
@@ -16364,7 +16433,7 @@
     "r": "L"
    }
   ],
-  "at": 1798638018077
+  "at": 1798641619288
  },
  "rivalsFixed": true,
  "verdicts": [],
@@ -16439,7 +16508,7 @@
     ]
    }
   ],
-  "at": 1798616539200
+  "at": 1798641619288
  },
  "officials": {
   "id": "2027-01-01-everton",
@@ -16476,6 +16545,11 @@
  },
  "reader": 3,
  "lessons": [
+  {
+   "title": "Hull City 0-5 Leeds United: Claws Out",
+   "topic": "Matches",
+   "by": "ai"
+  },
   {
    "title": "Anton Stach’s amazing praise with fitness update, admission and Leeds United new year hope",
    "topic": "Injuries and team news",
@@ -16993,10 +17067,10 @@
     "uk": true
    },
    "S_vVnRKZCWI": {
-    "at": 1798568551879,
+    "at": 1798641619288,
     "ok": true,
     "embed": true,
-    "secs": 0,
+    "secs": 1986,
     "uk": true
    },
    "LincRPInWQk": {
@@ -17232,6 +17306,6 @@
    "Ipswich": "UCjNwxJec96lMWgCXjEDhXgQ",
    "Hull": "UC8MRV5E-Bi5qWomGjOF0ZQg"
   },
-  "at": 1798638018077
+  "at": 1798641619288
  }
 }

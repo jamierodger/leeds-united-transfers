@@ -651,7 +651,7 @@
   }
  ],
  "moves": [],
- "updated": "2026-12-30T13:40:18.077Z",
+ "updated": "2026-12-30T14:40:19.288Z",
  "seeded": false,
  "players": [
   {
@@ -687,7 +687,7 @@
      "Repeated on 5 days over 9 days"
     ]
    },
-   "heat": 1.15,
+   "heat": 1.14,
    "trend": "colder",
    "days": [
     0,
@@ -787,7 +787,7 @@
      "2 original sources, strongest: TEAMtalk"
     ]
    },
-   "heat": 0.97,
+   "heat": 0.96,
    "trend": "hotter",
    "days": [
     0,
@@ -796,8 +796,8 @@
     0,
     0,
     0,
-    0,
     1,
+    0,
     0,
     1,
     0,
@@ -866,7 +866,7 @@
      "Repeated on 4 days over 30 days"
     ]
    },
-   "heat": 0.96,
+   "heat": 0.95,
    "trend": "hotter",
    "days": [
     0,
@@ -949,7 +949,7 @@
      "2 original sources, strongest: Leicestershire Live"
     ]
    },
-   "heat": 0.92,
+   "heat": 0.91,
    "trend": "new",
    "days": [
     0,
@@ -1018,7 +1018,7 @@
      "2 original sources, strongest: Sports Mole"
     ]
    },
-   "heat": 0.78,
+   "heat": 0.77,
    "trend": "new",
    "days": [
     0,
@@ -1087,7 +1087,7 @@
      "Only opinion or pundit talk, so scored low"
     ]
    },
-   "heat": 0.69,
+   "heat": 0.68,
    "trend": "steady",
    "days": [
     0,
@@ -1166,7 +1166,7 @@
      "1 original source, strongest: Sports Mole"
     ]
    },
-   "heat": 0.65,
+   "heat": 0.64,
    "trend": "new",
    "days": [
     0,
@@ -1224,8 +1224,8 @@
      "The Athletic reports no plan for this to happen"
     ]
    },
-   "heat": 0.62,
-   "trend": "new",
+   "heat": 0.61,
+   "trend": "colder",
    "days": [
     0,
     0,
@@ -1237,8 +1237,8 @@
     0,
     0,
     0,
-    0,
     1,
+    0,
     0,
     0
    ],
@@ -1252,70 +1252,6 @@
      "origin": "The Athletic",
      "date": "2026-12-27T14:00:00.000Z",
      "note": "This is about Jaka Bijol. The story says there is no plan for it to happen"
-    }
-   ]
-  },
-  {
-   "id": "ilia-gruev",
-   "name": "Ilia Gruev",
-   "done": null,
-   "dir": "out",
-   "no": 44,
-   "clubs": [],
-   "age": 26,
-   "nat": "Bulgarian",
-   "pos": "defensive midfielder",
-   "stats": {
-    "club": "Leeds United",
-    "apps": 78,
-    "goals": 0
-   },
-   "wiki": "https://en.wikipedia.org/wiki/Ilia_Gruev_(footballer%2C_born_2000)",
-   "verified": true,
-   "stage": "Contract talks",
-   "firm": [],
-   "cred": {
-    "score": 60,
-    "label": "Credible",
-    "why": [
-     "1 original source, strongest: Sky Sports"
-    ]
-   },
-   "heat": 0.39,
-   "trend": "colder",
-   "days": [
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    2,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0
-   ],
-   "first": "2026-12-22T13:51:00.000Z",
-   "last": "2026-12-22T16:00:00.000Z",
-   "reports": [
-    {
-     "title": "Leeds player free to talk to clubs abroad in January despite Farke being 'big admirer' - Sky Sports",
-     "url": "https://motleedsnews.com/transfers/sky-sports-share-ilia-gruev-transfer-update-as-daniel-farkes-admiration-revealed",
-     "source": "MOT Leeds News",
-     "origin": "Sky Sports",
-     "date": "2026-12-22T16:00:00.000Z",
-     "note": "This is about Ilia Gruev"
-    },
-    {
-     "title": "Premier League transfer news: What every club plans to do in 2027 January window",
-     "url": "https://www.skysports.com/football/news/13626605/premier-league-transfer-news-what-every-club-plans-to-do-in-2027-january-window",
-     "source": "Sky Sports",
-     "origin": "Sky Sports",
-     "date": "2026-12-22T13:51:00.000Z"
     }
    ]
   },
@@ -1413,6 +1349,70 @@
    ]
   },
   {
+   "id": "ilia-gruev",
+   "name": "Ilia Gruev",
+   "done": null,
+   "dir": "out",
+   "no": 44,
+   "clubs": [],
+   "age": 26,
+   "nat": "Bulgarian",
+   "pos": "defensive midfielder",
+   "stats": {
+    "club": "Leeds United",
+    "apps": 78,
+    "goals": 0
+   },
+   "wiki": "https://en.wikipedia.org/wiki/Ilia_Gruev_(footballer%2C_born_2000)",
+   "verified": true,
+   "stage": "Contract talks",
+   "firm": [],
+   "cred": {
+    "score": 60,
+    "label": "Credible",
+    "why": [
+     "1 original source, strongest: Sky Sports"
+    ]
+   },
+   "heat": 0.38,
+   "trend": "colder",
+   "days": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "first": "2026-12-22T13:51:00.000Z",
+   "last": "2026-12-22T16:00:00.000Z",
+   "reports": [
+    {
+     "title": "Leeds player free to talk to clubs abroad in January despite Farke being 'big admirer' - Sky Sports",
+     "url": "https://motleedsnews.com/transfers/sky-sports-share-ilia-gruev-transfer-update-as-daniel-farkes-admiration-revealed",
+     "source": "MOT Leeds News",
+     "origin": "Sky Sports",
+     "date": "2026-12-22T16:00:00.000Z",
+     "note": "This is about Ilia Gruev"
+    },
+    {
+     "title": "Premier League transfer news: What every club plans to do in 2027 January window",
+     "url": "https://www.skysports.com/football/news/13626605/premier-league-transfer-news-what-every-club-plans-to-do-in-2027-january-window",
+     "source": "Sky Sports",
+     "origin": "Sky Sports",
+     "date": "2026-12-22T13:51:00.000Z"
+    }
+   ]
+  },
+  {
    "id": "tobias-moi",
    "name": "Tobias Moi",
    "done": null,
@@ -1503,7 +1503,7 @@
      "3 original sources, strongest: Daily Mail"
     ]
    },
-   "heat": 0.31,
+   "heat": 0.3,
    "trend": "colder",
    "days": [
     0,
@@ -1640,7 +1640,7 @@
      "1 original source, strongest: Tuttosport"
     ]
    },
-   "heat": 0.18,
+   "heat": 0.17,
    "trend": "colder",
    "days": [
     0,
@@ -1700,7 +1700,7 @@
      "1 original source, strongest: NUFC Blog"
     ]
    },
-   "heat": 0.16,
+   "heat": 0.15,
    "trend": "colder",
    "days": [
     0,
@@ -1760,7 +1760,7 @@
      "1 original source, strongest: NUFC Blog"
     ]
    },
-   "heat": 0.16,
+   "heat": 0.15,
    "trend": "colder",
    "days": [
     0,
@@ -2308,6 +2308,14 @@
  ],
  "news": [
   {
+   "title": "Hull City 0-5 Leeds United: Claws Out",
+   "url": "https://thesquareball.net/leeds-united/hull-city-0-5-leeds-united-claws-out/",
+   "source": "The Square Ball",
+   "origin": "The Square Ball",
+   "date": "2026-12-30T13:58:40.000Z",
+   "category": "Matches"
+  },
+  {
    "title": "Chelsea ramp up interest in 18-year-old Oxford winger Mo Missanga ahead of potential £1million deal - with Arsenal and Leeds circling too",
    "url": "https://www.dailymail.com/sport/football/article-16402013/Chelsea-ramp-18-year-old-Oxford-winger-Mo-Missanga-ahead-potential-1million-deal-Arsenal-Leeds-circling-too.html?ns_mchannel=rss&ito=1490&ns_campaign=1490",
    "source": "Daily Mail",
@@ -2322,6 +2330,14 @@
    "origin": "Leeds Live",
    "date": "2026-12-30T12:30:00.000Z",
    "category": "Injuries and team news"
+  },
+  {
+   "title": "Alex Crook shares ‘hot take’ on Leeds ace for 2027, talkSPORT host agrees",
+   "url": "https://motleedsnews.com/match/alex-crook-shares-hot-take-on-leeds-ace-james-trafford-sam-matterface-agrees",
+   "source": "MOT Leeds News",
+   "origin": "MOT Leeds News",
+   "date": "2026-12-30T12:30:00.000Z",
+   "category": "Players"
   },
   {
    "title": "Mauled the Tigers! Watch Leeds' 5-0 win away to Hull City",
@@ -2362,6 +2378,14 @@
    "origin": "Yorkshire Evening Post",
    "date": "2026-12-30T11:30:48.000Z",
    "category": "Matches"
+  },
+  {
+   "title": "Matterface fires back at Agbonlahor's DCL comments, he thinks he's anti-Leeds",
+   "url": "https://motleedsnews.com/match/sam-matterface-fires-back-at-gabby-agbonlahor-over-calvert-lewin-comments-he-thinks-hes-anti-leeds",
+   "source": "MOT Leeds News",
+   "origin": "MOT Leeds News",
+   "date": "2026-12-30T11:30:00.000Z",
+   "category": "Players"
   },
   {
    "title": "Anton Stach’s amazing praise with fitness update, admission and Leeds United new year hope",
@@ -3488,30 +3512,6 @@
    "category": "Matches"
   },
   {
-   "title": "Leeds concede calamitous own goal as Villa cruise to Boxing Day win",
-   "url": "https://www.skysports.com/watch/video/13627514/aston-villa-2-0-leeds-premier-league-highlights",
-   "source": "Sky Sports",
-   "origin": "Sky Sports",
-   "date": "2026-12-26T17:15:00.000Z",
-   "category": "Matches"
-  },
-  {
-   "title": "View: Pearce right as ‘poor’ Leeds player just not good enough vs Aston Villa",
-   "url": "https://motleedsnews.com/match/stuart-pearce-right-as-poor-leeds-united-player-just-not-good-enough-vs-aston-villa",
-   "source": "MOT Leeds News",
-   "origin": "MOT Leeds News",
-   "date": "2026-12-26T16:40:00.000Z",
-   "category": "Matches"
-  },
-  {
-   "title": "'Absolute calamity' - where does Gruev rank in list of shocking own goals?",
-   "url": "https://www.bbc.co.uk/sport/football/articles/cmvggpk43q1vo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Sport",
-   "origin": "BBC Sport",
-   "date": "2026-12-26T16:28:27.000Z",
-   "category": "Matches"
-  },
-  {
    "title": "Leeds United 27-28 Home Kit Info Leaked",
    "url": "https://www.footyheadlines.com/1041303232/leeds-united-27-28-home-kit-info-leaked.html",
    "source": "Footy Headlines",
@@ -3546,7 +3546,7 @@
    "auto": true,
    "status": "ok",
    "count": 3,
-   "lastOk": "2026-12-30T13:40:18.077Z",
+   "lastOk": "2026-12-30T14:40:19.288Z",
    "rating": 1,
    "change": 0,
    "judged": 0,
@@ -3561,7 +3561,7 @@
    "auto": true,
    "status": "ok",
    "count": 19,
-   "lastOk": "2026-12-30T13:40:18.077Z",
+   "lastOk": "2026-12-30T14:40:19.288Z",
    "rating": 0.85,
    "change": 0,
    "judged": 0,
@@ -3576,7 +3576,7 @@
    "auto": true,
    "status": "ok",
    "count": 15,
-   "lastOk": "2026-12-30T13:40:18.077Z",
+   "lastOk": "2026-12-30T14:40:19.288Z",
    "rating": 0.75,
    "change": 0,
    "judged": 0,
@@ -3591,7 +3591,7 @@
    "auto": true,
    "status": "ok",
    "count": 10,
-   "lastOk": "2026-12-30T13:40:18.077Z",
+   "lastOk": "2026-12-30T14:40:19.288Z",
    "rating": 0.5,
    "change": 0,
    "judged": 0,
@@ -3605,8 +3605,8 @@
    "reliability": 0.3,
    "auto": true,
    "status": "ok",
-   "count": 72,
-   "lastOk": "2026-12-30T13:40:18.077Z",
+   "count": 69,
+   "lastOk": "2026-12-30T14:40:19.288Z",
    "rating": 0.24999999999999997,
    "change": -5,
    "judged": 0,
@@ -3623,8 +3623,8 @@
    "reliability": 0.35,
    "auto": true,
    "status": "ok",
-   "count": 128,
-   "lastOk": "2026-12-30T13:40:18.077Z",
+   "count": 129,
+   "lastOk": "2026-12-30T14:40:19.288Z",
    "rating": 0.35,
    "change": 0,
    "judged": 0,
@@ -3639,7 +3639,7 @@
    "auto": true,
    "status": "ok",
    "count": 20,
-   "lastOk": "2026-12-30T13:40:18.077Z",
+   "lastOk": "2026-12-30T14:40:19.288Z",
    "rating": 0.9,
    "change": 0,
    "judged": 0,
@@ -3654,7 +3654,7 @@
    "auto": true,
    "status": "ok",
    "count": 10,
-   "lastOk": "2026-12-30T13:40:18.077Z",
+   "lastOk": "2026-12-30T14:40:19.288Z",
    "rating": 0.88,
    "change": 0,
    "judged": 0,
@@ -3669,7 +3669,7 @@
    "auto": true,
    "status": "ok",
    "count": 20,
-   "lastOk": "2026-12-30T13:40:18.077Z",
+   "lastOk": "2026-12-30T14:40:19.288Z",
    "rating": 0.85,
    "change": 0,
    "judged": 0,
@@ -3684,7 +3684,7 @@
    "auto": true,
    "status": "ok",
    "count": 25,
-   "lastOk": "2026-12-30T13:40:18.077Z",
+   "lastOk": "2026-12-30T14:40:19.288Z",
    "rating": 0.6,
    "change": 0,
    "judged": 0,
@@ -3699,7 +3699,7 @@
    "auto": true,
    "status": "ok",
    "count": 100,
-   "lastOk": "2026-12-30T13:40:18.077Z",
+   "lastOk": "2026-12-30T14:40:19.288Z",
    "rating": 0.9,
    "change": 0,
    "judged": 0,
@@ -3714,7 +3714,7 @@
    "auto": true,
    "status": "ok",
    "count": 4,
-   "lastOk": "2026-12-30T13:40:18.077Z",
+   "lastOk": "2026-12-30T14:40:19.288Z",
    "rating": 0.85,
    "change": 0,
    "judged": 0,
@@ -3729,7 +3729,7 @@
    "auto": true,
    "status": "ok",
    "count": 24,
-   "lastOk": "2026-12-30T13:40:18.077Z",
+   "lastOk": "2026-12-30T14:40:19.288Z",
    "rating": 0.9,
    "change": 0,
    "judged": 0,
@@ -3744,7 +3744,7 @@
    "auto": true,
    "status": "ok",
    "count": 10,
-   "lastOk": "2026-12-30T13:40:18.077Z",
+   "lastOk": "2026-12-30T14:40:19.288Z",
    "rating": 0.7,
    "change": 0,
    "judged": 0,
@@ -3759,7 +3759,7 @@
    "auto": true,
    "status": "ok",
    "count": 10,
-   "lastOk": "2026-12-30T13:40:18.077Z",
+   "lastOk": "2026-12-30T14:40:19.288Z",
    "rating": 0.8,
    "change": 0,
    "judged": 0,
@@ -3774,7 +3774,7 @@
    "auto": true,
    "status": "ok",
    "count": 100,
-   "lastOk": "2026-12-30T13:40:18.077Z",
+   "lastOk": "2026-12-30T14:40:19.288Z",
    "rating": 0.55,
    "change": 0,
    "judged": 0,
@@ -3789,7 +3789,7 @@
    "auto": true,
    "status": "ok",
    "count": 50,
-   "lastOk": "2026-12-30T13:40:18.077Z",
+   "lastOk": "2026-12-30T14:40:19.288Z",
    "rating": 0.6,
    "change": 0,
    "judged": 0,
@@ -3804,7 +3804,7 @@
    "auto": true,
    "status": "ok",
    "count": 3,
-   "lastOk": "2026-12-30T13:40:18.077Z",
+   "lastOk": "2026-12-30T14:40:19.288Z",
    "rating": 0.75,
    "change": 0,
    "judged": 0,
@@ -4337,8 +4337,8 @@
     }
    ]
   },
-  "checked": "2026-12-30T13:40:18.077Z",
-  "tvAt": "2026-12-30T07:42:19.200Z",
+  "checked": "2026-12-30T14:40:19.288Z",
+  "tvAt": "2026-12-30T14:40:19.288Z",
   "officials": {
    "referee": "Farai Hallam",
    "var": "John Brooks",
@@ -5480,7 +5480,7 @@
     ]
    }
   ],
-  "at": "2026-12-30T13:40:18.077Z",
+  "at": "2026-12-30T14:40:19.288Z",
   "week": {
    "no": 18,
    "matches": [
@@ -6106,7 +6106,7 @@
     "until": "8 January 2027"
    }
   ],
-  "at": "2026-12-30T13:40:18.077Z"
+  "at": "2026-12-30T14:40:19.288Z"
  },
  "window": {
   "name": "January 2027",
@@ -6428,6 +6428,13 @@
     "secs": 166
    },
    {
+    "id": "S_vVnRKZCWI",
+    "title": "Matchday Live | Hull City v Leeds United",
+    "date": "2026-12-29T19:30:09Z",
+    "ch": "UCyQcJHDN4uYfPa1DHzKVSnw",
+    "secs": 1986
+   },
+   {
     "id": "XqQFIuOPRlw",
     "title": "Daniel Farke pre-match press conference | Hull City v Leeds United | Premier League",
     "date": "2026-12-28T12:00:27Z",
@@ -6510,23 +6517,49 @@
     "date": "2026-12-19T17:57:19Z",
     "ch": "UCyQcJHDN4uYfPa1DHzKVSnw",
     "secs": 179
-   },
-   {
-    "id": "4fx41mHVhHA",
-    "title": "Matchday Live: The Verdict | Leeds United v Fulham",
-    "date": "2026-12-19T17:44:17Z",
-    "ch": "UCyQcJHDN4uYfPa1DHzKVSnw",
-    "secs": 1960
    }
   ]
  },
  "brief": {
-  "at": "2026-12-30T13:40:28.869Z",
+  "at": "2026-12-30T14:40:43.746Z",
   "overall": null,
   "points": [
    {
     "topic": "Transfers",
-    "text": "Chelsea, Arsenal, and Leeds United are reportedly interested in 18-year-old winger Mo Missanga.",
+    "text": "Reports suggest Leeds United, Manchester United, and Crystal Palace are all interested in signing midfielder Conor Gallagher from Tottenham Hotspur.",
+    "from": [
+     {
+      "title": "Tottenham transfer news: Spurs 'plan to accept' offers for out-of-favour player this January",
+      "url": "https://www.sportsmole.co.uk/football/spurs/transfer-talk/news/spurs-plan-to-accept-offers-for-midfield-outcast-in-january-window_612082.html",
+      "source": "Sports Mole"
+     }
+    ]
+   },
+   {
+    "topic": "Transfers",
+    "text": "Leeds United, Manchester United, and Tottenham are reportedly eyeing a move for Celtic attacker Camilo Duran.",
+    "from": [
+     {
+      "title": "Man Utd, Tottenham 'closely monitoring' Leeds United-linked attacker ahead of January transfer window",
+      "url": "https://www.sportsmole.co.uk/football/celtic/transfer-talk/news/man-utd-tottenham-monitoring-leeds-linked-attacker-ahead-of-january-window_612080.html",
+      "source": "Sports Mole"
+     }
+    ]
+   },
+   {
+    "topic": "Transfers",
+    "text": "Leeds United, Sunderland, and Crystal Palace are reportedly interested in signing Cardiff City player Jack Moylan this January.",
+    "from": [
+     {
+      "title": "Leeds United transfer news: Whites join Sunderland, Crystal Palace in striker hunt?",
+      "url": "https://www.sportsmole.co.uk/football/leeds-united/transfer-talk/news/which-three-pl-clubs-are-chasing-cardiff-star-moylan_612056.html",
+      "source": "Sports Mole"
+     }
+    ]
+   },
+   {
+    "topic": "Transfers",
+    "text": "Chelsea, Arsenal, and Leeds United are reportedly interested in Oxford winger Mo Missanga.",
     "from": [
      {
       "title": "Chelsea ramp up interest in 18-year-old Oxford winger Mo Missanga ahead of potential £1million deal - with Arsenal and Leeds circling too",
@@ -6536,6 +6569,6 @@
     ]
    }
   ],
-  "stories": 24
+  "stories": 16
  }
 }
