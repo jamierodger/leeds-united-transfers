@@ -1,5 +1,5 @@
 import test from 'node:test'; import assert from 'node:assert/strict';
-import { parseFixtures, articleOf, readStatus, matchdayView, clubInfo, weighNews } from '../src/matchday.mjs';
+import { parseFixtures, articleOf, readStatus, matchdayView, clubInfo, weighNews, updateMatchday } from '../src/matchday.mjs';
 import { parseBrief, checkText, briefInput, applyChecks, checkPrompt, prompt } from '../src/brief.mjs';
 import { aiWelcome } from '../src/feeds.mjs';
 import { allowed } from '../worker/index.js';
@@ -81,4 +81,23 @@ test('team news: a served ban ends, and anyone in the last matchday squad is fit
   assert.equal(get([club, r('2026-12-27T12:00:00.000Z', 'BBC Sport', [P('Anton Stach', 'out', 'rib')]), r('2026-12-28T08:00:00.000Z', 'Sky Sports', [P('Anton Stach', 'out')])])[0].status, 'out'); // newer reports agree
   assert.equal(get([club, ...['25', '26', '27'].map(d => r(`2026-12-${d}T12:00:00.000Z`, 'Sports Mole', [P('Anton Stach', 'out', 'rib')]))])[0].status, 'doubt'); // one outlet repeating itself does not outvote the club
   assert.equal(get([r('2026-12-28T08:00:00.000Z', 'Some Blog', [P('Ao Tanaka', 'out')])]).length, 0); // one weak outlet is not enough
+});
+
+test('team news: the last opponent never shows as the next one', async () => {
+  const now = Date.parse('2026-12-30T18:00:00Z'), P = (name, status) => ({ name, status, why: null }), next = { opponent: 'Everton', home: true, date: '2027-01-01T20:00:00.000Z' };
+  const rd = (team, url, players, x = {}) => ({ at: now - 36e5, side: 'them', ...(team && { team }), source: 'Sky Sports', url, title: 't', date: '2026-12-29T12:00:00.000Z', players, ...x });
+  const make = read => ({ book: {}, reports: [], matchday: { rules: 12, fixtures: [next], next: next.date + 'Everton', squadOf: 'Everton', squad: ['Christian Nørgaard', 'Jack Grealish', 'Michael Keane'], last: { opponent: 'Hull City', date: '2026-12-29T19:30:00.000Z' }, read } });
+  const names = s => matchdayView(s, now).them.players.map(p => p.name);
+  assert.deepEqual(names(make({ a: rd('Hull City', 'a', [P('Lewie Coyle', 'out')]), b: rd('Everton', 'b', [P('Christian Nørgaard', 'out')]) })), ['Christian Nørgaard']);
+  assert.deepEqual(names(make({ a: rd('Hull City', 'a', [P('Michael Keane', 'out')]) })), []); // same name, but a report about the other club
+  assert.deepEqual(names(make({ a: rd('Everton', 'a', [P('Lewie Coyle', 'out')]) })), []); // wrongly labelled: the squad list still stops him
+  const s = make({ a: rd('Hull City', 'a', [P('Lewie Coyle', 'out')]) }); s.matchday.squadOf = 'Hull City'; s.matchday.squad = ['Lewie Coyle']; assert.deepEqual(names(s), []); // the new squad could not be read yet: empty, never the old club
+  // Reports saved before they carried a club's name are sorted out on the next run.
+  const old = make({ 'them|a': rd(null, 'a', [P('Lewie Coyle', 'out'), P('Ryan Giles', 'out')]), 'them|b': rd(null, 'b', [P('Christian Nørgaard', 'out')]), 'them|c': { at: now, players: [] } });
+  await updateMatchday(old, [], { now, f: async () => { throw new Error('offline'); } }); assert.deepEqual(Object.keys(old.matchday.read), ['them:Everton|b']); assert.deepEqual(names(old), ['Christian Nørgaard']);
+});
+test('team news: a Leeds player named in any matchday squad since the report is no longer a doubt', () => {
+  const sheet = (date, subs) => ({ date, us: { xi: [], subs: subs.map(name => ({ name })) } }), now = Date.parse('2026-12-30T18:00:00Z');
+  const s = { league: { names: { LEE: 'Leeds United', AVL: 'Aston Villa' }, played: { AVL_LEE: '2026-12-26T12:30:00.000Z' } }, matchday: { last: { opponent: 'Hull City', date: '2026-12-29T19:30:00.000Z' }, sheets: { v: sheet('2026-12-26T12:30:00.000Z', ['Jean-Mattéo Bahoya']), h: sheet('2026-12-29T19:30:00.000Z', []) }, read: { a: { side: 'leeds', official: true, source: 'Leeds United (official)', url: 'u', title: 't', date: '2026-12-23T12:00:00.000Z', players: [{ name: 'Jean-Mattéo Bahoya', status: 'doubt', why: 'groin' }, { name: 'Brenden Aaronson', status: 'out', why: 'foot' }] } } } };
+  assert.deepEqual(weighNews(s, 'leeds', 'Leeds United', now).players.map(p => p.name), ['Brenden Aaronson']);
 });
