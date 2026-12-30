@@ -651,7 +651,7 @@
   }
  ],
  "moves": [],
- "updated": "2026-12-30T09:42:19.220Z",
+ "updated": "2026-12-30T09:50:39.310Z",
  "seeded": false,
  "players": [
   {
@@ -1004,7 +1004,7 @@
      "1 original source, strongest: Sports Mole"
     ]
    },
-   "heat": 0.68,
+   "heat": 0.67,
    "trend": "new",
    "days": [
     0,
@@ -1247,63 +1247,6 @@
      "source": "Sky Sports",
      "origin": "Sky Sports",
      "date": "2026-12-22T13:51:00.000Z"
-    }
-   ]
-  },
-  {
-   "id": "sam-matterface",
-   "name": "Sam Matterface",
-   "done": null,
-   "dir": "in",
-   "no": null,
-   "clubs": [
-    "Manchester City"
-   ],
-   "age": null,
-   "nat": null,
-   "pos": null,
-   "stats": null,
-   "wiki": null,
-   "verified": false,
-   "stage": "Interest",
-   "firm": [],
-   "cred": {
-    "score": 6,
-    "label": "Long shot",
-    "why": [
-     "1 original source, strongest: MOT Leeds News",
-     "Only opinion or pundit talk, so scored low"
-    ]
-   },
-   "heat": 0.4,
-   "trend": "new",
-   "days": [
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    1
-   ],
-   "first": "2026-12-29T13:00:00.000Z",
-   "last": "2026-12-29T13:00:00.000Z",
-   "reports": [
-    {
-     "title": "Matterface speculates on 'Absolutely Fanciful' Leeds exit suggestion after 'Silly' thing that happened",
-     "url": "https://motleedsnews.com/transfers/matterface-speculates-on-absolutely-fanciful-james-trafford-exit-at-leeds-after-silly-thing-that-happened",
-     "source": "MOT Leeds News",
-     "origin": "MOT Leeds News",
-     "date": "2026-12-29T13:00:00.000Z",
-     "note": "A pundit or fan talking, not a report",
-     "kind": "chat"
     }
    ]
   },
@@ -1862,7 +1805,7 @@
      "Only opinion or pundit talk, so scored low"
     ]
    },
-   "heat": 0.14,
+   "heat": 0.13,
    "trend": "colder",
    "days": [
     0,
@@ -2386,7 +2329,7 @@
    "source": "Leeds Live",
    "origin": "Leeds Live",
    "date": "2026-12-30T07:30:00.000Z",
-   "category": "Injuries and team news"
+   "category": "Matches"
   },
   {
    "title": "Leeds United fan speaks in 'roars' after losing Hull City bet",
@@ -2402,7 +2345,7 @@
    "source": "MOT Leeds News",
    "origin": "MOT Leeds News",
    "date": "2026-12-30T07:15:00.000Z",
-   "category": "Matches"
+   "category": "Players"
   },
   {
    "title": "Lee Sobot: I watched Leeds United thrash Hull City and pair have created headache for team who need glue",
@@ -2458,7 +2401,7 @@
    "source": "BBC Sport",
    "origin": "BBC Sport",
    "date": "2026-12-29T23:12:26.000Z",
-   "category": "Premier League"
+   "category": "Fans and community"
   },
   {
    "title": "Daniel Farke pleased to see Leeds United's hunger against 'complicated' Hull City",
@@ -2466,7 +2409,7 @@
    "source": "Yorkshire Post",
    "origin": "Yorkshire Post",
    "date": "2026-12-29T22:58:57.000Z",
-   "category": "Manager and staff"
+   "category": "Matches"
   },
   {
    "title": "Hull City boss certain of Leeds United’s European credentials after 5-0 battering",
@@ -2474,7 +2417,7 @@
    "source": "Yorkshire Evening Post",
    "origin": "Yorkshire Evening Post",
    "date": "2026-12-29T22:51:18.000Z",
-   "category": "Manager and staff"
+   "category": "Matches"
   },
   {
    "title": "Sergej Jakirovic post-match interview - Hull City 0-5 Leeds United",
@@ -2482,7 +2425,7 @@
    "source": "BBC Sport",
    "origin": "BBC Sport",
    "date": "2026-12-29T22:50:18.000Z",
-   "category": "Manager and staff"
+   "category": "Matches"
   },
   {
    "title": "Daniel Farke post-match interview - Hull City 0-5 Leeds United",
@@ -2490,7 +2433,7 @@
    "source": "BBC Sport",
    "origin": "BBC Sport",
    "date": "2026-12-29T22:47:31.000Z",
-   "category": "Manager and staff"
+   "category": "Matches"
   },
   {
    "title": "Daniel Farke live reaction to Leeds United's thrashing of Hull City after Anton Stach double",
@@ -2562,7 +2505,7 @@
    "source": "Yorkshire Post",
    "origin": "Yorkshire Post",
    "date": "2026-12-29T21:28:23.000Z",
-   "category": "Players"
+   "category": "Matches"
   },
   {
    "title": "Leeds United player ratings vs Hull City as Anton Stach and teammate get 9/10",
@@ -2570,7 +2513,7 @@
    "source": "Leeds Live",
    "origin": "Leeds Live",
    "date": "2026-12-29T21:27:24.000Z",
-   "category": "Players"
+   "category": "Matches"
   },
   {
    "title": "Leeds United player ratings vs Hull City with ‘utterly dominant’ 9/10 & raft of 8s in Whites rout",
@@ -2602,7 +2545,7 @@
    "source": "Sky Sports",
    "origin": "Sky Sports",
    "date": "2026-12-29T21:22:00.000Z",
-   "category": "Players"
+   "category": "Matches"
   },
   {
    "title": "'That just pinged in!' - Leeds hit Hull with a FOURTH from Stach",
@@ -2610,7 +2553,7 @@
    "source": "Sky Sports",
    "origin": "Sky Sports",
    "date": "2026-12-29T21:14:00.000Z",
-   "category": "Players"
+   "category": "Matches"
   },
   {
    "title": "Premier League: Gianluigi Donnarumma DROPPED for Man City's visit to Everton, Brighton equalise at Spurs and Leeds beating Hull",
@@ -2770,7 +2713,7 @@
    "source": "MOT Leeds News",
    "origin": "MOT Leeds News",
    "date": "2026-12-29T12:00:00.000Z",
-   "category": "Injuries and team news"
+   "category": "Players"
   },
   {
    "title": "19 games unbeaten: The Yorkshire derby record Leeds want to extend",
@@ -2978,7 +2921,7 @@
    "source": "Daily Mail",
    "origin": "Daily Mail",
    "date": "2026-12-28T14:54:48.000Z",
-   "category": "Women and academy"
+   "category": "Players"
   },
   {
    "title": "Daniel Farke delivers instruction to Leeds United attackers ahead of ‘spicy’ Hull City clash",
@@ -3082,7 +3025,7 @@
    "source": "Leeds United (official)",
    "origin": "Leeds United (official)",
    "date": "2026-12-28T12:00:00.000Z",
-   "category": "Matches"
+   "category": "Injuries and team news"
   },
   {
    "title": "FPL: 31 points in last six games for Swiss star",
@@ -3350,7 +3293,7 @@
    "source": "MOT Leeds News",
    "origin": "MOT Leeds News",
    "date": "2026-12-27T07:00:00.000Z",
-   "category": "Matches"
+   "category": "Players"
   },
   {
    "title": "Everything Daniel Farke said after Leeds United defeat - January transfers, Conor Gallagher and Melvin Bard",
@@ -3414,7 +3357,7 @@
    "source": "BBC Sport",
    "origin": "BBC Sport",
    "date": "2026-12-26T20:18:01.000Z",
-   "category": "Fans and community"
+   "category": "Matches"
   },
   {
    "title": "Supercomputer updates Leeds & Aston Villa's European chances after Boxing Day clash",
@@ -3446,7 +3389,7 @@
    "source": "MOT Leeds News",
    "origin": "MOT Leeds News",
    "date": "2026-12-26T18:30:00.000Z",
-   "category": "Players"
+   "category": "Matches"
   },
   {
    "title": "‘Reckless’ - Keith Hackett reacts to Aston Villa vs Leeds moment Stuart Pearce couldn’t believe",
@@ -3478,7 +3421,7 @@
    "source": "BBC Sport",
    "origin": "BBC Sport",
    "date": "2026-12-26T16:28:27.000Z",
-   "category": "Players"
+   "category": "Matches"
   },
   {
    "title": "The Match Ball: Aston Villa 2-0 Leeds United",
@@ -3494,7 +3437,7 @@
    "source": "Leeds Live",
    "origin": "Leeds Live",
    "date": "2026-12-26T16:04:33.000Z",
-   "category": "Manager and staff"
+   "category": "Matches"
   },
   {
    "title": "'Never play blind passes' - 'Coach Dion' reacts to Gruev own goal",
@@ -3502,7 +3445,7 @@
    "source": "BBC Sport",
    "origin": "BBC Sport",
    "date": "2026-12-26T15:55:12.000Z",
-   "category": "Players"
+   "category": "Matches"
   },
   {
    "title": "Daniel Farke admission on Leeds United defeat to Aston Villa with Ilia Gruev own goal take and reality",
@@ -3587,7 +3530,7 @@
    "auto": true,
    "status": "ok",
    "count": 3,
-   "lastOk": "2026-12-30T09:42:19.220Z",
+   "lastOk": "2026-12-30T09:50:39.310Z",
    "rating": 1,
    "change": 0,
    "judged": 0,
@@ -3602,7 +3545,7 @@
    "auto": true,
    "status": "ok",
    "count": 19,
-   "lastOk": "2026-12-30T09:42:19.220Z",
+   "lastOk": "2026-12-30T09:50:39.310Z",
    "rating": 0.85,
    "change": 0,
    "judged": 0,
@@ -3617,7 +3560,7 @@
    "auto": true,
    "status": "ok",
    "count": 15,
-   "lastOk": "2026-12-30T09:42:19.220Z",
+   "lastOk": "2026-12-30T09:50:39.310Z",
    "rating": 0.75,
    "change": 0,
    "judged": 0,
@@ -3632,7 +3575,7 @@
    "auto": true,
    "status": "ok",
    "count": 10,
-   "lastOk": "2026-12-30T09:42:19.220Z",
+   "lastOk": "2026-12-30T09:50:39.310Z",
    "rating": 0.5,
    "change": 0,
    "judged": 0,
@@ -3646,8 +3589,8 @@
    "reliability": 0.3,
    "auto": true,
    "status": "ok",
-   "count": 73,
-   "lastOk": "2026-12-30T09:42:19.220Z",
+   "count": 74,
+   "lastOk": "2026-12-30T09:50:39.310Z",
    "rating": 0.24999999999999997,
    "change": -5,
    "judged": 0,
@@ -3665,7 +3608,7 @@
    "auto": true,
    "status": "ok",
    "count": 132,
-   "lastOk": "2026-12-30T09:42:19.220Z",
+   "lastOk": "2026-12-30T09:50:39.310Z",
    "rating": 0.35,
    "change": 0,
    "judged": 0,
@@ -3679,8 +3622,8 @@
    "reliability": 0.9,
    "auto": true,
    "status": "ok",
-   "count": 22,
-   "lastOk": "2026-12-30T09:42:19.220Z",
+   "count": 21,
+   "lastOk": "2026-12-30T09:50:39.310Z",
    "rating": 0.9,
    "change": 0,
    "judged": 0,
@@ -3695,7 +3638,7 @@
    "auto": true,
    "status": "ok",
    "count": 9,
-   "lastOk": "2026-12-30T09:42:19.220Z",
+   "lastOk": "2026-12-30T09:50:39.310Z",
    "rating": 0.88,
    "change": 0,
    "judged": 0,
@@ -3710,7 +3653,7 @@
    "auto": true,
    "status": "ok",
    "count": 20,
-   "lastOk": "2026-12-30T09:42:19.220Z",
+   "lastOk": "2026-12-30T09:50:39.310Z",
    "rating": 0.85,
    "change": 0,
    "judged": 0,
@@ -3725,7 +3668,7 @@
    "auto": true,
    "status": "ok",
    "count": 25,
-   "lastOk": "2026-12-30T09:42:19.220Z",
+   "lastOk": "2026-12-30T09:50:39.310Z",
    "rating": 0.6,
    "change": 0,
    "judged": 0,
@@ -3740,7 +3683,7 @@
    "auto": true,
    "status": "ok",
    "count": 100,
-   "lastOk": "2026-12-30T09:42:19.220Z",
+   "lastOk": "2026-12-30T09:50:39.310Z",
    "rating": 0.9,
    "change": 0,
    "judged": 0,
@@ -3755,7 +3698,7 @@
    "auto": true,
    "status": "ok",
    "count": 4,
-   "lastOk": "2026-12-30T09:42:19.220Z",
+   "lastOk": "2026-12-30T09:50:39.310Z",
    "rating": 0.85,
    "change": 0,
    "judged": 0,
@@ -3770,7 +3713,7 @@
    "auto": true,
    "status": "ok",
    "count": 24,
-   "lastOk": "2026-12-30T09:42:19.220Z",
+   "lastOk": "2026-12-30T09:50:39.310Z",
    "rating": 0.9,
    "change": 0,
    "judged": 0,
@@ -3785,7 +3728,7 @@
    "auto": true,
    "status": "ok",
    "count": 10,
-   "lastOk": "2026-12-30T09:42:19.220Z",
+   "lastOk": "2026-12-30T09:50:39.310Z",
    "rating": 0.7,
    "change": 0,
    "judged": 0,
@@ -3800,7 +3743,7 @@
    "auto": true,
    "status": "ok",
    "count": 10,
-   "lastOk": "2026-12-30T09:42:19.220Z",
+   "lastOk": "2026-12-30T09:50:39.310Z",
    "rating": 0.8,
    "change": 0,
    "judged": 0,
@@ -3815,7 +3758,7 @@
    "auto": true,
    "status": "ok",
    "count": 100,
-   "lastOk": "2026-12-30T09:42:19.220Z",
+   "lastOk": "2026-12-30T09:50:39.310Z",
    "rating": 0.55,
    "change": 0,
    "judged": 0,
@@ -3830,7 +3773,7 @@
    "auto": true,
    "status": "ok",
    "count": 50,
-   "lastOk": "2026-12-30T09:42:19.220Z",
+   "lastOk": "2026-12-30T09:50:39.310Z",
    "rating": 0.6,
    "change": 0,
    "judged": 0,
@@ -3845,7 +3788,7 @@
    "auto": true,
    "status": "ok",
    "count": 3,
-   "lastOk": "2026-12-30T09:42:19.220Z",
+   "lastOk": "2026-12-30T09:50:39.310Z",
    "rating": 0.75,
    "change": 0,
    "judged": 0,
@@ -4378,7 +4321,7 @@
     }
    ]
   },
-  "checked": "2026-12-30T09:42:19.220Z",
+  "checked": "2026-12-30T09:50:39.310Z",
   "tvAt": "2026-12-30T07:42:19.200Z",
   "officials": {
    "referee": "Farai Hallam",
@@ -5521,7 +5464,7 @@
     ]
    }
   ],
-  "at": "2026-12-30T09:42:19.220Z",
+  "at": "2026-12-30T09:50:39.310Z",
   "week": {
    "no": 18,
    "matches": [
@@ -6147,7 +6090,7 @@
     "until": "8 January 2027"
    }
   ],
-  "at": "2026-12-30T09:42:19.220Z"
+  "at": "2026-12-30T09:50:39.310Z"
  },
  "window": {
   "name": "January 2027",
@@ -6562,42 +6505,32 @@
   ]
  },
  "brief": {
-  "at": "2026-12-30T08:27:09.012Z",
+  "at": "2026-12-30T09:50:47.059Z",
   "overall": null,
   "points": [
    {
-    "topic": "Manager",
-    "text": "Daniel Farke expressed his pride in the away fans and praised the players' hunger during the win at Hull City.",
+    "topic": "Other",
+    "text": "Supporter Kurtis Steele wore a tiger suit to the match against Hull City after losing a bet.",
     "from": [
      {
-      "title": "Daniel Farke pleased to see Leeds United's hunger against 'complicated' Hull City",
-      "url": "https://www.yorkshirepost.co.uk/sport/football/leeds-united/daniel-farke-pleased-to-see-leeds-uniteds-hunger-against-complicated-hull-city-9531498",
-      "source": "Yorkshire Post"
-     },
-     {
-      "title": "Daniel Farke post-match interview - Hull City 0-5 Leeds United",
-      "url": "https://www.bbc.co.uk/sport/football/videos/c3qjjrdlwgl4o?at_medium=RSS&at_campaign=rss",
+      "title": "Leeds United fan speaks in 'roars' after losing Hull City bet",
+      "url": "https://www.bbc.co.uk/news/videos/c8x22el1x0qqo?at_medium=RSS&at_campaign=rss",
       "source": "BBC Sport"
-     },
-     {
-      "title": "Farke explains why he's 'so proud' of away fans after 5-0 rout of Hull City",
-      "url": "https://www.leedsunited.com/en/news/farke-explains-why-hes-so-proud-of-away-fans-after-5-0-rout-of-hull-city",
-      "source": "Leeds United (official)"
      }
     ]
    },
    {
     "topic": "Other",
-    "text": "Nico Elvedi scored a header from a corner during the match at the MKM Stadium.",
+    "text": "Luke Humphries made a gesture towards anti-Leeds chants during the PDC World Darts Championship.",
     "from": [
      {
-      "title": "‘Ain't nobody like...’ - Muharemovic sends message to Leeds teammate after dominant win vs Hull",
-      "url": "https://motleedsnews.com/match/tarik-muharemovic-sends-nico-elvedi-message-after-leeds-united-win-vs-hull-city",
+      "title": "Luke Humphries makes 'Cheeky' gesture to anti-Leeds chants at PDC World Darts Championship",
+      "url": "https://motleedsnews.com/match/how-luke-humphries-reacted-to-anti-leeds-united-chants-at-the-pdc-world-darts-championship",
       "source": "MOT Leeds News"
      }
     ]
    }
   ],
-  "stories": 20
+  "stories": 22
  }
 }
