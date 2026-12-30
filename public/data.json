@@ -651,7 +651,7 @@
   }
  ],
  "moves": [],
- "updated": "2026-12-30T15:40:35.819Z",
+ "updated": "2026-12-30T16:24:55.994Z",
  "seeded": false,
  "players": [
   {
@@ -687,7 +687,7 @@
      "Repeated on 5 days over 9 days"
     ]
    },
-   "heat": 1.13,
+   "heat": 1.12,
    "trend": "colder",
    "days": [
     0,
@@ -787,7 +787,7 @@
      "2 original sources, strongest: TEAMtalk"
     ]
    },
-   "heat": 0.95,
+   "heat": 0.94,
    "trend": "hotter",
    "days": [
     0,
@@ -866,7 +866,7 @@
      "Repeated on 4 days over 30 days"
     ]
    },
-   "heat": 0.94,
+   "heat": 0.93,
    "trend": "hotter",
    "days": [
     0,
@@ -949,7 +949,7 @@
      "2 original sources, strongest: Leicestershire Live"
     ]
    },
-   "heat": 0.91,
+   "heat": 0.9,
    "trend": "new",
    "days": [
     0,
@@ -1018,7 +1018,7 @@
      "2 original sources, strongest: Sports Mole"
     ]
    },
-   "heat": 0.77,
+   "heat": 0.76,
    "trend": "new",
    "days": [
     0,
@@ -1094,8 +1094,8 @@
     0,
     0,
     0,
-    0,
     1,
+    0,
     0,
     0,
     0,
@@ -1166,7 +1166,7 @@
      "1 original source, strongest: Sports Mole"
     ]
    },
-   "heat": 0.64,
+   "heat": 0.63,
    "trend": "new",
    "days": [
     0,
@@ -1256,6 +1256,70 @@
    ]
   },
   {
+   "id": "ilia-gruev",
+   "name": "Ilia Gruev",
+   "done": null,
+   "dir": "out",
+   "no": 44,
+   "clubs": [],
+   "age": 26,
+   "nat": "Bulgarian",
+   "pos": "defensive midfielder",
+   "stats": {
+    "club": "Leeds United",
+    "apps": 78,
+    "goals": 0
+   },
+   "wiki": "https://en.wikipedia.org/wiki/Ilia_Gruev_(footballer%2C_born_2000)",
+   "verified": true,
+   "stage": "Contract talks",
+   "firm": [],
+   "cred": {
+    "score": 60,
+    "label": "Credible",
+    "why": [
+     "1 original source, strongest: Sky Sports"
+    ]
+   },
+   "heat": 0.38,
+   "trend": "colder",
+   "days": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    2,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "first": "2026-12-22T13:51:00.000Z",
+   "last": "2026-12-22T16:00:00.000Z",
+   "reports": [
+    {
+     "title": "Leeds player free to talk to clubs abroad in January despite Farke being 'big admirer' - Sky Sports",
+     "url": "https://motleedsnews.com/transfers/sky-sports-share-ilia-gruev-transfer-update-as-daniel-farkes-admiration-revealed",
+     "source": "MOT Leeds News",
+     "origin": "Sky Sports",
+     "date": "2026-12-22T16:00:00.000Z",
+     "note": "This is about Ilia Gruev"
+    },
+    {
+     "title": "Premier League transfer news: What every club plans to do in 2027 January window",
+     "url": "https://www.skysports.com/football/news/13626605/premier-league-transfer-news-what-every-club-plans-to-do-in-2027-january-window",
+     "source": "Sky Sports",
+     "origin": "Sky Sports",
+     "date": "2026-12-22T13:51:00.000Z"
+    }
+   ]
+  },
+  {
    "id": "lukas-nmecha",
    "name": "Lukas Nmecha",
    "done": null,
@@ -1286,7 +1350,7 @@
      "Repeated on 4 days over 62 days"
     ]
    },
-   "heat": 0.39,
+   "heat": 0.38,
    "trend": "colder",
    "days": [
     0,
@@ -1345,70 +1409,6 @@
      "source": "Sports Mole",
      "origin": "Bild",
      "date": "2026-10-21T12:00:00.000Z"
-    }
-   ]
-  },
-  {
-   "id": "ilia-gruev",
-   "name": "Ilia Gruev",
-   "done": null,
-   "dir": "out",
-   "no": 44,
-   "clubs": [],
-   "age": 26,
-   "nat": "Bulgarian",
-   "pos": "defensive midfielder",
-   "stats": {
-    "club": "Leeds United",
-    "apps": 78,
-    "goals": 0
-   },
-   "wiki": "https://en.wikipedia.org/wiki/Ilia_Gruev_(footballer%2C_born_2000)",
-   "verified": true,
-   "stage": "Contract talks",
-   "firm": [],
-   "cred": {
-    "score": 60,
-    "label": "Credible",
-    "why": [
-     "1 original source, strongest: Sky Sports"
-    ]
-   },
-   "heat": 0.38,
-   "trend": "colder",
-   "days": [
-    0,
-    0,
-    0,
-    0,
-    0,
-    1,
-    1,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0
-   ],
-   "first": "2026-12-22T13:51:00.000Z",
-   "last": "2026-12-22T16:00:00.000Z",
-   "reports": [
-    {
-     "title": "Leeds player free to talk to clubs abroad in January despite Farke being 'big admirer' - Sky Sports",
-     "url": "https://motleedsnews.com/transfers/sky-sports-share-ilia-gruev-transfer-update-as-daniel-farkes-admiration-revealed",
-     "source": "MOT Leeds News",
-     "origin": "Sky Sports",
-     "date": "2026-12-22T16:00:00.000Z",
-     "note": "This is about Ilia Gruev"
-    },
-    {
-     "title": "Premier League transfer news: What every club plans to do in 2027 January window",
-     "url": "https://www.skysports.com/football/news/13626605/premier-league-transfer-news-what-every-club-plans-to-do-in-2027-january-window",
-     "source": "Sky Sports",
-     "origin": "Sky Sports",
-     "date": "2026-12-22T13:51:00.000Z"
     }
    ]
   },
@@ -1512,8 +1512,8 @@
     0,
     2,
     0,
-    0,
     1,
+    0,
     0,
     0,
     0,
@@ -2307,6 +2307,54 @@
   }
  ],
  "news": [
+  {
+   "title": "Daniel Farke provides Leeds United team news for New Year’s Day visit of Everton with key men question marks",
+   "url": "https://www.yorkshireeveningpost.co.uk/sport/football/leeds-united/leeds-united-everton-daniel-farke-gabi-gudmundsson-anton-stach-dan-james-brenden-aaronson-9530372",
+   "source": "Yorkshire Evening Post",
+   "origin": "Yorkshire Evening Post",
+   "date": "2026-12-30T16:20:05.000Z",
+   "category": "Injuries and team news"
+  },
+  {
+   "title": "Will Leeds vs Everton be affected by new Met Office weather warning?",
+   "url": "https://motleedsnews.com/match/will-leeds-united-vs-everton-be-affected-by-new-met-office-weather-warning",
+   "source": "MOT Leeds News",
+   "origin": "MOT Leeds News",
+   "date": "2026-12-30T15:30:00.000Z",
+   "category": "Matches"
+  },
+  {
+   "title": "Leeds predicted lineup vs. Everton: Daniel Farke to make two changes?",
+   "url": "https://www.sportsmole.co.uk/football/everton/top-four-race/predicted-lineups/farke-to-make-two-changes-how-leeds-could-line-up-vs-everton_612106.html",
+   "source": "Sports Mole",
+   "origin": "Sports Mole",
+   "date": "2026-12-30T15:30:00.000Z",
+   "category": "Injuries and team news"
+  },
+  {
+   "title": "Everton predicted lineup vs. Leeds: Jack Grealish, Thierno Barry decisions to be made",
+   "url": "https://www.sportsmole.co.uk/football/leeds-united/relegation-battle/predicted-lineups/grealish-barry-decisions-how-everton-could-line-up-vs-leeds_612105.html",
+   "source": "Sports Mole",
+   "origin": "Sports Mole",
+   "date": "2026-12-30T15:30:00.000Z",
+   "category": "Injuries and team news"
+  },
+  {
+   "title": "Daniel Farke Leeds United news conference live: Anton Stach, injury update, Everton",
+   "url": "https://www.leeds-live.co.uk/sport/leeds-united/daniel-farke-leeds-united-news-35118103",
+   "source": "Leeds Live",
+   "origin": "Leeds Live",
+   "date": "2026-12-30T15:30:00.000Z",
+   "category": "Injuries and team news"
+  },
+  {
+   "title": "Leeds United vs Everton - prediction, team news, lineups",
+   "url": "https://www.sportsmole.co.uk/football/leeds-united/top-four-race/preview/leeds-vs-everton-prediction-team-news-lineups_612101.html",
+   "source": "Sports Mole",
+   "origin": "Sports Mole",
+   "date": "2026-12-30T15:10:00.000Z",
+   "category": "Injuries and team news"
+  },
   {
    "title": "Leeds United injury latest & Everton rotation challenge as Daniel Farke holds pre-game press conference",
    "url": "https://www.yorkshireeveningpost.co.uk/sport/football/leeds-united/leeds-united-daniel-farke-press-conference-injury-team-news-everton-9532595",
@@ -3464,54 +3512,6 @@
    "category": "Premier League"
   },
   {
-   "title": "Gruev howler condemns Leeds to defeat at Villa",
-   "url": "https://www.bbc.co.uk/sport/football/videos/c65y1wwpkdyno?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Sport",
-   "origin": "BBC Sport",
-   "date": "2026-12-26T22:37:06.000Z",
-   "category": "Matches"
-  },
-  {
-   "title": "Exiled Alejandro Garnacho 'wants to leave', declares Aston Villa boss Unai Emery: TOM COLLOMOSSE on their win over Leeds - and the player who makes winning easier",
-   "url": "https://www.dailymail.com/sport/football/article-16388977/Ilia-Gruev-goal-Leeds-United-Aston-Villa-report.html?ns_mchannel=rss&ito=1490&ns_campaign=1490",
-   "source": "Daily Mail",
-   "origin": "Daily Mail",
-   "date": "2026-12-26T22:17:25.000Z",
-   "category": "Transfer talk"
-  },
-  {
-   "title": "'Shocker' Gruev own goal summed up Leeds in Villa loss, says fan",
-   "url": "https://www.bbc.co.uk/sport/football/videos/cmx22wz0r3jgo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Sport",
-   "origin": "BBC Sport",
-   "date": "2026-12-26T20:18:01.000Z",
-   "category": "Matches"
-  },
-  {
-   "title": "Supercomputer updates Leeds & Aston Villa's European chances after Boxing Day clash",
-   "url": "https://motleedsnews.com/match/supercomputer-updates-leeds-uniteds-european-chances-after-aston-villa-defeat",
-   "source": "MOT Leeds News",
-   "origin": "MOT Leeds News",
-   "date": "2026-12-26T20:15:00.000Z",
-   "category": "Matches"
-  },
-  {
-   "title": "Owen Hargreaves makes ‘ridiculous’ Aston Villa shout as Leeds pay the price",
-   "url": "https://motleedsnews.com/match/owen-hargreaves-makes-ridiculous-aston-villa-shout-as-leeds-united-pay-the-price",
-   "source": "MOT Leeds News",
-   "origin": "MOT Leeds News",
-   "date": "2026-12-26T19:30:00.000Z",
-   "category": "Matches"
-  },
-  {
-   "title": "What Daniel Farke said on Ilia Gruev own goal, Leeds United defeat and transfers",
-   "url": "https://www.leeds-live.co.uk/sport/leeds-united/daniel-farke-live-leeds-united-35099140",
-   "source": "Leeds Live",
-   "origin": "Leeds Live",
-   "date": "2026-12-26T18:56:59.000Z",
-   "category": "Manager and staff"
-  },
-  {
    "title": "Leeds United 27-28 Home Kit Info Leaked",
    "url": "https://www.footyheadlines.com/1041303232/leeds-united-27-28-home-kit-info-leaked.html",
    "source": "Footy Headlines",
@@ -3546,7 +3546,7 @@
    "auto": true,
    "status": "ok",
    "count": 3,
-   "lastOk": "2026-12-30T15:40:35.819Z",
+   "lastOk": "2026-12-30T16:24:55.994Z",
    "rating": 1,
    "change": 0,
    "judged": 0,
@@ -3561,7 +3561,7 @@
    "auto": true,
    "status": "ok",
    "count": 19,
-   "lastOk": "2026-12-30T15:40:35.819Z",
+   "lastOk": "2026-12-30T16:24:55.994Z",
    "rating": 0.85,
    "change": 0,
    "judged": 0,
@@ -3576,7 +3576,7 @@
    "auto": true,
    "status": "ok",
    "count": 15,
-   "lastOk": "2026-12-30T15:40:35.819Z",
+   "lastOk": "2026-12-30T16:24:55.994Z",
    "rating": 0.75,
    "change": 0,
    "judged": 0,
@@ -3591,7 +3591,7 @@
    "auto": true,
    "status": "ok",
    "count": 10,
-   "lastOk": "2026-12-30T15:40:35.819Z",
+   "lastOk": "2026-12-30T16:24:55.994Z",
    "rating": 0.5,
    "change": 0,
    "judged": 0,
@@ -3606,7 +3606,7 @@
    "auto": true,
    "status": "ok",
    "count": 69,
-   "lastOk": "2026-12-30T15:40:35.819Z",
+   "lastOk": "2026-12-30T16:24:55.994Z",
    "rating": 0.24999999999999997,
    "change": -5,
    "judged": 0,
@@ -3623,8 +3623,8 @@
    "reliability": 0.35,
    "auto": true,
    "status": "ok",
-   "count": 131,
-   "lastOk": "2026-12-30T15:40:35.819Z",
+   "count": 134,
+   "lastOk": "2026-12-30T16:24:55.994Z",
    "rating": 0.35,
    "change": 0,
    "judged": 0,
@@ -3639,7 +3639,7 @@
    "auto": true,
    "status": "ok",
    "count": 20,
-   "lastOk": "2026-12-30T15:40:35.819Z",
+   "lastOk": "2026-12-30T16:24:55.994Z",
    "rating": 0.9,
    "change": 0,
    "judged": 0,
@@ -3653,8 +3653,8 @@
    "reliability": 0.88,
    "auto": true,
    "status": "ok",
-   "count": 11,
-   "lastOk": "2026-12-30T15:40:35.819Z",
+   "count": 12,
+   "lastOk": "2026-12-30T16:24:55.994Z",
    "rating": 0.88,
    "change": 0,
    "judged": 0,
@@ -3669,7 +3669,7 @@
    "auto": true,
    "status": "ok",
    "count": 20,
-   "lastOk": "2026-12-30T15:40:35.819Z",
+   "lastOk": "2026-12-30T16:24:55.994Z",
    "rating": 0.85,
    "change": 0,
    "judged": 0,
@@ -3684,7 +3684,7 @@
    "auto": true,
    "status": "ok",
    "count": 25,
-   "lastOk": "2026-12-30T15:40:35.819Z",
+   "lastOk": "2026-12-30T16:24:55.994Z",
    "rating": 0.6,
    "change": 0,
    "judged": 0,
@@ -3699,7 +3699,7 @@
    "auto": true,
    "status": "ok",
    "count": 100,
-   "lastOk": "2026-12-30T15:40:35.819Z",
+   "lastOk": "2026-12-30T16:24:55.994Z",
    "rating": 0.9,
    "change": 0,
    "judged": 0,
@@ -3714,7 +3714,7 @@
    "auto": true,
    "status": "ok",
    "count": 3,
-   "lastOk": "2026-12-30T15:40:35.819Z",
+   "lastOk": "2026-12-30T16:24:55.994Z",
    "rating": 0.85,
    "change": 0,
    "judged": 0,
@@ -3729,7 +3729,7 @@
    "auto": true,
    "status": "ok",
    "count": 24,
-   "lastOk": "2026-12-30T15:40:35.819Z",
+   "lastOk": "2026-12-30T16:24:55.994Z",
    "rating": 0.9,
    "change": 0,
    "judged": 0,
@@ -3744,7 +3744,7 @@
    "auto": true,
    "status": "ok",
    "count": 10,
-   "lastOk": "2026-12-30T15:40:35.819Z",
+   "lastOk": "2026-12-30T16:24:55.994Z",
    "rating": 0.7,
    "change": 0,
    "judged": 0,
@@ -3759,7 +3759,7 @@
    "auto": true,
    "status": "ok",
    "count": 10,
-   "lastOk": "2026-12-30T15:40:35.819Z",
+   "lastOk": "2026-12-30T16:24:55.994Z",
    "rating": 0.8,
    "change": 0,
    "judged": 0,
@@ -3774,7 +3774,7 @@
    "auto": true,
    "status": "ok",
    "count": 100,
-   "lastOk": "2026-12-30T15:40:35.819Z",
+   "lastOk": "2026-12-30T16:24:55.994Z",
    "rating": 0.55,
    "change": 0,
    "judged": 0,
@@ -3789,7 +3789,7 @@
    "auto": true,
    "status": "ok",
    "count": 50,
-   "lastOk": "2026-12-30T15:40:35.819Z",
+   "lastOk": "2026-12-30T16:24:55.994Z",
    "rating": 0.6,
    "change": 0,
    "judged": 0,
@@ -3804,7 +3804,7 @@
    "auto": true,
    "status": "ok",
    "count": 3,
-   "lastOk": "2026-12-30T15:40:35.819Z",
+   "lastOk": "2026-12-30T16:24:55.994Z",
    "rating": 0.75,
    "change": 0,
    "judged": 0,
@@ -4117,8 +4117,8 @@
      "url": "https://www.leedsunited.com/en/news/daniel-farke-reveals-fresh-injury-doubts-along-with-possible-good-news-for-aston-villa-clash",
      "date": "2026-12-23T12:00:00.000Z",
      "also": [
-      "Leeds Live",
       "Sports Mole",
+      "Leeds Live",
       "FourFourTwo"
      ],
      "missed": true
@@ -4129,10 +4129,9 @@
      "why": "knee",
      "source": "Sports Mole",
      "official": false,
-     "url": "https://www.sportsmole.co.uk/football/hull-city/preview/hull-city-vs-leeds-prediction-team-news-lineups_611875.html",
-     "date": "2026-12-27T11:27:00.000Z",
-     "also": [],
-     "missed": true
+     "url": "https://www.sportsmole.co.uk/football/everton/top-four-race/predicted-lineups/farke-to-make-two-changes-how-leeds-could-line-up-vs-everton_612106.html",
+     "date": "2026-12-30T15:30:00.000Z",
+     "also": []
     },
     {
      "name": "Jean-Mattéo Bahoya",
@@ -4148,10 +4147,10 @@
    ],
    "from": [
     {
-     "title": "Hull City vs Leeds United - prediction, team news, lineups",
-     "url": "https://www.sportsmole.co.uk/football/hull-city/preview/hull-city-vs-leeds-prediction-team-news-lineups_611875.html",
+     "title": "Leeds predicted lineup vs. Everton: Daniel Farke to make two changes?",
+     "url": "https://www.sportsmole.co.uk/football/everton/top-four-race/predicted-lineups/farke-to-make-two-changes-how-leeds-could-line-up-vs-everton_612106.html",
      "source": "Sports Mole",
-     "date": "2026-12-27T11:27:00.000Z",
+     "date": "2026-12-30T15:30:00.000Z",
      "official": false
     },
     {
@@ -4190,11 +4189,11 @@
     {
      "name": "Christian Nørgaard",
      "status": "out",
-     "why": null,
+     "why": "calf",
      "source": "Sports Mole",
      "official": false,
-     "url": "https://www.sportsmole.co.uk/football/everton/injury-news/team-news/everton-vs-man-city-injury-suspension-list-predicted-xis_611920.html",
-     "date": "2026-12-28T20:15:00.000Z",
+     "url": "https://www.sportsmole.co.uk/football/leeds-united/top-four-race/preview/leeds-vs-everton-prediction-team-news-lineups_612101.html",
+     "date": "2026-12-30T15:10:00.000Z",
      "also": []
     },
     {
@@ -4215,16 +4214,6 @@
      "official": false,
      "url": "https://www.sportsmole.co.uk/football/hull-city/injury-news/team-news/hull-vs-leeds-injury-suspension-list-predicted-xis_611881.html",
      "date": "2026-12-28T19:30:00.000Z",
-     "also": []
-    },
-    {
-     "name": "Jack Grealish",
-     "status": "out",
-     "why": null,
-     "source": "Sports Mole",
-     "official": false,
-     "url": "https://www.sportsmole.co.uk/football/everton/injury-news/team-news/everton-vs-man-city-injury-suspension-list-predicted-xis_611920.html",
-     "date": "2026-12-28T20:15:00.000Z",
      "also": []
     },
     {
@@ -4304,9 +4293,26 @@
      "url": "https://www.sportsmole.co.uk/football/hull-city/injury-news/team-news/hull-vs-leeds-injury-suspension-list-predicted-xis_611881.html",
      "date": "2026-12-28T19:30:00.000Z",
      "also": []
+    },
+    {
+     "name": "Jack Grealish",
+     "status": "back",
+     "why": null,
+     "source": "Sports Mole",
+     "official": false,
+     "url": "https://www.sportsmole.co.uk/football/leeds-united/top-four-race/preview/leeds-vs-everton-prediction-team-news-lineups_612101.html",
+     "date": "2026-12-30T15:10:00.000Z",
+     "also": []
     }
    ],
    "from": [
+    {
+     "title": "Leeds United vs Everton - prediction, team news, lineups",
+     "url": "https://www.sportsmole.co.uk/football/leeds-united/top-four-race/preview/leeds-vs-everton-prediction-team-news-lineups_612101.html",
+     "source": "Sports Mole",
+     "date": "2026-12-30T15:10:00.000Z",
+     "official": false
+    },
     {
      "title": "Hull City vs Leeds United: Early team news, Predicted XI, TV & stream details",
      "url": "https://www.yorkshireeveningpost.co.uk/sport/football/leeds-united/leeds-united-hull-city-team-news-score-goals-tv-live-9530753",
@@ -4322,13 +4328,6 @@
      "official": false
     },
     {
-     "title": "Everton vs. Manchester City injury, suspension list, predicted XIs",
-     "url": "https://www.sportsmole.co.uk/football/everton/injury-news/team-news/everton-vs-man-city-injury-suspension-list-predicted-xis_611920.html",
-     "source": "Sports Mole",
-     "date": "2026-12-28T20:15:00.000Z",
-     "official": false
-    },
-    {
      "title": "Hull vs. Leeds injury, suspension list, predicted XIs",
      "url": "https://www.sportsmole.co.uk/football/hull-city/injury-news/team-news/hull-vs-leeds-injury-suspension-list-predicted-xis_611881.html",
      "source": "Sports Mole",
@@ -4337,7 +4336,7 @@
     }
    ]
   },
-  "checked": "2026-12-30T15:40:35.819Z",
+  "checked": "2026-12-30T16:24:55.994Z",
   "tvAt": "2026-12-30T14:40:19.288Z",
   "officials": {
    "referee": "Farai Hallam",
@@ -5480,7 +5479,7 @@
     ]
    }
   ],
-  "at": "2026-12-30T15:40:35.819Z",
+  "at": "2026-12-30T16:24:55.994Z",
   "week": {
    "no": 18,
    "matches": [
@@ -6106,7 +6105,7 @@
     "until": "8 January 2027"
    }
   ],
-  "at": "2026-12-30T15:40:35.819Z"
+  "at": "2026-12-30T16:24:55.994Z"
  },
  "window": {
   "name": "January 2027",
