@@ -63,3 +63,4 @@ test('screens: how the app looks is never shared between devices, and wide scree
   const sy = /const SY=(\[[^\]]*\])/.exec(html)[1]; for (const k of ['size', 'theme', 'cards', 'tab']) assert.ok(!sy.includes(`'${k}'`), k); for (const k of ['min', 'mute', 'rivals', 'spoil']) assert.ok(sy.includes(`'${k}'`), k);
   assert.match(html, /filter\(\(\[k\]\)=>SY\.includes\(k\)\)/); assert.ok(!/max-width:1500px/.test(html));
 });
+test('news: changing topic holds the page still', () => { assert.match(html, /steady\(\$\('newslist'\),news\)/); assert.match(html, /el\.style\.minHeight='';draw\(\)/); });
