@@ -30,7 +30,7 @@ export function credit(item, src, near = []) {
   // Someone it does not know yet, such as a freelance reporter: name them, with a low rating, not the site repeating them.
   for (const x of about) { const n = x.match(WHO)?.[1]?.replace(/[’']s$/, ''); if (n && looksLikeOutlet(n) && n !== src.name && !squad.players.some(p => norm(p).includes(norm(n)))) return { origin: n }; }
   // It says "report" but never says whose. That is weaker than its own reporting.
-  return { origin: src.name, vague: /[-–—]\s*reports?\s*$|\breportedly\b/i.test(item.title) || undefined };
+  return { origin: src.name, vague: !!src.relays || /[-–—]\s*reports?\s*$|\breportedly\b/i.test(item.title) || undefined };
 }
 const WHO = /(?:[Aa]ccording to|[Aa]s per|[Rr]eported by|[Rr]eports? (?:from|by)|[Cc]laims? (?:from|by))\s+(?:the\s+)?(?:\p{Ll}+\s+){0,3}(\p{Lu}[\p{L}\d'’&-]+(?:\s+\p{Lu}[\p{L}\d'’&-]+){1,2})/u;
 const MOVE = /\b(?:transfer|sign(?:s|ed|ing)?|loan|bid|offer|move|interest(?:ed)?|talks|want(?:s|ed)?|keen|target(?:s|ed)?|exit|leave|deal|fee|sale|sell|buy|approach|enquir\w+)\b/i;
@@ -70,6 +70,13 @@ export function shutDown(item, near, dir) {
     return why;
   }
   return null;
+}
+// "Smith speculates on a Leeds exit": the person talking is a commentator or pundit, not the player. Only asked about people Wikipedia does not know as footballers.
+const TALKS = '(?:speculat|react|reckon|slam|predict|debat|discuss|joke|warn|urge|amaze|stun|baffle)\\w*';
+const JOB = '(?:commentators?|co commentators?|pundits?|presenters?|broadcasters?|journalists?|reporters?|podcasters?|hosts?)';
+export function isSpeaker(item, who, near = []) {
+  const s = name(who); if (new RegExp(`\\b${s} (?:\\w+ )?${TALKS}\\b`).test(norm(item.title))) return true;
+  return near.some(x => new RegExp(`\\b${JOB} (?:\\w+ )?${s}\\b|\\b${s} (?:is |was )?(?:an? |the )?(?:\\w+ ){0,2}${JOB}\\b`).test(norm(x)));
 }
 const name = n => norm(n).split(' ').slice(1).join(' ') || norm(n);
 const COVER = s => new RegExp(`\\b(?:replace(?:ment)?s?|cover|back-?ups?|deputy|alternatives?|competition|successors?|heir|partners?|understudy|support|without|absence of|like|similar to)\\b(?: \\w+){0,3} (?:\\w+ )?${s}\\b|\\b${s}(?: s)? (?:\\w+ )?(?:problem|replacement|absence|cover|back up|backup|competition|successor|heir|partner|understudy|dilemma|role|void|suspension|ban)\\b`);

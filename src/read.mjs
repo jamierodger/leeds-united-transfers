@@ -1,6 +1,6 @@
 // Reads one story and decides: what is it about, which players, which way, who said it, and does the headline match?
 import { sentences, inSquad, bookEntry, subjects, clubFor, stage, doneDir, isTransferStory, wantedByLeeds, isRoundup, moveProof, mayStay, isContract, isOpinion, isTease, norm, slug, namesIn } from './extract.mjs';
-import { credit, kindOf, shutDown, leaving, aboutCover, noteFor } from './claims.mjs';
+import { credit, kindOf, shutDown, leaving, aboutCover, isSpeaker, noteFor } from './claims.mjs';
 import { topicFor } from './topics.mjs';
 const leeds = c => /^Leeds United/i.test(c || ''), ROLE = /\b(?:striker|winger|midfielder|defender|goalkeeper|forward|attacker|full-back|centre-back|left-back|right-back|playmaker)\b/i;
 // wiki(name) finds a footballer: { id }, null when there is none, undefined when it could not check.
@@ -18,6 +18,7 @@ export async function readStory(it, s, { state, wiki, rivals = [], hint = null }
     // Not a footballer Wikipedia knows: keep only squad players, or strong matches described by position.
     if (w === undefined && !inSquad(c.name)) { later = true; continue; }
     if (!w && !inSquad(c.name) && !(c.score >= 9 && c.name.includes(' ') && ROLE.test(c.near.join(' ')))) continue;
+    if (!w && !inSquad(c.name) && isSpeaker(it, c.name, c.near)) continue;
     const id = w?.id || slug(c.name), info = state.players[id] ??= { name: c.name };
     const entry = bookEntry(info.name) || bookEntry(c.name), done = doneDir(it, c.name);
     const own = entry ? entry.status !== 'left' : leeds(info.club) || leeds(info.parent);

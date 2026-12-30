@@ -1,12 +1,12 @@
 {
-  "_help": "reliability is 0-1 and is an editorial judgement: change it to suit. 'feeds' are read every run. 'cited' are outlets that other sites credit. 'links' are places to read by hand. strict: a general news feed, so only stories naming Leeds United or Elland Road are kept. topic: a site about one thing, so only headlines naming Leeds are kept, always under that topic and never as a transfer link. earlier: its stories from before it was added.",
+  "_help": "reliability is 0-1 and is an editorial judgement: change it to suit. 'feeds' are read every run. 'cited' are outlets that other sites credit. 'links' are places to read by hand. strict: a general news feed, so only stories naming Leeds United or Elland Road are kept. topic: a site about one thing, so only headlines naming Leeds are kept, always under that topic and never as a transfer link. earlier: its stories from before it was added. relays: mostly repeats other outlets, so a transfer story that names nobody else counts for less.",
   "feeds": [
     {"id": "official", "name": "Leeds United (official)", "reliability": 1, "site": "https://www.leedsunited.com/en/news", "note": "No RSS feed, so new articles are found through its sitemap. Only this source can confirm a deal", "leedsOnly": true, "type": "sitemap", "feed": "https://www.leedsunited.com/sitemaps/sitemap/0.xml", "checked": true},
     {"id": "sky", "name": "Sky Sports", "reliability": 0.85, "leedsOnly": true, "feed": "https://www.skysports.com/rss/11715", "site": "https://www.skysports.com/leeds-united", "checked": true, "note": "Leeds United feed"},
     {"id": "square-ball", "name": "The Square Ball", "reliability": 0.75, "leedsOnly": true, "feed": "https://thesquareball.net/feed/", "site": "https://thesquareball.net", "checked": true, "note": "Fan media; strong on club and ownership"},
     {"id": "sport-witness", "name": "Sport Witness", "reliability": 0.5, "leedsOnly": true, "feed": "https://sportwitness.co.uk/category/leeds-united/feed/", "site": "https://sportwitness.co.uk/category/leeds-united/", "checked": true, "note": "Translates the foreign press and names its source"},
     {"id": "mot", "name": "MOT Leeds News", "reliability": 0.3, "leedsOnly": true, "feed": "https://motleedsnews.com/feed/", "site": "https://motleedsnews.com", "checked": true, "note": "High volume; mostly repeats others, so the original source is scored"},
-    {"id": "sports-mole", "name": "Sports Mole", "reliability": 0.35, "leedsOnly": false, "feed": "https://www.sportsmole.co.uk/football/leeds-united.xml", "site": "https://www.sportsmole.co.uk/football/leeds-united/", "checked": true, "note": "Feed covers all football, so it is filtered for Leeds"},
+    {"id": "sports-mole", "relays": true, "name": "Sports Mole", "reliability": 0.35, "leedsOnly": false, "feed": "https://www.sportsmole.co.uk/football/leeds-united.xml", "site": "https://www.sportsmole.co.uk/football/leeds-united/", "checked": true, "note": "Feed covers all football, so it is filtered for Leeds"},
     {"id": "bbc", "name": "BBC Sport", "reliability": 0.9, "leedsOnly": true, "feed": "https://feeds.bbci.co.uk/sport/football/teams/leeds-united/rss.xml", "site": "https://www.bbc.co.uk/sport/football/teams/leeds-united", "checked": false},
     {"id": "yep", "name": "Yorkshire Evening Post", "reliability": 0.88, "leedsOnly": true, "feed": "https://www.yorkshireeveningpost.co.uk/sport/football/leeds-united/rss", "site": "https://www.yorkshireeveningpost.co.uk/sport/football/leeds-united", "checked": false, "note": "Graham Smyth, Lee Sobot and Kyle Newbould"},
     {"id": "guardian", "name": "The Guardian", "reliability": 0.85, "leedsOnly": true, "feed": "https://www.theguardian.com/football/leedsunited/rss", "site": "https://www.theguardian.com/football/leedsunited", "checked": false},
@@ -64,6 +64,7 @@
     {"name": "ESPN", "match": "\\bESPN\\b", "reliability": 0.75},
     {"name": "i Paper", "match": "\\bi Paper\\b|\\binews\\b", "reliability": 0.7},
     {"name": "Leicestershire Live", "match": "Leicestershire ?Live|Leicester Mercury", "reliability": 0.65},
+    {"name": "Chronicle Live", "match": "Chronicle ?Live|Newcastle Chronicle", "reliability": 0.6},
     {"name": "Hull Live", "match": "Hull ?Live|Hull Daily Mail", "reliability": 0.65},
     {"name": "Birmingham Live", "match": "Birmingham ?Live|Birmingham Mail", "reliability": 0.55},
     {"name": "Florian Plettenberg", "match": "Plettenberg", "reliability": 0.75},

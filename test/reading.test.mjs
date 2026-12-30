@@ -1,10 +1,10 @@
 // Does the app read a story properly, or fall for the headline? The stories here are made up, but each copies a trick seen in real ones.
 import test from 'node:test'; import assert from 'node:assert/strict'; import { readFileSync } from 'node:fs';
 import { sources, squad, setBook, norm, aboutLeeds, isTransferStory, setHonesty, reliability } from '../src/extract.mjs';
-import { credit, shutDown, leaving } from '../src/claims.mjs';
+import { credit, shutDown, leaving, isSpeaker } from '../src/claims.mjs';
 import { readStory } from '../src/read.mjs';
 import { train, topicOf, topicFor, lessons, setLessons } from '../src/topics.mjs';
-import { parseReader, applyReader, applyCorrections, secondRead } from '../src/reader.mjs';
+import { parseReader, applyReader, applyCorrections, applyLessons, secondRead } from '../src/reader.mjs';
 import { credibility, build } from '../src/score.mjs'; import { run } from '../src/collect.mjs';
 import { updateSquad } from '../src/squad.mjs';
 const src = id => sources.feeds.find(s => s.id === id), mot = src('mot'), book = Object.fromEntries([['Jaka Bijol'], ['Ethan Ampadu'], ['Lukas Nmecha'], ['James Trafford'], ['Ilia Gruev'], ['Dominic Calvert-Lewin']].map(([name]) => [norm(name), { name, status: 'here' }]));
@@ -65,7 +65,7 @@ test('kit news has its own topic, and look-alikes stay out', () => {
 });
 test('Footy Headlines: Leeds kits only, never a transfer link, updated in place, and kept', async () => {
   const t0 = Date.parse('2026-12-29T18:00Z'), home = 'https://www.footyheadlines.com/1041303232/leeds-united-27-28-home-kit-info-leaked.html', e = (t, u, d) => `<entry><title>${t}</title><link rel="alternate" href="${u}"/><published>${d}</published><summary>Worn by Leeds United too</summary></entry>`;
-  const web = (...x) => async u => u.includes('footyheadlines.com/feeds') ? new Response(`<feed>${x.join('')}</feed>`) : new Response('', { status: u.includes('robots') ? 404 : 503 }), opts = { now: t0, log() {}, pause: 0 };
+  const web = (...x) => async u => u.includes('footyheadlines.com/feeds') ? new Response(`<feed>${x.join('')}</feed>`) : new Response('', { status: u.includes('robots') ? 404 : 500 }), opts = { now: t0, log() {}, pause: 0 };
   const s = await run({}, { ...opts, f: web(e('Liverpool 27-28 Home Kit Leaked', 'https://www.footyheadlines.com/1/l.html', '2026-12-29T10:00:00Z'), e('Leeds United sign off new target colours', 'https://www.footyheadlines.com/2/a.html', '2026-12-29T09:00:00Z')) });
   assert.equal(s.reports.length, 4); assert.ok(s.reports.every(r => r.category === 'Kits' && !r.players.length && /Leeds/.test(r.title))); assert.equal(build(s, t0).players.length, 0);
   await run(s, { ...opts, f: web(e('Leeds United 27-28 Home Kit Leaked - Real Photos', home, '2026-12-29T17:00:00Z')) }); assert.equal(s.reports.length, 4);
@@ -96,4 +96,25 @@ test('missing from the squad page is not proof a player has left', () => {
   const now = Date.now(), state = { book: { 'mateo joseph': { name: 'Mateo Joseph', status: 'left', club: null, since: now, id: 'mateo-joseph' } }, players: { 'mateo-joseph': { name: 'Mateo Joseph', club: 'Leeds United' } }, reports: [], moves: [{ name: 'Mateo Joseph', type: 'left', club: null, date: new Date(now - 864e5).toISOString(), by: ['the official squad page'] }] };
   updateSquad(state, { page: null, wiki: null, now, log() {} }); assert.deepEqual([state.book['mateo joseph'].status, state.moves.length], ['here', 0]);
 state.book['mateo joseph'].gone = now - 9 * 864e5; updateSquad(state, { page: ['Lukas Nmecha'], wiki: null, now, log() {} }); assert.equal(state.book['mateo joseph'].status, 'here');
+});
+test('the commentator talking about a move is not the player on the move', async () => {
+  const r = await read("Bramley speculates on 'odd' Leeds exit idea", 'bramley-speculates-on-james-trafford-exit-at-leeds', 'Commentator Ted Bramley was asked if Leeds could lose their goalkeeper. Ted Bramley said Manchester City want James Trafford back from Leeds. Ted Bramley doubts Leeds would sell.');
+  assert.deepEqual(r.players.map(p => p.id), ['james-trafford']);
+  assert.ok(isSpeaker({ title: 'Leeds exit talk' }, 'Ted Bramley', ['The broadcaster Ted Bramley spoke.'])); assert.equal(isSpeaker({ title: 'Leeds want Ted Bramley' }, 'Ted Bramley', ['Striker Ted Bramley is wanted by Leeds, a reporter says.']), false);
+  const link = id => ({ id, dir: 'out' }), state = { reports: [{ title: "Bramley speculates on 'odd' Leeds exit idea", url: 'https://x.co/a', category: 'Transfer talk', players: [link('ted-bramley'), link('james-trafford')] }, { title: 'Leeds want Bo Marsh', url: 'https://x.co/b', category: 'Transfer talk', players: [link('bo-marsh')] }], players: { 'ted-bramley': { name: 'Ted Bramley' }, 'james-trafford': { name: 'James Trafford', wiki: 'w' }, 'bo-marsh': { name: 'Bo Marsh' } } };
+  applyLessons(state, () => {}); assert.deepEqual(state.reports.map(x => x.players.map(p => p.id)), [['james-trafford'], ['bo-marsh']]);
+});
+test('match reports, ratings and post-match words are Matches, whoever is named', () => {
+  const at = title => topicFor({ title, url: 'https://x.co/news/a', desc: '', body: '', tags: [] });
+  for (const t of ['Leeds United player ratings as Okafor gets a perfect ten', 'Burnley 1 Leeds United 3: Okafor shines on a wet night', 'Rival boss post-match interview after Leeds visit', 'Visiting boss in awe of Leeds after 4-0 hammering']) assert.deepEqual([at(t).topic, at(t).sure], ['Matches', true], t);
+  assert.equal(at('Farke gives late updates on Okafor and Stach').topic, 'Injuries and team news'); assert.notEqual(at('Farke gives update on his contract').topic, 'Injuries and team news');
+  assert.notEqual(at('Okafor opens up on daily life at Thorp Arch').topic, 'Women and academy'); // the men train there too
+});
+test('a site that mostly repeats others counts for less when it names nobody', () => {
+  const it = { title: 'Leeds join race for winger', desc: '', body: '' }; assert.equal(credit(it, src('sports-mole'), []).vague, true); assert.equal(credit(it, src('sky'), []).vague, undefined);
+  assert.deepEqual(credit({ ...it, title: 'Leeds want winger - Bild' }, src('sports-mole'), []), { origin: 'Bild' });
+});
+test('hand-sorted headlines mend stories already saved, but never undo the owner', () => {
+  const l = lessons.find(x => x.topic === 'Matches'), r = x => ({ title: l.title, url: 'https://x.co/a', category: 'Players', unsure: true, players: [], ...x }), state = { reports: [r(), r({ fixed: 'x' }), r({ players: [{ id: 'a' }], category: 'Transfer talk' })], players: { a: { name: 'Al Best', wiki: 'w' } } };
+  applyLessons(state, () => {}); assert.deepEqual(state.reports.map(x => x.category), ['Matches', 'Players', 'Transfer talk']);
 });

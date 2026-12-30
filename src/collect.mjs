@@ -15,7 +15,7 @@ import { updateSquad, readWikiSquad, key } from './squad.mjs';
 import { readStory } from './read.mjs';
 import { setLessons, topicFor } from './topics.mjs';
 import { IF_TITLE, aboutCover } from './claims.mjs';
-import { secondRead, applyCorrections } from './reader.mjs';
+import { secondRead, applyCorrections, applyLessons } from './reader.mjs';
 import { learnResults, noteHeadline, useHonesty, spotOutlets, useFoundOutlets, sourceNotes } from './learn.mjs';
 import { updateSocials } from './socials.mjs';
 import { updateVideos, videosView } from './videos.mjs';
@@ -113,7 +113,7 @@ export async function run(state, { f = fetch, now = Date.now(), log = console.lo
       urls.add(it.url); added++;
     }
   }
-  applyCorrections(state, fixes, log);
+  applyLessons(state, log); applyCorrections(state, fixes, log);
   for (const { s, items } of results) for (const it of items || []) texts.set(it.url, { it, s });
   await secondRead(state, { ask, texts, now, log, reread: async (r, hint) => {
     const { it, s } = texts.get(r.url), { later, ...n } = await readStory(it, s, { state, wiki, rivals: rivalsAt(state, it.date), hint });

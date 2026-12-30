@@ -3,8 +3,8 @@
 // are not in the story, its answer is ignored. It can never add a rumour, raise a score or write anything readers see.
 // Sites that turn AI tools away only ever have their headline sent.
 import { norm, isTease } from './extract.mjs';
-import { TOPICS, topicFor } from './topics.mjs';
-import { noteFor } from './claims.mjs';
+import { TOPICS, topicFor, lessonFor } from './topics.mjs';
+import { noteFor, isSpeaker } from './claims.mjs';
 import { learnTopic, noteHeadline } from './learn.mjs';
 const DAY = 864e5, EACH = 8, KINDS = { 'what-if': 'if', pundit: 'chat', opinion: 'opinion' };
 export const readerPrompt = items => [
@@ -69,4 +69,15 @@ export function applyCorrections(state, list, log = console.log) {
     r.ai = 1; r.fixed = c.at;
   }
   if (n) log(`✓ ${n} of your corrections applied`);
+}
+// Hand-sorted headlines settle the topic of that exact story, and a commentator taken for a player is removed. Runs every time, so a lesson also mends stories already saved.
+export function applyLessons(state, log = console.log) {
+  let n = 0;
+  for (const r of state.reports) {
+    const real = r.players.filter(p => state.players[p.id]?.wiki || state.players[p.id]?.known || !isSpeaker(r, state.players[p.id]?.name ?? p.id));
+    if (real.length < r.players.length) { r.players = real; n++; if (!real.length && !(r.about || []).length) { r.category = topicFor({ ...r, desc: '', body: '', tags: [] }, false).topic; delete r.misleading; delete r.note; } }
+    const topic = lessonFor(r.title); if (!topic || r.fixed || r.players.length || r.category === topic || r.category === 'Kits') continue;
+    r.category = topic; r.unsure = false; r.ai = 1; n++;
+  }
+  if (n) log(`✓ ${n} stories put right from hand-sorted lessons`);
 }

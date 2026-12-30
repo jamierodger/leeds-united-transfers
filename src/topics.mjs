@@ -14,9 +14,11 @@ const SURE = [
 ];
 const NEXT = [
   ['Matches', /\b(?:win|victory|loss|defeat|draw|fightback) (?:over|vs|against|at|to|v) |\b\d ?[-–] ?\d\b|\bbeat(?:s|en)?\b|\b(?:own[ -]goals?|motd|red card|sending off|late (?:goals?|winner|strike|show)|penalty (?:decision|call|shout)|var)\b|\boff-camera\b|\b(?:previews?|relish\w*) .{0,30}\bclash\b|\bverdict\b|\bfull-?time report\b|\bplayer ratings\b|\bhighlights\b|\bhead-to-head\b|\bmatch (?:report|preview|thread)\b|\bofficials announced\b|\breferee\b|\bbroadcast (?:selections?|picks?)\b|\bfixture changes?\b|\bplayer of the match\b|\b(?:what channel|how to watch)\b/],
-  ['Injuries and team news', /\binjur|\bteam news\b|\bdoubtful\b|\binjury doubts?\b|\bruled out\b|\bpredicted (?:xi|line-?up)|\bline-?ups?\b(?! changes)|\bstarting xi\b|\bsuspen(?:ded|sion)\b|\breturn dates?\b|\b(?:risk|cusp of|facing|face|serve|given|picks? up)\b.{0,25}\bbans?\b|\bnames? (?:his |the )?(?:side|xi|team)\b/],
+  ['Injuries and team news', /\binjur|\bteam news\b|\bdoubtful\b|\binjury doubts?\b|\bruled out\b|\bpredicted (?:xi|line-?up)|\bline-?ups?\b(?! changes)|\bstarting xi\b|\bsuspen(?:ded|sion)\b|\breturn dates?\b|\bgives? (?:\w+ )?updates? on\b(?!.{0,60}\b(?:contract|future|transfers?|stadium|takeover)\b)|\b(?:risk|cusp of|facing|face|serve|given|picks? up)\b.{0,25}\bbans?\b|\bnames? (?:his |the )?(?:side|xi|team)\b/],
   ['Manager and staff', /\bex-leeds coach\b|\bfarke\b.{0,40}\b(?:contract|future|sack(?:ed|ing)?|job|new deal|manager of the month|replacement)\b|\b(?:contract|future|sack\w*)\b.{0,30}\bfarke\b|\bsporting director\b|\bnew coach\b|\bhead of recruitment\b|\bcoaching staff\b/]
 ];
+// Signs that leave no doubt it is about a match, whoever is named or speaking: ratings, reports, and what was said after the whistle.
+const CLEAR = /\bplayer ratings\b|\b(?:match|full-?time) report\b|\bpost-?match\b|\b[a-z]+ \d+,? (?:v |vs )?[a-z]+(?: [a-z]+)? \d+ ?[:–-]|\b\d ?[-–] ?\d (?:win|defeat|loss|draw|victory|rout|thrashing|battering|hammering)\b/;
 const GENERIC = /^(?:premier league|every premier league|boxing day talking points|hits and misses|papers|transfer news live)\b|\b(?:10|ten) (?:talking points|things)\b|\bacross the (?:league|weekend)\b|\beach premier league club\b/;
 // Players and clubs are read as "a player" and "a club", so what it learns about one Hull match works for the next opponent too.
 const clubRe = new RegExp("\\b(?:" + clubNames.filter(n => !/^leeds/i.test(n)).map(n => plain(n).replace(/[^a-z0-9' -]/g, '')).filter(n => n.length > 3).sort((a, b) => b.length - a.length).join('|') + ")\\b", 'g');
@@ -26,10 +28,12 @@ const words = item => {
   for (let i = 1; i < t.length; i++) out.push(t[i - 1] + '_' + t[i]); return new Set(out);
 };
 const squadless = t => new Set(namesIn(t).filter(n => !inSquad(n)).map(plain));
+// Capitalised pairs in youth and women's headlines that are not people: the training ground, a cup round, a region.
+const PLACE = /\b(?:arch|round|midlands|road|park|stadium|women|cup|league)\b/;
 // A word-count model (naive Bayes). Small, quick, and the same input always gives the same answer.
 export function train(lessons) {
   const count = {}, docs = {}, all = new Map(), juniors = new Set(); let n = 0;
-  for (const { title, topic, w = 1 } of lessons) { if (!TOPICS.includes(topic) || topic === 'Other club news') continue; if (topic === 'Women and academy') for (const x of squadless(title)) juniors.add(x); const c = count[topic] ??= new Map(); docs[topic] = (docs[topic] || 0) + w; n += w; for (const x of words({ title })) { c.set(x, (c.get(x) || 0) + w); all.set(x, (all.get(x) || 0) + w); } }
+  for (const { title, topic, w = 1 } of lessons) { if (!TOPICS.includes(topic) || topic === 'Other club news') continue; if (topic === 'Women and academy') for (const x of squadless(title)) if (!PLACE.test(x)) juniors.add(x); const c = count[topic] ??= new Map(); docs[topic] = (docs[topic] || 0) + w; n += w; for (const x of words({ title })) { c.set(x, (c.get(x) || 0) + w); all.set(x, (all.get(x) || 0) + w); } }
   return { count, docs, n, all, juniors };
 }
 // Each word counts for a topic by how much more often it appears there than anywhere else. Topics with few lessons lean on the average.
@@ -38,6 +42,7 @@ export function guess(model, item, may = () => true) {
   return { topic: score[0]?.[0], margin: score.length > 1 ? score[0][1] - score[1][1] : 0, known: ws.length };
 }
 const seed = JSON.parse(readFileSync(new URL('../config/lessons.json', import.meta.url))).topics;
+export const lessonFor = title => lessons.find(l => l.title === title)?.topic ?? null;
 export const lessons = Object.entries(seed).flatMap(([topic, a]) => a.map(title => ({ title, topic })));
 let model = train(lessons), exact = new Map();
 // extra: what it has learned since. The owner's corrections count most, and always win for that exact story.
@@ -51,7 +56,7 @@ export function topicOf(item, { transfer = false, ours = true, using = model } =
   const first = hit(ours ? SURE : SURE.filter(([k]) => k !== 'Kits')); if (first && !(transfer && first !== 'Women and academy')) return { topic: first, sure: true };
   if (transfer) return { topic: 'Transfer talk', sure: true };
   const next = hit(NEXT); clubRe.lastIndex = 0;
-  if (GENERIC.test(t) || (!ours && next !== 'Injuries and team news' && (clubRe.test(t) || /\bpremier league\b|\b(?:efl|fa|carabao) cup\b|\bopta\b/.test(t)))) return { topic: 'Premier League', sure: GENERIC.test(t) }; if (next === 'Injuries and team news' && /\bfans\b|\bverdict\b/.test(t)) return { topic: 'Matches', sure: false }; if (next) return { topic: next, sure: next !== 'Matches' };
+  if (GENERIC.test(t) || (!ours && next !== 'Injuries and team news' && (clubRe.test(t) || /\bpremier league\b|\b(?:efl|fa|carabao) cup\b|\bopta\b/.test(t)))) return { topic: 'Premier League', sure: GENERIC.test(t) }; if (next === 'Injuries and team news' && /\bfans\b|\bverdict\b/.test(t)) return { topic: 'Matches', sure: false }; if (CLEAR.test(t) && !/\bfans\b/.test(t) && (!next || next === 'Matches')) return { topic: 'Matches', sure: true }; if (next) return { topic: next, sure: next !== 'Matches' };
   const g = guess(using, item, t => (using.docs[t] || 0) >= 20 && t !== 'Women and academy');
   if (!g.known) return { topic: 'Other club news', sure: false };
   return { topic: g.topic === 'Transfer talk' ? 'Other club news' : g.topic, sure: g.margin > 5, margin: g.margin };

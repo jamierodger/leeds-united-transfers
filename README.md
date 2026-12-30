@@ -44,7 +44,7 @@ Headlines are often clickbait, so each story goes through these steps (`src/read
 4. **What it really says** (`src/claims.mjs`): report, opinion, pundit chat or "what if"; whether the text shuts the move down; and whether one of our players may really leave, or the story is about cover for him or a new contract.
 5. **Second reader** (`src/reader.mjs`): Cloudflare's AI checks new transfer stories and unclear topics. It must copy the words that prove its answer, and it can only tone a claim down. Sites that ask AI tools to stay away only have their headline sent.
 
-It learns in four ways: ratings move as links come true or not (up to 15 points), a site whose transfer headlines do not match its stories loses up to 10, headlines the word model and AI agree on become new lessons, and the owner's corrections always win.
+It learns in four ways: ratings move as links come true or not (up to 15 points), a site whose transfer headlines do not match its stories loses up to 10, headlines the word model and AI agree on become new lessons, hand-sorted headlines settle the topic of those exact stories (saved ones too), and the owner's corrections always win.
 
 ## How the squad updates itself
 Every run compares the official squad page, finished deals in the news, and Wikipedia's squad section.
