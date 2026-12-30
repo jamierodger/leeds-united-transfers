@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T04:42:16.985Z",
+ "updated": "2026-12-30T05:42:18.846Z",
  "reports": [
   {
    "title": "Premier League transfer news: What every club plans to do in 2027 January window",
@@ -6812,6 +6812,54 @@
    "opinion": false,
    "players": [],
    "ai": 1
+  },
+  {
+   "title": "\"Good night to end a good year\" Stach reflects on brace against Hull",
+   "url": "https://www.leedsunited.com/en/news/good-night-to-end-a-good-year-stach-reflects-on-brace-against-hull",
+   "source": "Leeds United (official)",
+   "date": "2026-12-29T12:00:00.000Z",
+   "category": "Matches",
+   "unsure": false,
+   "origin": "Leeds United (official)",
+   "kind": "report",
+   "opinion": false,
+   "players": []
+  },
+  {
+   "title": "Farke hails \"perfect night\" after five-star performance",
+   "url": "https://www.leedsunited.com/en/news/farke-declares-perfect-night-after-five-star-performance",
+   "source": "Leeds United (official)",
+   "date": "2026-12-29T12:00:00.000Z",
+   "category": "Matches",
+   "unsure": false,
+   "origin": "Leeds United (official)",
+   "kind": "report",
+   "opinion": false,
+   "players": []
+  },
+  {
+   "title": "Mauled the Tigers! Watch Leeds' 5-0 win away to Hull City",
+   "url": "https://www.leedsunited.com/en/news/mauled-the-tigers-watch-leeds-5-0-win-away-to-hull-city",
+   "source": "Leeds United (official)",
+   "date": "2026-12-30T12:00:00.000Z",
+   "category": "Matches",
+   "origin": "Leeds United (official)",
+   "kind": "report",
+   "opinion": false,
+   "players": [],
+   "ai": 1
+  },
+  {
+   "title": "Trio exemplify impressive Leeds United trend during Hull romp that will only fuel European dreams",
+   "url": "https://www.leeds-live.co.uk/sport/leeds-united/trio-exemplify-impressive-leeds-united-35116651",
+   "source": "Leeds Live",
+   "date": "2026-12-30T05:00:00.000Z",
+   "category": "Matches",
+   "origin": "Leeds Live",
+   "kind": "report",
+   "opinion": false,
+   "players": [],
+   "ai": 1
   }
  ],
  "players": {
@@ -7884,8 +7932,8 @@
    "reliability": 1,
    "auto": true,
    "status": "ok",
-   "count": 3,
-   "lastOk": "2026-12-30T04:42:16.985Z",
+   "count": 6,
+   "lastOk": "2026-12-30T05:42:18.846Z",
    "rating": 1,
    "change": 0,
    "judged": 0,
@@ -7900,7 +7948,7 @@
    "auto": true,
    "status": "ok",
    "count": 19,
-   "lastOk": "2026-12-30T04:42:16.985Z",
+   "lastOk": "2026-12-30T05:42:18.846Z",
    "rating": 0.85,
    "change": 0,
    "judged": 0,
@@ -7915,7 +7963,7 @@
    "auto": true,
    "status": "ok",
    "count": 15,
-   "lastOk": "2026-12-30T04:42:16.985Z",
+   "lastOk": "2026-12-30T05:42:18.846Z",
    "rating": 0.75,
    "change": 0,
    "judged": 0,
@@ -7930,7 +7978,7 @@
    "auto": true,
    "status": "ok",
    "count": 10,
-   "lastOk": "2026-12-30T04:42:16.985Z",
+   "lastOk": "2026-12-30T05:42:18.846Z",
    "rating": 0.5,
    "change": 0,
    "judged": 0,
@@ -7945,7 +7993,7 @@
    "auto": true,
    "status": "ok",
    "count": 74,
-   "lastOk": "2026-12-30T04:42:16.985Z",
+   "lastOk": "2026-12-30T05:42:18.846Z",
    "rating": 0.24999999999999997,
    "change": -5,
    "judged": 0,
@@ -7963,7 +8011,7 @@
    "auto": true,
    "status": "ok",
    "count": 129,
-   "lastOk": "2026-12-30T04:42:16.985Z",
+   "lastOk": "2026-12-30T05:42:18.846Z",
    "rating": 0.35,
    "change": 0,
    "judged": 0,
@@ -7978,7 +8026,7 @@
    "auto": true,
    "status": "ok",
    "count": 20,
-   "lastOk": "2026-12-30T04:42:16.985Z",
+   "lastOk": "2026-12-30T05:42:18.846Z",
    "rating": 0.9,
    "change": 0,
    "judged": 0,
@@ -7993,7 +8041,7 @@
    "auto": true,
    "status": "ok",
    "count": 9,
-   "lastOk": "2026-12-30T04:42:16.985Z",
+   "lastOk": "2026-12-30T05:42:18.846Z",
    "rating": 0.88,
    "change": 0,
    "judged": 0,
@@ -8008,7 +8056,7 @@
    "auto": true,
    "status": "ok",
    "count": 20,
-   "lastOk": "2026-12-30T04:42:16.985Z",
+   "lastOk": "2026-12-30T05:42:18.846Z",
    "rating": 0.85,
    "change": 0,
    "judged": 0,
@@ -8023,7 +8071,7 @@
    "auto": true,
    "status": "ok",
    "count": 25,
-   "lastOk": "2026-12-30T04:42:16.985Z",
+   "lastOk": "2026-12-30T05:42:18.846Z",
    "rating": 0.6,
    "change": 0,
    "judged": 0,
@@ -8038,7 +8086,7 @@
    "auto": true,
    "status": "ok",
    "count": 100,
-   "lastOk": "2026-12-30T04:42:16.985Z",
+   "lastOk": "2026-12-30T05:42:18.846Z",
    "rating": 0.9,
    "change": 0,
    "judged": 0,
@@ -8053,7 +8101,7 @@
    "auto": true,
    "status": "ok",
    "count": 6,
-   "lastOk": "2026-12-30T04:42:16.985Z",
+   "lastOk": "2026-12-30T05:42:18.846Z",
    "rating": 0.85,
    "change": 0,
    "judged": 0,
@@ -8068,7 +8116,7 @@
    "auto": true,
    "status": "ok",
    "count": 24,
-   "lastOk": "2026-12-30T04:42:16.985Z",
+   "lastOk": "2026-12-30T05:42:18.846Z",
    "rating": 0.9,
    "change": 0,
    "judged": 0,
@@ -8083,7 +8131,7 @@
    "auto": true,
    "status": "ok",
    "count": 10,
-   "lastOk": "2026-12-30T04:42:16.985Z",
+   "lastOk": "2026-12-30T05:42:18.846Z",
    "rating": 0.7,
    "change": 0,
    "judged": 0,
@@ -8098,7 +8146,7 @@
    "auto": true,
    "status": "ok",
    "count": 10,
-   "lastOk": "2026-12-30T04:42:16.985Z",
+   "lastOk": "2026-12-30T05:42:18.846Z",
    "rating": 0.8,
    "change": 0,
    "judged": 0,
@@ -8113,7 +8161,7 @@
    "auto": true,
    "status": "ok",
    "count": 100,
-   "lastOk": "2026-12-30T04:42:16.985Z",
+   "lastOk": "2026-12-30T05:42:18.846Z",
    "rating": 0.55,
    "change": 0,
    "judged": 0,
@@ -8128,7 +8176,7 @@
    "auto": true,
    "status": "ok",
    "count": 50,
-   "lastOk": "2026-12-30T04:42:16.985Z",
+   "lastOk": "2026-12-30T05:42:18.846Z",
    "rating": 0.6,
    "change": 0,
    "judged": 0,
@@ -8143,7 +8191,7 @@
    "auto": true,
    "status": "ok",
    "count": 3,
-   "lastOk": "2026-12-30T04:42:16.985Z",
+   "lastOk": "2026-12-30T05:42:18.846Z",
    "rating": 0.75,
    "change": 0,
    "judged": 0,
@@ -10073,7 +10121,7 @@
     "tbc": false
    }
   ],
-  "fixturesAt": 1798605736985,
+  "fixturesAt": 1798609338846,
   "lastMatch": 1798579942783,
   "next": "2027-01-01T20:00:00.000ZEverton",
   "squad": [
@@ -11317,7 +11365,7 @@
    "19": "down",
    "20": "down"
   },
-  "at": 1798605736985,
+  "at": 1798609338846,
   "fixtures": [
    {
     "week": 1,
@@ -14102,7 +14150,7 @@
     "date": "2026-12-30T20:15:00.000Z"
    }
   },
-  "oddsAt": 1798605736985,
+  "oddsAt": 1798609338846,
   "played": {
    "ARS_COV": "2026-08-21T19:00:00.000Z",
    "HUL_MUN": "2026-08-22T11:30:00.000Z",
@@ -16005,7 +16053,7 @@
     "r": "L"
    }
   ],
-  "at": 1798605736985
+  "at": 1798609338846
  },
  "rivalsFixed": true,
  "verdicts": [],
@@ -16117,6 +16165,11 @@
  },
  "reader": 3,
  "lessons": [
+  {
+   "title": "Mauled the Tigers! Watch Leeds' 5-0 win away to Hull City",
+   "topic": "Matches",
+   "by": "ai"
+  },
   {
    "title": "Tuesday's Premier League predictions including Everton vs. Man City, Tottenham vs. Brighton",
    "topic": "Premier League",
@@ -16364,238 +16417,238 @@
     "tried": {
      "sky": 1798579942783,
      "nbc": 1798584139471,
-     "them": 1798605736985
+     "them": 1798609338846
     },
     "bbc": "https://www.bbc.co.uk/sport/football/videos/ck879wwwl4gpo"
    }
   },
   "info": {
    "UBu4InaV-7o": {
-    "at": 1798535616248,
+    "at": 1798609338846,
     "ok": true,
     "embed": true,
     "secs": 641,
     "uk": false
    },
    "XXqqHfTys1s": {
-    "at": 1798535616248,
+    "at": 1798609338846,
     "ok": true,
     "embed": true,
     "secs": 120,
     "uk": true
    },
    "Zd9LD0wdTfs": {
-    "at": 1798535616248,
+    "at": 1798609338846,
     "ok": true,
     "embed": true,
     "secs": 183,
     "uk": true
    },
    "7HMnRcndZrs": {
-    "at": 1798535616248,
+    "at": 1798609338846,
     "ok": true,
     "embed": true,
     "secs": 632,
     "uk": false
    },
    "11SEUgriauI": {
-    "at": 1798535616248,
+    "at": 1798609338846,
     "ok": true,
     "embed": true,
     "secs": 120,
     "uk": true
    },
    "AkmqbRpRQJc": {
-    "at": 1798535616248,
+    "at": 1798609338846,
     "ok": true,
     "embed": true,
     "secs": 555,
     "uk": false
    },
    "oitp70hNr-Y": {
-    "at": 1798535616248,
+    "at": 1798609338846,
     "ok": true,
     "embed": true,
     "secs": 120,
     "uk": true
    },
    "oSRgmT-S3zM": {
-    "at": 1798535616248,
+    "at": 1798609338846,
     "ok": true,
     "embed": true,
     "secs": 499,
     "uk": false
    },
    "lhodVnPYiNM": {
-    "at": 1798535616248,
+    "at": 1798609338846,
     "ok": true,
     "embed": true,
     "secs": 120,
     "uk": true
    },
    "XqQFIuOPRlw": {
-    "at": 1798535616248,
+    "at": 1798609338846,
     "ok": true,
     "embed": true,
     "secs": 384,
     "uk": true
    },
    "ldZQjvxfV8I": {
-    "at": 1798535616248,
+    "at": 1798609338846,
     "ok": true,
     "embed": true,
     "secs": 184,
     "uk": true
    },
    "STHFjOzlsgg": {
-    "at": 1798535616248,
+    "at": 1798609338846,
     "ok": true,
     "embed": true,
     "secs": 118,
     "uk": true
    },
    "8jBjAT-fl8g": {
-    "at": 1798535616248,
+    "at": 1798609338846,
     "ok": true,
     "embed": true,
     "secs": 1870,
     "uk": true
    },
    "3wt4F7ZiV9o": {
-    "at": 1798535616248,
+    "at": 1798609338846,
     "ok": true,
     "embed": true,
     "secs": 1470,
     "uk": true
    },
    "aQCK_R9-Xso": {
-    "at": 1798535616248,
+    "at": 1798609338846,
     "ok": true,
     "embed": true,
     "secs": 1372,
     "uk": true
    },
    "A_VYm7Nbn1M": {
-    "at": 1798535616248,
+    "at": 1798609338846,
     "ok": true,
     "embed": true,
     "secs": 334,
     "uk": true
    },
    "pMRjzNvhQJM": {
-    "at": 1798535616248,
+    "at": 1798609338846,
     "ok": true,
     "embed": true,
     "secs": 557,
     "uk": true
    },
    "nyccGI4BiC4": {
-    "at": 1798535616248,
+    "at": 1798609338846,
     "ok": true,
     "embed": true,
     "secs": 6,
     "uk": true
    },
    "zd6DDfOrm78": {
-    "at": 1798535616248,
+    "at": 1798609338846,
     "ok": true,
     "embed": true,
     "secs": 7,
     "uk": true
    },
    "9oUBWbMhKQY": {
-    "at": 1798535616248,
+    "at": 1798609338846,
     "ok": true,
     "embed": true,
     "secs": 8,
     "uk": true
    },
    "jNvRY4uc3QM": {
-    "at": 1798535616248,
+    "at": 1798609338846,
     "ok": true,
     "embed": true,
     "secs": 347,
     "uk": true
    },
    "pC19JpkotUc": {
-    "at": 1798535616248,
+    "at": 1798609338846,
     "ok": true,
     "embed": true,
     "secs": 179,
     "uk": true
    },
    "4fx41mHVhHA": {
-    "at": 1798535616248,
+    "at": 1798609338846,
     "ok": true,
     "embed": true,
     "secs": 1960,
     "uk": true
    },
    "iE6SQjTPhOw": {
-    "at": 1798535616248,
+    "at": 1798609338846,
     "ok": true,
     "embed": true,
     "secs": 1836,
     "uk": true
    },
    "xY45J70GsRU": {
-    "at": 1798535616248,
+    "at": 1798609338846,
     "ok": true,
     "embed": true,
     "secs": 26,
     "uk": true
    },
    "PtggYA1mf5w": {
-    "at": 1798535616248,
+    "at": 1798609338846,
     "ok": true,
     "embed": true,
     "secs": 50,
     "uk": true
    },
    "k3X7HRXa2kY": {
-    "at": 1798535616248,
+    "at": 1798609338846,
     "ok": true,
     "embed": true,
     "secs": 1945,
     "uk": true
    },
    "wxanPEx-exw": {
-    "at": 1798535616248,
+    "at": 1798609338846,
     "ok": true,
     "embed": true,
     "secs": 2558,
     "uk": true
    },
    "HhArga0YSQ0": {
-    "at": 1798535616248,
+    "at": 1798609338846,
     "ok": true,
     "embed": true,
     "secs": 647,
     "uk": true
    },
    "uqgeJAgBrT8": {
-    "at": 1798535616248,
+    "at": 1798609338846,
     "ok": true,
     "embed": true,
     "secs": 54,
     "uk": true
    },
    "W3sw7OQTQAY": {
-    "at": 1798535616248,
+    "at": 1798609338846,
     "ok": true,
     "embed": true,
     "secs": 106,
     "uk": true
    },
    "HPXkPNdYqPU": {
-    "at": 1798536010602,
+    "at": 1798609338846,
     "ok": true,
     "embed": true,
     "secs": 194,
     "uk": true
    },
    "nx5jTxjOFgQ": {
-    "at": 1798536010602,
+    "at": 1798609338846,
     "ok": true,
     "embed": true,
     "secs": 184,
@@ -16848,6 +16901,6 @@
    "Ipswich": "UCjNwxJec96lMWgCXjEDhXgQ",
    "Hull": "UC8MRV5E-Bi5qWomGjOF0ZQg"
   },
-  "at": 1798605736985
+  "at": 1798609338846
  }
 }
