@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T14:40:19.288Z",
+ "updated": "2026-12-30T15:40:35.819Z",
  "reports": [
   {
    "title": "Premier League transfer news: What every club plans to do in 2027 January window",
@@ -7189,6 +7189,31 @@
    "kind": "report",
    "opinion": false,
    "players": []
+  },
+  {
+   "title": "Leeds United vs. Everton: Head-to-head record and past meetings ahead of Premier League clash",
+   "url": "https://www.sportsmole.co.uk/football/leeds-united/head-to-head/leeds-vs-everton-head-to-head-record-and-past-meetings_579477.html",
+   "source": "Sports Mole",
+   "date": "2026-12-30T14:24:00.000Z",
+   "category": "Matches",
+   "origin": "Sports Mole",
+   "vague": true,
+   "kind": "report",
+   "opinion": false,
+   "players": [],
+   "ai": 1
+  },
+  {
+   "title": "Leeds United injury latest & Everton rotation challenge as Daniel Farke holds pre-game press conference",
+   "url": "https://www.yorkshireeveningpost.co.uk/sport/football/leeds-united/leeds-united-daniel-farke-press-conference-injury-team-news-everton-9532595",
+   "source": "Yorkshire Evening Post",
+   "date": "2026-12-30T14:56:27.000Z",
+   "category": "Injuries and team news",
+   "unsure": false,
+   "origin": "Yorkshire Evening Post",
+   "kind": "report",
+   "opinion": false,
+   "players": []
   }
  ],
  "players": {
@@ -8261,7 +8286,7 @@
    "auto": true,
    "status": "ok",
    "count": 3,
-   "lastOk": "2026-12-30T14:40:19.288Z",
+   "lastOk": "2026-12-30T15:40:35.819Z",
    "rating": 1,
    "change": 0,
    "judged": 0,
@@ -8276,7 +8301,7 @@
    "auto": true,
    "status": "ok",
    "count": 19,
-   "lastOk": "2026-12-30T14:40:19.288Z",
+   "lastOk": "2026-12-30T15:40:35.819Z",
    "rating": 0.85,
    "change": 0,
    "judged": 0,
@@ -8291,7 +8316,7 @@
    "auto": true,
    "status": "ok",
    "count": 15,
-   "lastOk": "2026-12-30T14:40:19.288Z",
+   "lastOk": "2026-12-30T15:40:35.819Z",
    "rating": 0.75,
    "change": 0,
    "judged": 0,
@@ -8306,7 +8331,7 @@
    "auto": true,
    "status": "ok",
    "count": 10,
-   "lastOk": "2026-12-30T14:40:19.288Z",
+   "lastOk": "2026-12-30T15:40:35.819Z",
    "rating": 0.5,
    "change": 0,
    "judged": 0,
@@ -8321,7 +8346,7 @@
    "auto": true,
    "status": "ok",
    "count": 69,
-   "lastOk": "2026-12-30T14:40:19.288Z",
+   "lastOk": "2026-12-30T15:40:35.819Z",
    "rating": 0.24999999999999997,
    "change": -5,
    "judged": 0,
@@ -8338,8 +8363,8 @@
    "reliability": 0.35,
    "auto": true,
    "status": "ok",
-   "count": 129,
-   "lastOk": "2026-12-30T14:40:19.288Z",
+   "count": 131,
+   "lastOk": "2026-12-30T15:40:35.819Z",
    "rating": 0.35,
    "change": 0,
    "judged": 0,
@@ -8354,7 +8379,7 @@
    "auto": true,
    "status": "ok",
    "count": 20,
-   "lastOk": "2026-12-30T14:40:19.288Z",
+   "lastOk": "2026-12-30T15:40:35.819Z",
    "rating": 0.9,
    "change": 0,
    "judged": 0,
@@ -8368,8 +8393,8 @@
    "reliability": 0.88,
    "auto": true,
    "status": "ok",
-   "count": 10,
-   "lastOk": "2026-12-30T14:40:19.288Z",
+   "count": 11,
+   "lastOk": "2026-12-30T15:40:35.819Z",
    "rating": 0.88,
    "change": 0,
    "judged": 0,
@@ -8384,7 +8409,7 @@
    "auto": true,
    "status": "ok",
    "count": 20,
-   "lastOk": "2026-12-30T14:40:19.288Z",
+   "lastOk": "2026-12-30T15:40:35.819Z",
    "rating": 0.85,
    "change": 0,
    "judged": 0,
@@ -8399,7 +8424,7 @@
    "auto": true,
    "status": "ok",
    "count": 25,
-   "lastOk": "2026-12-30T14:40:19.288Z",
+   "lastOk": "2026-12-30T15:40:35.819Z",
    "rating": 0.6,
    "change": 0,
    "judged": 0,
@@ -8414,7 +8439,7 @@
    "auto": true,
    "status": "ok",
    "count": 100,
-   "lastOk": "2026-12-30T14:40:19.288Z",
+   "lastOk": "2026-12-30T15:40:35.819Z",
    "rating": 0.9,
    "change": 0,
    "judged": 0,
@@ -8428,8 +8453,8 @@
    "reliability": 0.85,
    "auto": true,
    "status": "ok",
-   "count": 4,
-   "lastOk": "2026-12-30T14:40:19.288Z",
+   "count": 3,
+   "lastOk": "2026-12-30T15:40:35.819Z",
    "rating": 0.85,
    "change": 0,
    "judged": 0,
@@ -8444,7 +8469,7 @@
    "auto": true,
    "status": "ok",
    "count": 24,
-   "lastOk": "2026-12-30T14:40:19.288Z",
+   "lastOk": "2026-12-30T15:40:35.819Z",
    "rating": 0.9,
    "change": 0,
    "judged": 0,
@@ -8459,7 +8484,7 @@
    "auto": true,
    "status": "ok",
    "count": 10,
-   "lastOk": "2026-12-30T14:40:19.288Z",
+   "lastOk": "2026-12-30T15:40:35.819Z",
    "rating": 0.7,
    "change": 0,
    "judged": 0,
@@ -8474,7 +8499,7 @@
    "auto": true,
    "status": "ok",
    "count": 10,
-   "lastOk": "2026-12-30T14:40:19.288Z",
+   "lastOk": "2026-12-30T15:40:35.819Z",
    "rating": 0.8,
    "change": 0,
    "judged": 0,
@@ -8489,7 +8514,7 @@
    "auto": true,
    "status": "ok",
    "count": 100,
-   "lastOk": "2026-12-30T14:40:19.288Z",
+   "lastOk": "2026-12-30T15:40:35.819Z",
    "rating": 0.55,
    "change": 0,
    "judged": 0,
@@ -8504,7 +8529,7 @@
    "auto": true,
    "status": "ok",
    "count": 50,
-   "lastOk": "2026-12-30T14:40:19.288Z",
+   "lastOk": "2026-12-30T15:40:35.819Z",
    "rating": 0.6,
    "change": 0,
    "judged": 0,
@@ -8519,7 +8544,7 @@
    "auto": true,
    "status": "ok",
    "count": 3,
-   "lastOk": "2026-12-30T14:40:19.288Z",
+   "lastOk": "2026-12-30T15:40:35.819Z",
    "rating": 0.75,
    "change": 0,
    "judged": 0,
@@ -10306,6 +10331,14 @@
     "official": false,
     "date": "2026-12-30T12:30:00.000Z",
     "players": []
+   },
+   "leeds|https://www.yorkshireeveningpost.co.uk/sport/football/leeds-united/leeds-united-daniel-farke-press-conference-injury-team-news-everton-9532595": {
+    "at": 1798645235819,
+    "players": []
+   },
+   "them|https://www.yorkshireeveningpost.co.uk/sport/football/leeds-united/leeds-united-daniel-farke-press-conference-injury-team-news-everton-9532595": {
+    "at": 1798645235819,
+    "players": []
    }
   },
   "fixtures": [
@@ -10478,7 +10511,7 @@
     "tbc": false
    }
   ],
-  "fixturesAt": 1798641619288,
+  "fixturesAt": 1798645235819,
   "lastMatch": 1798579942783,
   "next": "2027-01-01T20:00:00.000ZEverton",
   "squad": [
@@ -10965,8 +10998,8 @@
   }
  },
  "brief": {
-  "key": "v10|Tottenham transfer news: Spurs 'plan to accept' offers for out-of-favour player this January|Man Utd, Tottenham 'closely monitoring' Leeds United-linked attacker ahead of January transfer window|Leeds United transfer news: Whites join Sunderland, Crystal Palace in striker hunt?|Chelsea ramp up interest in 18-year-old Oxford winger Mo Missanga ahead of potential £1million deal - with Arsenal and Leeds circling too|Alex Crook shares ‘hot take’ on Leeds ace for 2027, talkSPORT host agrees|Nico Elvedi on 'very special' first Leeds United goal|Chef loved by Leeds United stars opens new restaurant|Matterface fires back at Agbonlahor's DCL comments, he thinks he's anti-Leeds|‘We can dream big’ - Nico Elvedi makes ambition statement after ‘special moment’ vs Hull|‘Ain't nobody like...’ - Muharemovic sends message to Leeds teammate after dominant win vs Hull|Leeds United fan speaks in 'roars' after losing Hull City bet|'Astonishing' - Cundy amazed by what's happened to DCL at Leeds, O'Hara thinks it's 'unbelievable'|'Passports out for Farke' - why Leeds fans are dreaming of Europe|Joe Gelhardt reveals how Leeds made his dreams come true ahead of Hull reunion|Luke Humphries makes 'Cheeky' gesture to anti-Leeds chants at PDC World Darts Championship|Oxford United next manager: Ex-Sheffield United, Hull City and Leeds United men among early favourites",
-  "at": "2026-12-30T14:40:43.746Z",
+  "key": "v10|Tottenham transfer news: Spurs 'plan to accept' offers for out-of-favour player this January|Man Utd, Tottenham 'closely monitoring' Leeds United-linked attacker ahead of January transfer window|Leeds United transfer news: Whites join Sunderland, Crystal Palace in striker hunt?|Chelsea ramp up interest in 18-year-old Oxford winger Mo Missanga ahead of potential £1million deal - with Arsenal and Leeds circling too|Alex Crook shares ‘hot take’ on Leeds ace for 2027, talkSPORT host agrees|Nico Elvedi on 'very special' first Leeds United goal|Chef loved by Leeds United stars opens new restaurant|Matterface fires back at Agbonlahor's DCL comments, he thinks he's anti-Leeds|‘We can dream big’ - Nico Elvedi makes ambition statement after ‘special moment’ vs Hull|‘Ain't nobody like...’ - Muharemovic sends message to Leeds teammate after dominant win vs Hull|Leeds United fan speaks in 'roars' after losing Hull City bet|'Astonishing' - Cundy amazed by what's happened to DCL at Leeds, O'Hara thinks it's 'unbelievable'|'Passports out for Farke' - why Leeds fans are dreaming of Europe|Joe Gelhardt reveals how Leeds made his dreams come true ahead of Hull reunion|Luke Humphries makes 'Cheeky' gesture to anti-Leeds chants at PDC World Darts Championship|Oxford United next manager: Ex-Sheffield United, Hull City and Leeds United men among early favourites|Leeds United legend Ian Harte auctioning shirts from club's historic Champions League run|Daniel Farke on Leeds United January transfer window and squad stance with Tottenham man answer|Ethan Ampadu assesses Hull City's start to the season and Leeds mentality|Leeds star reveals what he needs to get ‘better at’ ahead of return to team vs Hull tonight|Farke explains why he's 'so proud' of away fans after 5-0 rout of Hull City|James Justin on how 'best game plan of the season' led to Hull City win|Leeds United fan shop to shut with 'closed for good' message issued|'What a tool' - Deeney slams PL manager's comments in 'Unbelievable' admission on Leeds ace|Jamie Redknapp gives 'Nightmare' verdict after Becky Ives annoyed by what she has to say about Leeds",
+  "at": "2026-12-30T15:40:52.828Z",
   "overall": null,
   "points": [
    {
@@ -10982,7 +11015,7 @@
    },
    {
     "topic": "Transfers",
-    "text": "Leeds United, Manchester United, and Tottenham are reportedly eyeing a move for Celtic attacker Camilo Duran.",
+    "text": "Leeds United, Manchester United, and Tottenham Hotspur are reportedly eyeing a move for Celtic attacker Camilo Duran.",
     "from": [
      {
       "title": "Man Utd, Tottenham 'closely monitoring' Leeds United-linked attacker ahead of January transfer window",
@@ -10993,7 +11026,7 @@
    },
    {
     "topic": "Transfers",
-    "text": "Leeds United, Sunderland, and Crystal Palace are reportedly interested in signing Cardiff City player Jack Moylan this January.",
+    "text": "Leeds United, Sunderland, and Crystal Palace are reportedly interested in signing Cardiff City striker Jack Moylan this January.",
     "from": [
      {
       "title": "Leeds United transfer news: Whites join Sunderland, Crystal Palace in striker hunt?",
@@ -11004,7 +11037,7 @@
    },
    {
     "topic": "Transfers",
-    "text": "Chelsea, Arsenal, and Leeds United are reportedly interested in Oxford winger Mo Missanga.",
+    "text": "Chelsea, Arsenal, and Leeds United are reportedly interested in 18-year-old winger Mo Missanga.",
     "from": [
      {
       "title": "Chelsea ramp up interest in 18-year-old Oxford winger Mo Missanga ahead of potential £1million deal - with Arsenal and Leeds circling too",
@@ -11014,7 +11047,7 @@
     ]
    }
   ],
-  "stories": 16
+  "stories": 25
  },
  "league": {
   "season": "2026-27",
@@ -11745,7 +11778,7 @@
    "19": "down",
    "20": "down"
   },
-  "at": 1798641619288,
+  "at": 1798645235819,
   "fixtures": [
    {
     "week": 1,
@@ -14530,7 +14563,7 @@
     "date": "2026-12-30T20:15:00.000Z"
    }
   },
-  "oddsAt": 1798641619288,
+  "oddsAt": 1798645235819,
   "played": {
    "ARS_COV": "2026-08-21T19:00:00.000Z",
    "HUL_MUN": "2026-08-22T11:30:00.000Z",
@@ -16433,7 +16466,7 @@
     "r": "L"
    }
   ],
-  "at": 1798641619288
+  "at": 1798645235819
  },
  "rivalsFixed": true,
  "verdicts": [],
@@ -16545,6 +16578,11 @@
  },
  "reader": 3,
  "lessons": [
+  {
+   "title": "Leeds United vs. Everton: Head-to-head record and past meetings ahead of Premier League clash",
+   "topic": "Matches",
+   "by": "ai"
+  },
   {
    "title": "Hull City 0-5 Leeds United: Claws Out",
    "topic": "Matches",
@@ -17306,6 +17344,6 @@
    "Ipswich": "UCjNwxJec96lMWgCXjEDhXgQ",
    "Hull": "UC8MRV5E-Bi5qWomGjOF0ZQg"
   },
-  "at": 1798641619288
+  "at": 1798645235819
  }
 }

@@ -651,7 +651,7 @@
   }
  ],
  "moves": [],
- "updated": "2026-12-30T14:40:19.288Z",
+ "updated": "2026-12-30T15:40:35.819Z",
  "seeded": false,
  "players": [
   {
@@ -687,7 +687,7 @@
      "Repeated on 5 days over 9 days"
     ]
    },
-   "heat": 1.14,
+   "heat": 1.13,
    "trend": "colder",
    "days": [
     0,
@@ -787,7 +787,7 @@
      "2 original sources, strongest: TEAMtalk"
     ]
    },
-   "heat": 0.96,
+   "heat": 0.95,
    "trend": "hotter",
    "days": [
     0,
@@ -798,8 +798,8 @@
     0,
     1,
     0,
-    0,
     1,
+    0,
     0,
     0,
     0,
@@ -866,7 +866,7 @@
      "Repeated on 4 days over 30 days"
     ]
    },
-   "heat": 0.95,
+   "heat": 0.94,
    "trend": "hotter",
    "days": [
     0,
@@ -1087,7 +1087,7 @@
      "Only opinion or pundit talk, so scored low"
     ]
    },
-   "heat": 0.68,
+   "heat": 0.67,
    "trend": "steady",
    "days": [
     0,
@@ -1224,7 +1224,7 @@
      "The Athletic reports no plan for this to happen"
     ]
    },
-   "heat": 0.61,
+   "heat": 0.6,
    "trend": "colder",
    "days": [
     0,
@@ -1442,7 +1442,7 @@
      "1 original source, strongest: MOT Leeds News"
     ]
    },
-   "heat": 0.36,
+   "heat": 0.35,
    "trend": "new",
    "days": [
     0,
@@ -1960,7 +1960,7 @@
      "Diario AS says he is going to another club"
     ]
    },
-   "heat": 0.12,
+   "heat": 0.11,
    "trend": "colder",
    "days": [
     0,
@@ -2307,6 +2307,22 @@
   }
  ],
  "news": [
+  {
+   "title": "Leeds United injury latest & Everton rotation challenge as Daniel Farke holds pre-game press conference",
+   "url": "https://www.yorkshireeveningpost.co.uk/sport/football/leeds-united/leeds-united-daniel-farke-press-conference-injury-team-news-everton-9532595",
+   "source": "Yorkshire Evening Post",
+   "origin": "Yorkshire Evening Post",
+   "date": "2026-12-30T14:56:27.000Z",
+   "category": "Injuries and team news"
+  },
+  {
+   "title": "Leeds United vs. Everton: Head-to-head record and past meetings ahead of Premier League clash",
+   "url": "https://www.sportsmole.co.uk/football/leeds-united/head-to-head/leeds-vs-everton-head-to-head-record-and-past-meetings_579477.html",
+   "source": "Sports Mole",
+   "origin": "Sports Mole",
+   "date": "2026-12-30T14:24:00.000Z",
+   "category": "Matches"
+  },
   {
    "title": "Hull City 0-5 Leeds United: Claws Out",
    "url": "https://thesquareball.net/leeds-united/hull-city-0-5-leeds-united-claws-out/",
@@ -3496,22 +3512,6 @@
    "category": "Manager and staff"
   },
   {
-   "title": "Verdict: 0% Leeds strugglers must be dropped, Farke can't ignore what happened vs Aston Villa",
-   "url": "https://motleedsnews.com/match/harry-wilson-truth-at-leeds-united-clear-to-see-after-events-vs-aston-villa",
-   "source": "MOT Leeds News",
-   "origin": "MOT Leeds News",
-   "date": "2026-12-26T18:30:00.000Z",
-   "category": "Matches"
-  },
-  {
-   "title": "‘Reckless’ - Keith Hackett reacts to Aston Villa vs Leeds moment Stuart Pearce couldn’t believe",
-   "url": "https://motleedsnews.com/match/keith-hackett-reacts-to-aston-villa-vs-leeds-moment-stuart-pearce-couldnt-believe",
-   "source": "MOT Leeds News",
-   "origin": "MOT Leeds News",
-   "date": "2026-12-26T17:30:00.000Z",
-   "category": "Matches"
-  },
-  {
    "title": "Leeds United 27-28 Home Kit Info Leaked",
    "url": "https://www.footyheadlines.com/1041303232/leeds-united-27-28-home-kit-info-leaked.html",
    "source": "Footy Headlines",
@@ -3546,7 +3546,7 @@
    "auto": true,
    "status": "ok",
    "count": 3,
-   "lastOk": "2026-12-30T14:40:19.288Z",
+   "lastOk": "2026-12-30T15:40:35.819Z",
    "rating": 1,
    "change": 0,
    "judged": 0,
@@ -3561,7 +3561,7 @@
    "auto": true,
    "status": "ok",
    "count": 19,
-   "lastOk": "2026-12-30T14:40:19.288Z",
+   "lastOk": "2026-12-30T15:40:35.819Z",
    "rating": 0.85,
    "change": 0,
    "judged": 0,
@@ -3576,7 +3576,7 @@
    "auto": true,
    "status": "ok",
    "count": 15,
-   "lastOk": "2026-12-30T14:40:19.288Z",
+   "lastOk": "2026-12-30T15:40:35.819Z",
    "rating": 0.75,
    "change": 0,
    "judged": 0,
@@ -3591,7 +3591,7 @@
    "auto": true,
    "status": "ok",
    "count": 10,
-   "lastOk": "2026-12-30T14:40:19.288Z",
+   "lastOk": "2026-12-30T15:40:35.819Z",
    "rating": 0.5,
    "change": 0,
    "judged": 0,
@@ -3606,7 +3606,7 @@
    "auto": true,
    "status": "ok",
    "count": 69,
-   "lastOk": "2026-12-30T14:40:19.288Z",
+   "lastOk": "2026-12-30T15:40:35.819Z",
    "rating": 0.24999999999999997,
    "change": -5,
    "judged": 0,
@@ -3623,8 +3623,8 @@
    "reliability": 0.35,
    "auto": true,
    "status": "ok",
-   "count": 129,
-   "lastOk": "2026-12-30T14:40:19.288Z",
+   "count": 131,
+   "lastOk": "2026-12-30T15:40:35.819Z",
    "rating": 0.35,
    "change": 0,
    "judged": 0,
@@ -3639,7 +3639,7 @@
    "auto": true,
    "status": "ok",
    "count": 20,
-   "lastOk": "2026-12-30T14:40:19.288Z",
+   "lastOk": "2026-12-30T15:40:35.819Z",
    "rating": 0.9,
    "change": 0,
    "judged": 0,
@@ -3653,8 +3653,8 @@
    "reliability": 0.88,
    "auto": true,
    "status": "ok",
-   "count": 10,
-   "lastOk": "2026-12-30T14:40:19.288Z",
+   "count": 11,
+   "lastOk": "2026-12-30T15:40:35.819Z",
    "rating": 0.88,
    "change": 0,
    "judged": 0,
@@ -3669,7 +3669,7 @@
    "auto": true,
    "status": "ok",
    "count": 20,
-   "lastOk": "2026-12-30T14:40:19.288Z",
+   "lastOk": "2026-12-30T15:40:35.819Z",
    "rating": 0.85,
    "change": 0,
    "judged": 0,
@@ -3684,7 +3684,7 @@
    "auto": true,
    "status": "ok",
    "count": 25,
-   "lastOk": "2026-12-30T14:40:19.288Z",
+   "lastOk": "2026-12-30T15:40:35.819Z",
    "rating": 0.6,
    "change": 0,
    "judged": 0,
@@ -3699,7 +3699,7 @@
    "auto": true,
    "status": "ok",
    "count": 100,
-   "lastOk": "2026-12-30T14:40:19.288Z",
+   "lastOk": "2026-12-30T15:40:35.819Z",
    "rating": 0.9,
    "change": 0,
    "judged": 0,
@@ -3713,8 +3713,8 @@
    "reliability": 0.85,
    "auto": true,
    "status": "ok",
-   "count": 4,
-   "lastOk": "2026-12-30T14:40:19.288Z",
+   "count": 3,
+   "lastOk": "2026-12-30T15:40:35.819Z",
    "rating": 0.85,
    "change": 0,
    "judged": 0,
@@ -3729,7 +3729,7 @@
    "auto": true,
    "status": "ok",
    "count": 24,
-   "lastOk": "2026-12-30T14:40:19.288Z",
+   "lastOk": "2026-12-30T15:40:35.819Z",
    "rating": 0.9,
    "change": 0,
    "judged": 0,
@@ -3744,7 +3744,7 @@
    "auto": true,
    "status": "ok",
    "count": 10,
-   "lastOk": "2026-12-30T14:40:19.288Z",
+   "lastOk": "2026-12-30T15:40:35.819Z",
    "rating": 0.7,
    "change": 0,
    "judged": 0,
@@ -3759,7 +3759,7 @@
    "auto": true,
    "status": "ok",
    "count": 10,
-   "lastOk": "2026-12-30T14:40:19.288Z",
+   "lastOk": "2026-12-30T15:40:35.819Z",
    "rating": 0.8,
    "change": 0,
    "judged": 0,
@@ -3774,7 +3774,7 @@
    "auto": true,
    "status": "ok",
    "count": 100,
-   "lastOk": "2026-12-30T14:40:19.288Z",
+   "lastOk": "2026-12-30T15:40:35.819Z",
    "rating": 0.55,
    "change": 0,
    "judged": 0,
@@ -3789,7 +3789,7 @@
    "auto": true,
    "status": "ok",
    "count": 50,
-   "lastOk": "2026-12-30T14:40:19.288Z",
+   "lastOk": "2026-12-30T15:40:35.819Z",
    "rating": 0.6,
    "change": 0,
    "judged": 0,
@@ -3804,7 +3804,7 @@
    "auto": true,
    "status": "ok",
    "count": 3,
-   "lastOk": "2026-12-30T14:40:19.288Z",
+   "lastOk": "2026-12-30T15:40:35.819Z",
    "rating": 0.75,
    "change": 0,
    "judged": 0,
@@ -4337,7 +4337,7 @@
     }
    ]
   },
-  "checked": "2026-12-30T14:40:19.288Z",
+  "checked": "2026-12-30T15:40:35.819Z",
   "tvAt": "2026-12-30T14:40:19.288Z",
   "officials": {
    "referee": "Farai Hallam",
@@ -5480,7 +5480,7 @@
     ]
    }
   ],
-  "at": "2026-12-30T14:40:19.288Z",
+  "at": "2026-12-30T15:40:35.819Z",
   "week": {
    "no": 18,
    "matches": [
@@ -6106,7 +6106,7 @@
     "until": "8 January 2027"
    }
   ],
-  "at": "2026-12-30T14:40:19.288Z"
+  "at": "2026-12-30T15:40:35.819Z"
  },
  "window": {
   "name": "January 2027",
@@ -6521,7 +6521,7 @@
   ]
  },
  "brief": {
-  "at": "2026-12-30T14:40:43.746Z",
+  "at": "2026-12-30T15:40:52.828Z",
   "overall": null,
   "points": [
    {
@@ -6537,7 +6537,7 @@
    },
    {
     "topic": "Transfers",
-    "text": "Leeds United, Manchester United, and Tottenham are reportedly eyeing a move for Celtic attacker Camilo Duran.",
+    "text": "Leeds United, Manchester United, and Tottenham Hotspur are reportedly eyeing a move for Celtic attacker Camilo Duran.",
     "from": [
      {
       "title": "Man Utd, Tottenham 'closely monitoring' Leeds United-linked attacker ahead of January transfer window",
@@ -6548,7 +6548,7 @@
    },
    {
     "topic": "Transfers",
-    "text": "Leeds United, Sunderland, and Crystal Palace are reportedly interested in signing Cardiff City player Jack Moylan this January.",
+    "text": "Leeds United, Sunderland, and Crystal Palace are reportedly interested in signing Cardiff City striker Jack Moylan this January.",
     "from": [
      {
       "title": "Leeds United transfer news: Whites join Sunderland, Crystal Palace in striker hunt?",
@@ -6559,7 +6559,7 @@
    },
    {
     "topic": "Transfers",
-    "text": "Chelsea, Arsenal, and Leeds United are reportedly interested in Oxford winger Mo Missanga.",
+    "text": "Chelsea, Arsenal, and Leeds United are reportedly interested in 18-year-old winger Mo Missanga.",
     "from": [
      {
       "title": "Chelsea ramp up interest in 18-year-old Oxford winger Mo Missanga ahead of potential £1million deal - with Arsenal and Leeds circling too",
@@ -6569,6 +6569,6 @@
     ]
    }
   ],
-  "stories": 16
+  "stories": 25
  }
 }
