@@ -1,6 +1,6 @@
 // The app moved to https://ourend.violetbirch.co.uk. The old address shows this short page, which passes on what this browser had saved, then opens the new address.
 // What was saved travels after the # in the link. Browsers never send that part to any server. To undo the move, set MOVED to false and publish.
-export const MOVED = false, OLD = 'leeds-united-transfers.jamierodger-1.workers.dev', NEW = 'https://ourend.violetbirch.co.uk';
+export const MOVED = true, OLD = 'leeds-united-transfers.jamierodger-1.workers.dev', NEW = 'https://ourend.violetbirch.co.uk';
 const KEYS = ['leeds-settings', 'leeds-votes', 'leeds-xi', 'leeds-seen', 'leeds-alerts'];
 export const leaving = req => { const u = new URL(req.url); return MOVED && u.hostname === OLD && (req.method === 'GET' || req.method === 'HEAD') && (u.pathname === '/' || u.pathname === '/index.html'); };
 export const farewell = () => new Response(`<!doctype html><html lang="en-GB"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex"><title>Our End has moved</title>
