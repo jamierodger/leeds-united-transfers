@@ -651,7 +651,7 @@
   }
  ],
  "moves": [],
- "updated": "2026-12-30T20:10:35.852Z",
+ "updated": "2026-12-30T21:10:16.403Z",
  "seeded": false,
  "players": [
   {
@@ -687,7 +687,7 @@
      "Repeated on 5 days over 9 days"
     ]
    },
-   "heat": 1.08,
+   "heat": 1.07,
    "trend": "colder",
    "days": [
     0,
@@ -787,7 +787,7 @@
      "2 original sources, strongest: TEAMtalk"
     ]
    },
-   "heat": 0.91,
+   "heat": 0.9,
    "trend": "hotter",
    "days": [
     0,
@@ -866,7 +866,7 @@
      "Repeated on 4 days over 30 days"
     ]
    },
-   "heat": 0.9,
+   "heat": 0.89,
    "trend": "hotter",
    "days": [
     0,
@@ -945,7 +945,7 @@
      "1 original source, strongest: Daily Mail"
     ]
    },
-   "heat": 0.88,
+   "heat": 0.87,
    "trend": "new",
    "days": [
     0,
@@ -1006,7 +1006,7 @@
      "2 original sources, strongest: Leicestershire Live"
     ]
    },
-   "heat": 0.87,
+   "heat": 0.86,
    "trend": "steady",
    "days": [
     0,
@@ -1144,7 +1144,7 @@
      "Only opinion or pundit talk, so scored low"
     ]
    },
-   "heat": 0.65,
+   "heat": 0.64,
    "trend": "steady",
    "days": [
     0,
@@ -1223,7 +1223,7 @@
      "1 original source, strongest: Sports Mole"
     ]
    },
-   "heat": 0.61,
+   "heat": 0.6,
    "trend": "new",
    "days": [
     0,
@@ -1281,7 +1281,7 @@
      "The Athletic reports no plan for this to happen"
     ]
    },
-   "heat": 0.58,
+   "heat": 0.57,
    "trend": "colder",
    "days": [
     0,
@@ -1757,7 +1757,7 @@
      "1 original source, strongest: NUFC Blog"
     ]
    },
-   "heat": 0.15,
+   "heat": 0.14,
    "trend": "colder",
    "days": [
     0,
@@ -1817,7 +1817,7 @@
      "1 original source, strongest: NUFC Blog"
     ]
    },
-   "heat": 0.15,
+   "heat": 0.14,
    "trend": "colder",
    "days": [
     0,
@@ -2364,6 +2364,15 @@
   }
  ],
  "news": [
+  {
+   "title": "Verdict: Farke's comments today not reassuring for Leeds fan fave's future",
+   "url": "https://motleedsnews.com/transfers/why-latest-daniel-farke-comments-are-not-reassuring-for-ilia-gruevs-future-at-leeds",
+   "source": "MOT Leeds News",
+   "origin": "MOT Leeds News",
+   "date": "2026-12-30T20:30:00.000Z",
+   "category": "Matches",
+   "unsure": true
+  },
   {
    "title": "Tim Sherwood says 'special' Leeds player should still be at his former club",
    "url": "https://motleedsnews.com/match/tim-sherwood-names-club-ethan-ampadu-should-be-at-after-special-leeds-display",
@@ -3561,14 +3570,6 @@
    "category": "Matches"
   },
   {
-   "title": "Hull City vs Leeds United - prediction, team news, lineups",
-   "url": "https://www.sportsmole.co.uk/football/hull-city/preview/hull-city-vs-leeds-prediction-team-news-lineups_611875.html",
-   "source": "Sports Mole",
-   "origin": "Sports Mole",
-   "date": "2026-12-27T11:27:00.000Z",
-   "category": "Injuries and team news"
-  },
-  {
    "title": "Leeds United 27-28 Home Kit Info Leaked",
    "url": "https://www.footyheadlines.com/1041303232/leeds-united-27-28-home-kit-info-leaked.html",
    "source": "Footy Headlines",
@@ -3603,7 +3604,7 @@
    "auto": true,
    "status": "ok",
    "count": 3,
-   "lastOk": "2026-12-30T20:10:35.852Z",
+   "lastOk": "2026-12-30T21:10:16.403Z",
    "rating": 1,
    "change": 0,
    "judged": 0,
@@ -3618,7 +3619,7 @@
    "auto": true,
    "status": "ok",
    "count": 19,
-   "lastOk": "2026-12-30T20:10:35.852Z",
+   "lastOk": "2026-12-30T21:10:16.403Z",
    "rating": 0.85,
    "change": 0,
    "judged": 0,
@@ -3633,7 +3634,7 @@
    "auto": true,
    "status": "ok",
    "count": 15,
-   "lastOk": "2026-12-30T20:10:35.852Z",
+   "lastOk": "2026-12-30T21:10:16.403Z",
    "rating": 0.75,
    "change": 0,
    "judged": 0,
@@ -3648,7 +3649,7 @@
    "auto": true,
    "status": "ok",
    "count": 10,
-   "lastOk": "2026-12-30T20:10:35.852Z",
+   "lastOk": "2026-12-30T21:10:16.403Z",
    "rating": 0.5,
    "change": 0,
    "judged": 0,
@@ -3662,8 +3663,8 @@
    "reliability": 0.3,
    "auto": true,
    "status": "ok",
-   "count": 71,
-   "lastOk": "2026-12-30T20:10:35.852Z",
+   "count": 72,
+   "lastOk": "2026-12-30T21:10:16.403Z",
    "rating": 0.252,
    "change": -5,
    "judged": 0,
@@ -3681,7 +3682,7 @@
    "auto": true,
    "status": "ok",
    "count": 134,
-   "lastOk": "2026-12-30T20:10:35.852Z",
+   "lastOk": "2026-12-30T21:10:16.403Z",
    "rating": 0.35,
    "change": 0,
    "judged": 0,
@@ -3696,7 +3697,7 @@
    "auto": true,
    "status": "ok",
    "count": 19,
-   "lastOk": "2026-12-30T20:10:35.852Z",
+   "lastOk": "2026-12-30T21:10:16.403Z",
    "rating": 0.9,
    "change": 0,
    "judged": 0,
@@ -3711,7 +3712,7 @@
    "auto": true,
    "status": "ok",
    "count": 10,
-   "lastOk": "2026-12-30T20:10:35.852Z",
+   "lastOk": "2026-12-30T21:10:16.403Z",
    "rating": 0.88,
    "change": 0,
    "judged": 0,
@@ -3726,7 +3727,7 @@
    "auto": true,
    "status": "ok",
    "count": 20,
-   "lastOk": "2026-12-30T20:10:35.852Z",
+   "lastOk": "2026-12-30T21:10:16.403Z",
    "rating": 0.85,
    "change": 0,
    "judged": 0,
@@ -3741,7 +3742,7 @@
    "auto": true,
    "status": "ok",
    "count": 25,
-   "lastOk": "2026-12-30T20:10:35.852Z",
+   "lastOk": "2026-12-30T21:10:16.403Z",
    "rating": 0.6,
    "change": 0,
    "judged": 0,
@@ -3756,7 +3757,7 @@
    "auto": true,
    "status": "ok",
    "count": 100,
-   "lastOk": "2026-12-30T20:10:35.852Z",
+   "lastOk": "2026-12-30T21:10:16.403Z",
    "rating": 0.9,
    "change": 0,
    "judged": 0,
@@ -3771,7 +3772,7 @@
    "auto": true,
    "status": "ok",
    "count": 4,
-   "lastOk": "2026-12-30T20:10:35.852Z",
+   "lastOk": "2026-12-30T21:10:16.403Z",
    "rating": 0.85,
    "change": 0,
    "judged": 0,
@@ -3786,7 +3787,7 @@
    "auto": true,
    "status": "ok",
    "count": 24,
-   "lastOk": "2026-12-30T20:10:35.852Z",
+   "lastOk": "2026-12-30T21:10:16.403Z",
    "rating": 0.9,
    "change": 0,
    "judged": 0,
@@ -3801,7 +3802,7 @@
    "auto": true,
    "status": "ok",
    "count": 10,
-   "lastOk": "2026-12-30T20:10:35.852Z",
+   "lastOk": "2026-12-30T21:10:16.403Z",
    "rating": 0.7,
    "change": 0,
    "judged": 0,
@@ -3816,7 +3817,7 @@
    "auto": true,
    "status": "ok",
    "count": 10,
-   "lastOk": "2026-12-30T20:10:35.852Z",
+   "lastOk": "2026-12-30T21:10:16.403Z",
    "rating": 0.8,
    "change": 0,
    "judged": 0,
@@ -3831,7 +3832,7 @@
    "auto": true,
    "status": "ok",
    "count": 100,
-   "lastOk": "2026-12-30T20:10:35.852Z",
+   "lastOk": "2026-12-30T21:10:16.403Z",
    "rating": 0.55,
    "change": 0,
    "judged": 0,
@@ -3846,7 +3847,7 @@
    "auto": true,
    "status": "ok",
    "count": 50,
-   "lastOk": "2026-12-30T20:10:35.852Z",
+   "lastOk": "2026-12-30T21:10:16.403Z",
    "rating": 0.6,
    "change": 0,
    "judged": 0,
@@ -3861,7 +3862,7 @@
    "auto": true,
    "status": "ok",
    "count": 3,
-   "lastOk": "2026-12-30T20:10:35.852Z",
+   "lastOk": "2026-12-30T21:10:16.403Z",
    "rating": 0.75,
    "change": 0,
    "judged": 0,
@@ -4261,8 +4262,8 @@
     }
    ]
   },
-  "checked": "2026-12-30T20:10:35.852Z",
-  "tvAt": "2026-12-30T14:40:19.288Z",
+  "checked": "2026-12-30T21:10:16.403Z",
+  "tvAt": "2026-12-30T21:10:16.403Z",
   "officials": {
    "referee": "Farai Hallam",
    "var": "John Brooks",
@@ -5404,7 +5405,7 @@
     ]
    }
   ],
-  "at": "2026-12-30T20:10:35.852Z",
+  "at": "2026-12-30T21:10:16.403Z",
   "week": {
    "no": 18,
    "matches": [
@@ -6030,7 +6031,7 @@
     "until": "8 January 2027"
    }
   ],
-  "at": "2026-12-30T20:10:35.852Z"
+  "at": "2026-12-30T21:10:16.403Z"
  },
  "window": {
   "name": "January 2027",
