@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T06:42:16.391Z",
+ "updated": "2026-12-30T07:42:19.200Z",
  "reports": [
   {
    "title": "Premier League transfer news: What every club plans to do in 2027 January window",
@@ -6860,6 +6860,66 @@
    "opinion": false,
    "players": [],
    "ai": 1
+  },
+  {
+   "title": "'Astonishing' - Cundy amazed by what's happened to DCL at Leeds, O'Hara thinks it's 'unbelievable'",
+   "url": "https://motleedsnews.com/match/jason-cundy-astonished-by-whats-happened-to-dominic-calvert-lewin-at-leeds-ohara-thinks-its-unbelievable",
+   "source": "MOT Leeds News",
+   "date": "2026-12-30T07:15:00.000Z",
+   "category": "Matches",
+   "unsure": false,
+   "origin": "MOT Leeds News",
+   "kind": "chat",
+   "opinion": false,
+   "players": []
+  },
+  {
+   "title": "Sky Sports pundit names 'big question mark' Leeds have in January amid 'Outstanding' verdict",
+   "url": "https://motleedsnews.com/match/lee-hendrie-names-big-question-mark-daniel-farke-now-has-amid-outstanding-leeds-united-verdict",
+   "source": "MOT Leeds News",
+   "date": "2026-12-30T06:46:17.000Z",
+   "category": "Matches",
+   "origin": "MOT Leeds News",
+   "kind": "opinion",
+   "opinion": true,
+   "players": [],
+   "ai": 1
+  },
+  {
+   "title": "Leeds United fan speaks in 'roars' after losing Hull City bet",
+   "url": "https://www.bbc.co.uk/news/videos/c8x22el1x0qqo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Sport",
+   "date": "2026-12-30T07:24:19.000Z",
+   "category": "Fans and community",
+   "origin": "BBC Sport",
+   "kind": "chat",
+   "opinion": false,
+   "players": [],
+   "ai": 1
+  },
+  {
+   "title": "Lee Sobot: I watched Leeds United thrash Hull City and pair have created headache for team who need glue",
+   "url": "https://www.yorkshireeveningpost.co.uk/sport/football/leeds-united/leeds-united-hull-city-sean-longstaff-james-justin-joe-rodon-anton-stach-ethan-ampadu-9530365",
+   "source": "Yorkshire Evening Post",
+   "date": "2026-12-30T07:00:38.000Z",
+   "category": "Matches",
+   "unsure": false,
+   "origin": "Yorkshire Evening Post",
+   "kind": "report",
+   "opinion": false,
+   "players": []
+  },
+  {
+   "title": "Every word Daniel Farke said on Leeds United rout, Anton Stach and Ilia Gruev chants",
+   "url": "https://www.leeds-live.co.uk/sport/leeds-united/every-word-daniel-farke-said-35116664",
+   "source": "Leeds Live",
+   "date": "2026-12-30T07:30:00.000Z",
+   "category": "Injuries and team news",
+   "unsure": false,
+   "origin": "Leeds Live",
+   "kind": "report",
+   "opinion": false,
+   "players": []
   }
  ],
  "players": {
@@ -7933,7 +7993,7 @@
    "auto": true,
    "status": "ok",
    "count": 3,
-   "lastOk": "2026-12-30T06:42:16.391Z",
+   "lastOk": "2026-12-30T07:42:19.200Z",
    "rating": 1,
    "change": 0,
    "judged": 0,
@@ -7948,7 +8008,7 @@
    "auto": true,
    "status": "ok",
    "count": 19,
-   "lastOk": "2026-12-30T06:42:16.391Z",
+   "lastOk": "2026-12-30T07:42:19.200Z",
    "rating": 0.85,
    "change": 0,
    "judged": 0,
@@ -7963,7 +8023,7 @@
    "auto": true,
    "status": "ok",
    "count": 15,
-   "lastOk": "2026-12-30T06:42:16.391Z",
+   "lastOk": "2026-12-30T07:42:19.200Z",
    "rating": 0.75,
    "change": 0,
    "judged": 0,
@@ -7978,7 +8038,7 @@
    "auto": true,
    "status": "ok",
    "count": 10,
-   "lastOk": "2026-12-30T06:42:16.391Z",
+   "lastOk": "2026-12-30T07:42:19.200Z",
    "rating": 0.5,
    "change": 0,
    "judged": 0,
@@ -7993,7 +8053,7 @@
    "auto": true,
    "status": "ok",
    "count": 73,
-   "lastOk": "2026-12-30T06:42:16.391Z",
+   "lastOk": "2026-12-30T07:42:19.200Z",
    "rating": 0.24999999999999997,
    "change": -5,
    "judged": 0,
@@ -8011,7 +8071,7 @@
    "auto": true,
    "status": "ok",
    "count": 128,
-   "lastOk": "2026-12-30T06:42:16.391Z",
+   "lastOk": "2026-12-30T07:42:19.200Z",
    "rating": 0.35,
    "change": 0,
    "judged": 0,
@@ -8025,8 +8085,8 @@
    "reliability": 0.9,
    "auto": true,
    "status": "ok",
-   "count": 20,
-   "lastOk": "2026-12-30T06:42:16.391Z",
+   "count": 21,
+   "lastOk": "2026-12-30T07:42:19.200Z",
    "rating": 0.9,
    "change": 0,
    "judged": 0,
@@ -8041,7 +8101,7 @@
    "auto": true,
    "status": "ok",
    "count": 9,
-   "lastOk": "2026-12-30T06:42:16.391Z",
+   "lastOk": "2026-12-30T07:42:19.200Z",
    "rating": 0.88,
    "change": 0,
    "judged": 0,
@@ -8056,7 +8116,7 @@
    "auto": true,
    "status": "ok",
    "count": 20,
-   "lastOk": "2026-12-30T06:42:16.391Z",
+   "lastOk": "2026-12-30T07:42:19.200Z",
    "rating": 0.85,
    "change": 0,
    "judged": 0,
@@ -8071,7 +8131,7 @@
    "auto": true,
    "status": "ok",
    "count": 25,
-   "lastOk": "2026-12-30T06:42:16.391Z",
+   "lastOk": "2026-12-30T07:42:19.200Z",
    "rating": 0.6,
    "change": 0,
    "judged": 0,
@@ -8086,7 +8146,7 @@
    "auto": true,
    "status": "ok",
    "count": 100,
-   "lastOk": "2026-12-30T06:42:16.391Z",
+   "lastOk": "2026-12-30T07:42:19.200Z",
    "rating": 0.9,
    "change": 0,
    "judged": 0,
@@ -8100,8 +8160,8 @@
    "reliability": 0.85,
    "auto": true,
    "status": "ok",
-   "count": 6,
-   "lastOk": "2026-12-30T06:42:16.391Z",
+   "count": 5,
+   "lastOk": "2026-12-30T07:42:19.200Z",
    "rating": 0.85,
    "change": 0,
    "judged": 0,
@@ -8116,7 +8176,7 @@
    "auto": true,
    "status": "ok",
    "count": 24,
-   "lastOk": "2026-12-30T06:42:16.391Z",
+   "lastOk": "2026-12-30T07:42:19.200Z",
    "rating": 0.9,
    "change": 0,
    "judged": 0,
@@ -8131,7 +8191,7 @@
    "auto": true,
    "status": "ok",
    "count": 10,
-   "lastOk": "2026-12-30T06:42:16.391Z",
+   "lastOk": "2026-12-30T07:42:19.200Z",
    "rating": 0.7,
    "change": 0,
    "judged": 0,
@@ -8146,7 +8206,7 @@
    "auto": true,
    "status": "ok",
    "count": 10,
-   "lastOk": "2026-12-30T06:42:16.391Z",
+   "lastOk": "2026-12-30T07:42:19.200Z",
    "rating": 0.8,
    "change": 0,
    "judged": 0,
@@ -8161,7 +8221,7 @@
    "auto": true,
    "status": "ok",
    "count": 100,
-   "lastOk": "2026-12-30T06:42:16.391Z",
+   "lastOk": "2026-12-30T07:42:19.200Z",
    "rating": 0.55,
    "change": 0,
    "judged": 0,
@@ -8176,7 +8236,7 @@
    "auto": true,
    "status": "ok",
    "count": 50,
-   "lastOk": "2026-12-30T06:42:16.391Z",
+   "lastOk": "2026-12-30T07:42:19.200Z",
    "rating": 0.6,
    "change": 0,
    "judged": 0,
@@ -8191,7 +8251,7 @@
    "auto": true,
    "status": "ok",
    "count": 3,
-   "lastOk": "2026-12-30T06:42:16.391Z",
+   "lastOk": "2026-12-30T07:42:19.200Z",
    "rating": 0.75,
    "change": 0,
    "judged": 0,
@@ -9949,6 +10009,16 @@
       "why": null
      }
     ]
+   },
+   "leeds|https://www.leeds-live.co.uk/sport/leeds-united/every-word-daniel-farke-said-35116664": {
+    "at": 1798616539200,
+    "side": "leeds",
+    "title": "Every word Daniel Farke said on Leeds United rout, Anton Stach and Ilia Gruev chants",
+    "url": "https://www.leeds-live.co.uk/sport/leeds-united/every-word-daniel-farke-said-35116664",
+    "source": "Leeds Live",
+    "official": false,
+    "date": "2026-12-30T07:30:00.000Z",
+    "players": []
    }
   },
   "fixtures": [
@@ -10121,7 +10191,7 @@
     "tbc": false
    }
   ],
-  "fixturesAt": 1798612936391,
+  "fixturesAt": 1798616539200,
   "lastMatch": 1798579942783,
   "next": "2027-01-01T20:00:00.000ZEverton",
   "squad": [
@@ -10608,13 +10678,13 @@
   }
  },
  "brief": {
-  "key": "v10|Leeds United transfer news: Whites join Sunderland, Crystal Palace in striker hunt?|Daniel Farke pleased to see Leeds United's hunger against 'complicated' Hull City|Hull City boss certain of Leeds United’s European credentials after 5-0 battering|Sergej Jakirovic post-match interview - Hull City 0-5 Leeds United|Daniel Farke post-match interview - Hull City 0-5 Leeds United|Hull City 0 Leeds United 5: Show of force as mighty Whites hand out Tigers' first mauling of impressive season|Leeds United player ratings vs Hull City as Anton Stach and teammate get 9/10|Stach thumps in FIFTH for Leeds at Hull|'That just pinged in!' - Leeds hit Hull with a FOURTH from Stach|Joe Gelhardt reveals how Leeds made his dreams come true ahead of Hull reunion|Luke Humphries makes 'Cheeky' gesture to anti-Leeds chants at PDC World Darts Championship|Oxford United next manager: Ex-Sheffield United, Hull City and Leeds United men among early favourites|Leeds United legend Ian Harte auctioning shirts from club's historic Champions League run|Daniel Farke on Leeds United January transfer window and squad stance with Tottenham man answer|Ethan Ampadu assesses Hull City's start to the season and Leeds mentality|Farke explains why he's 'so proud' of away fans after 5-0 rout of Hull City|James Justin on how 'best game plan of the season' led to Hull City win|Leeds United fan shop to shut with 'closed for good' message issued|'What a tool' - Deeney slams PL manager's comments in 'Unbelievable' admission on Leeds ace|Jamie Redknapp gives 'Nightmare' verdict after Becky Ives annoyed by what she has to say about Leeds",
-  "at": "2026-12-29T23:42:45.446Z",
+  "key": "v10|Leeds United transfer news: Whites join Sunderland, Crystal Palace in striker hunt?|Leeds United fan speaks in 'roars' after losing Hull City bet|Daniel Farke pleased to see Leeds United's hunger against 'complicated' Hull City|Hull City boss certain of Leeds United’s European credentials after 5-0 battering|Sergej Jakirovic post-match interview - Hull City 0-5 Leeds United|Daniel Farke post-match interview - Hull City 0-5 Leeds United|Hull City 0 Leeds United 5: Show of force as mighty Whites hand out Tigers' first mauling of impressive season|Leeds United player ratings vs Hull City as Anton Stach and teammate get 9/10|Stach thumps in FIFTH for Leeds at Hull|'That just pinged in!' - Leeds hit Hull with a FOURTH from Stach|Joe Gelhardt reveals how Leeds made his dreams come true ahead of Hull reunion|Luke Humphries makes 'Cheeky' gesture to anti-Leeds chants at PDC World Darts Championship|Oxford United next manager: Ex-Sheffield United, Hull City and Leeds United men among early favourites|Leeds United legend Ian Harte auctioning shirts from club's historic Champions League run|Daniel Farke on Leeds United January transfer window and squad stance with Tottenham man answer|Ethan Ampadu assesses Hull City's start to the season and Leeds mentality|Farke explains why he's 'so proud' of away fans after 5-0 rout of Hull City|James Justin on how 'best game plan of the season' led to Hull City win|Leeds United fan shop to shut with 'closed for good' message issued|'What a tool' - Deeney slams PL manager's comments in 'Unbelievable' admission on Leeds ace",
+  "at": "2026-12-30T07:42:29.255Z",
   "overall": null,
   "points": [
    {
     "topic": "Manager",
-    "text": "Daniel Farke expressed his pride in the players' hunger and the away fans following the win at Hull City.",
+    "text": "Daniel Farke expressed his pride in the players' hunger and the away supporters following the win at Hull City.",
     "from": [
      {
       "title": "Daniel Farke pleased to see Leeds United's hunger against 'complicated' Hull City",
@@ -11365,7 +11435,7 @@
    "19": "down",
    "20": "down"
   },
-  "at": 1798612936391,
+  "at": 1798616539200,
   "fixtures": [
    {
     "week": 1,
@@ -14150,7 +14220,7 @@
     "date": "2026-12-30T20:15:00.000Z"
    }
   },
-  "oddsAt": 1798612936391,
+  "oddsAt": 1798616539200,
   "played": {
    "ARS_COV": "2026-08-21T19:00:00.000Z",
    "HUL_MUN": "2026-08-22T11:30:00.000Z",
@@ -16053,7 +16123,7 @@
     "r": "L"
    }
   ],
-  "at": 1798612936391
+  "at": 1798616539200
  },
  "rivalsFixed": true,
  "verdicts": [],
@@ -16128,7 +16198,7 @@
     ]
    }
   ],
-  "at": 1798591340416
+  "at": 1798616539200
  },
  "officials": {
   "id": "2027-01-01-everton",
@@ -16165,6 +16235,11 @@
  },
  "reader": 3,
  "lessons": [
+  {
+   "title": "Sky Sports pundit names 'big question mark' Leeds have in January amid 'Outstanding' verdict",
+   "topic": "Matches",
+   "by": "ai"
+  },
   {
    "title": "Mauled the Tigers! Watch Leeds' 5-0 win away to Hull City",
    "topic": "Matches",
@@ -16373,7 +16448,7 @@
     },
     "tried": {
      "sky": 1798549818356,
-     "them": 1798602137747
+     "them": 1798616539200
     }
    },
    "2026-12-19": {
@@ -16901,6 +16976,6 @@
    "Ipswich": "UCjNwxJec96lMWgCXjEDhXgQ",
    "Hull": "UC8MRV5E-Bi5qWomGjOF0ZQg"
   },
-  "at": 1798612936391
+  "at": 1798616539200
  }
 }
