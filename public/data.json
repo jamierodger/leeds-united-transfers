@@ -651,7 +651,7 @@
   }
  ],
  "moves": [],
- "updated": "2026-12-30T21:10:16.403Z",
+ "updated": "2026-12-30T22:10:19.810Z",
  "seeded": false,
  "players": [
   {
@@ -687,7 +687,7 @@
      "Repeated on 5 days over 9 days"
     ]
    },
-   "heat": 1.07,
+   "heat": 1.06,
    "trend": "colder",
    "days": [
     0,
@@ -787,7 +787,7 @@
      "2 original sources, strongest: TEAMtalk"
     ]
    },
-   "heat": 0.9,
+   "heat": 0.89,
    "trend": "hotter",
    "days": [
     0,
@@ -866,7 +866,7 @@
      "Repeated on 4 days over 30 days"
     ]
    },
-   "heat": 0.89,
+   "heat": 0.88,
    "trend": "hotter",
    "days": [
     0,
@@ -945,7 +945,7 @@
      "1 original source, strongest: Daily Mail"
     ]
    },
-   "heat": 0.87,
+   "heat": 0.86,
    "trend": "new",
    "days": [
     0,
@@ -1006,7 +1006,7 @@
      "2 original sources, strongest: Leicestershire Live"
     ]
    },
-   "heat": 0.86,
+   "heat": 0.85,
    "trend": "steady",
    "days": [
     0,
@@ -1075,8 +1075,8 @@
      "2 original sources, strongest: Sports Mole"
     ]
    },
-   "heat": 0.73,
-   "trend": "steady",
+   "heat": 0.72,
+   "trend": "colder",
    "days": [
     0,
     0,
@@ -1088,8 +1088,8 @@
     0,
     0,
     0,
-    1,
-    1,
+    2,
+    0,
     0,
     0
    ],
@@ -1144,7 +1144,7 @@
      "Only opinion or pundit talk, so scored low"
     ]
    },
-   "heat": 0.64,
+   "heat": 0.63,
    "trend": "steady",
    "days": [
     0,
@@ -1313,99 +1313,6 @@
    ]
   },
   {
-   "id": "lukas-nmecha",
-   "name": "Lukas Nmecha",
-   "done": null,
-   "dir": "out",
-   "no": 14,
-   "clubs": [
-    "FC Köln"
-   ],
-   "age": 28,
-   "nat": "German",
-   "pos": "forward",
-   "stats": {
-    "club": "Leeds United",
-    "apps": 31,
-    "goals": 6
-   },
-   "wiki": "https://en.wikipedia.org/wiki/Lukas_Nmecha",
-   "verified": true,
-   "stage": "Interest",
-   "firm": [
-    "FC Köln"
-   ],
-   "cred": {
-    "score": 54,
-    "label": "Credible",
-    "why": [
-     "2 original sources, strongest: Bild",
-     "Repeated on 4 days over 62 days"
-    ]
-   },
-   "heat": 0.37,
-   "trend": "colder",
-   "days": [
-    0,
-    1,
-    0,
-    0,
-    0,
-    2,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0
-   ],
-   "first": "2026-10-21T12:00:00.000Z",
-   "last": "2026-12-22T12:30:00.000Z",
-   "reports": [
-    {
-     "title": "Leeds attacker wanted on loan ASAP in January - report",
-     "url": "https://motleedsnews.com/transfers/lukas-nmecha-wanted-as-soon-as-possible-as-january-exit-latest-revealed-at-leeds-united",
-     "source": "MOT Leeds News",
-     "origin": "Bild",
-     "date": "2026-12-22T12:30:00.000Z",
-     "note": "This is about Lukas Nmecha"
-    },
-    {
-     "title": "Player keen on leaving Leeds United – Whites renewal makes loan easier",
-     "url": "https://sportwitness.co.uk/player-keen-on-leaving-leeds-united-whites-renewal-gives-hope-to-club-for-january-deal/",
-     "source": "Sport Witness",
-     "origin": "Bild",
-     "date": "2026-12-22T11:37:12.000Z",
-     "note": "This is about Lukas Nmecha"
-    },
-    {
-     "title": "View: 52-app Leeds struggler deserves final chance despite possibility of ‘terrific’ replacement in Jan",
-     "url": "https://motleedsnews.com/transfers/lukas-nmecha-set-for-now-or-never-leeds-united-moment-amid-wilson-isidor-update",
-     "source": "MOT Leeds News",
-     "origin": "MOT Leeds News",
-     "date": "2026-12-18T12:00:00.000Z",
-     "kind": "opinion"
-    },
-    {
-     "title": "Bundesliga club determined over January signing as Leeds United player targeted",
-     "url": "https://sportwitness.co.uk/bundesliga-club-determined-over-january-signing-as-leeds-united-player-targeted/",
-     "source": "Sport Witness",
-     "origin": "Bild",
-     "date": "2026-12-16T11:06:04.000Z",
-     "note": "This is about Lukas Nmecha"
-    },
-    {
-     "title": "Lukas Nmecha has 'opportunities to leave' Elland Road in January",
-     "url": "https://www.sportsmole.co.uk/football/leeds-united/transfer-talk/news/january-switch-nmecha-has-opportunities-to-leave-leeds_607346.html",
-     "source": "Sports Mole",
-     "origin": "Bild",
-     "date": "2026-10-21T12:00:00.000Z"
-    }
-   ]
-  },
-  {
    "id": "ilia-gruev",
    "name": "Ilia Gruev",
    "done": null,
@@ -1470,6 +1377,99 @@
    ]
   },
   {
+   "id": "lukas-nmecha",
+   "name": "Lukas Nmecha",
+   "done": null,
+   "dir": "out",
+   "no": 14,
+   "clubs": [
+    "FC Köln"
+   ],
+   "age": 28,
+   "nat": "German",
+   "pos": "forward",
+   "stats": {
+    "club": "Leeds United",
+    "apps": 31,
+    "goals": 6
+   },
+   "wiki": "https://en.wikipedia.org/wiki/Lukas_Nmecha",
+   "verified": true,
+   "stage": "Interest",
+   "firm": [
+    "FC Köln"
+   ],
+   "cred": {
+    "score": 54,
+    "label": "Credible",
+    "why": [
+     "2 original sources, strongest: Bild",
+     "Repeated on 4 days over 62 days"
+    ]
+   },
+   "heat": 0.36,
+   "trend": "colder",
+   "days": [
+    0,
+    1,
+    0,
+    0,
+    0,
+    2,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "first": "2026-10-21T12:00:00.000Z",
+   "last": "2026-12-22T12:30:00.000Z",
+   "reports": [
+    {
+     "title": "Leeds attacker wanted on loan ASAP in January - report",
+     "url": "https://motleedsnews.com/transfers/lukas-nmecha-wanted-as-soon-as-possible-as-january-exit-latest-revealed-at-leeds-united",
+     "source": "MOT Leeds News",
+     "origin": "Bild",
+     "date": "2026-12-22T12:30:00.000Z",
+     "note": "This is about Lukas Nmecha"
+    },
+    {
+     "title": "Player keen on leaving Leeds United – Whites renewal makes loan easier",
+     "url": "https://sportwitness.co.uk/player-keen-on-leaving-leeds-united-whites-renewal-gives-hope-to-club-for-january-deal/",
+     "source": "Sport Witness",
+     "origin": "Bild",
+     "date": "2026-12-22T11:37:12.000Z",
+     "note": "This is about Lukas Nmecha"
+    },
+    {
+     "title": "View: 52-app Leeds struggler deserves final chance despite possibility of ‘terrific’ replacement in Jan",
+     "url": "https://motleedsnews.com/transfers/lukas-nmecha-set-for-now-or-never-leeds-united-moment-amid-wilson-isidor-update",
+     "source": "MOT Leeds News",
+     "origin": "MOT Leeds News",
+     "date": "2026-12-18T12:00:00.000Z",
+     "kind": "opinion"
+    },
+    {
+     "title": "Bundesliga club determined over January signing as Leeds United player targeted",
+     "url": "https://sportwitness.co.uk/bundesliga-club-determined-over-january-signing-as-leeds-united-player-targeted/",
+     "source": "Sport Witness",
+     "origin": "Bild",
+     "date": "2026-12-16T11:06:04.000Z",
+     "note": "This is about Lukas Nmecha"
+    },
+    {
+     "title": "Lukas Nmecha has 'opportunities to leave' Elland Road in January",
+     "url": "https://www.sportsmole.co.uk/football/leeds-united/transfer-talk/news/january-switch-nmecha-has-opportunities-to-leave-leeds_607346.html",
+     "source": "Sports Mole",
+     "origin": "Bild",
+     "date": "2026-10-21T12:00:00.000Z"
+    }
+   ]
+  },
+  {
    "id": "tobias-moi",
    "name": "Tobias Moi",
    "done": null,
@@ -1499,7 +1499,7 @@
      "1 original source, strongest: MOT Leeds News"
     ]
    },
-   "heat": 0.34,
+   "heat": 0.33,
    "trend": "new",
    "days": [
     0,
@@ -1560,7 +1560,7 @@
      "3 original sources, strongest: Daily Mail"
     ]
    },
-   "heat": 0.29,
+   "heat": 0.28,
    "trend": "colder",
    "days": [
     0,
@@ -2364,6 +2364,14 @@
   }
  ],
  "news": [
+  {
+   "title": "View: The reveal that shows Leeds star really is the perfect player",
+   "url": "https://motleedsnews.com/match/the-reveal-that-shows-why-tarik-muharemovic-is-more-than-just-a-defender-to-leeds-united",
+   "source": "MOT Leeds News",
+   "origin": "MOT Leeds News",
+   "date": "2026-12-30T21:30:00.000Z",
+   "category": "Players"
+  },
   {
    "title": "Verdict: Farke's comments today not reassuring for Leeds fan fave's future",
    "url": "https://motleedsnews.com/transfers/why-latest-daniel-farke-comments-are-not-reassuring-for-ilia-gruevs-future-at-leeds",
@@ -3562,14 +3570,6 @@
    "category": "Matches"
   },
   {
-   "title": "'Wow, oh my God' - O'Hara & Cundy both say same thing ahead of upcoming Leeds vs Everton clash",
-   "url": "https://motleedsnews.com/match/jamie-ohara-and-jason-cundy-share-same-reaction-to-upcoming-leeds-fixture-oh-my-god-wow",
-   "source": "MOT Leeds News",
-   "origin": "MOT Leeds News",
-   "date": "2026-12-27T11:30:00.000Z",
-   "category": "Matches"
-  },
-  {
    "title": "Leeds United 27-28 Home Kit Info Leaked",
    "url": "https://www.footyheadlines.com/1041303232/leeds-united-27-28-home-kit-info-leaked.html",
    "source": "Footy Headlines",
@@ -3604,7 +3604,7 @@
    "auto": true,
    "status": "ok",
    "count": 3,
-   "lastOk": "2026-12-30T21:10:16.403Z",
+   "lastOk": "2026-12-30T22:10:19.810Z",
    "rating": 1,
    "change": 0,
    "judged": 0,
@@ -3619,7 +3619,7 @@
    "auto": true,
    "status": "ok",
    "count": 19,
-   "lastOk": "2026-12-30T21:10:16.403Z",
+   "lastOk": "2026-12-30T22:10:19.810Z",
    "rating": 0.85,
    "change": 0,
    "judged": 0,
@@ -3634,7 +3634,7 @@
    "auto": true,
    "status": "ok",
    "count": 15,
-   "lastOk": "2026-12-30T21:10:16.403Z",
+   "lastOk": "2026-12-30T22:10:19.810Z",
    "rating": 0.75,
    "change": 0,
    "judged": 0,
@@ -3649,7 +3649,7 @@
    "auto": true,
    "status": "ok",
    "count": 10,
-   "lastOk": "2026-12-30T21:10:16.403Z",
+   "lastOk": "2026-12-30T22:10:19.810Z",
    "rating": 0.5,
    "change": 0,
    "judged": 0,
@@ -3663,8 +3663,8 @@
    "reliability": 0.3,
    "auto": true,
    "status": "ok",
-   "count": 72,
-   "lastOk": "2026-12-30T21:10:16.403Z",
+   "count": 73,
+   "lastOk": "2026-12-30T22:10:19.810Z",
    "rating": 0.252,
    "change": -5,
    "judged": 0,
@@ -3682,7 +3682,7 @@
    "auto": true,
    "status": "ok",
    "count": 134,
-   "lastOk": "2026-12-30T21:10:16.403Z",
+   "lastOk": "2026-12-30T22:10:19.810Z",
    "rating": 0.35,
    "change": 0,
    "judged": 0,
@@ -3697,7 +3697,7 @@
    "auto": true,
    "status": "ok",
    "count": 19,
-   "lastOk": "2026-12-30T21:10:16.403Z",
+   "lastOk": "2026-12-30T22:10:19.810Z",
    "rating": 0.9,
    "change": 0,
    "judged": 0,
@@ -3711,8 +3711,8 @@
    "reliability": 0.88,
    "auto": true,
    "status": "ok",
-   "count": 10,
-   "lastOk": "2026-12-30T21:10:16.403Z",
+   "count": 8,
+   "lastOk": "2026-12-30T22:10:19.810Z",
    "rating": 0.88,
    "change": 0,
    "judged": 0,
@@ -3727,7 +3727,7 @@
    "auto": true,
    "status": "ok",
    "count": 20,
-   "lastOk": "2026-12-30T21:10:16.403Z",
+   "lastOk": "2026-12-30T22:10:19.810Z",
    "rating": 0.85,
    "change": 0,
    "judged": 0,
@@ -3742,7 +3742,7 @@
    "auto": true,
    "status": "ok",
    "count": 25,
-   "lastOk": "2026-12-30T21:10:16.403Z",
+   "lastOk": "2026-12-30T22:10:19.810Z",
    "rating": 0.6,
    "change": 0,
    "judged": 0,
@@ -3757,7 +3757,7 @@
    "auto": true,
    "status": "ok",
    "count": 100,
-   "lastOk": "2026-12-30T21:10:16.403Z",
+   "lastOk": "2026-12-30T22:10:19.810Z",
    "rating": 0.9,
    "change": 0,
    "judged": 0,
@@ -3771,8 +3771,8 @@
    "reliability": 0.85,
    "auto": true,
    "status": "ok",
-   "count": 4,
-   "lastOk": "2026-12-30T21:10:16.403Z",
+   "count": 3,
+   "lastOk": "2026-12-30T22:10:19.810Z",
    "rating": 0.85,
    "change": 0,
    "judged": 0,
@@ -3787,7 +3787,7 @@
    "auto": true,
    "status": "ok",
    "count": 24,
-   "lastOk": "2026-12-30T21:10:16.403Z",
+   "lastOk": "2026-12-30T22:10:19.810Z",
    "rating": 0.9,
    "change": 0,
    "judged": 0,
@@ -3802,7 +3802,7 @@
    "auto": true,
    "status": "ok",
    "count": 10,
-   "lastOk": "2026-12-30T21:10:16.403Z",
+   "lastOk": "2026-12-30T22:10:19.810Z",
    "rating": 0.7,
    "change": 0,
    "judged": 0,
@@ -3817,7 +3817,7 @@
    "auto": true,
    "status": "ok",
    "count": 10,
-   "lastOk": "2026-12-30T21:10:16.403Z",
+   "lastOk": "2026-12-30T22:10:19.810Z",
    "rating": 0.8,
    "change": 0,
    "judged": 0,
@@ -3832,7 +3832,7 @@
    "auto": true,
    "status": "ok",
    "count": 100,
-   "lastOk": "2026-12-30T21:10:16.403Z",
+   "lastOk": "2026-12-30T22:10:19.810Z",
    "rating": 0.55,
    "change": 0,
    "judged": 0,
@@ -3847,7 +3847,7 @@
    "auto": true,
    "status": "ok",
    "count": 50,
-   "lastOk": "2026-12-30T21:10:16.403Z",
+   "lastOk": "2026-12-30T22:10:19.810Z",
    "rating": 0.6,
    "change": 0,
    "judged": 0,
@@ -3862,7 +3862,7 @@
    "auto": true,
    "status": "ok",
    "count": 3,
-   "lastOk": "2026-12-30T21:10:16.403Z",
+   "lastOk": "2026-12-30T22:10:19.810Z",
    "rating": 0.75,
    "change": 0,
    "judged": 0,
@@ -4262,7 +4262,7 @@
     }
    ]
   },
-  "checked": "2026-12-30T21:10:16.403Z",
+  "checked": "2026-12-30T22:10:19.810Z",
   "tvAt": "2026-12-30T21:10:16.403Z",
   "officials": {
    "referee": "Farai Hallam",
@@ -4518,7 +4518,7 @@
    "them": {
     "code": "EVE",
     "name": "Everton",
-    "pos": 13,
+    "pos": 14,
     "form": [
      "D",
      "L",
@@ -4988,21 +4988,21 @@
     "pos": 1,
     "code": "ARS",
     "name": "Arsenal",
-    "p": 17,
-    "w": 11,
+    "p": 18,
+    "w": 12,
     "d": 5,
     "l": 1,
-    "f": 29,
-    "a": 15,
-    "pts": 38,
-    "gd": 14,
+    "f": 31,
+    "a": 16,
+    "pts": 41,
+    "gd": 15,
     "zone": "cl",
     "form": [
      "D",
+     "W",
+     "W",
      "D",
-     "W",
-     "W",
-     "D"
+     "W"
     ]
    },
    {
@@ -5091,6 +5091,27 @@
    },
    {
     "pos": 6,
+    "code": "BRE",
+    "name": "Brentford",
+    "p": 18,
+    "w": 7,
+    "d": 8,
+    "l": 3,
+    "f": 32,
+    "a": 18,
+    "pts": 29,
+    "gd": 14,
+    "zone": null,
+    "form": [
+     "D",
+     "W",
+     "L",
+     "D",
+     "W"
+    ]
+   },
+   {
+    "pos": 7,
     "code": "AVL",
     "name": "Aston Villa",
     "p": 17,
@@ -5108,27 +5129,6 @@
      "W",
      "W",
      "W"
-    ]
-   },
-   {
-    "pos": 7,
-    "code": "BRE",
-    "name": "Brentford",
-    "p": 17,
-    "w": 6,
-    "d": 8,
-    "l": 3,
-    "f": 29,
-    "a": 17,
-    "pts": 26,
-    "gd": 12,
-    "zone": null,
-    "form": [
-     "D",
-     "D",
-     "W",
-     "L",
-     "D"
     ]
    },
    {
@@ -5156,25 +5156,46 @@
     "pos": 9,
     "code": "NEW",
     "name": "Newcastle",
-    "p": 17,
+    "p": 18,
     "w": 7,
-    "d": 4,
+    "d": 5,
     "l": 6,
-    "f": 26,
-    "a": 23,
-    "pts": 25,
+    "f": 28,
+    "a": 25,
+    "pts": 26,
     "gd": 3,
     "zone": null,
     "form": [
-     "W",
      "L",
      "W",
      "W",
-     "L"
+     "L",
+     "D"
     ]
    },
    {
     "pos": 10,
+    "code": "BOU",
+    "name": "Bournemouth",
+    "p": 18,
+    "w": 7,
+    "d": 5,
+    "l": 6,
+    "f": 24,
+    "a": 23,
+    "pts": 26,
+    "gd": 1,
+    "zone": null,
+    "form": [
+     "L",
+     "L",
+     "D",
+     "L",
+     "W"
+    ]
+   },
+   {
+    "pos": 11,
     "code": "HUL",
     "name": "Hull",
     "p": 18,
@@ -5195,7 +5216,7 @@
     ]
    },
    {
-    "pos": 11,
+    "pos": 12,
     "code": "TOT",
     "name": "Tottenham",
     "p": 18,
@@ -5216,28 +5237,28 @@
     ]
    },
    {
-    "pos": 12,
-    "code": "BOU",
-    "name": "Bournemouth",
-    "p": 17,
-    "w": 6,
-    "d": 5,
-    "l": 6,
-    "f": 22,
-    "a": 23,
-    "pts": 23,
-    "gd": -1,
+    "pos": 13,
+    "code": "NFO",
+    "name": "Nott’m Forest",
+    "p": 18,
+    "w": 4,
+    "d": 7,
+    "l": 7,
+    "f": 19,
+    "a": 25,
+    "pts": 19,
+    "gd": -6,
     "zone": null,
     "form": [
      "D",
-     "L",
-     "L",
      "D",
-     "L"
+     "W",
+     "L",
+     "D"
     ]
    },
    {
-    "pos": 13,
+    "pos": 14,
     "code": "EVE",
     "name": "Everton",
     "p": 18,
@@ -5258,105 +5279,84 @@
     ]
    },
    {
-    "pos": 14,
-    "code": "NFO",
-    "name": "Nott’m Forest",
-    "p": 17,
-    "w": 4,
-    "d": 6,
-    "l": 7,
-    "f": 17,
-    "a": 23,
-    "pts": 18,
-    "gd": -6,
-    "zone": null,
-    "form": [
-     "D",
-     "D",
-     "D",
-     "W",
-     "L"
-    ]
-   },
-   {
     "pos": 15,
-    "code": "SUN",
-    "name": "Sunderland",
-    "p": 17,
+    "code": "MUN",
+    "name": "Man Utd",
+    "p": 18,
     "w": 4,
     "d": 5,
-    "l": 8,
-    "f": 16,
-    "a": 25,
+    "l": 9,
+    "f": 25,
+    "a": 35,
     "pts": 17,
-    "gd": -9,
+    "gd": -10,
     "zone": null,
     "form": [
+     "W",
+     "L",
      "L",
      "W",
-     "D",
-     "D",
      "W"
     ]
    },
    {
     "pos": 16,
-    "code": "COV",
-    "name": "Coventry",
-    "p": 17,
-    "w": 5,
-    "d": 1,
-    "l": 11,
-    "f": 18,
-    "a": 37,
-    "pts": 16,
-    "gd": -19,
+    "code": "SUN",
+    "name": "Sunderland",
+    "p": 18,
+    "w": 4,
+    "d": 5,
+    "l": 9,
+    "f": 16,
+    "a": 27,
+    "pts": 17,
+    "gd": -11,
     "zone": null,
     "form": [
      "W",
-     "L",
-     "L",
      "D",
+     "D",
+     "W",
      "L"
     ]
    },
    {
     "pos": 17,
-    "code": "MUN",
-    "name": "Man Utd",
-    "p": 17,
-    "w": 3,
-    "d": 5,
-    "l": 9,
-    "f": 23,
-    "a": 35,
-    "pts": 14,
-    "gd": -12,
+    "code": "COV",
+    "name": "Coventry",
+    "p": 18,
+    "w": 5,
+    "d": 1,
+    "l": 12,
+    "f": 19,
+    "a": 40,
+    "pts": 16,
+    "gd": -21,
     "zone": null,
     "form": [
      "L",
-     "W",
      "L",
+     "D",
      "L",
-     "W"
+     "L"
     ]
    },
    {
     "pos": 18,
     "code": "FUL",
     "name": "Fulham",
-    "p": 17,
+    "p": 18,
     "w": 2,
     "d": 7,
-    "l": 8,
-    "f": 15,
-    "a": 27,
+    "l": 9,
+    "f": 16,
+    "a": 29,
     "pts": 13,
-    "gd": -12,
+    "gd": -13,
     "zone": "down",
     "form": [
      "D",
-     "D",
+     "L",
      "L",
      "L",
      "L"
@@ -5364,27 +5364,6 @@
    },
    {
     "pos": 19,
-    "code": "CRY",
-    "name": "Crystal Palace",
-    "p": 17,
-    "w": 3,
-    "d": 4,
-    "l": 10,
-    "f": 23,
-    "a": 39,
-    "pts": 13,
-    "gd": -16,
-    "zone": "down",
-    "form": [
-     "L",
-     "D",
-     "W",
-     "D",
-     "D"
-    ]
-   },
-   {
-    "pos": 20,
     "code": "IPS",
     "name": "Ipswich",
     "p": 17,
@@ -5403,9 +5382,30 @@
      "L",
      "D"
     ]
+   },
+   {
+    "pos": 20,
+    "code": "CRY",
+    "name": "Crystal Palace",
+    "p": 18,
+    "w": 3,
+    "d": 4,
+    "l": 11,
+    "f": 23,
+    "a": 41,
+    "pts": 13,
+    "gd": -18,
+    "zone": "down",
+    "form": [
+     "D",
+     "W",
+     "D",
+     "D",
+     "L"
+    ]
    }
   ],
-  "at": "2026-12-30T21:10:16.403Z",
+  "at": "2026-12-30T22:10:19.810Z",
   "week": {
    "no": 18,
    "matches": [
@@ -5444,35 +5444,50 @@
      "home": "Coventry",
      "away": "Brentford",
      "us": false,
-     "score": null
+     "score": [
+      1,
+      3
+     ]
     },
     {
      "date": "2026-12-30T19:30:00.000Z",
      "home": "Crystal Palace",
      "away": "Bournemouth",
      "us": false,
-     "score": null
+     "score": [
+      0,
+      2
+     ]
     },
     {
      "date": "2026-12-30T19:30:00.000Z",
      "home": "Fulham",
      "away": "Arsenal",
      "us": false,
-     "score": null
+     "score": [
+      1,
+      2
+     ]
     },
     {
      "date": "2026-12-30T19:30:00.000Z",
      "home": "Man Utd",
      "away": "Sunderland",
      "us": false,
-     "score": null
+     "score": [
+      2,
+      0
+     ]
     },
     {
      "date": "2026-12-30T19:30:00.000Z",
      "home": "Newcastle",
      "away": "Nott’m Forest",
      "us": false,
-     "score": null
+     "score": [
+      2,
+      2
+     ]
     },
     {
      "date": "2026-12-30T20:15:00.000Z",
@@ -6031,7 +6046,7 @@
     "until": "8 January 2027"
    }
   ],
-  "at": "2026-12-30T21:10:16.403Z"
+  "at": "2026-12-30T22:10:19.810Z"
  },
  "window": {
   "name": "January 2027",
