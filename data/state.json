@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T16:24:55.994Z",
+ "updated": "2026-12-30T17:10:21.101Z",
  "reports": [
   {
    "title": "Premier League transfer news: What every club plans to do in 2027 January window",
@@ -7289,6 +7289,18 @@
    "kind": "report",
    "opinion": false,
    "players": []
+  },
+  {
+   "title": "Leeds United team news as they play it cautiously with midfielder ahead of Everton game",
+   "url": "https://www.yorkshirepost.co.uk/sport/football/leeds-united/leeds-united-team-news-as-they-play-it-cautiously-with-midfielder-ahead-of-everton-game-9533146",
+   "source": "Yorkshire Post",
+   "date": "2026-12-30T16:53:19.000Z",
+   "category": "Injuries and team news",
+   "unsure": false,
+   "origin": "Yorkshire Post",
+   "kind": "report",
+   "opinion": false,
+   "players": []
   }
  ],
  "players": {
@@ -8361,7 +8373,7 @@
    "auto": true,
    "status": "ok",
    "count": 3,
-   "lastOk": "2026-12-30T16:24:55.994Z",
+   "lastOk": "2026-12-30T17:10:21.101Z",
    "rating": 1,
    "change": 0,
    "judged": 0,
@@ -8376,7 +8388,7 @@
    "auto": true,
    "status": "ok",
    "count": 19,
-   "lastOk": "2026-12-30T16:24:55.994Z",
+   "lastOk": "2026-12-30T17:10:21.101Z",
    "rating": 0.85,
    "change": 0,
    "judged": 0,
@@ -8391,7 +8403,7 @@
    "auto": true,
    "status": "ok",
    "count": 15,
-   "lastOk": "2026-12-30T16:24:55.994Z",
+   "lastOk": "2026-12-30T17:10:21.101Z",
    "rating": 0.75,
    "change": 0,
    "judged": 0,
@@ -8406,7 +8418,7 @@
    "auto": true,
    "status": "ok",
    "count": 10,
-   "lastOk": "2026-12-30T16:24:55.994Z",
+   "lastOk": "2026-12-30T17:10:21.101Z",
    "rating": 0.5,
    "change": 0,
    "judged": 0,
@@ -8421,7 +8433,7 @@
    "auto": true,
    "status": "ok",
    "count": 69,
-   "lastOk": "2026-12-30T16:24:55.994Z",
+   "lastOk": "2026-12-30T17:10:21.101Z",
    "rating": 0.24999999999999997,
    "change": -5,
    "judged": 0,
@@ -8438,8 +8450,8 @@
    "reliability": 0.35,
    "auto": true,
    "status": "ok",
-   "count": 134,
-   "lastOk": "2026-12-30T16:24:55.994Z",
+   "count": 139,
+   "lastOk": "2026-12-30T17:10:21.101Z",
    "rating": 0.35,
    "change": 0,
    "judged": 0,
@@ -8453,8 +8465,8 @@
    "reliability": 0.9,
    "auto": true,
    "status": "ok",
-   "count": 20,
-   "lastOk": "2026-12-30T16:24:55.994Z",
+   "count": 19,
+   "lastOk": "2026-12-30T17:10:21.101Z",
    "rating": 0.9,
    "change": 0,
    "judged": 0,
@@ -8468,8 +8480,8 @@
    "reliability": 0.88,
    "auto": true,
    "status": "ok",
-   "count": 12,
-   "lastOk": "2026-12-30T16:24:55.994Z",
+   "count": 11,
+   "lastOk": "2026-12-30T17:10:21.101Z",
    "rating": 0.88,
    "change": 0,
    "judged": 0,
@@ -8484,7 +8496,7 @@
    "auto": true,
    "status": "ok",
    "count": 20,
-   "lastOk": "2026-12-30T16:24:55.994Z",
+   "lastOk": "2026-12-30T17:10:21.101Z",
    "rating": 0.85,
    "change": 0,
    "judged": 0,
@@ -8499,7 +8511,7 @@
    "auto": true,
    "status": "ok",
    "count": 25,
-   "lastOk": "2026-12-30T16:24:55.994Z",
+   "lastOk": "2026-12-30T17:10:21.101Z",
    "rating": 0.6,
    "change": 0,
    "judged": 0,
@@ -8514,7 +8526,7 @@
    "auto": true,
    "status": "ok",
    "count": 100,
-   "lastOk": "2026-12-30T16:24:55.994Z",
+   "lastOk": "2026-12-30T17:10:21.101Z",
    "rating": 0.9,
    "change": 0,
    "judged": 0,
@@ -8528,8 +8540,8 @@
    "reliability": 0.85,
    "auto": true,
    "status": "ok",
-   "count": 3,
-   "lastOk": "2026-12-30T16:24:55.994Z",
+   "count": 4,
+   "lastOk": "2026-12-30T17:10:21.101Z",
    "rating": 0.85,
    "change": 0,
    "judged": 0,
@@ -8544,7 +8556,7 @@
    "auto": true,
    "status": "ok",
    "count": 24,
-   "lastOk": "2026-12-30T16:24:55.994Z",
+   "lastOk": "2026-12-30T17:10:21.101Z",
    "rating": 0.9,
    "change": 0,
    "judged": 0,
@@ -8559,7 +8571,7 @@
    "auto": true,
    "status": "ok",
    "count": 10,
-   "lastOk": "2026-12-30T16:24:55.994Z",
+   "lastOk": "2026-12-30T17:10:21.101Z",
    "rating": 0.7,
    "change": 0,
    "judged": 0,
@@ -8574,7 +8586,7 @@
    "auto": true,
    "status": "ok",
    "count": 10,
-   "lastOk": "2026-12-30T16:24:55.994Z",
+   "lastOk": "2026-12-30T17:10:21.101Z",
    "rating": 0.8,
    "change": 0,
    "judged": 0,
@@ -8589,7 +8601,7 @@
    "auto": true,
    "status": "ok",
    "count": 100,
-   "lastOk": "2026-12-30T16:24:55.994Z",
+   "lastOk": "2026-12-30T17:10:21.101Z",
    "rating": 0.55,
    "change": 0,
    "judged": 0,
@@ -8604,7 +8616,7 @@
    "auto": true,
    "status": "ok",
    "count": 50,
-   "lastOk": "2026-12-30T16:24:55.994Z",
+   "lastOk": "2026-12-30T17:10:21.101Z",
    "rating": 0.6,
    "change": 0,
    "judged": 0,
@@ -8619,7 +8631,7 @@
    "auto": true,
    "status": "ok",
    "count": 3,
-   "lastOk": "2026-12-30T16:24:55.994Z",
+   "lastOk": "2026-12-30T17:10:21.101Z",
    "rating": 0.75,
    "change": 0,
    "judged": 0,
@@ -10525,6 +10537,18 @@
       "why": "calf"
      }
     ]
+   },
+   "leeds|https://www.yorkshirepost.co.uk/sport/football/leeds-united/leeds-united-team-news-as-they-play-it-cautiously-with-midfielder-ahead-of-everton-game-9533146": {
+    "at": 1798650621101,
+    "players": []
+   },
+   "leeds|https://www.yorkshireeveningpost.co.uk/sport/football/leeds-united/leeds-united-hull-city-team-news-score-goals-tv-live-9530753": {
+    "at": 1798650621101,
+    "players": []
+   },
+   "them|https://www.yorkshirepost.co.uk/sport/football/leeds-united/leeds-united-team-news-as-they-play-it-cautiously-with-midfielder-ahead-of-everton-game-9533146": {
+    "at": 1798650621101,
+    "players": []
    }
   },
   "fixtures": [
@@ -10697,7 +10721,7 @@
     "tbc": false
    }
   ],
-  "fixturesAt": 1798647895994,
+  "fixturesAt": 1798650621101,
   "lastMatch": 1798579942783,
   "next": "2027-01-01T20:00:00.000ZEverton",
   "squad": [
@@ -11964,7 +11988,7 @@
    "19": "down",
    "20": "down"
   },
-  "at": 1798647895994,
+  "at": 1798650621101,
   "fixtures": [
    {
     "week": 1,
@@ -14749,7 +14773,7 @@
     "date": "2026-12-30T20:15:00.000Z"
    }
   },
-  "oddsAt": 1798647895994,
+  "oddsAt": 1798650621101,
   "played": {
    "ARS_COV": "2026-08-21T19:00:00.000Z",
    "HUL_MUN": "2026-08-22T11:30:00.000Z",
@@ -16652,7 +16676,7 @@
     "r": "L"
    }
   ],
-  "at": 1798647895994
+  "at": 1798650621101
  },
  "rivalsFixed": true,
  "verdicts": [],
@@ -17051,7 +17075,7 @@
     "tried": {
      "sky": 1798579942783,
      "nbc": 1798584139471,
-     "them": 1798638018077
+     "them": 1798650621101
     },
     "bbc": "https://www.bbc.co.uk/sport/football/videos/ck879wwwl4gpo"
    }
@@ -17349,7 +17373,7 @@
    {
     "id": "ZWyp81dRGno",
     "title": "Daniel Farke pre-match press conference | Leeds United v Everton | Premier League",
-    "date": "2026-12-18T16:15:40Z",
+    "date": "2026-12-30T16:29:20Z",
     "ch": "UCyQcJHDN4uYfPa1DHzKVSnw"
    },
    {
@@ -17535,6 +17559,6 @@
    "Ipswich": "UCjNwxJec96lMWgCXjEDhXgQ",
    "Hull": "UC8MRV5E-Bi5qWomGjOF0ZQg"
   },
-  "at": 1798647895994
+  "at": 1798650621101
  }
 }

@@ -651,7 +651,7 @@
   }
  ],
  "moves": [],
- "updated": "2026-12-30T16:24:55.994Z",
+ "updated": "2026-12-30T17:10:21.101Z",
  "seeded": false,
  "players": [
   {
@@ -687,12 +687,12 @@
      "Repeated on 5 days over 9 days"
     ]
    },
-   "heat": 1.12,
+   "heat": 1.11,
    "trend": "colder",
    "days": [
     0,
-    0,
     1,
+    0,
     0,
     1,
     1,
@@ -949,8 +949,8 @@
      "2 original sources, strongest: Leicestershire Live"
     ]
    },
-   "heat": 0.9,
-   "trend": "new",
+   "heat": 0.89,
+   "trend": "steady",
    "days": [
     0,
     0,
@@ -962,8 +962,8 @@
     0,
     0,
     0,
-    0,
-    2,
+    1,
+    1,
     0,
     0
    ],
@@ -1018,7 +1018,7 @@
      "2 original sources, strongest: Sports Mole"
     ]
    },
-   "heat": 0.76,
+   "heat": 0.75,
    "trend": "new",
    "days": [
     0,
@@ -1087,7 +1087,7 @@
      "Only opinion or pundit talk, so scored low"
     ]
    },
-   "heat": 0.67,
+   "heat": 0.66,
    "trend": "steady",
    "days": [
     0,
@@ -1256,70 +1256,6 @@
    ]
   },
   {
-   "id": "ilia-gruev",
-   "name": "Ilia Gruev",
-   "done": null,
-   "dir": "out",
-   "no": 44,
-   "clubs": [],
-   "age": 26,
-   "nat": "Bulgarian",
-   "pos": "defensive midfielder",
-   "stats": {
-    "club": "Leeds United",
-    "apps": 78,
-    "goals": 0
-   },
-   "wiki": "https://en.wikipedia.org/wiki/Ilia_Gruev_(footballer%2C_born_2000)",
-   "verified": true,
-   "stage": "Contract talks",
-   "firm": [],
-   "cred": {
-    "score": 60,
-    "label": "Credible",
-    "why": [
-     "1 original source, strongest: Sky Sports"
-    ]
-   },
-   "heat": 0.38,
-   "trend": "colder",
-   "days": [
-    0,
-    0,
-    0,
-    0,
-    0,
-    2,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0
-   ],
-   "first": "2026-12-22T13:51:00.000Z",
-   "last": "2026-12-22T16:00:00.000Z",
-   "reports": [
-    {
-     "title": "Leeds player free to talk to clubs abroad in January despite Farke being 'big admirer' - Sky Sports",
-     "url": "https://motleedsnews.com/transfers/sky-sports-share-ilia-gruev-transfer-update-as-daniel-farkes-admiration-revealed",
-     "source": "MOT Leeds News",
-     "origin": "Sky Sports",
-     "date": "2026-12-22T16:00:00.000Z",
-     "note": "This is about Ilia Gruev"
-    },
-    {
-     "title": "Premier League transfer news: What every club plans to do in 2027 January window",
-     "url": "https://www.skysports.com/football/news/13626605/premier-league-transfer-news-what-every-club-plans-to-do-in-2027-january-window",
-     "source": "Sky Sports",
-     "origin": "Sky Sports",
-     "date": "2026-12-22T13:51:00.000Z"
-    }
-   ]
-  },
-  {
    "id": "lukas-nmecha",
    "name": "Lukas Nmecha",
    "done": null,
@@ -1409,6 +1345,70 @@
      "source": "Sports Mole",
      "origin": "Bild",
      "date": "2026-10-21T12:00:00.000Z"
+    }
+   ]
+  },
+  {
+   "id": "ilia-gruev",
+   "name": "Ilia Gruev",
+   "done": null,
+   "dir": "out",
+   "no": 44,
+   "clubs": [],
+   "age": 26,
+   "nat": "Bulgarian",
+   "pos": "defensive midfielder",
+   "stats": {
+    "club": "Leeds United",
+    "apps": 78,
+    "goals": 0
+   },
+   "wiki": "https://en.wikipedia.org/wiki/Ilia_Gruev_(footballer%2C_born_2000)",
+   "verified": true,
+   "stage": "Contract talks",
+   "firm": [],
+   "cred": {
+    "score": 60,
+    "label": "Credible",
+    "why": [
+     "1 original source, strongest: Sky Sports"
+    ]
+   },
+   "heat": 0.37,
+   "trend": "colder",
+   "days": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    2,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "first": "2026-12-22T13:51:00.000Z",
+   "last": "2026-12-22T16:00:00.000Z",
+   "reports": [
+    {
+     "title": "Leeds player free to talk to clubs abroad in January despite Farke being 'big admirer' - Sky Sports",
+     "url": "https://motleedsnews.com/transfers/sky-sports-share-ilia-gruev-transfer-update-as-daniel-farkes-admiration-revealed",
+     "source": "MOT Leeds News",
+     "origin": "Sky Sports",
+     "date": "2026-12-22T16:00:00.000Z",
+     "note": "This is about Ilia Gruev"
+    },
+    {
+     "title": "Premier League transfer news: What every club plans to do in 2027 January window",
+     "url": "https://www.skysports.com/football/news/13626605/premier-league-transfer-news-what-every-club-plans-to-do-in-2027-january-window",
+     "source": "Sky Sports",
+     "origin": "Sky Sports",
+     "date": "2026-12-22T13:51:00.000Z"
     }
    ]
   },
@@ -1649,8 +1649,8 @@
     0,
     0,
     0,
-    0,
     1,
+    0,
     0,
     0,
     0,
@@ -1830,8 +1830,8 @@
     0,
     0,
     0,
-    0,
     1,
+    0,
     0,
     0,
     0,
@@ -1967,8 +1967,8 @@
     0,
     0,
     0,
-    0,
     1,
+    0,
     0,
     0,
     0,
@@ -2307,6 +2307,14 @@
   }
  ],
  "news": [
+  {
+   "title": "Leeds United team news as they play it cautiously with midfielder ahead of Everton game",
+   "url": "https://www.yorkshirepost.co.uk/sport/football/leeds-united/leeds-united-team-news-as-they-play-it-cautiously-with-midfielder-ahead-of-everton-game-9533146",
+   "source": "Yorkshire Post",
+   "origin": "Yorkshire Post",
+   "date": "2026-12-30T16:53:19.000Z",
+   "category": "Injuries and team news"
+  },
   {
    "title": "Daniel Farke provides Leeds United team news for New Year’s Day visit of Everton with key men question marks",
    "url": "https://www.yorkshireeveningpost.co.uk/sport/football/leeds-united/leeds-united-everton-daniel-farke-gabi-gudmundsson-anton-stach-dan-james-brenden-aaronson-9530372",
@@ -3504,14 +3512,6 @@
    "category": "Matches"
   },
   {
-   "title": "Boxing Day football RECAP: Jeremy Doku and Erling Haaland spare blushes of Gianluigi Donnarumma after yet another nightmare error from goalkeeper, as Man City earn gritty win at Newcastle",
-   "url": "https://www.dailymail.com/sport/football/article-16388161/premier-league-boxing-day-football-live.html?ns_mchannel=rss&ito=1490&ns_campaign=1490",
-   "source": "Daily Mail",
-   "origin": "Daily Mail",
-   "date": "2026-12-26T22:50:17.000Z",
-   "category": "Premier League"
-  },
-  {
    "title": "Leeds United 27-28 Home Kit Info Leaked",
    "url": "https://www.footyheadlines.com/1041303232/leeds-united-27-28-home-kit-info-leaked.html",
    "source": "Footy Headlines",
@@ -3546,7 +3546,7 @@
    "auto": true,
    "status": "ok",
    "count": 3,
-   "lastOk": "2026-12-30T16:24:55.994Z",
+   "lastOk": "2026-12-30T17:10:21.101Z",
    "rating": 1,
    "change": 0,
    "judged": 0,
@@ -3561,7 +3561,7 @@
    "auto": true,
    "status": "ok",
    "count": 19,
-   "lastOk": "2026-12-30T16:24:55.994Z",
+   "lastOk": "2026-12-30T17:10:21.101Z",
    "rating": 0.85,
    "change": 0,
    "judged": 0,
@@ -3576,7 +3576,7 @@
    "auto": true,
    "status": "ok",
    "count": 15,
-   "lastOk": "2026-12-30T16:24:55.994Z",
+   "lastOk": "2026-12-30T17:10:21.101Z",
    "rating": 0.75,
    "change": 0,
    "judged": 0,
@@ -3591,7 +3591,7 @@
    "auto": true,
    "status": "ok",
    "count": 10,
-   "lastOk": "2026-12-30T16:24:55.994Z",
+   "lastOk": "2026-12-30T17:10:21.101Z",
    "rating": 0.5,
    "change": 0,
    "judged": 0,
@@ -3606,7 +3606,7 @@
    "auto": true,
    "status": "ok",
    "count": 69,
-   "lastOk": "2026-12-30T16:24:55.994Z",
+   "lastOk": "2026-12-30T17:10:21.101Z",
    "rating": 0.24999999999999997,
    "change": -5,
    "judged": 0,
@@ -3623,8 +3623,8 @@
    "reliability": 0.35,
    "auto": true,
    "status": "ok",
-   "count": 134,
-   "lastOk": "2026-12-30T16:24:55.994Z",
+   "count": 139,
+   "lastOk": "2026-12-30T17:10:21.101Z",
    "rating": 0.35,
    "change": 0,
    "judged": 0,
@@ -3638,8 +3638,8 @@
    "reliability": 0.9,
    "auto": true,
    "status": "ok",
-   "count": 20,
-   "lastOk": "2026-12-30T16:24:55.994Z",
+   "count": 19,
+   "lastOk": "2026-12-30T17:10:21.101Z",
    "rating": 0.9,
    "change": 0,
    "judged": 0,
@@ -3653,8 +3653,8 @@
    "reliability": 0.88,
    "auto": true,
    "status": "ok",
-   "count": 12,
-   "lastOk": "2026-12-30T16:24:55.994Z",
+   "count": 11,
+   "lastOk": "2026-12-30T17:10:21.101Z",
    "rating": 0.88,
    "change": 0,
    "judged": 0,
@@ -3669,7 +3669,7 @@
    "auto": true,
    "status": "ok",
    "count": 20,
-   "lastOk": "2026-12-30T16:24:55.994Z",
+   "lastOk": "2026-12-30T17:10:21.101Z",
    "rating": 0.85,
    "change": 0,
    "judged": 0,
@@ -3684,7 +3684,7 @@
    "auto": true,
    "status": "ok",
    "count": 25,
-   "lastOk": "2026-12-30T16:24:55.994Z",
+   "lastOk": "2026-12-30T17:10:21.101Z",
    "rating": 0.6,
    "change": 0,
    "judged": 0,
@@ -3699,7 +3699,7 @@
    "auto": true,
    "status": "ok",
    "count": 100,
-   "lastOk": "2026-12-30T16:24:55.994Z",
+   "lastOk": "2026-12-30T17:10:21.101Z",
    "rating": 0.9,
    "change": 0,
    "judged": 0,
@@ -3713,8 +3713,8 @@
    "reliability": 0.85,
    "auto": true,
    "status": "ok",
-   "count": 3,
-   "lastOk": "2026-12-30T16:24:55.994Z",
+   "count": 4,
+   "lastOk": "2026-12-30T17:10:21.101Z",
    "rating": 0.85,
    "change": 0,
    "judged": 0,
@@ -3729,7 +3729,7 @@
    "auto": true,
    "status": "ok",
    "count": 24,
-   "lastOk": "2026-12-30T16:24:55.994Z",
+   "lastOk": "2026-12-30T17:10:21.101Z",
    "rating": 0.9,
    "change": 0,
    "judged": 0,
@@ -3744,7 +3744,7 @@
    "auto": true,
    "status": "ok",
    "count": 10,
-   "lastOk": "2026-12-30T16:24:55.994Z",
+   "lastOk": "2026-12-30T17:10:21.101Z",
    "rating": 0.7,
    "change": 0,
    "judged": 0,
@@ -3759,7 +3759,7 @@
    "auto": true,
    "status": "ok",
    "count": 10,
-   "lastOk": "2026-12-30T16:24:55.994Z",
+   "lastOk": "2026-12-30T17:10:21.101Z",
    "rating": 0.8,
    "change": 0,
    "judged": 0,
@@ -3774,7 +3774,7 @@
    "auto": true,
    "status": "ok",
    "count": 100,
-   "lastOk": "2026-12-30T16:24:55.994Z",
+   "lastOk": "2026-12-30T17:10:21.101Z",
    "rating": 0.55,
    "change": 0,
    "judged": 0,
@@ -3789,7 +3789,7 @@
    "auto": true,
    "status": "ok",
    "count": 50,
-   "lastOk": "2026-12-30T16:24:55.994Z",
+   "lastOk": "2026-12-30T17:10:21.101Z",
    "rating": 0.6,
    "change": 0,
    "judged": 0,
@@ -3804,7 +3804,7 @@
    "auto": true,
    "status": "ok",
    "count": 3,
-   "lastOk": "2026-12-30T16:24:55.994Z",
+   "lastOk": "2026-12-30T17:10:21.101Z",
    "rating": 0.75,
    "change": 0,
    "judged": 0,
@@ -4336,7 +4336,7 @@
     }
    ]
   },
-  "checked": "2026-12-30T16:24:55.994Z",
+  "checked": "2026-12-30T17:10:21.101Z",
   "tvAt": "2026-12-30T14:40:19.288Z",
   "officials": {
    "referee": "Farai Hallam",
@@ -5479,7 +5479,7 @@
     ]
    }
   ],
-  "at": "2026-12-30T16:24:55.994Z",
+  "at": "2026-12-30T17:10:21.101Z",
   "week": {
    "no": 18,
    "matches": [
@@ -6105,7 +6105,7 @@
     "until": "8 January 2027"
    }
   ],
-  "at": "2026-12-30T16:24:55.994Z"
+  "at": "2026-12-30T17:10:21.101Z"
  },
  "window": {
   "name": "January 2027",
