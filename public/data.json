@@ -12,7 +12,7 @@
    "nat": "English",
    "stats": {
     "club": "Leeds United",
-    "apps": 17,
+    "apps": 18,
     "goals": 0
    },
    "wiki": "https://en.wikipedia.org/wiki/James_Trafford",
@@ -547,7 +547,7 @@
    "nat": "Belgian",
    "stats": {
     "club": "Burnley",
-    "apps": 20,
+    "apps": 21,
     "goals": 6
    },
    "wiki": "https://en.wikipedia.org/wiki/Largie_Ramazani",
@@ -651,7 +651,7 @@
   }
  ],
  "moves": [],
- "updated": "2026-12-31T03:40:19.617Z",
+ "updated": "2026-12-31T04:40:17.880Z",
  "seeded": false,
  "players": [
   {
@@ -687,7 +687,7 @@
      "Repeated on 5 days over 9 days"
     ]
    },
-   "heat": 1,
+   "heat": 0.99,
    "trend": "colder",
    "days": [
     0,
@@ -771,7 +771,7 @@
    "pos": "midfielder",
    "stats": {
     "club": "Tottenham Hotspur",
-    "apps": 28,
+    "apps": 29,
     "goals": 2
    },
    "wiki": "https://en.wikipedia.org/wiki/Conor_Gallagher",
@@ -787,7 +787,7 @@
      "2 original sources, strongest: TEAMtalk"
     ]
    },
-   "heat": 0.85,
+   "heat": 0.84,
    "trend": "hotter",
    "days": [
     0,
@@ -849,8 +849,8 @@
    "pos": "forward",
    "stats": {
     "club": "Celtic",
-    "apps": 19,
-    "goals": 13
+    "apps": 20,
+    "goals": 15
    },
    "wiki": "https://en.wikipedia.org/wiki/Camilo_Dur%C3%A1n",
    "verified": true,
@@ -866,7 +866,7 @@
      "Repeated on 4 days over 30 days"
     ]
    },
-   "heat": 0.84,
+   "heat": 0.83,
    "trend": "hotter",
    "days": [
     0,
@@ -945,7 +945,7 @@
      "1 original source, strongest: Daily Mail"
     ]
    },
-   "heat": 0.82,
+   "heat": 0.81,
    "trend": "new",
    "days": [
     0,
@@ -1006,7 +1006,7 @@
      "2 original sources, strongest: Leicestershire Live"
     ]
    },
-   "heat": 0.81,
+   "heat": 0.8,
    "trend": "colder",
    "days": [
     0,
@@ -1128,7 +1128,7 @@
    "pos": "goalkeeper",
    "stats": {
     "club": "Leeds United",
-    "apps": 17,
+    "apps": 18,
     "goals": 0
    },
    "wiki": "https://en.wikipedia.org/wiki/James_Trafford",
@@ -1223,7 +1223,7 @@
      "1 original source, strongest: Sports Mole"
     ]
    },
-   "heat": 0.57,
+   "heat": 0.56,
    "trend": "new",
    "days": [
     0,
@@ -1281,7 +1281,7 @@
      "The Athletic reports no plan for this to happen"
     ]
    },
-   "heat": 0.54,
+   "heat": 0.53,
    "trend": "colder",
    "days": [
     0,
@@ -1499,7 +1499,7 @@
      "1 original source, strongest: MOT Leeds News"
     ]
    },
-   "heat": 0.32,
+   "heat": 0.31,
    "trend": "new",
    "days": [
     0,
@@ -1636,7 +1636,7 @@
      "Someone involved has denied or played it down"
     ]
    },
-   "heat": 0.2,
+   "heat": 0.19,
    "trend": "colder",
    "days": [
     0,
@@ -1757,7 +1757,7 @@
      "1 original source, strongest: NUFC Blog"
     ]
    },
-   "heat": 0.14,
+   "heat": 0.13,
    "trend": "colder",
    "days": [
     0,
@@ -1817,7 +1817,7 @@
      "1 original source, strongest: NUFC Blog"
     ]
    },
-   "heat": 0.14,
+   "heat": 0.13,
    "trend": "colder",
    "days": [
     0,
@@ -1861,7 +1861,7 @@
    "pos": "striker, attacking midfielder",
    "stats": {
     "club": "Brighton & Hove Albion",
-    "apps": 73,
+    "apps": 74,
     "goals": 8
    },
    "wiki": "https://en.wikipedia.org/wiki/Georginio_Rutter",
@@ -2062,7 +2062,7 @@
    "pos": "wide midfielder",
    "stats": {
     "club": "Burnley",
-    "apps": 20,
+    "apps": 21,
     "goals": 6
    },
    "wiki": "https://en.wikipedia.org/wiki/Largie_Ramazani",
@@ -3604,7 +3604,7 @@
    "auto": true,
    "status": "ok",
    "count": 3,
-   "lastOk": "2026-12-31T03:40:19.617Z",
+   "lastOk": "2026-12-31T04:40:17.880Z",
    "rating": 1,
    "change": 0,
    "judged": 0,
@@ -3619,7 +3619,7 @@
    "auto": true,
    "status": "ok",
    "count": 19,
-   "lastOk": "2026-12-31T03:40:19.617Z",
+   "lastOk": "2026-12-31T04:40:17.880Z",
    "rating": 0.85,
    "change": 0,
    "judged": 0,
@@ -3634,7 +3634,7 @@
    "auto": true,
    "status": "ok",
    "count": 15,
-   "lastOk": "2026-12-31T03:40:19.617Z",
+   "lastOk": "2026-12-31T04:40:17.880Z",
    "rating": 0.75,
    "change": 0,
    "judged": 0,
@@ -3649,7 +3649,7 @@
    "auto": true,
    "status": "ok",
    "count": 10,
-   "lastOk": "2026-12-31T03:40:19.617Z",
+   "lastOk": "2026-12-31T04:40:17.880Z",
    "rating": 0.5,
    "change": 0,
    "judged": 0,
@@ -3664,7 +3664,7 @@
    "auto": true,
    "status": "ok",
    "count": 73,
-   "lastOk": "2026-12-31T03:40:19.617Z",
+   "lastOk": "2026-12-31T04:40:17.880Z",
    "rating": 0.252,
    "change": -5,
    "judged": 0,
@@ -3681,8 +3681,8 @@
    "reliability": 0.35,
    "auto": true,
    "status": "ok",
-   "count": 142,
-   "lastOk": "2026-12-31T03:40:19.617Z",
+   "count": 141,
+   "lastOk": "2026-12-31T04:40:17.880Z",
    "rating": 0.35,
    "change": 0,
    "judged": 0,
@@ -3697,7 +3697,7 @@
    "auto": true,
    "status": "ok",
    "count": 19,
-   "lastOk": "2026-12-31T03:40:19.617Z",
+   "lastOk": "2026-12-31T04:40:17.880Z",
    "rating": 0.9,
    "change": 0,
    "judged": 0,
@@ -3712,7 +3712,7 @@
    "auto": true,
    "status": "ok",
    "count": 6,
-   "lastOk": "2026-12-31T03:40:19.617Z",
+   "lastOk": "2026-12-31T04:40:17.880Z",
    "rating": 0.88,
    "change": 0,
    "judged": 0,
@@ -3727,7 +3727,7 @@
    "auto": true,
    "status": "ok",
    "count": 20,
-   "lastOk": "2026-12-31T03:40:19.617Z",
+   "lastOk": "2026-12-31T04:40:17.880Z",
    "rating": 0.85,
    "change": 0,
    "judged": 0,
@@ -3742,7 +3742,7 @@
    "auto": true,
    "status": "ok",
    "count": 25,
-   "lastOk": "2026-12-31T03:40:19.617Z",
+   "lastOk": "2026-12-31T04:40:17.880Z",
    "rating": 0.6,
    "change": 0,
    "judged": 0,
@@ -3757,7 +3757,7 @@
    "auto": true,
    "status": "ok",
    "count": 100,
-   "lastOk": "2026-12-31T03:40:19.617Z",
+   "lastOk": "2026-12-31T04:40:17.880Z",
    "rating": 0.9,
    "change": 0,
    "judged": 0,
@@ -3772,7 +3772,7 @@
    "auto": true,
    "status": "ok",
    "count": 1,
-   "lastOk": "2026-12-31T03:40:19.617Z",
+   "lastOk": "2026-12-31T04:40:17.880Z",
    "rating": 0.85,
    "change": 0,
    "judged": 0,
@@ -3787,7 +3787,7 @@
    "auto": true,
    "status": "ok",
    "count": 24,
-   "lastOk": "2026-12-31T03:40:19.617Z",
+   "lastOk": "2026-12-31T04:40:17.880Z",
    "rating": 0.9,
    "change": 0,
    "judged": 0,
@@ -3802,7 +3802,7 @@
    "auto": true,
    "status": "ok",
    "count": 10,
-   "lastOk": "2026-12-31T03:40:19.617Z",
+   "lastOk": "2026-12-31T04:40:17.880Z",
    "rating": 0.7,
    "change": 0,
    "judged": 0,
@@ -3817,7 +3817,7 @@
    "auto": true,
    "status": "ok",
    "count": 10,
-   "lastOk": "2026-12-31T03:40:19.617Z",
+   "lastOk": "2026-12-31T04:40:17.880Z",
    "rating": 0.8,
    "change": 0,
    "judged": 0,
@@ -3832,7 +3832,7 @@
    "auto": true,
    "status": "ok",
    "count": 100,
-   "lastOk": "2026-12-31T03:40:19.617Z",
+   "lastOk": "2026-12-31T04:40:17.880Z",
    "rating": 0.55,
    "change": 0,
    "judged": 0,
@@ -3847,7 +3847,7 @@
    "auto": true,
    "status": "ok",
    "count": 50,
-   "lastOk": "2026-12-31T03:40:19.617Z",
+   "lastOk": "2026-12-31T04:40:17.880Z",
    "rating": 0.6,
    "change": 0,
    "judged": 0,
@@ -3862,7 +3862,7 @@
    "auto": true,
    "status": "ok",
    "count": 3,
-   "lastOk": "2026-12-31T03:40:19.617Z",
+   "lastOk": "2026-12-31T04:40:17.880Z",
    "rating": 0.75,
    "change": 0,
    "judged": 0,
@@ -4262,7 +4262,7 @@
     }
    ]
   },
-  "checked": "2026-12-31T03:40:19.617Z",
+  "checked": "2026-12-31T04:40:17.880Z",
   "tvAt": "2026-12-31T03:40:19.617Z",
   "officials": {
    "referee": "Farai Hallam",
@@ -5416,7 +5416,7 @@
     ]
    }
   ],
-  "at": "2026-12-31T03:40:19.617Z",
+  "at": "2026-12-31T04:40:17.880Z",
   "week": {
    "no": 19,
    "matches": [
@@ -6015,7 +6015,7 @@
     "nat": "Belgian",
     "stats": {
      "club": "Burnley",
-     "apps": 20,
+     "apps": 21,
      "goals": 6
     },
     "wiki": "https://en.wikipedia.org/wiki/Largie_Ramazani"
@@ -6033,7 +6033,7 @@
     "until": "8 January 2027"
    }
   ],
-  "at": "2026-12-31T03:40:19.617Z"
+  "at": "2026-12-31T04:40:17.880Z"
  },
  "window": {
   "name": "January 2027",
