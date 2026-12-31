@@ -1,5 +1,6 @@
 // Fan votes: one small counter per match, and one per season for the final position. It keeps a random device number and the vote, and no names or addresses.
 import { keepPick } from './league.js';
+import { file } from './clubs.js';
 const HOUR = 36e5, DAY = 24 * HOUR;
 export const OPENS = 105 * 60000, FOR = 5 * DAY; // man of the match opens 1h45 after kick-off and runs until the next kick-off, for at most five days
 const reply = (o, status = 200) => Response.json(o, { status, headers: { 'cache-control': 'no-store' } });
@@ -14,10 +15,10 @@ export function openFor(data, id, now) {
   const ko = +new Date(m.date), after = md.next && md.next.id !== id ? +new Date(md.next.date) : Infinity;
   return { score: now < ko && !m.tbc, motm: now >= ko + OPENS && now < Math.min(after, ko + FOR), players: voteFor(data, m) };
 }
-// Where will Leeds finish? One prediction each season, open until the date in public/team.json.
+// Where will the club finish? One prediction each season, open until the date in public/team.json.
 async function finish(req, env, id, now) {
   if (req.method !== 'GET' && req.method !== 'POST') return reply({ error: 'Not allowed' }, 405);
-  const team = await env.ASSETS.fetch('https://assets.local/team.json').then(r => r.json()).catch(() => null); if (!team || id !== 'finish-' + team.season) return reply({ error: 'No such vote' }, 404);
+  const team = await file(env, 'team.json').catch(() => null); if (!team || id !== 'finish-' + team.season) return reply({ error: 'No such vote' }, 404);
   const box = env.VOTES.get(env.VOTES.idFromName(id)); if (req.method === 'GET') return box.fetch('https://votes.local/');
   const b = await ballot(req); if (b instanceof Response) return b;
   if (b.kind !== 'finish' || !/^[1-9]\d?$/.test(b.value) || +b.value > team.teams) return reply({ error: 'Vote not understood' }, 400);
@@ -35,7 +36,7 @@ export async function vote(req, env, now = Date.now()) {
   const id = new URL(req.url).pathname.slice('/votes/'.length); if (id.startsWith('finish-')) return finish(req, env, id, now);
   if (!/^\d{4}-\d\d-\d\d-[a-z0-9-]{2,40}$/.test(id)) return reply({ error: 'No such match' }, 404);
   if (req.method !== 'GET' && req.method !== 'POST') return reply({ error: 'Not allowed' }, 405);
-  const data = await env.ASSETS.fetch('https://assets.local/data.json').then(r => r.json()).catch(() => null), open = openFor(data, id, now); if (!open) return reply({ error: 'No such match' }, 404);
+  const data = await file(env, 'data.json').catch(() => null), open = openFor(data, id, now); if (!open) return reply({ error: 'No such match' }, 404);
   const box = env.VOTES.get(env.VOTES.idFromName(id)); if (req.method === 'GET') return box.fetch('https://votes.local/');
   const b = await ballot(req); if (b instanceof Response) return b;
   if (b.kind === 'score' ? !/^(?:\d|1\d)-(?:\d|1\d)$/.test(b.value) : b.kind !== 'motm' || !open.players.some(p => flat(p) === flat(b.value))) return reply({ error: 'Vote not understood' }, 400);

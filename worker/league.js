@@ -2,14 +2,14 @@
 // One code brings the nickname, votes and settings to any other device, and keeps them all in step. It also works without a nickname.
 // 3 points for the exact score, 1 for the right result. Every prediction is copied here from votes.js, and only people with a nickname are listed.
 import { checkName } from './names.js';
+import { LEEDS, file as asset } from './clubs.js';
 const reply = (o, status = 200) => Response.json(o, { status, headers: { 'cache-control': 'no-store' } });
 const ID = /^[0-9a-f]{8}(?:-[0-9a-f]{4}){3}-[0-9a-f]{12}$/, ABC = '0123456789ABCDEFGHJKMNPQRSTVWXYZ'; // no I, L, O or U, so a code is easy to copy out
 const sha = async s => [...new Uint8Array(await crypto.subtle.digest('SHA-256', new TextEncoder().encode(s)))].map(b => b.toString(16).padStart(2, '0')).join('');
 const newCode = () => [...crypto.getRandomValues(new Uint8Array(12))].map(b => ABC[b & 31]).join('').replace(/(.{4})(?=.)/g, '$1-');
 export const tidyCode = s => String(s ?? '').toUpperCase().replace(/O/g, '0').replace(/[IL]/g, '1').replace(/[^0-9A-Z]/g, '');
 export const points = (pick, us, them) => { const [a, b] = pick.split('-').map(Number); return a === us && b === them ? 3 : Math.sign(a - b) === Math.sign(us - them) ? 1 : 0; };
-const box = env => env.LEAGUE.get(env.LEAGUE.idFromName('all')), call = (env, path, body) => box(env).fetch('https://league.local/' + path, { method: 'POST', body: JSON.stringify(body) });
-const asset = (env, n) => env.ASSETS.fetch('https://assets.local/' + n).then(r => r.json());
+const box = (env, club = LEEDS) => env.LEAGUE.get(env.LEAGUE.idFromName(club.store)), call = (env, path, body) => box(env).fetch('https://league.local/' + path, { method: 'POST', body: JSON.stringify(body) });
 // The season runs from 1 July. Results come from the app's own data.
 const season = (team, data) => { const from = team.season.slice(0, 4) + '-07-01'; return { season: team.season, from, results: (data.league?.results || []).filter(r => r.us != null && r.them != null).map(r => [ukDay(r.date), r.us, r.them]) }; };
 const ukDay = d => new Date(d).toLocaleDateString('en-CA', { timeZone: 'Europe/London' });

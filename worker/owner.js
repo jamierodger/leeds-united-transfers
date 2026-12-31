@@ -2,10 +2,11 @@
 // secret called OWNER_KEY. Signing in gives the phone a random pass in a cookie the page's own code cannot read. Changing OWNER_KEY signs everyone out.
 import { names, newCodeFor, removeName } from './league.js';
 import { EC, pushHost, un64 } from './alerts.js';
+import { LEEDS } from './clubs.js';
 const YEAR = 365 * 864e5, COOKIE = '__Secure-owner', reply = (o, status = 200, h = {}) => Response.json(o, { status, headers: { 'cache-control': 'no-store', ...h } });
 const sha = async s => [...new Uint8Array(await crypto.subtle.digest('SHA-256', new TextEncoder().encode(s)))].map(b => b.toString(16).padStart(2, '0')).join('');
 export const tagOf = env => sha('owner:' + env.OWNER_KEY); // marks alerts as belonging to the current passphrase
-const ask = (env, path, body) => env.ALERTS.get(env.ALERTS.idFromName('all')).fetch('https://alerts.local/owner/' + path, { method: 'POST', body: JSON.stringify(body) });
+const ask = (env, path, body) => env.ALERTS.get(env.ALERTS.idFromName(LEEDS.store)).fetch('https://alerts.local/owner/' + path, { method: 'POST', body: JSON.stringify(body) });
 const cookie = (v, age) => ({ 'set-cookie': `${COOKIE}=${v}; Path=/owner; Max-Age=${age}; HttpOnly; Secure; SameSite=Strict` });
 // Corrections to how stories are sorted. Read by the collector at /ai/lessons. They hold only a story's address, headline and the fix.
 export const SORTS = ['Transfer talk', 'Matches', 'Injuries and team news', 'Players', 'Manager and staff', 'Kits', 'Stadium', 'Ownership and money', 'Women and academy', 'Fans and community', 'Premier League', 'Other club news'];

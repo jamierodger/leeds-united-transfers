@@ -6,6 +6,7 @@ import { owner, lessons } from './owner.js';
 import { feedback } from './feedback.js';
 import { alerts, check } from './alerts.js';
 import { leaving, farewell } from './moved.js';
+import { file } from './clubs.js';
 export { Votes } from './votes.js';
 export { League } from './league.js';
 export { Alerts } from './alerts.js';
@@ -28,7 +29,7 @@ export function matchTime(d, now) {
 // Starts the news update on GitHub, unless one ran in the last 45 minutes (14 around a match).
 export async function tick(env, get = fetch, now = Date.now(), usual = true) {
   if (!env.GITHUB_KEY) return 'No GITHUB_KEY secret yet, so nothing was started';
-  const d = await env.ASSETS.fetch('https://assets.local/data.json').then(r => r.json()).catch(() => null), last = Date.parse(d?.updated) || 0, match = matchTime(d, now);
+  const d = await file(env, 'data.json').catch(() => null), last = Date.parse(d?.updated) || 0, match = matchTime(d, now);
   if (!usual && !match) return null;
   if (now - last < (match ? 14 : 45) * 60000) return 'Checked recently, so nothing was started';
   const r = await get(`https://api.github.com/repos/${REPO}/actions/workflows/update.yml/dispatches`, { method: 'POST', body: JSON.stringify({ ref: 'main' }), headers: { authorization: 'Bearer ' + env.GITHUB_KEY.trim(), accept: 'application/vnd.github+json', 'content-type': 'application/json', 'user-agent': 'leeds-tracker-timer' } });

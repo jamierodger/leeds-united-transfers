@@ -1,5 +1,6 @@
 // Checks a nickname before it is saved. It catches the obvious ones. The owner can remove any that slip through, on the owner's page.
 // The blocked words are written in ROT13, so this public file is not a page of swearing. They include disasters and deaths that rival fans use as taunts.
+import { LEEDS } from './clubs.js';
 const rot = s => s.replace(/[a-z]/g, c => String.fromCharCode((c.charCodeAt(0) - 84) % 26 + 97)).split(' ');
 const ANY = rot('shpx shx phag avttre avttn snttbg obyybpx fuvg onfgneq ovgpu juber encvfg cnrqb uvgyre qvpxurnq pbpxfhpx genaal ergneq fcnfgvp cvxrl uvyyfobebhtu vfgnaohy fnivyr fnivyyr zbgures wvmm oybjwbo qvyqb');
 const START = rot('jnax gjng crqb abapr cbea encr fyhg');
@@ -14,14 +15,14 @@ export function rude(name) {
   return forms.some(w => WORD.has(w) || START.some(x => w.startsWith(x)) || ANY.some(x => w.replace(/scunthorpe/g, '').includes(x))) || /1488/.test(name);
 }
 // Says what is wrong with a nickname, or gives back a tidy one. people: names that belong to someone at the club.
-export function checkName(raw, people = []) {
+export function checkName(raw, people = [], ours = LEEDS) {
   const name = String(raw ?? '').normalize('NFC').replace(/\s+/g, ' ').trim(), key = keyOf(name);
   if (name.length < 3) return { error: 'Use at least 3 characters' };
   if (name.length > 18) return { error: 'Keep it to 18 characters' };
   if (!/^[\p{Script=Latin}\d ._'’-]+$/u.test(name) || !/[a-z]/.test(key) || key.length < 2) return { error: 'Use letters, numbers and spaces' };
   if (/\d{6}/.test(key) || /www|\.(?:com|co|uk|net|org)\b/i.test(name)) return { error: 'Leave out phone numbers and web addresses' };
   if (rude(name)) return { error: 'That nickname is not allowed. Try another' };
-  const club = new Set(['leeds', 'leedsunited', 'leedsutd', 'lufc', 'leedsunitedfc', 'farke', 'danielfarke', 'admin', 'administrator', 'moderator', 'owner', 'theowner', 'anonymous', 'deleted']);
+  const club = new Set([...ours.reserved, 'admin', 'administrator', 'moderator', 'owner', 'theowner', 'anonymous', 'deleted']);
   for (const p of people) { const last = keyOf(p.split(' ').at(-1)); club.add(keyOf(p)); if (last.length > 3) club.add(last); }
   if (club.has(key) || /official|ourend/.test(key)) return { error: 'That name could be mistaken for someone at the club. Try another' };
   return { name, key };
