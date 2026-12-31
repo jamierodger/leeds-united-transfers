@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T20:40:20.953Z",
+ "updated": "2026-12-31T21:40:34.414Z",
  "reports": [
   {
    "title": "Premier League transfer news: What every club plans to do in 2027 January window",
@@ -8119,6 +8119,19 @@
    "opinion": false,
    "players": [],
    "ai": 1
+  },
+  {
+   "title": "Leeds United vs. Everton injury, suspension list, predicted XIs",
+   "url": "https://www.sportsmole.co.uk/football/leeds-united/top-four-race/team-news/leeds-vs-everton-injury-suspension-list-predicted-xis_612103.html",
+   "source": "Sports Mole",
+   "date": "2026-12-31T20:00:00.000Z",
+   "category": "Injuries and team news",
+   "unsure": false,
+   "origin": "Sports Mole",
+   "vague": true,
+   "kind": "report",
+   "opinion": false,
+   "players": []
   }
  ],
  "players": {
@@ -9218,7 +9231,7 @@
    "auto": true,
    "status": "ok",
    "count": 3,
-   "lastOk": "2026-12-31T20:40:20.953Z",
+   "lastOk": "2026-12-31T21:40:34.414Z",
    "rating": 1,
    "change": 0,
    "judged": 0,
@@ -9233,7 +9246,7 @@
    "auto": true,
    "status": "ok",
    "count": 19,
-   "lastOk": "2026-12-31T20:40:20.953Z",
+   "lastOk": "2026-12-31T21:40:34.414Z",
    "rating": 0.85,
    "change": 0,
    "judged": 0,
@@ -9248,7 +9261,7 @@
    "auto": true,
    "status": "ok",
    "count": 15,
-   "lastOk": "2026-12-31T20:40:20.953Z",
+   "lastOk": "2026-12-31T21:40:34.414Z",
    "rating": 0.75,
    "change": 0,
    "judged": 0,
@@ -9263,7 +9276,7 @@
    "auto": true,
    "status": "ok",
    "count": 10,
-   "lastOk": "2026-12-31T20:40:20.953Z",
+   "lastOk": "2026-12-31T21:40:34.414Z",
    "rating": 0.5,
    "change": 0,
    "judged": 0,
@@ -9277,8 +9290,8 @@
    "reliability": 0.3,
    "auto": true,
    "status": "ok",
-   "count": 75,
-   "lastOk": "2026-12-31T20:40:20.953Z",
+   "count": 74,
+   "lastOk": "2026-12-31T21:40:34.414Z",
    "rating": 0.25555555555555554,
    "change": -4,
    "judged": 0,
@@ -9295,8 +9308,8 @@
    "reliability": 0.35,
    "auto": true,
    "status": "ok",
-   "count": 162,
-   "lastOk": "2026-12-31T20:40:20.953Z",
+   "count": 158,
+   "lastOk": "2026-12-31T21:40:34.414Z",
    "rating": 0.35,
    "change": 0,
    "judged": 0,
@@ -9311,7 +9324,7 @@
    "auto": true,
    "status": "ok",
    "count": 20,
-   "lastOk": "2026-12-31T20:40:20.953Z",
+   "lastOk": "2026-12-31T21:40:34.414Z",
    "rating": 0.9,
    "change": 0,
    "judged": 0,
@@ -9326,7 +9339,7 @@
    "auto": true,
    "status": "ok",
    "count": 5,
-   "lastOk": "2026-12-31T20:40:20.953Z",
+   "lastOk": "2026-12-31T21:40:34.414Z",
    "rating": 0.88,
    "change": 0,
    "judged": 0,
@@ -9341,7 +9354,7 @@
    "auto": true,
    "status": "ok",
    "count": 20,
-   "lastOk": "2026-12-31T20:40:20.953Z",
+   "lastOk": "2026-12-31T21:40:34.414Z",
    "rating": 0.85,
    "change": 0,
    "judged": 0,
@@ -9356,7 +9369,7 @@
    "auto": true,
    "status": "ok",
    "count": 25,
-   "lastOk": "2026-12-31T20:40:20.953Z",
+   "lastOk": "2026-12-31T21:40:34.414Z",
    "rating": 0.6,
    "change": 0,
    "judged": 0,
@@ -9371,7 +9384,7 @@
    "auto": true,
    "status": "ok",
    "count": 100,
-   "lastOk": "2026-12-31T20:40:20.953Z",
+   "lastOk": "2026-12-31T21:40:34.414Z",
    "rating": 0.9,
    "change": 0,
    "judged": 0,
@@ -9386,7 +9399,7 @@
    "auto": true,
    "status": "ok",
    "count": 3,
-   "lastOk": "2026-12-31T20:40:20.953Z",
+   "lastOk": "2026-12-31T21:40:34.414Z",
    "rating": 0.85,
    "change": 0,
    "judged": 0,
@@ -9401,7 +9414,7 @@
    "auto": true,
    "status": "ok",
    "count": 25,
-   "lastOk": "2026-12-31T20:40:20.953Z",
+   "lastOk": "2026-12-31T21:40:34.414Z",
    "rating": 0.9,
    "change": 0,
    "judged": 0,
@@ -9416,7 +9429,7 @@
    "auto": true,
    "status": "ok",
    "count": 10,
-   "lastOk": "2026-12-31T20:40:20.953Z",
+   "lastOk": "2026-12-31T21:40:34.414Z",
    "rating": 0.7,
    "change": 0,
    "judged": 0,
@@ -9431,7 +9444,7 @@
    "auto": true,
    "status": "ok",
    "count": 10,
-   "lastOk": "2026-12-31T20:40:20.953Z",
+   "lastOk": "2026-12-31T21:40:34.414Z",
    "rating": 0.8,
    "change": 0,
    "judged": 0,
@@ -9446,7 +9459,7 @@
    "auto": true,
    "status": "ok",
    "count": 100,
-   "lastOk": "2026-12-31T20:40:20.953Z",
+   "lastOk": "2026-12-31T21:40:34.414Z",
    "rating": 0.55,
    "change": 0,
    "judged": 0,
@@ -9461,7 +9474,7 @@
    "auto": true,
    "status": "ok",
    "count": 50,
-   "lastOk": "2026-12-31T20:40:20.953Z",
+   "lastOk": "2026-12-31T21:40:34.414Z",
    "rating": 0.6,
    "change": 0,
    "judged": 0,
@@ -9476,7 +9489,7 @@
    "auto": true,
    "status": "ok",
    "count": 4,
-   "lastOk": "2026-12-31T20:40:20.953Z",
+   "lastOk": "2026-12-31T21:40:34.414Z",
    "rating": 0.75,
    "change": 0,
    "judged": 0,
@@ -11199,6 +11212,44 @@
     "official": false,
     "date": "2026-12-31T12:00:00.000Z",
     "players": []
+   },
+   "leeds|https://www.sportsmole.co.uk/football/leeds-united/top-four-race/team-news/leeds-vs-everton-injury-suspension-list-predicted-xis_612103.html": {
+    "at": 1798753234414,
+    "side": "leeds",
+    "title": "Leeds United vs. Everton injury, suspension list, predicted XIs",
+    "url": "https://www.sportsmole.co.uk/football/leeds-united/top-four-race/team-news/leeds-vs-everton-injury-suspension-list-predicted-xis_612103.html",
+    "source": "Sports Mole",
+    "official": false,
+    "date": "2026-12-31T20:00:00.000Z",
+    "players": [
+     {
+      "name": "Brenden Aaronson",
+      "status": "out",
+      "why": "ankle"
+     },
+     {
+      "name": "Mateo Joseph",
+      "status": "out",
+      "why": "knee"
+     }
+    ]
+   },
+   "them:Everton|https://www.sportsmole.co.uk/football/leeds-united/top-four-race/team-news/leeds-vs-everton-injury-suspension-list-predicted-xis_612103.html": {
+    "at": 1798753234414,
+    "side": "them",
+    "team": "Everton",
+    "title": "Leeds United vs. Everton injury, suspension list, predicted XIs",
+    "url": "https://www.sportsmole.co.uk/football/leeds-united/top-four-race/team-news/leeds-vs-everton-injury-suspension-list-predicted-xis_612103.html",
+    "source": "Sports Mole",
+    "official": false,
+    "date": "2026-12-31T20:00:00.000Z",
+    "players": [
+     {
+      "name": "Christian Nørgaard",
+      "status": "out",
+      "why": null
+     }
+    ]
    }
   },
   "fixtures": [
@@ -11371,7 +11422,7 @@
     "tbc": false
    }
   ],
-  "fixturesAt": 1798749620953,
+  "fixturesAt": 1798753234414,
   "lastMatch": 1798579942783,
   "next": "2027-01-01T20:00:00.000ZEverton",
   "squad": [
@@ -12664,7 +12715,7 @@
    "19": "down",
    "20": "down"
   },
-  "at": 1798749620953,
+  "at": 1798753234414,
   "fixtures": [
    {
     "week": 1,
@@ -14948,307 +14999,157 @@
    }
   ],
   "odds": {
-   "HUL_LEE": {
+   "LEE_EVE": {
     "books": [
      {
       "name": "Bet365",
       "odds": [
-       4.75,
-       3.6,
-       1.8
+       1.8,
+       3.5,
+       4.75
       ]
      },
      {
       "name": "Paddy Power",
       "odds": [
-       4.75,
-       3.5,
-       1.75
-      ]
-     },
-     {
-      "name": "Sky Bet",
-      "odds": [
-       4.75,
-       3.6,
-       1.75
-      ]
-     },
-     {
-      "name": "Betfred",
-      "odds": [
-       4.5,
-       3.5,
-       1.83
-      ]
-     },
-     {
-      "name": "BetVictor",
-      "odds": [
-       4.6,
-       3.5,
-       1.75
-      ]
-     }
-    ],
-    "chance": [
-     21,
-     26,
-     53
-    ],
-    "date": "2026-12-29T19:30:00.000Z"
-   },
-   "TOT_BHA": {
-    "books": [
-     {
-      "name": "Bet365",
-      "odds": [
-       3.2,
+       1.8,
        3.4,
-       2.25
-      ]
-     },
-     {
-      "name": "Paddy Power",
-      "odds": [
-       3.2,
-       3.3,
-       2.2
+       4.5
       ]
      },
      {
       "name": "Sky Bet",
       "odds": [
-       3.1,
-       3.4,
-       2.2
-      ]
-     },
-     {
-      "name": "Betfred",
-      "odds": [
-       3.2,
-       3.4,
-       2.25
-      ]
-     },
-     {
-      "name": "BetVictor",
-      "odds": [
-       3,
+       1.8,
        3.5,
-       2.2
-      ]
-     }
-    ],
-    "chance": [
-     30,
-     28,
-     42
-    ],
-    "date": "2026-12-29T19:30:00.000Z"
-   },
-   "EVE_MCI": {
-    "books": [
-     {
-      "name": "Bet365",
-      "odds": [
-       5,
-       4.33,
-       1.57
-      ]
-     },
-     {
-      "name": "Paddy Power",
-      "odds": [
-       5,
-       4.2,
-       1.57
-      ]
-     },
-     {
-      "name": "Sky Bet",
-      "odds": [
-       5,
-       4.33,
-       1.57
+       4.5
       ]
      },
      {
       "name": "Betfred",
       "odds": [
-       5,
-       4.33,
-       1.62
-      ]
-     },
-     {
-      "name": "BetVictor",
-      "odds": [
-       5,
-       4.2,
-       1.57
-      ]
-     }
-    ],
-    "chance": [
-     19,
-     22,
-     59
-    ],
-    "date": "2026-12-29T20:15:00.000Z"
-   },
-   "COV_BRE": {
-    "books": [
-     {
-      "name": "Bet365",
-      "odds": [
-       4.2,
-       4.1,
-       1.75
-      ]
-     },
-     {
-      "name": "Paddy Power",
-      "odds": [
-       4.33,
-       3.8,
-       1.73
-      ]
-     },
-     {
-      "name": "Sky Bet",
-      "odds": [
-       4.33,
-       3.9,
-       1.73
-      ]
-     },
-     {
-      "name": "Betfred",
-      "odds": [
-       4.2,
-       4,
-       1.8
-      ]
-     },
-     {
-      "name": "BetVictor",
-      "odds": [
-       4.2,
-       3.9,
-       1.73
-      ]
-     }
-    ],
-    "chance": [
-     22,
-     24,
-     54
-    ],
-    "date": "2026-12-30T19:30:00.000Z"
-   },
-   "CRY_BOU": {
-    "books": [
-     {
-      "name": "Bet365",
-      "odds": [
-       3.6,
-       3.75,
-       2
-      ]
-     },
-     {
-      "name": "Paddy Power",
-      "odds": [
-       3.6,
-       3.6,
-       1.95
-      ]
-     },
-     {
-      "name": "Sky Bet",
-      "odds": [
-       3.6,
-       3.6,
-       1.95
-      ]
-     },
-     {
-      "name": "Betfred",
-      "odds": [
+       1.8,
        3.5,
-       3.75,
-       2
+       4.6
       ]
      },
      {
       "name": "BetVictor",
       "odds": [
-       3.4,
-       3.7,
-       1.95
+       1.75,
+       3.5,
+       4.5
       ]
      }
     ],
     "chance": [
+     52,
      27,
-     26,
-     47
+     21
     ],
-    "date": "2026-12-30T19:30:00.000Z"
+    "date": "2027-01-01T20:00:00.000Z"
    },
-   "FUL_ARS": {
+   "BHA_MUN": {
     "books": [
      {
       "name": "Bet365",
       "odds": [
-       6.5,
-       4.33,
-       1.5
+       1.83,
+       4,
+       3.9
       ]
      },
      {
       "name": "Paddy Power",
       "odds": [
-       6.5,
-       4.33,
-       1.44
+       1.75,
+       3.8,
+       3.8
       ]
      },
      {
       "name": "Sky Bet",
       "odds": [
-       6.5,
-       4.33,
-       1.44
+       1.8,
+       3.9,
+       3.9
       ]
      },
      {
       "name": "Betfred",
       "odds": [
-       6.5,
-       4.33,
-       1.5
+       1.8,
+       4,
+       4
       ]
      },
      {
       "name": "BetVictor",
       "odds": [
-       6.5,
-       4.33,
-       1.45
+       1.75,
+       4,
+       3.9
       ]
      }
     ],
     "chance": [
-     15,
-     21,
-     64
+     52,
+     24,
+     24
     ],
-    "date": "2026-12-30T19:30:00.000Z"
+    "date": "2027-01-02T12:30:00.000Z"
    },
-   "MUN_SUN": {
+   "ARS_IPS": {
+    "books": [
+     {
+      "name": "Bet365",
+      "odds": [
+       1.17,
+       8,
+       15
+      ]
+     },
+     {
+      "name": "Paddy Power",
+      "odds": [
+       1.14,
+       8,
+       15
+      ]
+     },
+     {
+      "name": "Sky Bet",
+      "odds": [
+       1.14,
+       7.5,
+       15
+      ]
+     },
+     {
+      "name": "Betfred",
+      "odds": [
+       1.17,
+       8,
+       15
+      ]
+     },
+     {
+      "name": "BetVictor",
+      "odds": [
+       1.14,
+       7.5,
+       15
+      ]
+     }
+    ],
+    "chance": [
+     81,
+     12,
+     7
+    ],
+    "date": "2027-01-02T15:00:00.000Z"
+   },
+   "BRE_CRY": {
     "books": [
      {
       "name": "Bet365",
@@ -15261,195 +15162,345 @@
      {
       "name": "Paddy Power",
       "odds": [
-       1.53,
+       1.57,
        4.33,
-       5.5
+       5
       ]
      },
      {
       "name": "Sky Bet",
       "odds": [
-       1.53,
+       1.57,
        4.2,
-       5.5
+       5
       ]
      },
      {
       "name": "Betfred",
+      "odds": [
+       1.57,
+       4.33,
+       5.5
+      ]
+     },
+     {
+      "name": "BetVictor",
+      "odds": [
+       1.55,
+       4.2,
+       5.25
+      ]
+     }
+    ],
+    "chance": [
+     59,
+     22,
+     19
+    ],
+    "date": "2027-01-02T15:00:00.000Z"
+   },
+   "LIV_COV": {
+    "books": [
+     {
+      "name": "Bet365",
+      "odds": [
+       1.25,
+       6.25,
+       12
+      ]
+     },
+     {
+      "name": "Paddy Power",
+      "odds": [
+       1.2,
+       6.5,
+       10
+      ]
+     },
+     {
+      "name": "Sky Bet",
+      "odds": [
+       1.22,
+       6.5,
+       10
+      ]
+     },
+     {
+      "name": "Betfred",
+      "odds": [
+       1.22,
+       6.5,
+       11
+      ]
+     },
+     {
+      "name": "BetVictor",
+      "odds": [
+       1.2,
+       6.5,
+       11.5
+      ]
+     }
+    ],
+    "chance": [
+     77,
+     14,
+     9
+    ],
+    "date": "2027-01-02T15:00:00.000Z"
+   },
+   "NFO_FUL": {
+    "books": [
+     {
+      "name": "Bet365",
+      "odds": [
+       1.9,
+       3.5,
+       4.1
+      ]
+     },
+     {
+      "name": "Paddy Power",
+      "odds": [
+       1.85,
+       3.4,
+       4.33
+      ]
+     },
+     {
+      "name": "Sky Bet",
+      "odds": [
+       1.85,
+       3.4,
+       4.2
+      ]
+     },
+     {
+      "name": "Betfred",
+      "odds": [
+       1.9,
+       3.5,
+       4.2
+      ]
+     },
+     {
+      "name": "BetVictor",
+      "odds": [
+       1.85,
+       3.5,
+       4
+      ]
+     }
+    ],
+    "chance": [
+     50,
+     27,
+     23
+    ],
+    "date": "2027-01-02T15:00:00.000Z"
+   },
+   "SUN_HUL": {
+    "books": [
+     {
+      "name": "Bet365",
+      "odds": [
+       2,
+       3.3,
+       4
+      ]
+     },
+     {
+      "name": "Paddy Power",
+      "odds": [
+       1.95,
+       3.3,
+       3.8
+      ]
+     },
+     {
+      "name": "Sky Bet",
+      "odds": [
+       2,
+       3.25,
+       3.8
+      ]
+     },
+     {
+      "name": "Betfred",
+      "odds": [
+       2,
+       3.3,
+       4
+      ]
+     },
+     {
+      "name": "BetVictor",
+      "odds": [
+       2,
+       3.25,
+       3.75
+      ]
+     }
+    ],
+    "chance": [
+     47,
+     29,
+     24
+    ],
+    "date": "2027-01-02T15:00:00.000Z"
+   },
+   "BOU_AVL": {
+    "books": [
+     {
+      "name": "Bet365",
+      "odds": [
+       2.25,
+       3.7,
+       2.9
+      ]
+     },
+     {
+      "name": "Paddy Power",
+      "odds": [
+       2.25,
+       3.5,
+       2.88
+      ]
+     },
+     {
+      "name": "Sky Bet",
+      "odds": [
+       2.25,
+       3.5,
+       2.88
+      ]
+     },
+     {
+      "name": "Betfred",
+      "odds": [
+       2.25,
+       3.75,
+       2.88
+      ]
+     },
+     {
+      "name": "BetVictor",
+      "odds": [
+       2.25,
+       3.6,
+       2.8
+      ]
+     }
+    ],
+    "chance": [
+     41,
+     26,
+     33
+    ],
+    "date": "2027-01-02T17:30:00.000Z"
+   },
+   "CHE_NEW": {
+    "books": [
+     {
+      "name": "Bet365",
+      "odds": [
+       1.75,
+       4.1,
+       4.2
+      ]
+     },
+     {
+      "name": "Paddy Power",
+      "odds": [
+       1.75,
+       4,
+       4
+      ]
+     },
+     {
+      "name": "Sky Bet",
+      "odds": [
+       1.75,
+       3.9,
+       4
+      ]
+     },
+     {
+      "name": "Betfred",
+      "odds": [
+       1.8,
+       4,
+       4.2
+      ]
+     },
+     {
+      "name": "BetVictor",
+      "odds": [
+       1.73,
+       4,
+       4.1
+      ]
+     }
+    ],
+    "chance": [
+     53,
+     24,
+     23
+    ],
+    "date": "2027-01-03T14:00:00.000Z"
+   },
+   "MCI_TOT": {
+    "books": [
+     {
+      "name": "Bet365",
+      "odds": [
+       1.65,
+       4.2,
+       5
+      ]
+     },
+     {
+      "name": "Paddy Power",
       "odds": [
        1.62,
-       4,
-       5.5
+       4.2,
+       4.5
+      ]
+     },
+     {
+      "name": "Sky Bet",
+      "odds": [
+       1.62,
+       4.2,
+       4.5
+      ]
+     },
+     {
+      "name": "Betfred",
+      "odds": [
+       1.67,
+       4.2,
+       4.6
       ]
      },
      {
       "name": "BetVictor",
       "odds": [
-       1.53,
+       1.62,
        4.1,
-       5.5
+       4.75
       ]
      }
     ],
     "chance": [
-     61,
-     22,
-     17
-    ],
-    "date": "2026-12-30T19:30:00.000Z"
-   },
-   "NEW_NFO": {
-    "books": [
-     {
-      "name": "Bet365",
-      "odds": [
-       2.1,
-       3.5,
-       3.4
-      ]
-     },
-     {
-      "name": "Paddy Power",
-      "odds": [
-       2.05,
-       3.4,
-       3.5
-      ]
-     },
-     {
-      "name": "Sky Bet",
-      "odds": [
-       2.05,
-       3.4,
-       3.4
-      ]
-     },
-     {
-      "name": "Betfred",
-      "odds": [
-       2.1,
-       3.5,
-       3.4
-      ]
-     },
-     {
-      "name": "BetVictor",
-      "odds": [
-       2.05,
-       3.5,
-       3.3
-      ]
-     }
-    ],
-    "chance": [
-     45,
-     27,
-     28
-    ],
-    "date": "2026-12-30T19:30:00.000Z"
-   },
-   "AVL_LIV": {
-    "books": [
-     {
-      "name": "Bet365",
-      "odds": [
-       2.55,
-       3.8,
-       2.5
-      ]
-     },
-     {
-      "name": "Paddy Power",
-      "odds": [
-       2.5,
-       3.7,
-       2.5
-      ]
-     },
-     {
-      "name": "Sky Bet",
-      "odds": [
-       2.5,
-       3.6,
-       2.45
-      ]
-     },
-     {
-      "name": "Betfred",
-      "odds": [
-       2.63,
-       3.6,
-       2.5
-      ]
-     },
-     {
-      "name": "BetVictor",
-      "odds": [
-       2.5,
-       3.8,
-       2.45
-      ]
-     }
-    ],
-    "chance": [
-     37,
-     25,
-     38
-    ],
-    "date": "2026-12-30T20:15:00.000Z"
-   },
-   "IPS_CHE": {
-    "books": [
-     {
-      "name": "Bet365",
-      "odds": [
-       5.25,
-       4.33,
-       1.6
-      ]
-     },
-     {
-      "name": "Paddy Power",
-      "odds": [
-       5,
-       4.2,
-       1.62
-      ]
-     },
-     {
-      "name": "Sky Bet",
-      "odds": [
-       4.8,
-       4.2,
-       1.6
-      ]
-     },
-     {
-      "name": "Betfred",
-      "odds": [
-       5,
-       4,
-       1.67
-      ]
-     },
-     {
-      "name": "BetVictor",
-      "odds": [
-       5,
-       4.2,
-       1.57
-      ]
-     }
-    ],
-    "chance": [
-     19,
+     57,
      23,
-     58
+     20
     ],
-    "date": "2026-12-30T20:15:00.000Z"
+    "date": "2027-01-03T16:30:00.000Z"
    }
   },
-  "oddsAt": 1798749620953,
+  "oddsAt": 1798753234414,
   "played": {
    "ARS_COV": "2026-08-21T19:00:00.000Z",
    "HUL_MUN": "2026-08-22T11:30:00.000Z",
@@ -17372,7 +17423,7 @@
     "r": "L"
    }
   ],
-  "at": 1798749620953
+  "at": 1798753234414
  },
  "rivalsFixed": true,
  "verdicts": [],
@@ -18302,6 +18353,6 @@
    "Ipswich": "UCjNwxJec96lMWgCXjEDhXgQ",
    "Hull": "UC8MRV5E-Bi5qWomGjOF0ZQg"
   },
-  "at": 1798749620953
+  "at": 1798753234414
  }
 }

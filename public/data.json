@@ -651,7 +651,7 @@
   }
  ],
  "moves": [],
- "updated": "2026-12-31T20:40:20.953Z",
+ "updated": "2026-12-31T21:40:34.414Z",
  "seeded": false,
  "players": [
   {
@@ -685,7 +685,7 @@
      "Repeated on 4 days over 11 days"
     ]
    },
-   "heat": 1.32,
+   "heat": 1.3,
    "trend": "hotter",
    "days": [
     0,
@@ -771,7 +771,7 @@
      "Repeated on 5 days over 9 days"
     ]
    },
-   "heat": 0.85,
+   "heat": 0.84,
    "trend": "colder",
    "days": [
     1,
@@ -838,84 +838,6 @@
      "origin": "MOT Leeds News",
      "date": "2026-12-18T17:00:00.000Z",
      "kind": "opinion"
-    }
-   ]
-  },
-  {
-   "id": "conor-gallagher",
-   "name": "Conor Gallagher",
-   "done": null,
-   "dir": "in",
-   "no": null,
-   "clubs": [
-    "Tottenham Hotspur"
-   ],
-   "age": 26,
-   "nat": "English",
-   "pos": "midfielder",
-   "stats": {
-    "club": "Tottenham Hotspur",
-    "apps": 29,
-    "goals": 2
-   },
-   "wiki": "https://en.wikipedia.org/wiki/Conor_Gallagher",
-   "verified": true,
-   "stage": "Interest",
-   "firm": [
-    "Tottenham Hotspur"
-   ],
-   "cred": {
-    "score": 38,
-    "label": "Rumour",
-    "why": [
-     "2 original sources, strongest: TEAMtalk"
-    ]
-   },
-   "heat": 0.72,
-   "trend": "hotter",
-   "days": [
-    0,
-    0,
-    0,
-    0,
-    0,
-    1,
-    0,
-    1,
-    0,
-    0,
-    0,
-    0,
-    1,
-    0
-   ],
-   "first": "2026-12-23T14:03:22.000Z",
-   "last": "2026-12-30T11:36:05.000Z",
-   "reports": [
-    {
-     "title": "Tottenham transfer news: Spurs 'plan to accept' offers for out-of-favour player this January",
-     "url": "https://www.sportsmole.co.uk/football/spurs/transfer-talk/news/spurs-plan-to-accept-offers-for-midfield-outcast-in-january-window_612082.html",
-     "source": "Sports Mole",
-     "origin": "Sports Mole",
-     "date": "2026-12-30T11:36:05.000Z",
-     "note": "This is about Conor Gallagher"
-    },
-    {
-     "title": "View: Leeds have got greenlight to sign 163 PL app ace after transfer kitty reveal",
-     "url": "https://motleedsnews.com/transfers/how-leeds-united-have-got-greenlight-for-conor-gallagher-after-transfer-kitty-reveal",
-     "source": "MOT Leeds News",
-     "origin": "TEAMtalk",
-     "date": "2026-12-25T15:00:00.000Z",
-     "note": "This is about Conor Gallagher",
-     "kind": "opinion"
-    },
-    {
-     "title": "Leeds kept updated about 'priceless' midfielder with representatives on alert - report",
-     "url": "https://motleedsnews.com/transfers/conor-gallagher-representatives-on-alert-as-contact-made-with-leeds-united",
-     "source": "MOT Leeds News",
-     "origin": "TEAMtalk",
-     "date": "2026-12-23T14:03:22.000Z",
-     "note": "This is about Conor Gallagher"
     }
    ]
   },
@@ -1004,71 +926,80 @@
    ]
   },
   {
-   "id": "louis-page",
-   "name": "Louis Page",
+   "id": "conor-gallagher",
+   "name": "Conor Gallagher",
    "done": null,
    "dir": "in",
    "no": null,
    "clubs": [
-    "Leicester City"
+    "Tottenham Hotspur"
    ],
-   "age": 18,
+   "age": 26,
    "nat": "English",
    "pos": "midfielder",
    "stats": {
-    "club": "Leicester City",
-    "apps": 37,
+    "club": "Tottenham Hotspur",
+    "apps": 29,
     "goals": 2
    },
-   "wiki": "https://en.wikipedia.org/wiki/Louis_Page_(footballer%2C_born_2008)",
+   "wiki": "https://en.wikipedia.org/wiki/Conor_Gallagher",
    "verified": true,
-   "stage": "Talks",
+   "stage": "Interest",
    "firm": [
-    "Leicester City"
+    "Tottenham Hotspur"
    ],
    "cred": {
-    "score": 56,
-    "label": "Credible",
+    "score": 38,
+    "label": "Rumour",
     "why": [
-     "2 original sources, strongest: Leicestershire Live"
+     "2 original sources, strongest: TEAMtalk"
     ]
    },
-   "heat": 0.69,
-   "trend": "colder",
+   "heat": 0.71,
+   "trend": "hotter",
    "days": [
     0,
     0,
     0,
     0,
     0,
+    1,
+    0,
+    1,
     0,
     0,
     0,
     0,
     1,
-    1,
-    0,
-    0,
     0
    ],
-   "first": "2026-12-27T17:00:00.000Z",
-   "last": "2026-12-27T22:31:40.000Z",
+   "first": "2026-12-23T14:03:22.000Z",
+   "last": "2026-12-30T11:36:05.000Z",
    "reports": [
     {
-     "title": "Leeds United transfer news: Whites 'prepare move' for Leicester City youngster",
-     "url": "https://www.sportsmole.co.uk/football/leeds-united/transfer-talk/news/leeds-prepare-move-for-man-utd-liverpool-linked-youngster_611927.html",
+     "title": "Tottenham transfer news: Spurs 'plan to accept' offers for out-of-favour player this January",
+     "url": "https://www.sportsmole.co.uk/football/spurs/transfer-talk/news/spurs-plan-to-accept-offers-for-midfield-outcast-in-january-window_612082.html",
      "source": "Sports Mole",
      "origin": "Sports Mole",
-     "date": "2026-12-27T22:31:40.000Z",
-     "note": "This is about Louis Page"
+     "date": "2026-12-30T11:36:05.000Z",
+     "note": "This is about Conor Gallagher"
     },
     {
-     "title": "Leeds have green light to open talks for new January signing, bid ready - report",
-     "url": "https://motleedsnews.com/transfers/leeds-united-prepare-move-for-teenage-sensation-louis-page-as-leicesters-sale-stance-emerges",
+     "title": "View: Leeds have got greenlight to sign 163 PL app ace after transfer kitty reveal",
+     "url": "https://motleedsnews.com/transfers/how-leeds-united-have-got-greenlight-for-conor-gallagher-after-transfer-kitty-reveal",
      "source": "MOT Leeds News",
-     "origin": "Leicestershire Live",
-     "date": "2026-12-27T17:00:00.000Z",
-     "note": "This is about Louis Page"
+     "origin": "TEAMtalk",
+     "date": "2026-12-25T15:00:00.000Z",
+     "note": "This is about Conor Gallagher",
+     "kind": "opinion"
+    },
+    {
+     "title": "Leeds kept updated about 'priceless' midfielder with representatives on alert - report",
+     "url": "https://motleedsnews.com/transfers/conor-gallagher-representatives-on-alert-as-contact-made-with-leeds-united",
+     "source": "MOT Leeds News",
+     "origin": "TEAMtalk",
+     "date": "2026-12-23T14:03:22.000Z",
+     "note": "This is about Conor Gallagher"
     }
    ]
   },
@@ -1126,6 +1057,75 @@
      "origin": "Daily Mail",
      "date": "2026-12-30T17:00:00.000Z",
      "note": "This is about Mo Missanga"
+    }
+   ]
+  },
+  {
+   "id": "louis-page",
+   "name": "Louis Page",
+   "done": null,
+   "dir": "in",
+   "no": null,
+   "clubs": [
+    "Leicester City"
+   ],
+   "age": 18,
+   "nat": "English",
+   "pos": "midfielder",
+   "stats": {
+    "club": "Leicester City",
+    "apps": 37,
+    "goals": 2
+   },
+   "wiki": "https://en.wikipedia.org/wiki/Louis_Page_(footballer%2C_born_2008)",
+   "verified": true,
+   "stage": "Talks",
+   "firm": [
+    "Leicester City"
+   ],
+   "cred": {
+    "score": 56,
+    "label": "Credible",
+    "why": [
+     "2 original sources, strongest: Leicestershire Live"
+    ]
+   },
+   "heat": 0.68,
+   "trend": "colder",
+   "days": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    1,
+    0,
+    0,
+    0
+   ],
+   "first": "2026-12-27T17:00:00.000Z",
+   "last": "2026-12-27T22:31:40.000Z",
+   "reports": [
+    {
+     "title": "Leeds United transfer news: Whites 'prepare move' for Leicester City youngster",
+     "url": "https://www.sportsmole.co.uk/football/leeds-united/transfer-talk/news/leeds-prepare-move-for-man-utd-liverpool-linked-youngster_611927.html",
+     "source": "Sports Mole",
+     "origin": "Sports Mole",
+     "date": "2026-12-27T22:31:40.000Z",
+     "note": "This is about Louis Page"
+    },
+    {
+     "title": "Leeds have green light to open talks for new January signing, bid ready - report",
+     "url": "https://motleedsnews.com/transfers/leeds-united-prepare-move-for-teenage-sensation-louis-page-as-leicesters-sale-stance-emerges",
+     "source": "MOT Leeds News",
+     "origin": "Leicestershire Live",
+     "date": "2026-12-27T17:00:00.000Z",
+     "note": "This is about Louis Page"
     }
    ]
   },
@@ -1230,7 +1230,7 @@
      "2 original sources, strongest: Sports Mole"
     ]
    },
-   "heat": 0.58,
+   "heat": 0.57,
    "trend": "colder",
    "days": [
     0,
@@ -1242,8 +1242,8 @@
     0,
     0,
     0,
-    1,
-    1,
+    2,
+    0,
     0,
     0,
     0
@@ -1436,7 +1436,7 @@
      "The Athletic reports no plan for this to happen"
     ]
    },
-   "heat": 0.46,
+   "heat": 0.45,
    "trend": "colder",
    "days": [
     0,
@@ -1464,70 +1464,6 @@
      "origin": "The Athletic",
      "date": "2026-12-27T14:00:00.000Z",
      "note": "This is about Jaka Bijol. The story says there is no plan for it to happen"
-    }
-   ]
-  },
-  {
-   "id": "ilia-gruev",
-   "name": "Ilia Gruev",
-   "done": null,
-   "dir": "out",
-   "no": 44,
-   "clubs": [],
-   "age": 26,
-   "nat": "Bulgarian",
-   "pos": "defensive midfielder",
-   "stats": {
-    "club": "Leeds United",
-    "apps": 78,
-    "goals": 0
-   },
-   "wiki": "https://en.wikipedia.org/wiki/Ilia_Gruev_(footballer%2C_born_2000)",
-   "verified": true,
-   "stage": "Contract talks",
-   "firm": [],
-   "cred": {
-    "score": 60,
-    "label": "Credible",
-    "why": [
-     "1 original source, strongest: Sky Sports"
-    ]
-   },
-   "heat": 0.29,
-   "trend": "colder",
-   "days": [
-    0,
-    0,
-    0,
-    0,
-    2,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0
-   ],
-   "first": "2026-12-22T13:51:00.000Z",
-   "last": "2026-12-22T16:00:00.000Z",
-   "reports": [
-    {
-     "title": "Leeds player free to talk to clubs abroad in January despite Farke being 'big admirer' - Sky Sports",
-     "url": "https://motleedsnews.com/transfers/sky-sports-share-ilia-gruev-transfer-update-as-daniel-farkes-admiration-revealed",
-     "source": "MOT Leeds News",
-     "origin": "Sky Sports",
-     "date": "2026-12-22T16:00:00.000Z",
-     "note": "This is about Ilia Gruev"
-    },
-    {
-     "title": "Premier League transfer news: What every club plans to do in 2027 January window",
-     "url": "https://www.skysports.com/football/news/13626605/premier-league-transfer-news-what-every-club-plans-to-do-in-2027-january-window",
-     "source": "Sky Sports",
-     "origin": "Sky Sports",
-     "date": "2026-12-22T13:51:00.000Z"
     }
    ]
   },
@@ -1621,6 +1557,70 @@
      "source": "Sports Mole",
      "origin": "Bild",
      "date": "2026-10-21T12:00:00.000Z"
+    }
+   ]
+  },
+  {
+   "id": "ilia-gruev",
+   "name": "Ilia Gruev",
+   "done": null,
+   "dir": "out",
+   "no": 44,
+   "clubs": [],
+   "age": 26,
+   "nat": "Bulgarian",
+   "pos": "defensive midfielder",
+   "stats": {
+    "club": "Leeds United",
+    "apps": 78,
+    "goals": 0
+   },
+   "wiki": "https://en.wikipedia.org/wiki/Ilia_Gruev_(footballer%2C_born_2000)",
+   "verified": true,
+   "stage": "Contract talks",
+   "firm": [],
+   "cred": {
+    "score": 60,
+    "label": "Credible",
+    "why": [
+     "1 original source, strongest: Sky Sports"
+    ]
+   },
+   "heat": 0.28,
+   "trend": "colder",
+   "days": [
+    0,
+    0,
+    0,
+    0,
+    2,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "first": "2026-12-22T13:51:00.000Z",
+   "last": "2026-12-22T16:00:00.000Z",
+   "reports": [
+    {
+     "title": "Leeds player free to talk to clubs abroad in January despite Farke being 'big admirer' - Sky Sports",
+     "url": "https://motleedsnews.com/transfers/sky-sports-share-ilia-gruev-transfer-update-as-daniel-farkes-admiration-revealed",
+     "source": "MOT Leeds News",
+     "origin": "Sky Sports",
+     "date": "2026-12-22T16:00:00.000Z",
+     "note": "This is about Ilia Gruev"
+    },
+    {
+     "title": "Premier League transfer news: What every club plans to do in 2027 January window",
+     "url": "https://www.skysports.com/football/news/13626605/premier-league-transfer-news-what-every-club-plans-to-do-in-2027-january-window",
+     "source": "Sky Sports",
+     "origin": "Sky Sports",
+     "date": "2026-12-22T13:51:00.000Z"
     }
    ]
   },
@@ -1775,7 +1775,7 @@
      "1 original source, strongest: NUFC Blog"
     ]
    },
-   "heat": 0.12,
+   "heat": 0.11,
    "trend": "colder",
    "days": [
     0,
@@ -1835,7 +1835,7 @@
      "1 original source, strongest: NUFC Blog"
     ]
    },
-   "heat": 0.12,
+   "heat": 0.11,
    "trend": "colder",
    "days": [
     0,
@@ -2096,7 +2096,7 @@
      "1 original source, strongest: MOT Leeds News"
     ]
    },
-   "heat": 0.08,
+   "heat": 0.07,
    "trend": "colder",
    "days": [
     0,
@@ -2390,6 +2390,14 @@
    "origin": "Daily Mail",
    "date": "2026-12-31T20:02:56.000Z",
    "category": "Premier League"
+  },
+  {
+   "title": "Leeds United vs. Everton injury, suspension list, predicted XIs",
+   "url": "https://www.sportsmole.co.uk/football/leeds-united/top-four-race/team-news/leeds-vs-everton-injury-suspension-list-predicted-xis_612103.html",
+   "source": "Sports Mole",
+   "origin": "Sports Mole",
+   "date": "2026-12-31T20:00:00.000Z",
+   "category": "Injuries and team news"
   },
   {
    "title": "Leeds United news: Daniel Farke signs new Elland Road deal with contract length revealed",
@@ -3590,14 +3598,6 @@
    "category": "Players"
   },
   {
-   "title": "Hull City crisis urges Daniel Farke to adopt simple Leeds United policy amid James Justin task",
-   "url": "https://www.leeds-live.co.uk/sport/leeds-united/hull-city-crisis-urges-daniel-35111460",
-   "source": "Leeds Live",
-   "origin": "Leeds Live",
-   "date": "2026-12-29T07:30:00.000Z",
-   "category": "Injuries and team news"
-  },
-  {
    "title": "Leeds United 27-28 Home Kit Info Leaked",
    "url": "https://www.footyheadlines.com/1041303232/leeds-united-27-28-home-kit-info-leaked.html",
    "source": "Footy Headlines",
@@ -3632,7 +3632,7 @@
    "auto": true,
    "status": "ok",
    "count": 3,
-   "lastOk": "2026-12-31T20:40:20.953Z",
+   "lastOk": "2026-12-31T21:40:34.414Z",
    "rating": 1,
    "change": 0,
    "judged": 0,
@@ -3647,7 +3647,7 @@
    "auto": true,
    "status": "ok",
    "count": 19,
-   "lastOk": "2026-12-31T20:40:20.953Z",
+   "lastOk": "2026-12-31T21:40:34.414Z",
    "rating": 0.85,
    "change": 0,
    "judged": 0,
@@ -3662,7 +3662,7 @@
    "auto": true,
    "status": "ok",
    "count": 15,
-   "lastOk": "2026-12-31T20:40:20.953Z",
+   "lastOk": "2026-12-31T21:40:34.414Z",
    "rating": 0.75,
    "change": 0,
    "judged": 0,
@@ -3677,7 +3677,7 @@
    "auto": true,
    "status": "ok",
    "count": 10,
-   "lastOk": "2026-12-31T20:40:20.953Z",
+   "lastOk": "2026-12-31T21:40:34.414Z",
    "rating": 0.5,
    "change": 0,
    "judged": 0,
@@ -3691,8 +3691,8 @@
    "reliability": 0.3,
    "auto": true,
    "status": "ok",
-   "count": 75,
-   "lastOk": "2026-12-31T20:40:20.953Z",
+   "count": 74,
+   "lastOk": "2026-12-31T21:40:34.414Z",
    "rating": 0.25555555555555554,
    "change": -4,
    "judged": 0,
@@ -3709,8 +3709,8 @@
    "reliability": 0.35,
    "auto": true,
    "status": "ok",
-   "count": 162,
-   "lastOk": "2026-12-31T20:40:20.953Z",
+   "count": 158,
+   "lastOk": "2026-12-31T21:40:34.414Z",
    "rating": 0.35,
    "change": 0,
    "judged": 0,
@@ -3725,7 +3725,7 @@
    "auto": true,
    "status": "ok",
    "count": 20,
-   "lastOk": "2026-12-31T20:40:20.953Z",
+   "lastOk": "2026-12-31T21:40:34.414Z",
    "rating": 0.9,
    "change": 0,
    "judged": 0,
@@ -3740,7 +3740,7 @@
    "auto": true,
    "status": "ok",
    "count": 5,
-   "lastOk": "2026-12-31T20:40:20.953Z",
+   "lastOk": "2026-12-31T21:40:34.414Z",
    "rating": 0.88,
    "change": 0,
    "judged": 0,
@@ -3755,7 +3755,7 @@
    "auto": true,
    "status": "ok",
    "count": 20,
-   "lastOk": "2026-12-31T20:40:20.953Z",
+   "lastOk": "2026-12-31T21:40:34.414Z",
    "rating": 0.85,
    "change": 0,
    "judged": 0,
@@ -3770,7 +3770,7 @@
    "auto": true,
    "status": "ok",
    "count": 25,
-   "lastOk": "2026-12-31T20:40:20.953Z",
+   "lastOk": "2026-12-31T21:40:34.414Z",
    "rating": 0.6,
    "change": 0,
    "judged": 0,
@@ -3785,7 +3785,7 @@
    "auto": true,
    "status": "ok",
    "count": 100,
-   "lastOk": "2026-12-31T20:40:20.953Z",
+   "lastOk": "2026-12-31T21:40:34.414Z",
    "rating": 0.9,
    "change": 0,
    "judged": 0,
@@ -3800,7 +3800,7 @@
    "auto": true,
    "status": "ok",
    "count": 3,
-   "lastOk": "2026-12-31T20:40:20.953Z",
+   "lastOk": "2026-12-31T21:40:34.414Z",
    "rating": 0.85,
    "change": 0,
    "judged": 0,
@@ -3815,7 +3815,7 @@
    "auto": true,
    "status": "ok",
    "count": 25,
-   "lastOk": "2026-12-31T20:40:20.953Z",
+   "lastOk": "2026-12-31T21:40:34.414Z",
    "rating": 0.9,
    "change": 0,
    "judged": 0,
@@ -3830,7 +3830,7 @@
    "auto": true,
    "status": "ok",
    "count": 10,
-   "lastOk": "2026-12-31T20:40:20.953Z",
+   "lastOk": "2026-12-31T21:40:34.414Z",
    "rating": 0.7,
    "change": 0,
    "judged": 0,
@@ -3845,7 +3845,7 @@
    "auto": true,
    "status": "ok",
    "count": 10,
-   "lastOk": "2026-12-31T20:40:20.953Z",
+   "lastOk": "2026-12-31T21:40:34.414Z",
    "rating": 0.8,
    "change": 0,
    "judged": 0,
@@ -3860,7 +3860,7 @@
    "auto": true,
    "status": "ok",
    "count": 100,
-   "lastOk": "2026-12-31T20:40:20.953Z",
+   "lastOk": "2026-12-31T21:40:34.414Z",
    "rating": 0.55,
    "change": 0,
    "judged": 0,
@@ -3875,7 +3875,7 @@
    "auto": true,
    "status": "ok",
    "count": 50,
-   "lastOk": "2026-12-31T20:40:20.953Z",
+   "lastOk": "2026-12-31T21:40:34.414Z",
    "rating": 0.6,
    "change": 0,
    "judged": 0,
@@ -3890,7 +3890,7 @@
    "auto": true,
    "status": "ok",
    "count": 4,
-   "lastOk": "2026-12-31T20:40:20.953Z",
+   "lastOk": "2026-12-31T21:40:34.414Z",
    "rating": 0.75,
    "change": 0,
    "judged": 0,
@@ -4215,8 +4215,8 @@
      "why": "knee",
      "source": "Sports Mole",
      "official": false,
-     "url": "https://www.sportsmole.co.uk/football/everton/top-four-race/predicted-lineups/farke-to-make-two-changes-how-leeds-could-line-up-vs-everton_612106.html",
-     "date": "2026-12-30T15:30:00.000Z",
+     "url": "https://www.sportsmole.co.uk/football/leeds-united/top-four-race/team-news/leeds-vs-everton-injury-suspension-list-predicted-xis_612103.html",
+     "date": "2026-12-31T20:00:00.000Z",
      "also": []
     },
     {
@@ -4252,18 +4252,18 @@
    ],
    "from": [
     {
+     "title": "Leeds United vs. Everton injury, suspension list, predicted XIs",
+     "url": "https://www.sportsmole.co.uk/football/leeds-united/top-four-race/team-news/leeds-vs-everton-injury-suspension-list-predicted-xis_612103.html",
+     "source": "Sports Mole",
+     "date": "2026-12-31T20:00:00.000Z",
+     "official": false
+    },
+    {
      "title": "Leeds United vs Everton: Team news, key stats and everything you need to know",
      "url": "https://www.leedsunited.com/en/news/leeds-united-vs-everton-team-news-key-stats-and-everything-you-need-to-know",
      "source": "Leeds United (official)",
      "date": "2026-12-31T12:00:00.000Z",
      "official": true
-    },
-    {
-     "title": "Leeds predicted lineup vs. Everton: Daniel Farke to make two changes?",
-     "url": "https://www.sportsmole.co.uk/football/everton/top-four-race/predicted-lineups/farke-to-make-two-changes-how-leeds-could-line-up-vs-everton_612106.html",
-     "source": "Sports Mole",
-     "date": "2026-12-30T15:30:00.000Z",
-     "official": false
     }
    ]
   },
@@ -4272,11 +4272,11 @@
     {
      "name": "Christian Nørgaard",
      "status": "out",
-     "why": "calf",
+     "why": null,
      "source": "Sports Mole",
      "official": false,
-     "url": "https://www.sportsmole.co.uk/football/leeds-united/top-four-race/preview/leeds-vs-everton-prediction-team-news-lineups_612101.html",
-     "date": "2026-12-30T15:10:00.000Z",
+     "url": "https://www.sportsmole.co.uk/football/leeds-united/top-four-race/team-news/leeds-vs-everton-injury-suspension-list-predicted-xis_612103.html",
+     "date": "2026-12-31T20:00:00.000Z",
      "also": []
     },
     {
@@ -4292,6 +4292,13 @@
    ],
    "from": [
     {
+     "title": "Leeds United vs. Everton injury, suspension list, predicted XIs",
+     "url": "https://www.sportsmole.co.uk/football/leeds-united/top-four-race/team-news/leeds-vs-everton-injury-suspension-list-predicted-xis_612103.html",
+     "source": "Sports Mole",
+     "date": "2026-12-31T20:00:00.000Z",
+     "official": false
+    },
+    {
      "title": "Leeds United vs Everton - prediction, team news, lineups",
      "url": "https://www.sportsmole.co.uk/football/leeds-united/top-four-race/preview/leeds-vs-everton-prediction-team-news-lineups_612101.html",
      "source": "Sports Mole",
@@ -4300,7 +4307,7 @@
     }
    ]
   },
-  "checked": "2026-12-31T20:40:20.953Z",
+  "checked": "2026-12-31T21:40:34.414Z",
   "tvAt": "2026-12-31T17:40:15.059Z",
   "officials": {
    "referee": "Farai Hallam",
@@ -5454,7 +5461,7 @@
     ]
    }
   ],
-  "at": "2026-12-31T20:40:20.953Z",
+  "at": "2026-12-31T21:40:34.414Z",
   "week": {
    "no": 19,
    "matches": [
@@ -5530,7 +5537,56 @@
     }
    ]
   },
-  "odds": null
+  "odds": {
+   "books": [
+    {
+     "name": "Bet365",
+     "odds": [
+      1.8,
+      3.5,
+      4.75
+     ]
+    },
+    {
+     "name": "Paddy Power",
+     "odds": [
+      1.8,
+      3.4,
+      4.5
+     ]
+    },
+    {
+     "name": "Sky Bet",
+     "odds": [
+      1.8,
+      3.5,
+      4.5
+     ]
+    },
+    {
+     "name": "Betfred",
+     "odds": [
+      1.8,
+      3.5,
+      4.6
+     ]
+    },
+    {
+     "name": "BetVictor",
+     "odds": [
+      1.75,
+      3.5,
+      4.5
+     ]
+    }
+   ],
+   "chance": [
+    52,
+    27,
+    21
+   ],
+   "at": "2026-12-31T21:40:34.414Z"
+  }
  },
  "season": {
   "deals": [
@@ -6071,7 +6127,7 @@
     "until": "8 January 2027"
    }
   ],
-  "at": "2026-12-31T20:40:20.953Z"
+  "at": "2026-12-31T21:40:34.414Z"
  },
  "window": {
   "name": "January 2027",
