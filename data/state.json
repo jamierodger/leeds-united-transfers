@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T18:40:18.704Z",
+ "updated": "2026-12-31T19:40:19.898Z",
  "reports": [
   {
    "title": "Premier League transfer news: What every club plans to do in 2027 January window",
@@ -8093,6 +8093,20 @@
    "opinion": false,
    "players": [],
    "ai": 1
+  },
+  {
+   "title": "Leeds United news: Daniel Farke signs new Elland Road deal with contract length revealed",
+   "url": "https://www.sportsmole.co.uk/football/leeds-united/news/how-long-farke-contract-length-revealed-following-leeds-annoucement_612246.html",
+   "source": "Sports Mole",
+   "date": "2026-12-31T18:28:28.000Z",
+   "category": "Transfer talk",
+   "unsure": false,
+   "origin": "Sports Mole",
+   "vague": true,
+   "kind": "report",
+   "opinion": false,
+   "players": [],
+   "ai": 1
   }
  ],
  "players": {
@@ -9191,8 +9205,8 @@
    "reliability": 1,
    "auto": true,
    "status": "ok",
-   "count": 14,
-   "lastOk": "2026-12-31T18:40:18.704Z",
+   "count": 3,
+   "lastOk": "2026-12-31T19:40:19.898Z",
    "rating": 1,
    "change": 0,
    "judged": 0,
@@ -9207,7 +9221,7 @@
    "auto": true,
    "status": "ok",
    "count": 19,
-   "lastOk": "2026-12-31T18:40:18.704Z",
+   "lastOk": "2026-12-31T19:40:19.898Z",
    "rating": 0.85,
    "change": 0,
    "judged": 0,
@@ -9222,7 +9236,7 @@
    "auto": true,
    "status": "ok",
    "count": 15,
-   "lastOk": "2026-12-31T18:40:18.704Z",
+   "lastOk": "2026-12-31T19:40:19.898Z",
    "rating": 0.75,
    "change": 0,
    "judged": 0,
@@ -9237,7 +9251,7 @@
    "auto": true,
    "status": "ok",
    "count": 10,
-   "lastOk": "2026-12-31T18:40:18.704Z",
+   "lastOk": "2026-12-31T19:40:19.898Z",
    "rating": 0.5,
    "change": 0,
    "judged": 0,
@@ -9252,7 +9266,7 @@
    "auto": true,
    "status": "ok",
    "count": 75,
-   "lastOk": "2026-12-31T18:40:18.704Z",
+   "lastOk": "2026-12-31T19:40:19.898Z",
    "rating": 0.25555555555555554,
    "change": -4,
    "judged": 0,
@@ -9269,8 +9283,8 @@
    "reliability": 0.35,
    "auto": true,
    "status": "ok",
-   "count": 172,
-   "lastOk": "2026-12-31T18:40:18.704Z",
+   "count": 171,
+   "lastOk": "2026-12-31T19:40:19.898Z",
    "rating": 0.35,
    "change": 0,
    "judged": 0,
@@ -9284,8 +9298,8 @@
    "reliability": 0.9,
    "auto": true,
    "status": "ok",
-   "count": 21,
-   "lastOk": "2026-12-31T18:40:18.704Z",
+   "count": 20,
+   "lastOk": "2026-12-31T19:40:19.898Z",
    "rating": 0.9,
    "change": 0,
    "judged": 0,
@@ -9300,7 +9314,7 @@
    "auto": true,
    "status": "ok",
    "count": 5,
-   "lastOk": "2026-12-31T18:40:18.704Z",
+   "lastOk": "2026-12-31T19:40:19.898Z",
    "rating": 0.88,
    "change": 0,
    "judged": 0,
@@ -9315,7 +9329,7 @@
    "auto": true,
    "status": "ok",
    "count": 20,
-   "lastOk": "2026-12-31T18:40:18.704Z",
+   "lastOk": "2026-12-31T19:40:19.898Z",
    "rating": 0.85,
    "change": 0,
    "judged": 0,
@@ -9330,7 +9344,7 @@
    "auto": true,
    "status": "ok",
    "count": 25,
-   "lastOk": "2026-12-31T18:40:18.704Z",
+   "lastOk": "2026-12-31T19:40:19.898Z",
    "rating": 0.6,
    "change": 0,
    "judged": 0,
@@ -9345,7 +9359,7 @@
    "auto": true,
    "status": "ok",
    "count": 100,
-   "lastOk": "2026-12-31T18:40:18.704Z",
+   "lastOk": "2026-12-31T19:40:19.898Z",
    "rating": 0.9,
    "change": 0,
    "judged": 0,
@@ -9360,7 +9374,7 @@
    "auto": true,
    "status": "ok",
    "count": 3,
-   "lastOk": "2026-12-31T18:40:18.704Z",
+   "lastOk": "2026-12-31T19:40:19.898Z",
    "rating": 0.85,
    "change": 0,
    "judged": 0,
@@ -9375,7 +9389,7 @@
    "auto": true,
    "status": "ok",
    "count": 25,
-   "lastOk": "2026-12-31T18:40:18.704Z",
+   "lastOk": "2026-12-31T19:40:19.898Z",
    "rating": 0.9,
    "change": 0,
    "judged": 0,
@@ -9390,7 +9404,7 @@
    "auto": true,
    "status": "ok",
    "count": 10,
-   "lastOk": "2026-12-31T18:40:18.704Z",
+   "lastOk": "2026-12-31T19:40:19.898Z",
    "rating": 0.7,
    "change": 0,
    "judged": 0,
@@ -9405,7 +9419,7 @@
    "auto": true,
    "status": "ok",
    "count": 10,
-   "lastOk": "2026-12-31T18:40:18.704Z",
+   "lastOk": "2026-12-31T19:40:19.898Z",
    "rating": 0.8,
    "change": 0,
    "judged": 0,
@@ -9420,7 +9434,7 @@
    "auto": true,
    "status": "ok",
    "count": 100,
-   "lastOk": "2026-12-31T18:40:18.704Z",
+   "lastOk": "2026-12-31T19:40:19.898Z",
    "rating": 0.55,
    "change": 0,
    "judged": 0,
@@ -9435,7 +9449,7 @@
    "auto": true,
    "status": "ok",
    "count": 50,
-   "lastOk": "2026-12-31T18:40:18.704Z",
+   "lastOk": "2026-12-31T19:40:19.898Z",
    "rating": 0.6,
    "change": 0,
    "judged": 0,
@@ -9450,7 +9464,7 @@
    "auto": true,
    "status": "ok",
    "count": 4,
-   "lastOk": "2026-12-31T18:40:18.704Z",
+   "lastOk": "2026-12-31T19:40:19.898Z",
    "rating": 0.75,
    "change": 0,
    "judged": 0,
@@ -11345,7 +11359,7 @@
     "tbc": false
    }
   ],
-  "fixturesAt": 1798742418704,
+  "fixturesAt": 1798746019898,
   "lastMatch": 1798579942783,
   "next": "2027-01-01T20:00:00.000ZEverton",
   "squad": [
@@ -11832,24 +11846,13 @@
   }
  },
  "brief": {
-  "key": "v10|£30m star poised to leave as Farke & Leeds want him already - report|Leeds United man makes January plan clear – Will be exploring his options|Gary Neville in one-word agreement as Leeds hailed on his own podcast|Daniel Farke's new contract gives him the chance to mould Leeds United his way|Daniel Farke’s first words after signing new Leeds United contract with Paraag Marathe statement|Dominic Calvert-Lewin finds his ‘flow state’ to continue Leeds renaissance|Farke signs new Leeds contract|Daniel Farke signs new Leeds United contact with length of deal revealed|Farke signs new Leeds deal until 2029|Daniel Farke’s new Leeds United contract length confirmed as Whites boss speaks out on new deal|Daniel Farke extends Leeds United contract and sets ' very, very, very long-term' sights on Premier League title|Leeds man responds to Barcelona rumours – Spain return would be welcomed|Matchday programmes on sale for Everton clash|Supporter information for New Years Day Everton fixture|Daniel Farke: The Leeds United story so far..|Daniel Farke hails supporters as ‘biggest asset’ to Leeds United|\"I fell in love\" Exclusive interview with Daniel Farke|Paraag Marathe and Robbie Evans on Daniel Farke’s new deal|Daniel Farke opens up on contract relief, Thorp Arch relationships and 2029 hopes|The boxes 'picky' Daniel Farke has ticked en route to a new Elland Road contract|Daniel Farke signs new contract with Leeds United|‘I am very happy here’ - Nico Elvedi on life in Leeds & superb start to the season|Gabi's apology, new contract, new hero and 'Air DCL' - Leeds United's best images of 2026|FPL: England international continues to impress|Leeds United 27-28 Away Kit Info Leaked|Deeney raves about 'exceptional' Leeds star in TOTW inclusion after Hull thrashing|‘Daniel Farke will love underrated Leeds United hero - he’s been so important in recent weeks’|'Absolutely Magnificent' - Hasselbaink amazed by Leeds star who has it all|January transfer window 2027: what every Premier League club wants|Joe Hart raves over 'Understated' Leeds United ace who Daniel Farke will love on MOTD|THE BREAKDOWN: The secrets of Leeds' success from the unorthodox centre-halves and Ethan Ampadu's intelligence to the long throws and Dominic Calvert-Lewin's crucial role|Tim Sherwood says 'special' Leeds player should still be at his former club",
-  "at": "2026-12-31T18:40:33.945Z",
-  "overall": "Daniel Farke has signed a new contract until 2029 as Leeds United look to secure European football.",
+  "key": "v10|£30m star poised to leave as Farke & Leeds want him already - report|Leeds United news: Daniel Farke signs new Elland Road deal with contract length revealed|Leeds United man makes January plan clear – Will be exploring his options|Gary Neville in one-word agreement as Leeds hailed on his own podcast|Daniel Farke's new contract gives him the chance to mould Leeds United his way|Daniel Farke’s first words after signing new Leeds United contract with Paraag Marathe statement|Dominic Calvert-Lewin finds his ‘flow state’ to continue Leeds renaissance|Farke signs new Leeds contract|Daniel Farke signs new Leeds United contact with length of deal revealed|Farke signs new Leeds deal until 2029|Daniel Farke’s new Leeds United contract length confirmed as Whites boss speaks out on new deal|Daniel Farke extends Leeds United contract and sets ' very, very, very long-term' sights on Premier League title|Leeds man responds to Barcelona rumours – Spain return would be welcomed|Matchday programmes on sale for Everton clash|Supporter information for New Years Day Everton fixture|Daniel Farke: The Leeds United story so far..|Daniel Farke hails supporters as ‘biggest asset’ to Leeds United|\"I fell in love\" Exclusive interview with Daniel Farke|Paraag Marathe and Robbie Evans on Daniel Farke’s new deal|Daniel Farke opens up on contract relief, Thorp Arch relationships and 2029 hopes|The boxes 'picky' Daniel Farke has ticked en route to a new Elland Road contract|Daniel Farke signs new contract with Leeds United|‘I am very happy here’ - Nico Elvedi on life in Leeds & superb start to the season|Gabi's apology, new contract, new hero and 'Air DCL' - Leeds United's best images of 2026|FPL: England international continues to impress|Leeds United 27-28 Away Kit Info Leaked|Deeney raves about 'exceptional' Leeds star in TOTW inclusion after Hull thrashing|‘Daniel Farke will love underrated Leeds United hero - he’s been so important in recent weeks’|'Absolutely Magnificent' - Hasselbaink amazed by Leeds star who has it all|January transfer window 2027: what every Premier League club wants|Joe Hart raves over 'Understated' Leeds United ace who Daniel Farke will love on MOTD|THE BREAKDOWN: The secrets of Leeds' success from the unorthodox centre-halves and Ethan Ampadu's intelligence to the long throws and Dominic Calvert-Lewin's crucial role",
+  "at": "2026-12-31T19:40:31.491Z",
+  "overall": null,
   "points": [
    {
     "topic": "Transfers",
-    "text": "Reports suggest Bilal El Khannouss may join Leeds United from VfB Stuttgart.",
-    "from": [
-     {
-      "title": "£30m star poised to leave as Farke & Leeds want him already - report",
-      "url": "https://motleedsnews.com/transfers/bilal-el-khannouss-poised-to-quit-as-leeds-united-and-daniel-farke-want-30m-star",
-      "source": "MOT Leeds News"
-     }
-    ]
-   },
-   {
-    "topic": "Transfers",
-    "text": "Mateo Joseph plans to explore his options at the end of the January transfer window.",
+    "text": "Mateo Joseph is considering his future options at the end of the January transfer window.",
     "from": [
      {
       "title": "Leeds United man makes January plan clear – Will be exploring his options",
@@ -11865,33 +11868,27 @@
    },
    {
     "topic": "Manager",
-    "text": "Daniel Farke has signed a new contract with the club to stay until 2029.",
+    "text": "Head coach Daniel Farke has signed a new contract at Elland Road which runs until the summer of 2029.",
     "from": [
+     {
+      "title": "Leeds United news: Daniel Farke signs new Elland Road deal with contract length revealed",
+      "url": "https://www.sportsmole.co.uk/football/leeds-united/news/how-long-farke-contract-length-revealed-following-leeds-annoucement_612246.html",
+      "source": "Sports Mole"
+     },
+     {
+      "title": "Farke signs new Leeds contract",
+      "url": "https://www.skysports.com/football/news/11715/13628918/daniel-farke-leeds-manager-signs-new-contract-until-the-summer-of-2029",
+      "source": "Sky Sports"
+     },
+     {
+      "title": "Daniel Farke signs new Leeds United contact with length of deal revealed",
+      "url": "https://www.leeds-live.co.uk/sport/leeds-united/daniel-farke-signs-new-leeds-35123042",
+      "source": "Leeds Live"
+     },
      {
       "title": "Farke signs new Leeds deal until 2029",
       "url": "https://www.bbc.co.uk/sport/football/articles/cw244qg6n9d2o?at_medium=RSS&at_campaign=rss",
       "source": "BBC Sport"
-     },
-     {
-      "title": "Daniel Farke: The Leeds United story so far..",
-      "url": "https://www.leedsunited.com/en/news/daniel-farke-the-leeds-united-story-so-far",
-      "source": "Leeds United (official)"
-     }
-    ]
-   },
-   {
-    "topic": "Other",
-    "text": "Matchday programmes and supporter information are available for the upcoming New Year's Day fixture against Everton.",
-    "from": [
-     {
-      "title": "Matchday programmes on sale for Everton clash",
-      "url": "https://www.leedsunited.com/en/news/matchday-programmes-on-sale-for-everton-clash",
-      "source": "Leeds United (official)"
-     },
-     {
-      "title": "Supporter information for New Years Day Everton fixture",
-      "url": "https://www.leedsunited.com/en/news/supporter-information-for-new-years-day-everton-fixture",
-      "source": "Leeds United (official)"
      }
     ]
    }
@@ -12655,7 +12652,7 @@
    "19": "down",
    "20": "down"
   },
-  "at": 1798742418704,
+  "at": 1798746019898,
   "fixtures": [
    {
     "week": 1,
@@ -15440,7 +15437,7 @@
     "date": "2026-12-30T20:15:00.000Z"
    }
   },
-  "oddsAt": 1798742418704,
+  "oddsAt": 1798746019898,
   "played": {
    "ARS_COV": "2026-08-21T19:00:00.000Z",
    "HUL_MUN": "2026-08-22T11:30:00.000Z",
@@ -17363,7 +17360,7 @@
     "r": "L"
    }
   ],
-  "at": 1798742418704
+  "at": 1798746019898
  },
  "rivalsFixed": true,
  "verdicts": [],
@@ -17448,7 +17445,7 @@
   "var": "John Brooks",
   "by": "Premier League",
   "url": "https://www.premierleague.com/en/news/4803819/premier-league-referee-appointments-matchweek-19-officials",
-  "at": 1798720819864
+  "at": 1798746019898
  },
  "roundupsFixed": true,
  "instagram": {
@@ -18061,7 +18058,7 @@
     "uk": true
    },
    "L961GUZnhAs": {
-    "at": 1798672217339,
+    "at": 1798746019898,
     "ok": true,
     "embed": true,
     "secs": 6,
@@ -18293,6 +18290,6 @@
    "Ipswich": "UCjNwxJec96lMWgCXjEDhXgQ",
    "Hull": "UC8MRV5E-Bi5qWomGjOF0ZQg"
   },
-  "at": 1798742418704
+  "at": 1798746019898
  }
 }
