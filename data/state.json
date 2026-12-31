@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T05:40:21.562Z",
+ "updated": "2026-12-31T06:40:21.712Z",
  "reports": [
   {
    "title": "Premier League transfer news: What every club plans to do in 2027 January window",
@@ -7517,6 +7517,18 @@
    "opinion": false,
    "players": [],
    "ai": 1
+  },
+  {
+   "title": "Leeds United & Everton injury news with 3 out as key men return amid Noah Okafor ‘question mark’",
+   "url": "https://www.yorkshireeveningpost.co.uk/sport/football/leeds-united/leeds-united-everton-injury-team-news-9532841",
+   "source": "Yorkshire Evening Post",
+   "date": "2026-12-31T05:59:24.000Z",
+   "category": "Injuries and team news",
+   "unsure": false,
+   "origin": "Yorkshire Evening Post",
+   "kind": "report",
+   "opinion": false,
+   "players": []
   }
  ],
  "players": {
@@ -8607,7 +8619,7 @@
    "auto": true,
    "status": "ok",
    "count": 3,
-   "lastOk": "2026-12-31T05:40:21.562Z",
+   "lastOk": "2026-12-31T06:40:21.712Z",
    "rating": 1,
    "change": 0,
    "judged": 0,
@@ -8622,7 +8634,7 @@
    "auto": true,
    "status": "ok",
    "count": 19,
-   "lastOk": "2026-12-31T05:40:21.562Z",
+   "lastOk": "2026-12-31T06:40:21.712Z",
    "rating": 0.85,
    "change": 0,
    "judged": 0,
@@ -8637,7 +8649,7 @@
    "auto": true,
    "status": "ok",
    "count": 15,
-   "lastOk": "2026-12-31T05:40:21.562Z",
+   "lastOk": "2026-12-31T06:40:21.712Z",
    "rating": 0.75,
    "change": 0,
    "judged": 0,
@@ -8652,7 +8664,7 @@
    "auto": true,
    "status": "ok",
    "count": 10,
-   "lastOk": "2026-12-31T05:40:21.562Z",
+   "lastOk": "2026-12-31T06:40:21.712Z",
    "rating": 0.5,
    "change": 0,
    "judged": 0,
@@ -8667,7 +8679,7 @@
    "auto": true,
    "status": "ok",
    "count": 73,
-   "lastOk": "2026-12-31T05:40:21.562Z",
+   "lastOk": "2026-12-31T06:40:21.712Z",
    "rating": 0.252,
    "change": -5,
    "judged": 0,
@@ -8685,7 +8697,7 @@
    "auto": true,
    "status": "ok",
    "count": 140,
-   "lastOk": "2026-12-31T05:40:21.562Z",
+   "lastOk": "2026-12-31T06:40:21.712Z",
    "rating": 0.35,
    "change": 0,
    "judged": 0,
@@ -8700,7 +8712,7 @@
    "auto": true,
    "status": "ok",
    "count": 19,
-   "lastOk": "2026-12-31T05:40:21.562Z",
+   "lastOk": "2026-12-31T06:40:21.712Z",
    "rating": 0.9,
    "change": 0,
    "judged": 0,
@@ -8714,8 +8726,8 @@
    "reliability": 0.88,
    "auto": true,
    "status": "ok",
-   "count": 6,
-   "lastOk": "2026-12-31T05:40:21.562Z",
+   "count": 7,
+   "lastOk": "2026-12-31T06:40:21.712Z",
    "rating": 0.88,
    "change": 0,
    "judged": 0,
@@ -8730,7 +8742,7 @@
    "auto": true,
    "status": "ok",
    "count": 20,
-   "lastOk": "2026-12-31T05:40:21.562Z",
+   "lastOk": "2026-12-31T06:40:21.712Z",
    "rating": 0.85,
    "change": 0,
    "judged": 0,
@@ -8745,7 +8757,7 @@
    "auto": true,
    "status": "ok",
    "count": 25,
-   "lastOk": "2026-12-31T05:40:21.562Z",
+   "lastOk": "2026-12-31T06:40:21.712Z",
    "rating": 0.6,
    "change": 0,
    "judged": 0,
@@ -8760,7 +8772,7 @@
    "auto": true,
    "status": "ok",
    "count": 100,
-   "lastOk": "2026-12-31T05:40:21.562Z",
+   "lastOk": "2026-12-31T06:40:21.712Z",
    "rating": 0.9,
    "change": 0,
    "judged": 0,
@@ -8775,7 +8787,7 @@
    "auto": true,
    "status": "ok",
    "count": 1,
-   "lastOk": "2026-12-31T05:40:21.562Z",
+   "lastOk": "2026-12-31T06:40:21.712Z",
    "rating": 0.85,
    "change": 0,
    "judged": 0,
@@ -8790,7 +8802,7 @@
    "auto": true,
    "status": "ok",
    "count": 24,
-   "lastOk": "2026-12-31T05:40:21.562Z",
+   "lastOk": "2026-12-31T06:40:21.712Z",
    "rating": 0.9,
    "change": 0,
    "judged": 0,
@@ -8805,7 +8817,7 @@
    "auto": true,
    "status": "ok",
    "count": 10,
-   "lastOk": "2026-12-31T05:40:21.562Z",
+   "lastOk": "2026-12-31T06:40:21.712Z",
    "rating": 0.7,
    "change": 0,
    "judged": 0,
@@ -8820,7 +8832,7 @@
    "auto": true,
    "status": "ok",
    "count": 10,
-   "lastOk": "2026-12-31T05:40:21.562Z",
+   "lastOk": "2026-12-31T06:40:21.712Z",
    "rating": 0.8,
    "change": 0,
    "judged": 0,
@@ -8835,7 +8847,7 @@
    "auto": true,
    "status": "ok",
    "count": 100,
-   "lastOk": "2026-12-31T05:40:21.562Z",
+   "lastOk": "2026-12-31T06:40:21.712Z",
    "rating": 0.55,
    "change": 0,
    "judged": 0,
@@ -8850,7 +8862,7 @@
    "auto": true,
    "status": "ok",
    "count": 50,
-   "lastOk": "2026-12-31T05:40:21.562Z",
+   "lastOk": "2026-12-31T06:40:21.712Z",
    "rating": 0.6,
    "change": 0,
    "judged": 0,
@@ -8865,7 +8877,7 @@
    "auto": true,
    "status": "ok",
    "count": 3,
-   "lastOk": "2026-12-31T05:40:21.562Z",
+   "lastOk": "2026-12-31T06:40:21.712Z",
    "rating": 0.75,
    "change": 0,
    "judged": 0,
@@ -10475,6 +10487,14 @@
    "them:Everton|https://www.dailymail.com/sport/football/article-16396207/Everton-vs-Manchester-City-Premier-League-LIVE.html?ns_mchannel=rss&ito=1490&ns_campaign=1490": {
     "at": 1798657203838,
     "players": []
+   },
+   "leeds|https://www.yorkshireeveningpost.co.uk/sport/football/leeds-united/leeds-united-everton-injury-team-news-9532841": {
+    "at": 1798699221712,
+    "players": []
+   },
+   "them:Everton|https://www.yorkshireeveningpost.co.uk/sport/football/leeds-united/leeds-united-everton-injury-team-news-9532841": {
+    "at": 1798699221712,
+    "players": []
    }
   },
   "fixtures": [
@@ -10647,7 +10667,7 @@
     "tbc": false
    }
   ],
-  "fixturesAt": 1798695621562,
+  "fixturesAt": 1798699221712,
   "lastMatch": 1798579942783,
   "next": "2027-01-01T20:00:00.000ZEverton",
   "squad": [
@@ -11924,7 +11944,7 @@
    "19": "down",
    "20": "down"
   },
-  "at": 1798695621562,
+  "at": 1798699221712,
   "fixtures": [
    {
     "week": 1,
@@ -14709,7 +14729,7 @@
     "date": "2026-12-30T20:15:00.000Z"
    }
   },
-  "oddsAt": 1798695621562,
+  "oddsAt": 1798699221712,
   "played": {
    "ARS_COV": "2026-08-21T19:00:00.000Z",
    "HUL_MUN": "2026-08-22T11:30:00.000Z",
@@ -16612,7 +16632,7 @@
     "r": "L"
    }
   ],
-  "at": 1798695621562
+  "at": 1798699221712
  },
  "rivalsFixed": true,
  "verdicts": [],
@@ -17026,7 +17046,7 @@
     "tried": {
      "sky": 1798579942783,
      "nbc": 1798584139471,
-     "them": 1798688419617
+     "them": 1798699221712
     },
     "bbc": "https://www.bbc.co.uk/sport/football/videos/ck879wwwl4gpo"
    }
@@ -17250,7 +17270,7 @@
     "uk": true
    },
    "G-_ZguFL9rM": {
-    "at": 1798623739220,
+    "at": 1798699221712,
     "ok": true,
     "embed": true,
     "secs": 184,
@@ -17517,6 +17537,6 @@
    "Ipswich": "UCjNwxJec96lMWgCXjEDhXgQ",
    "Hull": "UC8MRV5E-Bi5qWomGjOF0ZQg"
   },
-  "at": 1798695621562
+  "at": 1798699221712
  }
 }
