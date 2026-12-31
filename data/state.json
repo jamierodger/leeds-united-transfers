@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T06:40:21.712Z",
+ "updated": "2026-12-31T07:40:23.281Z",
  "reports": [
   {
    "title": "Premier League transfer news: What every club plans to do in 2027 January window",
@@ -7529,6 +7529,66 @@
    "kind": "report",
    "opinion": false,
    "players": []
+  },
+  {
+   "title": "Joe Hart raves over 'Understated' Leeds United ace who Daniel Farke will love on MOTD",
+   "url": "https://motleedsnews.com/match/joe-hart-raves-over-understated-leeds-united-ace-who-daniel-farke-will-love",
+   "source": "MOT Leeds News",
+   "date": "2026-12-31T07:00:00.000Z",
+   "category": "Players",
+   "origin": "MOT Leeds News",
+   "kind": "report",
+   "opinion": false,
+   "players": [],
+   "ai": 1
+  },
+  {
+   "title": "January transfer window 2027: what every Premier League club wants",
+   "url": "https://www.theguardian.com/football/2026/dec/31/january-transfer-window-2027-what-every-premier-league-club-wants",
+   "source": "The Guardian",
+   "date": "2026-12-31T07:00:46.000Z",
+   "category": "Transfer talk",
+   "unsure": false,
+   "origin": "The Guardian",
+   "kind": "report",
+   "opinion": false,
+   "players": []
+  },
+  {
+   "title": "Joe Rodon axed to bench amid Anton Stach call in Leeds United predicted XI vs Everton",
+   "url": "https://www.leeds-live.co.uk/sport/leeds-united/joe-rodon-axed-bench-amid-35119342",
+   "source": "Leeds Live",
+   "date": "2026-12-31T07:30:00.000Z",
+   "category": "Injuries and team news",
+   "unsure": false,
+   "origin": "Leeds Live",
+   "kind": "report",
+   "opinion": false,
+   "players": []
+  },
+  {
+   "title": "Leeds United adding cherries on top as goals take their game to new levels",
+   "url": "https://www.yorkshirepost.co.uk/sport/football/leeds-united/leeds-united-adding-cherries-on-top-as-goals-take-their-game-to-new-levels-9533285",
+   "source": "Yorkshire Post",
+   "date": "2026-12-30T19:15:38.000Z",
+   "category": "Matches",
+   "origin": "Yorkshire Post",
+   "kind": "report",
+   "opinion": false,
+   "players": [],
+   "ai": 1
+  },
+  {
+   "title": "Regan Slater and Sergej Jakirovic take different views of Hull City's 5-0 hammering by Leeds United",
+   "url": "https://www.yorkshirepost.co.uk/sport/football/regan-slater-and-sergej-jakirovic-take-different-views-of-hull-citys-5-0-hammering-by-leeds-united-9532374",
+   "source": "Yorkshire Post",
+   "date": "2026-12-30T12:12:08.000Z",
+   "category": "Matches",
+   "unsure": false,
+   "origin": "Yorkshire Post",
+   "kind": "report",
+   "opinion": false,
+   "players": []
   }
  ],
  "players": {
@@ -8619,7 +8679,7 @@
    "auto": true,
    "status": "ok",
    "count": 3,
-   "lastOk": "2026-12-31T06:40:21.712Z",
+   "lastOk": "2026-12-31T07:40:23.281Z",
    "rating": 1,
    "change": 0,
    "judged": 0,
@@ -8634,7 +8694,7 @@
    "auto": true,
    "status": "ok",
    "count": 19,
-   "lastOk": "2026-12-31T06:40:21.712Z",
+   "lastOk": "2026-12-31T07:40:23.281Z",
    "rating": 0.85,
    "change": 0,
    "judged": 0,
@@ -8649,7 +8709,7 @@
    "auto": true,
    "status": "ok",
    "count": 15,
-   "lastOk": "2026-12-31T06:40:21.712Z",
+   "lastOk": "2026-12-31T07:40:23.281Z",
    "rating": 0.75,
    "change": 0,
    "judged": 0,
@@ -8664,7 +8724,7 @@
    "auto": true,
    "status": "ok",
    "count": 10,
-   "lastOk": "2026-12-31T06:40:21.712Z",
+   "lastOk": "2026-12-31T07:40:23.281Z",
    "rating": 0.5,
    "change": 0,
    "judged": 0,
@@ -8679,7 +8739,7 @@
    "auto": true,
    "status": "ok",
    "count": 73,
-   "lastOk": "2026-12-31T06:40:21.712Z",
+   "lastOk": "2026-12-31T07:40:23.281Z",
    "rating": 0.252,
    "change": -5,
    "judged": 0,
@@ -8696,8 +8756,8 @@
    "reliability": 0.35,
    "auto": true,
    "status": "ok",
-   "count": 140,
-   "lastOk": "2026-12-31T06:40:21.712Z",
+   "count": 144,
+   "lastOk": "2026-12-31T07:40:23.281Z",
    "rating": 0.35,
    "change": 0,
    "judged": 0,
@@ -8712,7 +8772,7 @@
    "auto": true,
    "status": "ok",
    "count": 19,
-   "lastOk": "2026-12-31T06:40:21.712Z",
+   "lastOk": "2026-12-31T07:40:23.281Z",
    "rating": 0.9,
    "change": 0,
    "judged": 0,
@@ -8726,8 +8786,8 @@
    "reliability": 0.88,
    "auto": true,
    "status": "ok",
-   "count": 7,
-   "lastOk": "2026-12-31T06:40:21.712Z",
+   "count": 6,
+   "lastOk": "2026-12-31T07:40:23.281Z",
    "rating": 0.88,
    "change": 0,
    "judged": 0,
@@ -8742,7 +8802,7 @@
    "auto": true,
    "status": "ok",
    "count": 20,
-   "lastOk": "2026-12-31T06:40:21.712Z",
+   "lastOk": "2026-12-31T07:40:23.281Z",
    "rating": 0.85,
    "change": 0,
    "judged": 0,
@@ -8757,7 +8817,7 @@
    "auto": true,
    "status": "ok",
    "count": 25,
-   "lastOk": "2026-12-31T06:40:21.712Z",
+   "lastOk": "2026-12-31T07:40:23.281Z",
    "rating": 0.6,
    "change": 0,
    "judged": 0,
@@ -8772,7 +8832,7 @@
    "auto": true,
    "status": "ok",
    "count": 100,
-   "lastOk": "2026-12-31T06:40:21.712Z",
+   "lastOk": "2026-12-31T07:40:23.281Z",
    "rating": 0.9,
    "change": 0,
    "judged": 0,
@@ -8786,8 +8846,8 @@
    "reliability": 0.85,
    "auto": true,
    "status": "ok",
-   "count": 1,
-   "lastOk": "2026-12-31T06:40:21.712Z",
+   "count": 3,
+   "lastOk": "2026-12-31T07:40:23.281Z",
    "rating": 0.85,
    "change": 0,
    "judged": 0,
@@ -8802,7 +8862,7 @@
    "auto": true,
    "status": "ok",
    "count": 24,
-   "lastOk": "2026-12-31T06:40:21.712Z",
+   "lastOk": "2026-12-31T07:40:23.281Z",
    "rating": 0.9,
    "change": 0,
    "judged": 0,
@@ -8817,7 +8877,7 @@
    "auto": true,
    "status": "ok",
    "count": 10,
-   "lastOk": "2026-12-31T06:40:21.712Z",
+   "lastOk": "2026-12-31T07:40:23.281Z",
    "rating": 0.7,
    "change": 0,
    "judged": 0,
@@ -8832,7 +8892,7 @@
    "auto": true,
    "status": "ok",
    "count": 10,
-   "lastOk": "2026-12-31T06:40:21.712Z",
+   "lastOk": "2026-12-31T07:40:23.281Z",
    "rating": 0.8,
    "change": 0,
    "judged": 0,
@@ -8847,7 +8907,7 @@
    "auto": true,
    "status": "ok",
    "count": 100,
-   "lastOk": "2026-12-31T06:40:21.712Z",
+   "lastOk": "2026-12-31T07:40:23.281Z",
    "rating": 0.55,
    "change": 0,
    "judged": 0,
@@ -8862,7 +8922,7 @@
    "auto": true,
    "status": "ok",
    "count": 50,
-   "lastOk": "2026-12-31T06:40:21.712Z",
+   "lastOk": "2026-12-31T07:40:23.281Z",
    "rating": 0.6,
    "change": 0,
    "judged": 0,
@@ -8877,7 +8937,7 @@
    "auto": true,
    "status": "ok",
    "count": 3,
-   "lastOk": "2026-12-31T06:40:21.712Z",
+   "lastOk": "2026-12-31T07:40:23.281Z",
    "rating": 0.75,
    "change": 0,
    "judged": 0,
@@ -10495,6 +10555,27 @@
    "them:Everton|https://www.yorkshireeveningpost.co.uk/sport/football/leeds-united/leeds-united-everton-injury-team-news-9532841": {
     "at": 1798699221712,
     "players": []
+   },
+   "leeds|https://www.leeds-live.co.uk/sport/leeds-united/joe-rodon-axed-bench-amid-35119342": {
+    "at": 1798702823281,
+    "side": "leeds",
+    "title": "Joe Rodon axed to bench amid Anton Stach call in Leeds United predicted XI vs Everton",
+    "url": "https://www.leeds-live.co.uk/sport/leeds-united/joe-rodon-axed-bench-amid-35119342",
+    "source": "Leeds Live",
+    "official": false,
+    "date": "2026-12-31T07:30:00.000Z",
+    "players": []
+   },
+   "them:Everton|https://www.leeds-live.co.uk/sport/leeds-united/joe-rodon-axed-bench-amid-35119342": {
+    "at": 1798702823281,
+    "side": "them",
+    "team": "Everton",
+    "title": "Joe Rodon axed to bench amid Anton Stach call in Leeds United predicted XI vs Everton",
+    "url": "https://www.leeds-live.co.uk/sport/leeds-united/joe-rodon-axed-bench-amid-35119342",
+    "source": "Leeds Live",
+    "official": false,
+    "date": "2026-12-31T07:30:00.000Z",
+    "players": []
    }
   },
   "fixtures": [
@@ -10667,7 +10748,7 @@
     "tbc": false
    }
   ],
-  "fixturesAt": 1798699221712,
+  "fixturesAt": 1798702823281,
   "lastMatch": 1798579942783,
   "next": "2027-01-01T20:00:00.000ZEverton",
   "squad": [
@@ -11154,32 +11235,17 @@
   }
  },
  "brief": {
-  "key": "v10|English club set price for 'very clinical' forward Leeds want - report|Tottenham transfer news: Spurs 'plan to accept' offers for out-of-favour player this January|Man Utd, Tottenham 'closely monitoring' Leeds United-linked attacker ahead of January transfer window|THE BREAKDOWN: The secrets of Leeds' success from the unorthodox centre-halves and Ethan Ampadu's intelligence to the long throws and Dominic Calvert-Lewin's crucial role|Tim Sherwood says 'special' Leeds player should still be at his former club|Sam Matterface makes ‘Massive’ admission on Leeds ace after what he’s seen this season|‘Makes no sense’ - Daniel Farke outlines Leeds United’s January transfer blueprint|Leeds player pens emotional message to fans as video emerges after ‘incredible’ Hull scenes|Chelsea ramp up interest in 18-year-old Oxford winger Mo Missanga ahead of potential £1million deal - with Arsenal and Leeds circling too|Alex Crook shares ‘hot take’ on Leeds ace for 2027, talkSPORT host agrees|Nico Elvedi on 'very special' first Leeds United goal|Leeds United fan living life as a tiger after social media forfeit goes viral|Stuart Dallas joins veterans for Christmas dinner at Elland Road|Daniel Farke is Leeds United's January bellweather as he lays out transfer thinking|Chef loved by Leeds United stars opens new restaurant|Matterface fires back at Agbonlahor's DCL comments, he thinks he's anti-Leeds|‘We can dream big’ - Nico Elvedi makes ambition statement after ‘special moment’ vs Hull|‘Ain't nobody like...’ - Muharemovic sends message to Leeds teammate after dominant win vs Hull|Leeds United fan speaks in 'roars' after losing Hull City bet|'Astonishing' - Cundy amazed by what's happened to DCL at Leeds, O'Hara thinks it's 'unbelievable'",
-  "at": "2026-12-31T02:10:34.591Z",
+  "key": "v10|English club set price for 'very clinical' forward Leeds want - report|Tottenham transfer news: Spurs 'plan to accept' offers for out-of-favour player this January|Man Utd, Tottenham 'closely monitoring' Leeds United-linked attacker ahead of January transfer window|January transfer window 2027: what every Premier League club wants|Joe Hart raves over 'Understated' Leeds United ace who Daniel Farke will love on MOTD|THE BREAKDOWN: The secrets of Leeds' success from the unorthodox centre-halves and Ethan Ampadu's intelligence to the long throws and Dominic Calvert-Lewin's crucial role|Tim Sherwood says 'special' Leeds player should still be at his former club|Sam Matterface makes ‘Massive’ admission on Leeds ace after what he’s seen this season|‘Makes no sense’ - Daniel Farke outlines Leeds United’s January transfer blueprint|Leeds player pens emotional message to fans as video emerges after ‘incredible’ Hull scenes|Chelsea ramp up interest in 18-year-old Oxford winger Mo Missanga ahead of potential £1million deal - with Arsenal and Leeds circling too|Alex Crook shares ‘hot take’ on Leeds ace for 2027, talkSPORT host agrees|Nico Elvedi on 'very special' first Leeds United goal|Leeds United fan living life as a tiger after social media forfeit goes viral|Stuart Dallas joins veterans for Christmas dinner at Elland Road|Daniel Farke is Leeds United's January bellweather as he lays out transfer thinking|Chef loved by Leeds United stars opens new restaurant|Matterface fires back at Agbonlahor's DCL comments, he thinks he's anti-Leeds|‘We can dream big’ - Nico Elvedi makes ambition statement after ‘special moment’ vs Hull|‘Ain't nobody like...’ - Muharemovic sends message to Leeds teammate after dominant win vs Hull",
+  "at": "2026-12-31T07:40:35.355Z",
   "overall": null,
   "points": [
    {
     "topic": "Other",
-    "text": "Dominic Calvert-Lewin, James Justin, Nico Elvedi, and Anton Stach all scored during the win against Hull City.",
+    "text": "Ilia Gruev expressed his appreciation for the fans following the win against Hull City.",
     "from": [
-     {
-      "title": "Sam Matterface makes ‘Massive’ admission on Leeds ace after what he’s seen this season",
-      "url": "https://motleedsnews.com/match/sam-matterface-makes-massive-noah-okafor-admission-after-what-hes-seen-at-leeds-this-season",
-      "source": "MOT Leeds News"
-     },
      {
       "title": "Leeds player pens emotional message to fans as video emerges after ‘incredible’ Hull scenes",
       "url": "https://motleedsnews.com/match/ilia-gruev-sends-leeds-united-fans-heartfelt-message-as-video-emerges-after-incredible-hull-scenes",
-      "source": "MOT Leeds News"
-     },
-     {
-      "title": "Matterface fires back at Agbonlahor's DCL comments, he thinks he's anti-Leeds",
-      "url": "https://motleedsnews.com/match/sam-matterface-fires-back-at-gabby-agbonlahor-over-calvert-lewin-comments-he-thinks-hes-anti-leeds",
-      "source": "MOT Leeds News"
-     },
-     {
-      "title": "‘Ain't nobody like...’ - Muharemovic sends message to Leeds teammate after dominant win vs Hull",
-      "url": "https://motleedsnews.com/match/tarik-muharemovic-sends-nico-elvedi-message-after-leeds-united-win-vs-hull-city",
       "source": "MOT Leeds News"
      }
     ]
@@ -11944,7 +12010,7 @@
    "19": "down",
    "20": "down"
   },
-  "at": 1798699221712,
+  "at": 1798702823281,
   "fixtures": [
    {
     "week": 1,
@@ -14729,7 +14795,7 @@
     "date": "2026-12-30T20:15:00.000Z"
    }
   },
-  "oddsAt": 1798699221712,
+  "oddsAt": 1798702823281,
   "played": {
    "ARS_COV": "2026-08-21T19:00:00.000Z",
    "HUL_MUN": "2026-08-22T11:30:00.000Z",
@@ -16632,7 +16698,7 @@
     "r": "L"
    }
   ],
-  "at": 1798699221712
+  "at": 1798702823281
  },
  "rivalsFixed": true,
  "verdicts": [],
@@ -16744,6 +16810,11 @@
  },
  "reader": 3,
  "lessons": [
+  {
+   "title": "Leeds United adding cherries on top as goals take their game to new levels",
+   "topic": "Matches",
+   "by": "ai"
+  },
   {
    "title": "THE BREAKDOWN: The secrets of Leeds' success from the unorthodox centre-halves and Ethan Ampadu's intelligence to the long throws and Dominic Calvert-Lewin's crucial role",
    "topic": "Players",
@@ -17537,6 +17608,6 @@
    "Ipswich": "UCjNwxJec96lMWgCXjEDhXgQ",
    "Hull": "UC8MRV5E-Bi5qWomGjOF0ZQg"
   },
-  "at": 1798699221712
+  "at": 1798702823281
  }
 }

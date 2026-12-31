@@ -651,7 +651,7 @@
   }
  ],
  "moves": [],
- "updated": "2026-12-31T06:40:21.712Z",
+ "updated": "2026-12-31T07:40:23.281Z",
  "seeded": false,
  "players": [
   {
@@ -687,7 +687,7 @@
      "Repeated on 5 days over 9 days"
     ]
    },
-   "heat": 0.98,
+   "heat": 0.97,
    "trend": "colder",
    "days": [
     0,
@@ -754,84 +754,6 @@
      "origin": "MOT Leeds News",
      "date": "2026-12-18T17:00:00.000Z",
      "kind": "opinion"
-    }
-   ]
-  },
-  {
-   "id": "conor-gallagher",
-   "name": "Conor Gallagher",
-   "done": null,
-   "dir": "in",
-   "no": null,
-   "clubs": [
-    "Tottenham Hotspur"
-   ],
-   "age": 26,
-   "nat": "English",
-   "pos": "midfielder",
-   "stats": {
-    "club": "Tottenham Hotspur",
-    "apps": 29,
-    "goals": 2
-   },
-   "wiki": "https://en.wikipedia.org/wiki/Conor_Gallagher",
-   "verified": true,
-   "stage": "Interest",
-   "firm": [
-    "Tottenham Hotspur"
-   ],
-   "cred": {
-    "score": 38,
-    "label": "Rumour",
-    "why": [
-     "2 original sources, strongest: TEAMtalk"
-    ]
-   },
-   "heat": 0.82,
-   "trend": "hotter",
-   "days": [
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    1,
-    0,
-    1,
-    0,
-    0,
-    0,
-    0,
-    1
-   ],
-   "first": "2026-12-23T14:03:22.000Z",
-   "last": "2026-12-30T11:36:05.000Z",
-   "reports": [
-    {
-     "title": "Tottenham transfer news: Spurs 'plan to accept' offers for out-of-favour player this January",
-     "url": "https://www.sportsmole.co.uk/football/spurs/transfer-talk/news/spurs-plan-to-accept-offers-for-midfield-outcast-in-january-window_612082.html",
-     "source": "Sports Mole",
-     "origin": "Sports Mole",
-     "date": "2026-12-30T11:36:05.000Z",
-     "note": "This is about Conor Gallagher"
-    },
-    {
-     "title": "View: Leeds have got greenlight to sign 163 PL app ace after transfer kitty reveal",
-     "url": "https://motleedsnews.com/transfers/how-leeds-united-have-got-greenlight-for-conor-gallagher-after-transfer-kitty-reveal",
-     "source": "MOT Leeds News",
-     "origin": "TEAMtalk",
-     "date": "2026-12-25T15:00:00.000Z",
-     "note": "This is about Conor Gallagher",
-     "kind": "opinion"
-    },
-    {
-     "title": "Leeds kept updated about 'priceless' midfielder with representatives on alert - report",
-     "url": "https://motleedsnews.com/transfers/conor-gallagher-representatives-on-alert-as-contact-made-with-leeds-united",
-     "source": "MOT Leeds News",
-     "origin": "TEAMtalk",
-     "date": "2026-12-23T14:03:22.000Z",
-     "note": "This is about Conor Gallagher"
     }
    ]
   },
@@ -916,6 +838,84 @@
      "source": "Sports Mole",
      "origin": "Sports Mole",
      "date": "2026-11-30T12:00:00.000Z"
+    }
+   ]
+  },
+  {
+   "id": "conor-gallagher",
+   "name": "Conor Gallagher",
+   "done": null,
+   "dir": "in",
+   "no": null,
+   "clubs": [
+    "Tottenham Hotspur"
+   ],
+   "age": 26,
+   "nat": "English",
+   "pos": "midfielder",
+   "stats": {
+    "club": "Tottenham Hotspur",
+    "apps": 29,
+    "goals": 2
+   },
+   "wiki": "https://en.wikipedia.org/wiki/Conor_Gallagher",
+   "verified": true,
+   "stage": "Interest",
+   "firm": [
+    "Tottenham Hotspur"
+   ],
+   "cred": {
+    "score": 38,
+    "label": "Rumour",
+    "why": [
+     "2 original sources, strongest: TEAMtalk"
+    ]
+   },
+   "heat": 0.81,
+   "trend": "hotter",
+   "days": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
+    1,
+    0,
+    0,
+    0,
+    0,
+    1
+   ],
+   "first": "2026-12-23T14:03:22.000Z",
+   "last": "2026-12-30T11:36:05.000Z",
+   "reports": [
+    {
+     "title": "Tottenham transfer news: Spurs 'plan to accept' offers for out-of-favour player this January",
+     "url": "https://www.sportsmole.co.uk/football/spurs/transfer-talk/news/spurs-plan-to-accept-offers-for-midfield-outcast-in-january-window_612082.html",
+     "source": "Sports Mole",
+     "origin": "Sports Mole",
+     "date": "2026-12-30T11:36:05.000Z",
+     "note": "This is about Conor Gallagher"
+    },
+    {
+     "title": "View: Leeds have got greenlight to sign 163 PL app ace after transfer kitty reveal",
+     "url": "https://motleedsnews.com/transfers/how-leeds-united-have-got-greenlight-for-conor-gallagher-after-transfer-kitty-reveal",
+     "source": "MOT Leeds News",
+     "origin": "TEAMtalk",
+     "date": "2026-12-25T15:00:00.000Z",
+     "note": "This is about Conor Gallagher",
+     "kind": "opinion"
+    },
+    {
+     "title": "Leeds kept updated about 'priceless' midfielder with representatives on alert - report",
+     "url": "https://motleedsnews.com/transfers/conor-gallagher-representatives-on-alert-as-contact-made-with-leeds-united",
+     "source": "MOT Leeds News",
+     "origin": "TEAMtalk",
+     "date": "2026-12-23T14:03:22.000Z",
+     "note": "This is about Conor Gallagher"
     }
    ]
   },
@@ -1499,7 +1499,7 @@
      "1 original source, strongest: MOT Leeds News"
     ]
    },
-   "heat": 0.31,
+   "heat": 0.3,
    "trend": "new",
    "days": [
     0,
@@ -1645,8 +1645,8 @@
     0,
     0,
     0,
-    0,
     1,
+    0,
     0,
     0,
     0,
@@ -2078,7 +2078,7 @@
      "1 original source, strongest: MOT Leeds News"
     ]
    },
-   "heat": 0.09,
+   "heat": 0.08,
    "trend": "colder",
    "days": [
     0,
@@ -2195,7 +2195,7 @@
      "Footy-Africa says he is staying where he is"
     ]
    },
-   "heat": 0.05,
+   "heat": 0.04,
    "trend": "quiet",
    "days": [
     0,
@@ -2266,8 +2266,8 @@
    "heat": 0.02,
    "trend": "quiet",
    "days": [
-    0,
-    2,
+    1,
+    1,
     0,
     0,
     0,
@@ -2365,6 +2365,30 @@
  ],
  "news": [
   {
+   "title": "Joe Rodon axed to bench amid Anton Stach call in Leeds United predicted XI vs Everton",
+   "url": "https://www.leeds-live.co.uk/sport/leeds-united/joe-rodon-axed-bench-amid-35119342",
+   "source": "Leeds Live",
+   "origin": "Leeds Live",
+   "date": "2026-12-31T07:30:00.000Z",
+   "category": "Injuries and team news"
+  },
+  {
+   "title": "January transfer window 2027: what every Premier League club wants",
+   "url": "https://www.theguardian.com/football/2026/dec/31/january-transfer-window-2027-what-every-premier-league-club-wants",
+   "source": "The Guardian",
+   "origin": "The Guardian",
+   "date": "2026-12-31T07:00:46.000Z",
+   "category": "Transfer talk"
+  },
+  {
+   "title": "Joe Hart raves over 'Understated' Leeds United ace who Daniel Farke will love on MOTD",
+   "url": "https://motleedsnews.com/match/joe-hart-raves-over-understated-leeds-united-ace-who-daniel-farke-will-love",
+   "source": "MOT Leeds News",
+   "origin": "MOT Leeds News",
+   "date": "2026-12-31T07:00:00.000Z",
+   "category": "Players"
+  },
+  {
    "title": "Leeds United & Everton injury news with 3 out as key men return amid Noah Okafor ‘question mark’",
    "url": "https://www.yorkshireeveningpost.co.uk/sport/football/leeds-united/leeds-united-everton-injury-team-news-9532841",
    "source": "Yorkshire Evening Post",
@@ -2412,6 +2436,14 @@
    "origin": "MOT Leeds News",
    "date": "2026-12-30T19:30:00.000Z",
    "category": "Other club news"
+  },
+  {
+   "title": "Leeds United adding cherries on top as goals take their game to new levels",
+   "url": "https://www.yorkshirepost.co.uk/sport/football/leeds-united/leeds-united-adding-cherries-on-top-as-goals-take-their-game-to-new-levels-9533285",
+   "source": "Yorkshire Post",
+   "origin": "Yorkshire Post",
+   "date": "2026-12-30T19:15:38.000Z",
+   "category": "Matches"
   },
   {
    "title": "View: Why Leeds should be pleased with referee appointment for Everton clash",
@@ -2548,6 +2580,14 @@
    "origin": "MOT Leeds News",
    "date": "2026-12-30T12:30:00.000Z",
    "category": "Players"
+  },
+  {
+   "title": "Regan Slater and Sergej Jakirovic take different views of Hull City's 5-0 hammering by Leeds United",
+   "url": "https://www.yorkshirepost.co.uk/sport/football/regan-slater-and-sergej-jakirovic-take-different-views-of-hull-citys-5-0-hammering-by-leeds-united-9532374",
+   "source": "Yorkshire Post",
+   "origin": "Yorkshire Post",
+   "date": "2026-12-30T12:12:08.000Z",
+   "category": "Matches"
   },
   {
    "title": "Mauled the Tigers! Watch Leeds' 5-0 win away to Hull City",
@@ -3529,47 +3569,6 @@
    "category": "Matches"
   },
   {
-   "title": "Muharemovic seen ‘screaming’ at Leeds teammates in unseen moment from Villa Park - Graham Smyth",
-   "url": "https://motleedsnews.com/match/why-tarik-muharemovic-was-spotted-screaming-at-leeds-teammates-in-unseen-aston-villa-moment",
-   "source": "MOT Leeds News",
-   "origin": "Yorkshire Evening Post",
-   "date": "2026-12-27T16:00:00.000Z",
-   "category": "Matches"
-  },
-  {
-   "title": "Leeds United’s next 5 Premier League fixtures compared to Liverpool, Newcastle & other rivals after Aston Villa defeat",
-   "url": "https://www.yorkshireeveningpost.co.uk/sport/football/leeds-united/leeds-united-premier-league-fixtures-liverpool-newcastle-aston-villa-9527432",
-   "source": "Yorkshire Evening Post",
-   "origin": "Yorkshire Evening Post",
-   "date": "2026-12-27T15:59:46.000Z",
-   "category": "Matches"
-  },
-  {
-   "title": "View: ‘Terrific’ Leeds benchwarmer may have had a sliding doors moment in loss vs Aston Villa",
-   "url": "https://motleedsnews.com/transfers/how-lukas-nmecha-may-have-just-had-a-sliding-doors-moment-at-leeds-united-in-loss-vs-aston-villa",
-   "source": "MOT Leeds News",
-   "origin": "MOT Leeds News",
-   "date": "2026-12-27T15:00:00.000Z",
-   "category": "Matches",
-   "unsure": true
-  },
-  {
-   "title": "Hull City vs. Leeds: Head-to-head record and past meetings",
-   "url": "https://www.sportsmole.co.uk/football/hull-city/head-to-head/hull-city-vs-leeds-head-to-head-record-and-past-meetings_611883.html",
-   "source": "Sports Mole",
-   "origin": "Sports Mole",
-   "date": "2026-12-27T13:11:50.000Z",
-   "category": "Matches"
-  },
-  {
-   "title": "Leeds predicted lineup vs. Hull: Ethan Ampadu returns, Noah Okafor decision",
-   "url": "https://www.sportsmole.co.uk/football/leeds-united/predicted-lineups/ampadu-returns-okafor-call-how-leeds-could-line-up-against-hull_611879.html",
-   "source": "Sports Mole",
-   "origin": "Sports Mole",
-   "date": "2026-12-27T12:24:49.000Z",
-   "category": "Injuries and team news"
-  },
-  {
    "title": "Leeds United 27-28 Home Kit Info Leaked",
    "url": "https://www.footyheadlines.com/1041303232/leeds-united-27-28-home-kit-info-leaked.html",
    "source": "Footy Headlines",
@@ -3604,7 +3603,7 @@
    "auto": true,
    "status": "ok",
    "count": 3,
-   "lastOk": "2026-12-31T06:40:21.712Z",
+   "lastOk": "2026-12-31T07:40:23.281Z",
    "rating": 1,
    "change": 0,
    "judged": 0,
@@ -3619,7 +3618,7 @@
    "auto": true,
    "status": "ok",
    "count": 19,
-   "lastOk": "2026-12-31T06:40:21.712Z",
+   "lastOk": "2026-12-31T07:40:23.281Z",
    "rating": 0.85,
    "change": 0,
    "judged": 0,
@@ -3634,7 +3633,7 @@
    "auto": true,
    "status": "ok",
    "count": 15,
-   "lastOk": "2026-12-31T06:40:21.712Z",
+   "lastOk": "2026-12-31T07:40:23.281Z",
    "rating": 0.75,
    "change": 0,
    "judged": 0,
@@ -3649,7 +3648,7 @@
    "auto": true,
    "status": "ok",
    "count": 10,
-   "lastOk": "2026-12-31T06:40:21.712Z",
+   "lastOk": "2026-12-31T07:40:23.281Z",
    "rating": 0.5,
    "change": 0,
    "judged": 0,
@@ -3664,7 +3663,7 @@
    "auto": true,
    "status": "ok",
    "count": 73,
-   "lastOk": "2026-12-31T06:40:21.712Z",
+   "lastOk": "2026-12-31T07:40:23.281Z",
    "rating": 0.252,
    "change": -5,
    "judged": 0,
@@ -3681,8 +3680,8 @@
    "reliability": 0.35,
    "auto": true,
    "status": "ok",
-   "count": 140,
-   "lastOk": "2026-12-31T06:40:21.712Z",
+   "count": 144,
+   "lastOk": "2026-12-31T07:40:23.281Z",
    "rating": 0.35,
    "change": 0,
    "judged": 0,
@@ -3697,7 +3696,7 @@
    "auto": true,
    "status": "ok",
    "count": 19,
-   "lastOk": "2026-12-31T06:40:21.712Z",
+   "lastOk": "2026-12-31T07:40:23.281Z",
    "rating": 0.9,
    "change": 0,
    "judged": 0,
@@ -3711,8 +3710,8 @@
    "reliability": 0.88,
    "auto": true,
    "status": "ok",
-   "count": 7,
-   "lastOk": "2026-12-31T06:40:21.712Z",
+   "count": 6,
+   "lastOk": "2026-12-31T07:40:23.281Z",
    "rating": 0.88,
    "change": 0,
    "judged": 0,
@@ -3727,7 +3726,7 @@
    "auto": true,
    "status": "ok",
    "count": 20,
-   "lastOk": "2026-12-31T06:40:21.712Z",
+   "lastOk": "2026-12-31T07:40:23.281Z",
    "rating": 0.85,
    "change": 0,
    "judged": 0,
@@ -3742,7 +3741,7 @@
    "auto": true,
    "status": "ok",
    "count": 25,
-   "lastOk": "2026-12-31T06:40:21.712Z",
+   "lastOk": "2026-12-31T07:40:23.281Z",
    "rating": 0.6,
    "change": 0,
    "judged": 0,
@@ -3757,7 +3756,7 @@
    "auto": true,
    "status": "ok",
    "count": 100,
-   "lastOk": "2026-12-31T06:40:21.712Z",
+   "lastOk": "2026-12-31T07:40:23.281Z",
    "rating": 0.9,
    "change": 0,
    "judged": 0,
@@ -3771,8 +3770,8 @@
    "reliability": 0.85,
    "auto": true,
    "status": "ok",
-   "count": 1,
-   "lastOk": "2026-12-31T06:40:21.712Z",
+   "count": 3,
+   "lastOk": "2026-12-31T07:40:23.281Z",
    "rating": 0.85,
    "change": 0,
    "judged": 0,
@@ -3787,7 +3786,7 @@
    "auto": true,
    "status": "ok",
    "count": 24,
-   "lastOk": "2026-12-31T06:40:21.712Z",
+   "lastOk": "2026-12-31T07:40:23.281Z",
    "rating": 0.9,
    "change": 0,
    "judged": 0,
@@ -3802,7 +3801,7 @@
    "auto": true,
    "status": "ok",
    "count": 10,
-   "lastOk": "2026-12-31T06:40:21.712Z",
+   "lastOk": "2026-12-31T07:40:23.281Z",
    "rating": 0.7,
    "change": 0,
    "judged": 0,
@@ -3817,7 +3816,7 @@
    "auto": true,
    "status": "ok",
    "count": 10,
-   "lastOk": "2026-12-31T06:40:21.712Z",
+   "lastOk": "2026-12-31T07:40:23.281Z",
    "rating": 0.8,
    "change": 0,
    "judged": 0,
@@ -3832,7 +3831,7 @@
    "auto": true,
    "status": "ok",
    "count": 100,
-   "lastOk": "2026-12-31T06:40:21.712Z",
+   "lastOk": "2026-12-31T07:40:23.281Z",
    "rating": 0.55,
    "change": 0,
    "judged": 0,
@@ -3847,7 +3846,7 @@
    "auto": true,
    "status": "ok",
    "count": 50,
-   "lastOk": "2026-12-31T06:40:21.712Z",
+   "lastOk": "2026-12-31T07:40:23.281Z",
    "rating": 0.6,
    "change": 0,
    "judged": 0,
@@ -3862,7 +3861,7 @@
    "auto": true,
    "status": "ok",
    "count": 3,
-   "lastOk": "2026-12-31T06:40:21.712Z",
+   "lastOk": "2026-12-31T07:40:23.281Z",
    "rating": 0.75,
    "change": 0,
    "judged": 0,
@@ -4262,7 +4261,7 @@
     }
    ]
   },
-  "checked": "2026-12-31T06:40:21.712Z",
+  "checked": "2026-12-31T07:40:23.281Z",
   "tvAt": "2026-12-31T03:40:19.617Z",
   "officials": {
    "referee": "Farai Hallam",
@@ -5416,7 +5415,7 @@
     ]
    }
   ],
-  "at": "2026-12-31T06:40:21.712Z",
+  "at": "2026-12-31T07:40:23.281Z",
   "week": {
    "no": 19,
    "matches": [
@@ -6033,7 +6032,7 @@
     "until": "8 January 2027"
    }
   ],
-  "at": "2026-12-31T06:40:21.712Z"
+  "at": "2026-12-31T07:40:23.281Z"
  },
  "window": {
   "name": "January 2027",
@@ -6448,31 +6447,16 @@
   ]
  },
  "brief": {
-  "at": "2026-12-31T02:10:34.591Z",
+  "at": "2026-12-31T07:40:35.355Z",
   "overall": null,
   "points": [
    {
     "topic": "Other",
-    "text": "Dominic Calvert-Lewin, James Justin, Nico Elvedi, and Anton Stach all scored during the win against Hull City.",
+    "text": "Ilia Gruev expressed his appreciation for the fans following the win against Hull City.",
     "from": [
-     {
-      "title": "Sam Matterface makes ‘Massive’ admission on Leeds ace after what he’s seen this season",
-      "url": "https://motleedsnews.com/match/sam-matterface-makes-massive-noah-okafor-admission-after-what-hes-seen-at-leeds-this-season",
-      "source": "MOT Leeds News"
-     },
      {
       "title": "Leeds player pens emotional message to fans as video emerges after ‘incredible’ Hull scenes",
       "url": "https://motleedsnews.com/match/ilia-gruev-sends-leeds-united-fans-heartfelt-message-as-video-emerges-after-incredible-hull-scenes",
-      "source": "MOT Leeds News"
-     },
-     {
-      "title": "Matterface fires back at Agbonlahor's DCL comments, he thinks he's anti-Leeds",
-      "url": "https://motleedsnews.com/match/sam-matterface-fires-back-at-gabby-agbonlahor-over-calvert-lewin-comments-he-thinks-hes-anti-leeds",
-      "source": "MOT Leeds News"
-     },
-     {
-      "title": "‘Ain't nobody like...’ - Muharemovic sends message to Leeds teammate after dominant win vs Hull",
-      "url": "https://motleedsnews.com/match/tarik-muharemovic-sends-nico-elvedi-message-after-leeds-united-win-vs-hull-city",
       "source": "MOT Leeds News"
      }
     ]
