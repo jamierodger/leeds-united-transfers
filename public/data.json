@@ -651,7 +651,7 @@
   }
  ],
  "moves": [],
- "updated": "2026-12-31T01:10:30.957Z",
+ "updated": "2026-12-31T02:10:23.632Z",
  "seeded": false,
  "players": [
   {
@@ -687,7 +687,7 @@
      "Repeated on 5 days over 9 days"
     ]
    },
-   "heat": 1.03,
+   "heat": 1.02,
    "trend": "colder",
    "days": [
     0,
@@ -787,7 +787,7 @@
      "2 original sources, strongest: TEAMtalk"
     ]
    },
-   "heat": 0.87,
+   "heat": 0.86,
    "trend": "hotter",
    "days": [
     0,
@@ -866,7 +866,7 @@
      "Repeated on 4 days over 30 days"
     ]
    },
-   "heat": 0.86,
+   "heat": 0.85,
    "trend": "hotter",
    "days": [
     0,
@@ -945,7 +945,7 @@
      "1 original source, strongest: Daily Mail"
     ]
    },
-   "heat": 0.84,
+   "heat": 0.83,
    "trend": "new",
    "days": [
     0,
@@ -1006,7 +1006,7 @@
      "2 original sources, strongest: Leicestershire Live"
     ]
    },
-   "heat": 0.83,
+   "heat": 0.82,
    "trend": "colder",
    "days": [
     0,
@@ -1075,7 +1075,7 @@
      "2 original sources, strongest: Sports Mole"
     ]
    },
-   "heat": 0.7,
+   "heat": 0.69,
    "trend": "colder",
    "days": [
     0,
@@ -1144,7 +1144,7 @@
      "Only opinion or pundit talk, so scored low"
     ]
    },
-   "heat": 0.62,
+   "heat": 0.61,
    "trend": "steady",
    "days": [
     0,
@@ -1313,70 +1313,6 @@
    ]
   },
   {
-   "id": "ilia-gruev",
-   "name": "Ilia Gruev",
-   "done": null,
-   "dir": "out",
-   "no": 44,
-   "clubs": [],
-   "age": 26,
-   "nat": "Bulgarian",
-   "pos": "defensive midfielder",
-   "stats": {
-    "club": "Leeds United",
-    "apps": 78,
-    "goals": 0
-   },
-   "wiki": "https://en.wikipedia.org/wiki/Ilia_Gruev_(footballer%2C_born_2000)",
-   "verified": true,
-   "stage": "Contract talks",
-   "firm": [],
-   "cred": {
-    "score": 60,
-    "label": "Credible",
-    "why": [
-     "1 original source, strongest: Sky Sports"
-    ]
-   },
-   "heat": 0.35,
-   "trend": "colder",
-   "days": [
-    0,
-    0,
-    0,
-    0,
-    0,
-    2,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0
-   ],
-   "first": "2026-12-22T13:51:00.000Z",
-   "last": "2026-12-22T16:00:00.000Z",
-   "reports": [
-    {
-     "title": "Leeds player free to talk to clubs abroad in January despite Farke being 'big admirer' - Sky Sports",
-     "url": "https://motleedsnews.com/transfers/sky-sports-share-ilia-gruev-transfer-update-as-daniel-farkes-admiration-revealed",
-     "source": "MOT Leeds News",
-     "origin": "Sky Sports",
-     "date": "2026-12-22T16:00:00.000Z",
-     "note": "This is about Ilia Gruev"
-    },
-    {
-     "title": "Premier League transfer news: What every club plans to do in 2027 January window",
-     "url": "https://www.skysports.com/football/news/13626605/premier-league-transfer-news-what-every-club-plans-to-do-in-2027-january-window",
-     "source": "Sky Sports",
-     "origin": "Sky Sports",
-     "date": "2026-12-22T13:51:00.000Z"
-    }
-   ]
-  },
-  {
    "id": "lukas-nmecha",
    "name": "Lukas Nmecha",
    "done": null,
@@ -1466,6 +1402,70 @@
      "source": "Sports Mole",
      "origin": "Bild",
      "date": "2026-10-21T12:00:00.000Z"
+    }
+   ]
+  },
+  {
+   "id": "ilia-gruev",
+   "name": "Ilia Gruev",
+   "done": null,
+   "dir": "out",
+   "no": 44,
+   "clubs": [],
+   "age": 26,
+   "nat": "Bulgarian",
+   "pos": "defensive midfielder",
+   "stats": {
+    "club": "Leeds United",
+    "apps": 78,
+    "goals": 0
+   },
+   "wiki": "https://en.wikipedia.org/wiki/Ilia_Gruev_(footballer%2C_born_2000)",
+   "verified": true,
+   "stage": "Contract talks",
+   "firm": [],
+   "cred": {
+    "score": 60,
+    "label": "Credible",
+    "why": [
+     "1 original source, strongest: Sky Sports"
+    ]
+   },
+   "heat": 0.34,
+   "trend": "colder",
+   "days": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    2,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "first": "2026-12-22T13:51:00.000Z",
+   "last": "2026-12-22T16:00:00.000Z",
+   "reports": [
+    {
+     "title": "Leeds player free to talk to clubs abroad in January despite Farke being 'big admirer' - Sky Sports",
+     "url": "https://motleedsnews.com/transfers/sky-sports-share-ilia-gruev-transfer-update-as-daniel-farkes-admiration-revealed",
+     "source": "MOT Leeds News",
+     "origin": "Sky Sports",
+     "date": "2026-12-22T16:00:00.000Z",
+     "note": "This is about Ilia Gruev"
+    },
+    {
+     "title": "Premier League transfer news: What every club plans to do in 2027 January window",
+     "url": "https://www.skysports.com/football/news/13626605/premier-league-transfer-news-what-every-club-plans-to-do-in-2027-january-window",
+     "source": "Sky Sports",
+     "origin": "Sky Sports",
+     "date": "2026-12-22T13:51:00.000Z"
     }
    ]
   },
@@ -1560,7 +1560,7 @@
      "3 original sources, strongest: Daily Mail"
     ]
    },
-   "heat": 0.28,
+   "heat": 0.27,
    "trend": "colder",
    "days": [
     0,
@@ -2364,6 +2364,14 @@
   }
  ],
  "news": [
+  {
+   "title": "THE BREAKDOWN: The secrets of Leeds' success from the unorthodox centre-halves and Ethan Ampadu's intelligence to the long throws and Dominic Calvert-Lewin's crucial role",
+   "url": "https://www.dailymail.com/sport/football/article-16401963/THE-BREAKDOWN-Leeds-Ethan-Ampadu-Dominic-Calvert-Lewin.html?ns_mchannel=rss&ito=1490&ns_campaign=1490",
+   "source": "Daily Mail",
+   "origin": "Daily Mail",
+   "date": "2026-12-31T02:00:49.000Z",
+   "category": "Players"
+  },
   {
    "title": "View: The reveal that shows Leeds star really is the perfect player",
    "url": "https://motleedsnews.com/match/the-reveal-that-shows-why-tarik-muharemovic-is-more-than-just-a-defender-to-leeds-united",
@@ -3562,14 +3570,6 @@
    "category": "Matches"
   },
   {
-   "title": "MOT View: Farke to make risky triple change, player never starts again - Predicted Leeds XI vs Hull",
-   "url": "https://motleedsnews.com/match/leeds-united-predicted-xi-vs-hull-city-ilia-gruev-never-starts-again-in-risky-triple-change",
-   "source": "MOT Leeds News",
-   "origin": "MOT Leeds News",
-   "date": "2026-12-27T12:00:00.000Z",
-   "category": "Injuries and team news"
-  },
-  {
    "title": "Leeds United 27-28 Home Kit Info Leaked",
    "url": "https://www.footyheadlines.com/1041303232/leeds-united-27-28-home-kit-info-leaked.html",
    "source": "Footy Headlines",
@@ -3604,7 +3604,7 @@
    "auto": true,
    "status": "ok",
    "count": 3,
-   "lastOk": "2026-12-31T01:10:30.957Z",
+   "lastOk": "2026-12-31T02:10:23.632Z",
    "rating": 1,
    "change": 0,
    "judged": 0,
@@ -3619,7 +3619,7 @@
    "auto": true,
    "status": "ok",
    "count": 19,
-   "lastOk": "2026-12-31T01:10:30.957Z",
+   "lastOk": "2026-12-31T02:10:23.632Z",
    "rating": 0.85,
    "change": 0,
    "judged": 0,
@@ -3634,7 +3634,7 @@
    "auto": true,
    "status": "ok",
    "count": 15,
-   "lastOk": "2026-12-31T01:10:30.957Z",
+   "lastOk": "2026-12-31T02:10:23.632Z",
    "rating": 0.75,
    "change": 0,
    "judged": 0,
@@ -3649,7 +3649,7 @@
    "auto": true,
    "status": "ok",
    "count": 10,
-   "lastOk": "2026-12-31T01:10:30.957Z",
+   "lastOk": "2026-12-31T02:10:23.632Z",
    "rating": 0.5,
    "change": 0,
    "judged": 0,
@@ -3664,7 +3664,7 @@
    "auto": true,
    "status": "ok",
    "count": 73,
-   "lastOk": "2026-12-31T01:10:30.957Z",
+   "lastOk": "2026-12-31T02:10:23.632Z",
    "rating": 0.252,
    "change": -5,
    "judged": 0,
@@ -3682,7 +3682,7 @@
    "auto": true,
    "status": "ok",
    "count": 142,
-   "lastOk": "2026-12-31T01:10:30.957Z",
+   "lastOk": "2026-12-31T02:10:23.632Z",
    "rating": 0.35,
    "change": 0,
    "judged": 0,
@@ -3697,7 +3697,7 @@
    "auto": true,
    "status": "ok",
    "count": 19,
-   "lastOk": "2026-12-31T01:10:30.957Z",
+   "lastOk": "2026-12-31T02:10:23.632Z",
    "rating": 0.9,
    "change": 0,
    "judged": 0,
@@ -3712,7 +3712,7 @@
    "auto": true,
    "status": "ok",
    "count": 6,
-   "lastOk": "2026-12-31T01:10:30.957Z",
+   "lastOk": "2026-12-31T02:10:23.632Z",
    "rating": 0.88,
    "change": 0,
    "judged": 0,
@@ -3727,7 +3727,7 @@
    "auto": true,
    "status": "ok",
    "count": 20,
-   "lastOk": "2026-12-31T01:10:30.957Z",
+   "lastOk": "2026-12-31T02:10:23.632Z",
    "rating": 0.85,
    "change": 0,
    "judged": 0,
@@ -3742,7 +3742,7 @@
    "auto": true,
    "status": "ok",
    "count": 25,
-   "lastOk": "2026-12-31T01:10:30.957Z",
+   "lastOk": "2026-12-31T02:10:23.632Z",
    "rating": 0.6,
    "change": 0,
    "judged": 0,
@@ -3757,7 +3757,7 @@
    "auto": true,
    "status": "ok",
    "count": 100,
-   "lastOk": "2026-12-31T01:10:30.957Z",
+   "lastOk": "2026-12-31T02:10:23.632Z",
    "rating": 0.9,
    "change": 0,
    "judged": 0,
@@ -3772,7 +3772,7 @@
    "auto": true,
    "status": "ok",
    "count": 1,
-   "lastOk": "2026-12-31T01:10:30.957Z",
+   "lastOk": "2026-12-31T02:10:23.632Z",
    "rating": 0.85,
    "change": 0,
    "judged": 0,
@@ -3787,7 +3787,7 @@
    "auto": true,
    "status": "ok",
    "count": 24,
-   "lastOk": "2026-12-31T01:10:30.957Z",
+   "lastOk": "2026-12-31T02:10:23.632Z",
    "rating": 0.9,
    "change": 0,
    "judged": 0,
@@ -3802,7 +3802,7 @@
    "auto": true,
    "status": "ok",
    "count": 10,
-   "lastOk": "2026-12-31T01:10:30.957Z",
+   "lastOk": "2026-12-31T02:10:23.632Z",
    "rating": 0.7,
    "change": 0,
    "judged": 0,
@@ -3817,7 +3817,7 @@
    "auto": true,
    "status": "ok",
    "count": 10,
-   "lastOk": "2026-12-31T01:10:30.957Z",
+   "lastOk": "2026-12-31T02:10:23.632Z",
    "rating": 0.8,
    "change": 0,
    "judged": 0,
@@ -3832,7 +3832,7 @@
    "auto": true,
    "status": "ok",
    "count": 100,
-   "lastOk": "2026-12-31T01:10:30.957Z",
+   "lastOk": "2026-12-31T02:10:23.632Z",
    "rating": 0.55,
    "change": 0,
    "judged": 0,
@@ -3847,7 +3847,7 @@
    "auto": true,
    "status": "ok",
    "count": 50,
-   "lastOk": "2026-12-31T01:10:30.957Z",
+   "lastOk": "2026-12-31T02:10:23.632Z",
    "rating": 0.6,
    "change": 0,
    "judged": 0,
@@ -3862,7 +3862,7 @@
    "auto": true,
    "status": "ok",
    "count": 3,
-   "lastOk": "2026-12-31T01:10:30.957Z",
+   "lastOk": "2026-12-31T02:10:23.632Z",
    "rating": 0.75,
    "change": 0,
    "judged": 0,
@@ -4262,7 +4262,7 @@
     }
    ]
   },
-  "checked": "2026-12-31T01:10:30.957Z",
+  "checked": "2026-12-31T02:10:23.632Z",
   "tvAt": "2026-12-30T21:10:16.403Z",
   "officials": {
    "referee": "Farai Hallam",
@@ -5416,7 +5416,7 @@
     ]
    }
   ],
-  "at": "2026-12-31T01:10:30.957Z",
+  "at": "2026-12-31T02:10:23.632Z",
   "week": {
    "no": 19,
    "matches": [
@@ -6033,7 +6033,7 @@
     "until": "8 January 2027"
    }
   ],
-  "at": "2026-12-31T01:10:30.957Z"
+  "at": "2026-12-31T02:10:23.632Z"
  },
  "window": {
   "name": "January 2027",
@@ -6448,26 +6448,36 @@
   ]
  },
  "brief": {
-  "at": "2026-12-31T00:10:29.842Z",
+  "at": "2026-12-31T02:10:34.591Z",
   "overall": null,
   "points": [
    {
-    "topic": "Manager",
-    "text": "Daniel Farke has outlined his transfer blueprint and thinking for the upcoming January window.",
+    "topic": "Other",
+    "text": "Dominic Calvert-Lewin, James Justin, Nico Elvedi, and Anton Stach all scored during the win against Hull City.",
     "from": [
      {
-      "title": "‘Makes no sense’ - Daniel Farke outlines Leeds United’s January transfer blueprint",
-      "url": "https://www.leeds-live.co.uk/sport/leeds-united/makes-no-sense-daniel-farke-35120324",
-      "source": "Leeds Live"
+      "title": "Sam Matterface makes ‘Massive’ admission on Leeds ace after what he’s seen this season",
+      "url": "https://motleedsnews.com/match/sam-matterface-makes-massive-noah-okafor-admission-after-what-hes-seen-at-leeds-this-season",
+      "source": "MOT Leeds News"
      },
      {
-      "title": "Daniel Farke is Leeds United's January bellweather as he lays out transfer thinking",
-      "url": "https://www.leedsunited.com/en/news/daniel-farke-is-leeds-uniteds-january-bellweather-as-he-lays-out-transfer-thinking",
-      "source": "Leeds United (official)"
+      "title": "Leeds player pens emotional message to fans as video emerges after ‘incredible’ Hull scenes",
+      "url": "https://motleedsnews.com/match/ilia-gruev-sends-leeds-united-fans-heartfelt-message-as-video-emerges-after-incredible-hull-scenes",
+      "source": "MOT Leeds News"
+     },
+     {
+      "title": "Matterface fires back at Agbonlahor's DCL comments, he thinks he's anti-Leeds",
+      "url": "https://motleedsnews.com/match/sam-matterface-fires-back-at-gabby-agbonlahor-over-calvert-lewin-comments-he-thinks-hes-anti-leeds",
+      "source": "MOT Leeds News"
+     },
+     {
+      "title": "‘Ain't nobody like...’ - Muharemovic sends message to Leeds teammate after dominant win vs Hull",
+      "url": "https://motleedsnews.com/match/tarik-muharemovic-sends-nico-elvedi-message-after-leeds-united-win-vs-hull-city",
+      "source": "MOT Leeds News"
      }
     ]
    }
   ],
-  "stories": 19
+  "stories": 20
  }
 }
