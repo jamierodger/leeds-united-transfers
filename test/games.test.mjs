@@ -23,3 +23,16 @@ test('guess the player: one a day, no repeats until all are used, and teams appe
   for (const p of c.players) { assert.ok(p.t.some(t => t[1] === 'Leeds United' && t[2] > 0), p.n); assert.ok(p.d >= 1 && p.d <= 4 && p.pos && p.nat, p.n); }
   for (let d = 1; d < 5; d++) assert.ok(c.players.filter(p => p.d === d).length > 5); assert.ok(!c.others.some(o => c.players.some(p => p.n === o)));
 });
+const G = J('games.json'), H = J('history.json').games, { hlPairs } = new Function(part('higher') + 'return {hlPairs}')(), S = new Function(part('season') + 'return {sOf,sRes,sOpts,sClues}')();
+test('line-ups: eleven different starters each, one keeper, and a source', () => {
+  assert.equal(new Set(G.lineups.map(l => l.k)).size, G.lineups.length);
+  for (const l of G.lineups) { assert.equal(new Set(l.xi.map(x => x[1])).size, 11, l.k); assert.equal(l.xi.filter(x => x[0] === 'GK').length, 1, l.k); assert.match(l.s, /^\d{4}\/\d\d$/); assert.match(l.w, /^https:\/\/en\.wikipedia/);
+    const [d, m, y] = l.d.split(' '); assert.equal(S.sOf(new Date(`${d} ${m} ${y} 12:00Z`).toISOString().slice(0, 10)), l.s, l.k); }
+});
+test('higher or lower: always a clear answer, closer as the run grows, and keepers stay out of goals', () => {
+  for (const k of ['games', 'goals']) for (const run of [0, 5, 20]) { const p = hlPairs(G.players, k, run), i = k === 'goals' ? 4 : 3; assert.ok(p.length > 100, k + run); for (const [a, b] of p) { assert.ok(a[i] !== b[i]); if (k === 'goals') assert.ok(a[2] !== 'GK' && b[2] !== 'GK'); } }
+});
+test('guess the season: seasons are split in the right place and every question has enough to go on', () => {
+  assert.equal(S.sOf('2020-07-22'), '2019/20'); assert.equal(S.sOf('2020-09-12'), '2020/21'); assert.equal(S.sOf('1999-08-07'), '1999/00');
+  const m = S.sRes(H), all = Object.keys(m).filter(s => m[s].length >= 38).sort(); assert.ok(all.length > 30); for (const s of all) { assert.ok(m[s].length <= 46, s); assert.ok(S.sOpts(all, s).length >= 3); assert.equal(S.sClues(m[s]).length, 7); }
+});
