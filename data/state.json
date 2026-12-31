@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T12:40:19.864Z",
+ "updated": "2026-12-31T13:40:20.391Z",
  "reports": [
   {
    "title": "Premier League transfer news: What every club plans to do in 2027 January window",
@@ -7722,6 +7722,28 @@
    "kind": "report",
    "opinion": false,
    "players": []
+  },
+  {
+   "title": "£30m star poised to leave as Farke & Leeds want him already - report",
+   "url": "https://motleedsnews.com/transfers/bilal-el-khannouss-poised-to-quit-as-leeds-united-and-daniel-farke-want-30m-star",
+   "source": "MOT Leeds News",
+   "date": "2026-12-31T12:00:00.000Z",
+   "category": "Transfer talk",
+   "unsure": false,
+   "origin": "The Guardian",
+   "kind": "report",
+   "opinion": false,
+   "note": "This is about Bilal El Khannouss",
+   "players": [
+    {
+     "id": "bilal-el-khannouss",
+     "dir": "in",
+     "club": "VfB Stuttgart",
+     "stage": "Interest",
+     "denied": false
+    }
+   ],
+   "ai": 1
   }
  ],
  "players": {
@@ -8811,8 +8833,8 @@
    "reliability": 1,
    "auto": true,
    "status": "ok",
-   "count": 5,
-   "lastOk": "2026-12-31T12:40:19.864Z",
+   "count": 3,
+   "lastOk": "2026-12-31T13:40:20.391Z",
    "rating": 1,
    "change": 0,
    "judged": 0,
@@ -8827,7 +8849,7 @@
    "auto": true,
    "status": "ok",
    "count": 19,
-   "lastOk": "2026-12-31T12:40:19.864Z",
+   "lastOk": "2026-12-31T13:40:20.391Z",
    "rating": 0.85,
    "change": 0,
    "judged": 0,
@@ -8842,7 +8864,7 @@
    "auto": true,
    "status": "ok",
    "count": 15,
-   "lastOk": "2026-12-31T12:40:19.864Z",
+   "lastOk": "2026-12-31T13:40:20.391Z",
    "rating": 0.75,
    "change": 0,
    "judged": 0,
@@ -8857,7 +8879,7 @@
    "auto": true,
    "status": "ok",
    "count": 10,
-   "lastOk": "2026-12-31T12:40:19.864Z",
+   "lastOk": "2026-12-31T13:40:20.391Z",
    "rating": 0.5,
    "change": 0,
    "judged": 0,
@@ -8871,13 +8893,13 @@
    "reliability": 0.3,
    "auto": true,
    "status": "ok",
-   "count": 73,
-   "lastOk": "2026-12-31T12:40:19.864Z",
-   "rating": 0.252,
+   "count": 74,
+   "lastOk": "2026-12-31T13:40:20.391Z",
+   "rating": 0.25384615384615383,
    "change": -5,
    "judged": 0,
    "right": 0,
-   "headlines": 17,
+   "headlines": 18,
    "misleading": 3,
    "lost": 5
   },
@@ -8889,8 +8911,8 @@
    "reliability": 0.35,
    "auto": true,
    "status": "ok",
-   "count": 151,
-   "lastOk": "2026-12-31T12:40:19.864Z",
+   "count": 157,
+   "lastOk": "2026-12-31T13:40:20.391Z",
    "rating": 0.35,
    "change": 0,
    "judged": 0,
@@ -8905,7 +8927,7 @@
    "auto": true,
    "status": "ok",
    "count": 19,
-   "lastOk": "2026-12-31T12:40:19.864Z",
+   "lastOk": "2026-12-31T13:40:20.391Z",
    "rating": 0.9,
    "change": 0,
    "judged": 0,
@@ -8920,7 +8942,7 @@
    "auto": true,
    "status": "ok",
    "count": 4,
-   "lastOk": "2026-12-31T12:40:19.864Z",
+   "lastOk": "2026-12-31T13:40:20.391Z",
    "rating": 0.88,
    "change": 0,
    "judged": 0,
@@ -8935,7 +8957,7 @@
    "auto": true,
    "status": "ok",
    "count": 20,
-   "lastOk": "2026-12-31T12:40:19.864Z",
+   "lastOk": "2026-12-31T13:40:20.391Z",
    "rating": 0.85,
    "change": 0,
    "judged": 0,
@@ -8950,7 +8972,7 @@
    "auto": true,
    "status": "ok",
    "count": 25,
-   "lastOk": "2026-12-31T12:40:19.864Z",
+   "lastOk": "2026-12-31T13:40:20.391Z",
    "rating": 0.6,
    "change": 0,
    "judged": 0,
@@ -8965,7 +8987,7 @@
    "auto": true,
    "status": "ok",
    "count": 100,
-   "lastOk": "2026-12-31T12:40:19.864Z",
+   "lastOk": "2026-12-31T13:40:20.391Z",
    "rating": 0.9,
    "change": 0,
    "judged": 0,
@@ -8980,7 +9002,7 @@
    "auto": true,
    "status": "ok",
    "count": 3,
-   "lastOk": "2026-12-31T12:40:19.864Z",
+   "lastOk": "2026-12-31T13:40:20.391Z",
    "rating": 0.85,
    "change": 0,
    "judged": 0,
@@ -8995,7 +9017,7 @@
    "auto": true,
    "status": "ok",
    "count": 25,
-   "lastOk": "2026-12-31T12:40:19.864Z",
+   "lastOk": "2026-12-31T13:40:20.391Z",
    "rating": 0.9,
    "change": 0,
    "judged": 0,
@@ -9010,7 +9032,7 @@
    "auto": true,
    "status": "ok",
    "count": 10,
-   "lastOk": "2026-12-31T12:40:19.864Z",
+   "lastOk": "2026-12-31T13:40:20.391Z",
    "rating": 0.7,
    "change": 0,
    "judged": 0,
@@ -9025,7 +9047,7 @@
    "auto": true,
    "status": "ok",
    "count": 10,
-   "lastOk": "2026-12-31T12:40:19.864Z",
+   "lastOk": "2026-12-31T13:40:20.391Z",
    "rating": 0.8,
    "change": 0,
    "judged": 0,
@@ -9040,7 +9062,7 @@
    "auto": true,
    "status": "ok",
    "count": 100,
-   "lastOk": "2026-12-31T12:40:19.864Z",
+   "lastOk": "2026-12-31T13:40:20.391Z",
    "rating": 0.55,
    "change": 0,
    "judged": 0,
@@ -9055,7 +9077,7 @@
    "auto": true,
    "status": "ok",
    "count": 50,
-   "lastOk": "2026-12-31T12:40:19.864Z",
+   "lastOk": "2026-12-31T13:40:20.391Z",
    "rating": 0.6,
    "change": 0,
    "judged": 0,
@@ -9070,7 +9092,7 @@
    "auto": true,
    "status": "ok",
    "count": 4,
-   "lastOk": "2026-12-31T12:40:19.864Z",
+   "lastOk": "2026-12-31T13:40:20.391Z",
    "rating": 0.75,
    "change": 0,
    "judged": 0,
@@ -10901,7 +10923,7 @@
     "tbc": false
    }
   ],
-  "fixturesAt": 1798720819864,
+  "fixturesAt": 1798724420391,
   "lastMatch": 1798579942783,
   "next": "2027-01-01T20:00:00.000ZEverton",
   "squad": [
@@ -11388,29 +11410,35 @@
   }
  },
  "brief": {
-  "key": "v10|English club set price for 'very clinical' forward Leeds want - report|Leeds man responds to Barcelona rumours – Spain return would be welcomed|Matchday programmes on sale for Everton clash|Supporter information for New Years Day Everton fixture|Leeds United 27-28 Away Kit Info Leaked|Deeney raves about 'exceptional' Leeds star in TOTW inclusion after Hull thrashing|‘Daniel Farke will love underrated Leeds United hero - he’s been so important in recent weeks’|'Absolutely Magnificent' - Hasselbaink amazed by Leeds star who has it all|January transfer window 2027: what every Premier League club wants|Joe Hart raves over 'Understated' Leeds United ace who Daniel Farke will love on MOTD|THE BREAKDOWN: The secrets of Leeds' success from the unorthodox centre-halves and Ethan Ampadu's intelligence to the long throws and Dominic Calvert-Lewin's crucial role|Tim Sherwood says 'special' Leeds player should still be at his former club|Sam Matterface makes ‘Massive’ admission on Leeds ace after what he’s seen this season|‘Makes no sense’ - Daniel Farke outlines Leeds United’s January transfer blueprint|Leeds player pens emotional message to fans as video emerges after ‘incredible’ Hull scenes|Chelsea ramp up interest in 18-year-old Oxford winger Mo Missanga ahead of potential £1million deal - with Arsenal and Leeds circling too",
-  "at": "2026-12-31T12:40:29.017Z",
-  "overall": "Leeds United are targeting Oxford United winger Mo Missanga amid reports of interest from several Premier League clubs.",
+  "key": "v10|£30m star poised to leave as Farke & Leeds want him already - report|English club set price for 'very clinical' forward Leeds want - report|Leeds man responds to Barcelona rumours – Spain return would be welcomed|Matchday programmes on sale for Everton clash|Supporter information for New Years Day Everton fixture|Leeds United 27-28 Away Kit Info Leaked|Deeney raves about 'exceptional' Leeds star in TOTW inclusion after Hull thrashing|‘Daniel Farke will love underrated Leeds United hero - he’s been so important in recent weeks’|'Absolutely Magnificent' - Hasselbaink amazed by Leeds star who has it all|January transfer window 2027: what every Premier League club wants|Joe Hart raves over 'Understated' Leeds United ace who Daniel Farke will love on MOTD|THE BREAKDOWN: The secrets of Leeds' success from the unorthodox centre-halves and Ethan Ampadu's intelligence to the long throws and Dominic Calvert-Lewin's crucial role|Tim Sherwood says 'special' Leeds player should still be at his former club|Sam Matterface makes ‘Massive’ admission on Leeds ace after what he’s seen this season|‘Makes no sense’ - Daniel Farke outlines Leeds United’s January transfer blueprint|Leeds player pens emotional message to fans as video emerges after ‘incredible’ Hull scenes",
+  "at": "2026-12-31T13:40:29.472Z",
+  "overall": "Leeds United are enjoying a strong run in the Premier League following a dominant victory over Hull City.",
   "points": [
    {
     "topic": "Transfers",
-    "text": "Leeds United are interested in signing 18-year-old Oxford United winger Mo Missanga, though Chelsea, Arsenal, and other Premier League teams are also reportedly interested.",
+    "text": "Reports suggest Bilal El Khannouss may join Leeds from Stuttgart.",
     "from": [
      {
-      "title": "English club set price for 'very clinical' forward Leeds want - report",
-      "url": "https://motleedsnews.com/transfers/how-much-leeds-will-have-to-pay-for-mo-missanga-as-oxford-united-reject-bids",
+      "title": "£30m star poised to leave as Farke & Leeds want him already - report",
+      "url": "https://motleedsnews.com/transfers/bilal-el-khannouss-poised-to-quit-as-leeds-united-and-daniel-farke-want-30m-star",
       "source": "MOT Leeds News"
-     },
-     {
-      "title": "Chelsea ramp up interest in 18-year-old Oxford winger Mo Missanga ahead of potential £1million deal - with Arsenal and Leeds circling too",
-      "url": "https://www.dailymail.com/sport/football/article-16402013/Chelsea-ramp-18-year-old-Oxford-winger-Mo-Missanga-ahead-potential-1million-deal-Arsenal-Leeds-circling-too.html?ns_mchannel=rss&ito=1490&ns_campaign=1490",
-      "source": "Daily Mail"
      }
     ]
    },
    {
     "topic": "Transfers",
-    "text": "Mateo Joseph has played down previous links to Barcelona and is looking at potential transfer options at the end of the January window.",
+    "text": "Mo Missanga is a reported transfer target for Leeds, though Oxford United may not want to sell him this winter.",
+    "from": [
+     {
+      "title": "English club set price for 'very clinical' forward Leeds want - report",
+      "url": "https://motleedsnews.com/transfers/how-much-leeds-will-have-to-pay-for-mo-missanga-as-oxford-united-reject-bids",
+      "source": "MOT Leeds News"
+     }
+    ]
+   },
+   {
+    "topic": "Transfers",
+    "text": "Mateo Joseph has played down previous links to Barcelona and may look at transfer options at the end of January.",
     "from": [
      {
       "title": "Leeds man responds to Barcelona rumours – Spain return would be welcomed",
@@ -11421,7 +11449,7 @@
    },
    {
     "topic": "Other",
-    "text": "Matchday programmes for the upcoming fixture against Everton are now on sale online and around the stadium.",
+    "text": "Matchday programmes are now on sale for the upcoming fixture against Everton.",
     "from": [
      {
       "title": "Matchday programmes on sale for Everton clash",
@@ -11432,7 +11460,7 @@
    },
    {
     "topic": "Other",
-    "text": "Supporter information has been released regarding the New Year's Day fixture against Everton.",
+    "text": "Information has been released for supporters regarding the New Year's Day game against Everton.",
     "from": [
      {
       "title": "Supporter information for New Years Day Everton fixture",
@@ -12201,7 +12229,7 @@
    "19": "down",
    "20": "down"
   },
-  "at": 1798720819864,
+  "at": 1798724420391,
   "fixtures": [
    {
     "week": 1,
@@ -14986,7 +15014,7 @@
     "date": "2026-12-30T20:15:00.000Z"
    }
   },
-  "oddsAt": 1798720819864,
+  "oddsAt": 1798724420391,
   "played": {
    "ARS_COV": "2026-08-21T19:00:00.000Z",
    "HUL_MUN": "2026-08-22T11:30:00.000Z",
@@ -16909,7 +16937,7 @@
     "r": "L"
    }
   ],
-  "at": 1798720819864
+  "at": 1798724420391
  },
  "rivalsFixed": true,
  "verdicts": [],
@@ -17007,7 +17035,7 @@
    "bad": 1
   },
   "MOT Leeds News": {
-   "n": 17,
+   "n": 18,
    "bad": 3
   },
   "Sports Mole": {
@@ -17338,7 +17366,7 @@
     "tried": {
      "sky": 1798579942783,
      "nbc": 1798584139471,
-     "them": 1798710023710
+     "them": 1798724420391
     },
     "bbc": "https://www.bbc.co.uk/sport/football/videos/ck879wwwl4gpo"
    }
@@ -17829,6 +17857,6 @@
    "Ipswich": "UCjNwxJec96lMWgCXjEDhXgQ",
    "Hull": "UC8MRV5E-Bi5qWomGjOF0ZQg"
   },
-  "at": 1798720819864
+  "at": 1798724420391
  }
 }
