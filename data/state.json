@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T08:40:19.884Z",
+ "updated": "2026-12-31T09:40:23.710Z",
  "reports": [
   {
    "title": "Premier League transfer news: What every club plans to do in 2027 January window",
@@ -7613,6 +7613,30 @@
    "kind": "report",
    "opinion": false,
    "players": []
+  },
+  {
+   "title": "talkSPORT pundit shares why Leeds ace DCL is 'head and shoulders' above Liverpool struggler Isak",
+   "url": "https://motleedsnews.com/match/why-leeds-ace-dominic-calvert-lewin-is-head-and-shoulders-above-liverpool-struggler-alexander-isak",
+   "source": "MOT Leeds News",
+   "date": "2026-12-31T08:35:32.000Z",
+   "category": "Matches",
+   "unsure": false,
+   "origin": "MOT Leeds News",
+   "kind": "opinion",
+   "opinion": true,
+   "players": []
+  },
+  {
+   "title": "‘Daniel Farke will love underrated Leeds United hero - he’s been so important in recent weeks’",
+   "url": "https://www.yorkshireeveningpost.co.uk/sport/football/leeds-united/leeds-united-daniel-farke-sean-longstaff-9533581",
+   "source": "Yorkshire Evening Post",
+   "date": "2026-12-31T08:52:16.000Z",
+   "category": "Players",
+   "origin": "Yorkshire Evening Post",
+   "kind": "report",
+   "opinion": false,
+   "players": [],
+   "ai": 1
   }
  ],
  "players": {
@@ -8703,7 +8727,7 @@
    "auto": true,
    "status": "ok",
    "count": 3,
-   "lastOk": "2026-12-31T08:40:19.884Z",
+   "lastOk": "2026-12-31T09:40:23.710Z",
    "rating": 1,
    "change": 0,
    "judged": 0,
@@ -8718,7 +8742,7 @@
    "auto": true,
    "status": "ok",
    "count": 19,
-   "lastOk": "2026-12-31T08:40:19.884Z",
+   "lastOk": "2026-12-31T09:40:23.710Z",
    "rating": 0.85,
    "change": 0,
    "judged": 0,
@@ -8733,7 +8757,7 @@
    "auto": true,
    "status": "ok",
    "count": 15,
-   "lastOk": "2026-12-31T08:40:19.884Z",
+   "lastOk": "2026-12-31T09:40:23.710Z",
    "rating": 0.75,
    "change": 0,
    "judged": 0,
@@ -8748,7 +8772,7 @@
    "auto": true,
    "status": "ok",
    "count": 10,
-   "lastOk": "2026-12-31T08:40:19.884Z",
+   "lastOk": "2026-12-31T09:40:23.710Z",
    "rating": 0.5,
    "change": 0,
    "judged": 0,
@@ -8763,7 +8787,7 @@
    "auto": true,
    "status": "ok",
    "count": 74,
-   "lastOk": "2026-12-31T08:40:19.884Z",
+   "lastOk": "2026-12-31T09:40:23.710Z",
    "rating": 0.252,
    "change": -5,
    "judged": 0,
@@ -8780,8 +8804,8 @@
    "reliability": 0.35,
    "auto": true,
    "status": "ok",
-   "count": 144,
-   "lastOk": "2026-12-31T08:40:19.884Z",
+   "count": 146,
+   "lastOk": "2026-12-31T09:40:23.710Z",
    "rating": 0.35,
    "change": 0,
    "judged": 0,
@@ -8796,7 +8820,7 @@
    "auto": true,
    "status": "ok",
    "count": 19,
-   "lastOk": "2026-12-31T08:40:19.884Z",
+   "lastOk": "2026-12-31T09:40:23.710Z",
    "rating": 0.9,
    "change": 0,
    "judged": 0,
@@ -8810,8 +8834,8 @@
    "reliability": 0.88,
    "auto": true,
    "status": "ok",
-   "count": 6,
-   "lastOk": "2026-12-31T08:40:19.884Z",
+   "count": 7,
+   "lastOk": "2026-12-31T09:40:23.710Z",
    "rating": 0.88,
    "change": 0,
    "judged": 0,
@@ -8826,7 +8850,7 @@
    "auto": true,
    "status": "ok",
    "count": 20,
-   "lastOk": "2026-12-31T08:40:19.884Z",
+   "lastOk": "2026-12-31T09:40:23.710Z",
    "rating": 0.85,
    "change": 0,
    "judged": 0,
@@ -8839,9 +8863,9 @@
    "note": "",
    "reliability": 0.6,
    "auto": true,
-   "status": "failed",
-   "error": "Site answered 403",
-   "lastOk": "2026-12-31T07:40:23.281Z",
+   "status": "ok",
+   "count": 25,
+   "lastOk": "2026-12-31T09:40:23.710Z",
    "rating": 0.6,
    "change": 0,
    "judged": 0,
@@ -8856,7 +8880,7 @@
    "auto": true,
    "status": "ok",
    "count": 100,
-   "lastOk": "2026-12-31T08:40:19.884Z",
+   "lastOk": "2026-12-31T09:40:23.710Z",
    "rating": 0.9,
    "change": 0,
    "judged": 0,
@@ -8871,7 +8895,7 @@
    "auto": true,
    "status": "ok",
    "count": 3,
-   "lastOk": "2026-12-31T08:40:19.884Z",
+   "lastOk": "2026-12-31T09:40:23.710Z",
    "rating": 0.85,
    "change": 0,
    "judged": 0,
@@ -8886,7 +8910,7 @@
    "auto": true,
    "status": "ok",
    "count": 24,
-   "lastOk": "2026-12-31T08:40:19.884Z",
+   "lastOk": "2026-12-31T09:40:23.710Z",
    "rating": 0.9,
    "change": 0,
    "judged": 0,
@@ -8901,7 +8925,7 @@
    "auto": true,
    "status": "ok",
    "count": 10,
-   "lastOk": "2026-12-31T08:40:19.884Z",
+   "lastOk": "2026-12-31T09:40:23.710Z",
    "rating": 0.7,
    "change": 0,
    "judged": 0,
@@ -8916,7 +8940,7 @@
    "auto": true,
    "status": "ok",
    "count": 10,
-   "lastOk": "2026-12-31T08:40:19.884Z",
+   "lastOk": "2026-12-31T09:40:23.710Z",
    "rating": 0.8,
    "change": 0,
    "judged": 0,
@@ -8931,7 +8955,7 @@
    "auto": true,
    "status": "ok",
    "count": 100,
-   "lastOk": "2026-12-31T08:40:19.884Z",
+   "lastOk": "2026-12-31T09:40:23.710Z",
    "rating": 0.55,
    "change": 0,
    "judged": 0,
@@ -8946,7 +8970,7 @@
    "auto": true,
    "status": "ok",
    "count": 50,
-   "lastOk": "2026-12-31T08:40:19.884Z",
+   "lastOk": "2026-12-31T09:40:23.710Z",
    "rating": 0.6,
    "change": 0,
    "judged": 0,
@@ -8961,7 +8985,7 @@
    "auto": true,
    "status": "ok",
    "count": 3,
-   "lastOk": "2026-12-31T08:40:19.884Z",
+   "lastOk": "2026-12-31T09:40:23.710Z",
    "rating": 0.75,
    "change": 0,
    "judged": 0,
@@ -10782,7 +10806,7 @@
     "tbc": false
    }
   ],
-  "fixturesAt": 1798706419884,
+  "fixturesAt": 1798710023710,
   "lastMatch": 1798579942783,
   "next": "2027-01-01T20:00:00.000ZEverton",
   "squad": [
@@ -11269,13 +11293,13 @@
   }
  },
  "brief": {
-  "key": "v10|English club set price for 'very clinical' forward Leeds want - report|Tottenham transfer news: Spurs 'plan to accept' offers for out-of-favour player this January|Man Utd, Tottenham 'closely monitoring' Leeds United-linked attacker ahead of January transfer window|'Absolutely Magnificent' - Hasselbaink amazed by Leeds star who has it all|January transfer window 2027: what every Premier League club wants|Joe Hart raves over 'Understated' Leeds United ace who Daniel Farke will love on MOTD|THE BREAKDOWN: The secrets of Leeds' success from the unorthodox centre-halves and Ethan Ampadu's intelligence to the long throws and Dominic Calvert-Lewin's crucial role|Tim Sherwood says 'special' Leeds player should still be at his former club|Sam Matterface makes ‘Massive’ admission on Leeds ace after what he’s seen this season|‘Makes no sense’ - Daniel Farke outlines Leeds United’s January transfer blueprint|Leeds player pens emotional message to fans as video emerges after ‘incredible’ Hull scenes|Chelsea ramp up interest in 18-year-old Oxford winger Mo Missanga ahead of potential £1million deal - with Arsenal and Leeds circling too|Alex Crook shares ‘hot take’ on Leeds ace for 2027, talkSPORT host agrees|Nico Elvedi on 'very special' first Leeds United goal|Leeds United fan living life as a tiger after social media forfeit goes viral|Stuart Dallas joins veterans for Christmas dinner at Elland Road|Daniel Farke is Leeds United's January bellweather as he lays out transfer thinking|Chef loved by Leeds United stars opens new restaurant|Matterface fires back at Agbonlahor's DCL comments, he thinks he's anti-Leeds|‘We can dream big’ - Nico Elvedi makes ambition statement after ‘special moment’ vs Hull",
-  "at": "2026-12-31T08:40:30.117Z",
+  "key": "v10|English club set price for 'very clinical' forward Leeds want - report|Tottenham transfer news: Spurs 'plan to accept' offers for out-of-favour player this January|Man Utd, Tottenham 'closely monitoring' Leeds United-linked attacker ahead of January transfer window|‘Daniel Farke will love underrated Leeds United hero - he’s been so important in recent weeks’|'Absolutely Magnificent' - Hasselbaink amazed by Leeds star who has it all|January transfer window 2027: what every Premier League club wants|Joe Hart raves over 'Understated' Leeds United ace who Daniel Farke will love on MOTD|THE BREAKDOWN: The secrets of Leeds' success from the unorthodox centre-halves and Ethan Ampadu's intelligence to the long throws and Dominic Calvert-Lewin's crucial role|Tim Sherwood says 'special' Leeds player should still be at his former club|Sam Matterface makes ‘Massive’ admission on Leeds ace after what he’s seen this season|‘Makes no sense’ - Daniel Farke outlines Leeds United’s January transfer blueprint|Leeds player pens emotional message to fans as video emerges after ‘incredible’ Hull scenes|Chelsea ramp up interest in 18-year-old Oxford winger Mo Missanga ahead of potential £1million deal - with Arsenal and Leeds circling too|Alex Crook shares ‘hot take’ on Leeds ace for 2027, talkSPORT host agrees|Nico Elvedi on 'very special' first Leeds United goal|Leeds United fan living life as a tiger after social media forfeit goes viral|Stuart Dallas joins veterans for Christmas dinner at Elland Road|Daniel Farke is Leeds United's January bellweather as he lays out transfer thinking|Chef loved by Leeds United stars opens new restaurant|Matterface fires back at Agbonlahor's DCL comments, he thinks he's anti-Leeds|‘We can dream big’ - Nico Elvedi makes ambition statement after ‘special moment’ vs Hull",
+  "at": "2026-12-31T09:40:33.807Z",
   "overall": null,
   "points": [
    {
     "topic": "Transfers",
-    "text": "Oxford United winger Mo Missanga is a target for Leeds, with the club among those monitoring the 18-year-old, who has scored four goals this season.",
+    "text": "Reports suggest Leeds United, Arsenal, and Chelsea are interested in signing Oxford United winger Mo Missanga.",
     "from": [
      {
       "title": "English club set price for 'very clinical' forward Leeds want - report",
@@ -11291,7 +11315,7 @@
    },
    {
     "topic": "Transfers",
-    "text": "Leeds are reportedly in the race to sign Tottenham Hotspur midfielder Conor Gallagher, with Manchester United and Crystal Palace also interested.",
+    "text": "Leeds United, Manchester United, and Crystal Palace are reportedly in the race to sign Tottenham Hotspur midfielder Conor Gallagher.",
     "from": [
      {
       "title": "Tottenham transfer news: Spurs 'plan to accept' offers for out-of-favour player this January",
@@ -11302,7 +11326,7 @@
    },
    {
     "topic": "Transfers",
-    "text": "Leeds are linked with Celtic attacker Camilo Durán, with Manchester United and Tottenham Hotspur also monitoring the player.",
+    "text": "Manchester United and Tottenham are reportedly monitoring Celtic attacker Camilo Duran ahead of the January window.",
     "from": [
      {
       "title": "Man Utd, Tottenham 'closely monitoring' Leeds United-linked attacker ahead of January transfer window",
@@ -11312,23 +11336,18 @@
     ]
    },
    {
-    "topic": "Manager",
-    "text": "Daniel Farke has outlined his transfer thinking for the January window, stating that a certain approach makes sense.",
+    "topic": "Other",
+    "text": "Ilia Gruev shared an emotional message to fans after the victory over Hull City.",
     "from": [
      {
-      "title": "‘Makes no sense’ - Daniel Farke outlines Leeds United’s January transfer blueprint",
-      "url": "https://www.leeds-live.co.uk/sport/leeds-united/makes-no-sense-daniel-farke-35120324",
-      "source": "Leeds Live"
-     },
-     {
-      "title": "Daniel Farke is Leeds United's January bellweather as he lays out transfer thinking",
-      "url": "https://www.leedsunited.com/en/news/daniel-farke-is-leeds-uniteds-january-bellweather-as-he-lays-out-transfer-thinking",
-      "source": "Leeds United (official)"
+      "title": "Leeds player pens emotional message to fans as video emerges after ‘incredible’ Hull scenes",
+      "url": "https://motleedsnews.com/match/ilia-gruev-sends-leeds-united-fans-heartfelt-message-as-video-emerges-after-incredible-hull-scenes",
+      "source": "MOT Leeds News"
      }
     ]
    }
   ],
-  "stories": 20
+  "stories": 21
  },
  "league": {
   "season": "2026-27",
@@ -12087,7 +12106,7 @@
    "19": "down",
    "20": "down"
   },
-  "at": 1798706419884,
+  "at": 1798710023710,
   "fixtures": [
    {
     "week": 1,
@@ -14872,7 +14891,7 @@
     "date": "2026-12-30T20:15:00.000Z"
    }
   },
-  "oddsAt": 1798706419884,
+  "oddsAt": 1798710023710,
   "played": {
    "ARS_COV": "2026-08-21T19:00:00.000Z",
    "HUL_MUN": "2026-08-22T11:30:00.000Z",
@@ -16775,7 +16794,7 @@
     "r": "L"
    }
   ],
-  "at": 1798706419884
+  "at": 1798710023710
  },
  "rivalsFixed": true,
  "verdicts": [],
@@ -16887,6 +16906,11 @@
  },
  "reader": 3,
  "lessons": [
+  {
+   "title": "‘Daniel Farke will love underrated Leeds United hero - he’s been so important in recent weeks’",
+   "topic": "Players",
+   "by": "ai"
+  },
   {
    "title": "Leeds United adding cherries on top as goals take their game to new levels",
    "topic": "Matches",
@@ -17194,7 +17218,7 @@
     "tried": {
      "sky": 1798579942783,
      "nbc": 1798584139471,
-     "them": 1798699221712
+     "them": 1798710023710
     },
     "bbc": "https://www.bbc.co.uk/sport/football/videos/ck879wwwl4gpo"
    }
@@ -17396,13 +17420,6 @@
     "secs": 2558,
     "uk": true
    },
-   "HhArga0YSQ0": {
-    "at": 1798683023632,
-    "ok": true,
-    "embed": true,
-    "secs": 647,
-    "uk": true
-   },
    "HPXkPNdYqPU": {
     "at": 1798683023632,
     "ok": true,
@@ -17493,9 +17510,22 @@
     "embed": true,
     "secs": 6,
     "uk": true
+   },
+   "NarDKTIbDkw": {
+    "at": 1798710023710,
+    "ok": true,
+    "embed": true,
+    "secs": 34,
+    "uk": true
    }
   },
   "club": [
+   {
+    "id": "NarDKTIbDkw",
+    "title": "🎥 Pitchside for Nico Elvedi’s first Leeds goal!",
+    "date": "2026-12-31T09:03:06Z",
+    "ch": "UCyQcJHDN4uYfPa1DHzKVSnw"
+   },
    {
     "id": "L961GUZnhAs",
     "title": "🎯 Stach only scores bangers!",
@@ -17669,12 +17699,6 @@
     "title": "“It’s something so special here” | Jaka Bijol | The Official Leeds United Podcast",
     "date": "2026-12-16T12:52:57Z",
     "ch": "UCyQcJHDN4uYfPa1DHzKVSnw"
-   },
-   {
-    "id": "HhArga0YSQ0",
-    "title": "Big point at Anfield! | Uncut exclusive footage | Liverpool 0-0 Leeds United",
-    "date": "2026-12-15T17:00:05Z",
-    "ch": "UCyQcJHDN4uYfPa1DHzKVSnw"
    }
   ],
   "key": true,
@@ -17685,6 +17709,6 @@
    "Ipswich": "UCjNwxJec96lMWgCXjEDhXgQ",
    "Hull": "UC8MRV5E-Bi5qWomGjOF0ZQg"
   },
-  "at": 1798706419884
+  "at": 1798710023710
  }
 }
