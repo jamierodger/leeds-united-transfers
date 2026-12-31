@@ -651,7 +651,7 @@
   }
  ],
  "moves": [],
- "updated": "2026-12-31T09:40:23.710Z",
+ "updated": "2026-12-31T10:37:53.946Z",
  "seeded": false,
  "players": [
   {
@@ -687,7 +687,7 @@
      "Repeated on 5 days over 9 days"
     ]
    },
-   "heat": 0.95,
+   "heat": 0.94,
    "trend": "colder",
    "days": [
     0,
@@ -699,8 +699,8 @@
     0,
     0,
     1,
-    0,
     1,
+    0,
     0,
     0,
     0
@@ -787,7 +787,7 @@
      "2 original sources, strongest: TEAMtalk"
     ]
    },
-   "heat": 0.8,
+   "heat": 0.79,
    "trend": "hotter",
    "days": [
     0,
@@ -866,7 +866,7 @@
      "Repeated on 4 days over 30 days"
     ]
    },
-   "heat": 0.79,
+   "heat": 0.78,
    "trend": "hotter",
    "days": [
     0,
@@ -876,8 +876,8 @@
     1,
     0,
     0,
-    0,
     1,
+    0,
     0,
     0,
     0,
@@ -945,7 +945,7 @@
      "1 original source, strongest: Daily Mail"
     ]
    },
-   "heat": 0.77,
+   "heat": 0.76,
    "trend": "new",
    "days": [
     0,
@@ -1006,7 +1006,7 @@
      "2 original sources, strongest: Leicestershire Live"
     ]
    },
-   "heat": 0.76,
+   "heat": 0.75,
    "trend": "colder",
    "days": [
     0,
@@ -1144,7 +1144,7 @@
      "Only opinion or pundit talk, so scored low"
     ]
    },
-   "heat": 0.57,
+   "heat": 0.56,
    "trend": "steady",
    "days": [
     0,
@@ -1223,7 +1223,7 @@
      "1 original source, strongest: Sports Mole"
     ]
    },
-   "heat": 0.54,
+   "heat": 0.53,
    "trend": "new",
    "days": [
     0,
@@ -1281,7 +1281,7 @@
      "The Athletic reports no plan for this to happen"
     ]
    },
-   "heat": 0.51,
+   "heat": 0.5,
    "trend": "colder",
    "days": [
     0,
@@ -1499,7 +1499,7 @@
      "1 original source, strongest: MOT Leeds News"
     ]
    },
-   "heat": 0.3,
+   "heat": 0.29,
    "trend": "colder",
    "days": [
     0,
@@ -2365,6 +2365,14 @@
   }
  ],
  "news": [
+  {
+   "title": "Premier League Team of the Week: Marcus Rashford, Morgan Rogers, Florian Wirtz",
+   "url": "https://www.sportsmole.co.uk/football/man-utd/premier-league-team/feature/rashford-redemption-wonderful-wirtz-premier-league-team-of-the-week_612166.html",
+   "source": "Sports Mole",
+   "origin": "Sports Mole",
+   "date": "2026-12-31T09:56:00.000Z",
+   "category": "Premier League"
+  },
   {
    "title": "‘Daniel Farke will love underrated Leeds United hero - he’s been so important in recent weeks’",
    "url": "https://www.yorkshireeveningpost.co.uk/sport/football/leeds-united/leeds-united-daniel-farke-sean-longstaff-9533581",
@@ -3562,14 +3570,6 @@
    "category": "Matches"
   },
   {
-   "title": "Former Leeds United striker reveals broken £1m promise and explains Elland Road love",
-   "url": "https://www.leeds-live.co.uk/sport/leeds-united/former-leeds-united-striker-reveals-35078664",
-   "source": "Leeds Live",
-   "origin": "Leeds Live",
-   "date": "2026-12-28T07:00:00.000Z",
-   "category": "Players"
-  },
-  {
    "title": "Leeds United 27-28 Home Kit Info Leaked",
    "url": "https://www.footyheadlines.com/1041303232/leeds-united-27-28-home-kit-info-leaked.html",
    "source": "Footy Headlines",
@@ -3604,7 +3604,7 @@
    "auto": true,
    "status": "ok",
    "count": 3,
-   "lastOk": "2026-12-31T09:40:23.710Z",
+   "lastOk": "2026-12-31T10:37:53.946Z",
    "rating": 1,
    "change": 0,
    "judged": 0,
@@ -3619,7 +3619,7 @@
    "auto": true,
    "status": "ok",
    "count": 19,
-   "lastOk": "2026-12-31T09:40:23.710Z",
+   "lastOk": "2026-12-31T10:37:53.946Z",
    "rating": 0.85,
    "change": 0,
    "judged": 0,
@@ -3634,7 +3634,7 @@
    "auto": true,
    "status": "ok",
    "count": 15,
-   "lastOk": "2026-12-31T09:40:23.710Z",
+   "lastOk": "2026-12-31T10:37:53.946Z",
    "rating": 0.75,
    "change": 0,
    "judged": 0,
@@ -3649,7 +3649,7 @@
    "auto": true,
    "status": "ok",
    "count": 10,
-   "lastOk": "2026-12-31T09:40:23.710Z",
+   "lastOk": "2026-12-31T10:37:53.946Z",
    "rating": 0.5,
    "change": 0,
    "judged": 0,
@@ -3663,8 +3663,8 @@
    "reliability": 0.3,
    "auto": true,
    "status": "ok",
-   "count": 74,
-   "lastOk": "2026-12-31T09:40:23.710Z",
+   "count": 73,
+   "lastOk": "2026-12-31T10:37:53.946Z",
    "rating": 0.252,
    "change": -5,
    "judged": 0,
@@ -3681,8 +3681,8 @@
    "reliability": 0.35,
    "auto": true,
    "status": "ok",
-   "count": 146,
-   "lastOk": "2026-12-31T09:40:23.710Z",
+   "count": 150,
+   "lastOk": "2026-12-31T10:37:53.946Z",
    "rating": 0.35,
    "change": 0,
    "judged": 0,
@@ -3697,7 +3697,7 @@
    "auto": true,
    "status": "ok",
    "count": 19,
-   "lastOk": "2026-12-31T09:40:23.710Z",
+   "lastOk": "2026-12-31T10:37:53.946Z",
    "rating": 0.9,
    "change": 0,
    "judged": 0,
@@ -3712,7 +3712,7 @@
    "auto": true,
    "status": "ok",
    "count": 7,
-   "lastOk": "2026-12-31T09:40:23.710Z",
+   "lastOk": "2026-12-31T10:37:53.946Z",
    "rating": 0.88,
    "change": 0,
    "judged": 0,
@@ -3727,7 +3727,7 @@
    "auto": true,
    "status": "ok",
    "count": 20,
-   "lastOk": "2026-12-31T09:40:23.710Z",
+   "lastOk": "2026-12-31T10:37:53.946Z",
    "rating": 0.85,
    "change": 0,
    "judged": 0,
@@ -3742,7 +3742,7 @@
    "auto": true,
    "status": "ok",
    "count": 25,
-   "lastOk": "2026-12-31T09:40:23.710Z",
+   "lastOk": "2026-12-31T10:37:53.946Z",
    "rating": 0.6,
    "change": 0,
    "judged": 0,
@@ -3757,7 +3757,7 @@
    "auto": true,
    "status": "ok",
    "count": 100,
-   "lastOk": "2026-12-31T09:40:23.710Z",
+   "lastOk": "2026-12-31T10:37:53.946Z",
    "rating": 0.9,
    "change": 0,
    "judged": 0,
@@ -3772,7 +3772,7 @@
    "auto": true,
    "status": "ok",
    "count": 3,
-   "lastOk": "2026-12-31T09:40:23.710Z",
+   "lastOk": "2026-12-31T10:37:53.946Z",
    "rating": 0.85,
    "change": 0,
    "judged": 0,
@@ -3786,8 +3786,8 @@
    "reliability": 0.9,
    "auto": true,
    "status": "ok",
-   "count": 24,
-   "lastOk": "2026-12-31T09:40:23.710Z",
+   "count": 25,
+   "lastOk": "2026-12-31T10:37:53.946Z",
    "rating": 0.9,
    "change": 0,
    "judged": 0,
@@ -3802,7 +3802,7 @@
    "auto": true,
    "status": "ok",
    "count": 10,
-   "lastOk": "2026-12-31T09:40:23.710Z",
+   "lastOk": "2026-12-31T10:37:53.946Z",
    "rating": 0.7,
    "change": 0,
    "judged": 0,
@@ -3817,7 +3817,7 @@
    "auto": true,
    "status": "ok",
    "count": 10,
-   "lastOk": "2026-12-31T09:40:23.710Z",
+   "lastOk": "2026-12-31T10:37:53.946Z",
    "rating": 0.8,
    "change": 0,
    "judged": 0,
@@ -3832,7 +3832,7 @@
    "auto": true,
    "status": "ok",
    "count": 100,
-   "lastOk": "2026-12-31T09:40:23.710Z",
+   "lastOk": "2026-12-31T10:37:53.946Z",
    "rating": 0.55,
    "change": 0,
    "judged": 0,
@@ -3847,7 +3847,7 @@
    "auto": true,
    "status": "ok",
    "count": 50,
-   "lastOk": "2026-12-31T09:40:23.710Z",
+   "lastOk": "2026-12-31T10:37:53.946Z",
    "rating": 0.6,
    "change": 0,
    "judged": 0,
@@ -3862,7 +3862,7 @@
    "auto": true,
    "status": "ok",
    "count": 3,
-   "lastOk": "2026-12-31T09:40:23.710Z",
+   "lastOk": "2026-12-31T10:37:53.946Z",
    "rating": 0.75,
    "change": 0,
    "judged": 0,
@@ -4262,8 +4262,8 @@
     }
    ]
   },
-  "checked": "2026-12-31T09:40:23.710Z",
-  "tvAt": "2026-12-31T03:40:19.617Z",
+  "checked": "2026-12-31T10:37:53.946Z",
+  "tvAt": "2026-12-31T10:37:53.946Z",
   "officials": {
    "referee": "Farai Hallam",
    "var": "John Brooks",
@@ -5416,7 +5416,7 @@
     ]
    }
   ],
-  "at": "2026-12-31T09:40:23.710Z",
+  "at": "2026-12-31T10:37:53.946Z",
   "week": {
    "no": 19,
    "matches": [
@@ -6033,7 +6033,7 @@
     "until": "8 January 2027"
    }
   ],
-  "at": "2026-12-31T09:40:23.710Z"
+  "at": "2026-12-31T10:37:53.946Z"
  },
  "window": {
   "name": "January 2027",
