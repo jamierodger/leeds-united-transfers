@@ -151,3 +151,7 @@ Club > Instagram shows the club's and players' latest posts in Instagram's own e
 - Other people's scores are held back by the server until kick-off.
 - `worker/names.js` turns away rude names and names of people at the club. The owner page lists new nicknames and can remove them. A removed name cannot be used again, and three removals stop that phone setting another.
 - Each summer: moving `season` on in `public/team.json` starts a fresh table and keeps the nicknames. Delete `leaguePractice` there when the real season starts.
+
+## Address
+
+The app lives at https://ourend.violetbirch.co.uk (also with www. in front). The older workers.dev address stays on, because it forwards people here and the hourly news update uses it. `worker/moved.js` does the forwarding and carries over what a browser had saved. To stop forwarding, set `MOVED` to `false` there and publish.

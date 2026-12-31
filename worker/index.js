@@ -5,6 +5,7 @@ import { league } from './league.js';
 import { owner, lessons } from './owner.js';
 import { feedback } from './feedback.js';
 import { alerts, check } from './alerts.js';
+import { leaving, farewell } from './moved.js';
 export { Votes } from './votes.js';
 export { League } from './league.js';
 export { Alerts } from './alerts.js';
@@ -42,6 +43,7 @@ export default {
     const bad = (await Promise.allSettled(jobs)).filter(j => j.status === 'rejected'); if (bad.length) throw new Error(bad.map(b => b.reason?.message).join('. '));
   },
   async fetch(req, env) {
+    if (leaving(req)) return farewell();
     const path = new URL(req.url).pathname;
     if (path.startsWith('/votes/')) return vote(req, env).catch(e => { console.log('Votes: ' + e.message); return Response.json({ error: 'Voting is not working right now' }, { status: 503 }); });
     if (path.startsWith('/league/')) return league(req, env).catch(e => { console.log('League: ' + e.message); return Response.json({ error: 'The league is not working right now' }, { status: 503 }); });
