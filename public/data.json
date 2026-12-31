@@ -651,7 +651,7 @@
   }
  ],
  "moves": [],
- "updated": "2026-12-31T22:40:13.671Z",
+ "updated": "2026-12-31T23:40:15.084Z",
  "seeded": false,
  "players": [
   {
@@ -685,7 +685,7 @@
      "Repeated on 4 days over 11 days"
     ]
    },
-   "heat": 1.29,
+   "heat": 1.28,
    "trend": "hotter",
    "days": [
     0,
@@ -771,7 +771,7 @@
      "Repeated on 5 days over 9 days"
     ]
    },
-   "heat": 0.84,
+   "heat": 0.83,
    "trend": "colder",
    "days": [
     1,
@@ -871,7 +871,7 @@
      "2 original sources, strongest: TEAMtalk"
     ]
    },
-   "heat": 0.71,
+   "heat": 0.7,
    "trend": "hotter",
    "days": [
     0,
@@ -950,7 +950,7 @@
      "Repeated on 4 days over 30 days"
     ]
    },
-   "heat": 0.7,
+   "heat": 0.69,
    "trend": "hotter",
    "days": [
     0,
@@ -1000,63 +1000,6 @@
      "source": "Sports Mole",
      "origin": "Sports Mole",
      "date": "2026-11-30T12:00:00.000Z"
-    }
-   ]
-  },
-  {
-   "id": "mo-missanga",
-   "name": "Mo Missanga",
-   "done": null,
-   "dir": "in",
-   "no": null,
-   "clubs": [
-    "Oxford United"
-   ],
-   "age": null,
-   "nat": null,
-   "pos": null,
-   "stats": null,
-   "wiki": null,
-   "verified": false,
-   "stage": "Interest",
-   "firm": [
-    "Oxford United"
-   ],
-   "cred": {
-    "score": 35,
-    "label": "Rumour",
-    "why": [
-     "1 original source, strongest: Daily Mail"
-    ]
-   },
-   "heat": 0.68,
-   "trend": "new",
-   "days": [
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    1,
-    0
-   ],
-   "first": "2026-12-30T17:00:00.000Z",
-   "last": "2026-12-30T17:00:00.000Z",
-   "reports": [
-    {
-     "title": "English club set price for 'very clinical' forward Leeds want - report",
-     "url": "https://motleedsnews.com/transfers/how-much-leeds-will-have-to-pay-for-mo-missanga-as-oxford-united-reject-bids",
-     "source": "MOT Leeds News",
-     "origin": "Daily Mail",
-     "date": "2026-12-30T17:00:00.000Z",
-     "note": "This is about Mo Missanga"
     }
    ]
   },
@@ -1126,6 +1069,63 @@
      "origin": "Leicestershire Live",
      "date": "2026-12-27T17:00:00.000Z",
      "note": "This is about Louis Page"
+    }
+   ]
+  },
+  {
+   "id": "mo-missanga",
+   "name": "Mo Missanga",
+   "done": null,
+   "dir": "in",
+   "no": null,
+   "clubs": [
+    "Oxford United"
+   ],
+   "age": null,
+   "nat": null,
+   "pos": null,
+   "stats": null,
+   "wiki": null,
+   "verified": false,
+   "stage": "Interest",
+   "firm": [
+    "Oxford United"
+   ],
+   "cred": {
+    "score": 35,
+    "label": "Rumour",
+    "why": [
+     "1 original source, strongest: Daily Mail"
+    ]
+   },
+   "heat": 0.67,
+   "trend": "new",
+   "days": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    0
+   ],
+   "first": "2026-12-30T17:00:00.000Z",
+   "last": "2026-12-30T17:00:00.000Z",
+   "reports": [
+    {
+     "title": "English club set price for 'very clinical' forward Leeds want - report",
+     "url": "https://motleedsnews.com/transfers/how-much-leeds-will-have-to-pay-for-mo-missanga-as-oxford-united-reject-bids",
+     "source": "MOT Leeds News",
+     "origin": "Daily Mail",
+     "date": "2026-12-30T17:00:00.000Z",
+     "note": "This is about Mo Missanga"
     }
    ]
   },
@@ -1230,7 +1230,7 @@
      "2 original sources, strongest: Sports Mole"
     ]
    },
-   "heat": 0.57,
+   "heat": 0.56,
    "trend": "colder",
    "days": [
     0,
@@ -1392,8 +1392,8 @@
     0,
     0,
     0,
-    0,
     1,
+    0,
     0
    ],
    "first": "2026-12-29T22:49:50.000Z",
@@ -1436,7 +1436,7 @@
      "The Athletic reports no plan for this to happen"
     ]
    },
-   "heat": 0.45,
+   "heat": 0.44,
    "trend": "colder",
    "days": [
     0,
@@ -1464,99 +1464,6 @@
      "origin": "The Athletic",
      "date": "2026-12-27T14:00:00.000Z",
      "note": "This is about Jaka Bijol. The story says there is no plan for it to happen"
-    }
-   ]
-  },
-  {
-   "id": "lukas-nmecha",
-   "name": "Lukas Nmecha",
-   "done": null,
-   "dir": "out",
-   "no": 14,
-   "clubs": [
-    "FC Köln"
-   ],
-   "age": 28,
-   "nat": "German",
-   "pos": "forward",
-   "stats": {
-    "club": "Leeds United",
-    "apps": 31,
-    "goals": 6
-   },
-   "wiki": "https://en.wikipedia.org/wiki/Lukas_Nmecha",
-   "verified": true,
-   "stage": "Interest",
-   "firm": [
-    "FC Köln"
-   ],
-   "cred": {
-    "score": 54,
-    "label": "Credible",
-    "why": [
-     "2 original sources, strongest: Bild",
-     "Repeated on 4 days over 62 days"
-    ]
-   },
-   "heat": 0.29,
-   "trend": "colder",
-   "days": [
-    1,
-    0,
-    0,
-    0,
-    2,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0
-   ],
-   "first": "2026-10-21T12:00:00.000Z",
-   "last": "2026-12-22T12:30:00.000Z",
-   "reports": [
-    {
-     "title": "Leeds attacker wanted on loan ASAP in January - report",
-     "url": "https://motleedsnews.com/transfers/lukas-nmecha-wanted-as-soon-as-possible-as-january-exit-latest-revealed-at-leeds-united",
-     "source": "MOT Leeds News",
-     "origin": "Bild",
-     "date": "2026-12-22T12:30:00.000Z",
-     "note": "This is about Lukas Nmecha"
-    },
-    {
-     "title": "Player keen on leaving Leeds United – Whites renewal makes loan easier",
-     "url": "https://sportwitness.co.uk/player-keen-on-leaving-leeds-united-whites-renewal-gives-hope-to-club-for-january-deal/",
-     "source": "Sport Witness",
-     "origin": "Bild",
-     "date": "2026-12-22T11:37:12.000Z",
-     "note": "This is about Lukas Nmecha"
-    },
-    {
-     "title": "View: 52-app Leeds struggler deserves final chance despite possibility of ‘terrific’ replacement in Jan",
-     "url": "https://motleedsnews.com/transfers/lukas-nmecha-set-for-now-or-never-leeds-united-moment-amid-wilson-isidor-update",
-     "source": "MOT Leeds News",
-     "origin": "MOT Leeds News",
-     "date": "2026-12-18T12:00:00.000Z",
-     "kind": "opinion"
-    },
-    {
-     "title": "Bundesliga club determined over January signing as Leeds United player targeted",
-     "url": "https://sportwitness.co.uk/bundesliga-club-determined-over-january-signing-as-leeds-united-player-targeted/",
-     "source": "Sport Witness",
-     "origin": "Bild",
-     "date": "2026-12-16T11:06:04.000Z",
-     "note": "This is about Lukas Nmecha"
-    },
-    {
-     "title": "Lukas Nmecha has 'opportunities to leave' Elland Road in January",
-     "url": "https://www.sportsmole.co.uk/football/leeds-united/transfer-talk/news/january-switch-nmecha-has-opportunities-to-leave-leeds_607346.html",
-     "source": "Sports Mole",
-     "origin": "Bild",
-     "date": "2026-10-21T12:00:00.000Z"
     }
    ]
   },
@@ -1621,6 +1528,99 @@
      "source": "Sky Sports",
      "origin": "Sky Sports",
      "date": "2026-12-22T13:51:00.000Z"
+    }
+   ]
+  },
+  {
+   "id": "lukas-nmecha",
+   "name": "Lukas Nmecha",
+   "done": null,
+   "dir": "out",
+   "no": 14,
+   "clubs": [
+    "FC Köln"
+   ],
+   "age": 28,
+   "nat": "German",
+   "pos": "forward",
+   "stats": {
+    "club": "Leeds United",
+    "apps": 31,
+    "goals": 6
+   },
+   "wiki": "https://en.wikipedia.org/wiki/Lukas_Nmecha",
+   "verified": true,
+   "stage": "Interest",
+   "firm": [
+    "FC Köln"
+   ],
+   "cred": {
+    "score": 54,
+    "label": "Credible",
+    "why": [
+     "2 original sources, strongest: Bild",
+     "Repeated on 4 days over 62 days"
+    ]
+   },
+   "heat": 0.28,
+   "trend": "colder",
+   "days": [
+    1,
+    0,
+    0,
+    0,
+    2,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "first": "2026-10-21T12:00:00.000Z",
+   "last": "2026-12-22T12:30:00.000Z",
+   "reports": [
+    {
+     "title": "Leeds attacker wanted on loan ASAP in January - report",
+     "url": "https://motleedsnews.com/transfers/lukas-nmecha-wanted-as-soon-as-possible-as-january-exit-latest-revealed-at-leeds-united",
+     "source": "MOT Leeds News",
+     "origin": "Bild",
+     "date": "2026-12-22T12:30:00.000Z",
+     "note": "This is about Lukas Nmecha"
+    },
+    {
+     "title": "Player keen on leaving Leeds United – Whites renewal makes loan easier",
+     "url": "https://sportwitness.co.uk/player-keen-on-leaving-leeds-united-whites-renewal-gives-hope-to-club-for-january-deal/",
+     "source": "Sport Witness",
+     "origin": "Bild",
+     "date": "2026-12-22T11:37:12.000Z",
+     "note": "This is about Lukas Nmecha"
+    },
+    {
+     "title": "View: 52-app Leeds struggler deserves final chance despite possibility of ‘terrific’ replacement in Jan",
+     "url": "https://motleedsnews.com/transfers/lukas-nmecha-set-for-now-or-never-leeds-united-moment-amid-wilson-isidor-update",
+     "source": "MOT Leeds News",
+     "origin": "MOT Leeds News",
+     "date": "2026-12-18T12:00:00.000Z",
+     "kind": "opinion"
+    },
+    {
+     "title": "Bundesliga club determined over January signing as Leeds United player targeted",
+     "url": "https://sportwitness.co.uk/bundesliga-club-determined-over-january-signing-as-leeds-united-player-targeted/",
+     "source": "Sport Witness",
+     "origin": "Bild",
+     "date": "2026-12-16T11:06:04.000Z",
+     "note": "This is about Lukas Nmecha"
+    },
+    {
+     "title": "Lukas Nmecha has 'opportunities to leave' Elland Road in January",
+     "url": "https://www.sportsmole.co.uk/football/leeds-united/transfer-talk/news/january-switch-nmecha-has-opportunities-to-leave-leeds_607346.html",
+     "source": "Sports Mole",
+     "origin": "Bild",
+     "date": "2026-10-21T12:00:00.000Z"
     }
    ]
   },
@@ -2035,7 +2035,7 @@
      "Diario AS says he is going to another club"
     ]
    },
-   "heat": 0.09,
+   "heat": 0.08,
    "trend": "quiet",
    "days": [
     0,
@@ -3632,7 +3632,7 @@
    "auto": true,
    "status": "ok",
    "count": 3,
-   "lastOk": "2026-12-31T22:40:13.671Z",
+   "lastOk": "2026-12-31T23:40:15.084Z",
    "rating": 1,
    "change": 0,
    "judged": 0,
@@ -3647,7 +3647,7 @@
    "auto": true,
    "status": "ok",
    "count": 19,
-   "lastOk": "2026-12-31T22:40:13.671Z",
+   "lastOk": "2026-12-31T23:40:15.084Z",
    "rating": 0.85,
    "change": 0,
    "judged": 0,
@@ -3662,7 +3662,7 @@
    "auto": true,
    "status": "ok",
    "count": 15,
-   "lastOk": "2026-12-31T22:40:13.671Z",
+   "lastOk": "2026-12-31T23:40:15.084Z",
    "rating": 0.75,
    "change": 0,
    "judged": 0,
@@ -3677,7 +3677,7 @@
    "auto": true,
    "status": "ok",
    "count": 10,
-   "lastOk": "2026-12-31T22:40:13.671Z",
+   "lastOk": "2026-12-31T23:40:15.084Z",
    "rating": 0.5,
    "change": 0,
    "judged": 0,
@@ -3692,7 +3692,7 @@
    "auto": true,
    "status": "ok",
    "count": 74,
-   "lastOk": "2026-12-31T22:40:13.671Z",
+   "lastOk": "2026-12-31T23:40:15.084Z",
    "rating": 0.25555555555555554,
    "change": -4,
    "judged": 0,
@@ -3709,8 +3709,8 @@
    "reliability": 0.35,
    "auto": true,
    "status": "ok",
-   "count": 159,
-   "lastOk": "2026-12-31T22:40:13.671Z",
+   "count": 155,
+   "lastOk": "2026-12-31T23:40:15.084Z",
    "rating": 0.35,
    "change": 0,
    "judged": 0,
@@ -3725,7 +3725,7 @@
    "auto": true,
    "status": "ok",
    "count": 20,
-   "lastOk": "2026-12-31T22:40:13.671Z",
+   "lastOk": "2026-12-31T23:40:15.084Z",
    "rating": 0.9,
    "change": 0,
    "judged": 0,
@@ -3740,7 +3740,7 @@
    "auto": true,
    "status": "ok",
    "count": 5,
-   "lastOk": "2026-12-31T22:40:13.671Z",
+   "lastOk": "2026-12-31T23:40:15.084Z",
    "rating": 0.88,
    "change": 0,
    "judged": 0,
@@ -3755,7 +3755,7 @@
    "auto": true,
    "status": "ok",
    "count": 20,
-   "lastOk": "2026-12-31T22:40:13.671Z",
+   "lastOk": "2026-12-31T23:40:15.084Z",
    "rating": 0.85,
    "change": 0,
    "judged": 0,
@@ -3770,7 +3770,7 @@
    "auto": true,
    "status": "ok",
    "count": 25,
-   "lastOk": "2026-12-31T22:40:13.671Z",
+   "lastOk": "2026-12-31T23:40:15.084Z",
    "rating": 0.6,
    "change": 0,
    "judged": 0,
@@ -3785,7 +3785,7 @@
    "auto": true,
    "status": "ok",
    "count": 100,
-   "lastOk": "2026-12-31T22:40:13.671Z",
+   "lastOk": "2026-12-31T23:40:15.084Z",
    "rating": 0.9,
    "change": 0,
    "judged": 0,
@@ -3800,7 +3800,7 @@
    "auto": true,
    "status": "ok",
    "count": 3,
-   "lastOk": "2026-12-31T22:40:13.671Z",
+   "lastOk": "2026-12-31T23:40:15.084Z",
    "rating": 0.85,
    "change": 0,
    "judged": 0,
@@ -3815,7 +3815,7 @@
    "auto": true,
    "status": "ok",
    "count": 25,
-   "lastOk": "2026-12-31T22:40:13.671Z",
+   "lastOk": "2026-12-31T23:40:15.084Z",
    "rating": 0.9,
    "change": 0,
    "judged": 0,
@@ -3830,7 +3830,7 @@
    "auto": true,
    "status": "ok",
    "count": 10,
-   "lastOk": "2026-12-31T22:40:13.671Z",
+   "lastOk": "2026-12-31T23:40:15.084Z",
    "rating": 0.7,
    "change": 0,
    "judged": 0,
@@ -3845,7 +3845,7 @@
    "auto": true,
    "status": "ok",
    "count": 10,
-   "lastOk": "2026-12-31T22:40:13.671Z",
+   "lastOk": "2026-12-31T23:40:15.084Z",
    "rating": 0.8,
    "change": 0,
    "judged": 0,
@@ -3860,7 +3860,7 @@
    "auto": true,
    "status": "ok",
    "count": 100,
-   "lastOk": "2026-12-31T22:40:13.671Z",
+   "lastOk": "2026-12-31T23:40:15.084Z",
    "rating": 0.55,
    "change": 0,
    "judged": 0,
@@ -3875,7 +3875,7 @@
    "auto": true,
    "status": "ok",
    "count": 50,
-   "lastOk": "2026-12-31T22:40:13.671Z",
+   "lastOk": "2026-12-31T23:40:15.084Z",
    "rating": 0.6,
    "change": 0,
    "judged": 0,
@@ -3890,7 +3890,7 @@
    "auto": true,
    "status": "ok",
    "count": 4,
-   "lastOk": "2026-12-31T22:40:13.671Z",
+   "lastOk": "2026-12-31T23:40:15.084Z",
    "rating": 0.75,
    "change": 0,
    "judged": 0,
@@ -4307,8 +4307,8 @@
     }
    ]
   },
-  "checked": "2026-12-31T22:40:13.671Z",
-  "tvAt": "2026-12-31T17:40:15.059Z",
+  "checked": "2026-12-31T23:40:15.084Z",
+  "tvAt": "2026-12-31T23:40:15.084Z",
   "officials": {
    "referee": "Farai Hallam",
    "var": "John Brooks",
@@ -5461,7 +5461,7 @@
     ]
    }
   ],
-  "at": "2026-12-31T22:40:13.671Z",
+  "at": "2026-12-31T23:40:15.084Z",
   "week": {
    "no": 19,
    "matches": [
@@ -5585,7 +5585,7 @@
     27,
     21
    ],
-   "at": "2026-12-31T22:40:13.671Z"
+   "at": "2026-12-31T23:40:15.084Z"
   }
  },
  "season": {
@@ -6127,7 +6127,7 @@
     "until": "8 January 2027"
    }
   ],
-  "at": "2026-12-31T22:40:13.671Z"
+  "at": "2026-12-31T23:40:15.084Z"
  },
  "window": {
   "name": "January 2027",
