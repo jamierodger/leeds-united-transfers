@@ -1,5 +1,5 @@
 import test from 'node:test'; import assert from 'node:assert/strict'; import { DatabaseSync } from 'node:sqlite'; import { readFileSync } from 'node:fs';
-import { League, league, points, tidyCode, names, removeName } from '../worker/league.js'; import { checkName, rude, keyOf } from '../worker/names.js'; import { Votes, vote } from '../worker/votes.js';
+import { League, league, points, tidyCode, names, newCodeFor, removeName } from '../worker/league.js'; import { checkName, rude, keyOf } from '../worker/names.js'; import { Votes, vote } from '../worker/votes.js';
 const rot = s => s.replace(/[a-z]/g, c => String.fromCharCode((c.charCodeAt(0) - 84) % 26 + 97)), id = n => `1000000${n}-1000-4000-8000-100000000000`;
 const setup = () => {
   const make = C => { const db = new DatabaseSync(':memory:'), o = new C({ storage: { sql: { exec: (q, ...a) => { const s = db.prepare(q); return /^SELECT/.test(q) ? s.all(...a) : (s.run(...a), []); } } } }); return { idFromName: x => x, get: () => ({ fetch: (u, r) => o.fetch(new Request(u, r)) }) }; };
@@ -74,4 +74,11 @@ test('devices: people who already had a nickname and code get this without doing
   const { go, env } = setup(), a = await go('name', { voter: id(1), name: 'Emma' }); await go('unsync', { voter: id(1) }); // as it was before
   let r = await go('sync', { voter: id(1), rev: 0, settings: { theme: 'dark' } }); assert.equal(r.rev, 1); assert.equal((await go('restore', { code: a.code })).voter, id(1)); assert.deepEqual((await go('sync', { voter: id(1), rev: 0 })).settings, { theme: 'dark' });
   assert.equal((await go('sync', { voter: id(1), rev: 1, settings: { mute: Array(61).fill('x') } })).rev, 2); assert.equal((await go('sync', { voter: id(1), settings: { x: 'y'.repeat(7000) } })).status, 400);
+});
+
+test('nickname: the owner can give a new code, which keeps the points and ends the old code', async () => {
+  const { go, env, pick, data } = setup(); await pick(1, '2-1'); const a = await go('name', { voter: id(1), name: 'Lost Lee' }); await go('sync', { voter: id(1), rev: 0, settings: { min: 45 } }); data.league.results = [{ date: '2026-12-29T19:30:00.000Z', us: 2, them: 1 }]; await go('table');
+  const n = (await names(env)).names[0].n, r = await newCodeFor(env, n), j = await r.json(); assert.equal(r.status, 200); assert.equal(j.name, 'Lost Lee'); assert.match(j.code, /^[0-9A-Z]{4}-[0-9A-Z]{4}-[0-9A-Z]{4}$/); assert.ok(!JSON.stringify(j).includes(id(1)));
+  assert.equal((await go('restore', { code: a.code })).status, 404); const b = await go('restore', { code: j.code }); assert.deepEqual([b.voter, b.name], [id(1), 'Lost Lee']); assert.equal((await go('me', { voter: b.voter })).p, 3); assert.equal((await go('sync', { voter: id(1), rev: 0 })).settings.min, 45);
+  assert.equal((await newCodeFor(env, 99)).status, 404); assert.equal((await go('recode', { voter: id(1), n })).status, 404); // not reachable from outside the owner page
 });

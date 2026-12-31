@@ -115,6 +115,11 @@ export class League {
     if (path === 'restore') { const m = this.all('SELECT id FROM sync WHERE code = ?', b.code)[0] || this.all('SELECT id FROM players WHERE code = ?', b.code)[0]; return m ? reply({ voter: m.id, name: this.all('SELECT name FROM players WHERE id = ?', m.id)[0]?.name ?? null }) : reply({ error: 'That code was not found. Check it and try again' }, 404); }
     // For the owner's page. Device numbers never leave here.
     if (path === 'names') return reply({ total: this.all('SELECT COUNT(*) AS n FROM players')[0].n, names: this.all('SELECT n, name, at, p FROM players ORDER BY n DESC LIMIT 100') });
+    // For someone who has lost their code. The old one stops working. Their nickname, points and predictions stay as they are.
+    if (path === 'recode') {
+      const m = this.all('SELECT id, name FROM players WHERE n = ?', b.n)[0]; if (!m) return reply({ error: 'That nickname has gone' }, 404);
+      this.sql.exec('UPDATE players SET code = ? WHERE id = ?', b.code, m.id); this.sql.exec('INSERT INTO sync (id, code, data, rev, at) VALUES (?, ?, NULL, 0, ?) ON CONFLICT (id) DO UPDATE SET code = excluded.code, at = excluded.at', m.id, b.code, b.at); return reply({ name: m.name });
+    }
     if (path === 'remove') {
       const m = this.all('SELECT id, key FROM players WHERE n = ?', b.n)[0]; if (!m) return reply({ error: 'That nickname has already gone' }, 404);
       this.sql.exec('DELETE FROM players WHERE n = ?', b.n); this.sql.exec('INSERT OR IGNORE INTO banned (key) VALUES (?)', m.key); this.sql.exec('INSERT INTO gone (id, times) VALUES (?, 1) ON CONFLICT (id) DO UPDATE SET times = times + 1', m.id); return reply({ done: true });
@@ -123,3 +128,4 @@ export class League {
   }
 }
 export const names = async env => (await call(env, 'names', {})).json(), removeName = (env, n) => call(env, 'remove', { n });
+export async function newCodeFor(env, n) { const code = newCode(), r = await call(env, 'recode', { n, code: await sha(tidyCode(code)), at: Date.now() }); return r.ok ? reply({ ...await r.json(), code }) : r; }

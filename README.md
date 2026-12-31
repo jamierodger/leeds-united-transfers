@@ -149,7 +149,7 @@ Club > Instagram shows the club's and players' latest posts in Instagram's own e
 - Points: 3 for the exact score, 1 for the right result, worked out from the results in `data.json`. If a result is corrected, everyone's points are worked out again. Man of the match and final position score nothing.
 - A nickname belongs to the phone's random number. There is no email or password. A recovery code moves it to another phone, and only a scrambled copy of the code is kept.
 - Other people's scores are held back by the server until kick-off.
-- `worker/names.js` turns away rude names and names of people at the club. The owner page lists new nicknames and can remove them. A removed name cannot be used again, and three removals stop that phone setting another.
+- `worker/names.js` turns away rude names and names of people at the club. The owner page lists new nicknames, can remove them, and can give someone who lost their code a new one (the old code stops working, points stay). A removed name cannot be used again, and three removals stop that phone setting another.
 - Each summer: moving `season` on in `public/team.json` starts a fresh table and keeps the nicknames. Delete `leaguePractice` there when the real season starts.
 
 ## Address
