@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T10:37:53.946Z",
+ "updated": "2026-12-31T11:40:14.453Z",
  "reports": [
   {
    "title": "Premier League transfer news: What every club plans to do in 2027 January window",
@@ -7650,6 +7650,42 @@
    "kind": "report",
    "opinion": false,
    "players": []
+  },
+  {
+   "title": "Deeney raves about 'exceptional' Leeds star in TOTW inclusion after Hull thrashing",
+   "url": "https://motleedsnews.com/match/why-troy-deeney-has-highlighted-james-justin-after-leeds-united-scenes-vs-hull-city",
+   "source": "MOT Leeds News",
+   "date": "2026-12-31T11:30:00.000Z",
+   "category": "Players",
+   "origin": "MOT Leeds News",
+   "kind": "report",
+   "opinion": false,
+   "players": [],
+   "ai": 1
+  },
+  {
+   "title": "Supercomputer predicts Leeds United vs Everton ahead of New Year's Day special",
+   "url": "https://motleedsnews.com/match/supercomputer-predicts-leeds-united-vs-everton-in-new-years-day-showdown",
+   "source": "MOT Leeds News",
+   "date": "2026-12-31T11:00:00.000Z",
+   "category": "Matches",
+   "origin": "MOT Leeds News",
+   "kind": "opinion",
+   "opinion": true,
+   "players": [],
+   "ai": 1
+  },
+  {
+   "title": "Leeds United 27-28 Away Kit Info Leaked",
+   "url": "https://www.footyheadlines.com/0834288306/leeds-united-27-28-away-kit-info-leaked.html",
+   "source": "Footy Headlines",
+   "date": "2026-12-31T11:40:01.000Z",
+   "category": "Kits",
+   "unsure": false,
+   "origin": "Footy Headlines",
+   "kind": "report",
+   "opinion": false,
+   "players": []
   }
  ],
  "players": {
@@ -8740,7 +8776,7 @@
    "auto": true,
    "status": "ok",
    "count": 3,
-   "lastOk": "2026-12-31T10:37:53.946Z",
+   "lastOk": "2026-12-31T11:40:14.453Z",
    "rating": 1,
    "change": 0,
    "judged": 0,
@@ -8755,7 +8791,7 @@
    "auto": true,
    "status": "ok",
    "count": 19,
-   "lastOk": "2026-12-31T10:37:53.946Z",
+   "lastOk": "2026-12-31T11:40:14.453Z",
    "rating": 0.85,
    "change": 0,
    "judged": 0,
@@ -8770,7 +8806,7 @@
    "auto": true,
    "status": "ok",
    "count": 15,
-   "lastOk": "2026-12-31T10:37:53.946Z",
+   "lastOk": "2026-12-31T11:40:14.453Z",
    "rating": 0.75,
    "change": 0,
    "judged": 0,
@@ -8785,7 +8821,7 @@
    "auto": true,
    "status": "ok",
    "count": 10,
-   "lastOk": "2026-12-31T10:37:53.946Z",
+   "lastOk": "2026-12-31T11:40:14.453Z",
    "rating": 0.5,
    "change": 0,
    "judged": 0,
@@ -8799,8 +8835,8 @@
    "reliability": 0.3,
    "auto": true,
    "status": "ok",
-   "count": 73,
-   "lastOk": "2026-12-31T10:37:53.946Z",
+   "count": 74,
+   "lastOk": "2026-12-31T11:40:14.453Z",
    "rating": 0.252,
    "change": -5,
    "judged": 0,
@@ -8817,8 +8853,8 @@
    "reliability": 0.35,
    "auto": true,
    "status": "ok",
-   "count": 150,
-   "lastOk": "2026-12-31T10:37:53.946Z",
+   "count": 151,
+   "lastOk": "2026-12-31T11:40:14.453Z",
    "rating": 0.35,
    "change": 0,
    "judged": 0,
@@ -8833,7 +8869,7 @@
    "auto": true,
    "status": "ok",
    "count": 19,
-   "lastOk": "2026-12-31T10:37:53.946Z",
+   "lastOk": "2026-12-31T11:40:14.453Z",
    "rating": 0.9,
    "change": 0,
    "judged": 0,
@@ -8847,8 +8883,8 @@
    "reliability": 0.88,
    "auto": true,
    "status": "ok",
-   "count": 7,
-   "lastOk": "2026-12-31T10:37:53.946Z",
+   "count": 4,
+   "lastOk": "2026-12-31T11:40:14.453Z",
    "rating": 0.88,
    "change": 0,
    "judged": 0,
@@ -8863,7 +8899,7 @@
    "auto": true,
    "status": "ok",
    "count": 20,
-   "lastOk": "2026-12-31T10:37:53.946Z",
+   "lastOk": "2026-12-31T11:40:14.453Z",
    "rating": 0.85,
    "change": 0,
    "judged": 0,
@@ -8878,7 +8914,7 @@
    "auto": true,
    "status": "ok",
    "count": 25,
-   "lastOk": "2026-12-31T10:37:53.946Z",
+   "lastOk": "2026-12-31T11:40:14.453Z",
    "rating": 0.6,
    "change": 0,
    "judged": 0,
@@ -8893,7 +8929,7 @@
    "auto": true,
    "status": "ok",
    "count": 100,
-   "lastOk": "2026-12-31T10:37:53.946Z",
+   "lastOk": "2026-12-31T11:40:14.453Z",
    "rating": 0.9,
    "change": 0,
    "judged": 0,
@@ -8908,7 +8944,7 @@
    "auto": true,
    "status": "ok",
    "count": 3,
-   "lastOk": "2026-12-31T10:37:53.946Z",
+   "lastOk": "2026-12-31T11:40:14.453Z",
    "rating": 0.85,
    "change": 0,
    "judged": 0,
@@ -8923,7 +8959,7 @@
    "auto": true,
    "status": "ok",
    "count": 25,
-   "lastOk": "2026-12-31T10:37:53.946Z",
+   "lastOk": "2026-12-31T11:40:14.453Z",
    "rating": 0.9,
    "change": 0,
    "judged": 0,
@@ -8938,7 +8974,7 @@
    "auto": true,
    "status": "ok",
    "count": 10,
-   "lastOk": "2026-12-31T10:37:53.946Z",
+   "lastOk": "2026-12-31T11:40:14.453Z",
    "rating": 0.7,
    "change": 0,
    "judged": 0,
@@ -8953,7 +8989,7 @@
    "auto": true,
    "status": "ok",
    "count": 10,
-   "lastOk": "2026-12-31T10:37:53.946Z",
+   "lastOk": "2026-12-31T11:40:14.453Z",
    "rating": 0.8,
    "change": 0,
    "judged": 0,
@@ -8968,7 +9004,7 @@
    "auto": true,
    "status": "ok",
    "count": 100,
-   "lastOk": "2026-12-31T10:37:53.946Z",
+   "lastOk": "2026-12-31T11:40:14.453Z",
    "rating": 0.55,
    "change": 0,
    "judged": 0,
@@ -8983,7 +9019,7 @@
    "auto": true,
    "status": "ok",
    "count": 50,
-   "lastOk": "2026-12-31T10:37:53.946Z",
+   "lastOk": "2026-12-31T11:40:14.453Z",
    "rating": 0.6,
    "change": 0,
    "judged": 0,
@@ -8997,8 +9033,8 @@
    "reliability": 0.75,
    "auto": true,
    "status": "ok",
-   "count": 3,
-   "lastOk": "2026-12-31T10:37:53.946Z",
+   "count": 4,
+   "lastOk": "2026-12-31T11:40:14.453Z",
    "rating": 0.75,
    "change": 0,
    "judged": 0,
@@ -10819,7 +10855,7 @@
     "tbc": false
    }
   ],
-  "fixturesAt": 1798713473946,
+  "fixturesAt": 1798717214453,
   "lastMatch": 1798579942783,
   "next": "2027-01-01T20:00:00.000ZEverton",
   "squad": [
@@ -11306,61 +11342,39 @@
   }
  },
  "brief": {
-  "key": "v10|English club set price for 'very clinical' forward Leeds want - report|Tottenham transfer news: Spurs 'plan to accept' offers for out-of-favour player this January|Man Utd, Tottenham 'closely monitoring' Leeds United-linked attacker ahead of January transfer window|‘Daniel Farke will love underrated Leeds United hero - he’s been so important in recent weeks’|'Absolutely Magnificent' - Hasselbaink amazed by Leeds star who has it all|January transfer window 2027: what every Premier League club wants|Joe Hart raves over 'Understated' Leeds United ace who Daniel Farke will love on MOTD|THE BREAKDOWN: The secrets of Leeds' success from the unorthodox centre-halves and Ethan Ampadu's intelligence to the long throws and Dominic Calvert-Lewin's crucial role|Tim Sherwood says 'special' Leeds player should still be at his former club|Sam Matterface makes ‘Massive’ admission on Leeds ace after what he’s seen this season|‘Makes no sense’ - Daniel Farke outlines Leeds United’s January transfer blueprint|Leeds player pens emotional message to fans as video emerges after ‘incredible’ Hull scenes|Chelsea ramp up interest in 18-year-old Oxford winger Mo Missanga ahead of potential £1million deal - with Arsenal and Leeds circling too|Alex Crook shares ‘hot take’ on Leeds ace for 2027, talkSPORT host agrees|Nico Elvedi on 'very special' first Leeds United goal|Leeds United fan living life as a tiger after social media forfeit goes viral|Stuart Dallas joins veterans for Christmas dinner at Elland Road|Daniel Farke is Leeds United's January bellweather as he lays out transfer thinking|Chef loved by Leeds United stars opens new restaurant|Matterface fires back at Agbonlahor's DCL comments, he thinks he's anti-Leeds|‘We can dream big’ - Nico Elvedi makes ambition statement after ‘special moment’ vs Hull",
-  "at": "2026-12-31T09:40:33.807Z",
+  "key": "v10|English club set price for 'very clinical' forward Leeds want - report|Leeds United 27-28 Away Kit Info Leaked|Deeney raves about 'exceptional' Leeds star in TOTW inclusion after Hull thrashing|‘Daniel Farke will love underrated Leeds United hero - he’s been so important in recent weeks’|'Absolutely Magnificent' - Hasselbaink amazed by Leeds star who has it all|January transfer window 2027: what every Premier League club wants|Joe Hart raves over 'Understated' Leeds United ace who Daniel Farke will love on MOTD|THE BREAKDOWN: The secrets of Leeds' success from the unorthodox centre-halves and Ethan Ampadu's intelligence to the long throws and Dominic Calvert-Lewin's crucial role|Tim Sherwood says 'special' Leeds player should still be at his former club|Sam Matterface makes ‘Massive’ admission on Leeds ace after what he’s seen this season|‘Makes no sense’ - Daniel Farke outlines Leeds United’s January transfer blueprint|Leeds player pens emotional message to fans as video emerges after ‘incredible’ Hull scenes|Chelsea ramp up interest in 18-year-old Oxford winger Mo Missanga ahead of potential £1million deal - with Arsenal and Leeds circling too|Alex Crook shares ‘hot take’ on Leeds ace for 2027, talkSPORT host agrees|Nico Elvedi on 'very special' first Leeds United goal|Leeds United fan living life as a tiger after social media forfeit goes viral|Stuart Dallas joins veterans for Christmas dinner at Elland Road|Daniel Farke is Leeds United's January bellweather as he lays out transfer thinking|Chef loved by Leeds United stars opens new restaurant",
+  "at": "2026-12-31T11:40:24.305Z",
   "overall": null,
   "points": [
    {
-    "topic": "Transfers",
-    "text": "Reports suggest Leeds United, Arsenal, and Chelsea are interested in signing Oxford United winger Mo Missanga.",
+    "topic": "Manager",
+    "text": "Daniel Farke has outlined his transfer blueprint and thinking for the January window.",
     "from": [
      {
-      "title": "English club set price for 'very clinical' forward Leeds want - report",
-      "url": "https://motleedsnews.com/transfers/how-much-leeds-will-have-to-pay-for-mo-missanga-as-oxford-united-reject-bids",
-      "source": "MOT Leeds News"
+      "title": "‘Makes no sense’ - Daniel Farke outlines Leeds United’s January transfer blueprint",
+      "url": "https://www.leeds-live.co.uk/sport/leeds-united/makes-no-sense-daniel-farke-35120324",
+      "source": "Leeds Live"
      },
      {
-      "title": "Chelsea ramp up interest in 18-year-old Oxford winger Mo Missanga ahead of potential £1million deal - with Arsenal and Leeds circling too",
-      "url": "https://www.dailymail.com/sport/football/article-16402013/Chelsea-ramp-18-year-old-Oxford-winger-Mo-Missanga-ahead-potential-1million-deal-Arsenal-Leeds-circling-too.html?ns_mchannel=rss&ito=1490&ns_campaign=1490",
-      "source": "Daily Mail"
-     }
-    ]
-   },
-   {
-    "topic": "Transfers",
-    "text": "Leeds United, Manchester United, and Crystal Palace are reportedly in the race to sign Tottenham Hotspur midfielder Conor Gallagher.",
-    "from": [
-     {
-      "title": "Tottenham transfer news: Spurs 'plan to accept' offers for out-of-favour player this January",
-      "url": "https://www.sportsmole.co.uk/football/spurs/transfer-talk/news/spurs-plan-to-accept-offers-for-midfield-outcast-in-january-window_612082.html",
-      "source": "Sports Mole"
-     }
-    ]
-   },
-   {
-    "topic": "Transfers",
-    "text": "Manchester United and Tottenham are reportedly monitoring Celtic attacker Camilo Duran ahead of the January window.",
-    "from": [
-     {
-      "title": "Man Utd, Tottenham 'closely monitoring' Leeds United-linked attacker ahead of January transfer window",
-      "url": "https://www.sportsmole.co.uk/football/celtic/transfer-talk/news/man-utd-tottenham-monitoring-leeds-linked-attacker-ahead-of-january-window_612080.html",
-      "source": "Sports Mole"
+      "title": "Daniel Farke is Leeds United's January bellweather as he lays out transfer thinking",
+      "url": "https://www.leedsunited.com/en/news/daniel-farke-is-leeds-uniteds-january-bellweather-as-he-lays-out-transfer-thinking",
+      "source": "Leeds United (official)"
      }
     ]
    },
    {
     "topic": "Other",
-    "text": "Ilia Gruev shared an emotional message to fans after the victory over Hull City.",
+    "text": "The 27-28 away kit is reported to be inspired by the blue and yellow halved design used in the 97-99 season.",
     "from": [
      {
-      "title": "Leeds player pens emotional message to fans as video emerges after ‘incredible’ Hull scenes",
-      "url": "https://motleedsnews.com/match/ilia-gruev-sends-leeds-united-fans-heartfelt-message-as-video-emerges-after-incredible-hull-scenes",
-      "source": "MOT Leeds News"
+      "title": "Leeds United 27-28 Away Kit Info Leaked",
+      "url": "https://www.footyheadlines.com/0834288306/leeds-united-27-28-away-kit-info-leaked.html",
+      "source": "Footy Headlines"
      }
     ]
    }
   ],
-  "stories": 21
+  "stories": 19
  },
  "league": {
   "season": "2026-27",
@@ -12119,7 +12133,7 @@
    "19": "down",
    "20": "down"
   },
-  "at": 1798713473946,
+  "at": 1798717214453,
   "fixtures": [
    {
     "week": 1,
@@ -14904,7 +14918,7 @@
     "date": "2026-12-30T20:15:00.000Z"
    }
   },
-  "oddsAt": 1798713473946,
+  "oddsAt": 1798717214453,
   "played": {
    "ARS_COV": "2026-08-21T19:00:00.000Z",
    "HUL_MUN": "2026-08-22T11:30:00.000Z",
@@ -15075,7 +15089,17 @@
    "NEW_MCI": "2026-12-26T20:00:00.000Z",
    "COV_CHE": "2026-12-27T14:00:00.000Z",
    "MUN_NFO": "2026-12-27T16:30:00.000Z",
-   "CRY_ARS": "2026-12-27T19:00:00.000Z"
+   "CRY_ARS": "2026-12-27T19:00:00.000Z",
+   "HUL_LEE": "2026-12-29T19:30:00.000Z",
+   "TOT_BHA": "2026-12-29T19:30:00.000Z",
+   "EVE_MCI": "2026-12-29T20:15:00.000Z",
+   "COV_BRE": "2026-12-30T19:30:00.000Z",
+   "CRY_BOU": "2026-12-30T19:30:00.000Z",
+   "FUL_ARS": "2026-12-30T19:30:00.000Z",
+   "MUN_SUN": "2026-12-30T19:30:00.000Z",
+   "NEW_NFO": "2026-12-30T19:30:00.000Z",
+   "AVL_LIV": "2026-12-30T20:15:00.000Z",
+   "IPS_CHE": "2026-12-30T20:15:00.000Z"
   },
   "past": {
    "v": 2,
@@ -16382,7 +16406,17 @@
    "NEW_MCI": "S Attwell",
    "COV_CHE": "F Hallam",
    "MUN_NFO": "A Madley",
-   "CRY_ARS": "P Tierney"
+   "CRY_ARS": "P Tierney",
+   "HUL_LEE": "T Bramall",
+   "TOT_BHA": "J Gillett",
+   "EVE_MCI": "C Kavanagh",
+   "COV_BRE": "J Smith",
+   "CRY_BOU": "A Kitchen",
+   "FUL_ARS": "C Pawson",
+   "MUN_SUN": "S Attwell",
+   "NEW_NFO": "S Hooper",
+   "AVL_LIV": "A Madley",
+   "IPS_CHE": "D England"
   }
  },
  "season": {
@@ -16807,7 +16841,7 @@
     "r": "L"
    }
   ],
-  "at": 1798713473946
+  "at": 1798717214453
  },
  "rivalsFixed": true,
  "verdicts": [],
@@ -16919,6 +16953,11 @@
  },
  "reader": 3,
  "lessons": [
+  {
+   "title": "Deeney raves about 'exceptional' Leeds star in TOTW inclusion after Hull thrashing",
+   "topic": "Players",
+   "by": "ai"
+  },
   {
    "title": "‘Daniel Farke will love underrated Leeds United hero - he’s been so important in recent weeks’",
    "topic": "Players",
@@ -17455,7 +17494,7 @@
     "uk": true
    },
    "S_vVnRKZCWI": {
-    "at": 1798641619288,
+    "at": 1798717214453,
     "ok": true,
     "embed": true,
     "secs": 1986,
@@ -17722,6 +17761,6 @@
    "Ipswich": "UCjNwxJec96lMWgCXjEDhXgQ",
    "Hull": "UC8MRV5E-Bi5qWomGjOF0ZQg"
   },
-  "at": 1798713473946
+  "at": 1798717214453
  }
 }
