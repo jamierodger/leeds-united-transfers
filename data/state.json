@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T19:40:19.898Z",
+ "updated": "2026-12-31T20:40:20.953Z",
  "reports": [
   {
    "title": "Premier League transfer news: What every club plans to do in 2027 January window",
@@ -8107,6 +8107,18 @@
    "opinion": false,
    "players": [],
    "ai": 1
+  },
+  {
+   "title": "Leeds are marching on to Europe, Newcastle still searching for home comforts.. and the Man United circus just keeps on rolling: Premier League New Year report cards",
+   "url": "https://www.dailymail.com/sport/football/article-16403589/Leeds-Europe-Newcastle-Man-United-circus-Premier-League-New-Year-report-cards.html?ns_mchannel=rss&ito=1490&ns_campaign=1490",
+   "source": "Daily Mail",
+   "date": "2026-12-31T20:02:56.000Z",
+   "category": "Premier League",
+   "origin": "Daily Mail",
+   "kind": "report",
+   "opinion": false,
+   "players": [],
+   "ai": 1
   }
  ],
  "players": {
@@ -9206,7 +9218,7 @@
    "auto": true,
    "status": "ok",
    "count": 3,
-   "lastOk": "2026-12-31T19:40:19.898Z",
+   "lastOk": "2026-12-31T20:40:20.953Z",
    "rating": 1,
    "change": 0,
    "judged": 0,
@@ -9221,7 +9233,7 @@
    "auto": true,
    "status": "ok",
    "count": 19,
-   "lastOk": "2026-12-31T19:40:19.898Z",
+   "lastOk": "2026-12-31T20:40:20.953Z",
    "rating": 0.85,
    "change": 0,
    "judged": 0,
@@ -9236,7 +9248,7 @@
    "auto": true,
    "status": "ok",
    "count": 15,
-   "lastOk": "2026-12-31T19:40:19.898Z",
+   "lastOk": "2026-12-31T20:40:20.953Z",
    "rating": 0.75,
    "change": 0,
    "judged": 0,
@@ -9251,7 +9263,7 @@
    "auto": true,
    "status": "ok",
    "count": 10,
-   "lastOk": "2026-12-31T19:40:19.898Z",
+   "lastOk": "2026-12-31T20:40:20.953Z",
    "rating": 0.5,
    "change": 0,
    "judged": 0,
@@ -9266,7 +9278,7 @@
    "auto": true,
    "status": "ok",
    "count": 75,
-   "lastOk": "2026-12-31T19:40:19.898Z",
+   "lastOk": "2026-12-31T20:40:20.953Z",
    "rating": 0.25555555555555554,
    "change": -4,
    "judged": 0,
@@ -9283,8 +9295,8 @@
    "reliability": 0.35,
    "auto": true,
    "status": "ok",
-   "count": 171,
-   "lastOk": "2026-12-31T19:40:19.898Z",
+   "count": 162,
+   "lastOk": "2026-12-31T20:40:20.953Z",
    "rating": 0.35,
    "change": 0,
    "judged": 0,
@@ -9299,7 +9311,7 @@
    "auto": true,
    "status": "ok",
    "count": 20,
-   "lastOk": "2026-12-31T19:40:19.898Z",
+   "lastOk": "2026-12-31T20:40:20.953Z",
    "rating": 0.9,
    "change": 0,
    "judged": 0,
@@ -9314,7 +9326,7 @@
    "auto": true,
    "status": "ok",
    "count": 5,
-   "lastOk": "2026-12-31T19:40:19.898Z",
+   "lastOk": "2026-12-31T20:40:20.953Z",
    "rating": 0.88,
    "change": 0,
    "judged": 0,
@@ -9329,7 +9341,7 @@
    "auto": true,
    "status": "ok",
    "count": 20,
-   "lastOk": "2026-12-31T19:40:19.898Z",
+   "lastOk": "2026-12-31T20:40:20.953Z",
    "rating": 0.85,
    "change": 0,
    "judged": 0,
@@ -9344,7 +9356,7 @@
    "auto": true,
    "status": "ok",
    "count": 25,
-   "lastOk": "2026-12-31T19:40:19.898Z",
+   "lastOk": "2026-12-31T20:40:20.953Z",
    "rating": 0.6,
    "change": 0,
    "judged": 0,
@@ -9359,7 +9371,7 @@
    "auto": true,
    "status": "ok",
    "count": 100,
-   "lastOk": "2026-12-31T19:40:19.898Z",
+   "lastOk": "2026-12-31T20:40:20.953Z",
    "rating": 0.9,
    "change": 0,
    "judged": 0,
@@ -9374,7 +9386,7 @@
    "auto": true,
    "status": "ok",
    "count": 3,
-   "lastOk": "2026-12-31T19:40:19.898Z",
+   "lastOk": "2026-12-31T20:40:20.953Z",
    "rating": 0.85,
    "change": 0,
    "judged": 0,
@@ -9389,7 +9401,7 @@
    "auto": true,
    "status": "ok",
    "count": 25,
-   "lastOk": "2026-12-31T19:40:19.898Z",
+   "lastOk": "2026-12-31T20:40:20.953Z",
    "rating": 0.9,
    "change": 0,
    "judged": 0,
@@ -9404,7 +9416,7 @@
    "auto": true,
    "status": "ok",
    "count": 10,
-   "lastOk": "2026-12-31T19:40:19.898Z",
+   "lastOk": "2026-12-31T20:40:20.953Z",
    "rating": 0.7,
    "change": 0,
    "judged": 0,
@@ -9419,7 +9431,7 @@
    "auto": true,
    "status": "ok",
    "count": 10,
-   "lastOk": "2026-12-31T19:40:19.898Z",
+   "lastOk": "2026-12-31T20:40:20.953Z",
    "rating": 0.8,
    "change": 0,
    "judged": 0,
@@ -9434,7 +9446,7 @@
    "auto": true,
    "status": "ok",
    "count": 100,
-   "lastOk": "2026-12-31T19:40:19.898Z",
+   "lastOk": "2026-12-31T20:40:20.953Z",
    "rating": 0.55,
    "change": 0,
    "judged": 0,
@@ -9449,7 +9461,7 @@
    "auto": true,
    "status": "ok",
    "count": 50,
-   "lastOk": "2026-12-31T19:40:19.898Z",
+   "lastOk": "2026-12-31T20:40:20.953Z",
    "rating": 0.6,
    "change": 0,
    "judged": 0,
@@ -9464,7 +9476,7 @@
    "auto": true,
    "status": "ok",
    "count": 4,
-   "lastOk": "2026-12-31T19:40:19.898Z",
+   "lastOk": "2026-12-31T20:40:20.953Z",
    "rating": 0.75,
    "change": 0,
    "judged": 0,
@@ -11359,7 +11371,7 @@
     "tbc": false
    }
   ],
-  "fixturesAt": 1798746019898,
+  "fixturesAt": 1798749620953,
   "lastMatch": 1798579942783,
   "next": "2027-01-01T20:00:00.000ZEverton",
   "squad": [
@@ -12652,7 +12664,7 @@
    "19": "down",
    "20": "down"
   },
-  "at": 1798746019898,
+  "at": 1798749620953,
   "fixtures": [
    {
     "week": 1,
@@ -15437,7 +15449,7 @@
     "date": "2026-12-30T20:15:00.000Z"
    }
   },
-  "oddsAt": 1798746019898,
+  "oddsAt": 1798749620953,
   "played": {
    "ARS_COV": "2026-08-21T19:00:00.000Z",
    "HUL_MUN": "2026-08-22T11:30:00.000Z",
@@ -17360,7 +17372,7 @@
     "r": "L"
    }
   ],
-  "at": 1798746019898
+  "at": 1798749620953
  },
  "rivalsFixed": true,
  "verdicts": [],
@@ -17799,7 +17811,7 @@
     "tried": {
      "sky": 1798579942783,
      "nbc": 1798584139471,
-     "them": 1798735231400
+     "them": 1798749620953
     },
     "bbc": "https://www.bbc.co.uk/sport/football/videos/ck879wwwl4gpo"
    }
@@ -18290,6 +18302,6 @@
    "Ipswich": "UCjNwxJec96lMWgCXjEDhXgQ",
    "Hull": "UC8MRV5E-Bi5qWomGjOF0ZQg"
   },
-  "at": 1798746019898
+  "at": 1798749620953
  }
 }

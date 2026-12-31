@@ -651,7 +651,7 @@
   }
  ],
  "moves": [],
- "updated": "2026-12-31T19:40:19.898Z",
+ "updated": "2026-12-31T20:40:20.953Z",
  "seeded": false,
  "players": [
   {
@@ -685,7 +685,7 @@
      "Repeated on 4 days over 11 days"
     ]
    },
-   "heat": 1.33,
+   "heat": 1.32,
    "trend": "hotter",
    "days": [
     0,
@@ -771,7 +771,7 @@
      "Repeated on 5 days over 9 days"
     ]
    },
-   "heat": 0.86,
+   "heat": 0.85,
    "trend": "colder",
    "days": [
     1,
@@ -871,7 +871,7 @@
      "2 original sources, strongest: TEAMtalk"
     ]
    },
-   "heat": 0.73,
+   "heat": 0.72,
    "trend": "hotter",
    "days": [
     0,
@@ -950,7 +950,7 @@
      "Repeated on 4 days over 30 days"
     ]
    },
-   "heat": 0.72,
+   "heat": 0.71,
    "trend": "hotter",
    "days": [
     0,
@@ -1000,63 +1000,6 @@
      "source": "Sports Mole",
      "origin": "Sports Mole",
      "date": "2026-11-30T12:00:00.000Z"
-    }
-   ]
-  },
-  {
-   "id": "mo-missanga",
-   "name": "Mo Missanga",
-   "done": null,
-   "dir": "in",
-   "no": null,
-   "clubs": [
-    "Oxford United"
-   ],
-   "age": null,
-   "nat": null,
-   "pos": null,
-   "stats": null,
-   "wiki": null,
-   "verified": false,
-   "stage": "Interest",
-   "firm": [
-    "Oxford United"
-   ],
-   "cred": {
-    "score": 35,
-    "label": "Rumour",
-    "why": [
-     "1 original source, strongest: Daily Mail"
-    ]
-   },
-   "heat": 0.7,
-   "trend": "new",
-   "days": [
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    1,
-    0
-   ],
-   "first": "2026-12-30T17:00:00.000Z",
-   "last": "2026-12-30T17:00:00.000Z",
-   "reports": [
-    {
-     "title": "English club set price for 'very clinical' forward Leeds want - report",
-     "url": "https://motleedsnews.com/transfers/how-much-leeds-will-have-to-pay-for-mo-missanga-as-oxford-united-reject-bids",
-     "source": "MOT Leeds News",
-     "origin": "Daily Mail",
-     "date": "2026-12-30T17:00:00.000Z",
-     "note": "This is about Mo Missanga"
     }
    ]
   },
@@ -1130,6 +1073,63 @@
    ]
   },
   {
+   "id": "mo-missanga",
+   "name": "Mo Missanga",
+   "done": null,
+   "dir": "in",
+   "no": null,
+   "clubs": [
+    "Oxford United"
+   ],
+   "age": null,
+   "nat": null,
+   "pos": null,
+   "stats": null,
+   "wiki": null,
+   "verified": false,
+   "stage": "Interest",
+   "firm": [
+    "Oxford United"
+   ],
+   "cred": {
+    "score": 35,
+    "label": "Rumour",
+    "why": [
+     "1 original source, strongest: Daily Mail"
+    ]
+   },
+   "heat": 0.69,
+   "trend": "new",
+   "days": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    0
+   ],
+   "first": "2026-12-30T17:00:00.000Z",
+   "last": "2026-12-30T17:00:00.000Z",
+   "reports": [
+    {
+     "title": "English club set price for 'very clinical' forward Leeds want - report",
+     "url": "https://motleedsnews.com/transfers/how-much-leeds-will-have-to-pay-for-mo-missanga-as-oxford-united-reject-bids",
+     "source": "MOT Leeds News",
+     "origin": "Daily Mail",
+     "date": "2026-12-30T17:00:00.000Z",
+     "note": "This is about Mo Missanga"
+    }
+   ]
+  },
+  {
    "id": "mateo-joseph",
    "name": "Mateo Joseph",
    "done": null,
@@ -1160,7 +1160,7 @@
      "Someone involved has denied or played it down"
     ]
    },
-   "heat": 0.62,
+   "heat": 0.61,
    "trend": "hotter",
    "days": [
     0,
@@ -1299,7 +1299,7 @@
      "Only opinion or pundit talk, so scored low"
     ]
    },
-   "heat": 0.52,
+   "heat": 0.51,
    "trend": "steady",
    "days": [
     0,
@@ -1378,7 +1378,7 @@
      "1 original source, strongest: Sports Mole"
     ]
    },
-   "heat": 0.49,
+   "heat": 0.48,
    "trend": "new",
    "days": [
     0,
@@ -2383,6 +2383,14 @@
   }
  ],
  "news": [
+  {
+   "title": "Leeds are marching on to Europe, Newcastle still searching for home comforts.. and the Man United circus just keeps on rolling: Premier League New Year report cards",
+   "url": "https://www.dailymail.com/sport/football/article-16403589/Leeds-Europe-Newcastle-Man-United-circus-Premier-League-New-Year-report-cards.html?ns_mchannel=rss&ito=1490&ns_campaign=1490",
+   "source": "Daily Mail",
+   "origin": "Daily Mail",
+   "date": "2026-12-31T20:02:56.000Z",
+   "category": "Premier League"
+  },
   {
    "title": "Leeds United news: Daniel Farke signs new Elland Road deal with contract length revealed",
    "url": "https://www.sportsmole.co.uk/football/leeds-united/news/how-long-farke-contract-length-revealed-following-leeds-annoucement_612246.html",
@@ -3590,14 +3598,6 @@
    "category": "Injuries and team news"
   },
   {
-   "title": "Is Hull City vs Leeds United on TV? Coverage details and kick-off time of Premier League ‘first’",
-   "url": "https://www.yorkshireeveningpost.co.uk/sport/football/leeds-united/leeds-united-hull-city-sky-sports-mkm-stadium-premier-league-9529189",
-   "source": "Yorkshire Evening Post",
-   "origin": "Yorkshire Evening Post",
-   "date": "2026-12-29T07:00:06.000Z",
-   "category": "Matches"
-  },
-  {
    "title": "Leeds United 27-28 Home Kit Info Leaked",
    "url": "https://www.footyheadlines.com/1041303232/leeds-united-27-28-home-kit-info-leaked.html",
    "source": "Footy Headlines",
@@ -3632,7 +3632,7 @@
    "auto": true,
    "status": "ok",
    "count": 3,
-   "lastOk": "2026-12-31T19:40:19.898Z",
+   "lastOk": "2026-12-31T20:40:20.953Z",
    "rating": 1,
    "change": 0,
    "judged": 0,
@@ -3647,7 +3647,7 @@
    "auto": true,
    "status": "ok",
    "count": 19,
-   "lastOk": "2026-12-31T19:40:19.898Z",
+   "lastOk": "2026-12-31T20:40:20.953Z",
    "rating": 0.85,
    "change": 0,
    "judged": 0,
@@ -3662,7 +3662,7 @@
    "auto": true,
    "status": "ok",
    "count": 15,
-   "lastOk": "2026-12-31T19:40:19.898Z",
+   "lastOk": "2026-12-31T20:40:20.953Z",
    "rating": 0.75,
    "change": 0,
    "judged": 0,
@@ -3677,7 +3677,7 @@
    "auto": true,
    "status": "ok",
    "count": 10,
-   "lastOk": "2026-12-31T19:40:19.898Z",
+   "lastOk": "2026-12-31T20:40:20.953Z",
    "rating": 0.5,
    "change": 0,
    "judged": 0,
@@ -3692,7 +3692,7 @@
    "auto": true,
    "status": "ok",
    "count": 75,
-   "lastOk": "2026-12-31T19:40:19.898Z",
+   "lastOk": "2026-12-31T20:40:20.953Z",
    "rating": 0.25555555555555554,
    "change": -4,
    "judged": 0,
@@ -3709,8 +3709,8 @@
    "reliability": 0.35,
    "auto": true,
    "status": "ok",
-   "count": 171,
-   "lastOk": "2026-12-31T19:40:19.898Z",
+   "count": 162,
+   "lastOk": "2026-12-31T20:40:20.953Z",
    "rating": 0.35,
    "change": 0,
    "judged": 0,
@@ -3725,7 +3725,7 @@
    "auto": true,
    "status": "ok",
    "count": 20,
-   "lastOk": "2026-12-31T19:40:19.898Z",
+   "lastOk": "2026-12-31T20:40:20.953Z",
    "rating": 0.9,
    "change": 0,
    "judged": 0,
@@ -3740,7 +3740,7 @@
    "auto": true,
    "status": "ok",
    "count": 5,
-   "lastOk": "2026-12-31T19:40:19.898Z",
+   "lastOk": "2026-12-31T20:40:20.953Z",
    "rating": 0.88,
    "change": 0,
    "judged": 0,
@@ -3755,7 +3755,7 @@
    "auto": true,
    "status": "ok",
    "count": 20,
-   "lastOk": "2026-12-31T19:40:19.898Z",
+   "lastOk": "2026-12-31T20:40:20.953Z",
    "rating": 0.85,
    "change": 0,
    "judged": 0,
@@ -3770,7 +3770,7 @@
    "auto": true,
    "status": "ok",
    "count": 25,
-   "lastOk": "2026-12-31T19:40:19.898Z",
+   "lastOk": "2026-12-31T20:40:20.953Z",
    "rating": 0.6,
    "change": 0,
    "judged": 0,
@@ -3785,7 +3785,7 @@
    "auto": true,
    "status": "ok",
    "count": 100,
-   "lastOk": "2026-12-31T19:40:19.898Z",
+   "lastOk": "2026-12-31T20:40:20.953Z",
    "rating": 0.9,
    "change": 0,
    "judged": 0,
@@ -3800,7 +3800,7 @@
    "auto": true,
    "status": "ok",
    "count": 3,
-   "lastOk": "2026-12-31T19:40:19.898Z",
+   "lastOk": "2026-12-31T20:40:20.953Z",
    "rating": 0.85,
    "change": 0,
    "judged": 0,
@@ -3815,7 +3815,7 @@
    "auto": true,
    "status": "ok",
    "count": 25,
-   "lastOk": "2026-12-31T19:40:19.898Z",
+   "lastOk": "2026-12-31T20:40:20.953Z",
    "rating": 0.9,
    "change": 0,
    "judged": 0,
@@ -3830,7 +3830,7 @@
    "auto": true,
    "status": "ok",
    "count": 10,
-   "lastOk": "2026-12-31T19:40:19.898Z",
+   "lastOk": "2026-12-31T20:40:20.953Z",
    "rating": 0.7,
    "change": 0,
    "judged": 0,
@@ -3845,7 +3845,7 @@
    "auto": true,
    "status": "ok",
    "count": 10,
-   "lastOk": "2026-12-31T19:40:19.898Z",
+   "lastOk": "2026-12-31T20:40:20.953Z",
    "rating": 0.8,
    "change": 0,
    "judged": 0,
@@ -3860,7 +3860,7 @@
    "auto": true,
    "status": "ok",
    "count": 100,
-   "lastOk": "2026-12-31T19:40:19.898Z",
+   "lastOk": "2026-12-31T20:40:20.953Z",
    "rating": 0.55,
    "change": 0,
    "judged": 0,
@@ -3875,7 +3875,7 @@
    "auto": true,
    "status": "ok",
    "count": 50,
-   "lastOk": "2026-12-31T19:40:19.898Z",
+   "lastOk": "2026-12-31T20:40:20.953Z",
    "rating": 0.6,
    "change": 0,
    "judged": 0,
@@ -3890,7 +3890,7 @@
    "auto": true,
    "status": "ok",
    "count": 4,
-   "lastOk": "2026-12-31T19:40:19.898Z",
+   "lastOk": "2026-12-31T20:40:20.953Z",
    "rating": 0.75,
    "change": 0,
    "judged": 0,
@@ -4300,7 +4300,7 @@
     }
    ]
   },
-  "checked": "2026-12-31T19:40:19.898Z",
+  "checked": "2026-12-31T20:40:20.953Z",
   "tvAt": "2026-12-31T17:40:15.059Z",
   "officials": {
    "referee": "Farai Hallam",
@@ -5454,7 +5454,7 @@
     ]
    }
   ],
-  "at": "2026-12-31T19:40:19.898Z",
+  "at": "2026-12-31T20:40:20.953Z",
   "week": {
    "no": 19,
    "matches": [
@@ -6071,7 +6071,7 @@
     "until": "8 January 2027"
    }
   ],
-  "at": "2026-12-31T19:40:19.898Z"
+  "at": "2026-12-31T20:40:20.953Z"
  },
  "window": {
   "name": "January 2027",
