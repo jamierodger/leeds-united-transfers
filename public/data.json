@@ -651,7 +651,7 @@
   }
  ],
  "moves": [],
- "updated": "2026-12-31T11:40:14.453Z",
+ "updated": "2026-12-31T12:40:19.864Z",
  "seeded": false,
  "players": [
   {
@@ -687,15 +687,15 @@
      "Repeated on 5 days over 9 days"
     ]
    },
-   "heat": 0.93,
+   "heat": 0.92,
    "trend": "colder",
    "days": [
     0,
     1,
     0,
     1,
-    0,
-    2,
+    1,
+    1,
     0,
     0,
     1,
@@ -754,90 +754,6 @@
      "origin": "MOT Leeds News",
      "date": "2026-12-18T17:00:00.000Z",
      "kind": "opinion"
-    }
-   ]
-  },
-  {
-   "id": "camilo-duran",
-   "name": "Camilo Durán",
-   "done": null,
-   "dir": "in",
-   "no": null,
-   "clubs": [
-    "Celtic"
-   ],
-   "age": 24,
-   "nat": "Colombian",
-   "pos": "forward",
-   "stats": {
-    "club": "Celtic",
-    "apps": 20,
-    "goals": 15
-   },
-   "wiki": "https://en.wikipedia.org/wiki/Camilo_Dur%C3%A1n",
-   "verified": true,
-   "stage": "Interest",
-   "firm": [
-    "Celtic"
-   ],
-   "cred": {
-    "score": 62,
-    "label": "Credible",
-    "why": [
-     "3 original sources, strongest: Daily Mail",
-     "Repeated on 4 days over 30 days"
-    ]
-   },
-   "heat": 0.78,
-   "trend": "hotter",
-   "days": [
-    0,
-    0,
-    0,
-    0,
-    1,
-    0,
-    0,
-    1,
-    0,
-    0,
-    0,
-    0,
-    1,
-    0
-   ],
-   "first": "2026-11-30T12:00:00.000Z",
-   "last": "2026-12-30T11:13:54.000Z",
-   "reports": [
-    {
-     "title": "Man Utd, Tottenham 'closely monitoring' Leeds United-linked attacker ahead of January transfer window",
-     "url": "https://www.sportsmole.co.uk/football/celtic/transfer-talk/news/man-utd-tottenham-monitoring-leeds-linked-attacker-ahead-of-january-window_612080.html",
-     "source": "Sports Mole",
-     "origin": "Sports Mole",
-     "date": "2026-12-30T11:13:54.000Z",
-     "note": "This is about Camilo Durán"
-    },
-    {
-     "title": "‘Decisive’ conditions for Leeds to seal record-breaking deal for £30m striker - report",
-     "url": "https://motleedsnews.com/transfers/what-could-be-decisive-for-leeds-to-seal-record-breaking-camilo-duran-transfer-from-celtic",
-     "source": "MOT Leeds News",
-     "origin": "MOT Leeds News",
-     "date": "2026-12-25T10:00:00.000Z",
-     "note": "This is about Camilo Durán"
-    },
-    {
-     "title": "Leeds may now be tempted to sign summer targets they've already identified in January - report",
-     "url": "https://motleedsnews.com/transfers/leeds-may-want-to-trigger-early-bilal-el-khannouss-or-camilo-duran-transfer-for-special-feat",
-     "source": "MOT Leeds News",
-     "origin": "Daily Mail",
-     "date": "2026-12-21T12:00:00.000Z"
-    },
-    {
-     "title": "‘Finished’ £25m Elland Road player could leave in January",
-     "url": "https://www.sportsmole.co.uk/football/leeds-united/transfer-talk/news/finished-elland-roads-gbp25m-leeds-star-could-leave-in-january_610196.html",
-     "source": "Sports Mole",
-     "origin": "Sports Mole",
-     "date": "2026-11-30T12:00:00.000Z"
     }
    ]
   },
@@ -920,6 +836,90 @@
    ]
   },
   {
+   "id": "camilo-duran",
+   "name": "Camilo Durán",
+   "done": null,
+   "dir": "in",
+   "no": null,
+   "clubs": [
+    "Celtic"
+   ],
+   "age": 24,
+   "nat": "Colombian",
+   "pos": "forward",
+   "stats": {
+    "club": "Celtic",
+    "apps": 20,
+    "goals": 15
+   },
+   "wiki": "https://en.wikipedia.org/wiki/Camilo_Dur%C3%A1n",
+   "verified": true,
+   "stage": "Interest",
+   "firm": [
+    "Celtic"
+   ],
+   "cred": {
+    "score": 62,
+    "label": "Credible",
+    "why": [
+     "3 original sources, strongest: Daily Mail",
+     "Repeated on 4 days over 30 days"
+    ]
+   },
+   "heat": 0.77,
+   "trend": "hotter",
+   "days": [
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    0,
+    1,
+    0
+   ],
+   "first": "2026-11-30T12:00:00.000Z",
+   "last": "2026-12-30T11:13:54.000Z",
+   "reports": [
+    {
+     "title": "Man Utd, Tottenham 'closely monitoring' Leeds United-linked attacker ahead of January transfer window",
+     "url": "https://www.sportsmole.co.uk/football/celtic/transfer-talk/news/man-utd-tottenham-monitoring-leeds-linked-attacker-ahead-of-january-window_612080.html",
+     "source": "Sports Mole",
+     "origin": "Sports Mole",
+     "date": "2026-12-30T11:13:54.000Z",
+     "note": "This is about Camilo Durán"
+    },
+    {
+     "title": "‘Decisive’ conditions for Leeds to seal record-breaking deal for £30m striker - report",
+     "url": "https://motleedsnews.com/transfers/what-could-be-decisive-for-leeds-to-seal-record-breaking-camilo-duran-transfer-from-celtic",
+     "source": "MOT Leeds News",
+     "origin": "MOT Leeds News",
+     "date": "2026-12-25T10:00:00.000Z",
+     "note": "This is about Camilo Durán"
+    },
+    {
+     "title": "Leeds may now be tempted to sign summer targets they've already identified in January - report",
+     "url": "https://motleedsnews.com/transfers/leeds-may-want-to-trigger-early-bilal-el-khannouss-or-camilo-duran-transfer-for-special-feat",
+     "source": "MOT Leeds News",
+     "origin": "Daily Mail",
+     "date": "2026-12-21T12:00:00.000Z"
+    },
+    {
+     "title": "‘Finished’ £25m Elland Road player could leave in January",
+     "url": "https://www.sportsmole.co.uk/football/leeds-united/transfer-talk/news/finished-elland-roads-gbp25m-leeds-star-could-leave-in-january_610196.html",
+     "source": "Sports Mole",
+     "origin": "Sports Mole",
+     "date": "2026-11-30T12:00:00.000Z"
+    }
+   ]
+  },
+  {
    "id": "mo-missanga",
    "name": "Mo Missanga",
    "done": null,
@@ -945,7 +945,7 @@
      "1 original source, strongest: Daily Mail"
     ]
    },
-   "heat": 0.76,
+   "heat": 0.75,
    "trend": "new",
    "days": [
     0,
@@ -1006,7 +1006,7 @@
      "2 original sources, strongest: Leicestershire Live"
     ]
    },
-   "heat": 0.75,
+   "heat": 0.74,
    "trend": "colder",
    "days": [
     0,
@@ -1144,7 +1144,7 @@
      "Only opinion or pundit talk, so scored low"
     ]
    },
-   "heat": 0.56,
+   "heat": 0.55,
    "trend": "steady",
    "days": [
     0,
@@ -1223,7 +1223,7 @@
      "1 original source, strongest: Sports Mole"
     ]
    },
-   "heat": 0.53,
+   "heat": 0.52,
    "trend": "new",
    "days": [
     0,
@@ -1281,7 +1281,7 @@
      "The Athletic reports no plan for this to happen"
     ]
    },
-   "heat": 0.5,
+   "heat": 0.49,
    "trend": "colder",
    "days": [
     0,
@@ -1346,12 +1346,12 @@
    "heat": 0.32,
    "trend": "colder",
    "days": [
-    0,
     1,
     0,
     0,
-    1,
-    1,
+    0,
+    2,
+    0,
     0,
     0,
     0,
@@ -1566,8 +1566,8 @@
     0,
     0,
     0,
-    1,
-    1,
+    2,
+    0,
     0,
     1,
     0,
@@ -1757,7 +1757,7 @@
      "1 original source, strongest: NUFC Blog"
     ]
    },
-   "heat": 0.13,
+   "heat": 0.12,
    "trend": "colder",
    "days": [
     0,
@@ -1817,7 +1817,7 @@
      "1 original source, strongest: NUFC Blog"
     ]
    },
-   "heat": 0.13,
+   "heat": 0.12,
    "trend": "colder",
    "days": [
     0,
@@ -1844,69 +1844,6 @@
      "source": "NUFC Blog",
      "origin": "NUFC Blog",
      "date": "2026-12-24T09:00:00.000Z"
-    }
-   ]
-  },
-  {
-   "id": "georginio-rutter",
-   "name": "Georginio Rutter",
-   "done": null,
-   "dir": "in",
-   "no": null,
-   "clubs": [
-    "Brighton & Hove Albion"
-   ],
-   "age": 24,
-   "nat": "French",
-   "pos": "striker, attacking midfielder",
-   "stats": {
-    "club": "Brighton & Hove Albion",
-    "apps": 74,
-    "goals": 8
-   },
-   "wiki": "https://en.wikipedia.org/wiki/Georginio_Rutter",
-   "verified": true,
-   "stage": "Interest",
-   "firm": [
-    "Brighton & Hove Albion"
-   ],
-   "cred": {
-    "score": 16,
-    "label": "Long shot",
-    "why": [
-     "1 original source, strongest: Sky Sports",
-     "Only opinion or pundit talk, so scored low"
-    ]
-   },
-   "heat": 0.11,
-   "trend": "colder",
-   "days": [
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    1,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0
-   ],
-   "first": "2026-12-23T17:00:00.000Z",
-   "last": "2026-12-23T17:00:00.000Z",
-   "reports": [
-    {
-     "title": "Verdict: Transfer update has given Leeds fans more hope that ‘special’ ace will return in 2027",
-     "url": "https://motleedsnews.com/transfers/why-leeds-united-fans-may-have-been-given-more-hope-for-georginio-rutter-return-in-2027",
-     "source": "MOT Leeds News",
-     "origin": "Sky Sports",
-     "date": "2026-12-23T17:00:00.000Z",
-     "note": "This is about Georginio Rutter",
-     "kind": "opinion"
     }
    ]
   },
@@ -1983,6 +1920,69 @@
      "source": "Sports Mole",
      "origin": "Football Insider",
      "date": "2026-09-29T12:00:00.000Z"
+    }
+   ]
+  },
+  {
+   "id": "georginio-rutter",
+   "name": "Georginio Rutter",
+   "done": null,
+   "dir": "in",
+   "no": null,
+   "clubs": [
+    "Brighton & Hove Albion"
+   ],
+   "age": 24,
+   "nat": "French",
+   "pos": "striker, attacking midfielder",
+   "stats": {
+    "club": "Brighton & Hove Albion",
+    "apps": 74,
+    "goals": 8
+   },
+   "wiki": "https://en.wikipedia.org/wiki/Georginio_Rutter",
+   "verified": true,
+   "stage": "Interest",
+   "firm": [
+    "Brighton & Hove Albion"
+   ],
+   "cred": {
+    "score": 16,
+    "label": "Long shot",
+    "why": [
+     "1 original source, strongest: Sky Sports",
+     "Only opinion or pundit talk, so scored low"
+    ]
+   },
+   "heat": 0.1,
+   "trend": "colder",
+   "days": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "first": "2026-12-23T17:00:00.000Z",
+   "last": "2026-12-23T17:00:00.000Z",
+   "reports": [
+    {
+     "title": "Verdict: Transfer update has given Leeds fans more hope that ‘special’ ace will return in 2027",
+     "url": "https://motleedsnews.com/transfers/why-leeds-united-fans-may-have-been-given-more-hope-for-georginio-rutter-return-in-2027",
+     "source": "MOT Leeds News",
+     "origin": "Sky Sports",
+     "date": "2026-12-23T17:00:00.000Z",
+     "note": "This is about Georginio Rutter",
+     "kind": "opinion"
     }
    ]
   },
@@ -2085,8 +2085,8 @@
     0,
     0,
     0,
-    0,
     1,
+    0,
     0,
     0,
     0,
@@ -2266,8 +2266,8 @@
    "heat": 0.02,
    "trend": "quiet",
    "days": [
-    1,
-    1,
+    2,
+    0,
     0,
     0,
     0,
@@ -2365,6 +2365,30 @@
   }
  ],
  "news": [
+  {
+   "title": "Leeds man responds to Barcelona rumours – Spain return would be welcomed",
+   "url": "https://sportwitness.co.uk/leeds-man-responds-to-barcelona-rumours-spain-return-would-be-welcomed/",
+   "source": "Sport Witness",
+   "origin": "Sport Witness",
+   "date": "2026-12-31T12:34:07.000Z",
+   "category": "Other club news"
+  },
+  {
+   "title": "Matchday programmes on sale for Everton clash",
+   "url": "https://www.leedsunited.com/en/news/matchday-programmes-on-sale-for-everton-clash",
+   "source": "Leeds United (official)",
+   "origin": "Leeds United (official)",
+   "date": "2026-12-31T12:00:00.000Z",
+   "category": "Fans and community"
+  },
+  {
+   "title": "Supporter information for New Years Day Everton fixture",
+   "url": "https://www.leedsunited.com/en/news/supporter-information-for-new-years-day-everton-fixture",
+   "source": "Leeds United (official)",
+   "origin": "Leeds United (official)",
+   "date": "2026-12-31T12:00:00.000Z",
+   "category": "Fans and community"
+  },
   {
    "title": "Leeds United 27-28 Away Kit Info Leaked",
    "url": "https://www.footyheadlines.com/0834288306/leeds-united-27-28-away-kit-info-leaked.html",
@@ -3543,33 +3567,6 @@
    "category": "Injuries and team news"
   },
   {
-   "title": "‘Done more to help’ - Sean Longstaff’s message to Leeds United squad after Ilia Gruev own goal",
-   "url": "https://www.leeds-live.co.uk/sport/leeds-united/done-more-help-sean-longstaffs-35110486",
-   "source": "Leeds Live",
-   "origin": "Leeds Live",
-   "date": "2026-12-28T10:33:55.000Z",
-   "category": "Players"
-  },
-  {
-   "title": "Hull City & Leeds United early injury & team news as blows leave 11 out and 3 doubtful but star now back",
-   "url": "https://www.yorkshireeveningpost.co.uk/sport/football/leeds-united/leeds-united-hull-city-gabi-gudmundsson-anton-stach-ethan-ampadu-noah-okafor-oli-mcburnie-9528641",
-   "source": "Yorkshire Evening Post",
-   "origin": "Yorkshire Evening Post",
-   "date": "2026-12-28T10:00:00.000Z",
-   "category": "Injuries and team news"
-  },
-  {
-   "title": "Leeds United transfer news: Jaka Bijol stance 'revealed' amid Man Utd links",
-   "url": "https://www.sportsmole.co.uk/football/leeds-united/transfer-talk/news/enormous-bid-leeds-reveal-bijol-stance-amid-man-utd-links_611946.html",
-   "source": "Sports Mole",
-   "origin": "Sports Mole",
-   "date": "2026-12-28T09:42:31.000Z",
-   "category": "Transfer talk",
-   "who": [
-    "jaka-bijol"
-   ]
-  },
-  {
    "title": "Leeds United 27-28 Home Kit Info Leaked",
    "url": "https://www.footyheadlines.com/1041303232/leeds-united-27-28-home-kit-info-leaked.html",
    "source": "Footy Headlines",
@@ -3603,8 +3600,8 @@
    "reliability": 1,
    "auto": true,
    "status": "ok",
-   "count": 3,
-   "lastOk": "2026-12-31T11:40:14.453Z",
+   "count": 5,
+   "lastOk": "2026-12-31T12:40:19.864Z",
    "rating": 1,
    "change": 0,
    "judged": 0,
@@ -3619,7 +3616,7 @@
    "auto": true,
    "status": "ok",
    "count": 19,
-   "lastOk": "2026-12-31T11:40:14.453Z",
+   "lastOk": "2026-12-31T12:40:19.864Z",
    "rating": 0.85,
    "change": 0,
    "judged": 0,
@@ -3634,7 +3631,7 @@
    "auto": true,
    "status": "ok",
    "count": 15,
-   "lastOk": "2026-12-31T11:40:14.453Z",
+   "lastOk": "2026-12-31T12:40:19.864Z",
    "rating": 0.75,
    "change": 0,
    "judged": 0,
@@ -3649,7 +3646,7 @@
    "auto": true,
    "status": "ok",
    "count": 10,
-   "lastOk": "2026-12-31T11:40:14.453Z",
+   "lastOk": "2026-12-31T12:40:19.864Z",
    "rating": 0.5,
    "change": 0,
    "judged": 0,
@@ -3663,8 +3660,8 @@
    "reliability": 0.3,
    "auto": true,
    "status": "ok",
-   "count": 74,
-   "lastOk": "2026-12-31T11:40:14.453Z",
+   "count": 73,
+   "lastOk": "2026-12-31T12:40:19.864Z",
    "rating": 0.252,
    "change": -5,
    "judged": 0,
@@ -3682,7 +3679,7 @@
    "auto": true,
    "status": "ok",
    "count": 151,
-   "lastOk": "2026-12-31T11:40:14.453Z",
+   "lastOk": "2026-12-31T12:40:19.864Z",
    "rating": 0.35,
    "change": 0,
    "judged": 0,
@@ -3697,7 +3694,7 @@
    "auto": true,
    "status": "ok",
    "count": 19,
-   "lastOk": "2026-12-31T11:40:14.453Z",
+   "lastOk": "2026-12-31T12:40:19.864Z",
    "rating": 0.9,
    "change": 0,
    "judged": 0,
@@ -3712,7 +3709,7 @@
    "auto": true,
    "status": "ok",
    "count": 4,
-   "lastOk": "2026-12-31T11:40:14.453Z",
+   "lastOk": "2026-12-31T12:40:19.864Z",
    "rating": 0.88,
    "change": 0,
    "judged": 0,
@@ -3727,7 +3724,7 @@
    "auto": true,
    "status": "ok",
    "count": 20,
-   "lastOk": "2026-12-31T11:40:14.453Z",
+   "lastOk": "2026-12-31T12:40:19.864Z",
    "rating": 0.85,
    "change": 0,
    "judged": 0,
@@ -3742,7 +3739,7 @@
    "auto": true,
    "status": "ok",
    "count": 25,
-   "lastOk": "2026-12-31T11:40:14.453Z",
+   "lastOk": "2026-12-31T12:40:19.864Z",
    "rating": 0.6,
    "change": 0,
    "judged": 0,
@@ -3757,7 +3754,7 @@
    "auto": true,
    "status": "ok",
    "count": 100,
-   "lastOk": "2026-12-31T11:40:14.453Z",
+   "lastOk": "2026-12-31T12:40:19.864Z",
    "rating": 0.9,
    "change": 0,
    "judged": 0,
@@ -3772,7 +3769,7 @@
    "auto": true,
    "status": "ok",
    "count": 3,
-   "lastOk": "2026-12-31T11:40:14.453Z",
+   "lastOk": "2026-12-31T12:40:19.864Z",
    "rating": 0.85,
    "change": 0,
    "judged": 0,
@@ -3787,7 +3784,7 @@
    "auto": true,
    "status": "ok",
    "count": 25,
-   "lastOk": "2026-12-31T11:40:14.453Z",
+   "lastOk": "2026-12-31T12:40:19.864Z",
    "rating": 0.9,
    "change": 0,
    "judged": 0,
@@ -3802,7 +3799,7 @@
    "auto": true,
    "status": "ok",
    "count": 10,
-   "lastOk": "2026-12-31T11:40:14.453Z",
+   "lastOk": "2026-12-31T12:40:19.864Z",
    "rating": 0.7,
    "change": 0,
    "judged": 0,
@@ -3817,7 +3814,7 @@
    "auto": true,
    "status": "ok",
    "count": 10,
-   "lastOk": "2026-12-31T11:40:14.453Z",
+   "lastOk": "2026-12-31T12:40:19.864Z",
    "rating": 0.8,
    "change": 0,
    "judged": 0,
@@ -3832,7 +3829,7 @@
    "auto": true,
    "status": "ok",
    "count": 100,
-   "lastOk": "2026-12-31T11:40:14.453Z",
+   "lastOk": "2026-12-31T12:40:19.864Z",
    "rating": 0.55,
    "change": 0,
    "judged": 0,
@@ -3847,7 +3844,7 @@
    "auto": true,
    "status": "ok",
    "count": 50,
-   "lastOk": "2026-12-31T11:40:14.453Z",
+   "lastOk": "2026-12-31T12:40:19.864Z",
    "rating": 0.6,
    "change": 0,
    "judged": 0,
@@ -3862,7 +3859,7 @@
    "auto": true,
    "status": "ok",
    "count": 4,
-   "lastOk": "2026-12-31T11:40:14.453Z",
+   "lastOk": "2026-12-31T12:40:19.864Z",
    "rating": 0.75,
    "change": 0,
    "judged": 0,
@@ -4262,7 +4259,7 @@
     }
    ]
   },
-  "checked": "2026-12-31T11:40:14.453Z",
+  "checked": "2026-12-31T12:40:19.864Z",
   "tvAt": "2026-12-31T10:37:53.946Z",
   "officials": {
    "referee": "Farai Hallam",
@@ -5416,7 +5413,7 @@
     ]
    }
   ],
-  "at": "2026-12-31T11:40:14.453Z",
+  "at": "2026-12-31T12:40:19.864Z",
   "week": {
    "no": 19,
    "matches": [
@@ -6033,7 +6030,7 @@
     "until": "8 January 2027"
    }
   ],
-  "at": "2026-12-31T11:40:14.453Z"
+  "at": "2026-12-31T12:40:19.864Z"
  },
  "window": {
   "name": "January 2027",
@@ -6334,6 +6331,20 @@
   ],
   "club": [
    {
+    "id": "UZxWGHzqeM4",
+    "title": "Signing off 2026 in style! | Uncut exclusive footage | Hull City 0-5 Leeds United",
+    "date": "2026-12-31T12:00:10Z",
+    "ch": "UCyQcJHDN4uYfPa1DHzKVSnw",
+    "secs": 570
+   },
+   {
+    "id": "ZWyp81dRGno",
+    "title": "Daniel Farke pre-match press conference | Leeds United v Everton | Premier League",
+    "date": "2026-12-30T16:29:20Z",
+    "ch": "UCyQcJHDN4uYfPa1DHzKVSnw",
+    "secs": 1690
+   },
+   {
     "id": "8h4jz9ScGDw",
     "title": "Hull City 0-5 Leeds United | Premier League highlights | Five-star Whites maul Tigers!",
     "date": "2026-12-29T23:30:08Z",
@@ -6430,55 +6441,63 @@
     "date": "2026-12-21T12:30:02Z",
     "ch": "UCyQcJHDN4uYfPa1DHzKVSnw",
     "secs": 557
-   },
-   {
-    "id": "jNvRY4uc3QM",
-    "title": "“I adore playing for this team” | Daniel James | Leeds United 3-0 Fulham",
-    "date": "2026-12-19T22:00:32Z",
-    "ch": "UCyQcJHDN4uYfPa1DHzKVSnw",
-    "secs": 347
-   },
-   {
-    "id": "11SEUgriauI",
-    "title": "Leeds United 3-0 Fulham | Premier League highlights | DCL at the double in 4th home win in a row!",
-    "date": "2026-12-19T22:00:11Z",
-    "ch": "UCyQcJHDN4uYfPa1DHzKVSnw",
-    "secs": 120
    }
   ]
  },
  "brief": {
-  "at": "2026-12-31T11:40:24.305Z",
-  "overall": null,
+  "at": "2026-12-31T12:40:29.017Z",
+  "overall": "Leeds United are targeting Oxford United winger Mo Missanga amid reports of interest from several Premier League clubs.",
   "points": [
    {
-    "topic": "Manager",
-    "text": "Daniel Farke has outlined his transfer blueprint and thinking for the January window.",
+    "topic": "Transfers",
+    "text": "Leeds United are interested in signing 18-year-old Oxford United winger Mo Missanga, though Chelsea, Arsenal, and other Premier League teams are also reportedly interested.",
     "from": [
      {
-      "title": "‘Makes no sense’ - Daniel Farke outlines Leeds United’s January transfer blueprint",
-      "url": "https://www.leeds-live.co.uk/sport/leeds-united/makes-no-sense-daniel-farke-35120324",
-      "source": "Leeds Live"
+      "title": "English club set price for 'very clinical' forward Leeds want - report",
+      "url": "https://motleedsnews.com/transfers/how-much-leeds-will-have-to-pay-for-mo-missanga-as-oxford-united-reject-bids",
+      "source": "MOT Leeds News"
      },
      {
-      "title": "Daniel Farke is Leeds United's January bellweather as he lays out transfer thinking",
-      "url": "https://www.leedsunited.com/en/news/daniel-farke-is-leeds-uniteds-january-bellweather-as-he-lays-out-transfer-thinking",
+      "title": "Chelsea ramp up interest in 18-year-old Oxford winger Mo Missanga ahead of potential £1million deal - with Arsenal and Leeds circling too",
+      "url": "https://www.dailymail.com/sport/football/article-16402013/Chelsea-ramp-18-year-old-Oxford-winger-Mo-Missanga-ahead-potential-1million-deal-Arsenal-Leeds-circling-too.html?ns_mchannel=rss&ito=1490&ns_campaign=1490",
+      "source": "Daily Mail"
+     }
+    ]
+   },
+   {
+    "topic": "Transfers",
+    "text": "Mateo Joseph has played down previous links to Barcelona and is looking at potential transfer options at the end of the January window.",
+    "from": [
+     {
+      "title": "Leeds man responds to Barcelona rumours – Spain return would be welcomed",
+      "url": "https://sportwitness.co.uk/leeds-man-responds-to-barcelona-rumours-spain-return-would-be-welcomed/",
+      "source": "Sport Witness"
+     }
+    ]
+   },
+   {
+    "topic": "Other",
+    "text": "Matchday programmes for the upcoming fixture against Everton are now on sale online and around the stadium.",
+    "from": [
+     {
+      "title": "Matchday programmes on sale for Everton clash",
+      "url": "https://www.leedsunited.com/en/news/matchday-programmes-on-sale-for-everton-clash",
       "source": "Leeds United (official)"
      }
     ]
    },
    {
     "topic": "Other",
-    "text": "The 27-28 away kit is reported to be inspired by the blue and yellow halved design used in the 97-99 season.",
+    "text": "Supporter information has been released regarding the New Year's Day fixture against Everton.",
     "from": [
      {
-      "title": "Leeds United 27-28 Away Kit Info Leaked",
-      "url": "https://www.footyheadlines.com/0834288306/leeds-united-27-28-away-kit-info-leaked.html",
-      "source": "Footy Headlines"
+      "title": "Supporter information for New Years Day Everton fixture",
+      "url": "https://www.leedsunited.com/en/news/supporter-information-for-new-years-day-everton-fixture",
+      "source": "Leeds United (official)"
      }
     ]
    }
   ],
-  "stories": 19
+  "stories": 16
  }
 }
