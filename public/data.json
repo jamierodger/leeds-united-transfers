@@ -651,7 +651,7 @@
   }
  ],
  "moves": [],
- "updated": "2026-12-31T14:40:16.675Z",
+ "updated": "2026-12-31T15:40:16.498Z",
  "seeded": false,
  "players": [
   {
@@ -685,7 +685,7 @@
      "Repeated on 4 days over 11 days"
     ]
    },
-   "heat": 1.39,
+   "heat": 1.38,
    "trend": "hotter",
    "days": [
     0,
@@ -771,7 +771,7 @@
      "Repeated on 5 days over 9 days"
     ]
    },
-   "heat": 0.9,
+   "heat": 0.89,
    "trend": "colder",
    "days": [
     0,
@@ -838,84 +838,6 @@
      "origin": "MOT Leeds News",
      "date": "2026-12-18T17:00:00.000Z",
      "kind": "opinion"
-    }
-   ]
-  },
-  {
-   "id": "conor-gallagher",
-   "name": "Conor Gallagher",
-   "done": null,
-   "dir": "in",
-   "no": null,
-   "clubs": [
-    "Tottenham Hotspur"
-   ],
-   "age": 26,
-   "nat": "English",
-   "pos": "midfielder",
-   "stats": {
-    "club": "Tottenham Hotspur",
-    "apps": 29,
-    "goals": 2
-   },
-   "wiki": "https://en.wikipedia.org/wiki/Conor_Gallagher",
-   "verified": true,
-   "stage": "Interest",
-   "firm": [
-    "Tottenham Hotspur"
-   ],
-   "cred": {
-    "score": 38,
-    "label": "Rumour",
-    "why": [
-     "2 original sources, strongest: TEAMtalk"
-    ]
-   },
-   "heat": 0.76,
-   "trend": "hotter",
-   "days": [
-    0,
-    0,
-    0,
-    0,
-    0,
-    1,
-    0,
-    0,
-    1,
-    0,
-    0,
-    0,
-    1,
-    0
-   ],
-   "first": "2026-12-23T14:03:22.000Z",
-   "last": "2026-12-30T11:36:05.000Z",
-   "reports": [
-    {
-     "title": "Tottenham transfer news: Spurs 'plan to accept' offers for out-of-favour player this January",
-     "url": "https://www.sportsmole.co.uk/football/spurs/transfer-talk/news/spurs-plan-to-accept-offers-for-midfield-outcast-in-january-window_612082.html",
-     "source": "Sports Mole",
-     "origin": "Sports Mole",
-     "date": "2026-12-30T11:36:05.000Z",
-     "note": "This is about Conor Gallagher"
-    },
-    {
-     "title": "View: Leeds have got greenlight to sign 163 PL app ace after transfer kitty reveal",
-     "url": "https://motleedsnews.com/transfers/how-leeds-united-have-got-greenlight-for-conor-gallagher-after-transfer-kitty-reveal",
-     "source": "MOT Leeds News",
-     "origin": "TEAMtalk",
-     "date": "2026-12-25T15:00:00.000Z",
-     "note": "This is about Conor Gallagher",
-     "kind": "opinion"
-    },
-    {
-     "title": "Leeds kept updated about 'priceless' midfielder with representatives on alert - report",
-     "url": "https://motleedsnews.com/transfers/conor-gallagher-representatives-on-alert-as-contact-made-with-leeds-united",
-     "source": "MOT Leeds News",
-     "origin": "TEAMtalk",
-     "date": "2026-12-23T14:03:22.000Z",
-     "note": "This is about Conor Gallagher"
     }
    ]
   },
@@ -1004,6 +926,84 @@
    ]
   },
   {
+   "id": "conor-gallagher",
+   "name": "Conor Gallagher",
+   "done": null,
+   "dir": "in",
+   "no": null,
+   "clubs": [
+    "Tottenham Hotspur"
+   ],
+   "age": 26,
+   "nat": "English",
+   "pos": "midfielder",
+   "stats": {
+    "club": "Tottenham Hotspur",
+    "apps": 29,
+    "goals": 2
+   },
+   "wiki": "https://en.wikipedia.org/wiki/Conor_Gallagher",
+   "verified": true,
+   "stage": "Interest",
+   "firm": [
+    "Tottenham Hotspur"
+   ],
+   "cred": {
+    "score": 38,
+    "label": "Rumour",
+    "why": [
+     "2 original sources, strongest: TEAMtalk"
+    ]
+   },
+   "heat": 0.75,
+   "trend": "hotter",
+   "days": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
+    1,
+    0,
+    0,
+    0,
+    0,
+    1,
+    0
+   ],
+   "first": "2026-12-23T14:03:22.000Z",
+   "last": "2026-12-30T11:36:05.000Z",
+   "reports": [
+    {
+     "title": "Tottenham transfer news: Spurs 'plan to accept' offers for out-of-favour player this January",
+     "url": "https://www.sportsmole.co.uk/football/spurs/transfer-talk/news/spurs-plan-to-accept-offers-for-midfield-outcast-in-january-window_612082.html",
+     "source": "Sports Mole",
+     "origin": "Sports Mole",
+     "date": "2026-12-30T11:36:05.000Z",
+     "note": "This is about Conor Gallagher"
+    },
+    {
+     "title": "View: Leeds have got greenlight to sign 163 PL app ace after transfer kitty reveal",
+     "url": "https://motleedsnews.com/transfers/how-leeds-united-have-got-greenlight-for-conor-gallagher-after-transfer-kitty-reveal",
+     "source": "MOT Leeds News",
+     "origin": "TEAMtalk",
+     "date": "2026-12-25T15:00:00.000Z",
+     "note": "This is about Conor Gallagher",
+     "kind": "opinion"
+    },
+    {
+     "title": "Leeds kept updated about 'priceless' midfielder with representatives on alert - report",
+     "url": "https://motleedsnews.com/transfers/conor-gallagher-representatives-on-alert-as-contact-made-with-leeds-united",
+     "source": "MOT Leeds News",
+     "origin": "TEAMtalk",
+     "date": "2026-12-23T14:03:22.000Z",
+     "note": "This is about Conor Gallagher"
+    }
+   ]
+  },
+  {
    "id": "mo-missanga",
    "name": "Mo Missanga",
    "done": null,
@@ -1029,7 +1029,7 @@
      "1 original source, strongest: Daily Mail"
     ]
    },
-   "heat": 0.74,
+   "heat": 0.73,
    "trend": "new",
    "days": [
     0,
@@ -1090,7 +1090,7 @@
      "2 original sources, strongest: Leicestershire Live"
     ]
    },
-   "heat": 0.73,
+   "heat": 0.72,
    "trend": "colder",
    "days": [
     0,
@@ -1160,7 +1160,7 @@
      "Someone involved has denied or played it down"
     ]
    },
-   "heat": 0.65,
+   "heat": 0.64,
    "trend": "hotter",
    "days": [
     0,
@@ -2156,7 +2156,7 @@
      "1 original source, strongest: Sky Sports"
     ]
    },
-   "heat": 0.06,
+   "heat": 0.05,
    "trend": "quiet",
    "days": [
     1,
@@ -2383,6 +2383,22 @@
   }
  ],
  "news": [
+  {
+   "title": "Sutton's predictions v singer-songwriter & Spurs fan Nippa",
+   "url": "https://www.bbc.co.uk/sport/football/articles/cmx22eqvyr2do?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Sport",
+   "origin": "BBC Sport",
+   "date": "2026-12-31T15:32:45.000Z",
+   "category": "Premier League"
+  },
+  {
+   "title": "Everton injury update as David Moyes shares Leeds United pre-season prediction that’s been proved right",
+   "url": "https://www.yorkshireeveningpost.co.uk/sport/football/leeds-united/leeds-united-everton-david-moyes-injury-team-news-9534502",
+   "source": "Yorkshire Evening Post",
+   "origin": "Yorkshire Evening Post",
+   "date": "2026-12-31T15:01:18.000Z",
+   "category": "Injuries and team news"
+  },
   {
    "title": "Daniel Farke's new contract gives him the chance to mould Leeds United his way",
    "url": "https://www.nytimes.com/athletic/7396416/2026/12/31/daniel-farke-leeds-new-contract/",
@@ -3575,22 +3591,6 @@
    "category": "Premier League"
   },
   {
-   "title": "Premier League table predicted with Leeds United, Hull City, Liverpool, Aston Villa & AFC Bournemouth verdicts",
-   "url": "https://www.yorkshirepost.co.uk/sport/football/premier-league-table-predicted-leeds-united-hull-city-liverpool-aston-villa-afc-bournemouth-9528893",
-   "source": "Yorkshire Post",
-   "origin": "Yorkshire Post",
-   "date": "2026-12-28T12:00:53.000Z",
-   "category": "Premier League"
-  },
-  {
-   "title": "Officials appointed for Yorkshire derby",
-   "url": "https://www.leedsunited.com/en/news/officials-appointed-for-yorkshire-derby",
-   "source": "Leeds United (official)",
-   "origin": "Leeds United (official)",
-   "date": "2026-12-28T12:00:00.000Z",
-   "category": "Matches"
-  },
-  {
    "title": "Leeds United 27-28 Home Kit Info Leaked",
    "url": "https://www.footyheadlines.com/1041303232/leeds-united-27-28-home-kit-info-leaked.html",
    "source": "Footy Headlines",
@@ -3625,7 +3625,7 @@
    "auto": true,
    "status": "ok",
    "count": 3,
-   "lastOk": "2026-12-31T14:40:16.675Z",
+   "lastOk": "2026-12-31T15:40:16.498Z",
    "rating": 1,
    "change": 0,
    "judged": 0,
@@ -3640,7 +3640,7 @@
    "auto": true,
    "status": "ok",
    "count": 19,
-   "lastOk": "2026-12-31T14:40:16.675Z",
+   "lastOk": "2026-12-31T15:40:16.498Z",
    "rating": 0.85,
    "change": 0,
    "judged": 0,
@@ -3655,7 +3655,7 @@
    "auto": true,
    "status": "ok",
    "count": 15,
-   "lastOk": "2026-12-31T14:40:16.675Z",
+   "lastOk": "2026-12-31T15:40:16.498Z",
    "rating": 0.75,
    "change": 0,
    "judged": 0,
@@ -3670,7 +3670,7 @@
    "auto": true,
    "status": "ok",
    "count": 10,
-   "lastOk": "2026-12-31T14:40:16.675Z",
+   "lastOk": "2026-12-31T15:40:16.498Z",
    "rating": 0.5,
    "change": 0,
    "judged": 0,
@@ -3685,7 +3685,7 @@
    "auto": true,
    "status": "ok",
    "count": 75,
-   "lastOk": "2026-12-31T14:40:16.675Z",
+   "lastOk": "2026-12-31T15:40:16.498Z",
    "rating": 0.25555555555555554,
    "change": -4,
    "judged": 0,
@@ -3702,8 +3702,8 @@
    "reliability": 0.35,
    "auto": true,
    "status": "ok",
-   "count": 157,
-   "lastOk": "2026-12-31T14:40:16.675Z",
+   "count": 163,
+   "lastOk": "2026-12-31T15:40:16.498Z",
    "rating": 0.35,
    "change": 0,
    "judged": 0,
@@ -3717,8 +3717,8 @@
    "reliability": 0.9,
    "auto": true,
    "status": "ok",
-   "count": 20,
-   "lastOk": "2026-12-31T14:40:16.675Z",
+   "count": 21,
+   "lastOk": "2026-12-31T15:40:16.498Z",
    "rating": 0.9,
    "change": 0,
    "judged": 0,
@@ -3733,7 +3733,7 @@
    "auto": true,
    "status": "ok",
    "count": 5,
-   "lastOk": "2026-12-31T14:40:16.675Z",
+   "lastOk": "2026-12-31T15:40:16.498Z",
    "rating": 0.88,
    "change": 0,
    "judged": 0,
@@ -3748,7 +3748,7 @@
    "auto": true,
    "status": "ok",
    "count": 20,
-   "lastOk": "2026-12-31T14:40:16.675Z",
+   "lastOk": "2026-12-31T15:40:16.498Z",
    "rating": 0.85,
    "change": 0,
    "judged": 0,
@@ -3763,7 +3763,7 @@
    "auto": true,
    "status": "ok",
    "count": 25,
-   "lastOk": "2026-12-31T14:40:16.675Z",
+   "lastOk": "2026-12-31T15:40:16.498Z",
    "rating": 0.6,
    "change": 0,
    "judged": 0,
@@ -3778,7 +3778,7 @@
    "auto": true,
    "status": "ok",
    "count": 100,
-   "lastOk": "2026-12-31T14:40:16.675Z",
+   "lastOk": "2026-12-31T15:40:16.498Z",
    "rating": 0.9,
    "change": 0,
    "judged": 0,
@@ -3793,7 +3793,7 @@
    "auto": true,
    "status": "ok",
    "count": 4,
-   "lastOk": "2026-12-31T14:40:16.675Z",
+   "lastOk": "2026-12-31T15:40:16.498Z",
    "rating": 0.85,
    "change": 0,
    "judged": 0,
@@ -3808,7 +3808,7 @@
    "auto": true,
    "status": "ok",
    "count": 25,
-   "lastOk": "2026-12-31T14:40:16.675Z",
+   "lastOk": "2026-12-31T15:40:16.498Z",
    "rating": 0.9,
    "change": 0,
    "judged": 0,
@@ -3823,7 +3823,7 @@
    "auto": true,
    "status": "ok",
    "count": 10,
-   "lastOk": "2026-12-31T14:40:16.675Z",
+   "lastOk": "2026-12-31T15:40:16.498Z",
    "rating": 0.7,
    "change": 0,
    "judged": 0,
@@ -3838,7 +3838,7 @@
    "auto": true,
    "status": "ok",
    "count": 10,
-   "lastOk": "2026-12-31T14:40:16.675Z",
+   "lastOk": "2026-12-31T15:40:16.498Z",
    "rating": 0.8,
    "change": 0,
    "judged": 0,
@@ -3853,7 +3853,7 @@
    "auto": true,
    "status": "ok",
    "count": 100,
-   "lastOk": "2026-12-31T14:40:16.675Z",
+   "lastOk": "2026-12-31T15:40:16.498Z",
    "rating": 0.55,
    "change": 0,
    "judged": 0,
@@ -3868,7 +3868,7 @@
    "auto": true,
    "status": "ok",
    "count": 50,
-   "lastOk": "2026-12-31T14:40:16.675Z",
+   "lastOk": "2026-12-31T15:40:16.498Z",
    "rating": 0.6,
    "change": 0,
    "judged": 0,
@@ -3883,7 +3883,7 @@
    "auto": true,
    "status": "ok",
    "count": 4,
-   "lastOk": "2026-12-31T14:40:16.675Z",
+   "lastOk": "2026-12-31T15:40:16.498Z",
    "rating": 0.75,
    "change": 0,
    "judged": 0,
@@ -4283,7 +4283,7 @@
     }
    ]
   },
-  "checked": "2026-12-31T14:40:16.675Z",
+  "checked": "2026-12-31T15:40:16.498Z",
   "tvAt": "2026-12-31T10:37:53.946Z",
   "officials": {
    "referee": "Farai Hallam",
@@ -5437,7 +5437,7 @@
     ]
    }
   ],
-  "at": "2026-12-31T14:40:16.675Z",
+  "at": "2026-12-31T15:40:16.498Z",
   "week": {
    "no": 19,
    "matches": [
@@ -6054,7 +6054,7 @@
     "until": "8 January 2027"
    }
   ],
-  "at": "2026-12-31T14:40:16.675Z"
+  "at": "2026-12-31T15:40:16.498Z"
  },
  "window": {
   "name": "January 2027",
