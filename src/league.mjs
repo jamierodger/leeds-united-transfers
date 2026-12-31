@@ -1,10 +1,11 @@
-// The Premier League table, the next game week and the bookmakers' odds.
+// The league table, the next game week and the bookmakers' odds.
 // Results: Wikipedia (CC BY-SA), filled in and checked against Football-Data.co.uk. Fixture list: openfootball (public domain).
 // Odds: Football-Data.co.uk's published odds file. No betting site is read, and none of this goes to the AI.
 import { readPage } from './feeds.mjs';
 import { wikiApi } from './players.mjs';
 import { norm } from './extract.mjs';
-const HOUR = 36e5, DAY = 24 * HOUR, OVER = 2.5 * HOUR;
+import { club, inLeague } from './club.mjs';
+const LG = club.league, DIVISIONS = { E0: 'Premier League', E1: 'Championship' }, HOUR = 36e5, DAY = 24 * HOUR, OVER = 2.5 * HOUR;
 export const season = now => { const d = new Date(now), y = d.getUTCFullYear() - (d.getUTCMonth() < 6 ? 1 : 0); return { long: `${y}–${String(y + 1).slice(2)}`, dash: `${y}-${String(y + 1).slice(2)}`, short: String(y).slice(2) + String(y + 1).slice(2) }; };
 const SHORT = { 'Manchester City': 'Man City', 'Manchester United': 'Man Utd', 'Nottingham Forest': 'Nott’m Forest', 'Brighton & Hove Albion': 'Brighton', 'Tottenham Hotspur': 'Tottenham', 'Newcastle United': 'Newcastle', 'West Ham United': 'West Ham', 'Wolverhampton Wanderers': 'Wolves', 'Leeds United': 'Leeds', 'Coventry City': 'Coventry', 'Hull City': 'Hull', 'Ipswich Town': 'Ipswich', 'Leicester City': 'Leicester' };
 const ALIAS = { 'man city': 'manchester city', 'man united': 'manchester united', 'man utd': 'manchester united', "nott'm forest": 'nottingham forest', 'nottm forest': 'nottingham forest', spurs: 'tottenham hotspur', wolves: 'wolverhampton wanderers' };
@@ -28,10 +29,10 @@ export function parseWiki(text) {
   for (const [, p, k] of t.matchAll(/\|\s*result(\d+)\s*=\s*(\w+)/g)) zones[p] ??= k;
   for (const [, k, v] of t.matchAll(/\|\s*text_(\w+)\s*=([^\n]*)/g)) labels[k] ??= /relegat/i.test(v) ? 'down' : /Champions League/i.test(v) ? 'cl' : /Europa League/i.test(v) ? 'el' : /Conference League/i.test(v) ? 'ecl' : null;
   for (const p in zones) { zones[p] = labels[zones[p]]; if (!zones[p]) delete zones[p]; }
-  if (Object.keys(names).length !== 20) throw new Error(`found ${Object.keys(names).length} clubs, not 20`);
+  if (Object.keys(names).length !== LG.clubs) throw new Error(`found ${Object.keys(names).length} clubs, not ${LG.clubs}`);
   return { names, results, adjust, zones };
 }
-export function parseCsv(txt, div = 'E0') {
+export function parseCsv(txt, div = LG.csv) {
   const [head, ...rows] = txt.replace(/^\uFEFF/, '').trim().split(/\r?\n/), cols = head.replace(/^[^\w]+/, '').split(',');
   return rows.map(r => { const v = r.split(','); return Object.fromEntries(cols.map((c, i) => [c, v[i] ?? ''])); }).filter(r => r.Div === div && r.HomeTeam);
 }
@@ -60,20 +61,20 @@ export async function updateLeague(state, { f = fetch, now = Date.now(), log = (
   const S = season(now), L = state.league?.season === S.dash ? state.league : (state.league = { season: S.dash });
   const step = async (name, go) => { try { log(`✓ ${name}: ${await go()}`); } catch (e) { log(`✗ ${name}: ${e.message}. Keeping the last copy`); } };
   await step('League table', async () => {
-    const q = await wikiApi({ titles: `${S.long} Premier League` }, f), wiki = parseWiki(q.pages?.[0]?.revisions?.[0]?.slots?.main?.content || ''); 
+    const q = await wikiApi({ titles: `${S.long} ${LG.wiki}` }, f), wiki = parseWiki(q.pages?.[0]?.revisions?.[0]?.slots?.main?.content || ''); 
     const n = Object.keys(wiki.results).length, had = Object.keys(L.results || {}).length;
     if (n < had - 3) throw new Error(`only ${n} results, had ${had}`); // someone may have damaged the page
     Object.assign(L, wiki, { at: now }); return `${n} results`;
   });
   if (!L.names) return;
   await step('Results check', async () => {
-    const rows = parseCsv(await readPage(`https://www.football-data.co.uk/mmz4281/${S.short}/E0.csv`, f)); let added = 0, fixed = 0; L.played ??= {};
+    const rows = parseCsv(await readPage(`https://www.football-data.co.uk/mmz4281/${S.short}/${LG.csv}.csv`, f)); let added = 0, fixed = 0; L.played ??= {};
     for (const r of rows) { const h = codeOf(r.HomeTeam, L.names), a = codeOf(r.AwayTeam, L.names); if (!h || !a || !/^\d+$/.test(r.FTHG) || !/^\d+$/.test(r.FTAG)) continue; const k = h + '_' + a, v = [+r.FTHG, +r.FTAG], w = L.results[k]; if (!w) added++; else if (w[0] !== v[0] || w[1] !== v[1]) fixed++; L.results[k] = v; if (r.Referee) (L.refs ??= {})[k] = r.Referee; if (r.Date) L.played[k] = ukTime(isoDay(r.Date), r.Time); }
     return `${rows.length} compared, ${added} added, ${fixed} corrected`;
   });
   await step('Game weeks', async () => {
-    const m = JSON.parse(await readPage(`https://raw.githubusercontent.com/openfootball/football.json/master/${S.dash}/en.1.json`, f)).matches, x = m.map(q => ({ week: parseInt(q.round.match(/\d+/)), home: codeOf(q.team1, L.names), away: codeOf(q.team2, L.names), date: ukTime(q.date, q.time) }));
-    if (x.length !== 380 || x.some(q => !q.home || !q.away || !q.week)) throw new Error('fixture list not recognised'); for (const q of x) q.date = L.played?.[q.home + '_' + q.away] || q.date; L.fixtures = x; return `${x.length} fixtures`;
+    const m = JSON.parse(await readPage(`https://raw.githubusercontent.com/openfootball/football.json/master/${S.dash}/${LG.json}.json`, f)).matches, x = m.map(q => ({ week: parseInt(q.round.match(/\d+/)), home: codeOf(q.team1, L.names), away: codeOf(q.team2, L.names), date: ukTime(q.date, q.time) }));
+    if (x.length !== LG.matches || x.some(q => !q.home || !q.away || !q.week)) throw new Error('fixture list not recognised'); for (const q of x) q.date = L.played?.[q.home + '_' + q.away] || q.date; L.fixtures = x; return `${x.length} fixtures`;
   });
   await step('Odds', async () => {
     const rows = parseCsv(await readPage('https://www.football-data.co.uk/fixtures.csv', f)); L.odds = {}; L.oddsAt = now;
@@ -82,16 +83,16 @@ export async function updateLeague(state, { f = fetch, now = Date.now(), log = (
   });
   // Past league meetings with this season's clubs. Finished seasons never change, so each file is read once.
   if (L.past?.v !== 2) L.past = { v: 2, done: [], games: [] }; // version 2 also keeps the referee
-  const y = +S.dash.slice(0, 4), us0 = codeOf('Leeds United', L.names), todo = [1, 2, 3, 4, 5, 6].flatMap(n => ['E0', 'E1'].map(d => `${String(y - n).slice(2)}${String(y - n + 1).slice(2)}/${d}`)).filter(k => !L.past.done.includes(k));
+  const y = +S.dash.slice(0, 4), us0 = codeOf(club.name, L.names), todo = [1, 2, 3, 4, 5, 6].flatMap(n => Object.keys(DIVISIONS).map(d => `${String(y - n).slice(2)}${String(y - n + 1).slice(2)}/${d}`)).filter(k => !L.past.done.includes(k));
   if (todo.length) await step('Past meetings', async () => {
     for (const k of todo) { const rows = parseCsv(await readPage(`https://www.football-data.co.uk/mmz4281/${k}.csv`, f), k.slice(5)); if (rows.length < 300) throw new Error(`${k} looks incomplete`);
-      for (const r of rows) { const h = codeOf(r.HomeTeam, L.names), a = codeOf(r.AwayTeam, L.names); if (!h || !a || (h !== us0 && a !== us0) || !/^\d+$/.test(r.FTHG)) continue; const home = h === us0; L.past.games.push({ opp: home ? a : h, date: ukTime(isoDay(r.Date), r.Time), home, us: +(home ? r.FTHG : r.FTAG), them: +(home ? r.FTAG : r.FTHG), comp: k.endsWith('E0') ? 'Premier League' : 'Championship', ref: r.Referee || null }); }
+      for (const r of rows) { const h = codeOf(r.HomeTeam, L.names), a = codeOf(r.AwayTeam, L.names); if (!h || !a || (h !== us0 && a !== us0) || !/^\d+$/.test(r.FTHG)) continue; const home = h === us0; L.past.games.push({ opp: home ? a : h, date: ukTime(isoDay(r.Date), r.Time), home, us: +(home ? r.FTHG : r.FTAG), them: +(home ? r.FTAG : r.FTHG), comp: DIVISIONS[k.slice(5)], ref: r.Referee || null }); }
       L.past.done.push(k); }
     return `${L.past.games.length} games`;
   });
-  // The club's own page has the final word on when Leeds play.
-  const us = codeOf('Leeds United', L.names);
-  for (const o of state.matchday?.fixtures || []) { if (!/premier league/i.test(o.comp) || o.tbc) continue; const c = codeOf(o.opponent, L.names), x = c && (L.fixtures || []).find(q => q.home === (o.home ? us : c) && q.away === (o.home ? c : us)); if (x) x.date = o.date; }
+  // The club's own page has the final word on when we play.
+  const us = codeOf(club.name, L.names);
+  for (const o of state.matchday?.fixtures || []) { if (!inLeague(o.comp) || o.tbc) continue; const c = codeOf(o.opponent, L.names), x = c && (L.fixtures || []).find(q => q.home === (o.home ? us : c) && q.away === (o.home ? c : us)); if (x) x.date = o.date; }
 }
 const wdl = (a, b) => a > b ? 'W' : a < b ? 'L' : 'D';
 // Every played league game, oldest first.
@@ -100,7 +101,7 @@ export function recordOf(games, c, venue) {
   const t = { p: 0, w: 0, d: 0, l: 0, f: 0, a: 0 }; for (const g of games) { if (g[venue] !== c) continue; const [x, y] = venue === 'home' ? g.s : [g.s[1], g.s[0]]; t.p++; t.f += x; t.a += y; t[wdl(x, y).toLowerCase()]++; } return t;
 }
 export const formOf = (games, c) => games.filter(g => g.home === c || g.away === c).slice(-5).map(g => wdl(...(g.home === c ? g.s : [g.s[1], g.s[0]])));
-// Where Leeds stood at the end of each completed game week.
+// Where we stood at the end of each completed game week.
 export function journey(L, us, now) {
   const by = new Map(); for (const x of L.fixtures || []) by.set(x.week, [...(by.get(x.week) || []), +new Date(x.date)]);
   const games = gamesOf(L), out = [];
@@ -113,9 +114,9 @@ export function journey(L, us, now) {
 }
 export function leagueView(state, now) {
   const L = state.league; if (!L?.names || !L.results) return null;
-  const table = tableOf(L), w = L.fixtures ? nextWeek(L.fixtures, now) : null, n = c => SHORT[L.names[c]] || L.names[c], us = codeOf('Leeds United', L.names);
-  const next = (state.matchday?.fixtures || []).find(x => now - new Date(x.date) < OVER), c = next ? codeOf(next.opponent, L.names) : null, o = c && /premier league/i.test(next.comp) && L.odds?.[next.home ? us + '_' + c : c + '_' + us];
-  const games = gamesOf(L), cups = state.season?.cups || [], mine = [...games.filter(g => g.home === us || g.away === us).map(g => { const home = g.home === us, [x, y] = home ? g.s : [g.s[1], g.s[0]], opp = home ? g.away : g.home; return { code: opp, opponent: n(opp), date: g.date, home, us: x, them: y, r: wdl(x, y), comp: 'Premier League' }; }), ...cups.map(x => { const code = codeOf(x.opponent, L.names); return { ...x, code, opponent: code ? n(code) : x.opponent }; })].sort((a, b) => b.date.localeCompare(a.date));
+  const table = tableOf(L), w = L.fixtures ? nextWeek(L.fixtures, now) : null, n = c => SHORT[L.names[c]] || L.names[c], us = codeOf(club.name, L.names);
+  const next = (state.matchday?.fixtures || []).find(x => now - new Date(x.date) < OVER), c = next ? codeOf(next.opponent, L.names) : null, o = c && inLeague(next.comp) && L.odds?.[next.home ? us + '_' + c : c + '_' + us];
+  const games = gamesOf(L), cups = state.season?.cups || [], mine = [...games.filter(g => g.home === us || g.away === us).map(g => { const home = g.home === us, [x, y] = home ? g.s : [g.s[1], g.s[0]], opp = home ? g.away : g.home; return { code: opp, opponent: n(opp), date: g.date, home, us: x, them: y, r: wdl(x, y), comp: LG.name }; }), ...cups.map(x => { const code = codeOf(x.opponent, L.names); return { ...x, code, opponent: code ? n(code) : x.opponent }; })].sort((a, b) => b.date.localeCompare(a.date));
   for (const t of table) t.form = formOf(games, t.code);
   const side = (k, venue) => ({ code: k, name: n(k), pos: table.find(t => t.code === k).pos, form: formOf(games, k), venue, rec: recordOf(games, k, venue) });
   const preview = c && { them: side(c, next.home ? 'away' : 'home'), us: side(us, next.home ? 'home' : 'away'), meetings: [...mine.filter(m => m.code === c), ...(L.past?.games || []).filter(m => m.opp === c).map(m => ({ ...m, r: wdl(m.us, m.them) }))].sort((a, b) => b.date.localeCompare(a.date)).slice(0, 6).map(({ date, home, us, them, r, comp, pens }) => ({ date, home, us, them, r, comp, ...(pens && { pens }) })) };

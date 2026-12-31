@@ -1,7 +1,7 @@
 import { readFile, writeFile, rename } from 'node:fs/promises';
 import { pathToFileURL } from 'node:url';
 import { readFeed, readPage, findFeed } from './feeds.mjs';
-import { sources, squad, norm, slug, aboutLeeds, isNoise, isOpinion, clubFor, inSquad, squadFrom, bookEntry, isRoundup, mayStay } from './extract.mjs';
+import { sources, squad, norm, slug, aboutClub, isNoise, isOpinion, clubFor, inSquad, squadFrom, bookEntry, isRoundup, mayStay } from './extract.mjs';
 import { lookup, lookupPages } from './players.mjs';
 import { build } from './score.mjs';
 import { updateMatchday, matchdayView } from './matchday.mjs';
@@ -19,13 +19,13 @@ import { secondRead, applyCorrections, applyLessons } from './reader.mjs';
 import { learnResults, noteHeadline, useHonesty, spotOutlets, useFoundOutlets, sourceNotes } from './learn.mjs';
 import { updateSocials } from './socials.mjs';
 import { updateVideos, videosView } from './videos.mjs';
-const STATE = new URL('../data/state.json', import.meta.url), OUT = new URL('../public/data.json', import.meta.url), DAY = 864e5;
+import { ownFile, looksUs } from './club.mjs';
+const STATE = ownFile('data', 'state.json'), OUT = ownFile('public', 'data.json'), DAY = 864e5;
 const save = async (u, d) => { const t = new URL(u.href + '.tmp'); await writeFile(t, JSON.stringify(d, null, 1)); await rename(t, u); };
-const leeds = c => /^Leeds United/i.test(c || '');
 
-// Teams Leeds play within a week of a story.
+// Teams we play within a week of a story.
 export function rivalsAt(state, date) {
-  const L = state.league, us = L?.names && Object.keys(L.names).find(c => /^Leeds/.test(L.names[c])), soon = d => Math.abs(new Date(d) - date) < 7 * 864e5;
+  const L = state.league, us = L?.names && Object.keys(L.names).find(c => looksUs(L.names[c])), soon = d => Math.abs(new Date(d) - date) < 7 * 864e5;
   return [...new Set([...(L?.fixtures || []).filter(x => (x.home === us || x.away === us) && soon(x.date)).map(x => L.names[x.home === us ? x.away : x.home]), ...(state.matchday?.fixtures || []).filter(x => soon(x.date)).map(x => x.opponent)])];
 }
 export async function run(state, { f = fetch, now = Date.now(), log = console.log, pause = 1500, gist: opts_gist, ask = null, fixes = null } = {}) {
@@ -84,12 +84,12 @@ export async function run(state, { f = fetch, now = Date.now(), log = console.lo
       const items = await readFeed({ ...src, feed: moved }, f, { seen: urls, now }); (state.feeds ??= {})[s.id] = moved; log(`  ${s.name} has moved to ${moved}`); return { s, items };
     }
   } catch (e) { return { s, error: e.name === 'TimeoutError' ? 'Timed out' : e.message }; } }));
-  // A site about one thing covers every club, so only its Leeds stories go any further.
-  for (const r of results) if (r.s.topic && r.items) r.items = [...r.items, ...(r.s.earlier || []).map(e => ({ desc: '', body: '', tags: [], ...e, date: new Date(e.date) }))].filter(i => aboutLeeds(i, r.s));
+  // A site about one thing covers every club, so only its stories about us go any further.
+  for (const r of results) if (r.s.topic && r.items) r.items = [...r.items, ...(r.s.earlier || []).map(e => ({ desc: '', body: '', tags: [], ...e, date: new Date(e.date) }))].filter(i => aboutClub(i, r.s));
   // Once: read every story still in the feeds again with the new rules, and re-sort the older ones from their headlines.
   if (state.reader !== 3) {
     state.honesty = {}; // counted afresh as the stories are read again
-    const fresh = new Map(results.flatMap(({ s, items }) => (items || []).filter(i => aboutLeeds(i, s)).map(i => [i.url, 1])));
+    const fresh = new Map(results.flatMap(({ s, items }) => (items || []).filter(i => aboutClub(i, s)).map(i => [i.url, 1])));
     state.reports = state.reports.filter(r => { if (isNoise(r)) return false; if (!fresh.has(r.url)) return true; urls.delete(r.url); return false; });
     for (const r of state.reports) { const it = { ...r, desc: '', body: '', tags: [] }, t = topicFor(it); delete r.unsure; r.kind = r.kind || (isOpinion(it) ? 'opinion' : IF_TITLE.test(r.title) ? 'if' : 'report'); r.opinion = r.kind === 'opinion';
       r.players = r.players.filter(p => p.done || p.dir !== 'out' || !aboutCover(r, state.players[p.id]?.name ?? p.id)); r.category = r.players.length ? 'Transfer talk' : t.topic === 'Transfer talk' || t.topic !== 'Other club news' ? t.topic : r.category === 'Transfer talk' ? 'Other club news' : r.category; }
@@ -103,7 +103,7 @@ export async function run(state, { f = fetch, now = Date.now(), log = console.lo
     for (const it of items || []) {
       // A leak is often updated in place, such as when a real photo turns up: move it back to the top.
       if (s.topic && urls.has(it.url)) { const r = state.reports.find(r => r.url === it.url); if (r && it.date > new Date(r.date) && it.date - now < DAY) { r.title = it.title; r.date = it.date.toISOString(); } }
-      const age = now - it.date; if (urls.has(it.url) || age > 45 * DAY || age < -DAY || !aboutLeeds(it, s)) continue;
+      const age = now - it.date; if (urls.has(it.url) || age > 45 * DAY || age < -DAY || !aboutClub(it, s)) continue;
       if (s.sister && titles.get(norm(it.title)) === s.sister) continue; // the same article on a sister site
       const { later, ...r } = await readStory(it, s, { state, wiki, rivals: rivalsAt(state, it.date) });
       if (later && age < 21 * DAY) continue; // a name could not be checked: try this story again next run

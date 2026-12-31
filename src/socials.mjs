@@ -1,9 +1,9 @@
 // Official Instagram names. The hand-checked list in config/instagram.json comes first. New players are looked up on Wikidata (public domain).
-import { readFileSync } from 'node:fs';
+import { config } from './club.mjs';
 import { UA } from './feeds.mjs';
 import { norm } from './extract.mjs';
 const DAY = 864e5, OK = /^[a-z0-9_.]{1,30}$/i, VERIFIED = 'Q28378282';
-const checked = new Map(Object.entries(JSON.parse(readFileSync(new URL('../config/instagram.json', import.meta.url), 'utf8')).players).map(([n, h]) => [norm(n), h]));
+const checked = new Map(Object.entries(config('instagram.json').players).map(([n, h]) => [norm(n), h]));
 // One name, or nothing if it is unclear. Old accounts have an end date or a lower rank.
 export function handle(claims = {}) {
   const live = (claims.P2003 || []).filter(c => c.rank !== 'deprecated' && !c.qualifiers?.P582 && OK.test(c.mainsnak?.datavalue?.value || ''));

@@ -3,6 +3,7 @@
 import { reliability, squadNo, norm, isContract } from './extract.mjs';
 import { ageOn } from './players.mjs';
 import { instagramFor } from './socials.mjs';
+import { looksUs } from './club.mjs';
 const DAY = 864e5, HALF = 3 * DAY;
 // Opinion, pundit chat and "what if" pieces count for little. "Report" with no source named counts for less than a named one.
 const KIND = { opinion: 0.3, chat: 0.35, if: 0.35 };
@@ -52,10 +53,10 @@ export function build(state, now) {
     }
     for (const r of reps) if (r.club) tally[r.club] = (tally[r.club] || 0) + weight(r);
     const order = ['Confirmed', 'Reported done', 'Medical', 'Deal agreed', 'Bid', 'Contract talks', 'Talks', 'Interest'], recent = reps.filter(r => new Date(reps[0].date) - new Date(r.date) < 14 * DAY);
-    return { id, name: info.name, done, dir: reps[0].dir, no: reps[0].dir !== 'in' ? squadNo(info.name) : null, ...(reps[0].dir === 'stay' && { loanFrom: reps[0].club }), clubs: reps[0].dir === 'in' && info.club && !/^Leeds/i.test(info.club) ? [info.club] : Object.entries(tally).sort((a, b) => b[1] - a[1]).slice(0, 2).map(x => x[0]),
+    return { id, name: info.name, done, dir: reps[0].dir, no: reps[0].dir !== 'in' ? squadNo(info.name) : null, ...(reps[0].dir === 'stay' && { loanFrom: reps[0].club }), clubs: reps[0].dir === 'in' && info.club && !looksUs(info.club) ? [info.club] : Object.entries(tally).sort((a, b) => b[1] - a[1]).slice(0, 2).map(x => x[0]),
       age: ageOn(info.dob, now), nat: info.nat || null, pos: info.pos || null, stats: info.stats || null, wiki: info.wiki || null, verified: !!info.wiki || !!info.known,
       stage: order.find(s => (recent.some(r => !talk(r)) ? recent.filter(r => !talk(r)) : recent).some(r => r.stage === s)),
-      firm: reps[0].dir === 'in' && info.club && !/^Leeds/i.test(info.club) ? [info.club] : [...new Set(reps.filter(r => r.club && !talk(r)).map(r => r.club))].slice(0, 3), cred: credibility(reps, now), ...heat(reps, now), first: reps.at(-1).date, last: reps[0].date,
+      firm: reps[0].dir === 'in' && info.club && !looksUs(info.club) ? [info.club] : [...new Set(reps.filter(r => r.club && !talk(r)).map(r => r.club))].slice(0, 3), cred: credibility(reps, now), ...heat(reps, now), first: reps.at(-1).date, last: reps[0].date,
       reports: reps.map(({ title, url, source, origin, date, note, kind }) => ({ title, url, source, origin, date, ...(note && { note }), ...(kind && kind !== 'report' && { kind }) })) };
   }).filter(Boolean).sort((a, b) => b.heat - a.heat);
   // The newest 150, plus older kit news: leaks are rare and build up over a season.
