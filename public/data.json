@@ -651,7 +651,7 @@
   }
  ],
  "moves": [],
- "updated": "2026-12-31T02:10:23.632Z",
+ "updated": "2026-12-31T02:52:54.927Z",
  "seeded": false,
  "players": [
   {
@@ -687,7 +687,7 @@
      "Repeated on 5 days over 9 days"
     ]
    },
-   "heat": 1.02,
+   "heat": 1.01,
    "trend": "colder",
    "days": [
     0,
@@ -787,7 +787,7 @@
      "2 original sources, strongest: TEAMtalk"
     ]
    },
-   "heat": 0.86,
+   "heat": 0.85,
    "trend": "hotter",
    "days": [
     0,
@@ -866,7 +866,7 @@
      "Repeated on 4 days over 30 days"
     ]
    },
-   "heat": 0.85,
+   "heat": 0.84,
    "trend": "hotter",
    "days": [
     0,
@@ -945,7 +945,7 @@
      "1 original source, strongest: Daily Mail"
     ]
    },
-   "heat": 0.83,
+   "heat": 0.82,
    "trend": "new",
    "days": [
     0,
@@ -1006,7 +1006,7 @@
      "2 original sources, strongest: Leicestershire Live"
     ]
    },
-   "heat": 0.82,
+   "heat": 0.81,
    "trend": "colder",
    "days": [
     0,
@@ -1223,7 +1223,7 @@
      "1 original source, strongest: Sports Mole"
     ]
    },
-   "heat": 0.58,
+   "heat": 0.57,
    "trend": "new",
    "days": [
     0,
@@ -1281,7 +1281,7 @@
      "The Athletic reports no plan for this to happen"
     ]
    },
-   "heat": 0.55,
+   "heat": 0.54,
    "trend": "colder",
    "days": [
     0,
@@ -1697,7 +1697,7 @@
      "1 original source, strongest: Tuttosport"
     ]
    },
-   "heat": 0.16,
+   "heat": 0.15,
    "trend": "colder",
    "days": [
     0,
@@ -1848,69 +1848,6 @@
    ]
   },
   {
-   "id": "georginio-rutter",
-   "name": "Georginio Rutter",
-   "done": null,
-   "dir": "in",
-   "no": null,
-   "clubs": [
-    "Brighton & Hove Albion"
-   ],
-   "age": 24,
-   "nat": "French",
-   "pos": "striker, attacking midfielder",
-   "stats": {
-    "club": "Brighton & Hove Albion",
-    "apps": 73,
-    "goals": 8
-   },
-   "wiki": "https://en.wikipedia.org/wiki/Georginio_Rutter",
-   "verified": true,
-   "stage": "Interest",
-   "firm": [
-    "Brighton & Hove Albion"
-   ],
-   "cred": {
-    "score": 16,
-    "label": "Long shot",
-    "why": [
-     "1 original source, strongest: Sky Sports",
-     "Only opinion or pundit talk, so scored low"
-    ]
-   },
-   "heat": 0.12,
-   "trend": "colder",
-   "days": [
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    1,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0
-   ],
-   "first": "2026-12-23T17:00:00.000Z",
-   "last": "2026-12-23T17:00:00.000Z",
-   "reports": [
-    {
-     "title": "Verdict: Transfer update has given Leeds fans more hope that ‘special’ ace will return in 2027",
-     "url": "https://motleedsnews.com/transfers/why-leeds-united-fans-may-have-been-given-more-hope-for-georginio-rutter-return-in-2027",
-     "source": "MOT Leeds News",
-     "origin": "Sky Sports",
-     "date": "2026-12-23T17:00:00.000Z",
-     "note": "This is about Georginio Rutter",
-     "kind": "opinion"
-    }
-   ]
-  },
-  {
    "id": "daniel-james",
    "name": "Daniel James",
    "done": null,
@@ -1983,6 +1920,69 @@
      "source": "Sports Mole",
      "origin": "Football Insider",
      "date": "2026-09-29T12:00:00.000Z"
+    }
+   ]
+  },
+  {
+   "id": "georginio-rutter",
+   "name": "Georginio Rutter",
+   "done": null,
+   "dir": "in",
+   "no": null,
+   "clubs": [
+    "Brighton & Hove Albion"
+   ],
+   "age": 24,
+   "nat": "French",
+   "pos": "striker, attacking midfielder",
+   "stats": {
+    "club": "Brighton & Hove Albion",
+    "apps": 73,
+    "goals": 8
+   },
+   "wiki": "https://en.wikipedia.org/wiki/Georginio_Rutter",
+   "verified": true,
+   "stage": "Interest",
+   "firm": [
+    "Brighton & Hove Albion"
+   ],
+   "cred": {
+    "score": 16,
+    "label": "Long shot",
+    "why": [
+     "1 original source, strongest: Sky Sports",
+     "Only opinion or pundit talk, so scored low"
+    ]
+   },
+   "heat": 0.11,
+   "trend": "colder",
+   "days": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "first": "2026-12-23T17:00:00.000Z",
+   "last": "2026-12-23T17:00:00.000Z",
+   "reports": [
+    {
+     "title": "Verdict: Transfer update has given Leeds fans more hope that ‘special’ ace will return in 2027",
+     "url": "https://motleedsnews.com/transfers/why-leeds-united-fans-may-have-been-given-more-hope-for-georginio-rutter-return-in-2027",
+     "source": "MOT Leeds News",
+     "origin": "Sky Sports",
+     "date": "2026-12-23T17:00:00.000Z",
+     "note": "This is about Georginio Rutter",
+     "kind": "opinion"
     }
    ]
   },
@@ -3604,7 +3604,7 @@
    "auto": true,
    "status": "ok",
    "count": 3,
-   "lastOk": "2026-12-31T02:10:23.632Z",
+   "lastOk": "2026-12-31T02:52:54.927Z",
    "rating": 1,
    "change": 0,
    "judged": 0,
@@ -3619,7 +3619,7 @@
    "auto": true,
    "status": "ok",
    "count": 19,
-   "lastOk": "2026-12-31T02:10:23.632Z",
+   "lastOk": "2026-12-31T02:52:54.927Z",
    "rating": 0.85,
    "change": 0,
    "judged": 0,
@@ -3634,7 +3634,7 @@
    "auto": true,
    "status": "ok",
    "count": 15,
-   "lastOk": "2026-12-31T02:10:23.632Z",
+   "lastOk": "2026-12-31T02:52:54.927Z",
    "rating": 0.75,
    "change": 0,
    "judged": 0,
@@ -3649,7 +3649,7 @@
    "auto": true,
    "status": "ok",
    "count": 10,
-   "lastOk": "2026-12-31T02:10:23.632Z",
+   "lastOk": "2026-12-31T02:52:54.927Z",
    "rating": 0.5,
    "change": 0,
    "judged": 0,
@@ -3664,7 +3664,7 @@
    "auto": true,
    "status": "ok",
    "count": 73,
-   "lastOk": "2026-12-31T02:10:23.632Z",
+   "lastOk": "2026-12-31T02:52:54.927Z",
    "rating": 0.252,
    "change": -5,
    "judged": 0,
@@ -3682,7 +3682,7 @@
    "auto": true,
    "status": "ok",
    "count": 142,
-   "lastOk": "2026-12-31T02:10:23.632Z",
+   "lastOk": "2026-12-31T02:52:54.927Z",
    "rating": 0.35,
    "change": 0,
    "judged": 0,
@@ -3697,7 +3697,7 @@
    "auto": true,
    "status": "ok",
    "count": 19,
-   "lastOk": "2026-12-31T02:10:23.632Z",
+   "lastOk": "2026-12-31T02:52:54.927Z",
    "rating": 0.9,
    "change": 0,
    "judged": 0,
@@ -3712,7 +3712,7 @@
    "auto": true,
    "status": "ok",
    "count": 6,
-   "lastOk": "2026-12-31T02:10:23.632Z",
+   "lastOk": "2026-12-31T02:52:54.927Z",
    "rating": 0.88,
    "change": 0,
    "judged": 0,
@@ -3727,7 +3727,7 @@
    "auto": true,
    "status": "ok",
    "count": 20,
-   "lastOk": "2026-12-31T02:10:23.632Z",
+   "lastOk": "2026-12-31T02:52:54.927Z",
    "rating": 0.85,
    "change": 0,
    "judged": 0,
@@ -3742,7 +3742,7 @@
    "auto": true,
    "status": "ok",
    "count": 25,
-   "lastOk": "2026-12-31T02:10:23.632Z",
+   "lastOk": "2026-12-31T02:52:54.927Z",
    "rating": 0.6,
    "change": 0,
    "judged": 0,
@@ -3757,7 +3757,7 @@
    "auto": true,
    "status": "ok",
    "count": 100,
-   "lastOk": "2026-12-31T02:10:23.632Z",
+   "lastOk": "2026-12-31T02:52:54.927Z",
    "rating": 0.9,
    "change": 0,
    "judged": 0,
@@ -3772,7 +3772,7 @@
    "auto": true,
    "status": "ok",
    "count": 1,
-   "lastOk": "2026-12-31T02:10:23.632Z",
+   "lastOk": "2026-12-31T02:52:54.927Z",
    "rating": 0.85,
    "change": 0,
    "judged": 0,
@@ -3787,7 +3787,7 @@
    "auto": true,
    "status": "ok",
    "count": 24,
-   "lastOk": "2026-12-31T02:10:23.632Z",
+   "lastOk": "2026-12-31T02:52:54.927Z",
    "rating": 0.9,
    "change": 0,
    "judged": 0,
@@ -3802,7 +3802,7 @@
    "auto": true,
    "status": "ok",
    "count": 10,
-   "lastOk": "2026-12-31T02:10:23.632Z",
+   "lastOk": "2026-12-31T02:52:54.927Z",
    "rating": 0.7,
    "change": 0,
    "judged": 0,
@@ -3817,7 +3817,7 @@
    "auto": true,
    "status": "ok",
    "count": 10,
-   "lastOk": "2026-12-31T02:10:23.632Z",
+   "lastOk": "2026-12-31T02:52:54.927Z",
    "rating": 0.8,
    "change": 0,
    "judged": 0,
@@ -3832,7 +3832,7 @@
    "auto": true,
    "status": "ok",
    "count": 100,
-   "lastOk": "2026-12-31T02:10:23.632Z",
+   "lastOk": "2026-12-31T02:52:54.927Z",
    "rating": 0.55,
    "change": 0,
    "judged": 0,
@@ -3847,7 +3847,7 @@
    "auto": true,
    "status": "ok",
    "count": 50,
-   "lastOk": "2026-12-31T02:10:23.632Z",
+   "lastOk": "2026-12-31T02:52:54.927Z",
    "rating": 0.6,
    "change": 0,
    "judged": 0,
@@ -3862,7 +3862,7 @@
    "auto": true,
    "status": "ok",
    "count": 3,
-   "lastOk": "2026-12-31T02:10:23.632Z",
+   "lastOk": "2026-12-31T02:52:54.927Z",
    "rating": 0.75,
    "change": 0,
    "judged": 0,
@@ -4262,7 +4262,7 @@
     }
    ]
   },
-  "checked": "2026-12-31T02:10:23.632Z",
+  "checked": "2026-12-31T02:52:54.927Z",
   "tvAt": "2026-12-30T21:10:16.403Z",
   "officials": {
    "referee": "Farai Hallam",
@@ -5416,7 +5416,7 @@
     ]
    }
   ],
-  "at": "2026-12-31T02:10:23.632Z",
+  "at": "2026-12-31T02:52:54.927Z",
   "week": {
    "no": 19,
    "matches": [
@@ -6033,7 +6033,7 @@
     "until": "8 January 2027"
    }
   ],
-  "at": "2026-12-31T02:10:23.632Z"
+  "at": "2026-12-31T02:52:54.927Z"
  },
  "window": {
   "name": "January 2027",
