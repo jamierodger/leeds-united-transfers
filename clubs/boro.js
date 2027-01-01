@@ -1,5 +1,5 @@
 // Everything about Middlesbrough that the shared code needs. clubs/leeds.js explains each line.
-// The club's own site fills its squad and fixture pages in with scripts, so they cannot be read. Without site pages, fixtures come from the league's list and config/boro/fixtures.json, and the squad from Wikipedia and the news.
+// The club's own news can be read from its list of pages (config/boro/sources.json), but its squad and fixture pages are filled in with scripts, so they cannot. Without them, fixtures come from the league's list and config/boro/fixtures.json, and the squad from Wikipedia and the news.
 import leeds from './leeds.js';
 const s = String.raw;
 export default {
@@ -18,7 +18,7 @@ export default {
   notUs: s`\b(?:Stevenage|Scarborough|Nuneaton|Radcliffe|Eastbourne|Harborough|Farnborough)\b`,
   site: 'https://www.mfc.co.uk', pages: {},
   sky: 'middlesbrough', tv: 'https://www.live-footballontv.com/middlesbrough-on-tv.html',
-  league: { name: 'Championship', wiki: 'EFL Championship', csv: 'E1', json: 'en.2', clubs: 24, matches: 552, officials: null },
+  league: { name: 'Championship', wiki: 'EFL Championship', csv: 'E1', json: 'en.2', clubs: 24, matches: 552, officials: { efl: ['https://www.efl.com/news/', 'https://www.efl.com/sitemap.xml'] } },
   // Opponents whose names on Wikipedia or the BBC cannot be worked out. The rest are in config/opponents.json.
   opponents: { Leeds: { news: 'https://www.leedsunited.com/en/news', bbc: 'leeds-united', wiki: 'Leeds United F.C.' }, Wrexham: { bbc: 'wrexham', wiki: 'Wrexham A.F.C.' }, Swansea: { bbc: 'swansea-city', wiki: 'Swansea City A.F.C.' }, Sunderland: { bbc: 'sunderland', wiki: 'Sunderland A.F.C.' } },
   // Headlines already sorted by hand for Leeds, with the names swapped, until Boro has enough of its own.

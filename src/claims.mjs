@@ -52,6 +52,7 @@ export function kindOf(item, near = [], origin = null, src = {}) {
 const SHUT = [
   [/\bno (?:interest|intention|desire|plans?) (?:in|of|to|on)\s+(?:\w+\s+){0,3}(?:sell|selling|sanction\w*|let(?:ting)?|part(?:ing)?|offload\w*|sign(?:ing)?|cash(?:ing)?|allow\w*|enter\w*|pursu\w*|mov(?:e|ing))\b/i, 'no-plan'],
   [/\b(?:not|never|n['’]t) (?:currently |actively |even )?(?:looking|planning|willing|prepared|wanting|want|considering|interested in|entertain\w*)\s*(?:to|on|in)?\s*(?:\w+\s+){0,2}(?:sell\w*|let\w*|part\w*|offload\w*|sign\w*|sanction\w*|any offers?|leave|leaving|a sale)\b/i, 'no-plan'],
+  [/\b(?:unwilling|reluctant) to (?:sell|part|let (?:him|\w+(?: \w+)?) (?:go|leave)|offload|lose|sanction)\b/i, 'no-plan'],
   [/\bnot for sale\b|\bnot up for sale\b|\buntouchable\b|\bwill not be (?:sold|leaving)\b/i, 'not-for-sale'],
   [/\b(?:den(?:y|ies|ied)|dismiss(?:es|ed)?|rubbish(?:es|ed)?|play(?:s|ed) down|reject(?:s|ed)?|quash(?:es|ed)?|shut(?:s)? down)\b.{0,60}\b(?:reports?|claims?|rumours?|links?|talk|speculation|interest|suggestions?|move|transfer|exit|sale|bid|offer|approach)\b|\bwide of the mark\b|(?:\bnot|n['’]t) (?:one of|among) (?:those|the|our|their) (?:names|targets|options)\b|\bno truth\b/i, 'denied'],
   [/\b(?:agreed|agrees|signed|signs|set|decided|close) (?:to )?(?:an? |his |on )?(?:\w+ ){0,2}(?:extend|extension|renew(?:al)?|new (?:contract|deal)|stay|contract extension)\b/i, 'staying'],
@@ -86,7 +87,9 @@ const NOT_US = rx('i')`\binstead of (?:an? )?${US}\b`;
 export const aboutCover = (item, who) => COVER(name(who)).test(norm(item.title)) || NOT_US.test(item.title);
 export function leaving(item, near, who) {
   if (aboutCover(item, who)) return false;
-  return [item.title, ...near.slice(0, 8)].some(x => GO.test(x));
+  // "Everton plot move for striker Will Lankshear", "told to stay amid Arsenal links", "tempted to rejoin Spurs": the words have to be about him.
+  const s = name(who), him = new RegExp(`\\b(?:move|approach) for (?:(?!as |while |after |with |but |and |to |amid |if )\\w+ ){0,5}?${s}\\b|\\b${s}\\b.{0,60}\\brejoin|\\b${s}\\b.{0,80}\\bamid (?:\\w+ ){0,6}links\\b`);
+  return [item.title, ...near.slice(0, 8)].some(x => GO.test(x) || him.test(norm(x)));
 }
 export const deadLabel = { 'no-plan': 'The story says there is no plan for it to happen', 'not-for-sale': 'The story says he is not for sale', denied: 'The story says this has been denied or played down', staying: 'The story says he is staying where he is', elsewhere: 'The story says he is going to another club' };
 // A short, fixed note for readers when a headline and its story do not match.

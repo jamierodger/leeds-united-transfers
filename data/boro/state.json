@@ -2101,6 +2101,90 @@
    "kind": "report",
    "opinion": false,
    "players": []
+  },
+  {
+   "title": "The Boro stars who scored 9 out of 10 - and unsung player who is proving important",
+   "url": "https://www.thenorthernecho.co.uk/sport/26859875.player-ratings-middlesbrough-7-preston-1---cozier-duberry-star-man/?ref=rss",
+   "source": "The Northern Echo",
+   "date": "2027-01-01T17:13:38.000Z",
+   "category": "Matches",
+   "unsure": false,
+   "origin": "The Northern Echo",
+   "kind": "report",
+   "opinion": false,
+   "players": []
+  },
+  {
+   "title": "The questions Boro emphatically answered in their biggest victory under Kim Hellberg",
+   "url": "https://www.thenorthernecho.co.uk/sport/26859849.middlesbrough-7-preston-1-boro-claim-biggest-win-hellberg/?ref=rss",
+   "source": "The Northern Echo",
+   "date": "2027-01-01T16:55:24.000Z",
+   "category": "Manager and staff",
+   "origin": "The Northern Echo",
+   "kind": "report",
+   "opinion": false,
+   "players": [],
+   "ai": 1
+  },
+  {
+   "title": "Championship roundup: Middlesbrough tighten grip at top with 7-1 mauling of Preston",
+   "url": "https://www.theguardian.com/football/2027/jan/01/championship-roundup-millwall-wolves-middlesbrough-southampton-west-ham",
+   "source": "The Guardian",
+   "date": "2027-01-01T17:53:33.000Z",
+   "category": "Matches",
+   "origin": "The Guardian",
+   "kind": "report",
+   "opinion": false,
+   "players": [],
+   "ai": 1
+  },
+  {
+   "title": "Middlesbrough player ratings vs Preston NE with two 9s and three 8s in massive 7-1 win",
+   "url": "https://www.gazettelive.co.uk/sport/football/football-news/middlesbrough-player-ratings-vs-preston-35126649",
+   "source": "Teesside Live",
+   "date": "2027-01-01T17:30:37.000Z",
+   "category": "Matches",
+   "unsure": false,
+   "origin": "Teesside Live",
+   "kind": "report",
+   "opinion": false,
+   "players": []
+  },
+  {
+   "title": "Preston plummet from highs of six-goal win to lose by six",
+   "url": "https://www.independent.co.uk/sport/football/preston-middlesbrough-goals-result-championship-b3111144.html",
+   "source": "The Independent",
+   "date": "2027-01-01T17:56:04.000Z",
+   "category": "Matches",
+   "origin": "The Independent",
+   "kind": "report",
+   "opinion": false,
+   "players": [],
+   "ai": 1
+  },
+  {
+   "title": "What Kim Hellberg thought was 'massive' in Preston win - and lesson from Sheff U game",
+   "url": "https://www.thenorthernecho.co.uk/sport/26859922.kim-hellberg-thought-massive-boro-win-preston/?ref=rss",
+   "source": "The Northern Echo",
+   "date": "2027-01-01T18:02:20.000Z",
+   "category": "Matches",
+   "unsure": false,
+   "origin": "The Northern Echo",
+   "kind": "report",
+   "opinion": false,
+   "players": []
+  },
+  {
+   "title": "'It's a massive day for everyone' - Middlesbrough boss Kim Hellberg's verdict after Preston win",
+   "url": "https://www.gazettelive.co.uk/sport/football/football-news/its-massive-day-everyone-middlesbrough-35127418",
+   "source": "Teesside Live",
+   "date": "2027-01-01T18:22:53.000Z",
+   "category": "Manager and staff",
+   "origin": "Teesside Live",
+   "kind": "report",
+   "opinion": false,
+   "players": [],
+   "ai": 1
   }
  ],
  "players": {
@@ -3543,7 +3627,7 @@
     "r": "L"
    }
   ],
-  "at": 1798823476448
+  "at": 1798834252374
  },
  "detailsAt": 1798767279132,
  "details": 2,
@@ -4806,6 +4890,10 @@
    "WRX_BOL": [
     1,
     2
+   ],
+   "BUR_SHU": [
+    4,
+    2
    ]
   },
   "adjust": {
@@ -4824,7 +4912,7 @@
    "23": "down",
    "24": "down"
   },
-  "at": 1798823476448,
+  "at": 1798834252374,
   "played": {
    "WOL_BLB": "2026-08-14T19:00:00.000Z",
    "BOL_PNE": "2026-08-15T11:30:00.000Z",
@@ -9573,7 +9661,7 @@
     "date": "2027-01-01T17:30:00.000Z"
    }
   },
-  "oddsAt": 1798823476448,
+  "oddsAt": 1798834252374,
   "past": {
    "v": 2,
    "done": [
@@ -11087,7 +11175,7 @@
     }
    ]
   },
-  "wikiHad": 282
+  "wikiHad": 283
  },
  "matchday": {
   "read": {
@@ -11334,14 +11422,6 @@
   },
   "fixtures": [
    {
-    "opponent": "Preston North End",
-    "home": true,
-    "venue": "Riverside Stadium",
-    "comp": "Championship",
-    "date": "2027-01-01T15:00:00.000Z",
-    "tbc": false
-   },
-   {
     "opponent": "Sunderland",
     "home": false,
     "venue": "Stadium of Light",
@@ -11518,9 +11598,9 @@
     "tbc": true
    }
   ],
-  "fixturesAt": 1798823476448,
-  "lastMatch": null,
-  "next": "2027-01-01T15:00:00.000ZPreston North End",
+  "fixturesAt": 1798834252374,
+  "lastMatch": 1798827037908,
+  "next": "2027-01-09T12:15:00.000ZSunderland",
   "squad": [
    "Daniel Iversen",
    "Pol Valentín",
@@ -12361,9 +12441,90 @@
      "comp": "Championship",
      "venue": "Riverside Stadium"
     },
-    "seen": {},
-    "quotes": [],
-    "records": [],
+    "seen": {
+     "https://www.gazettelive.co.uk/sport/football/football-news/middlesbrough-player-ratings-vs-preston-35126649": 1,
+     "https://www.theguardian.com/football/2027/jan/01/championship-roundup-millwall-wolves-middlesbrough-southampton-west-ham": 1,
+     "https://www.independent.co.uk/sport/football/preston-middlesbrough-goals-result-championship-b3111144.html": 1,
+     "https://www.skysports.com/football/middlesbrough-vs-preston-north-end/report/7446249937764883232": 1,
+     "https://www.thenorthernecho.co.uk/sport/26859922.kim-hellberg-thought-massive-boro-win-preston/?ref=rss": 1,
+     "https://www.gazettelive.co.uk/sport/football/football-news/its-massive-day-everyone-middlesbrough-35127418": 1
+    },
+    "quotes": [
+     {
+      "name": "Preston's Graham Alexander",
+      "role": null,
+      "text": "It's disappointing because it's a big defeat after a massive victory just a few days ago.",
+      "score": 2.5999999999999996,
+      "source": "Sky Sports",
+      "url": "https://www.skysports.com/football/middlesbrough-vs-preston-north-end/report/7446249937764883232"
+     },
+     {
+      "name": "Preston's Graham Alexander",
+      "role": null,
+      "text": "They've got the quality to score goals, which they have been doing all season.",
+      "score": 2.4000000000000004,
+      "source": "Sky Sports",
+      "url": "https://www.skysports.com/football/middlesbrough-vs-preston-north-end/report/7446249937764883232"
+     },
+     {
+      "name": "Middlesbrough's Kim Hellberg",
+      "role": null,
+      "text": "The energy in the stadium and the quality of the players, I think it's a massive day for everyone at the football club.",
+      "score": 2,
+      "source": "Sky Sports",
+      "url": "https://www.skysports.com/football/middlesbrough-vs-preston-north-end/report/7446249937764883232"
+     },
+     {
+      "name": "Kim Hellberg",
+      "role": "Boro manager",
+      "text": "We were disappointed after the Sheffield United game because we weren’t running the way we usually run in that game, we were a bit passive.",
+      "score": 5,
+      "source": "The Northern Echo",
+      "url": "https://www.thenorthernecho.co.uk/sport/26859922.kim-hellberg-thought-massive-boro-win-preston/?ref=rss"
+     },
+     {
+      "name": "Kim Hellberg",
+      "role": "Boro manager",
+      "text": "We were disappointed after the Sheffield United game because we weren’t running the way we usually run in that game, we were a bit passive.",
+      "score": 5,
+      "source": "Teesside Live",
+      "url": "https://www.gazettelive.co.uk/sport/football/football-news/its-massive-day-everyone-middlesbrough-35127418"
+     },
+     {
+      "name": "Kim Hellberg",
+      "role": "Boro manager",
+      "text": "The energy in the stadium and the quality of the players, I think it’s a massive day for everyone at the football club.",
+      "score": 2,
+      "source": "Teesside Live",
+      "url": "https://www.gazettelive.co.uk/sport/football/football-news/its-massive-day-everyone-middlesbrough-35127418"
+     }
+    ],
+    "records": [
+     {
+      "text": "Berhalter's corner was touched into the path of Byram, who claimed his first goal since moving to Teesside in the summer as he prodded home from inside the six-yard box.",
+      "score": 3,
+      "source": "Sky Sports",
+      "url": "https://www.skysports.com/football/middlesbrough-vs-preston-north-end/report/7446249937764883232"
+     },
+     {
+      "text": "August Priske equalised in the 57th minute with his 11th goal of the season as the match swung the hosts way after the break.",
+      "score": 3,
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/football/2027/jan/01/championship-roundup-millwall-wolves-middlesbrough-southampton-west-ham"
+     },
+     {
+      "text": "Berhalter’s corner was touched into the path of Byram, who claimed his first goal since moving to Teesside in the summer as he prodded home from inside the six-yard box.",
+      "score": 3,
+      "source": "The Independent",
+      "url": "https://www.independent.co.uk/sport/football/preston-middlesbrough-goals-result-championship-b3111144.html"
+     },
+     {
+      "text": "Berhalter's corner was touched into the path of Byram, who claimed his first goal since moving to Teesside in the summer as he prodded home from inside the six-yard box.",
+      "score": 3,
+      "source": "Sky Sports",
+      "url": "https://www.skysports.com/football/middlesbrough-vs-preston-north-end/report/7446249937764883232"
+     }
+    ],
     "sky": "middlesbrough-vs-preston-north-end/7446249937764883232",
     "score": [
      7,
@@ -12433,12 +12594,12 @@
     "stats": [
      [
       "Possession",
-      "65.8%",
-      "34.2%"
+      "65.6%",
+      "34.4%"
      ],
      [
       "Shots",
-      "21",
+      "20",
       "7"
      ],
      [
@@ -12463,8 +12624,8 @@
      ],
      [
       "Passes completed",
-      "82.2%",
-      "67.5%"
+      "82.4%",
+      "66.7%"
      ],
      [
       "Fouls",
@@ -12484,37 +12645,466 @@
     ],
     "crowd": "31,739",
     "url": "https://www.skysports.com/football/middlesbrough-vs-preston-north-end/stats/7446249937764883232",
-    "at": 1798823476448,
-    "final": false
+    "at": 1798830333475,
+    "final": true
    }
   }
  },
  "videos": {
   "matches": {
    "2026-12-29": {
-    "ids": {},
+    "ids": {
+     "club": "bF6_mIUF1QE",
+     "ext": "C07Mi93Dsbw",
+     "efl": "ZsNx84qCCCw"
+    },
     "tried": {}
    },
    "2026-12-26": {
-    "ids": {},
-    "tried": {}
+    "ids": {
+     "club": "ATti1b9sibU",
+     "ext": "-7Gs9x6xu54"
+    },
+    "tried": {
+     "efl": 1798827845115
+    }
    },
    "2026-12-19": {
-    "ids": {},
+    "ids": {
+     "club": "WQnRVqtnbII",
+     "ext": "CAfwittFl24",
+     "efl": "NlnQsjP5NbE"
+    },
     "tried": {}
    },
    "2026-12-12": {
-    "ids": {},
-    "tried": {}
+    "ids": {
+     "club": "riIIjKldNFw",
+     "ext": "qmqm-W6Dlz4"
+    },
+    "tried": {
+     "efl": 1798827845115
+    }
    },
    "2027-01-01": {
-    "ids": {},
-    "tried": {}
+    "ids": {
+     "club": "U9cnm9DjKVk"
+    },
+    "tried": {
+     "efl": 1798834252374
+    }
    }
   },
-  "info": {},
-  "club": [],
-  "key": false
+  "info": {
+   "bF6_mIUF1QE": {
+    "at": 1798827845115,
+    "ok": true,
+    "embed": true,
+    "secs": 152,
+    "uk": true
+   },
+   "C07Mi93Dsbw": {
+    "at": 1798827845115,
+    "ok": true,
+    "embed": true,
+    "secs": 753,
+    "uk": true
+   },
+   "ZsNx84qCCCw": {
+    "at": 1798827845115,
+    "ok": true,
+    "embed": true,
+    "secs": 754,
+    "uk": true
+   },
+   "ATti1b9sibU": {
+    "at": 1798827845115,
+    "ok": true,
+    "embed": true,
+    "secs": 123,
+    "uk": true
+   },
+   "-7Gs9x6xu54": {
+    "at": 1798827845115,
+    "ok": true,
+    "embed": true,
+    "secs": 657,
+    "uk": true
+   },
+   "WQnRVqtnbII": {
+    "at": 1798827845115,
+    "ok": true,
+    "embed": true,
+    "secs": 146,
+    "uk": true
+   },
+   "CAfwittFl24": {
+    "at": 1798827845115,
+    "ok": true,
+    "embed": true,
+    "secs": 672,
+    "uk": true
+   },
+   "NlnQsjP5NbE": {
+    "at": 1798827845115,
+    "ok": true,
+    "embed": true,
+    "secs": 672,
+    "uk": true
+   },
+   "riIIjKldNFw": {
+    "at": 1798827845115,
+    "ok": true,
+    "embed": true,
+    "secs": 154,
+    "uk": true
+   },
+   "qmqm-W6Dlz4": {
+    "at": 1798827845115,
+    "ok": true,
+    "embed": true,
+    "secs": 631,
+    "uk": true
+   },
+   "U9cnm9DjKVk": {
+    "at": 1798827845115,
+    "ok": true,
+    "embed": true,
+    "secs": 163,
+    "uk": true
+   },
+   "dO4C60gjUeY": {
+    "at": 1798827845115,
+    "ok": true,
+    "embed": true,
+    "secs": 371,
+    "uk": true
+   },
+   "t-tOekc7GJo": {
+    "at": 1798827845115,
+    "ok": true,
+    "embed": true,
+    "secs": 197,
+    "uk": true
+   },
+   "86tkK4aBC9M": {
+    "at": 1798827845115,
+    "ok": true,
+    "embed": true,
+    "secs": 77,
+    "uk": true
+   },
+   "Ql8QYo4noZw": {
+    "at": 1798827845115,
+    "ok": true,
+    "embed": true,
+    "secs": 547,
+    "uk": true
+   },
+   "Jv9HqvENz_U": {
+    "at": 1798827845115,
+    "ok": true,
+    "embed": true,
+    "secs": 313,
+    "uk": true
+   },
+   "9tybKMqo9HI": {
+    "at": 1798827845115,
+    "ok": true,
+    "embed": true,
+    "secs": 292,
+    "uk": true
+   },
+   "crwrv0vNyWk": {
+    "at": 1798827845115,
+    "ok": true,
+    "embed": true,
+    "secs": 783,
+    "uk": true
+   },
+   "dSGcDdoMIvI": {
+    "at": 1798827845115,
+    "ok": true,
+    "embed": true,
+    "secs": 1662,
+    "uk": true
+   },
+   "LRzc70Oc3Tg": {
+    "at": 1798827845115,
+    "ok": true,
+    "embed": true,
+    "secs": 774,
+    "uk": true
+   },
+   "nTxhu3O6ETY": {
+    "at": 1798827845115,
+    "ok": true,
+    "embed": true,
+    "secs": 155,
+    "uk": true
+   },
+   "DwI2SAxQofI": {
+    "at": 1798827845115,
+    "ok": true,
+    "embed": true,
+    "secs": 346,
+    "uk": true
+   },
+   "cxs547gzF1Q": {
+    "at": 1798827845115,
+    "ok": true,
+    "embed": true,
+    "secs": 168,
+    "uk": true
+   },
+   "3sDTYAl46K4": {
+    "at": 1798827845115,
+    "ok": true,
+    "embed": true,
+    "secs": 1088,
+    "uk": true
+   },
+   "Biu41N9zvs8": {
+    "at": 1798827845115,
+    "ok": true,
+    "embed": true,
+    "secs": 690,
+    "uk": true
+   },
+   "bJ7RXIOndSQ": {
+    "at": 1798827845115,
+    "ok": true,
+    "embed": true,
+    "secs": 383,
+    "uk": true
+   },
+   "3QeJQHf6kQQ": {
+    "at": 1798827845115,
+    "ok": true,
+    "embed": true,
+    "secs": 1146,
+    "uk": true
+   },
+   "mhY_g5B6Nbg": {
+    "at": 1798827845115,
+    "ok": true,
+    "embed": true,
+    "secs": 763,
+    "uk": true
+   },
+   "iUM43jns2TI": {
+    "at": 1798827845115,
+    "ok": true,
+    "embed": true,
+    "secs": 593,
+    "uk": true
+   },
+   "lH3JaLfrRmA": {
+    "at": 1798827845115,
+    "ok": true,
+    "embed": true,
+    "secs": 349,
+    "uk": true
+   },
+   "ro-Zi-SqRe0": {
+    "at": 1798827845115,
+    "ok": true,
+    "embed": true,
+    "secs": 752,
+    "uk": true
+   },
+   "Bz83RS5SG-8": {
+    "at": 1798827845115,
+    "ok": true,
+    "embed": true,
+    "secs": 836,
+    "uk": true
+   }
+  },
+  "club": [
+   {
+    "id": "dO4C60gjUeY",
+    "title": "Aidan and Kim | Post Match Reaction | Preston North End",
+    "date": "2027-01-01T18:06:45Z",
+    "ch": "UCdXWsJhkXzx5hFJGcxjy_5Q"
+   },
+   {
+    "id": "U9cnm9DjKVk",
+    "title": "A Magnificent Seven | Highlights | Boro 7 Preston 1 | Matchday 25",
+    "date": "2027-01-01T17:54:20Z",
+    "ch": "UCdXWsJhkXzx5hFJGcxjy_5Q"
+   },
+   {
+    "id": "t-tOekc7GJo",
+    "title": "Memorial Matchday 2027",
+    "date": "2027-01-01T17:33:20Z",
+    "ch": "UCdXWsJhkXzx5hFJGcxjy_5Q"
+   },
+   {
+    "id": "86tkK4aBC9M",
+    "title": "Behind The 1876 Heritage Collection",
+    "date": "2026-12-31T13:41:41Z",
+    "ch": "UCdXWsJhkXzx5hFJGcxjy_5Q"
+   },
+   {
+    "id": "Ql8QYo4noZw",
+    "title": "Inside Matchday | Bolton",
+    "date": "2026-12-31T10:15:49Z",
+    "ch": "UCdXWsJhkXzx5hFJGcxjy_5Q"
+   },
+   {
+    "id": "C07Mi93Dsbw",
+    "title": "Extended Highlights | Boro 3 Bolton 2 | Matchday 24",
+    "date": "2026-12-30T05:33:34Z",
+    "ch": "UCdXWsJhkXzx5hFJGcxjy_5Q"
+   },
+   {
+    "id": "bF6_mIUF1QE",
+    "title": "Highlights | Boro 3 Bolton Wanderers 2 | Matchday 24",
+    "date": "2026-12-29T23:43:43Z",
+    "ch": "UCdXWsJhkXzx5hFJGcxjy_5Q"
+   },
+   {
+    "id": "Jv9HqvENz_U",
+    "title": "Neto and Kim | Post Match Reaction Bolton Wanderers",
+    "date": "2026-12-29T22:46:37Z",
+    "ch": "UCdXWsJhkXzx5hFJGcxjy_5Q"
+   },
+   {
+    "id": "-7Gs9x6xu54",
+    "title": "Extended Highlights | Sheffield Utd 1 Boro 0 | Matchday 23",
+    "date": "2026-12-27T00:00:19Z",
+    "ch": "UCdXWsJhkXzx5hFJGcxjy_5Q"
+   },
+   {
+    "id": "ATti1b9sibU",
+    "title": "Highlights | Sheffield United 1 Boro 0 | Matchday 23",
+    "date": "2026-12-26T16:35:30Z",
+    "ch": "UCdXWsJhkXzx5hFJGcxjy_5Q"
+   },
+   {
+    "id": "9tybKMqo9HI",
+    "title": "Kim and TC Post Match Reaction Sheffield United",
+    "date": "2026-12-26T15:16:01Z",
+    "ch": "UCdXWsJhkXzx5hFJGcxjy_5Q"
+   },
+   {
+    "id": "crwrv0vNyWk",
+    "title": "Songs, Films & Dinner | Xmas Drafts With Leo, TC & Kyle",
+    "date": "2026-12-24T12:00:01Z",
+    "ch": "UCdXWsJhkXzx5hFJGcxjy_5Q"
+   },
+   {
+    "id": "dSGcDdoMIvI",
+    "title": "Press Conference | Sheffield United",
+    "date": "2026-12-22T15:52:24Z",
+    "ch": "UCdXWsJhkXzx5hFJGcxjy_5Q"
+   },
+   {
+    "id": "LRzc70Oc3Tg",
+    "title": "Inside Matchday | Portsmouth",
+    "date": "2026-12-21T16:00:05Z",
+    "ch": "UCdXWsJhkXzx5hFJGcxjy_5Q"
+   },
+   {
+    "id": "nTxhu3O6ETY",
+    "title": "MFC Partner Dinner 2026",
+    "date": "2026-12-21T13:41:10Z",
+    "ch": "UCdXWsJhkXzx5hFJGcxjy_5Q"
+   },
+   {
+    "id": "CAfwittFl24",
+    "title": "Extended Highlights | Boro 1 Portsmouth 0 | Matchday 22",
+    "date": "2026-12-20T00:00:14Z",
+    "ch": "UCdXWsJhkXzx5hFJGcxjy_5Q"
+   },
+   {
+    "id": "WQnRVqtnbII",
+    "title": "Highlights | Boro 1 Portsmouth 0 | Matchday 22",
+    "date": "2026-12-19T18:27:28Z",
+    "ch": "UCdXWsJhkXzx5hFJGcxjy_5Q"
+   },
+   {
+    "id": "DwI2SAxQofI",
+    "title": "Aidan and Kim | Post Match Reaction | Portsmouth",
+    "date": "2026-12-19T18:23:34Z",
+    "ch": "UCdXWsJhkXzx5hFJGcxjy_5Q"
+   },
+   {
+    "id": "cxs547gzF1Q",
+    "title": "Top Dogs! 🐶🐕 | With Durham Animal Feeds 🐾",
+    "date": "2026-12-18T11:21:02Z",
+    "ch": "UCdXWsJhkXzx5hFJGcxjy_5Q"
+   },
+   {
+    "id": "3sDTYAl46K4",
+    "title": "Press Conference | Portsmouth",
+    "date": "2026-12-17T14:52:24Z",
+    "ch": "UCdXWsJhkXzx5hFJGcxjy_5Q"
+   },
+   {
+    "id": "Biu41N9zvs8",
+    "title": "Inside Matchday | Deepdale",
+    "date": "2026-12-14T15:10:28Z",
+    "ch": "UCdXWsJhkXzx5hFJGcxjy_5Q"
+   },
+   {
+    "id": "qmqm-W6Dlz4",
+    "title": "Extended Highlights | Preston 1 Boro 3 | Matchday 21",
+    "date": "2026-12-13T00:01:38Z",
+    "ch": "UCdXWsJhkXzx5hFJGcxjy_5Q"
+   },
+   {
+    "id": "bJ7RXIOndSQ",
+    "title": "Kim and Leo | Post Match Reaction | Preston",
+    "date": "2026-12-12T15:51:28Z",
+    "ch": "UCdXWsJhkXzx5hFJGcxjy_5Q"
+   },
+   {
+    "id": "riIIjKldNFw",
+    "title": "Highlights | Preston 1 Boro 3 | Matchday 21",
+    "date": "2026-12-12T15:30:32Z",
+    "ch": "UCdXWsJhkXzx5hFJGcxjy_5Q"
+   },
+   {
+    "id": "3QeJQHf6kQQ",
+    "title": "Press Conference | Preston North End",
+    "date": "2026-12-11T13:54:46Z",
+    "ch": "UCdXWsJhkXzx5hFJGcxjy_5Q"
+   },
+   {
+    "id": "mhY_g5B6Nbg",
+    "title": "Inside Matchday | London Stadium",
+    "date": "2026-12-10T11:59:18Z",
+    "ch": "UCdXWsJhkXzx5hFJGcxjy_5Q"
+   },
+   {
+    "id": "iUM43jns2TI",
+    "title": "Highlights | West Ham 0 Boro 2 | Matchday 20",
+    "date": "2026-12-09T00:03:15Z",
+    "ch": "UCdXWsJhkXzx5hFJGcxjy_5Q"
+   },
+   {
+    "id": "lH3JaLfrRmA",
+    "title": "Kim and KJ | Post Match Reaction | West Ham",
+    "date": "2026-12-08T23:04:50Z",
+    "ch": "UCdXWsJhkXzx5hFJGcxjy_5Q"
+   },
+   {
+    "id": "ro-Zi-SqRe0",
+    "title": "Inside Matchday Extra | Derby County",
+    "date": "2026-12-07T14:45:49Z",
+    "ch": "UCdXWsJhkXzx5hFJGcxjy_5Q"
+   },
+   {
+    "id": "Bz83RS5SG-8",
+    "title": "Press Conference | West Ham United",
+    "date": "2026-12-07T14:45:09Z",
+    "ch": "UCdXWsJhkXzx5hFJGcxjy_5Q"
+   }
+  ],
+  "key": true,
+  "at": 1798834252374
  },
  "tv": {
   "list": [
@@ -12563,10 +13153,10 @@
     ]
    }
   ],
-  "at": 1798803878190
+  "at": 1798827037908
  },
  "officials": {
-  "id": "2027-01-01-preston-north-end"
+  "id": "2027-01-09-sunderland"
  },
  "sources": [
   {
@@ -12578,7 +13168,7 @@
    "auto": true,
    "status": "ok",
    "count": 24,
-   "lastOk": "2027-01-01T17:11:16.448Z",
+   "lastOk": "2027-01-01T20:10:52.374Z",
    "rating": 0.9,
    "change": 0,
    "judged": 0,
@@ -12593,7 +13183,7 @@
    "auto": true,
    "status": "ok",
    "count": 50,
-   "lastOk": "2027-01-01T17:11:16.448Z",
+   "lastOk": "2027-01-01T20:10:52.374Z",
    "rating": 0.8,
    "change": 0,
    "judged": 0,
@@ -12608,7 +13198,7 @@
    "auto": true,
    "status": "ok",
    "count": 20,
-   "lastOk": "2027-01-01T17:11:16.448Z",
+   "lastOk": "2027-01-01T20:10:52.374Z",
    "rating": 0.85,
    "change": 0,
    "judged": 0,
@@ -12623,7 +13213,7 @@
    "auto": true,
    "status": "ok",
    "count": 10,
-   "lastOk": "2027-01-01T17:11:16.448Z",
+   "lastOk": "2027-01-01T20:10:52.374Z",
    "rating": 0.5,
    "change": 0,
    "judged": 0,
@@ -12637,8 +13227,8 @@
    "reliability": 0.35,
    "auto": true,
    "status": "ok",
-   "count": 196,
-   "lastOk": "2027-01-01T17:11:16.448Z",
+   "count": 198,
+   "lastOk": "2027-01-01T20:10:52.374Z",
    "rating": 0.35,
    "change": 0,
    "judged": 0,
@@ -12653,7 +13243,7 @@
    "auto": true,
    "status": "ok",
    "count": 50,
-   "lastOk": "2027-01-01T17:11:16.448Z",
+   "lastOk": "2027-01-01T20:10:52.374Z",
    "rating": 0.6,
    "change": 0,
    "judged": 0,
@@ -12668,7 +13258,7 @@
    "auto": true,
    "status": "ok",
    "count": 100,
-   "lastOk": "2027-01-01T17:11:16.448Z",
+   "lastOk": "2027-01-01T20:10:52.374Z",
    "rating": 0.55,
    "change": 0,
    "judged": 0,
@@ -12683,7 +13273,7 @@
    "auto": true,
    "status": "ok",
    "count": 21,
-   "lastOk": "2027-01-01T17:11:16.448Z",
+   "lastOk": "2027-01-01T20:10:52.374Z",
    "rating": 0.9,
    "change": 0,
    "judged": 0,
@@ -12698,7 +13288,7 @@
    "auto": true,
    "status": "ok",
    "count": 10,
-   "lastOk": "2027-01-01T17:11:16.448Z",
+   "lastOk": "2027-01-01T20:10:52.374Z",
    "rating": 0.8,
    "change": 0,
    "judged": 0,
@@ -12713,7 +13303,7 @@
    "auto": true,
    "status": "ok",
    "count": 0,
-   "lastOk": "2027-01-01T17:11:16.448Z",
+   "lastOk": "2027-01-01T20:10:52.374Z",
    "rating": 0.75,
    "change": 0,
    "judged": 0,
@@ -12726,9 +13316,9 @@
    "note": "The main local paper. Craig Johns",
    "reliability": 0.8,
    "auto": true,
-   "status": "ok",
-   "count": 25,
-   "lastOk": "2027-01-01T17:11:16.448Z",
+   "status": "failed",
+   "error": "Site answered 403",
+   "lastOk": "2027-01-01T19:05:33.475Z",
    "rating": 0.8,
    "change": 0,
    "judged": 0,
@@ -12743,7 +13333,7 @@
    "auto": true,
    "status": "ok",
    "count": 10,
-   "lastOk": "2027-01-01T17:11:16.448Z",
+   "lastOk": "2027-01-01T20:10:52.374Z",
    "rating": 0.45,
    "change": 0,
    "judged": 0,
@@ -12758,7 +13348,7 @@
    "auto": true,
    "status": "ok",
    "count": 10,
-   "lastOk": "2027-01-01T17:11:16.448Z",
+   "lastOk": "2027-01-01T20:10:52.374Z",
    "rating": 0.4,
    "change": 0,
    "judged": 0,
@@ -12772,8 +13362,8 @@
    "reliability": 0.65,
    "auto": true,
    "status": "ok",
-   "count": 0,
-   "lastOk": "2027-01-01T17:11:16.448Z",
+   "count": 1,
+   "lastOk": "2027-01-01T20:10:52.374Z",
    "rating": 0.65,
    "change": 0,
    "judged": 0,
@@ -12788,7 +13378,7 @@
    "auto": true,
    "status": "ok",
    "count": 10,
-   "lastOk": "2027-01-01T17:11:16.448Z",
+   "lastOk": "2027-01-01T20:10:52.374Z",
    "rating": 0.35,
    "change": 0,
    "judged": 0,
@@ -12866,9 +13456,19 @@
    "right": 0
   }
  ],
- "updated": "2027-01-01T17:11:16.448Z",
+ "updated": "2027-01-01T20:10:52.374Z",
  "rivalsFixed": true,
  "lessons": [
+  {
+   "title": "Championship roundup: Middlesbrough tighten grip at top with 7-1 mauling of Preston",
+   "topic": "Matches",
+   "by": "ai"
+  },
+  {
+   "title": "Preston plummet from highs of six-goal win to lose by six",
+   "topic": "Matches",
+   "by": "ai"
+  },
   {
    "title": "Tommy Conway's honest admission about Boro's issues with 'physical side of the game'",
    "topic": "Players",
@@ -12891,9 +13491,9 @@
   }
  ],
  "brief": {
-  "key": "v11|'He had nothing to do' - David Strelec's dad reveals truth behind Middlesbrough exit|David Strelec's dad pinpoints striker's Middlesbrough 'turning point' after transfer|Strelec departs Middlesbrough for Viktoria Plzen|David Strelec's first words as Middlesbrough transfer exit is officially confirmed|'Driving me mad!' - Bolton boss on Amario Cozier-Duberry's Middlesbrough loan success|Boro dream goes on for lifelong fan Eric – thanks to kindness of football friends|Middlesbrough new signings January 2027: Full list of confirmed transfers in and out, plus net spend|Middlesbrough can solve £6.5m transfer issue by granting Cardiff City fans’ wish|Middlesbrough's bold January transfer plans revealed - three areas to be strengthened|Middlesbrough's January transfer window plan revealed with one crucial objective|Premier League strikers who may be available for loan as Middlesbrough seek Strelec replacement|Harriers extend Campbell loan and sign Saunders|How many fans Middlesbrough are set to bring to Sunderland confirmed|Drama & pain, hope & belief - time is now for Middlesbrough after year like no other|'Make or break' - Championship transfer window preview|Max Dowman update will alert Middlesbrough, Wolves & Stoke City|David Strelec plan revealed after Middlesbrough confirm January transfer agreement|Middlesbrough's January transfer priority and an added preference for a new signing|Middlesbrough star 'out to prove haters wrong' & relishing chance he didn't expect|Neto Borges reflects on massive Middlesbrough turnaround in 2026 and names one big motivation",
-  "at": "2027-01-01T14:10:36.789Z",
-  "overall": null,
+  "key": "v11|'He had nothing to do' - David Strelec's dad reveals truth behind Middlesbrough exit|David Strelec's dad pinpoints striker's Middlesbrough 'turning point' after transfer|Strelec departs Middlesbrough for Viktoria Plzen|David Strelec's first words as Middlesbrough transfer exit is officially confirmed|'Driving me mad!' - Bolton boss on Amario Cozier-Duberry's Middlesbrough loan success|'It's a massive day for everyone' - Middlesbrough boss Kim Hellberg's verdict after Preston win|The questions Boro emphatically answered in their biggest victory under Kim Hellberg|Boro dream goes on for lifelong fan Eric – thanks to kindness of football friends|Middlesbrough new signings January 2027: Full list of confirmed transfers in and out, plus net spend|Middlesbrough can solve £6.5m transfer issue by granting Cardiff City fans’ wish|Middlesbrough's bold January transfer plans revealed - three areas to be strengthened|Middlesbrough's January transfer window plan revealed with one crucial objective|Premier League strikers who may be available for loan as Middlesbrough seek Strelec replacement|Harriers extend Campbell loan and sign Saunders|How many fans Middlesbrough are set to bring to Sunderland confirmed|Drama & pain, hope & belief - time is now for Middlesbrough after year like no other|'Make or break' - Championship transfer window preview|Max Dowman update will alert Middlesbrough, Wolves & Stoke City|David Strelec plan revealed after Middlesbrough confirm January transfer agreement|Middlesbrough's January transfer priority and an added preference for a new signing|Middlesbrough star 'out to prove haters wrong' & relishing chance he didn't expect|Neto Borges reflects on massive Middlesbrough turnaround in 2026 and names one big motivation",
+  "at": "2027-01-01T18:50:54.983Z",
+  "overall": "David Strelec has officially left Middlesbrough to join Viktoria Plzen, while transfer plans for January continue to develop.",
   "points": [
    {
     "topic": "Transfers",
@@ -12908,12 +13508,34 @@
    },
    {
     "topic": "Transfers",
-    "text": "Layton Campbell's loan spell has been extended by Kidderminster Harriers.",
+    "text": "Kidderminster Harriers have extended the loan of Middlesbrough striker Layton Campbell.",
     "from": [
      {
       "title": "Harriers extend Campbell loan and sign Saunders",
       "url": "https://www.bbc.co.uk/sport/football/articles/ck4gg75wl485o?at_medium=RSS&at_campaign=rss",
       "source": "BBC Sport"
+     }
+    ]
+   },
+   {
+    "topic": "Transfers",
+    "text": "Bolton's manager has commented on the success of Amario Cozier-Duberry's loan spell.",
+    "from": [
+     {
+      "title": "'Driving me mad!' - Bolton boss on Amario Cozier-Duberry's Middlesbrough loan success",
+      "url": "https://www.gazettelive.co.uk/sport/football/football-news/driving-mad-bolton-boss-amario-35122608",
+      "source": "Teesside Live"
+     }
+    ]
+   },
+   {
+    "topic": "Manager",
+    "text": "Kim Hellberg has given his verdict following the win against Preston.",
+    "from": [
+     {
+      "title": "'It's a massive day for everyone' - Middlesbrough boss Kim Hellberg's verdict after Preston win",
+      "url": "https://www.gazettelive.co.uk/sport/football/football-news/its-massive-day-everyone-middlesbrough-35127418",
+      "source": "Teesside Live"
      }
     ]
    },
@@ -12929,6 +13551,6 @@
     ]
    }
   ],
-  "stories": 20
+  "stories": 22
  }
 }

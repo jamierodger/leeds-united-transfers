@@ -1,5 +1,5 @@
 {
- "note": "Official Instagram accounts, each checked by eye for Instagram’s blue tick on the date below. Players not listed here are looked up on Wikidata.",
+ "note": "Official Instagram accounts. players: each seen with Instagram’s blue tick on the date below. named: the tick could not be checked, as Instagram now asks for a sign-in, so each has other evidence. Players in neither list are looked up on Wikidata.",
  "checked": "2027-01-01",
  "players": {
   "Ashley Phillips": "ashleyphillips",
@@ -9,5 +9,47 @@
   "Jeremy Sarmiento": "jeremy7official",
   "Leo Castledine": "leo.castledine",
   "Sontje Hansen": "sontje.hansen"
+ },
+ "named": {
+  "Tommy Conway": [
+   "tommyconway_",
+   "Linked from the Scottish FA’s page about him"
+  ],
+  "Radek Vítek": [
+   "radekvitek_",
+   "Linked from his own X account"
+  ],
+  "Myles Peart-Harris": [
+   "mylespeartharris",
+   "Linked from his own X account"
+  ],
+  "Luke Ayling": [
+   "luke_ayling2",
+   "Listed by FBref and two profiles, about 150,000 followers"
+  ],
+  "Delano Burgzorg": [
+   "delanoburgzorg",
+   "Named by boro.news, 19,000 followers"
+  ],
+  "Callum Brittain": [
+   "callum.brittain",
+   "Its profile tags the club, 19,000 followers"
+  ],
+  "George Edmundson": [
+   "georgeedmundson__",
+   "Its profile tags the club, 51,000 followers"
+  ],
+  "Connor Barron": [
+   "connorbarron29",
+   "Its profile tags Rangers, his parent club, 58,000 followers"
+  ],
+  "Rokas Pukštas": [
+   "rokaspukstas",
+   "Its profile tags Hajduk Split, his last club, 27,000 followers"
+  ],
+  "Max Arfsten": [
+   "maxarfsten",
+   "Its profile tags Columbus Crew, his last club, 25,000 followers"
+  ]
  }
 }

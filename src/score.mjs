@@ -24,10 +24,13 @@ export function credibility(reports, now) {
   const latest = [...reports].sort((a, b) => b.date.localeCompare(a.date)), recent = latest.filter(r => +new Date(latest[0].date) - new Date(r.date) < 14 * DAY);
   const adv = recent.find(r => !r.denied && !talk(r) && ['Medical', 'Deal agreed'].includes(r.stage)); if (adv) { s += 10; why.push(`Reported stage: ${adv.stage.toLowerCase()}`); }
   // Shut down: the last solid word is that he is staying put or going elsewhere. Anything newer that says otherwise reopens it.
-  const shut = latest.find(r => r.denied && !talk(r)), after = shut ? latest.filter(r => r.date > shut.date && !r.denied && !talk(r) && reliability(r.origin) >= reliability(shut.origin)) : [];
+  // It takes someone at least as reliable, and not just repeating the same outlet. Until then a denial stands for a month.
+  const since = d => latest.filter(r => r.date > d.date && !(r.origin === d.origin && r.source !== r.origin) && !r.denied && !talk(r) && reliability(r.origin) >= reliability(d.origin));
+  const denials = latest.filter(r => r.denied && !talk(r)), holds = d => !since(d).length && new Date(latest[0].date) - new Date(d.date) < 30 * DAY;
+  const shut = denials.find(holds) ?? denials[0], after = shut ? since(shut) : [];
   const over = shut && !after.length && ['staying', 'elsewhere'].includes(shut.why) && recent.includes(shut);
   if (over) { s = Math.min(s * 0.25, 12); why.push(shut.why === 'staying' ? `${shut.origin} says he is staying where he is` : `${shut.origin} says he is going to another club`); }
-  else if (shut && recent.includes(shut)) { const no = ['no-plan', 'not-for-sale'].includes(shut.why); s *= no ? 0.3 : 0.55; why.push(no ? `${shut.origin} reports no plan for this to happen` : 'Someone involved has denied or played it down'); }
+  else if (shut && (recent.includes(shut) || holds(shut))) { const no = ['no-plan', 'not-for-sale'].includes(shut.why); s *= no ? 0.3 : 0.55; why.push(no ? `${shut.origin} reports no plan for this to happen` : 'Someone involved has denied or played it down'); }
   if (reports.every(talk)) why.push('Only opinion or pundit talk, so scored low');
   else if (now && now - new Date(latest[0].date) > 21 * DAY) why.push('Nothing new for over three weeks, so the score is fading');
   s = Math.round(Math.max(3, Math.min(95, s)));

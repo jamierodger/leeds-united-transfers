@@ -1,6 +1,41 @@
 {
- "_help": "As config/sources.json. Ratings are a starting judgement.",
+ "_help": "As config/sources.json. Ratings are a starting judgement. also: the same outlet's other feeds. type list: a news page with no feed, whose stories are the links that fit paths. titled: the headline itself has to name Boro.",
  "feeds": [
+  {
+   "id": "official",
+   "name": "Middlesbrough (official)",
+   "reliability": 1,
+   "clubOnly": true,
+   "type": "sitemap",
+   "feed": "https://www.mfc.co.uk/sitemap.xml",
+   "paths": "/news/20\\d\\d/[a-z]+/\\d\\d/[^/]+/?$",
+   "site": "https://www.mfc.co.uk/news",
+   "checked": true,
+   "note": "The club’s own news, read from its list of pages"
+  },
+  {
+   "id": "athletic",
+   "name": "The Athletic",
+   "reliability": 0.9,
+   "clubOnly": false,
+   "feed": "https://www.nytimes.com/athletic/rss/football/middlesbrough/",
+   "site": "https://www.nytimes.com/athletic/football/championship/",
+   "checked": true,
+   "note": "Its stories about Boro. Needs a subscription to read in full",
+   "titled": true
+  },
+  {
+   "id": "sky",
+   "name": "Sky Sports",
+   "reliability": 0.85,
+   "clubOnly": true,
+   "type": "list",
+   "feed": "https://www.skysports.com/middlesbrough-news",
+   "paths": "/football/news/\\d+/[a-z0-9-]+",
+   "site": "https://www.skysports.com/middlesbrough",
+   "checked": true,
+   "note": "No feed, so its Boro news page is read"
+  },
   {
    "id": "bbc",
    "name": "BBC Sport",
@@ -8,7 +43,10 @@
    "clubOnly": true,
    "feed": "https://feeds.bbci.co.uk/sport/football/teams/middlesbrough/rss.xml",
    "site": "https://www.bbc.co.uk/sport/football/teams/middlesbrough",
-   "checked": false
+   "checked": false,
+   "also": [
+    "https://feeds.bbci.co.uk/sport/football/championship/rss.xml"
+   ]
   },
   {
    "id": "northern-echo",
@@ -110,7 +148,10 @@
    "feed": "https://www.gazettelive.co.uk/all-about/middlesbrough-fc/?service=rss",
    "site": "https://www.gazettelive.co.uk/all-about/middlesbrough-fc",
    "checked": false,
-   "note": "The main local paper. Craig Johns"
+   "note": "The main local paper. Craig Johns",
+   "also": [
+    "https://www.gazettelive.co.uk/sport/football/transfer-news/?service=rss"
+   ]
   },
   {
    "id": "the72",
@@ -149,30 +190,32 @@
    "feed": "https://vitalfootball.co.uk/tag/middlesbrough/feed/",
    "site": "https://vitalfootball.co.uk",
    "checked": false
+  },
+  {
+   "id": "hard-tackle",
+   "name": "The Hard Tackle",
+   "reliability": 0.3,
+   "clubOnly": true,
+   "relays": true,
+   "feed": "https://thehardtackle.com/category/championship/middlesbrough/feed/",
+   "site": "https://thehardtackle.com/category/championship/middlesbrough/",
+   "checked": true,
+   "note": "Transfer talk, mostly repeated from other outlets"
+  },
+  {
+   "id": "givemesport",
+   "name": "GiveMeSport",
+   "reliability": 0.35,
+   "clubOnly": false,
+   "relays": true,
+   "feed": "https://www.givemesport.com/feed/tag/middlesbrough/",
+   "site": "https://www.givemesport.com/tag/middlesbrough/",
+   "checked": true,
+   "note": "National site. Some of its own transfer stories, many repeated",
+   "titled": true
   }
  ],
  "links": [
-  {
-   "id": "official",
-   "name": "Middlesbrough (official)",
-   "reliability": 1,
-   "site": "https://www.mfc.co.uk/news",
-   "note": "The club’s own site. No feed found yet, so it is not read directly"
-  },
-  {
-   "id": "sky",
-   "name": "Sky Sports",
-   "reliability": 0.85,
-   "site": "https://www.skysports.com/middlesbrough",
-   "note": "No Boro feed found. Scored when others credit it"
-  },
-  {
-   "id": "athletic",
-   "name": "The Athletic",
-   "reliability": 0.9,
-   "site": "https://www.nytimes.com/athletic/football/championship/",
-   "note": "Scored when others credit it"
-  },
   {
    "id": "teamtalk",
    "name": "TEAMtalk",

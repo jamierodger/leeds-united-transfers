@@ -76,11 +76,17 @@ export async function run(state, { f = fetch, now = Date.now(), log = console.lo
     if (w && w.id !== id) { for (const r of state.reports) for (const q of r.players) if (q.id === id) q.id = w.id; delete state.players[id]; }
   }
 
+  state.passed ??= {}; for (const u in state.passed) if (now - state.passed[u] > 150 * DAY) delete state.passed[u];
   const results = await Promise.all(sources.feeds.map(async s => { try { 
-    const src = { ...s, feed: state.feeds?.[s.id] || s.feed };
-    try { return { s, items: await readFeed(src, f, { seen: urls, now }) }; }
+    const src = { ...s, feed: state.feeds?.[s.id] || s.feed }, seen = new Set([...urls, ...Object.keys(state.passed)]);
+    try {
+      const items = await readFeed(src, f, { seen, now });
+      // also: the same outlet's other feeds. They can cover more than the club, so the headline has to name it.
+      for (const u of s.also || []) try { const had = new Set(items.map(i => i.url)); items.push(...(await readFeed({ ...src, feed: u }, f, { now })).filter(i => !had.has(i.url) && aboutClub(i, { ...s, clubOnly: false, titled: true }))); } catch (e) { log(`  ${s.name}, second feed: ${e.message}`); }
+      return { s, items };
+    }
     catch (e) {
-      if (s.type === 'sitemap' || !/answered 4(?:04|10)|Not a news feed/.test(e.message)) throw e;
+      if (s.type || !/answered 4(?:04|10)|Not a news feed/.test(e.message)) throw e;
       const moved = await findFeed(src, f).catch(() => null); if (!moved) throw e;
       const items = await readFeed({ ...src, feed: moved }, f, { seen: urls, now }); (state.feeds ??= {})[s.id] = moved; log(`  ${s.name} has moved to ${moved}`); return { s, items };
     }
@@ -104,7 +110,8 @@ export async function run(state, { f = fetch, now = Date.now(), log = console.lo
     for (const it of items || []) {
       // A leak is often updated in place, such as when a real photo turns up: move it back to the top.
       if (s.topic && urls.has(it.url)) { const r = state.reports.find(r => r.url === it.url); if (r && it.date > new Date(r.date) && it.date - now < DAY) { r.title = it.title; r.date = it.date.toISOString(); } }
-      const age = now - it.date; if (urls.has(it.url) || age > 45 * DAY || age < -DAY || !aboutClub(it, s)) continue;
+      const age = now - it.date; if (urls.has(it.url)) continue;
+      if (age > 45 * DAY || age < -DAY || !aboutClub(it, s)) { if (s.type) state.passed[it.url] = now; continue; } // a page read one story at a time: do not open this one again
       if (s.sister && titles.get(norm(it.title)) === s.sister) continue; // the same article on a sister site
       const { later, ...r } = await readStory(it, s, { state, wiki, rivals: rivalsAt(state, it.date) });
       if (later && age < 21 * DAY) continue; // a name could not be checked: try this story again next run

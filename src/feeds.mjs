@@ -1,5 +1,5 @@
 // Reads RSS/Atom feeds. Checks each site's robots.txt first and only keeps headline-level data.
-import { club, rx } from './club.mjs';
+import { club, isUs, rx } from './club.mjs';
 export const UA = process.env.TRACKER_UA || 'LeedsTransferTracker/0.2 (+https://github.com/jamierodger/leeds-united-transfers; non-commercial fan project)';
 const ENT = { amp: '&', lt: '<', gt: '>', quot: '"', apos: "'", nbsp: ' ', rsquo: '’', lsquo: '‘', rdquo: '”', ldquo: '“', ndash: '–', mdash: '—', hellip: '…', pound: '£', euro: '€' };
 const decodeOnce = s => s.replace(/&(#x?[0-9a-f]+|\w+);/gi, (m, e) => {
@@ -72,7 +72,7 @@ export async function readFeed(src, f = fetch, { seen = new Set(), now = Date.no
   const res = await get(src.feed, f); paid(res);
   if (!res.ok) throw new Error(`Site answered ${res.status}`);
   const text = await res.text();
-  const items = src.type === 'sitemap' ? await readSitemap(text, f, seen, now) : parseFeed(text); for (const i of items) i.ai = ai; return items;
+  const items = src.type === 'sitemap' ? await readSitemap(text, f, seen, now, src.paths) : src.type === 'list' ? await readList(text, f, seen, src) : parseFeed(text); for (const i of items) i.ai = ai; return items;
 }
 
 const TITLE_END = rx('i')`\s*[|–-]\s*${club.titleEnd}\s*$`;
@@ -80,23 +80,42 @@ const TITLE_END = rx('i')`\s*[|–-]\s*${club.titleEnd}\s*$`;
 const meta = (h, k) => { for (const [t] of h.matchAll(/<meta\b[^>]*>/gi)) if (new RegExp(`(?:property|name)=["']${k}["']`, 'i').test(t)) return clean(t.match(/content="([^"]*)"|content='([^']*)'/i)?.slice(1).find(x => x !== undefined)); return ''; };
 // A plain date shown on the page, such as "23 Dec 26".
 const printed = h => { const m = h.match(/>\s*(\d{1,2}) (Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Oct|Nov|Dec) (\d{2})\s*</); return m ? `${m[1]} ${m[2]} 20${m[3]} 12:00 UTC` : null; };
-export function parseArticle(html, url) {
-  const title = (meta(html, 'og:title') || clean(tag(html, 'h1')) || clean(tag(html, 'title'))).replace(TITLE_END, '');
-  const date = new Date(meta(html, 'article:published_time') || html.match(/\\?"datePublished\\?"\s*:\s*\\?"([^"\\]+)/)?.[1] || printed(html) || NaN);
-  return { title, url, date, desc: meta(html, 'og:description') || meta(html, 'description'), body: '', tags: [] };
+// Some sites give every page the club's own name as its title. The real headline is somewhere in the page's data, and matches the end of its address. If not, the address itself is used.
+const letters = s => String(s).normalize('NFD').replace(/[^a-z0-9]/gi, '').toLowerCase();
+function realTitle(html, url) {
+  const end = decodeURIComponent(new URL(url).pathname).replace(/\/$/, '').split('/').pop(), want = letters(end); if (!want) return '';
+  for (const [, t] of html.matchAll(/\\?"(?:headline|title|name|heading)\\?"\s*:\s*\\?"((?:[^"\\]|\\[^"])+?)\\?"/gi)) { const c = clean(t.replace(/\\u([0-9a-f]{4})/gi, (m, h) => String.fromCharCode(parseInt(h, 16)))); if (letters(c) === want) return c; }
+  return end.replace(/-+$/, '').replace(/---+/g, ' | ').replace(/--/g, ': ').replace(/-/g, ' ').replace(/(^|[\s|])(\p{Ll})/gu, (m, a, b) => a + b.toUpperCase());
 }
-export async function readSitemap(xml, f, seen, now) {
+export function parseArticle(html, url) {
+  let title = (meta(html, 'og:title') || clean(tag(html, 'h1')) || clean(tag(html, 'title'))).replace(TITLE_END, '');
+  const made = isUs(title.replace(/ F\.?C\.?$/, '')) || /^(?:news|home)$/i.test(title); if (made) title = realTitle(html, url); // one word, such as "Ticket", is no headline
+  const date = new Date(meta(html, 'article:published_time') || html.match(/\\?"datePublished\\?"\s*:\s*\\?"([^"\\]+)/)?.[1] || printed(html) || NaN);
+  const day = isNaN(date) && new URL(url).pathname.match(/\/(20\d\d)\/([a-z]{3})[a-z]*\/(\d\d)\//i); if (day) date.setTime(Date.parse(`${day[3]} ${day[2]} ${day[1]} 12:00 UTC`)); // the day is in the address
+  return { ...(made && !/\s/.test(title) && { skip: true }), title, url, date, desc: meta(html, 'og:description') || meta(html, 'description'), body: '', tags: [] };
+}
+export async function readSitemap(xml, f, seen, now, paths = '/en/news/[^/]+/?$') {
   if (!/<urlset[\s>]/i.test(xml)) throw new Error('Not a sitemap');
+  const fits = new RegExp(paths), twice = new Set();
   const list = [...xml.matchAll(/<url>([\s\S]*?)<\/url>/gi)].map(([, x]) => ({ url: safeUrl(clean(tag(x, 'loc'))), mod: new Date(clean(tag(x, 'lastmod'))) }))
-    .filter(x => x.url && /\/en\/news\/[^/]+\/?$/.test(x.url) && now - x.mod < 14 * 864e5 && !seen.has(x.url)).sort((a, b) => b.mod - a.mod).slice(0, 20);
+    .filter(x => x.url && fits.test(x.url) && !twice.has(x.url) && twice.add(x.url) && now - x.mod < 14 * 864e5 && !seen.has(x.url)).sort((a, b) => b.mod - a.mod).slice(0, 20);
   const out = []; let failed = 0;
   for (const x of list) {
     const r = await get(x.url, f).catch(() => null); if (!r?.ok) { failed++; continue; }
     const a = parseArticle(await r.text(), x.url); if (!a.title) { failed++; continue; }
-    if (isNaN(a.date)) a.date = x.mod; // the page gave no publish date, so use when it last changed
-    out.push(a);
+    if (isNaN(a.date)) a.date = now - x.mod < 864e5 && x.mod.toISOString().endsWith('T00:00:00.000Z') ? new Date(now) : x.mod; // no publish date on the page, so use when it last changed. Some sites give only the day
+    if (+a.date > now) a.date = new Date(now); out.push(a);
   }
   if (list.length && failed === list.length) throw new Error('Articles could not be read');
+  return out;
+}
+
+// For a site whose news page lists its stories but has no feed: read each new story's headline and date. paths says which links are stories.
+export async function readList(html, f, seen, src) {
+  const all = [...new Set([...html.matchAll(new RegExp(src.paths, 'g'))].map(m => new URL(m[0], src.feed).href))]; if (!all.length) throw new Error('No stories found on the page');
+  const out = [], list = all.filter(u => !seen.has(u)).slice(0, 10); let failed = 0;
+  for (const u of list) { const r = await get(u, f, PAGE).catch(() => null), a = r?.ok && parseArticle(await r.text(), u); if (a?.title && !isNaN(a.date)) out.push(a); else failed++; }
+  if (list.length && failed === list.length) throw new Error('Stories could not be read');
   return out;
 }
 
