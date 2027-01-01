@@ -50,8 +50,8 @@
    "nat": "English",
    "stats": {
     "club": "Middlesbrough",
-    "apps": 8,
-    "goals": 0
+    "apps": 9,
+    "goals": 1
    },
    "wiki": "https://en.wikipedia.org/wiki/Sam_Byram",
    "ig": null,
@@ -164,8 +164,8 @@
    "nat": "Scottish",
    "stats": {
     "club": "Middlesbrough",
-    "apps": 104,
-    "goals": 29
+    "apps": 105,
+    "goals": 30
    },
    "wiki": "https://en.wikipedia.org/wiki/Tommy_Conway",
    "ig": "tommyconway_",
@@ -183,8 +183,8 @@
    "nat": "American",
    "stats": {
     "club": "Middlesbrough",
-    "apps": 97,
-    "goals": 2
+    "apps": 98,
+    "goals": 4
    },
    "wiki": "https://en.wikipedia.org/wiki/Aidan_Morris",
    "ig": null,
@@ -202,8 +202,8 @@
    "nat": "English",
    "stats": {
     "club": "Middlesbrough",
-    "apps": 19,
-    "goals": 5
+    "apps": 20,
+    "goals": 7
    },
    "wiki": "https://en.wikipedia.org/wiki/Amario_Cozier-Duberry",
    "ig": "cozierduberry",
@@ -373,8 +373,8 @@
    "nat": "Scottish",
    "stats": {
     "club": "Middlesbrough",
-    "apps": 18,
-    "goals": 1
+    "apps": 23,
+    "goals": 2
    },
    "wiki": "https://en.wikipedia.org/wiki/Kyle_Joseph",
    "ig": null,
@@ -583,7 +583,7 @@
   }
  ],
  "moves": [],
- "updated": "2027-01-01T20:37:16.632Z",
+ "updated": "2027-01-01T21:40:40.012Z",
  "seeded": false,
  "players": [
   {
@@ -616,7 +616,7 @@
      "5 original sources, strongest: BBC Sport"
     ]
    },
-   "heat": 7.11,
+   "heat": 7.04,
    "trend": "hotter",
    "days": [
     0,
@@ -753,8 +753,8 @@
    "pos": "winger, attacking midfielder",
    "stats": {
     "club": "Middlesbrough",
-    "apps": 19,
-    "goals": 5
+    "apps": 20,
+    "goals": 7
    },
    "wiki": "https://en.wikipedia.org/wiki/Amario_Cozier-Duberry",
    "verified": true,
@@ -767,7 +767,7 @@
      "1 original source, strongest: Teesside Live"
     ]
    },
-   "heat": 0.89,
+   "heat": 0.88,
    "trend": "new",
    "days": [
     0,
@@ -1996,6 +1996,22 @@
    "category": "Matches"
   },
   {
+   "title": "Kim Hellberg: Post Match Reaction | Sheffield United",
+   "url": "https://www.mfc.co.uk/news/2026/december/26/kim-hellberg--post-match-reaction---sheffield-united/",
+   "source": "Middlesbrough (official)",
+   "origin": "Middlesbrough (official)",
+   "date": "2026-12-26T12:00:00.000Z",
+   "category": "Matches"
+  },
+  {
+   "title": "Match Review: Sheffield United 1 Boro 0",
+   "url": "https://www.mfc.co.uk/news/2026/december/26/match-review--sheffield-united-1-boro-0-/",
+   "source": "Middlesbrough (official)",
+   "origin": "Middlesbrough (official)",
+   "date": "2026-12-26T12:00:00.000Z",
+   "category": "Matches"
+  },
+  {
    "title": "Major Middlesbrough fitness boost but surprise absence for Sheffield United clash",
    "url": "https://www.thenorthernecho.co.uk/sport/26847715.major-middlesbrough-fitness-boost-ahead-key-championship-spell/?ref=rss",
    "source": "The Northern Echo",
@@ -2018,6 +2034,14 @@
    "origin": "The Northern Echo",
    "date": "2026-12-26T06:00:00.000Z",
    "category": "Matches"
+  },
+  {
+   "title": "Merry Christmas From Mfc",
+   "url": "https://www.mfc.co.uk/news/2026/december/25/merry-christmas-from-mfc/",
+   "source": "Middlesbrough (official)",
+   "origin": "Middlesbrough (official)",
+   "date": "2026-12-25T12:00:00.000Z",
+   "category": "Fans and community"
   },
   {
    "title": "Sheffield United vs Middlesbrough Preview: Prediction, Probable Lineups, Tactics, Team News & Key Stats",
@@ -2050,6 +2074,22 @@
    "origin": "The Northern Echo",
    "date": "2026-12-24T14:00:00.000Z",
    "category": "Fans and community"
+  },
+  {
+   "title": "Club Statement: Sunderland Tickets",
+   "url": "https://www.mfc.co.uk/news/2026/december/24/club-statement--sunderland-tickets/",
+   "source": "Middlesbrough (official)",
+   "origin": "Middlesbrough (official)",
+   "date": "2026-12-24T12:00:00.000Z",
+   "category": "Fans and community"
+  },
+  {
+   "title": "Rio Patterson Powell Joins Gateshead On Loan",
+   "url": "https://www.mfc.co.uk/news/2026/december/24/rio-patterson-powell-joins-gateshead-on-loan/",
+   "source": "Middlesbrough (official)",
+   "origin": "Middlesbrough (official)",
+   "date": "2026-12-24T12:00:00.000Z",
+   "category": "Transfer talk"
   },
   {
    "title": "Middlesbrough's Championship rivals appointing ex-Newcastle striker as stand-in boss",
@@ -2108,6 +2148,14 @@
    "origin": "The Northern Echo",
    "date": "2026-12-23T12:00:00.000Z",
    "category": "Injuries and team news"
+  },
+  {
+   "title": "Frankie Coulson Loaned To South Shields",
+   "url": "https://www.mfc.co.uk/news/2026/december/23/frankie-coulson-loaned-to-south-shields/",
+   "source": "Middlesbrough (official)",
+   "origin": "Middlesbrough (official)",
+   "date": "2026-12-23T12:00:00.000Z",
+   "category": "Transfer talk"
   },
   {
    "title": "Middlesbrough man emerges as injury doubt ahead of Sheffield United trip",
@@ -2191,6 +2239,15 @@
    "category": "Matches"
   },
   {
+   "title": "Kim Hellberg Pre Match Media: Sheffield United",
+   "url": "https://www.mfc.co.uk/news/2026/december/22/kim-hellberg-pre-match-media--sheffield-united/",
+   "source": "Middlesbrough (official)",
+   "origin": "Middlesbrough (official)",
+   "date": "2026-12-22T12:00:00.000Z",
+   "category": "Matches",
+   "unsure": true
+  },
+  {
    "title": "Top for Christmas but will 2027 deliver for Boro?",
    "url": "https://www.bbc.co.uk/sport/football/articles/cv622rew623do?at_medium=RSS&at_campaign=rss",
    "source": "BBC Sport",
@@ -2224,6 +2281,40 @@
    "category": "Premier League"
   },
   {
+   "title": "Inside Matchday: Boro V Portsmouth",
+   "url": "https://www.mfc.co.uk/news/2026/december/21/inside-matchday--boro-v-portsmouth/",
+   "source": "Middlesbrough (official)",
+   "origin": "Middlesbrough (official)",
+   "date": "2026-12-21T12:00:00.000Z",
+   "category": "Premier League",
+   "unsure": true
+  },
+  {
+   "title": "Mfc Partner Dinner",
+   "url": "https://www.mfc.co.uk/news/2026/december/21/mfc-partner-dinner/",
+   "source": "Middlesbrough (official)",
+   "origin": "Middlesbrough (official)",
+   "date": "2026-12-21T12:00:00.000Z",
+   "category": "Players",
+   "unsure": true
+  },
+  {
+   "title": "Loan Watch: Jack Daley Scores First Pro Goal",
+   "url": "https://www.mfc.co.uk/news/2026/december/21/loan-watch--jack-daley-scores-first-pro-goal/",
+   "source": "Middlesbrough (official)",
+   "origin": "Middlesbrough (official)",
+   "date": "2026-12-21T12:00:00.000Z",
+   "category": "Transfer talk"
+  },
+  {
+   "title": "Match Review: Boro U18s 2 Everton U18s 2",
+   "url": "https://www.mfc.co.uk/news/2026/december/21/match-review--boro-u18s-2-everton-u18s-2/",
+   "source": "Middlesbrough (official)",
+   "origin": "Middlesbrough (official)",
+   "date": "2026-12-21T12:00:00.000Z",
+   "category": "Women and academy"
+  },
+  {
    "title": "Middlesbrough head coach Kim Hellberg goes on Sunderland scouting mission",
    "url": "https://www.thenorthernecho.co.uk/sport/26834110.middlesbrough-head-coach-kim-hellbergs-sunderland-scouting-mission/?ref=rss",
    "source": "The Northern Echo",
@@ -2245,6 +2336,15 @@
    "source": "BBC Sport",
    "origin": "BBC Sport",
    "date": "2026-12-20T19:07:15.000Z",
+   "category": "Matches",
+   "unsure": true
+  },
+  {
+   "title": "Highlights: Boro 1 Portsmouth 0",
+   "url": "https://www.mfc.co.uk/news/2026/december/20/highlights--boro-1-portsmouth-0/",
+   "source": "Middlesbrough (official)",
+   "origin": "Middlesbrough (official)",
+   "date": "2026-12-20T12:00:00.000Z",
    "category": "Matches",
    "unsure": true
   },
@@ -2323,104 +2423,6 @@
    "origin": "The Northern Echo",
    "date": "2026-12-19T16:59:52.000Z",
    "category": "Matches"
-  },
-  {
-   "title": "Callum Brittain absence explained as Kim Hellberg makes three Boro changes for Pompey",
-   "url": "https://www.thenorthernecho.co.uk/sport/26832439.middlesbrough-team-news-vs-portsmouth-callum-brittain-absent/?ref=rss",
-   "source": "The Northern Echo",
-   "origin": "The Northern Echo",
-   "date": "2026-12-19T13:47:10.000Z",
-   "category": "Injuries and team news"
-  },
-  {
-   "title": "The revealing Riverside statistic dominating Boro's thoughts ahead of Portsmouth game",
-   "url": "https://www.thenorthernecho.co.uk/sport/26828795.boros-riverside-record-spotlight-ahead-portsmouth-game/?ref=rss",
-   "source": "The Northern Echo",
-   "origin": "The Northern Echo",
-   "date": "2026-12-19T06:00:00.000Z",
-   "category": "Matches"
-  },
-  {
-   "title": "Middlesbrough vs Portsmouth Preview: Prediction, Probable Lineups, Tactics, Team News & Key Stats",
-   "url": "https://thehardtackle.com/round-up/2026/12/19/middlesbrough-vs-portsmouth-preview-prediction-probable-lineups-tactics-team-news-key-stats/",
-   "source": "The Hard Tackle",
-   "origin": "The Hard Tackle",
-   "date": "2026-12-18T18:30:25.000Z",
-   "category": "Injuries and team news"
-  },
-  {
-   "title": "Will Lankshear injury latest as Kim Hellberg says: 'This can't happen without him'",
-   "url": "https://www.thenorthernecho.co.uk/sport/26828744.will-lankshear-middlesbrough-injury-latest-amid-kim-hellberg-warning/?ref=rss",
-   "source": "The Northern Echo",
-   "origin": "The Northern Echo",
-   "date": "2026-12-18T12:00:00.000Z",
-   "category": "Injuries and team news"
-  },
-  {
-   "title": "Danny Mills reveals why he refused to play against Leeds for Middlesbrough",
-   "url": "https://www.fourfourtwo.com/person/i-could-be-hammering-a-nail-into-the-coffin-danny-mills-on-why-he-refused-to-face-leeds-while-on-loan-at-middlesbrough",
-   "source": "FourFourTwo",
-   "origin": "FourFourTwo",
-   "date": "2026-12-18T10:11:46.000Z",
-   "category": "Players"
-  },
-  {
-   "title": "The 'balance' Kim Hellberg wants Middlesbrough to strike in January transfer window",
-   "url": "https://www.thenorthernecho.co.uk/sport/26828281.middlesbrough-kim-hellberg-wants-balance-january-transfer-window/?ref=rss",
-   "source": "The Northern Echo",
-   "origin": "The Northern Echo",
-   "date": "2026-12-18T06:00:00.000Z",
-   "category": "Transfer talk"
-  },
-  {
-   "title": "Former Middlesbrough midfielder Paul Ince charged with assaulting a police officer",
-   "url": "https://www.thenorthernecho.co.uk/sport/26828333.ex-england-star-paul-ince-charged-assaulting-police-officer/?ref=rss",
-   "source": "The Northern Echo",
-   "origin": "The Northern Echo",
-   "date": "2026-12-17T18:28:24.000Z",
-   "category": "Other club news",
-   "unsure": true
-  },
-  {
-   "title": "Hellberg gives Boro 10/10 for season so far",
-   "url": "https://www.bbc.co.uk/sport/football/articles/cqy7rre845yzo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Sport",
-   "origin": "BBC Sport",
-   "date": "2026-12-17T17:31:44.000Z",
-   "category": "Manager and staff"
-  },
-  {
-   "title": "Alfie Jones injury admission as Riley McGree returns to Boro squad for Portsmouth",
-   "url": "https://www.thenorthernecho.co.uk/sport/26827859.riley-mcgree-back-middlesbrough-squad-portsmouth-game/?ref=rss",
-   "source": "The Northern Echo",
-   "origin": "The Northern Echo",
-   "date": "2026-12-17T14:47:47.000Z",
-   "category": "Injuries and team news"
-  },
-  {
-   "title": "Pick of the stats: Middlesbrough v Portsmouth",
-   "url": "https://www.bbc.co.uk/sport/football/articles/cmx2883qry21o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Sport",
-   "origin": "BBC Sport",
-   "date": "2026-12-17T12:30:56.000Z",
-   "category": "Matches",
-   "unsure": true
-  },
-  {
-   "title": "Cruz Ibeh's Middlesbrough situation explained amid lack of first team involvement",
-   "url": "https://www.thenorthernecho.co.uk/sport/26824779.cruz-ibehs-middlesbrough-situation-explained/?ref=rss",
-   "source": "The Northern Echo",
-   "origin": "The Northern Echo",
-   "date": "2026-12-17T06:00:00.000Z",
-   "category": "Players"
-  },
-  {
-   "title": "Boro star reveals one major promotion race dressing room difference this season",
-   "url": "https://www.thenorthernecho.co.uk/sport/26821316.important-middlesbrough-dressing-room-difference-season/?ref=rss",
-   "source": "The Northern Echo",
-   "origin": "The Northern Echo",
-   "date": "2026-12-16T06:00:00.000Z",
-   "category": "Players"
   }
  ],
  "sources": [
@@ -2432,8 +2434,8 @@
    "reliability": 1,
    "auto": true,
    "status": "ok",
-   "count": 20,
-   "lastOk": "2027-01-01T20:37:16.632Z",
+   "count": 15,
+   "lastOk": "2027-01-01T21:40:40.012Z",
    "rating": 1,
    "change": 0,
    "judged": 0,
@@ -2448,7 +2450,7 @@
    "auto": true,
    "status": "ok",
    "count": 200,
-   "lastOk": "2027-01-01T20:37:16.632Z",
+   "lastOk": "2027-01-01T21:40:40.012Z",
    "rating": 0.9,
    "change": 0,
    "judged": 0,
@@ -2462,8 +2464,8 @@
    "reliability": 0.85,
    "auto": true,
    "status": "ok",
-   "count": 2,
-   "lastOk": "2027-01-01T20:37:16.632Z",
+   "count": 0,
+   "lastOk": "2027-01-01T21:40:40.012Z",
    "rating": 0.85,
    "change": 0,
    "judged": 0,
@@ -2478,7 +2480,7 @@
    "auto": true,
    "status": "ok",
    "count": 25,
-   "lastOk": "2027-01-01T20:37:16.632Z",
+   "lastOk": "2027-01-01T21:40:40.012Z",
    "rating": 0.9,
    "change": 0,
    "judged": 0,
@@ -2493,7 +2495,7 @@
    "auto": true,
    "status": "ok",
    "count": 50,
-   "lastOk": "2027-01-01T20:37:16.632Z",
+   "lastOk": "2027-01-01T21:40:40.012Z",
    "rating": 0.8,
    "change": 0,
    "judged": 0,
@@ -2508,7 +2510,7 @@
    "auto": true,
    "status": "ok",
    "count": 20,
-   "lastOk": "2027-01-01T20:37:16.632Z",
+   "lastOk": "2027-01-01T21:40:40.012Z",
    "rating": 0.85,
    "change": 0,
    "judged": 0,
@@ -2523,7 +2525,7 @@
    "auto": true,
    "status": "ok",
    "count": 10,
-   "lastOk": "2027-01-01T20:37:16.632Z",
+   "lastOk": "2027-01-01T21:40:40.012Z",
    "rating": 0.5,
    "change": 0,
    "judged": 0,
@@ -2537,8 +2539,8 @@
    "reliability": 0.35,
    "auto": true,
    "status": "ok",
-   "count": 198,
-   "lastOk": "2027-01-01T20:37:16.632Z",
+   "count": 199,
+   "lastOk": "2027-01-01T21:40:40.012Z",
    "rating": 0.35,
    "change": 0,
    "judged": 0,
@@ -2553,7 +2555,7 @@
    "auto": true,
    "status": "ok",
    "count": 50,
-   "lastOk": "2027-01-01T20:37:16.632Z",
+   "lastOk": "2027-01-01T21:40:40.012Z",
    "rating": 0.6,
    "change": 0,
    "judged": 0,
@@ -2568,7 +2570,7 @@
    "auto": true,
    "status": "ok",
    "count": 100,
-   "lastOk": "2027-01-01T20:37:16.632Z",
+   "lastOk": "2027-01-01T21:40:40.012Z",
    "rating": 0.55,
    "change": 0,
    "judged": 0,
@@ -2583,7 +2585,7 @@
    "auto": true,
    "status": "ok",
    "count": 21,
-   "lastOk": "2027-01-01T20:37:16.632Z",
+   "lastOk": "2027-01-01T21:40:40.012Z",
    "rating": 0.9,
    "change": 0,
    "judged": 0,
@@ -2598,7 +2600,7 @@
    "auto": true,
    "status": "ok",
    "count": 10,
-   "lastOk": "2027-01-01T20:37:16.632Z",
+   "lastOk": "2027-01-01T21:40:40.012Z",
    "rating": 0.8,
    "change": 0,
    "judged": 0,
@@ -2613,7 +2615,7 @@
    "auto": true,
    "status": "ok",
    "count": 0,
-   "lastOk": "2027-01-01T20:37:16.632Z",
+   "lastOk": "2027-01-01T21:40:40.012Z",
    "rating": 0.75,
    "change": 0,
    "judged": 0,
@@ -2628,7 +2630,7 @@
    "auto": true,
    "status": "ok",
    "count": 30,
-   "lastOk": "2027-01-01T20:37:16.632Z",
+   "lastOk": "2027-01-01T21:40:40.012Z",
    "rating": 0.8,
    "change": 0,
    "judged": 0,
@@ -2643,7 +2645,7 @@
    "auto": true,
    "status": "ok",
    "count": 10,
-   "lastOk": "2027-01-01T20:37:16.632Z",
+   "lastOk": "2027-01-01T21:40:40.012Z",
    "rating": 0.45,
    "change": 0,
    "judged": 0,
@@ -2658,7 +2660,7 @@
    "auto": true,
    "status": "ok",
    "count": 10,
-   "lastOk": "2027-01-01T20:37:16.632Z",
+   "lastOk": "2027-01-01T21:40:40.012Z",
    "rating": 0.4,
    "change": 0,
    "judged": 0,
@@ -2673,7 +2675,7 @@
    "auto": true,
    "status": "ok",
    "count": 1,
-   "lastOk": "2027-01-01T20:37:16.632Z",
+   "lastOk": "2027-01-01T21:40:40.012Z",
    "rating": 0.65,
    "change": 0,
    "judged": 0,
@@ -2688,7 +2690,7 @@
    "auto": true,
    "status": "ok",
    "count": 10,
-   "lastOk": "2027-01-01T20:37:16.632Z",
+   "lastOk": "2027-01-01T21:40:40.012Z",
    "rating": 0.35,
    "change": 0,
    "judged": 0,
@@ -2703,7 +2705,7 @@
    "auto": true,
    "status": "ok",
    "count": 10,
-   "lastOk": "2027-01-01T20:37:16.632Z",
+   "lastOk": "2027-01-01T21:40:40.012Z",
    "rating": 0.3,
    "change": 0,
    "judged": 0,
@@ -2718,7 +2720,7 @@
    "auto": true,
    "status": "ok",
    "count": 10,
-   "lastOk": "2027-01-01T20:37:16.632Z",
+   "lastOk": "2027-01-01T21:40:40.012Z",
    "rating": 0.35,
    "change": 0,
    "judged": 0,
@@ -3070,7 +3072,7 @@
    "players": [],
    "from": []
   },
-  "checked": "2027-01-01T20:37:16.632Z",
+  "checked": "2027-01-01T21:40:40.012Z",
   "tvAt": "2027-01-01T18:10:37.908Z",
   "last": {
    "id": "2027-01-01-preston-north-end",
@@ -4504,7 +4506,7 @@
     ]
    }
   ],
-  "at": "2027-01-01T20:37:16.632Z",
+  "at": "2027-01-01T21:40:40.012Z",
   "week": {
    "no": 26,
    "matches": [
@@ -4943,7 +4945,7 @@
     "wiki": "https://en.wikipedia.org/wiki/Sontje_Hansen"
    }
   ],
-  "at": "2027-01-01T20:37:16.632Z"
+  "at": "2027-01-01T21:40:40.012Z"
  },
  "window": {
   "name": "January 2027",

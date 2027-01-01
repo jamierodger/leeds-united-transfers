@@ -528,7 +528,7 @@
    "nat": "Surinamese",
    "stats": {
     "club": "West Ham United",
-    "apps": 22,
+    "apps": 23,
     "goals": 4
    },
    "wiki": "https://en.wikipedia.org/wiki/Jo%C3%ABl_Piroe",
@@ -651,7 +651,7 @@
   }
  ],
  "moves": [],
- "updated": "2027-01-01T20:37:00.439Z",
+ "updated": "2027-01-01T21:40:14.893Z",
  "seeded": false,
  "players": [
   {
@@ -685,7 +685,7 @@
      "Repeated on 4 days over 11 days"
     ]
    },
-   "heat": 1.05,
+   "heat": 1.03,
    "trend": "hotter",
    "days": [
     0,
@@ -752,7 +752,7 @@
    "pos": "attacking midfielder, striker",
    "stats": {
     "club": "Cardiff City",
-    "apps": 24,
+    "apps": 25,
     "goals": 19
    },
    "wiki": "https://en.wikipedia.org/wiki/Jack_Moylan",
@@ -768,7 +768,7 @@
      "2 original sources, strongest: Sports Mole"
     ]
    },
-   "heat": 0.95,
+   "heat": 0.94,
    "trend": "new",
    "days": [
     0,
@@ -840,7 +840,7 @@
      "Repeated on 5 days over 9 days"
     ]
    },
-   "heat": 0.68,
+   "heat": 0.67,
    "trend": "colder",
    "days": [
     0,
@@ -907,90 +907,6 @@
      "origin": "MOT Leeds News",
      "date": "2026-12-18T17:00:00.000Z",
      "kind": "opinion"
-    }
-   ]
-  },
-  {
-   "id": "camilo-duran",
-   "name": "Camilo Durán",
-   "done": null,
-   "dir": "in",
-   "no": null,
-   "clubs": [
-    "Celtic"
-   ],
-   "age": 24,
-   "nat": "Colombian",
-   "pos": "forward",
-   "stats": {
-    "club": "Celtic",
-    "apps": 20,
-    "goals": 15
-   },
-   "wiki": "https://en.wikipedia.org/wiki/Camilo_Dur%C3%A1n",
-   "verified": true,
-   "stage": "Interest",
-   "firm": [
-    "Celtic"
-   ],
-   "cred": {
-    "score": 62,
-    "label": "Credible",
-    "why": [
-     "3 original sources, strongest: Daily Mail",
-     "Repeated on 4 days over 30 days"
-    ]
-   },
-   "heat": 0.57,
-   "trend": "hotter",
-   "days": [
-    0,
-    0,
-    1,
-    0,
-    0,
-    0,
-    1,
-    0,
-    0,
-    0,
-    0,
-    1,
-    0,
-    0
-   ],
-   "first": "2026-11-30T12:00:00.000Z",
-   "last": "2026-12-30T11:13:54.000Z",
-   "reports": [
-    {
-     "title": "Man Utd, Tottenham 'closely monitoring' Leeds United-linked attacker ahead of January transfer window",
-     "url": "https://www.sportsmole.co.uk/football/celtic/transfer-talk/news/man-utd-tottenham-monitoring-leeds-linked-attacker-ahead-of-january-window_612080.html",
-     "source": "Sports Mole",
-     "origin": "Sports Mole",
-     "date": "2026-12-30T11:13:54.000Z",
-     "note": "This is about Camilo Durán"
-    },
-    {
-     "title": "‘Decisive’ conditions for Leeds to seal record-breaking deal for £30m striker - report",
-     "url": "https://motleedsnews.com/transfers/what-could-be-decisive-for-leeds-to-seal-record-breaking-camilo-duran-transfer-from-celtic",
-     "source": "MOT Leeds News",
-     "origin": "MOT Leeds News",
-     "date": "2026-12-25T10:00:00.000Z",
-     "note": "This is about Camilo Durán"
-    },
-    {
-     "title": "Leeds may now be tempted to sign summer targets they've already identified in January - report",
-     "url": "https://motleedsnews.com/transfers/leeds-may-want-to-trigger-early-bilal-el-khannouss-or-camilo-duran-transfer-for-special-feat",
-     "source": "MOT Leeds News",
-     "origin": "Daily Mail",
-     "date": "2026-12-21T12:00:00.000Z"
-    },
-    {
-     "title": "‘Finished’ £25m Elland Road player could leave in January",
-     "url": "https://www.sportsmole.co.uk/football/leeds-united/transfer-talk/news/finished-elland-roads-gbp25m-leeds-star-could-leave-in-january_610196.html",
-     "source": "Sports Mole",
-     "origin": "Sports Mole",
-     "date": "2026-11-30T12:00:00.000Z"
     }
    ]
   },
@@ -1069,6 +985,90 @@
      "origin": "TEAMtalk",
      "date": "2026-12-23T14:03:22.000Z",
      "note": "This is about Conor Gallagher"
+    }
+   ]
+  },
+  {
+   "id": "camilo-duran",
+   "name": "Camilo Durán",
+   "done": null,
+   "dir": "in",
+   "no": null,
+   "clubs": [
+    "Celtic"
+   ],
+   "age": 24,
+   "nat": "Colombian",
+   "pos": "forward",
+   "stats": {
+    "club": "Celtic",
+    "apps": 20,
+    "goals": 15
+   },
+   "wiki": "https://en.wikipedia.org/wiki/Camilo_Dur%C3%A1n",
+   "verified": true,
+   "stage": "Interest",
+   "firm": [
+    "Celtic"
+   ],
+   "cred": {
+    "score": 62,
+    "label": "Credible",
+    "why": [
+     "3 original sources, strongest: Daily Mail",
+     "Repeated on 4 days over 30 days"
+    ]
+   },
+   "heat": 0.56,
+   "trend": "hotter",
+   "days": [
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0
+   ],
+   "first": "2026-11-30T12:00:00.000Z",
+   "last": "2026-12-30T11:13:54.000Z",
+   "reports": [
+    {
+     "title": "Man Utd, Tottenham 'closely monitoring' Leeds United-linked attacker ahead of January transfer window",
+     "url": "https://www.sportsmole.co.uk/football/celtic/transfer-talk/news/man-utd-tottenham-monitoring-leeds-linked-attacker-ahead-of-january-window_612080.html",
+     "source": "Sports Mole",
+     "origin": "Sports Mole",
+     "date": "2026-12-30T11:13:54.000Z",
+     "note": "This is about Camilo Durán"
+    },
+    {
+     "title": "‘Decisive’ conditions for Leeds to seal record-breaking deal for £30m striker - report",
+     "url": "https://motleedsnews.com/transfers/what-could-be-decisive-for-leeds-to-seal-record-breaking-camilo-duran-transfer-from-celtic",
+     "source": "MOT Leeds News",
+     "origin": "MOT Leeds News",
+     "date": "2026-12-25T10:00:00.000Z",
+     "note": "This is about Camilo Durán"
+    },
+    {
+     "title": "Leeds may now be tempted to sign summer targets they've already identified in January - report",
+     "url": "https://motleedsnews.com/transfers/leeds-may-want-to-trigger-early-bilal-el-khannouss-or-camilo-duran-transfer-for-special-feat",
+     "source": "MOT Leeds News",
+     "origin": "Daily Mail",
+     "date": "2026-12-21T12:00:00.000Z"
+    },
+    {
+     "title": "‘Finished’ £25m Elland Road player could leave in January",
+     "url": "https://www.sportsmole.co.uk/football/leeds-united/transfer-talk/news/finished-elland-roads-gbp25m-leeds-star-could-leave-in-january_610196.html",
+     "source": "Sports Mole",
+     "origin": "Sports Mole",
+     "date": "2026-11-30T12:00:00.000Z"
     }
    ]
   },
@@ -1229,7 +1229,7 @@
      "Someone involved has denied or played it down"
     ]
    },
-   "heat": 0.49,
+   "heat": 0.48,
    "trend": "hotter",
    "days": [
     0,
@@ -1310,8 +1310,8 @@
     0,
     0,
     0,
-    1,
-    1,
+    2,
+    0,
     0,
     0,
     0,
@@ -1368,7 +1368,7 @@
      "Only opinion or pundit talk, so scored low"
     ]
    },
-   "heat": 0.41,
+   "heat": 0.4,
    "trend": "colder",
    "days": [
     0,
@@ -2391,6 +2391,30 @@
   }
  ],
  "news": [
+  {
+   "title": "IT'S THREE! Calvert-Lewin scores against former club Everton",
+   "url": "https://www.skysports.com/watch/video/13629225/goal-d-calvert-lewin-45-leeds-3-0-everton",
+   "source": "Sky Sports",
+   "origin": "Sky Sports",
+   "date": "2027-01-01T20:55:00.000Z",
+   "category": "Premier League"
+  },
+  {
+   "title": "Leeds fans taunt Jordan Pickford with chant after 'brilliant' scenes vs Everton",
+   "url": "https://motleedsnews.com/match/leeds-united-fans-sing-cheeky-chant-after-brilliant-noah-okafor-moment-vs-everton",
+   "source": "MOT Leeds News",
+   "origin": "MOT Leeds News",
+   "date": "2027-01-01T20:44:24.000Z",
+   "category": "Fans and community"
+  },
+  {
+   "title": "Longstaff STUNNER doubles Leeds' lead over Everton",
+   "url": "https://www.skysports.com/watch/video/13629221/goal-s-longstaff-24-leeds-2-0-everton",
+   "source": "Sky Sports",
+   "origin": "Sky Sports",
+   "date": "2027-01-01T20:33:00.000Z",
+   "category": "Premier League"
+  },
   {
    "title": "Okafor sends Elland Road wild with early opener against Everton",
    "url": "https://www.skysports.com/watch/video/13629217/goal-n-okafor-9-leeds-1-0-everton",
@@ -3584,30 +3608,6 @@
    "category": "Matches"
   },
   {
-   "title": "Leeds United player ratings vs Hull City with ‘utterly dominant’ 9/10 & raft of 8s in Whites rout",
-   "url": "https://www.yorkshireeveningpost.co.uk/sport/football/leeds-united/leeds-united-player-ratings-vs-hull-city-9530891",
-   "source": "Yorkshire Evening Post",
-   "origin": "Yorkshire Evening Post",
-   "date": "2026-12-29T21:26:43.000Z",
-   "category": "Matches"
-  },
-  {
-   "title": "Hull City 0 Leeds United 5: Defender’s big first as hugely dominant Whites maul Tigers to shatter record",
-   "url": "https://www.yorkshireeveningpost.co.uk/sport/football/leeds-united/leeds-united-hull-city-nico-elvedi-anton-stach-9529482",
-   "source": "Yorkshire Evening Post",
-   "origin": "Yorkshire Evening Post",
-   "date": "2026-12-29T21:23:21.000Z",
-   "category": "Matches"
-  },
-  {
-   "title": "MOT View: 6/10 way too sloppy, 9/10 sensational - Leeds player ratings in demolition v Hull",
-   "url": "https://motleedsnews.com/match/leeds-united-player-ratings-vs-hull-nico-elvedi-sensational-610-way-too-rusty-in-demolition",
-   "source": "MOT Leeds News",
-   "origin": "MOT Leeds News",
-   "date": "2026-12-29T21:23:07.000Z",
-   "category": "Matches"
-  },
-  {
    "title": "Leeds United 27-28 Home Kit Info Leaked",
    "url": "https://www.footyheadlines.com/1041303232/leeds-united-27-28-home-kit-info-leaked.html",
    "source": "Footy Headlines",
@@ -3641,8 +3641,8 @@
    "reliability": 1,
    "auto": true,
    "status": "ok",
-   "count": 3,
-   "lastOk": "2027-01-01T20:37:00.439Z",
+   "count": 0,
+   "lastOk": "2027-01-01T21:40:14.893Z",
    "rating": 1,
    "change": 0,
    "judged": 0,
@@ -3657,7 +3657,7 @@
    "auto": true,
    "status": "ok",
    "count": 19,
-   "lastOk": "2027-01-01T20:37:00.439Z",
+   "lastOk": "2027-01-01T21:40:14.893Z",
    "rating": 0.85,
    "change": 0,
    "judged": 0,
@@ -3672,7 +3672,7 @@
    "auto": true,
    "status": "ok",
    "count": 15,
-   "lastOk": "2027-01-01T20:37:00.439Z",
+   "lastOk": "2027-01-01T21:40:14.893Z",
    "rating": 0.75,
    "change": 0,
    "judged": 0,
@@ -3687,7 +3687,7 @@
    "auto": true,
    "status": "ok",
    "count": 10,
-   "lastOk": "2027-01-01T20:37:00.439Z",
+   "lastOk": "2027-01-01T21:40:14.893Z",
    "rating": 0.5,
    "change": 0,
    "judged": 0,
@@ -3701,8 +3701,8 @@
    "reliability": 0.3,
    "auto": true,
    "status": "ok",
-   "count": 81,
-   "lastOk": "2027-01-01T20:37:00.439Z",
+   "count": 82,
+   "lastOk": "2027-01-01T21:40:14.893Z",
    "rating": 0.2571428571428571,
    "change": -4,
    "judged": 0,
@@ -3719,8 +3719,8 @@
    "reliability": 0.35,
    "auto": true,
    "status": "ok",
-   "count": 198,
-   "lastOk": "2027-01-01T20:37:00.439Z",
+   "count": 199,
+   "lastOk": "2027-01-01T21:40:14.893Z",
    "rating": 0.35,
    "change": 0,
    "judged": 0,
@@ -3735,7 +3735,7 @@
    "auto": true,
    "status": "ok",
    "count": 20,
-   "lastOk": "2027-01-01T20:37:00.439Z",
+   "lastOk": "2027-01-01T21:40:14.893Z",
    "rating": 0.9,
    "change": 0,
    "judged": 0,
@@ -3750,7 +3750,7 @@
    "auto": true,
    "status": "ok",
    "count": 5,
-   "lastOk": "2027-01-01T20:37:00.439Z",
+   "lastOk": "2027-01-01T21:40:14.893Z",
    "rating": 0.88,
    "change": 0,
    "judged": 0,
@@ -3765,7 +3765,7 @@
    "auto": true,
    "status": "ok",
    "count": 20,
-   "lastOk": "2027-01-01T20:37:00.439Z",
+   "lastOk": "2027-01-01T21:40:14.893Z",
    "rating": 0.85,
    "change": 0,
    "judged": 0,
@@ -3780,7 +3780,7 @@
    "auto": true,
    "status": "ok",
    "count": 25,
-   "lastOk": "2027-01-01T20:37:00.439Z",
+   "lastOk": "2027-01-01T21:40:14.893Z",
    "rating": 0.6,
    "change": 0,
    "judged": 0,
@@ -3795,7 +3795,7 @@
    "auto": true,
    "status": "ok",
    "count": 100,
-   "lastOk": "2027-01-01T20:37:00.439Z",
+   "lastOk": "2027-01-01T21:40:14.893Z",
    "rating": 0.9,
    "change": 0,
    "judged": 0,
@@ -3810,7 +3810,7 @@
    "auto": true,
    "status": "ok",
    "count": 0,
-   "lastOk": "2027-01-01T20:37:00.439Z",
+   "lastOk": "2027-01-01T21:40:14.893Z",
    "rating": 0.85,
    "change": 0,
    "judged": 0,
@@ -3825,7 +3825,7 @@
    "auto": true,
    "status": "ok",
    "count": 25,
-   "lastOk": "2027-01-01T20:37:00.439Z",
+   "lastOk": "2027-01-01T21:40:14.893Z",
    "rating": 0.9,
    "change": 0,
    "judged": 0,
@@ -3840,7 +3840,7 @@
    "auto": true,
    "status": "ok",
    "count": 10,
-   "lastOk": "2027-01-01T20:37:00.439Z",
+   "lastOk": "2027-01-01T21:40:14.893Z",
    "rating": 0.7,
    "change": 0,
    "judged": 0,
@@ -3855,7 +3855,7 @@
    "auto": true,
    "status": "ok",
    "count": 10,
-   "lastOk": "2027-01-01T20:37:00.439Z",
+   "lastOk": "2027-01-01T21:40:14.893Z",
    "rating": 0.8,
    "change": 0,
    "judged": 0,
@@ -3870,7 +3870,7 @@
    "auto": true,
    "status": "ok",
    "count": 100,
-   "lastOk": "2027-01-01T20:37:00.439Z",
+   "lastOk": "2027-01-01T21:40:14.893Z",
    "rating": 0.55,
    "change": 0,
    "judged": 0,
@@ -3885,7 +3885,7 @@
    "auto": true,
    "status": "ok",
    "count": 50,
-   "lastOk": "2027-01-01T20:37:00.439Z",
+   "lastOk": "2027-01-01T21:40:14.893Z",
    "rating": 0.6,
    "change": 0,
    "judged": 0,
@@ -3900,7 +3900,7 @@
    "auto": true,
    "status": "ok",
    "count": 4,
-   "lastOk": "2027-01-01T20:37:00.439Z",
+   "lastOk": "2027-01-01T21:40:14.893Z",
    "rating": 0.75,
    "change": 0,
    "judged": 0,
@@ -4010,18 +4010,31 @@
      },
      {
       "name": "Sean Longstaff",
-      "no": 8
+      "no": 8,
+      "off": "70"
      },
      {
       "name": "Noah Okafor",
-      "no": 19
+      "no": 19,
+      "off": "70"
      },
      {
       "name": "Dominic Calvert-Lewin",
       "no": 9
      }
     ],
-    "on": [],
+    "on": [
+     {
+      "name": "Harry Wilson",
+      "no": 10,
+      "on": "70"
+     },
+     {
+      "name": "Anton Stach",
+      "no": 18,
+      "on": "70"
+     }
+    ],
     "unused": [
      {
       "name": "Joe Rodon",
@@ -4030,10 +4043,6 @@
      {
       "name": "Daniel James",
       "no": 7
-     },
-     {
-      "name": "Harry Wilson",
-      "no": 10
      },
      {
       "name": "Lukas Nmecha",
@@ -4046,10 +4055,6 @@
      {
       "name": "Michael Zetterer",
       "no": 16
-     },
-     {
-      "name": "Anton Stach",
-      "no": 18
      },
      {
       "name": "Melvin Bard",
@@ -4101,7 +4106,8 @@
       },
       {
        "name": "Jarrad Branthwaite",
-       "no": 4
+       "no": 4,
+       "off": "57"
       },
       {
        "name": "James Tarkowski",
@@ -4125,7 +4131,8 @@
       },
       {
        "name": "Kiernan Dewsbury-Hall",
-       "no": 8
+       "no": 8,
+       "off": "78"
       },
       {
        "name": "Charly Alcaraz",
@@ -4133,11 +4140,13 @@
       },
       {
        "name": "Merlin Röhl",
-       "no": 34
+       "no": 34,
+       "off": "46"
       },
       {
        "name": "Brennan Johnson",
-       "no": 22
+       "no": 22,
+       "off": "46"
       }
      ],
      "subs": [
@@ -4147,15 +4156,18 @@
       },
       {
        "name": "Michael Keane",
-       "no": 5
+       "no": 5,
+       "on": "57"
       },
       {
        "name": "Jack Grealish",
-       "no": 10
+       "no": 10,
+       "on": "46"
       },
       {
        "name": "Thierno Barry",
-       "no": 11
+       "no": 11,
+       "on": "46"
       },
       {
        "name": "Mark Travers",
@@ -4163,7 +4175,8 @@
       },
       {
        "name": "Tyrique George",
-       "no": 19
+       "no": 19,
+       "on": "78"
       },
       {
        "name": "Tyler Dibling",
@@ -4236,18 +4249,31 @@
       },
       {
        "name": "Sean Longstaff",
-       "no": 8
+       "no": 8,
+       "off": "70"
       },
       {
        "name": "Noah Okafor",
-       "no": 19
+       "no": 19,
+       "off": "70"
       },
       {
        "name": "Dominic Calvert-Lewin",
        "no": 9
       }
      ],
-     "on": [],
+     "on": [
+      {
+       "name": "Harry Wilson",
+       "no": 10,
+       "on": "70"
+      },
+      {
+       "name": "Anton Stach",
+       "no": 18,
+       "on": "70"
+      }
+     ],
      "unused": [
       {
        "name": "Joe Rodon",
@@ -4256,10 +4282,6 @@
       {
        "name": "Daniel James",
        "no": 7
-      },
-      {
-       "name": "Harry Wilson",
-       "no": 10
       },
       {
        "name": "Lukas Nmecha",
@@ -4272,10 +4294,6 @@
       {
        "name": "Michael Zetterer",
        "no": 16
-      },
-      {
-       "name": "Anton Stach",
-       "no": 18
       },
       {
        "name": "Melvin Bard",
@@ -4327,7 +4345,8 @@
        },
        {
         "name": "Jarrad Branthwaite",
-        "no": 4
+        "no": 4,
+        "off": "57"
        },
        {
         "name": "James Tarkowski",
@@ -4351,7 +4370,8 @@
        },
        {
         "name": "Kiernan Dewsbury-Hall",
-        "no": 8
+        "no": 8,
+        "off": "78"
        },
        {
         "name": "Charly Alcaraz",
@@ -4359,11 +4379,13 @@
        },
        {
         "name": "Merlin Röhl",
-        "no": 34
+        "no": 34,
+        "off": "46"
        },
        {
         "name": "Brennan Johnson",
-        "no": 22
+        "no": 22,
+        "off": "46"
        }
       ],
       "subs": [
@@ -4373,15 +4395,18 @@
        },
        {
         "name": "Michael Keane",
-        "no": 5
+        "no": 5,
+        "on": "57"
        },
        {
         "name": "Jack Grealish",
-        "no": 10
+        "no": 10,
+        "on": "46"
        },
        {
         "name": "Thierno Barry",
-        "no": 11
+        "no": 11,
+        "on": "46"
        },
        {
         "name": "Mark Travers",
@@ -4389,7 +4414,8 @@
        },
        {
         "name": "Tyrique George",
-        "no": 19
+        "no": 19,
+        "on": "78"
        },
        {
         "name": "Tyler Dibling",
@@ -4738,7 +4764,7 @@
     }
    ]
   },
-  "checked": "2027-01-01T20:37:00.439Z",
+  "checked": "2027-01-01T21:40:14.893Z",
   "tvAt": "2027-01-01T18:10:16.619Z",
   "officials": {
    "referee": "Farai Hallam",
@@ -6060,7 +6086,7 @@
     ]
    }
   ],
-  "at": "2027-01-01T20:37:00.439Z",
+  "at": "2027-01-01T21:40:14.893Z",
   "week": {
    "no": 19,
    "matches": [
@@ -6184,7 +6210,7 @@
     27,
     21
    ],
-   "at": "2027-01-01T20:37:00.439Z"
+   "at": "2027-01-01T21:40:14.893Z"
   }
  },
  "season": {
@@ -6597,7 +6623,7 @@
     "nat": "English",
     "stats": {
      "club": "Sheffield Wednesday",
-     "apps": 16,
+     "apps": 17,
      "goals": 1
     },
     "wiki": "https://en.wikipedia.org/wiki/Harry_Gray_(footballer%2C_born_2008)"
@@ -6633,7 +6659,7 @@
     "nat": "Surinamese",
     "stats": {
      "club": "West Ham United",
-     "apps": 22,
+     "apps": 23,
      "goals": 4
     },
     "wiki": "https://en.wikipedia.org/wiki/Jo%C3%ABl_Piroe"
@@ -6726,7 +6752,7 @@
     "until": "8 January 2027"
    }
   ],
-  "at": "2027-01-01T20:37:00.439Z"
+  "at": "2027-01-01T21:40:14.893Z"
  },
  "window": {
   "name": "January 2027",
@@ -7155,20 +7181,9 @@
   ]
  },
  "brief": {
-  "at": "2027-01-01T20:10:46.719Z",
-  "overall": "Daniel Farke has signed a new contract extension, while several transfer updates have emerged regarding players.",
+  "at": "2027-01-01T21:40:31.850Z",
+  "overall": null,
   "points": [
-   {
-    "topic": "Transfers",
-    "text": "Leeds United are reportedly monitoring Cardiff City midfielder Jack Moylan.",
-    "from": [
-     {
-      "title": "Leeds eye scoring sensation who's just enjoyed an 'astonishing' 2026 - report",
-      "url": "https://motleedsnews.com/transfers/how-much-cardiff-city-are-after-as-leeds-united-eye-scoring-sensation-jack-moylan",
-      "source": "MOT Leeds News"
-     }
-    ]
-   },
    {
     "topic": "Transfers",
     "text": "Harry Gray is reportedly set to be recalled from his loan spell at Sheffield Wednesday.",
@@ -7193,7 +7208,7 @@
    },
    {
     "topic": "Manager",
-    "text": "Daniel Farke has committed to a two-year contract extension, keeping him at the club until the summer of 2029.",
+    "text": "Daniel Farke has committed to a two-year contract extension, keeping him at Elland Road until the summer of 2029.",
     "from": [
      {
       "title": "Sam Matterface delivers reminder to Leeds fans in honest verdict on Daniel Farke's new contract",
@@ -7203,6 +7218,17 @@
      {
       "title": "Henry Winter shares two-word reaction to Daniel Farke contract news at Leeds",
       "url": "https://motleedsnews.com/match/henry-winter-shares-two-word-reaction-to-daniel-farke-contract-news-at-leeds",
+      "source": "MOT Leeds News"
+     }
+    ]
+   },
+   {
+    "topic": "Transfers",
+    "text": "Leeds United are reportedly monitoring Cardiff City midfielder Jack Moylan.",
+    "from": [
+     {
+      "title": "Leeds eye scoring sensation who's just enjoyed an 'astonishing' 2026 - report",
+      "url": "https://motleedsnews.com/transfers/how-much-cardiff-city-are-after-as-leeds-united-eye-scoring-sensation-jack-moylan",
       "source": "MOT Leeds News"
      }
     ]
@@ -7219,6 +7245,6 @@
     ]
    }
   ],
-  "stories": 17
+  "stories": 18
  }
 }
