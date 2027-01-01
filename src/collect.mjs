@@ -9,6 +9,7 @@ import { updateLeague, leagueView } from './league.mjs';
 import { updateSeason, seasonView, loansOut } from './season.mjs';
 import { updateDetails, addDetails } from './details.mjs';
 import { updateSheets } from './teams.mjs';
+import { updateReport } from './report.mjs';
 import { windowView, recordView } from './window.mjs';
 import { writeBrief, asker, corrections } from './brief.mjs';
 import { updateSquad, readWikiSquad, key } from './squad.mjs';
@@ -132,6 +133,7 @@ export async function run(state, { f = fetch, now = Date.now(), log = console.lo
   await updateMatchday(state, results.flatMap(r => (r.items || []).map(i => ({ ...i, source: r.s.name }))), { f, now, log });
   if (!first) await league();
   await updateSheets(state, { f, now, log }).catch(e => log('✗ Team sheets: ' + e.message));
+  await updateReport(state, { f, now, log }).catch(e => log('✗ Match report: ' + e.message));
   await updateVideos(state, leagueView(state, now)?.results || [], { items: results.flatMap(r => r.items || []), f, now, log }).catch(e => log('✗ Videos: ' + e.message));
   await updateDetails(state, { f, now, log }).catch(e => log('✗ Match details: ' + e.message));
   state.reports = state.reports.filter(r => now - new Date(r.date) < 120 * DAY);
