@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T19:05:17.196Z",
+ "updated": "2027-01-01T20:10:15.376Z",
  "reports": [
   {
    "title": "Premier League transfer news: What every club plans to do in 2027 January window",
@@ -8556,6 +8556,18 @@
    "kind": "report",
    "opinion": false,
    "players": []
+  },
+  {
+   "title": "Sheffield Wednesday confirm January transfer decision on Leeds United youngster Harry Gray",
+   "url": "https://www.yorkshireeveningpost.co.uk/sport/football/leeds-united/leeds-united-transfers-harry-gray-sheffield-wednesday-9535711",
+   "source": "Yorkshire Evening Post",
+   "date": "2027-01-01T19:05:34.000Z",
+   "category": "Transfer talk",
+   "unsure": false,
+   "origin": "Yorkshire Evening Post",
+   "kind": "report",
+   "opinion": false,
+   "players": []
   }
  ],
  "players": {
@@ -9664,8 +9676,8 @@
    "note": "No RSS feed, so new articles are found through its sitemap. Only this source can confirm a deal",
    "reliability": 1,
    "auto": true,
-   "status": "ok",
-   "count": 3,
+   "status": "failed",
+   "error": "Timed out",
    "lastOk": "2027-01-01T19:05:17.196Z",
    "rating": 1,
    "change": 0,
@@ -9681,7 +9693,7 @@
    "auto": true,
    "status": "ok",
    "count": 19,
-   "lastOk": "2027-01-01T19:05:17.196Z",
+   "lastOk": "2027-01-01T20:10:15.376Z",
    "rating": 0.85,
    "change": 0,
    "judged": 0,
@@ -9696,7 +9708,7 @@
    "auto": true,
    "status": "ok",
    "count": 15,
-   "lastOk": "2027-01-01T19:05:17.196Z",
+   "lastOk": "2027-01-01T20:10:15.376Z",
    "rating": 0.75,
    "change": 0,
    "judged": 0,
@@ -9711,7 +9723,7 @@
    "auto": true,
    "status": "ok",
    "count": 10,
-   "lastOk": "2027-01-01T19:05:17.196Z",
+   "lastOk": "2027-01-01T20:10:15.376Z",
    "rating": 0.5,
    "change": 0,
    "judged": 0,
@@ -9725,8 +9737,8 @@
    "reliability": 0.3,
    "auto": true,
    "status": "ok",
-   "count": 82,
-   "lastOk": "2027-01-01T19:05:17.196Z",
+   "count": 81,
+   "lastOk": "2027-01-01T20:10:15.376Z",
    "rating": 0.2571428571428571,
    "change": -4,
    "judged": 0,
@@ -9743,8 +9755,8 @@
    "reliability": 0.35,
    "auto": true,
    "status": "ok",
-   "count": 196,
-   "lastOk": "2027-01-01T19:05:17.196Z",
+   "count": 198,
+   "lastOk": "2027-01-01T20:10:15.376Z",
    "rating": 0.35,
    "change": 0,
    "judged": 0,
@@ -9759,7 +9771,7 @@
    "auto": true,
    "status": "ok",
    "count": 20,
-   "lastOk": "2027-01-01T19:05:17.196Z",
+   "lastOk": "2027-01-01T20:10:15.376Z",
    "rating": 0.9,
    "change": 0,
    "judged": 0,
@@ -9773,8 +9785,8 @@
    "reliability": 0.88,
    "auto": true,
    "status": "ok",
-   "count": 4,
-   "lastOk": "2027-01-01T19:05:17.196Z",
+   "count": 5,
+   "lastOk": "2027-01-01T20:10:15.376Z",
    "rating": 0.88,
    "change": 0,
    "judged": 0,
@@ -9789,7 +9801,7 @@
    "auto": true,
    "status": "ok",
    "count": 20,
-   "lastOk": "2027-01-01T19:05:17.196Z",
+   "lastOk": "2027-01-01T20:10:15.376Z",
    "rating": 0.85,
    "change": 0,
    "judged": 0,
@@ -9802,8 +9814,8 @@
    "note": "",
    "reliability": 0.6,
    "auto": true,
-   "status": "ok",
-   "count": 25,
+   "status": "failed",
+   "error": "Site answered 403",
    "lastOk": "2027-01-01T19:05:17.196Z",
    "rating": 0.6,
    "change": 0,
@@ -9819,7 +9831,7 @@
    "auto": true,
    "status": "ok",
    "count": 100,
-   "lastOk": "2027-01-01T19:05:17.196Z",
+   "lastOk": "2027-01-01T20:10:15.376Z",
    "rating": 0.9,
    "change": 0,
    "judged": 0,
@@ -9834,7 +9846,7 @@
    "auto": true,
    "status": "ok",
    "count": 0,
-   "lastOk": "2027-01-01T19:05:17.196Z",
+   "lastOk": "2027-01-01T20:10:15.376Z",
    "rating": 0.85,
    "change": 0,
    "judged": 0,
@@ -9849,7 +9861,7 @@
    "auto": true,
    "status": "ok",
    "count": 25,
-   "lastOk": "2027-01-01T19:05:17.196Z",
+   "lastOk": "2027-01-01T20:10:15.376Z",
    "rating": 0.9,
    "change": 0,
    "judged": 0,
@@ -9864,7 +9876,7 @@
    "auto": true,
    "status": "ok",
    "count": 10,
-   "lastOk": "2027-01-01T19:05:17.196Z",
+   "lastOk": "2027-01-01T20:10:15.376Z",
    "rating": 0.7,
    "change": 0,
    "judged": 0,
@@ -9879,7 +9891,7 @@
    "auto": true,
    "status": "ok",
    "count": 10,
-   "lastOk": "2027-01-01T19:05:17.196Z",
+   "lastOk": "2027-01-01T20:10:15.376Z",
    "rating": 0.8,
    "change": 0,
    "judged": 0,
@@ -9894,7 +9906,7 @@
    "auto": true,
    "status": "ok",
    "count": 100,
-   "lastOk": "2027-01-01T19:05:17.196Z",
+   "lastOk": "2027-01-01T20:10:15.376Z",
    "rating": 0.55,
    "change": 0,
    "judged": 0,
@@ -9909,7 +9921,7 @@
    "auto": true,
    "status": "ok",
    "count": 50,
-   "lastOk": "2027-01-01T19:05:17.196Z",
+   "lastOk": "2027-01-01T20:10:15.376Z",
    "rating": 0.6,
    "change": 0,
    "judged": 0,
@@ -9924,7 +9936,7 @@
    "auto": true,
    "status": "ok",
    "count": 4,
-   "lastOk": "2027-01-01T19:05:17.196Z",
+   "lastOk": "2027-01-01T20:10:15.376Z",
    "rating": 0.75,
    "change": 0,
    "judged": 0,
@@ -11897,7 +11909,7 @@
     "tbc": false
    }
   ],
-  "fixturesAt": 1798830317196,
+  "fixturesAt": 1798834215376,
   "lastMatch": 1798579942783,
   "next": "2027-01-01T20:00:00.000ZEverton",
   "squad": [
@@ -11926,11 +11938,11 @@
   "squadOf": "Everton",
   "rules": 12,
   "last": {
-   "opponent": "Hull City",
-   "home": false,
-   "venue": "MKM Stadium, Hull",
+   "opponent": "Everton",
+   "home": true,
+   "venue": "Elland Road, Leeds, West Yorkshire",
    "comp": "Premier League",
-   "date": "2026-12-29T19:30:00.000Z",
+   "date": "2027-01-01T20:00:00.000Z",
    "tbc": false
   },
   "pages": {
@@ -12382,11 +12394,12 @@
     }
    },
    "2027-01-01-everton": {
-    "at": 1798830317196,
+    "at": 1798834215376,
     "final": false,
     "date": "2027-01-01T20:00:00.000Z",
     "by": [
-     "Leeds United (official)"
+     "Leeds United (official)",
+     "Sky Sports"
     ],
     "us": {
      "xi": [
@@ -13025,10 +13038,21 @@
   }
  },
  "brief": {
-  "key": "v11|Leeds eye scoring sensation who's just enjoyed an 'astonishing' 2026 - report|Sam Matterface delivers reminder to Leeds fans in honest verdict on Daniel Farke's new contract|Troy Deeney delivers 'Unbelievable' verdict on Leeds ace after what he's seen elsewhere|How important is Calvert-Lewin for Leeds and can they make Europe this season?|Leeds player in loan club's squad today set for recall as next step lined up - report|'Wow' - Shearer & Richards share same reaction to mad Lineker reveal on Leeds|Leeds star reigns supreme he ranks ahead of Ballon d'Or winner in stat reveal|Abbie Graham donates Christmas presents to Healthy Holidays children|Leeds United players set to be joined by mascots with a difference as club says thank you to fans|Reuben Lopata-White extends Altrincham loan|Leeds United fans on Hull City ‘demolition’, Anton Stach hope & Everton predictions|Henry Winter shares two-word reaction to Daniel Farke contract news at Leeds|Everything Daniel Farke has said on January transfer window amid Leeds United outlook|Leeds United new signings January 2027: Full list of confirmed transfers in and out, plus net spend|Why Leeds' rotations have been a Premier League revelation this season|Daniel Farke explains why is playing down Leeds United’s Europe talk with candid remarks",
-  "at": "2027-01-01T18:50:34.597Z",
-  "overall": null,
+  "key": "v11|Leeds eye scoring sensation who's just enjoyed an 'astonishing' 2026 - report|Sheffield Wednesday confirm January transfer decision on Leeds United youngster Harry Gray|Sam Matterface delivers reminder to Leeds fans in honest verdict on Daniel Farke's new contract|Troy Deeney delivers 'Unbelievable' verdict on Leeds ace after what he's seen elsewhere|How important is Calvert-Lewin for Leeds and can they make Europe this season?|Leeds player in loan club's squad today set for recall as next step lined up - report|'Wow' - Shearer & Richards share same reaction to mad Lineker reveal on Leeds|Leeds star reigns supreme he ranks ahead of Ballon d'Or winner in stat reveal|Abbie Graham donates Christmas presents to Healthy Holidays children|Leeds United players set to be joined by mascots with a difference as club says thank you to fans|Reuben Lopata-White extends Altrincham loan|Leeds United fans on Hull City ‘demolition’, Anton Stach hope & Everton predictions|Henry Winter shares two-word reaction to Daniel Farke contract news at Leeds|Everything Daniel Farke has said on January transfer window amid Leeds United outlook|Leeds United new signings January 2027: Full list of confirmed transfers in and out, plus net spend|Why Leeds' rotations have been a Premier League revelation this season|Daniel Farke explains why is playing down Leeds United’s Europe talk with candid remarks",
+  "at": "2027-01-01T20:10:46.719Z",
+  "overall": "Daniel Farke has signed a new contract extension, while several transfer updates have emerged regarding players.",
   "points": [
+   {
+    "topic": "Transfers",
+    "text": "Leeds United are reportedly monitoring Cardiff City midfielder Jack Moylan.",
+    "from": [
+     {
+      "title": "Leeds eye scoring sensation who's just enjoyed an 'astonishing' 2026 - report",
+      "url": "https://motleedsnews.com/transfers/how-much-cardiff-city-are-after-as-leeds-united-eye-scoring-sensation-jack-moylan",
+      "source": "MOT Leeds News"
+     }
+    ]
+   },
    {
     "topic": "Transfers",
     "text": "Harry Gray is reportedly set to be recalled from his loan spell at Sheffield Wednesday.",
@@ -13042,7 +13066,7 @@
    },
    {
     "topic": "Transfers",
-    "text": "Reuben Lopata-White has extended his loan move at Altrincham.",
+    "text": "Reuben Lopata-White has extended his loan move to Altrincham.",
     "from": [
      {
       "title": "Reuben Lopata-White extends Altrincham loan",
@@ -13053,7 +13077,7 @@
    },
    {
     "topic": "Manager",
-    "text": "Daniel Farke has committed to a two-year contract extension, which will keep him at the club until the summer of 2029.",
+    "text": "Daniel Farke has committed to a two-year contract extension, keeping him at the club until the summer of 2029.",
     "from": [
      {
       "title": "Sam Matterface delivers reminder to Leeds fans in honest verdict on Daniel Farke's new contract",
@@ -13079,7 +13103,7 @@
     ]
    }
   ],
-  "stories": 16
+  "stories": 17
  },
  "league": {
   "season": "2026-27",
@@ -13838,7 +13862,7 @@
    "19": "down",
    "20": "down"
   },
-  "at": 1798830317196,
+  "at": 1798834215376,
   "fixtures": [
    {
     "week": 1,
@@ -16623,7 +16647,7 @@
     "date": "2027-01-03T16:30:00.000Z"
    }
   },
-  "oddsAt": 1798830317196,
+  "oddsAt": 1798834215376,
   "played": {
    "ARS_COV": "2026-08-21T19:00:00.000Z",
    "HUL_MUN": "2026-08-22T11:30:00.000Z",
@@ -18546,7 +18570,7 @@
     "r": "L"
    }
   ],
-  "at": 1798830317196
+  "at": 1798834215376
  },
  "rivalsFixed": true,
  "verdicts": [],
@@ -19310,7 +19334,7 @@
    {
     "id": "Voo3Zwr1WoU",
     "title": "Matchday Live | Leeds United v Everton",
-    "date": "2027-01-01T17:14:29Z",
+    "date": "2027-01-01T19:59:26Z",
     "ch": "UCyQcJHDN4uYfPa1DHzKVSnw"
    },
    {
@@ -19496,6 +19520,6 @@
    "Ipswich": "UCjNwxJec96lMWgCXjEDhXgQ",
    "Hull": "UC8MRV5E-Bi5qWomGjOF0ZQg"
   },
-  "at": 1798830317196
+  "at": 1798834215376
  }
 }

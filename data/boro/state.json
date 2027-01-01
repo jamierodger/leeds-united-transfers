@@ -3627,7 +3627,7 @@
     "r": "L"
    }
   ],
-  "at": 1798830333475
+  "at": 1798834252374
  },
  "detailsAt": 1798767279132,
  "details": 2,
@@ -4890,6 +4890,10 @@
    "WRX_BOL": [
     1,
     2
+   ],
+   "BUR_SHU": [
+    4,
+    2
    ]
   },
   "adjust": {
@@ -4908,7 +4912,7 @@
    "23": "down",
    "24": "down"
   },
-  "at": 1798830333475,
+  "at": 1798834252374,
   "played": {
    "WOL_BLB": "2026-08-14T19:00:00.000Z",
    "BOL_PNE": "2026-08-15T11:30:00.000Z",
@@ -9657,7 +9661,7 @@
     "date": "2027-01-01T17:30:00.000Z"
    }
   },
-  "oddsAt": 1798830333475,
+  "oddsAt": 1798834252374,
   "past": {
    "v": 2,
    "done": [
@@ -11171,7 +11175,7 @@
     }
    ]
   },
-  "wikiHad": 282
+  "wikiHad": 283
  },
  "matchday": {
   "read": {
@@ -11594,7 +11598,7 @@
     "tbc": true
    }
   ],
-  "fixturesAt": 1798830333475,
+  "fixturesAt": 1798834252374,
   "lastMatch": 1798827037908,
   "next": "2027-01-09T12:15:00.000ZSunderland",
   "squad": [
@@ -12687,7 +12691,7 @@
      "club": "U9cnm9DjKVk"
     },
     "tried": {
-     "efl": 1798829442171
+     "efl": 1798834252374
     }
    }
   },
@@ -13100,7 +13104,7 @@
    }
   ],
   "key": true,
-  "at": 1798830333475
+  "at": 1798834252374
  },
  "tv": {
   "list": [
@@ -13164,7 +13168,7 @@
    "auto": true,
    "status": "ok",
    "count": 24,
-   "lastOk": "2027-01-01T19:05:33.475Z",
+   "lastOk": "2027-01-01T20:10:52.374Z",
    "rating": 0.9,
    "change": 0,
    "judged": 0,
@@ -13179,7 +13183,7 @@
    "auto": true,
    "status": "ok",
    "count": 50,
-   "lastOk": "2027-01-01T19:05:33.475Z",
+   "lastOk": "2027-01-01T20:10:52.374Z",
    "rating": 0.8,
    "change": 0,
    "judged": 0,
@@ -13194,7 +13198,7 @@
    "auto": true,
    "status": "ok",
    "count": 20,
-   "lastOk": "2027-01-01T19:05:33.475Z",
+   "lastOk": "2027-01-01T20:10:52.374Z",
    "rating": 0.85,
    "change": 0,
    "judged": 0,
@@ -13209,7 +13213,7 @@
    "auto": true,
    "status": "ok",
    "count": 10,
-   "lastOk": "2027-01-01T19:05:33.475Z",
+   "lastOk": "2027-01-01T20:10:52.374Z",
    "rating": 0.5,
    "change": 0,
    "judged": 0,
@@ -13223,8 +13227,8 @@
    "reliability": 0.35,
    "auto": true,
    "status": "ok",
-   "count": 196,
-   "lastOk": "2027-01-01T19:05:33.475Z",
+   "count": 198,
+   "lastOk": "2027-01-01T20:10:52.374Z",
    "rating": 0.35,
    "change": 0,
    "judged": 0,
@@ -13239,7 +13243,7 @@
    "auto": true,
    "status": "ok",
    "count": 50,
-   "lastOk": "2027-01-01T19:05:33.475Z",
+   "lastOk": "2027-01-01T20:10:52.374Z",
    "rating": 0.6,
    "change": 0,
    "judged": 0,
@@ -13254,7 +13258,7 @@
    "auto": true,
    "status": "ok",
    "count": 100,
-   "lastOk": "2027-01-01T19:05:33.475Z",
+   "lastOk": "2027-01-01T20:10:52.374Z",
    "rating": 0.55,
    "change": 0,
    "judged": 0,
@@ -13269,7 +13273,7 @@
    "auto": true,
    "status": "ok",
    "count": 21,
-   "lastOk": "2027-01-01T19:05:33.475Z",
+   "lastOk": "2027-01-01T20:10:52.374Z",
    "rating": 0.9,
    "change": 0,
    "judged": 0,
@@ -13284,7 +13288,7 @@
    "auto": true,
    "status": "ok",
    "count": 10,
-   "lastOk": "2027-01-01T19:05:33.475Z",
+   "lastOk": "2027-01-01T20:10:52.374Z",
    "rating": 0.8,
    "change": 0,
    "judged": 0,
@@ -13299,7 +13303,7 @@
    "auto": true,
    "status": "ok",
    "count": 0,
-   "lastOk": "2027-01-01T19:05:33.475Z",
+   "lastOk": "2027-01-01T20:10:52.374Z",
    "rating": 0.75,
    "change": 0,
    "judged": 0,
@@ -13312,8 +13316,8 @@
    "note": "The main local paper. Craig Johns",
    "reliability": 0.8,
    "auto": true,
-   "status": "ok",
-   "count": 25,
+   "status": "failed",
+   "error": "Site answered 403",
    "lastOk": "2027-01-01T19:05:33.475Z",
    "rating": 0.8,
    "change": 0,
@@ -13329,7 +13333,7 @@
    "auto": true,
    "status": "ok",
    "count": 10,
-   "lastOk": "2027-01-01T19:05:33.475Z",
+   "lastOk": "2027-01-01T20:10:52.374Z",
    "rating": 0.45,
    "change": 0,
    "judged": 0,
@@ -13344,7 +13348,7 @@
    "auto": true,
    "status": "ok",
    "count": 10,
-   "lastOk": "2027-01-01T19:05:33.475Z",
+   "lastOk": "2027-01-01T20:10:52.374Z",
    "rating": 0.4,
    "change": 0,
    "judged": 0,
@@ -13359,7 +13363,7 @@
    "auto": true,
    "status": "ok",
    "count": 1,
-   "lastOk": "2027-01-01T19:05:33.475Z",
+   "lastOk": "2027-01-01T20:10:52.374Z",
    "rating": 0.65,
    "change": 0,
    "judged": 0,
@@ -13374,7 +13378,7 @@
    "auto": true,
    "status": "ok",
    "count": 10,
-   "lastOk": "2027-01-01T19:05:33.475Z",
+   "lastOk": "2027-01-01T20:10:52.374Z",
    "rating": 0.35,
    "change": 0,
    "judged": 0,
@@ -13452,7 +13456,7 @@
    "right": 0
   }
  ],
- "updated": "2027-01-01T19:05:33.475Z",
+ "updated": "2027-01-01T20:10:52.374Z",
  "rivalsFixed": true,
  "lessons": [
   {
