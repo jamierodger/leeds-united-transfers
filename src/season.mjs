@@ -34,7 +34,7 @@ export function looseDeals(c) {
   const out = []; let head = [], from = 0;
   for (const m of c.matchAll(/^(={2,5})\s*(.*?)\s*\1\s*$|^\{\|/gm)) {
     if (m[1]) { head = [...head.filter(h => h.n < m[1].length), { n: m[1].length, t: m[2] }]; continue; } if (m.index < from) continue;
-    const end = c.indexOf('\n|}', m.index), t = c.slice(m.index, end < 0 ? undefined : end + 3).replace(/\n\|-[^\n]*\n!\s*colspan[^\n]*(?:academy|under-)[\s\S]*?(?=\n\|\}|$)/i, '').replace(/^!\s*colspan\s*=\s*"?\d+"?[^\n]*$/gm, ''), where = head.map(h => h.t).join(' > ') + ' ' + (t.match(/^\|\+(.*)$/m)?.[1] || ''); from = end < 0 ? c.length : end;
+    const end = c.indexOf('\n|}', m.index), t = c.slice(m.index, end < 0 ? undefined : end + 3).replace(/\n\|-[^\n]*\n!\s*colspan[^\n]*(?:academy|under-)[\s\S]*?(?=\n\|\}|$)/i, '').replace(/^!\s*colspan\s*=\s*"?\d+"?[^\n]*$/gm, '').replace(/^(\{\|[^\n]*(?:\n\|\+[^\n]*)?)\n+(?=\s*!)/, '$1\n|-\n'), where = head.map(h => h.t).join(' > ') + ' ' + (t.match(/^\|\+(.*)$/m)?.[1] || ''); from = end < 0 ? c.length : end;
     if (/academy|under[- ]?\d|youth|women|friendl|contract/i.test(where)) continue;
     for (const r of readTable(t)) {
       const k = re => Object.keys(r).find(x => re.test(x)), who = k(/^(?:player|name)$/i), to = k(/^(?:to|loaned to|to club|joined|new club|subsequent club)$/i), by = k(/^(?:from|loaned from|from club|previous club)$/i), on = k(/^(?:date|date from|start date|from date)$/i), till = k(/^(?:date to|date until|until|end date|on loan until|loaned until|expires)$/i); if (!who || !on || !(to || by)) continue;
@@ -57,7 +57,7 @@ export function parseSeason(text) {
     const home = looksUs(f('team1')), us = +s[home ? 1 : 2], them = +s[home ? 2 : 1], pens = f('penaltyscore').match(/(\d+)\s*[–-]\s*(\d+)/);
     cups.push({ comp, round: f('round'), date, home, opponent: f(home ? 'team2' : 'team1'), us, them, r: us > them ? 'W' : us < them ? 'L' : 'D', ...(pens && { pens: home ? [+pens[1], +pens[2]] : [+pens[2], +pens[1]] }) });
   }
-  if (deals.length < 5) throw new Error(`only ${deals.length} deals found. Headings and columns: ` + [...c.matchAll(/^={2,5}.*=+\s*$|^!.*$/gm)].map(m => m[0].trim()).filter((x, i, a) => a.indexOf(x) === i).join(' ¦ ').slice(0, 2500));
+  if (deals.length < 5) throw new Error(`only ${deals.length} deals found. Headings and columns: ` + [...c.matchAll(/^={2,5}.*=+\s*$|^!.*$/gm)].map(m => m[0].trim()).filter((x, i, a) => a.indexOf(x) === i).join(' ¦ ').slice(0, 700) + ' First table: ' + JSON.stringify(part(c, '(?:In|Transfers in|Incoming)', 3).slice(0, 1500)));
   return { deals, cups };
 }
 export async function updateSeason(state, { f = fetch, now = Date.now(), log = () => {} } = {}) {
