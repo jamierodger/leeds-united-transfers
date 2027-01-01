@@ -87,7 +87,7 @@ export const aboutCover = (item, who) => COVER(name(who)).test(norm(item.title))
 export function leaving(item, near, who) {
   if (aboutCover(item, who)) return false;
   // "Everton plot move for striker Will Lankshear", "told to stay amid Arsenal links", "tempted to rejoin Spurs": the words have to be about him.
-  const s = name(who), him = new RegExp(`\\b(?:move|approach) for (?:\\w+ ){0,5}?${s}\\b|\\b${s}\\b.{0,60}\\brejoin|\\b${s}\\b.{0,80}\\bamid (?:\\w+ ){0,6}links\\b`);
+  const s = name(who), him = new RegExp(`\\b(?:move|approach) for (?:(?!as |while |after |with |but |and |to |amid |if )\\w+ ){0,5}?${s}\\b|\\b${s}\\b.{0,60}\\brejoin|\\b${s}\\b.{0,80}\\bamid (?:\\w+ ){0,6}links\\b`);
   return [item.title, ...near.slice(0, 8)].some(x => GO.test(x) || him.test(norm(x)));
 }
 export const deadLabel = { 'no-plan': 'The story says there is no plan for it to happen', 'not-for-sale': 'The story says he is not for sale', denied: 'The story says this has been denied or played down', staying: 'The story says he is staying where he is', elsewhere: 'The story says he is going to another club' };
