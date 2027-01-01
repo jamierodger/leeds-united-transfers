@@ -77,6 +77,8 @@ export function addDetails(state, md, league, now) {
   let last = state.matchday.last && +new Date(state.matchday.last.date) < now ? scored(state.matchday.last) : null;
   if (last && last.us == null && now - new Date(last.date) > 2 * DAY) last = null; // called off
   if (!last || (res[0] && ukDay(res[0].date) > ukDay(last.date))) last = res[0] || null;
+  // While a match is being played, the last one is still the one before it.
+  if (last && now - new Date(last.date) < 105 * 6e4) { const q = Object.values(state.matchday.reports || {}).filter(r => r.match && r.date < last.date).sort((a, b) => b.date.localeCompare(a.date))[0]; if (q) last = scored(q.match); }
   md.last = last ? { id: matchId(last), opponent: last.opponent, home: last.home, date: last.date, comp: last.comp, us: last.us ?? null, them: last.them ?? null } : null;
   // Who played, for man of the match and for checking the team news.
   const ours = Object.values(state.book || {}).filter(e => e.status === 'here').map(e => e.name);

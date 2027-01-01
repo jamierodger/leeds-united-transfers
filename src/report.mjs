@@ -72,7 +72,7 @@ const FIRST = /\b(?:record (?:win|victory|defeat|run|score|crowd|attendance)|(?:
 const NOT_REC = /\b(?:transfer|signing|sign(?:ed)?|fee|£|bid|contract|deal|ticket|subscribe|odds|bet|women|under-\d+|U\d\d|next (?:game|match)|could|would|if)\b|[“”"?]/i;
 export function recordsFrom(a, opponent) {
   const sure = new RegExp(`\\b(?:${[...club.us, club.nickWord, club.name.split(' ')[0], norm(opponent).split(' ')[0]].join('|')})\\b`, 'i');
-  return a.paras.flatMap(p => p.match(/[^.!?]+[.!?]+(?=\s|$)|[^.!?]+$/g) || []).map(s => s.trim()).filter(s => FIRST.test(s) && !NOT_REC.test(s) && words(s) >= 7 && words(s) <= 30 && /^\p{Lu}/u.test(s) && /[.!]$/.test(s) && (sure.test(s) || /\b(?:his|their|the club|the hosts|the visitors)\b/i.test(s)))
+  return a.paras.flatMap(p => p.match(/[^.!?]+[.!?]+(?=\s|$)|[^.!?]+$/g) || []).map(s => s.replace(/\s+([,.;:])/g, '$1').trim()).filter(s => FIRST.test(s) && !NOT_REC.test(s) && words(s) >= 7 && words(s) <= 30 && /^\p{Lu}/u.test(s) && /[.!]$/.test(s) && (sure.test(s) || /\b(?:his|their|the club|the hosts|the visitors)\b/i.test(s)))
     .map(text => ({ text, score: (/\brecord\b/i.test(text) ? 3 : 0) + (/\bsince\b|\bever\b|history|of the season/i.test(text) ? 2 : 0) + (sure.test(text) ? 1 : 0) + (/\b(?:his|their) first\b|\d(?:st|nd|rd|th) /i.test(text) ? 1 : 0) })).filter(r => r.score);
 }
 
@@ -103,7 +103,7 @@ const AHEAD = /\b(?:preview|predicted|prediction|how to watch|ahead of|transfer|
 const last1 = n => norm(n).split(' ')[0];
 export async function updateReport(state, items = [], { f = fetch, now = Date.now(), log = () => {} } = {}) {
   const M = state.matchday; if (!M) return; const x = [...(M.fixtures || []).slice(0, 1), ...(M.before || []), M.last].filter(q => q && !q.tbc && now > +new Date(q.date) + fullTime(q)).sort((a, b) => b.date.localeCompare(a.date))[0]; if (!x) return;
-  const ko = +new Date(x.date), id = matchId(x), R = (M.reports ??= {})[id] ??= { date: x.date, seen: {}, quotes: [], records: [] }, sheet = M.sheets?.[id], squad = Object.values(state.book || {}).filter(e => e.status === 'here').map(e => e.name);
+  const ko = +new Date(x.date), id = matchId(x), R = (M.reports ??= {})[id] ??= { date: x.date, match: { opponent: x.opponent, home: x.home, date: x.date, comp: x.comp, venue: x.venue || '' }, seen: {}, quotes: [], records: [] }, sheet = M.sheets?.[id], squad = Object.values(state.book || {}).filter(e => e.status === 'here').map(e => e.name);
   for (const k of Object.keys(M.reports).sort((a, b) => M.reports[b].date.localeCompare(M.reports[a].date)).slice(2)) delete M.reports[k];
   if (!R.final && (R.tries || 0) < 15 && now < ko + 5 * DAY) try {
     const at = R.sky ? { path: R.sky } : await skyMatch(x, f); if (!at?.path) throw new Error('no page found'); R.sky = at.path;
@@ -149,5 +149,5 @@ export function reportView(state, m, league, H = history()) {
   // With seasons missing, nothing can be said about the time before the last gap.
   const gaps = [...String(H.gaps || '').matchAll(/(\d{4})\/\d\d/g)].map(g => +g[1] + 1), since = (H.from || '2100') + '-08-01', whole = gaps.length ? Math.max(...gaps) + '-08-01' : since;
   const facts = m.comp === club.league.name && m.us != null ? factsOf(m, games, { whole: old.length ? whole : '2100-01-01', since, season: first?.slice(0, 10) || '' }) : [];
-  return { ...(R?.score && { goals: R.goals, stats: R.stats, ...(R.crowd && { crowd: R.crowd }), url: R.url }), facts, quotes: pickQuotes((R?.quotes || []).map(q => q.name === R.boss ? { ...q, role: `${m.opponent} manager` } : q)), records: pickRecords(R?.records || []) };
+  return { ...(R?.match?.venue && { venue: R.match.venue }), ...(R?.score && { goals: R.goals, stats: R.stats, ...(R.crowd && { crowd: R.crowd }), url: R.url }), facts, quotes: pickQuotes((R?.quotes || []).map(q => q.name === R.boss ? { ...q, role: `${m.opponent} manager` } : q)), records: pickRecords(R?.records || []) };
 }
