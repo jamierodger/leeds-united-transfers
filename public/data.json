@@ -528,7 +528,7 @@
    "nat": "Surinamese",
    "stats": {
     "club": "West Ham United",
-    "apps": 22,
+    "apps": 23,
     "goals": 4
    },
    "wiki": "https://en.wikipedia.org/wiki/Jo%C3%ABl_Piroe",
@@ -651,7 +651,7 @@
   }
  ],
  "moves": [],
- "updated": "2027-01-01T20:10:15.376Z",
+ "updated": "2027-01-01T21:55:25.894Z",
  "seeded": false,
  "players": [
   {
@@ -685,7 +685,7 @@
      "Repeated on 4 days over 11 days"
     ]
    },
-   "heat": 1.05,
+   "heat": 1.03,
    "trend": "hotter",
    "days": [
     0,
@@ -752,7 +752,7 @@
    "pos": "attacking midfielder, striker",
    "stats": {
     "club": "Cardiff City",
-    "apps": 24,
+    "apps": 25,
     "goals": 19
    },
    "wiki": "https://en.wikipedia.org/wiki/Jack_Moylan",
@@ -768,7 +768,7 @@
      "2 original sources, strongest: Sports Mole"
     ]
    },
-   "heat": 0.96,
+   "heat": 0.94,
    "trend": "new",
    "days": [
     0,
@@ -840,7 +840,7 @@
      "Repeated on 5 days over 9 days"
     ]
    },
-   "heat": 0.68,
+   "heat": 0.67,
    "trend": "colder",
    "days": [
     0,
@@ -941,7 +941,7 @@
      "Repeated on 4 days over 30 days"
     ]
    },
-   "heat": 0.57,
+   "heat": 0.56,
    "trend": "hotter",
    "days": [
     0,
@@ -1024,7 +1024,7 @@
      "2 original sources, strongest: TEAMtalk"
     ]
    },
-   "heat": 0.57,
+   "heat": 0.56,
    "trend": "hotter",
    "days": [
     0,
@@ -1102,7 +1102,7 @@
      "2 original sources, strongest: Leicestershire Live"
     ]
    },
-   "heat": 0.55,
+   "heat": 0.54,
    "trend": "colder",
    "days": [
     0,
@@ -1167,7 +1167,7 @@
      "1 original source, strongest: Daily Mail"
     ]
    },
-   "heat": 0.55,
+   "heat": 0.54,
    "trend": "new",
    "days": [
     0,
@@ -1229,7 +1229,7 @@
      "Someone involved has denied or played it down"
     ]
    },
-   "heat": 0.49,
+   "heat": 0.48,
    "trend": "hotter",
    "days": [
     0,
@@ -1299,7 +1299,7 @@
      "2 original sources, strongest: Sports Mole"
     ]
    },
-   "heat": 0.46,
+   "heat": 0.45,
    "trend": "colder",
    "days": [
     0,
@@ -1310,8 +1310,8 @@
     0,
     0,
     0,
-    1,
-    1,
+    2,
+    0,
     0,
     0,
     0,
@@ -1368,7 +1368,7 @@
      "Only opinion or pundit talk, so scored low"
     ]
    },
-   "heat": 0.41,
+   "heat": 0.4,
    "trend": "colder",
    "days": [
     0,
@@ -2391,6 +2391,46 @@
   }
  ],
  "news": [
+  {
+   "title": "'The highlight of their match so far!' - Alcaraz pulls one back for Everton",
+   "url": "https://www.skysports.com/watch/video/13629232/goal-c-alcaraz-leeds-3-1-everton",
+   "source": "Sky Sports",
+   "origin": "Sky Sports",
+   "date": "2027-01-01T21:45:00.000Z",
+   "category": "Premier League"
+  },
+  {
+   "title": "IT'S THREE! Calvert-Lewin scores against former club Everton",
+   "url": "https://www.skysports.com/watch/video/13629225/goal-d-calvert-lewin-45-leeds-3-0-everton",
+   "source": "Sky Sports",
+   "origin": "Sky Sports",
+   "date": "2027-01-01T20:55:00.000Z",
+   "category": "Premier League"
+  },
+  {
+   "title": "Leeds fans taunt Jordan Pickford with chant after 'brilliant' scenes vs Everton",
+   "url": "https://motleedsnews.com/match/leeds-united-fans-sing-cheeky-chant-after-brilliant-noah-okafor-moment-vs-everton",
+   "source": "MOT Leeds News",
+   "origin": "MOT Leeds News",
+   "date": "2027-01-01T20:44:24.000Z",
+   "category": "Fans and community"
+  },
+  {
+   "title": "Longstaff STUNNER doubles Leeds' lead over Everton",
+   "url": "https://www.skysports.com/watch/video/13629221/goal-s-longstaff-24-leeds-2-0-everton",
+   "source": "Sky Sports",
+   "origin": "Sky Sports",
+   "date": "2027-01-01T20:33:00.000Z",
+   "category": "Premier League"
+  },
+  {
+   "title": "Okafor sends Elland Road wild with early opener against Everton",
+   "url": "https://www.skysports.com/watch/video/13629217/goal-n-okafor-9-leeds-1-0-everton",
+   "source": "Sky Sports",
+   "origin": "Sky Sports",
+   "date": "2027-01-01T20:15:00.000Z",
+   "category": "Matches"
+  },
   {
    "title": "Sheffield Wednesday confirm January transfer decision on Leeds United youngster Harry Gray",
    "url": "https://www.yorkshireeveningpost.co.uk/sport/football/leeds-united/leeds-united-transfers-harry-gray-sheffield-wednesday-9535711",
@@ -3568,46 +3608,6 @@
    "category": "Matches"
   },
   {
-   "title": "Leeds United player ratings vs Hull City as Anton Stach and teammate get 9/10",
-   "url": "https://www.leeds-live.co.uk/sport/leeds-united/leeds-united-player-ratings-vs-35114204",
-   "source": "Leeds Live",
-   "origin": "Leeds Live",
-   "date": "2026-12-29T21:27:24.000Z",
-   "category": "Matches"
-  },
-  {
-   "title": "Leeds United player ratings vs Hull City with ‘utterly dominant’ 9/10 & raft of 8s in Whites rout",
-   "url": "https://www.yorkshireeveningpost.co.uk/sport/football/leeds-united/leeds-united-player-ratings-vs-hull-city-9530891",
-   "source": "Yorkshire Evening Post",
-   "origin": "Yorkshire Evening Post",
-   "date": "2026-12-29T21:26:43.000Z",
-   "category": "Matches"
-  },
-  {
-   "title": "Hull City 0 Leeds United 5: Defender’s big first as hugely dominant Whites maul Tigers to shatter record",
-   "url": "https://www.yorkshireeveningpost.co.uk/sport/football/leeds-united/leeds-united-hull-city-nico-elvedi-anton-stach-9529482",
-   "source": "Yorkshire Evening Post",
-   "origin": "Yorkshire Evening Post",
-   "date": "2026-12-29T21:23:21.000Z",
-   "category": "Matches"
-  },
-  {
-   "title": "MOT View: 6/10 way too sloppy, 9/10 sensational - Leeds player ratings in demolition v Hull",
-   "url": "https://motleedsnews.com/match/leeds-united-player-ratings-vs-hull-nico-elvedi-sensational-610-way-too-rusty-in-demolition",
-   "source": "MOT Leeds News",
-   "origin": "MOT Leeds News",
-   "date": "2026-12-29T21:23:07.000Z",
-   "category": "Matches"
-  },
-  {
-   "title": "Stach thumps in FIFTH for Leeds at Hull",
-   "url": "https://www.skysports.com/watch/video/13628434/goal-a-stach-87-hull-0-4-leeds",
-   "source": "Sky Sports",
-   "origin": "Sky Sports",
-   "date": "2026-12-29T21:22:00.000Z",
-   "category": "Matches"
-  },
-  {
    "title": "Leeds United 27-28 Home Kit Info Leaked",
    "url": "https://www.footyheadlines.com/1041303232/leeds-united-27-28-home-kit-info-leaked.html",
    "source": "Footy Headlines",
@@ -3640,9 +3640,9 @@
    "note": "No RSS feed, so new articles are found through its sitemap. Only this source can confirm a deal",
    "reliability": 1,
    "auto": true,
-   "status": "failed",
-   "error": "Timed out",
-   "lastOk": "2027-01-01T19:05:17.196Z",
+   "status": "ok",
+   "count": 0,
+   "lastOk": "2027-01-01T21:55:25.894Z",
    "rating": 1,
    "change": 0,
    "judged": 0,
@@ -3657,7 +3657,7 @@
    "auto": true,
    "status": "ok",
    "count": 19,
-   "lastOk": "2027-01-01T20:10:15.376Z",
+   "lastOk": "2027-01-01T21:55:25.894Z",
    "rating": 0.85,
    "change": 0,
    "judged": 0,
@@ -3672,7 +3672,7 @@
    "auto": true,
    "status": "ok",
    "count": 15,
-   "lastOk": "2027-01-01T20:10:15.376Z",
+   "lastOk": "2027-01-01T21:55:25.894Z",
    "rating": 0.75,
    "change": 0,
    "judged": 0,
@@ -3687,7 +3687,7 @@
    "auto": true,
    "status": "ok",
    "count": 10,
-   "lastOk": "2027-01-01T20:10:15.376Z",
+   "lastOk": "2027-01-01T21:55:25.894Z",
    "rating": 0.5,
    "change": 0,
    "judged": 0,
@@ -3701,8 +3701,8 @@
    "reliability": 0.3,
    "auto": true,
    "status": "ok",
-   "count": 81,
-   "lastOk": "2027-01-01T20:10:15.376Z",
+   "count": 82,
+   "lastOk": "2027-01-01T21:55:25.894Z",
    "rating": 0.2571428571428571,
    "change": -4,
    "judged": 0,
@@ -3719,8 +3719,8 @@
    "reliability": 0.35,
    "auto": true,
    "status": "ok",
-   "count": 198,
-   "lastOk": "2027-01-01T20:10:15.376Z",
+   "count": 199,
+   "lastOk": "2027-01-01T21:55:25.894Z",
    "rating": 0.35,
    "change": 0,
    "judged": 0,
@@ -3735,7 +3735,7 @@
    "auto": true,
    "status": "ok",
    "count": 20,
-   "lastOk": "2027-01-01T20:10:15.376Z",
+   "lastOk": "2027-01-01T21:55:25.894Z",
    "rating": 0.9,
    "change": 0,
    "judged": 0,
@@ -3750,7 +3750,7 @@
    "auto": true,
    "status": "ok",
    "count": 5,
-   "lastOk": "2027-01-01T20:10:15.376Z",
+   "lastOk": "2027-01-01T21:55:25.894Z",
    "rating": 0.88,
    "change": 0,
    "judged": 0,
@@ -3765,7 +3765,7 @@
    "auto": true,
    "status": "ok",
    "count": 20,
-   "lastOk": "2027-01-01T20:10:15.376Z",
+   "lastOk": "2027-01-01T21:55:25.894Z",
    "rating": 0.85,
    "change": 0,
    "judged": 0,
@@ -3778,9 +3778,9 @@
    "note": "",
    "reliability": 0.6,
    "auto": true,
-   "status": "failed",
-   "error": "Site answered 403",
-   "lastOk": "2027-01-01T19:05:17.196Z",
+   "status": "ok",
+   "count": 25,
+   "lastOk": "2027-01-01T21:55:25.894Z",
    "rating": 0.6,
    "change": 0,
    "judged": 0,
@@ -3795,7 +3795,7 @@
    "auto": true,
    "status": "ok",
    "count": 100,
-   "lastOk": "2027-01-01T20:10:15.376Z",
+   "lastOk": "2027-01-01T21:55:25.894Z",
    "rating": 0.9,
    "change": 0,
    "judged": 0,
@@ -3810,7 +3810,7 @@
    "auto": true,
    "status": "ok",
    "count": 0,
-   "lastOk": "2027-01-01T20:10:15.376Z",
+   "lastOk": "2027-01-01T21:55:25.894Z",
    "rating": 0.85,
    "change": 0,
    "judged": 0,
@@ -3825,7 +3825,7 @@
    "auto": true,
    "status": "ok",
    "count": 25,
-   "lastOk": "2027-01-01T20:10:15.376Z",
+   "lastOk": "2027-01-01T21:55:25.894Z",
    "rating": 0.9,
    "change": 0,
    "judged": 0,
@@ -3840,7 +3840,7 @@
    "auto": true,
    "status": "ok",
    "count": 10,
-   "lastOk": "2027-01-01T20:10:15.376Z",
+   "lastOk": "2027-01-01T21:55:25.894Z",
    "rating": 0.7,
    "change": 0,
    "judged": 0,
@@ -3855,7 +3855,7 @@
    "auto": true,
    "status": "ok",
    "count": 10,
-   "lastOk": "2027-01-01T20:10:15.376Z",
+   "lastOk": "2027-01-01T21:55:25.894Z",
    "rating": 0.8,
    "change": 0,
    "judged": 0,
@@ -3870,7 +3870,7 @@
    "auto": true,
    "status": "ok",
    "count": 100,
-   "lastOk": "2027-01-01T20:10:15.376Z",
+   "lastOk": "2027-01-01T21:55:25.894Z",
    "rating": 0.55,
    "change": 0,
    "judged": 0,
@@ -3885,7 +3885,7 @@
    "auto": true,
    "status": "ok",
    "count": 50,
-   "lastOk": "2027-01-01T20:10:15.376Z",
+   "lastOk": "2027-01-01T21:55:25.894Z",
    "rating": 0.6,
    "change": 0,
    "judged": 0,
@@ -3900,7 +3900,7 @@
    "auto": true,
    "status": "ok",
    "count": 4,
-   "lastOk": "2027-01-01T20:10:15.376Z",
+   "lastOk": "2027-01-01T21:55:25.894Z",
    "rating": 0.75,
    "change": 0,
    "judged": 0,
@@ -3957,456 +3957,19 @@
  ],
  "matchday": {
   "next": {
-   "opponent": "Everton",
+   "opponent": "Manchester City",
    "home": true,
    "venue": "Elland Road, Leeds, West Yorkshire",
    "comp": "Premier League",
-   "date": "2027-01-01T20:00:00.000Z",
+   "date": "2027-01-06T20:15:00.000Z",
    "tbc": false,
-   "id": "2027-01-01-everton",
+   "id": "2027-01-06-manchester-city",
    "tv": [
-    "Sky Sports Main Event",
     "Sky Sports Premier League",
     "Sky Sports Ultra HDR"
-   ],
-   "sheet": {
-    "final": false,
-    "by": [
-     "Leeds United (official)",
-     "Sky Sports"
-    ],
-    "started": [
-     {
-      "name": "James Trafford",
-      "no": 1
-     },
-     {
-      "name": "Tarik Muharemović",
-      "no": 5
-     },
-     {
-      "name": "James Justin",
-      "no": 24
-     },
-     {
-      "name": "Nico Elvedi",
-      "no": 30
-     },
-     {
-      "name": "Jayden Bogle",
-      "no": 2
-     },
-     {
-      "name": "Gabriel Gudmundsson",
-      "no": 3
-     },
-     {
-      "name": "Ethan Ampadu",
-      "no": 4
-     },
-     {
-      "name": "Ao Tanaka",
-      "no": 22
-     },
-     {
-      "name": "Sean Longstaff",
-      "no": 8
-     },
-     {
-      "name": "Noah Okafor",
-      "no": 19
-     },
-     {
-      "name": "Dominic Calvert-Lewin",
-      "no": 9
-     }
-    ],
-    "on": [],
-    "unused": [
-     {
-      "name": "Joe Rodon",
-      "no": 6
-     },
-     {
-      "name": "Daniel James",
-      "no": 7
-     },
-     {
-      "name": "Harry Wilson",
-      "no": 10
-     },
-     {
-      "name": "Lukas Nmecha",
-      "no": 14
-     },
-     {
-      "name": "Jaka Bijol",
-      "no": 15
-     },
-     {
-      "name": "Michael Zetterer",
-      "no": 16
-     },
-     {
-      "name": "Anton Stach",
-      "no": 18
-     },
-     {
-      "name": "Melvin Bard",
-      "no": 26
-     },
-     {
-      "name": "Ilia Gruev",
-      "no": 44
-     }
-    ],
-    "missing": [
-     {
-      "name": "Brenden Aaronson",
-      "status": "out",
-      "why": "ankle"
-     },
-     {
-      "name": "Alex Cairns"
-     },
-     {
-      "name": "Jean-Mattéo Bahoya"
-     },
-     {
-      "name": "Rhys Chadwick"
-     },
-     {
-      "name": "Rory Mahady"
-     },
-     {
-      "name": "Alfie Cresswell"
-     },
-     {
-      "name": "Jayden Lienou"
-     },
-     {
-      "name": "Callum Mills"
-     },
-     {
-      "name": "Mateo Joseph",
-      "status": "out",
-      "why": "knee"
-     }
-    ],
-    "them": {
-     "xi": [
-      {
-       "name": "Jordan Pickford",
-       "no": 1
-      },
-      {
-       "name": "Jarrad Branthwaite",
-       "no": 4
-      },
-      {
-       "name": "James Tarkowski",
-       "no": 6
-      },
-      {
-       "name": "Jake O'Brien",
-       "no": 15
-      },
-      {
-       "name": "Vitalii Mykolenko",
-       "no": 16
-      },
-      {
-       "name": "James Garner",
-       "no": 37
-      },
-      {
-       "name": "Harrison Armstrong",
-       "no": 45
-      },
-      {
-       "name": "Kiernan Dewsbury-Hall",
-       "no": 8
-      },
-      {
-       "name": "Charly Alcaraz",
-       "no": 24
-      },
-      {
-       "name": "Merlin Röhl",
-       "no": 34
-      },
-      {
-       "name": "Brennan Johnson",
-       "no": 22
-      }
-     ],
-     "subs": [
-      {
-       "name": "Ainsley Maitland-Niles",
-       "no": 2
-      },
-      {
-       "name": "Michael Keane",
-       "no": 5
-      },
-      {
-       "name": "Jack Grealish",
-       "no": 10
-      },
-      {
-       "name": "Thierno Barry",
-       "no": 11
-      },
-      {
-       "name": "Mark Travers",
-       "no": 12
-      },
-      {
-       "name": "Tyrique George",
-       "no": 19
-      },
-      {
-       "name": "Tyler Dibling",
-       "no": 20
-      },
-      {
-       "name": "Tom King",
-       "no": 31
-      },
-      {
-       "name": "Braiden Graham",
-       "no": 58
-      }
-     ]
-    }
-   }
+   ]
   },
   "fixtures": [
-   {
-    "opponent": "Everton",
-    "home": true,
-    "venue": "Elland Road, Leeds, West Yorkshire",
-    "comp": "Premier League",
-    "date": "2027-01-01T20:00:00.000Z",
-    "tbc": false,
-    "id": "2027-01-01-everton",
-    "tv": [
-     "Sky Sports Main Event",
-     "Sky Sports Premier League",
-     "Sky Sports Ultra HDR"
-    ],
-    "sheet": {
-     "final": false,
-     "by": [
-      "Leeds United (official)",
-      "Sky Sports"
-     ],
-     "started": [
-      {
-       "name": "James Trafford",
-       "no": 1
-      },
-      {
-       "name": "Tarik Muharemović",
-       "no": 5
-      },
-      {
-       "name": "James Justin",
-       "no": 24
-      },
-      {
-       "name": "Nico Elvedi",
-       "no": 30
-      },
-      {
-       "name": "Jayden Bogle",
-       "no": 2
-      },
-      {
-       "name": "Gabriel Gudmundsson",
-       "no": 3
-      },
-      {
-       "name": "Ethan Ampadu",
-       "no": 4
-      },
-      {
-       "name": "Ao Tanaka",
-       "no": 22
-      },
-      {
-       "name": "Sean Longstaff",
-       "no": 8
-      },
-      {
-       "name": "Noah Okafor",
-       "no": 19
-      },
-      {
-       "name": "Dominic Calvert-Lewin",
-       "no": 9
-      }
-     ],
-     "on": [],
-     "unused": [
-      {
-       "name": "Joe Rodon",
-       "no": 6
-      },
-      {
-       "name": "Daniel James",
-       "no": 7
-      },
-      {
-       "name": "Harry Wilson",
-       "no": 10
-      },
-      {
-       "name": "Lukas Nmecha",
-       "no": 14
-      },
-      {
-       "name": "Jaka Bijol",
-       "no": 15
-      },
-      {
-       "name": "Michael Zetterer",
-       "no": 16
-      },
-      {
-       "name": "Anton Stach",
-       "no": 18
-      },
-      {
-       "name": "Melvin Bard",
-       "no": 26
-      },
-      {
-       "name": "Ilia Gruev",
-       "no": 44
-      }
-     ],
-     "missing": [
-      {
-       "name": "Brenden Aaronson",
-       "status": "out",
-       "why": "ankle"
-      },
-      {
-       "name": "Alex Cairns"
-      },
-      {
-       "name": "Jean-Mattéo Bahoya"
-      },
-      {
-       "name": "Rhys Chadwick"
-      },
-      {
-       "name": "Rory Mahady"
-      },
-      {
-       "name": "Alfie Cresswell"
-      },
-      {
-       "name": "Jayden Lienou"
-      },
-      {
-       "name": "Callum Mills"
-      },
-      {
-       "name": "Mateo Joseph",
-       "status": "out",
-       "why": "knee"
-      }
-     ],
-     "them": {
-      "xi": [
-       {
-        "name": "Jordan Pickford",
-        "no": 1
-       },
-       {
-        "name": "Jarrad Branthwaite",
-        "no": 4
-       },
-       {
-        "name": "James Tarkowski",
-        "no": 6
-       },
-       {
-        "name": "Jake O'Brien",
-        "no": 15
-       },
-       {
-        "name": "Vitalii Mykolenko",
-        "no": 16
-       },
-       {
-        "name": "James Garner",
-        "no": 37
-       },
-       {
-        "name": "Harrison Armstrong",
-        "no": 45
-       },
-       {
-        "name": "Kiernan Dewsbury-Hall",
-        "no": 8
-       },
-       {
-        "name": "Charly Alcaraz",
-        "no": 24
-       },
-       {
-        "name": "Merlin Röhl",
-        "no": 34
-       },
-       {
-        "name": "Brennan Johnson",
-        "no": 22
-       }
-      ],
-      "subs": [
-       {
-        "name": "Ainsley Maitland-Niles",
-        "no": 2
-       },
-       {
-        "name": "Michael Keane",
-        "no": 5
-       },
-       {
-        "name": "Jack Grealish",
-        "no": 10
-       },
-       {
-        "name": "Thierno Barry",
-        "no": 11
-       },
-       {
-        "name": "Mark Travers",
-        "no": 12
-       },
-       {
-        "name": "Tyrique George",
-        "no": 19
-       },
-       {
-        "name": "Tyler Dibling",
-        "no": 20
-       },
-       {
-        "name": "Tom King",
-        "no": 31
-       },
-       {
-        "name": "Braiden Graham",
-        "no": 58
-       }
-      ]
-     }
-    }
-   },
    {
     "opponent": "Manchester City",
     "home": true,
@@ -4648,37 +4211,8 @@
      "official": false,
      "url": "https://www.sportsmole.co.uk/football/leeds-united/top-four-race/team-news/leeds-vs-everton-injury-suspension-list-predicted-xis_612103.html",
      "date": "2026-12-31T20:00:00.000Z",
-     "also": []
-    },
-    {
-     "name": "Anton Stach",
-     "status": "doubt",
-     "why": null,
-     "source": "Leeds United (official)",
-     "official": true,
-     "url": "https://www.leedsunited.com/en/news/leeds-united-vs-everton-team-news-key-stats-and-everything-you-need-to-know",
-     "date": "2026-12-31T12:00:00.000Z",
-     "also": []
-    },
-    {
-     "name": "Gabriel Gudmundsson",
-     "status": "doubt",
-     "why": null,
-     "source": "Leeds United (official)",
-     "official": true,
-     "url": "https://www.leedsunited.com/en/news/leeds-united-vs-everton-team-news-key-stats-and-everything-you-need-to-know",
-     "date": "2026-12-31T12:00:00.000Z",
-     "also": []
-    },
-    {
-     "name": "Noah Okafor",
-     "status": "doubt",
-     "why": null,
-     "source": "Leeds United (official)",
-     "official": true,
-     "url": "https://www.leedsunited.com/en/news/leeds-united-vs-everton-team-news-key-stats-and-everything-you-need-to-know",
-     "date": "2026-12-31T12:00:00.000Z",
-     "also": []
+     "also": [],
+     "missed": true
     }
    ],
    "from": [
@@ -4701,62 +4235,38 @@
   "them": {
    "players": [
     {
-     "name": "Christian Nørgaard",
+     "name": "Mateo Kovačić",
      "status": "out",
-     "why": null,
+     "why": "calf",
      "source": "Sports Mole",
      "official": false,
-     "url": "https://www.sportsmole.co.uk/football/leeds-united/top-four-race/team-news/leeds-vs-everton-injury-suspension-list-predicted-xis_612103.html",
-     "date": "2026-12-31T20:00:00.000Z",
-     "also": []
-    },
-    {
-     "name": "Jack Grealish",
-     "status": "back",
-     "why": null,
-     "source": "Sports Mole",
-     "official": false,
-     "url": "https://www.sportsmole.co.uk/football/leeds-united/top-four-race/preview/leeds-vs-everton-prediction-team-news-lineups_612101.html",
-     "date": "2026-12-30T15:10:00.000Z",
+     "url": "https://www.sportsmole.co.uk/football/man-city/preview/man-city-vs-spurs-prediction-team-news-lineups_612253.html",
+     "date": "2027-01-01T10:10:00.000Z",
      "also": []
     }
    ],
    "from": [
     {
-     "title": "Leeds United vs. Everton injury, suspension list, predicted XIs",
-     "url": "https://www.sportsmole.co.uk/football/leeds-united/top-four-race/team-news/leeds-vs-everton-injury-suspension-list-predicted-xis_612103.html",
+     "title": "Manchester City vs Tottenham Hotspur - prediction, team news, lineups",
+     "url": "https://www.sportsmole.co.uk/football/man-city/preview/man-city-vs-spurs-prediction-team-news-lineups_612253.html",
      "source": "Sports Mole",
-     "date": "2026-12-31T20:00:00.000Z",
-     "official": false
-    },
-    {
-     "title": "Leeds United vs Everton - prediction, team news, lineups",
-     "url": "https://www.sportsmole.co.uk/football/leeds-united/top-four-race/preview/leeds-vs-everton-prediction-team-news-lineups_612101.html",
-     "source": "Sports Mole",
-     "date": "2026-12-30T15:10:00.000Z",
+     "date": "2027-01-01T10:10:00.000Z",
      "official": false
     }
    ]
   },
-  "checked": "2027-01-01T20:10:15.376Z",
+  "checked": "2027-01-01T21:55:25.894Z",
   "tvAt": "2027-01-01T18:10:16.619Z",
-  "officials": {
-   "referee": "Farai Hallam",
-   "var": "John Brooks",
-   "by": "Premier League",
-   "url": "https://www.premierleague.com/en/news/4803819/premier-league-referee-appointments-matchweek-19-officials",
-   "leeds": null
-  },
   "last": {
-   "id": "2026-12-29-hull-city",
-   "opponent": "Hull City",
-   "home": false,
-   "date": "2026-12-29T19:30:00.000Z",
+   "id": "2027-01-01-everton",
+   "opponent": "Everton",
+   "home": true,
+   "date": "2027-01-01T20:00:00.000Z",
    "comp": "Premier League",
-   "us": 5,
-   "them": 0,
+   "us": 3,
+   "them": 1,
    "sheet": {
-    "final": true,
+    "final": false,
     "by": [
      "Leeds United (official)",
      "Sky Sports"
@@ -4771,17 +4281,22 @@
       "no": 5
      },
      {
-      "name": "Joe Rodon",
-      "no": 6
+      "name": "James Justin",
+      "no": 24
      },
      {
       "name": "Nico Elvedi",
-      "no": 30,
-      "off": "79"
+      "no": 30
      },
      {
       "name": "Jayden Bogle",
-      "no": 2
+      "no": 2,
+      "off": "90+1"
+     },
+     {
+      "name": "Gabriel Gudmundsson",
+      "no": 3,
+      "off": "83"
      },
      {
       "name": "Ethan Ampadu",
@@ -4790,59 +4305,54 @@
      {
       "name": "Ao Tanaka",
       "no": 22,
-      "off": "61"
-     },
-     {
-      "name": "James Justin",
-      "no": 24,
-      "off": "67"
+      "off": "83"
      },
      {
       "name": "Sean Longstaff",
-      "no": 8
+      "no": 8,
+      "off": "70"
      },
      {
       "name": "Noah Okafor",
       "no": 19,
-      "off": "61"
+      "off": "70"
      },
      {
       "name": "Dominic Calvert-Lewin",
-      "no": 9,
-      "off": "67"
+      "no": 9
      }
     ],
     "on": [
      {
-      "name": "Gabriel Gudmundsson",
-      "no": 3,
-      "on": "67"
+      "name": "Joe Rodon",
+      "no": 6,
+      "on": "83"
+     },
+     {
+      "name": "Daniel James",
+      "no": 7,
+      "on": "83"
      },
      {
       "name": "Harry Wilson",
       "no": 10,
-      "on": "61"
+      "on": "70"
      },
      {
       "name": "Lukas Nmecha",
       "no": 14,
-      "on": "67"
-     },
-     {
-      "name": "Jaka Bijol",
-      "no": 15,
-      "on": "79"
+      "on": "90+1"
      },
      {
       "name": "Anton Stach",
       "no": 18,
-      "on": "61"
+      "on": "70"
      }
     ],
     "unused": [
      {
-      "name": "Daniel James",
-      "no": 7
+      "name": "Jaka Bijol",
+      "no": 15
      },
      {
       "name": "Michael Zetterer",
@@ -4861,7 +4371,7 @@
      {
       "name": "Brenden Aaronson",
       "status": "out",
-      "why": "foot"
+      "why": "ankle"
      },
      {
       "name": "Alex Cairns"
@@ -4893,366 +4403,213 @@
     "them": {
      "xi": [
       {
-       "name": "Konstantinos Tzolakis",
-       "no": 19
+       "name": "Jordan Pickford",
+       "no": 1
       },
       {
-       "name": "Ryan Giles",
-       "no": 3
+       "name": "Jarrad Branthwaite",
+       "no": 4,
+       "off": "57"
       },
       {
-       "name": "Semi Ajayi",
+       "name": "James Tarkowski",
        "no": 6
       },
       {
-       "name": "John Egan",
-       "no": 15,
-       "off": "69"
+       "name": "Jake O'Brien",
+       "no": 15
       },
       {
-       "name": "Paddy McNair",
-       "no": 17
+       "name": "Vitalii Mykolenko",
+       "no": 16
       },
       {
-       "name": "Matt Crooks",
-       "no": 25
+       "name": "James Garner",
+       "no": 37
       },
       {
-       "name": "Regan Slater",
-       "no": 27
+       "name": "Harrison Armstrong",
+       "no": 45
       },
       {
-       "name": "Sorba Thomas",
-       "no": 7,
+       "name": "Kiernan Dewsbury-Hall",
+       "no": 8,
+       "off": "78"
+      },
+      {
+       "name": "Charly Alcaraz",
+       "no": 24
+      },
+      {
+       "name": "Merlin Röhl",
+       "no": 34,
        "off": "46"
       },
       {
-       "name": "Mohamed Belloumi",
-       "no": 10,
-       "off": "58"
-      },
-      {
-       "name": "Joe Gelhardt",
-       "no": 11,
-       "off": "76"
-      },
-      {
-       "name": "Ilyas Ansah",
-       "no": 28,
+       "name": "Brennan Johnson",
+       "no": 22,
        "off": "46"
       }
      ],
      "subs": [
       {
-       "name": "Jack Butland",
-       "no": 1
+       "name": "Ainsley Maitland-Niles",
+       "no": 2
       },
       {
-       "name": "Charlie Hughes",
-       "no": 4,
+       "name": "Michael Keane",
+       "no": 5,
+       "on": "57"
+      },
+      {
+       "name": "Jack Grealish",
+       "no": 10,
        "on": "46"
       },
       {
-       "name": "Dillon Phillips",
+       "name": "Thierno Barry",
+       "no": 11,
+       "on": "46"
+      },
+      {
+       "name": "Mark Travers",
        "no": 12
       },
       {
-       "name": "Jens Hjertø-Dahl",
-       "no": 14,
-       "on": "58"
+       "name": "Tyrique George",
+       "no": 19,
+       "on": "78"
       },
       {
-       "name": "Lucas Herrington",
-       "no": 22,
-       "on": "69"
+       "name": "Tyler Dibling",
+       "no": 20
       },
       {
-       "name": "Abdülkadir Ömür",
-       "no": 33
+       "name": "Tom King",
+       "no": 31
       },
       {
-       "name": "Christos Mouzakitis",
-       "no": 36,
-       "on": "76"
-      },
-      {
-       "name": "Mohamed-Ali Cho",
-       "no": 50,
-       "on": "46"
-      },
-      {
-       "name": "Ben Robinson",
-       "no": 52
+       "name": "Braiden Graham",
+       "no": 58
       }
      ]
     }
    },
    "report": {
-    "venue": "MKM Stadium, Hull",
-    "goals": {
-     "us": [
-      {
-       "name": "Dominic Calvert-Lewin",
-       "at": [
-        {
-         "min": "5",
-         "pen": true
-        }
-       ]
-      },
-      {
-       "name": "James Justin",
-       "at": [
-        {
-         "min": "37"
-        }
-       ]
-      },
-      {
-       "name": "Nico Elvedi",
-       "at": [
-        {
-         "min": "40"
-        }
-       ]
-      },
-      {
-       "name": "Anton Stach",
-       "at": [
-        {
-         "min": "80"
-        },
-        {
-         "min": "87"
-        }
-       ]
-      }
-     ],
-     "them": []
-    },
-    "stats": [
-     [
-      "Possession",
-      "70.9%",
-      "29.1%"
-     ],
-     [
-      "Expected goals",
-      "2.31",
-      "0.14"
-     ],
-     [
-      "Shots",
-      "15",
-      "2"
-     ],
-     [
-      "Shots on target",
-      "6",
-      "2"
-     ],
-     [
-      "Big chances missed",
-      "2",
-      "0"
-     ],
-     [
-      "Saves",
-      "2",
-      "1"
-     ],
-     [
-      "Corners",
-      "7",
-      "2"
-     ],
-     [
-      "Passes completed",
-      "89.1%",
-      "70.3%"
-     ],
-     [
-      "Fouls",
-      "4",
-      "13"
-     ],
-     [
-      "Yellow cards",
-      "0",
-      "3"
-     ],
-     [
-      "Red cards",
-      "0",
-      "0"
-     ]
-    ],
-    "crowd": "24,468",
-    "url": "https://www.skysports.com/football/hull-city-vs-leeds-united/stats/5102089058151289232",
     "facts": [
-     "Leeds’ biggest away league win since 5–0 at West Brom on 29 December 2020.",
-     "The first time Leeds have scored 5 or more in a league game since 6–0 against Stoke on 21 April 2025."
+     "2 league wins in a row.",
+     "Still unbeaten at home in the league this season, after 9 games."
     ],
-    "quotes": [
-     {
-      "name": "Daniel Farke",
-      "role": "Leeds manager",
-      "text": "Perhaps it looked dominant and easy, but it was not. Hull had a nearly flawless home record. The best result you could get here was just a point.",
-      "source": "Sky Sports",
-      "url": "https://www.skysports.com/football/hull-city-vs-leeds-united/report/5102089058151289232"
-     },
-     {
-      "name": "Nico Elvedi",
-      "role": "Leeds",
-      "text": "It was an amazing delivery from Sean, and to see that everybody is happy for me, that it's a special moment.",
-      "source": "Leeds Live",
-      "url": "https://www.leeds-live.co.uk/sport/leeds-united/we-can-dream-big-nico-35117530"
-     },
-     {
-      "name": "Sergej Jakirovic",
-      "role": "Hull City manager",
-      "text": "When you are short on positions, you know that you can't play your best.",
-      "source": "Sky Sports",
-      "url": "https://www.skysports.com/football/hull-city-vs-leeds-united/report/5102089058151289232"
-     },
-     {
-      "name": "Regan Slater",
-      "role": "Hull City",
-      "text": "It’s just embarrassing to be on the end of a defeat like that.",
-      "source": "The Guardian",
-      "url": "https://www.theguardian.com/football/2026/dec/29/hull-leeds-premier-league-match-report"
-     },
-     {
-      "name": "Nico Elvedi",
-      "role": "Leeds",
-      "text": "I still have to realise that I scored. For me, it's very special and my teammates are also very happy for me.",
-      "source": "Leeds United (official)",
-      "url": "https://www.leedsunited.com/en/news/nico-elvedi-on-very-special-first-leeds-united-goal"
-     },
-     {
-      "name": "Daniel Farke",
-      "role": "Leeds manager",
-      "text": "I'm so, so proud of our supporters. This is also what embodies more or less what this club is all about.",
-      "source": "Leeds Live",
-      "url": "https://www.leeds-live.co.uk/sport/leeds-united/trio-exemplify-impressive-leeds-united-35116651"
-     }
-    ],
-    "records": [
-     {
-      "text": "It was all too easy against a Hull team unable to compete on any level as their unbeaten home record was ended in style.",
-      "source": "The Guardian",
-      "url": "https://www.theguardian.com/football/2026/dec/29/hull-leeds-premier-league-match-report"
-     },
-     {
-      "text": "Stach netted his first goals since his rasping, match-winning free-kick against Nottingham Forest on the opening day of the season.",
-      "source": "Leeds Live",
-      "url": "https://www.leeds-live.co.uk/sport/leeds-united/anton-stach-makes-fitness-admission-35117922"
-     },
-     {
-      "text": "Gruev was given his first Premier League start of the season against Villa, a game in which he obviously struggled.",
-      "source": "MOT Leeds News",
-      "url": "https://motleedsnews.com/match/ilia-gruev-sends-leeds-united-fans-heartfelt-message-as-video-emerges-after-incredible-hull-scenes"
-     }
-    ]
+    "quotes": [],
+    "records": []
    }
   }
  },
  "league": {
   "preview": {
    "them": {
-    "code": "EVE",
-    "name": "Everton",
-    "pos": 14,
+    "code": "MCI",
+    "name": "Man City",
+    "pos": 2,
     "form": [
      "D",
-     "L",
-     "L",
-     "L",
+     "D",
+     "W",
+     "W",
      "D"
     ],
     "venue": "away",
     "rec": {
      "p": 9,
-     "w": 1,
+     "w": 4,
      "d": 3,
-     "l": 5,
-     "f": 7,
-     "a": 15
+     "l": 2,
+     "f": 15,
+     "a": 10
     }
    },
    "us": {
     "code": "LEE",
     "name": "Leeds",
-    "pos": 5,
+    "pos": 4,
     "form": [
-     "W",
      "D",
      "W",
      "L",
+     "W",
      "W"
     ],
     "venue": "home",
     "rec": {
-     "p": 8,
-     "w": 5,
+     "p": 9,
+     "w": 6,
      "d": 3,
      "l": 0,
-     "f": 15,
-     "a": 4
+     "f": 18,
+     "a": 5
     }
    },
    "meetings": [
     {
-     "date": "2026-01-26T20:00:00.000Z",
+     "date": "2026-12-02T19:30:00.000Z",
      "home": false,
-     "us": 1,
-     "them": 1,
-     "r": "D",
+     "us": 0,
+     "them": 2,
+     "r": "L",
      "comp": "Premier League"
     },
     {
-     "date": "2025-08-18T19:00:00.000Z",
+     "date": "2026-02-28T17:30:00.000Z",
      "home": true,
-     "us": 1,
-     "them": 0,
-     "r": "W",
-     "comp": "Premier League"
-    },
-    {
-     "date": "2023-02-18T15:00:00.000Z",
-     "home": false,
      "us": 0,
      "them": 1,
      "r": "L",
      "comp": "Premier League"
     },
     {
-     "date": "2022-08-30T19:00:00.000Z",
-     "home": true,
-     "us": 1,
-     "them": 1,
-     "r": "D",
-     "comp": "Premier League"
-    },
-    {
-     "date": "2022-02-12T15:00:00.000Z",
+     "date": "2025-11-29T15:00:00.000Z",
      "home": false,
-     "us": 0,
+     "us": 2,
      "them": 3,
      "r": "L",
      "comp": "Premier League"
     },
     {
-     "date": "2021-08-21T14:00:00.000Z",
-     "home": true,
-     "us": 2,
+     "date": "2023-05-06T14:00:00.000Z",
+     "home": false,
+     "us": 1,
      "them": 2,
-     "r": "D",
+     "r": "L",
+     "comp": "Premier League"
+    },
+    {
+     "date": "2022-12-28T20:00:00.000Z",
+     "home": true,
+     "us": 1,
+     "them": 3,
+     "r": "L",
+     "comp": "Premier League"
+    },
+    {
+     "date": "2022-04-30T16:30:00.000Z",
+     "home": true,
+     "us": 0,
+     "them": 4,
+     "r": "L",
      "comp": "Premier League"
     }
    ]
   },
   "results": [
+   {
+    "opponent": "Everton",
+    "date": "2027-01-01T20:00:00.000Z",
+    "home": true,
+    "us": 3,
+    "them": 1,
+    "r": "W",
+    "comp": "Premier League"
+   },
    {
     "opponent": "Hull",
     "date": "2026-12-29T19:30:00.000Z",
@@ -5637,7 +4994,7 @@
    }
   ],
   "us": "LEE",
-  "them": "EVE",
+  "them": "MCI",
   "table": [
    {
     "pos": 1,
@@ -5704,6 +5061,27 @@
    },
    {
     "pos": 4,
+    "code": "LEE",
+    "name": "Leeds",
+    "p": 19,
+    "w": 9,
+    "d": 6,
+    "l": 4,
+    "f": 30,
+    "a": 15,
+    "pts": 33,
+    "gd": 15,
+    "zone": "cl",
+    "form": [
+     "D",
+     "W",
+     "L",
+     "W",
+     "W"
+    ]
+   },
+   {
+    "pos": 5,
     "code": "LIV",
     "name": "Liverpool",
     "p": 18,
@@ -5714,33 +5092,12 @@
     "a": 19,
     "pts": 33,
     "gd": 10,
-    "zone": "cl",
-    "form": [
-     "L",
-     "D",
-     "W",
-     "D",
-     "W"
-    ]
-   },
-   {
-    "pos": 5,
-    "code": "LEE",
-    "name": "Leeds",
-    "p": 18,
-    "w": 8,
-    "d": 6,
-    "l": 4,
-    "f": 27,
-    "a": 14,
-    "pts": 30,
-    "gd": 13,
     "zone": "el",
     "form": [
-     "W",
+     "L",
      "D",
      "W",
-     "L",
+     "D",
      "W"
     ]
    },
@@ -5916,21 +5273,21 @@
     "pos": 14,
     "code": "EVE",
     "name": "Everton",
-    "p": 18,
+    "p": 19,
     "w": 4,
     "d": 7,
-    "l": 7,
-    "f": 18,
-    "a": 25,
+    "l": 8,
+    "f": 19,
+    "a": 28,
     "pts": 19,
-    "gd": -7,
+    "gd": -9,
     "zone": null,
     "form": [
+     "L",
+     "L",
+     "L",
      "D",
-     "L",
-     "L",
-     "L",
-     "D"
+     "L"
     ]
    },
    {
@@ -6060,7 +5417,7 @@
     ]
    }
   ],
-  "at": "2027-01-01T20:10:15.376Z",
+  "at": "2027-01-01T21:55:25.894Z",
   "week": {
    "no": 19,
    "matches": [
@@ -6069,7 +5426,10 @@
      "home": "Leeds",
      "away": "Everton",
      "us": true,
-     "score": null
+     "score": [
+      3,
+      1
+     ]
     },
     {
      "date": "2027-01-02T12:30:00.000Z",
@@ -6136,56 +5496,7 @@
     }
    ]
   },
-  "odds": {
-   "books": [
-    {
-     "name": "Bet365",
-     "odds": [
-      1.8,
-      3.5,
-      4.75
-     ]
-    },
-    {
-     "name": "Paddy Power",
-     "odds": [
-      1.8,
-      3.4,
-      4.5
-     ]
-    },
-    {
-     "name": "Sky Bet",
-     "odds": [
-      1.8,
-      3.5,
-      4.5
-     ]
-    },
-    {
-     "name": "Betfred",
-     "odds": [
-      1.8,
-      3.5,
-      4.6
-     ]
-    },
-    {
-     "name": "BetVictor",
-     "odds": [
-      1.75,
-      3.5,
-      4.5
-     ]
-    }
-   ],
-   "chance": [
-    52,
-    27,
-    21
-   ],
-   "at": "2027-01-01T20:10:15.376Z"
-  }
+  "odds": null
  },
  "season": {
   "deals": [
@@ -6597,7 +5908,7 @@
     "nat": "English",
     "stats": {
      "club": "Sheffield Wednesday",
-     "apps": 16,
+     "apps": 17,
      "goals": 1
     },
     "wiki": "https://en.wikipedia.org/wiki/Harry_Gray_(footballer%2C_born_2008)"
@@ -6633,7 +5944,7 @@
     "nat": "Surinamese",
     "stats": {
      "club": "West Ham United",
-     "apps": 22,
+     "apps": 23,
      "goals": 4
     },
     "wiki": "https://en.wikipedia.org/wiki/Jo%C3%ABl_Piroe"
@@ -6726,7 +6037,7 @@
     "until": "8 January 2027"
    }
   ],
-  "at": "2027-01-01T20:10:15.376Z"
+  "at": "2027-01-01T21:55:25.894Z"
  },
  "window": {
   "name": "January 2027",
@@ -6887,6 +6198,18 @@
  "videos": {
   "matches": [
    {
+    "id": "2027-01-01",
+    "date": "2027-01-01T20:00:00.000Z",
+    "opponent": "Everton",
+    "home": true,
+    "us": 3,
+    "them": 1,
+    "comp": "Premier League",
+    "short": [],
+    "out": [],
+    "long": []
+   },
+   {
     "id": "2026-12-29",
     "date": "2026-12-29T19:30:00.000Z",
     "opponent": "Hull",
@@ -7004,36 +6327,6 @@
       "id": "AkmqbRpRQJc",
       "by": "NBC Sports",
       "secs": 555,
-      "uk": false
-     }
-    ]
-   },
-   {
-    "id": "2026-12-05",
-    "date": "2026-12-05T15:00:00.000Z",
-    "opponent": "Ipswich",
-    "home": true,
-    "us": 2,
-    "them": 1,
-    "comp": "Premier League",
-    "short": [
-     {
-      "id": "nx5jTxjOFgQ",
-      "by": "Sky Sports",
-      "secs": 184
-     },
-     {
-      "id": "lhodVnPYiNM",
-      "by": "Leeds United",
-      "secs": 120
-     }
-    ],
-    "out": [],
-    "long": [
-     {
-      "id": "oSRgmT-S3zM",
-      "by": "NBC Sports",
-      "secs": 499,
       "uk": false
      }
     ]
@@ -7155,20 +6448,9 @@
   ]
  },
  "brief": {
-  "at": "2027-01-01T20:10:46.719Z",
-  "overall": "Daniel Farke has signed a new contract extension, while several transfer updates have emerged regarding players.",
+  "at": "2027-01-01T21:40:31.850Z",
+  "overall": null,
   "points": [
-   {
-    "topic": "Transfers",
-    "text": "Leeds United are reportedly monitoring Cardiff City midfielder Jack Moylan.",
-    "from": [
-     {
-      "title": "Leeds eye scoring sensation who's just enjoyed an 'astonishing' 2026 - report",
-      "url": "https://motleedsnews.com/transfers/how-much-cardiff-city-are-after-as-leeds-united-eye-scoring-sensation-jack-moylan",
-      "source": "MOT Leeds News"
-     }
-    ]
-   },
    {
     "topic": "Transfers",
     "text": "Harry Gray is reportedly set to be recalled from his loan spell at Sheffield Wednesday.",
@@ -7193,7 +6475,7 @@
    },
    {
     "topic": "Manager",
-    "text": "Daniel Farke has committed to a two-year contract extension, keeping him at the club until the summer of 2029.",
+    "text": "Daniel Farke has committed to a two-year contract extension, keeping him at Elland Road until the summer of 2029.",
     "from": [
      {
       "title": "Sam Matterface delivers reminder to Leeds fans in honest verdict on Daniel Farke's new contract",
@@ -7203,6 +6485,17 @@
      {
       "title": "Henry Winter shares two-word reaction to Daniel Farke contract news at Leeds",
       "url": "https://motleedsnews.com/match/henry-winter-shares-two-word-reaction-to-daniel-farke-contract-news-at-leeds",
+      "source": "MOT Leeds News"
+     }
+    ]
+   },
+   {
+    "topic": "Transfers",
+    "text": "Leeds United are reportedly monitoring Cardiff City midfielder Jack Moylan.",
+    "from": [
+     {
+      "title": "Leeds eye scoring sensation who's just enjoyed an 'astonishing' 2026 - report",
+      "url": "https://motleedsnews.com/transfers/how-much-cardiff-city-are-after-as-leeds-united-eye-scoring-sensation-jack-moylan",
       "source": "MOT Leeds News"
      }
     ]
@@ -7219,6 +6512,6 @@
     ]
    }
   ],
-  "stories": 17
+  "stories": 18
  }
 }

@@ -6,7 +6,7 @@ Reads Leeds United news feeds, works out who is linked with whom, and scores eac
 
 The app was rebranded from Leeds Tracker to Our End on 27 December 2026, with five tabs: News, Transfers, Match, Fans and Club.
 
-- `public/team.json` holds the facts that are typed in by hand: the ground, travel, fan clubs, famous fans and the closing date for the final-position vote. Update it when something changes, and move `season` and `finishCloses` on each summer.
+- `public/team.json` holds the facts that are typed in by hand: the ground, travel, fan clubs, chants (best known first, stories only, never the full words), famous fans and the closing date for the final-position vote. Update it when something changes, and move `season` and `finishCloses` on each summer.
 - `public/history.json` holds Leeds league results since 1993, for On this day. Add each finished season to it.
 - After changing the icon or name, run `python3 tools/opening.py public/fonts/gabarito.woff2`. The icon drawings are in `tools/icons`.
 - To try changes safely, push them to the `rebrand` branch. It has its own address and votes (`wrangler.preview.jsonc`, `worker/preview.js`), uses the live news, and has alerts, feedback and the owner page switched off.

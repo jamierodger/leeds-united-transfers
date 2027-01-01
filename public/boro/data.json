@@ -16,7 +16,7 @@
     "goals": 0
    },
    "wiki": "https://en.wikipedia.org/wiki/Radek_V%C3%ADtek",
-   "ig": null,
+   "ig": "radekvitek_",
    "link": null
   },
   {
@@ -35,7 +35,7 @@
     "goals": 1
    },
    "wiki": "https://en.wikipedia.org/wiki/Callum_Brittain",
-   "ig": null,
+   "ig": "callum.brittain",
    "link": null
   },
   {
@@ -50,8 +50,8 @@
    "nat": "English",
    "stats": {
     "club": "Middlesbrough",
-    "apps": 8,
-    "goals": 0
+    "apps": 9,
+    "goals": 1
    },
    "wiki": "https://en.wikipedia.org/wiki/Sam_Byram",
    "ig": null,
@@ -131,7 +131,7 @@
    },
    "wiki": "https://en.wikipedia.org/wiki/Will_Lankshear",
    "ig": "will.lankshear",
-   "link": null
+   "link": "will-lankshear"
   },
   {
    "name": "Riley McGree",
@@ -164,11 +164,11 @@
    "nat": "Scottish",
    "stats": {
     "club": "Middlesbrough",
-    "apps": 104,
-    "goals": 29
+    "apps": 105,
+    "goals": 30
    },
    "wiki": "https://en.wikipedia.org/wiki/Tommy_Conway",
-   "ig": null,
+   "ig": "tommyconway_",
    "link": null
   },
   {
@@ -183,8 +183,8 @@
    "nat": "American",
    "stats": {
     "club": "Middlesbrough",
-    "apps": 97,
-    "goals": 2
+    "apps": 98,
+    "goals": 4
    },
    "wiki": "https://en.wikipedia.org/wiki/Aidan_Morris",
    "ig": null,
@@ -202,8 +202,8 @@
    "nat": "English",
    "stats": {
     "club": "Middlesbrough",
-    "apps": 19,
-    "goals": 5
+    "apps": 20,
+    "goals": 7
    },
    "wiki": "https://en.wikipedia.org/wiki/Amario_Cozier-Duberry",
    "ig": "cozierduberry",
@@ -225,7 +225,7 @@
     "goals": 1
    },
    "wiki": "https://en.wikipedia.org/wiki/Luke_Ayling",
-   "ig": null,
+   "ig": "luke_ayling2",
    "link": null
   },
   {
@@ -263,7 +263,7 @@
     "goals": 1
    },
    "wiki": "https://en.wikipedia.org/wiki/Myles_Peart-Harris",
-   "ig": null,
+   "ig": "mylespeartharris",
    "link": null
   },
   {
@@ -301,7 +301,7 @@
     "goals": 1
    },
    "wiki": "https://en.wikipedia.org/wiki/Max_Arfsten",
-   "ig": null,
+   "ig": "maxarfsten",
    "link": null
   },
   {
@@ -320,7 +320,7 @@
     "goals": 0
    },
    "wiki": "https://en.wikipedia.org/wiki/Connor_Barron",
-   "ig": null,
+   "ig": "connorbarron29",
    "link": null
   },
   {
@@ -358,7 +358,7 @@
     "goals": 0
    },
    "wiki": "https://en.wikipedia.org/wiki/Rokas_Puk%C5%A1tas",
-   "ig": null,
+   "ig": "rokaspukstas",
    "link": null
   },
   {
@@ -373,8 +373,8 @@
    "nat": "Scottish",
    "stats": {
     "club": "Middlesbrough",
-    "apps": 18,
-    "goals": 1
+    "apps": 23,
+    "goals": 2
    },
    "wiki": "https://en.wikipedia.org/wiki/Kyle_Joseph",
    "ig": null,
@@ -396,7 +396,7 @@
     "goals": 0
    },
    "wiki": "https://en.wikipedia.org/wiki/George_Edmundson_(footballer)",
-   "ig": null,
+   "ig": "georgeedmundson__",
    "link": null
   },
   {
@@ -525,7 +525,7 @@
     "goals": 2
    },
    "wiki": "https://en.wikipedia.org/wiki/Delano_Burgzorg",
-   "ig": null,
+   "ig": "delanoburgzorg",
    "link": null
   },
   {
@@ -583,7 +583,7 @@
   }
  ],
  "moves": [],
- "updated": "2027-01-01T20:10:52.374Z",
+ "updated": "2027-01-01T21:55:44.345Z",
  "seeded": false,
  "players": [
   {
@@ -616,7 +616,7 @@
      "5 original sources, strongest: BBC Sport"
     ]
    },
-   "heat": 6.99,
+   "heat": 7.02,
    "trend": "hotter",
    "days": [
     0,
@@ -626,7 +626,7 @@
     0,
     0,
     0,
-    3,
+    4,
     2,
     1,
     0,
@@ -716,6 +716,14 @@
      "date": "2026-12-26T16:19:58.000Z"
     },
     {
+     "title": "'Club decision' - Kim Hellberg reacts to David Strelec Middlesbrough transfer development",
+     "url": "https://www.gazettelive.co.uk/sport/football/transfer-news/club-decision-kim-hellberg-reacts-35106974",
+     "source": "Teesside Live",
+     "origin": "Teesside Live",
+     "date": "2026-12-26T15:44:42.000Z",
+     "kind": "opinion"
+    },
+    {
      "title": "Hellberg reacts to David Strelec Middlesbrough transfer development & 'club decision'",
      "url": "https://www.thenorthernecho.co.uk/sport/26848013.kim-hellberg-reacts-david-strelec-middlesbrough-transfer-situation/?ref=rss",
      "source": "The Northern Echo",
@@ -745,8 +753,8 @@
    "pos": "winger, attacking midfielder",
    "stats": {
     "club": "Middlesbrough",
-    "apps": 19,
-    "goals": 5
+    "apps": 20,
+    "goals": 7
    },
    "wiki": "https://en.wikipedia.org/wiki/Amario_Cozier-Duberry",
    "verified": true,
@@ -759,7 +767,7 @@
      "1 original source, strongest: Teesside Live"
     ]
    },
-   "heat": 0.89,
+   "heat": 0.88,
    "trend": "new",
    "days": [
     0,
@@ -786,6 +794,102 @@
      "source": "Teesside Live",
      "origin": "Teesside Live",
      "date": "2026-12-31T13:16:27.000Z"
+    }
+   ]
+  },
+  {
+   "id": "will-lankshear",
+   "name": "Will Lankshear",
+   "done": null,
+   "dir": "out",
+   "no": 7,
+   "clubs": [
+    "Everton",
+    "Manchester United"
+   ],
+   "age": 21,
+   "nat": "English",
+   "pos": "striker",
+   "stats": {
+    "club": "Middlesbrough",
+    "apps": 18,
+    "goals": 16
+   },
+   "wiki": "https://en.wikipedia.org/wiki/Will_Lankshear",
+   "verified": true,
+   "stage": "Interest",
+   "firm": [
+    "Manchester United",
+    "Everton"
+   ],
+   "cred": {
+    "score": 21,
+    "label": "Long shot",
+    "why": [
+     "2 original sources, strongest: Sky Sports",
+     "Repeated on 5 days over 22 days",
+     "The Hard Tackle reports no plan for this to happen"
+    ]
+   },
+   "heat": 0.5,
+   "trend": "hotter",
+   "days": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1
+   ],
+   "first": "2026-12-10T12:44:00.000Z",
+   "last": "2027-01-01T14:30:36.000Z",
+   "reports": [
+    {
+     "title": "Will Lankshear told to stay at Middlesbrough amid Arsenal, Tottenham links",
+     "url": "https://thehardtackle.com/reactions/will-lankshear-told-to-stay-at-middlesbrough-amid-arsenal-tottenham-links/",
+     "source": "The Hard Tackle",
+     "origin": "The Hard Tackle",
+     "date": "2027-01-01T14:30:36.000Z",
+     "note": "A pundit or fan talking, not a report",
+     "kind": "chat"
+    },
+    {
+     "title": "Middlesbrough unwilling to sell Will Lankshear in January amid Manchester United links",
+     "url": "https://thehardtackle.com/transfer-news/2026/12/17/middlesbrough-unwilling-to-sell-will-lankshear-in-january-amid-manchester-united-links/",
+     "source": "The Hard Tackle",
+     "origin": "The Hard Tackle",
+     "date": "2026-12-17T10:15:45.000Z",
+     "note": "The story says there is no plan for it to happen"
+    },
+    {
+     "title": "Manchester United line up January move for Will Lankshear",
+     "url": "https://thehardtackle.com/transfer-news/2026/12/16/manchester-united-line-up-january-move-for-will-lankshear/",
+     "source": "The Hard Tackle",
+     "origin": "The Hard Tackle",
+     "date": "2026-12-16T10:38:30.000Z"
+    },
+    {
+     "title": "Sky Sports: Everton Plotting Move For Middlesbrough Star Will Lankshear",
+     "url": "https://www.givemesport.com/sky-sports-everton-eye-january-move-lankshear-barry/",
+     "source": "GiveMeSport",
+     "origin": "Sky Sports",
+     "date": "2026-12-11T06:15:13.000Z"
+    },
+    {
+     "title": "Will Lankshear transfer news: Middlesbrough insist striker not for sale amid interest from Everton and Newcastle",
+     "url": "https://www.skysports.com/football/news/13622323/will-lankshear-transfer-news-middlesbrough-insist-striker-not-for-sale-amid-interest-from-everton-and-newcastle",
+     "source": "Sky Sports",
+     "origin": "Sky Sports",
+     "date": "2026-12-10T12:44:00.000Z",
+     "note": "The story says he is not for sale"
     }
    ]
   },
@@ -1182,6 +1286,46 @@
    "category": "Injuries and team news"
   },
   {
+   "title": "Memorial Matchday 2027",
+   "url": "https://www.mfc.co.uk/news/2027/january/01/memorial-matchday-2027-/",
+   "source": "Middlesbrough (official)",
+   "origin": "Middlesbrough (official)",
+   "date": "2027-01-01T12:00:00.000Z",
+   "category": "Other club news"
+  },
+  {
+   "title": "Aidan Morris: Post Match Reaction | Preston",
+   "url": "https://www.mfc.co.uk/news/2027/january/01/Aidan-Morris--Post-Match-Reaction---Preston/",
+   "source": "Middlesbrough (official)",
+   "origin": "Middlesbrough (official)",
+   "date": "2027-01-01T12:00:00.000Z",
+   "category": "Matches"
+  },
+  {
+   "title": "Kim Hellberg: Post Match Reaction | Preston",
+   "url": "https://www.mfc.co.uk/news/2027/january/01/kim-hellberg--post-match-reaction---preston/",
+   "source": "Middlesbrough (official)",
+   "origin": "Middlesbrough (official)",
+   "date": "2027-01-01T12:00:00.000Z",
+   "category": "Matches"
+  },
+  {
+   "title": "Match Review: Boro 7 Preston North End 1",
+   "url": "https://www.mfc.co.uk/news/2027/january/01/match-review--boro-7-preston-north-end-1/",
+   "source": "Middlesbrough (official)",
+   "origin": "Middlesbrough (official)",
+   "date": "2027-01-01T12:00:00.000Z",
+   "category": "Matches"
+  },
+  {
+   "title": "Happy New Year: Boro Fans",
+   "url": "https://www.mfc.co.uk/news/2027/january/01/happy-new-year--boro-fans-/",
+   "source": "Middlesbrough (official)",
+   "origin": "Middlesbrough (official)",
+   "date": "2027-01-01T12:00:00.000Z",
+   "category": "Fans and community"
+  },
+  {
    "title": "Boro dream goes on for lifelong fan Eric – thanks to kindness of football friends",
    "url": "https://www.gazettelive.co.uk/news/teesside-news/gallery/eric-hughes-middlesbrough-fc-fan-35125332",
    "source": "Teesside Live",
@@ -1239,6 +1383,14 @@
    "category": "Transfer talk"
   },
   {
+   "title": "Middlesbrough vs Preston Preview: Prediction, Probable Lineups, Tactics, Team News & Key Stats",
+   "url": "https://thehardtackle.com/round-up/2026/12/31/middlesbrough-vs-preston-preview-prediction-probable-lineups-tactics-team-news-key-stats/",
+   "source": "The Hard Tackle",
+   "origin": "The Hard Tackle",
+   "date": "2026-12-31T17:30:58.000Z",
+   "category": "Injuries and team news"
+  },
+  {
    "title": "Harriers extend Campbell loan and sign Saunders",
    "url": "https://www.bbc.co.uk/sport/football/articles/ck4gg75wl485o?at_medium=RSS&at_campaign=rss",
    "source": "BBC Sport",
@@ -1277,6 +1429,54 @@
    "origin": "Football League World",
    "date": "2026-12-31T12:46:06.000Z",
    "category": "Transfer talk"
+  },
+  {
+   "title": "Matchday Info: Boro V Preston North End",
+   "url": "https://www.mfc.co.uk/news/2026/december/31/Matchday-Info--Boro-v-Preston-North-End/",
+   "source": "Middlesbrough (official)",
+   "origin": "Middlesbrough (official)",
+   "date": "2026-12-31T12:00:00.000Z",
+   "category": "Matches"
+  },
+  {
+   "title": "Behind The 1876 Heritage Collection",
+   "url": "https://www.mfc.co.uk/news/2026/december/31/behind-the-1876-heritage-collection/",
+   "source": "Middlesbrough (official)",
+   "origin": "Middlesbrough (official)",
+   "date": "2026-12-31T12:00:00.000Z",
+   "category": "Kits"
+  },
+  {
+   "title": "Don Mackay: 1940 2026",
+   "url": "https://www.mfc.co.uk/news/2026/december/31/don-mackay--1940-2026/",
+   "source": "Middlesbrough (official)",
+   "origin": "Middlesbrough (official)",
+   "date": "2026-12-31T12:00:00.000Z",
+   "category": "Other club news"
+  },
+  {
+   "title": "Sunderland Tickets Sold Out",
+   "url": "https://www.mfc.co.uk/news/2026/december/31/sunderland-tickets-sold-out/",
+   "source": "Middlesbrough (official)",
+   "origin": "Middlesbrough (official)",
+   "date": "2026-12-31T12:00:00.000Z",
+   "category": "Fans and community"
+  },
+  {
+   "title": "David Strelec Transfer Deal Agreed",
+   "url": "https://www.mfc.co.uk/news/2026/december/31/david-strelec-transfer-deal-agreed/",
+   "source": "Middlesbrough (official)",
+   "origin": "Middlesbrough (official)",
+   "date": "2026-12-31T12:00:00.000Z",
+   "category": "Transfer talk"
+  },
+  {
+   "title": "Inside Matchday: Boro V Bolton",
+   "url": "https://www.mfc.co.uk/news/2026/december/31/inside-matchday--boro-v-bolton/",
+   "source": "Middlesbrough (official)",
+   "origin": "Middlesbrough (official)",
+   "date": "2026-12-31T12:00:00.000Z",
+   "category": "Matches"
   },
   {
    "title": "David Strelec plan revealed after Middlesbrough confirm January transfer agreement",
@@ -1378,12 +1578,28 @@
    "category": "Premier League"
   },
   {
+   "title": "Highlights: Boro 3 Bolton Wanderers 2",
+   "url": "https://www.mfc.co.uk/news/2026/december/30/highlights--boro-3-bolton-wanderers-2/",
+   "source": "Middlesbrough (official)",
+   "origin": "Middlesbrough (official)",
+   "date": "2026-12-30T12:00:00.000Z",
+   "category": "Matches"
+  },
+  {
    "title": "2 Middlesbrough priorities revealed ahead of January transfer window",
    "url": "https://footballleagueworld.co.uk/middlesbrough-priorities-revealed-ahead-of-january-transfer-window/",
    "source": "Football League World",
    "origin": "Football League World",
    "date": "2026-12-30T11:47:48.000Z",
    "category": "Transfer talk"
+  },
+  {
+   "title": "Middlesbrough 3-2 Bolton Wanderers: Report and Player Ratings as Boro’s three-minute burst breaks Bolton’s resistance",
+   "url": "https://thehardtackle.com/round-up/2026/12/30/middlesbrough-3-2-bolton-wanderers-report-and-player-ratings-as-middlesbroughs-three-minute-burst-breaks-boltons-resistance/",
+   "source": "The Hard Tackle",
+   "origin": "The Hard Tackle",
+   "date": "2026-12-30T10:00:10.000Z",
+   "category": "Matches"
   },
   {
    "title": "Bolton boss Steven Schumacher's telling one-word response to Middlesbrough question",
@@ -1450,6 +1666,14 @@
    "category": "Matches"
   },
   {
+   "title": "Hellberg: Boro showed 'resilience' to beat Bolton",
+   "url": "https://www.bbc.co.uk/sounds/play/p0pwl08q?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Sport",
+   "origin": "BBC Sport",
+   "date": "2026-12-29T22:27:00.000Z",
+   "category": "Manager and staff"
+  },
+  {
    "title": "Middlesbrough player ratings vs Bolton with two 8s for key men involved in almost everything",
    "url": "https://www.gazettelive.co.uk/sport/football/football-news/middlesbrough-player-ratings-vs-bolton-35116477",
    "source": "Teesside Live",
@@ -1496,6 +1720,38 @@
    "origin": "Teesside Live",
    "date": "2026-12-29T16:40:05.000Z",
    "category": "Players"
+  },
+  {
+   "title": "Neto Borges Post Match Reaction: Bolton",
+   "url": "https://www.mfc.co.uk/news/2026/december/29/neto-borges-post-match-reaction--bolton-/",
+   "source": "Middlesbrough (official)",
+   "origin": "Middlesbrough (official)",
+   "date": "2026-12-29T12:00:00.000Z",
+   "category": "Players"
+  },
+  {
+   "title": "Kim Hellberg Post Match Reaction: Bolton",
+   "url": "https://www.mfc.co.uk/news/2026/december/29/Kim-Hellberg-Post-Match-Reaction--Bolton/",
+   "source": "Middlesbrough (official)",
+   "origin": "Middlesbrough (official)",
+   "date": "2026-12-29T12:00:00.000Z",
+   "category": "Manager and staff"
+  },
+  {
+   "title": "Match Review: Boro 3 Bolton Wanderers 2",
+   "url": "https://www.mfc.co.uk/news/2026/december/29/match-review--boro-3-bolton-wanderers-2/",
+   "source": "Middlesbrough (official)",
+   "origin": "Middlesbrough (official)",
+   "date": "2026-12-29T12:00:00.000Z",
+   "category": "Matches"
+  },
+  {
+   "title": "Matchday Info: Boro V Bolton Wanderers",
+   "url": "https://www.mfc.co.uk/news/2026/december/29/Matchday-Info--Boro-v-Bolton-Wanderers/",
+   "source": "Middlesbrough (official)",
+   "origin": "Middlesbrough (official)",
+   "date": "2026-12-29T12:00:00.000Z",
+   "category": "Matches"
   },
   {
    "title": "Amario Cozier-Duberry's 'special skills' can be crucial to Middlesbrough's promotion push",
@@ -1562,6 +1818,14 @@
    "category": "Injuries and team news"
   },
   {
+   "title": "Middlesbrough vs Bolton Wanderers Preview: Prediction, Probable Lineups, Tactics, Team News & Key Stats",
+   "url": "https://thehardtackle.com/round-up/2026/12/28/middlesbrough-vs-bolton-wanderers-preview-prediction-probable-lineups-tactics-team-news-key-stats/",
+   "source": "The Hard Tackle",
+   "origin": "The Hard Tackle",
+   "date": "2026-12-28T13:49:23.000Z",
+   "category": "Injuries and team news"
+  },
+  {
    "title": "Pick of the stats: Middlesbrough v Bolton Wanderers",
    "url": "https://www.bbc.co.uk/sport/football/articles/ck988yvn8mz0o?at_medium=RSS&at_campaign=rss",
    "source": "BBC Sport",
@@ -1575,6 +1839,14 @@
    "source": "Teesside Live",
    "origin": "Teesside Live",
    "date": "2026-12-28T12:05:03.000Z",
+   "category": "Fans and community"
+  },
+  {
+   "title": "Ticket Info: Cardiff City: A",
+   "url": "https://www.mfc.co.uk/news/2026/december/28/ticket-info--cardiff-city--a-/",
+   "source": "Middlesbrough (official)",
+   "origin": "Middlesbrough (official)",
+   "date": "2026-12-28T12:00:00.000Z",
    "category": "Fans and community"
   },
   {
@@ -1632,6 +1904,15 @@
    "origin": "Teesside Live",
    "date": "2026-12-27T12:00:00.000Z",
    "category": "Matches"
+  },
+  {
+   "title": "Highlights: Sheffield United 1 Boro 0",
+   "url": "https://www.mfc.co.uk/news/2026/december/27/highlights--sheffield-united-1-boro-0/",
+   "source": "Middlesbrough (official)",
+   "origin": "Middlesbrough (official)",
+   "date": "2026-12-27T12:00:00.000Z",
+   "category": "Matches",
+   "unsure": true
   },
   {
    "title": "Chris Wilder's Middlesbrough opinion unchanged as he reveals the key to Sheffield United's win",
@@ -1699,6 +1980,38 @@
    "category": "Transfer talk"
   },
   {
+   "title": "David Strelec's Middlesbrough absence at Sheffield United explained with transfer bid received",
+   "url": "https://www.gazettelive.co.uk/sport/football/transfer-news/david-strelecs-middlesbrough-absence-sheffield-35106248",
+   "source": "Teesside Live",
+   "origin": "Teesside Live",
+   "date": "2026-12-26T12:03:31.000Z",
+   "category": "Transfer talk"
+  },
+  {
+   "title": "Tommy Conway: Post Match Reaction | Sheffield United",
+   "url": "https://www.mfc.co.uk/news/2026/december/26/tommy-conway--post-match-reaction---sheffield-united/",
+   "source": "Middlesbrough (official)",
+   "origin": "Middlesbrough (official)",
+   "date": "2026-12-26T12:00:00.000Z",
+   "category": "Matches"
+  },
+  {
+   "title": "Kim Hellberg: Post Match Reaction | Sheffield United",
+   "url": "https://www.mfc.co.uk/news/2026/december/26/kim-hellberg--post-match-reaction---sheffield-united/",
+   "source": "Middlesbrough (official)",
+   "origin": "Middlesbrough (official)",
+   "date": "2026-12-26T12:00:00.000Z",
+   "category": "Matches"
+  },
+  {
+   "title": "Match Review: Sheffield United 1 Boro 0",
+   "url": "https://www.mfc.co.uk/news/2026/december/26/match-review--sheffield-united-1-boro-0-/",
+   "source": "Middlesbrough (official)",
+   "origin": "Middlesbrough (official)",
+   "date": "2026-12-26T12:00:00.000Z",
+   "category": "Matches"
+  },
+  {
    "title": "Major Middlesbrough fitness boost but surprise absence for Sheffield United clash",
    "url": "https://www.thenorthernecho.co.uk/sport/26847715.major-middlesbrough-fitness-boost-ahead-key-championship-spell/?ref=rss",
    "source": "The Northern Echo",
@@ -1723,6 +2036,22 @@
    "category": "Matches"
   },
   {
+   "title": "Merry Christmas From Mfc",
+   "url": "https://www.mfc.co.uk/news/2026/december/25/merry-christmas-from-mfc/",
+   "source": "Middlesbrough (official)",
+   "origin": "Middlesbrough (official)",
+   "date": "2026-12-25T12:00:00.000Z",
+   "category": "Fans and community"
+  },
+  {
+   "title": "Sheffield United vs Middlesbrough Preview: Prediction, Probable Lineups, Tactics, Team News & Key Stats",
+   "url": "https://thehardtackle.com/round-up/2026/12/25/sheffield-united-vs-middlesbrough-preview-prediction-probable-lineups-tactics-team-news-key-stats/",
+   "source": "The Hard Tackle",
+   "origin": "The Hard Tackle",
+   "date": "2026-12-25T06:03:52.000Z",
+   "category": "Injuries and team news"
+  },
+  {
    "title": "Kim Hellberg's defensive figures that explain Boro's improvement at the back",
    "url": "https://www.thenorthernecho.co.uk/sport/26842350.kim-hellberg-explains-middlesbroughs-defensive-improvement/?ref=rss",
    "source": "The Northern Echo",
@@ -1745,6 +2074,22 @@
    "origin": "The Northern Echo",
    "date": "2026-12-24T14:00:00.000Z",
    "category": "Fans and community"
+  },
+  {
+   "title": "Club Statement: Sunderland Tickets",
+   "url": "https://www.mfc.co.uk/news/2026/december/24/club-statement--sunderland-tickets/",
+   "source": "Middlesbrough (official)",
+   "origin": "Middlesbrough (official)",
+   "date": "2026-12-24T12:00:00.000Z",
+   "category": "Fans and community"
+  },
+  {
+   "title": "Rio Patterson Powell Joins Gateshead On Loan",
+   "url": "https://www.mfc.co.uk/news/2026/december/24/rio-patterson-powell-joins-gateshead-on-loan/",
+   "source": "Middlesbrough (official)",
+   "origin": "Middlesbrough (official)",
+   "date": "2026-12-24T12:00:00.000Z",
+   "category": "Transfer talk"
   },
   {
    "title": "Middlesbrough's Championship rivals appointing ex-Newcastle striker as stand-in boss",
@@ -1805,6 +2150,14 @@
    "category": "Injuries and team news"
   },
   {
+   "title": "Frankie Coulson Loaned To South Shields",
+   "url": "https://www.mfc.co.uk/news/2026/december/23/frankie-coulson-loaned-to-south-shields/",
+   "source": "Middlesbrough (official)",
+   "origin": "Middlesbrough (official)",
+   "date": "2026-12-23T12:00:00.000Z",
+   "category": "Transfer talk"
+  },
+  {
    "title": "Middlesbrough man emerges as injury doubt ahead of Sheffield United trip",
    "url": "https://the72.co.uk/2026/12/23/middlesbrough-riley-mcgree-injury-update-pre-sheffield-united/?utm_source=rss&utm_medium=rss&utm_campaign=middlesbrough-riley-mcgree-injury-update-pre-sheffield-united",
    "source": "The72",
@@ -1854,6 +2207,14 @@
    "category": "Matches"
   },
   {
+   "title": "Southampton fined for 'provocative' behaviour after 'inflammatory' stunts vs. Middlesbrough",
+   "url": "https://www.nytimes.com/athletic/7883416/2026/12/22/southampton-middlesbrough-spygate-sanctions/",
+   "source": "The Athletic",
+   "origin": "The Athletic",
+   "date": "2026-12-22T15:12:33.000Z",
+   "category": "Matches"
+  },
+  {
    "title": "Middlesbrough boss hoping for triple injury boost ahead of Boxing Day Blades game",
    "url": "https://www.thenorthernecho.co.uk/sport/26840280.middlesbrough-injury-update-brittain-mcgree-conway/?ref=rss",
    "source": "The Northern Echo",
@@ -1876,6 +2237,15 @@
    "origin": "Daily Mail",
    "date": "2026-12-22T13:37:31.000Z",
    "category": "Matches"
+  },
+  {
+   "title": "Kim Hellberg Pre Match Media: Sheffield United",
+   "url": "https://www.mfc.co.uk/news/2026/december/22/kim-hellberg-pre-match-media--sheffield-united/",
+   "source": "Middlesbrough (official)",
+   "origin": "Middlesbrough (official)",
+   "date": "2026-12-22T12:00:00.000Z",
+   "category": "Matches",
+   "unsure": true
   },
   {
    "title": "Top for Christmas but will 2027 deliver for Boro?",
@@ -1911,6 +2281,40 @@
    "category": "Premier League"
   },
   {
+   "title": "Inside Matchday: Boro V Portsmouth",
+   "url": "https://www.mfc.co.uk/news/2026/december/21/inside-matchday--boro-v-portsmouth/",
+   "source": "Middlesbrough (official)",
+   "origin": "Middlesbrough (official)",
+   "date": "2026-12-21T12:00:00.000Z",
+   "category": "Premier League",
+   "unsure": true
+  },
+  {
+   "title": "Mfc Partner Dinner",
+   "url": "https://www.mfc.co.uk/news/2026/december/21/mfc-partner-dinner/",
+   "source": "Middlesbrough (official)",
+   "origin": "Middlesbrough (official)",
+   "date": "2026-12-21T12:00:00.000Z",
+   "category": "Players",
+   "unsure": true
+  },
+  {
+   "title": "Loan Watch: Jack Daley Scores First Pro Goal",
+   "url": "https://www.mfc.co.uk/news/2026/december/21/loan-watch--jack-daley-scores-first-pro-goal/",
+   "source": "Middlesbrough (official)",
+   "origin": "Middlesbrough (official)",
+   "date": "2026-12-21T12:00:00.000Z",
+   "category": "Transfer talk"
+  },
+  {
+   "title": "Match Review: Boro U18s 2 Everton U18s 2",
+   "url": "https://www.mfc.co.uk/news/2026/december/21/match-review--boro-u18s-2-everton-u18s-2/",
+   "source": "Middlesbrough (official)",
+   "origin": "Middlesbrough (official)",
+   "date": "2026-12-21T12:00:00.000Z",
+   "category": "Women and academy"
+  },
+  {
    "title": "Middlesbrough head coach Kim Hellberg goes on Sunderland scouting mission",
    "url": "https://www.thenorthernecho.co.uk/sport/26834110.middlesbrough-head-coach-kim-hellbergs-sunderland-scouting-mission/?ref=rss",
    "source": "The Northern Echo",
@@ -1932,6 +2336,15 @@
    "source": "BBC Sport",
    "origin": "BBC Sport",
    "date": "2026-12-20T19:07:15.000Z",
+   "category": "Matches",
+   "unsure": true
+  },
+  {
+   "title": "Highlights: Boro 1 Portsmouth 0",
+   "url": "https://www.mfc.co.uk/news/2026/december/20/highlights--boro-1-portsmouth-0/",
+   "source": "Middlesbrough (official)",
+   "origin": "Middlesbrough (official)",
+   "date": "2026-12-20T12:00:00.000Z",
    "category": "Matches",
    "unsure": true
   },
@@ -2010,259 +2423,54 @@
    "origin": "The Northern Echo",
    "date": "2026-12-19T16:59:52.000Z",
    "category": "Matches"
-  },
-  {
-   "title": "Callum Brittain absence explained as Kim Hellberg makes three Boro changes for Pompey",
-   "url": "https://www.thenorthernecho.co.uk/sport/26832439.middlesbrough-team-news-vs-portsmouth-callum-brittain-absent/?ref=rss",
-   "source": "The Northern Echo",
-   "origin": "The Northern Echo",
-   "date": "2026-12-19T13:47:10.000Z",
-   "category": "Injuries and team news"
-  },
-  {
-   "title": "The revealing Riverside statistic dominating Boro's thoughts ahead of Portsmouth game",
-   "url": "https://www.thenorthernecho.co.uk/sport/26828795.boros-riverside-record-spotlight-ahead-portsmouth-game/?ref=rss",
-   "source": "The Northern Echo",
-   "origin": "The Northern Echo",
-   "date": "2026-12-19T06:00:00.000Z",
-   "category": "Matches"
-  },
-  {
-   "title": "Will Lankshear injury latest as Kim Hellberg says: 'This can't happen without him'",
-   "url": "https://www.thenorthernecho.co.uk/sport/26828744.will-lankshear-middlesbrough-injury-latest-amid-kim-hellberg-warning/?ref=rss",
-   "source": "The Northern Echo",
-   "origin": "The Northern Echo",
-   "date": "2026-12-18T12:00:00.000Z",
-   "category": "Injuries and team news"
-  },
-  {
-   "title": "Danny Mills reveals why he refused to play against Leeds for Middlesbrough",
-   "url": "https://www.fourfourtwo.com/person/i-could-be-hammering-a-nail-into-the-coffin-danny-mills-on-why-he-refused-to-face-leeds-while-on-loan-at-middlesbrough",
-   "source": "FourFourTwo",
-   "origin": "FourFourTwo",
-   "date": "2026-12-18T10:11:46.000Z",
-   "category": "Players"
-  },
-  {
-   "title": "The 'balance' Kim Hellberg wants Middlesbrough to strike in January transfer window",
-   "url": "https://www.thenorthernecho.co.uk/sport/26828281.middlesbrough-kim-hellberg-wants-balance-january-transfer-window/?ref=rss",
-   "source": "The Northern Echo",
-   "origin": "The Northern Echo",
-   "date": "2026-12-18T06:00:00.000Z",
-   "category": "Transfer talk"
-  },
-  {
-   "title": "Former Middlesbrough midfielder Paul Ince charged with assaulting a police officer",
-   "url": "https://www.thenorthernecho.co.uk/sport/26828333.ex-england-star-paul-ince-charged-assaulting-police-officer/?ref=rss",
-   "source": "The Northern Echo",
-   "origin": "The Northern Echo",
-   "date": "2026-12-17T18:28:24.000Z",
-   "category": "Other club news",
-   "unsure": true
-  },
-  {
-   "title": "Hellberg gives Boro 10/10 for season so far",
-   "url": "https://www.bbc.co.uk/sport/football/articles/cqy7rre845yzo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Sport",
-   "origin": "BBC Sport",
-   "date": "2026-12-17T17:31:44.000Z",
-   "category": "Manager and staff"
-  },
-  {
-   "title": "Alfie Jones injury admission as Riley McGree returns to Boro squad for Portsmouth",
-   "url": "https://www.thenorthernecho.co.uk/sport/26827859.riley-mcgree-back-middlesbrough-squad-portsmouth-game/?ref=rss",
-   "source": "The Northern Echo",
-   "origin": "The Northern Echo",
-   "date": "2026-12-17T14:47:47.000Z",
-   "category": "Injuries and team news"
-  },
-  {
-   "title": "Pick of the stats: Middlesbrough v Portsmouth",
-   "url": "https://www.bbc.co.uk/sport/football/articles/cmx2883qry21o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Sport",
-   "origin": "BBC Sport",
-   "date": "2026-12-17T12:30:56.000Z",
-   "category": "Matches",
-   "unsure": true
-  },
-  {
-   "title": "Cruz Ibeh's Middlesbrough situation explained amid lack of first team involvement",
-   "url": "https://www.thenorthernecho.co.uk/sport/26824779.cruz-ibehs-middlesbrough-situation-explained/?ref=rss",
-   "source": "The Northern Echo",
-   "origin": "The Northern Echo",
-   "date": "2026-12-17T06:00:00.000Z",
-   "category": "Players"
-  },
-  {
-   "title": "Boro star reveals one major promotion race dressing room difference this season",
-   "url": "https://www.thenorthernecho.co.uk/sport/26821316.important-middlesbrough-dressing-room-difference-season/?ref=rss",
-   "source": "The Northern Echo",
-   "origin": "The Northern Echo",
-   "date": "2026-12-16T06:00:00.000Z",
-   "category": "Players"
-  },
-  {
-   "title": "Middlesbrough’s Kim Hellberg on managerial list – Championship work not going unnoticed",
-   "url": "https://sportwitness.co.uk/middlesbroughs-kim-hellberg-on-managerial-list-championship-work-not-going-unnoticed/",
-   "source": "Sport Witness",
-   "origin": "Sport Witness",
-   "date": "2026-12-15T10:54:19.000Z",
-   "category": "Manager and staff"
-  },
-  {
-   "title": "Preston North End 1-3 Middlesbrough - fan verdicts",
-   "url": "https://www.bbc.co.uk/sport/football/articles/c8vg2y5d2g7ro?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Sport",
-   "origin": "BBC Sport",
-   "date": "2026-12-14T10:13:34.000Z",
-   "category": "Matches",
-   "unsure": true
-  },
-  {
-   "title": "No Lankshear, no problem for Boro - Sam Parkin's EFL takeaways",
-   "url": "https://www.bbc.co.uk/sport/football/articles/cm93r5x3r766o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Sport",
-   "origin": "BBC Sport",
-   "date": "2026-12-12T21:04:19.000Z",
-   "category": "Premier League",
-   "unsure": true
-  },
-  {
-   "title": "Championship roundup: Boro go top with win at Preston; Wolves held by Millwall",
-   "url": "https://www.theguardian.com/football/2026/dec/12/championship-roundup-middlesbrough-beat-preston-galbraith-scores-stoke-beat-west-brom",
-   "source": "The Guardian",
-   "origin": "The Guardian",
-   "date": "2026-12-12T18:43:44.000Z",
-   "category": "Premier League"
-  },
-  {
-   "title": "Castledine says Boro can score without Lankshear",
-   "url": "https://www.bbc.co.uk/sport/football/articles/ck792gx92919o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Sport",
-   "origin": "BBC Sport",
-   "date": "2026-12-12T17:07:35.000Z",
-   "category": "Players"
-  },
-  {
-   "title": "Danny Mills on his Gareth Southgate's lasting achievement as Three Lions boss",
-   "url": "https://www.fourfourtwo.com/person/player/every-england-manager-is-criticised-until-they-win-something-but-gareth-southgate-should-be-remembered-for-transforming-the-national-team-danny-mills-on-his-former-team-mates-lasting-achievement-as-three-lions-boss",
-   "source": "FourFourTwo",
-   "origin": "FourFourTwo",
-   "date": "2026-12-12T11:00:00.000Z",
-   "category": "Matches"
-  },
-  {
-   "title": "How quiet man Morrison put the boing back in the Baggies",
-   "url": "https://www.bbc.co.uk/sport/football/articles/cm8794ey5d8xo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Sport",
-   "origin": "BBC Sport",
-   "date": "2026-12-12T06:11:05.000Z",
-   "category": "Premier League"
-  },
-  {
-   "title": "Middlesbrough's Lankshear set to miss festive period",
-   "url": "https://www.bbc.co.uk/sport/football/articles/cmvg2728zz8lo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Sport",
-   "origin": "BBC Sport",
-   "date": "2026-12-11T13:53:22.000Z",
-   "category": "Injuries and team news",
-   "unsure": true
-  },
-  {
-   "title": "The Championship title race is extremely tight. Who will be promoted to the Premier League?",
-   "url": "https://www.theguardian.com/football/2026/dec/11/championship-title-race-premier-league-wolves-middlesbrough-west-brom-stoke-promoted",
-   "source": "The Guardian",
-   "origin": "The Guardian",
-   "date": "2026-12-11T11:34:03.000Z",
-   "category": "Premier League",
-   "unsure": true
-  },
-  {
-   "title": "Lankshear and Joseph strike to reward slick Middlesbrough and deepen West Ham’s woes",
-   "url": "https://www.theguardian.com/football/2026/dec/08/west-ham-middlesbrough-championship-match-report",
-   "source": "The Guardian",
-   "origin": "The Guardian",
-   "date": "2026-12-08T22:00:45.000Z",
-   "category": "Matches",
-   "unsure": true
-  },
-  {
-   "title": "Championship roundup: Wolves put four past Southampton to go top; Stoke beat QPR",
-   "url": "https://www.theguardian.com/football/2026/dec/05/championship-roundup-middlesbrough-derby-wolves-southampton-west-brom-stoke",
-   "source": "The Guardian",
-   "origin": "The Guardian",
-   "date": "2026-12-06T14:07:33.000Z",
-   "category": "Premier League",
-   "unsure": true
-  },
-  {
-   "title": "“They believed my legs had gone”: Schwarzer on leaving Southgate’s Boro",
-   "url": "https://www.fourfourtwo.com/person/player/the-minute-i-knew-that-was-the-situation-at-middlesbrough-i-needed-to-find-another-club-mark-schwarzer-on-leaving-gareth-southgates-boro",
-   "source": "FourFourTwo",
-   "origin": "FourFourTwo",
-   "date": "2026-12-02T09:00:00.000Z",
-   "category": "Players"
-  },
-  {
-   "title": "Middlesbrough chairman Steve Gibson accused of 'grabbing Southampton fan by the throat' after being abused in Spygate grudge match",
-   "url": "https://www.dailymail.com/sport/football/article-16329593/Middlesbrough-owner-Steve-Gibson-altercation-Southampton-supporter-Spygate-grudge-match.html?ns_mchannel=rss&ito=1490&ns_campaign=1490",
-   "source": "Daily Mail",
-   "origin": "Daily Mail",
-   "date": "2026-11-28T21:20:21.000Z",
-   "category": "Ownership and money"
-  },
-  {
-   "title": "Spygate tensions erupt at Southampton after Finn Azaz’s cry-baby celebration riles Boro",
-   "url": "https://www.theguardian.com/football/2026/nov/27/southampton-middlesbrough-championship-match-report-spygate-finn-azaz",
-   "source": "The Guardian",
-   "origin": "The Guardian",
-   "date": "2026-11-27T22:11:28.000Z",
-   "category": "Matches",
-   "unsure": true
-  },
-  {
-   "title": "Remarkable moment ashamed Southampton boss Tonda Eckert removes a box of tissues from his press conference: Manager left furious at his own club for lack of 'class' in bitter win over Spygate rivals Middlesbrough",
-   "url": "https://www.dailymail.com/sport/football/article-16324521/southampton-middlesbrough-brawl-tonda-eckert-spygate.html?ns_mchannel=rss&ito=1490&ns_campaign=1490",
-   "source": "Daily Mail",
-   "origin": "Daily Mail",
-   "date": "2026-11-27T21:57:06.000Z",
-   "category": "Matches",
-   "unsure": true
-  },
-  {
-   "title": "“I wondered if there might be a problem”: Schwarzer on Venables at Boro",
-   "url": "https://www.fourfourtwo.com/person/player/when-he-arrived-at-middlesbrough-i-wondered-if-there-might-be-a-problem-mark-schwarzer-reveals-terry-venables-worries-and-how-the-manager-saved-boro-from-relegation",
-   "source": "FourFourTwo",
-   "origin": "FourFourTwo",
-   "date": "2026-11-26T11:12:39.000Z",
-   "category": "Players"
-  },
-  {
-   "title": "Championship roundup: Boro edge Swansea, West Ham lose at Portsmouth",
-   "url": "https://www.theguardian.com/football/2026/nov/24/championship-roundup-will-lankshear-middlesbrough-swansea-west-ham",
-   "source": "The Guardian",
-   "origin": "The Guardian",
-   "date": "2026-11-24T22:44:08.000Z",
-   "category": "Premier League"
-  },
-  {
-   "title": "Championship roundup: Strelec sends Middlesbrough top; 10-man Stoke go second",
-   "url": "https://www.theguardian.com/football/2026/nov/21/championship-roundup-southampton-birmingham-middlesbrough-swansea",
-   "source": "The Guardian",
-   "origin": "The Guardian",
-   "date": "2026-11-21T17:37:09.000Z",
-   "category": "Premier League"
-  },
-  {
-   "title": "Bundesliga club deciding whether to swoop for West Ham, Middlesbrough or Southampton players",
-   "url": "https://sportwitness.co.uk/bundesliga-club-deciding-whether-to-swoop-for-west-ham-middlesbrough-or-southampton-players/",
-   "source": "Sport Witness",
-   "origin": "Sport Witness",
-   "date": "2026-11-19T08:51:11.000Z",
-   "category": "Transfer talk"
   }
  ],
  "sources": [
+  {
+   "id": "official",
+   "name": "Middlesbrough (official)",
+   "site": "https://www.mfc.co.uk/news",
+   "note": "The club’s own news, read from its list of pages",
+   "reliability": 1,
+   "auto": true,
+   "status": "ok",
+   "count": 0,
+   "lastOk": "2027-01-01T21:55:44.345Z",
+   "rating": 1,
+   "change": 0,
+   "judged": 0,
+   "right": 0
+  },
+  {
+   "id": "athletic",
+   "name": "The Athletic",
+   "site": "https://www.nytimes.com/athletic/football/championship/",
+   "note": "Its stories about Boro. Needs a subscription to read in full",
+   "reliability": 0.9,
+   "auto": true,
+   "status": "ok",
+   "count": 200,
+   "lastOk": "2027-01-01T21:55:44.345Z",
+   "rating": 0.9,
+   "change": 0,
+   "judged": 0,
+   "right": 0
+  },
+  {
+   "id": "sky",
+   "name": "Sky Sports",
+   "site": "https://www.skysports.com/middlesbrough",
+   "note": "No feed, so its Boro news page is read",
+   "reliability": 0.85,
+   "auto": true,
+   "status": "ok",
+   "count": 0,
+   "lastOk": "2027-01-01T21:55:44.345Z",
+   "rating": 0.85,
+   "change": 0,
+   "judged": 0,
+   "right": 0
+  },
   {
    "id": "bbc",
    "name": "BBC Sport",
@@ -2271,8 +2479,8 @@
    "reliability": 0.9,
    "auto": true,
    "status": "ok",
-   "count": 24,
-   "lastOk": "2027-01-01T20:10:52.374Z",
+   "count": 25,
+   "lastOk": "2027-01-01T21:55:44.345Z",
    "rating": 0.9,
    "change": 0,
    "judged": 0,
@@ -2287,7 +2495,7 @@
    "auto": true,
    "status": "ok",
    "count": 50,
-   "lastOk": "2027-01-01T20:10:52.374Z",
+   "lastOk": "2027-01-01T21:55:44.345Z",
    "rating": 0.8,
    "change": 0,
    "judged": 0,
@@ -2302,7 +2510,7 @@
    "auto": true,
    "status": "ok",
    "count": 20,
-   "lastOk": "2027-01-01T20:10:52.374Z",
+   "lastOk": "2027-01-01T21:55:44.345Z",
    "rating": 0.85,
    "change": 0,
    "judged": 0,
@@ -2317,7 +2525,7 @@
    "auto": true,
    "status": "ok",
    "count": 10,
-   "lastOk": "2027-01-01T20:10:52.374Z",
+   "lastOk": "2027-01-01T21:55:44.345Z",
    "rating": 0.5,
    "change": 0,
    "judged": 0,
@@ -2331,8 +2539,8 @@
    "reliability": 0.35,
    "auto": true,
    "status": "ok",
-   "count": 198,
-   "lastOk": "2027-01-01T20:10:52.374Z",
+   "count": 199,
+   "lastOk": "2027-01-01T21:55:44.345Z",
    "rating": 0.35,
    "change": 0,
    "judged": 0,
@@ -2347,7 +2555,7 @@
    "auto": true,
    "status": "ok",
    "count": 50,
-   "lastOk": "2027-01-01T20:10:52.374Z",
+   "lastOk": "2027-01-01T21:55:44.345Z",
    "rating": 0.6,
    "change": 0,
    "judged": 0,
@@ -2362,7 +2570,7 @@
    "auto": true,
    "status": "ok",
    "count": 100,
-   "lastOk": "2027-01-01T20:10:52.374Z",
+   "lastOk": "2027-01-01T21:55:44.345Z",
    "rating": 0.55,
    "change": 0,
    "judged": 0,
@@ -2377,7 +2585,7 @@
    "auto": true,
    "status": "ok",
    "count": 21,
-   "lastOk": "2027-01-01T20:10:52.374Z",
+   "lastOk": "2027-01-01T21:55:44.345Z",
    "rating": 0.9,
    "change": 0,
    "judged": 0,
@@ -2392,7 +2600,7 @@
    "auto": true,
    "status": "ok",
    "count": 10,
-   "lastOk": "2027-01-01T20:10:52.374Z",
+   "lastOk": "2027-01-01T21:55:44.345Z",
    "rating": 0.8,
    "change": 0,
    "judged": 0,
@@ -2407,7 +2615,7 @@
    "auto": true,
    "status": "ok",
    "count": 0,
-   "lastOk": "2027-01-01T20:10:52.374Z",
+   "lastOk": "2027-01-01T21:55:44.345Z",
    "rating": 0.75,
    "change": 0,
    "judged": 0,
@@ -2420,9 +2628,9 @@
    "note": "The main local paper. Craig Johns",
    "reliability": 0.8,
    "auto": true,
-   "status": "failed",
-   "error": "Site answered 403",
-   "lastOk": "2027-01-01T19:05:33.475Z",
+   "status": "ok",
+   "count": 30,
+   "lastOk": "2027-01-01T21:55:44.345Z",
    "rating": 0.8,
    "change": 0,
    "judged": 0,
@@ -2437,7 +2645,7 @@
    "auto": true,
    "status": "ok",
    "count": 10,
-   "lastOk": "2027-01-01T20:10:52.374Z",
+   "lastOk": "2027-01-01T21:55:44.345Z",
    "rating": 0.45,
    "change": 0,
    "judged": 0,
@@ -2452,7 +2660,7 @@
    "auto": true,
    "status": "ok",
    "count": 10,
-   "lastOk": "2027-01-01T20:10:52.374Z",
+   "lastOk": "2027-01-01T21:55:44.345Z",
    "rating": 0.4,
    "change": 0,
    "judged": 0,
@@ -2467,7 +2675,7 @@
    "auto": true,
    "status": "ok",
    "count": 1,
-   "lastOk": "2027-01-01T20:10:52.374Z",
+   "lastOk": "2027-01-01T21:55:44.345Z",
    "rating": 0.65,
    "change": 0,
    "judged": 0,
@@ -2482,44 +2690,38 @@
    "auto": true,
    "status": "ok",
    "count": 10,
-   "lastOk": "2027-01-01T20:10:52.374Z",
+   "lastOk": "2027-01-01T21:55:44.345Z",
    "rating": 0.35,
    "change": 0,
    "judged": 0,
    "right": 0
   },
   {
-   "id": "official",
-   "name": "Middlesbrough (official)",
-   "reliability": 1,
-   "site": "https://www.mfc.co.uk/news",
-   "note": "The club’s own site. No feed found yet, so it is not read directly",
-   "auto": false,
-   "rating": 1,
+   "id": "hard-tackle",
+   "name": "The Hard Tackle",
+   "site": "https://thehardtackle.com/category/championship/middlesbrough/",
+   "note": "Transfer talk, mostly repeated from other outlets",
+   "reliability": 0.3,
+   "auto": true,
+   "status": "ok",
+   "count": 10,
+   "lastOk": "2027-01-01T21:55:44.345Z",
+   "rating": 0.3,
    "change": 0,
    "judged": 0,
    "right": 0
   },
   {
-   "id": "sky",
-   "name": "Sky Sports",
-   "reliability": 0.85,
-   "site": "https://www.skysports.com/middlesbrough",
-   "note": "No Boro feed found. Scored when others credit it",
-   "auto": false,
-   "rating": 0.85,
-   "change": 0,
-   "judged": 0,
-   "right": 0
-  },
-  {
-   "id": "athletic",
-   "name": "The Athletic",
-   "reliability": 0.9,
-   "site": "https://www.nytimes.com/athletic/football/championship/",
-   "note": "Scored when others credit it",
-   "auto": false,
-   "rating": 0.9,
+   "id": "givemesport",
+   "name": "GiveMeSport",
+   "site": "https://www.givemesport.com/tag/middlesbrough/",
+   "note": "National site. Some of its own transfer stories, many repeated",
+   "reliability": 0.35,
+   "auto": true,
+   "status": "ok",
+   "count": 10,
+   "lastOk": "2027-01-01T21:55:44.345Z",
+   "rating": 0.35,
    "change": 0,
    "judged": 0,
    "right": 0
@@ -2870,7 +3072,7 @@
    "players": [],
    "from": []
   },
-  "checked": "2027-01-01T20:10:52.374Z",
+  "checked": "2027-01-01T21:55:44.345Z",
   "tvAt": "2027-01-01T18:10:37.908Z",
   "last": {
    "id": "2027-01-01-preston-north-end",
@@ -4304,7 +4506,7 @@
     ]
    }
   ],
-  "at": "2027-01-01T20:10:52.374Z",
+  "at": "2027-01-01T21:55:44.345Z",
   "week": {
    "no": 26,
    "matches": [
@@ -4743,7 +4945,7 @@
     "wiki": "https://en.wikipedia.org/wiki/Sontje_Hansen"
    }
   ],
-  "at": "2027-01-01T20:10:52.374Z"
+  "at": "2027-01-01T21:55:44.345Z"
  },
  "window": {
   "name": "January 2027",
@@ -4818,6 +5020,13 @@
     "rating": 90
    },
    {
+    "name": "Sky Sports",
+    "right": 0,
+    "judged": 0,
+    "open": 1,
+    "rating": 85
+   },
+   {
     "name": "The Northern Echo",
     "right": 0,
     "judged": 0,
@@ -4837,6 +5046,13 @@
     "judged": 0,
     "open": 1,
     "rating": 45
+   },
+   {
+    "name": "The Hard Tackle",
+    "right": 0,
+    "judged": 0,
+    "open": 1,
+    "rating": 30
    },
    {
     "name": "Tom Bogert",
@@ -5091,8 +5307,8 @@
   ]
  },
  "brief": {
-  "at": "2027-01-01T18:50:54.983Z",
-  "overall": "David Strelec has officially left Middlesbrough to join Viktoria Plzen, while transfer plans for January continue to develop.",
+  "at": "2027-01-01T20:37:40.993Z",
+  "overall": "David Strelec has officially left Middlesbrough to join Viktoria Plzen, while the club prepares for the January transfer window.",
   "points": [
    {
     "topic": "Transfers",
@@ -5102,17 +5318,59 @@
       "title": "Strelec departs Middlesbrough for Viktoria Plzen",
       "url": "https://www.bbc.co.uk/sport/football/articles/c6kgg1m89yndo?at_medium=RSS&at_campaign=rss",
       "source": "BBC Sport"
+     },
+     {
+      "title": "David Strelec's first words as Middlesbrough transfer exit is officially confirmed",
+      "url": "https://www.gazettelive.co.uk/sport/football/transfer-news/david-strelecs-first-words-middlesbrough-35122274",
+      "source": "Teesside Live"
+     },
+     {
+      "title": "David Strelec Transfer Deal Agreed",
+      "url": "https://www.mfc.co.uk/news/2026/december/31/david-strelec-transfer-deal-agreed/",
+      "source": "Middlesbrough (official)"
+     },
+     {
+      "title": "David Strelec plan revealed after Middlesbrough confirm January transfer agreement",
+      "url": "https://www.thenorthernecho.co.uk/sport/26857411.middlesbrough-confirm-david-strelec-plan-transfer-agreement/?ref=rss",
+      "source": "The Northern Echo"
      }
     ]
    },
    {
     "topic": "Transfers",
-    "text": "Kidderminster Harriers have extended the loan of Middlesbrough striker Layton Campbell.",
+    "text": "Layton Campbell's loan move has been extended by Kidderminster Harriers.",
     "from": [
      {
       "title": "Harriers extend Campbell loan and sign Saunders",
       "url": "https://www.bbc.co.uk/sport/football/articles/ck4gg75wl485o?at_medium=RSS&at_campaign=rss",
       "source": "BBC Sport"
+     }
+    ]
+   },
+   {
+    "topic": "Manager",
+    "text": "Kim Hellberg has shared his verdict following the win against Preston.",
+    "from": [
+     {
+      "title": "'It's a massive day for everyone' - Middlesbrough boss Kim Hellberg's verdict after Preston win",
+      "url": "https://www.gazettelive.co.uk/sport/football/football-news/its-massive-day-everyone-middlesbrough-35127418",
+      "source": "Teesside Live"
+     },
+     {
+      "title": "The questions Boro emphatically answered in their biggest victory under Kim Hellberg",
+      "url": "https://www.thenorthernecho.co.uk/sport/26859849.middlesbrough-7-preston-1-boro-claim-biggest-win-hellberg/?ref=rss",
+      "source": "The Northern Echo"
+     }
+    ]
+   },
+   {
+    "topic": "Other",
+    "text": "Sunderland tickets have now sold out.",
+    "from": [
+     {
+      "title": "Sunderland Tickets Sold Out",
+      "url": "https://www.mfc.co.uk/news/2026/december/31/sunderland-tickets-sold-out/",
+      "source": "Middlesbrough (official)"
      }
     ]
    },
@@ -5123,17 +5381,6 @@
      {
       "title": "'Driving me mad!' - Bolton boss on Amario Cozier-Duberry's Middlesbrough loan success",
       "url": "https://www.gazettelive.co.uk/sport/football/football-news/driving-mad-bolton-boss-amario-35122608",
-      "source": "Teesside Live"
-     }
-    ]
-   },
-   {
-    "topic": "Manager",
-    "text": "Kim Hellberg has given his verdict following the win against Preston.",
-    "from": [
-     {
-      "title": "'It's a massive day for everyone' - Middlesbrough boss Kim Hellberg's verdict after Preston win",
-      "url": "https://www.gazettelive.co.uk/sport/football/football-news/its-massive-day-everyone-middlesbrough-35127418",
       "source": "Teesside Live"
      }
     ]
@@ -5150,6 +5397,6 @@
     ]
    }
   ],
-  "stories": 22
+  "stories": 28
  }
 }
