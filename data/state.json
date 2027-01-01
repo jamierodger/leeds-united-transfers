@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T19:05:17.196Z",
+ "updated": "2027-01-01T20:21:55.236Z",
  "reports": [
   {
    "title": "Premier League transfer news: What every club plans to do in 2027 January window",
@@ -8556,6 +8556,18 @@
    "kind": "report",
    "opinion": false,
    "players": []
+  },
+  {
+   "title": "Sheffield Wednesday confirm January transfer decision on Leeds United youngster Harry Gray",
+   "url": "https://www.yorkshireeveningpost.co.uk/sport/football/leeds-united/leeds-united-transfers-harry-gray-sheffield-wednesday-9535711",
+   "source": "Yorkshire Evening Post",
+   "date": "2027-01-01T19:05:34.000Z",
+   "category": "Transfer talk",
+   "unsure": false,
+   "origin": "Yorkshire Evening Post",
+   "kind": "report",
+   "opinion": false,
+   "players": []
   }
  ],
  "players": {
@@ -9666,7 +9678,7 @@
    "auto": true,
    "status": "ok",
    "count": 3,
-   "lastOk": "2027-01-01T19:05:17.196Z",
+   "lastOk": "2027-01-01T20:21:55.236Z",
    "rating": 1,
    "change": 0,
    "judged": 0,
@@ -9681,7 +9693,7 @@
    "auto": true,
    "status": "ok",
    "count": 19,
-   "lastOk": "2027-01-01T19:05:17.196Z",
+   "lastOk": "2027-01-01T20:21:55.236Z",
    "rating": 0.85,
    "change": 0,
    "judged": 0,
@@ -9696,7 +9708,7 @@
    "auto": true,
    "status": "ok",
    "count": 15,
-   "lastOk": "2027-01-01T19:05:17.196Z",
+   "lastOk": "2027-01-01T20:21:55.236Z",
    "rating": 0.75,
    "change": 0,
    "judged": 0,
@@ -9711,7 +9723,7 @@
    "auto": true,
    "status": "ok",
    "count": 10,
-   "lastOk": "2027-01-01T19:05:17.196Z",
+   "lastOk": "2027-01-01T20:21:55.236Z",
    "rating": 0.5,
    "change": 0,
    "judged": 0,
@@ -9725,8 +9737,8 @@
    "reliability": 0.3,
    "auto": true,
    "status": "ok",
-   "count": 82,
-   "lastOk": "2027-01-01T19:05:17.196Z",
+   "count": 81,
+   "lastOk": "2027-01-01T20:21:55.236Z",
    "rating": 0.2571428571428571,
    "change": -4,
    "judged": 0,
@@ -9743,8 +9755,8 @@
    "reliability": 0.35,
    "auto": true,
    "status": "ok",
-   "count": 196,
-   "lastOk": "2027-01-01T19:05:17.196Z",
+   "count": 198,
+   "lastOk": "2027-01-01T20:21:55.236Z",
    "rating": 0.35,
    "change": 0,
    "judged": 0,
@@ -9759,7 +9771,7 @@
    "auto": true,
    "status": "ok",
    "count": 20,
-   "lastOk": "2027-01-01T19:05:17.196Z",
+   "lastOk": "2027-01-01T20:21:55.236Z",
    "rating": 0.9,
    "change": 0,
    "judged": 0,
@@ -9773,8 +9785,8 @@
    "reliability": 0.88,
    "auto": true,
    "status": "ok",
-   "count": 4,
-   "lastOk": "2027-01-01T19:05:17.196Z",
+   "count": 5,
+   "lastOk": "2027-01-01T20:21:55.236Z",
    "rating": 0.88,
    "change": 0,
    "judged": 0,
@@ -9789,7 +9801,7 @@
    "auto": true,
    "status": "ok",
    "count": 20,
-   "lastOk": "2027-01-01T19:05:17.196Z",
+   "lastOk": "2027-01-01T20:21:55.236Z",
    "rating": 0.85,
    "change": 0,
    "judged": 0,
@@ -9804,7 +9816,7 @@
    "auto": true,
    "status": "ok",
    "count": 25,
-   "lastOk": "2027-01-01T19:05:17.196Z",
+   "lastOk": "2027-01-01T20:21:55.236Z",
    "rating": 0.6,
    "change": 0,
    "judged": 0,
@@ -9819,7 +9831,7 @@
    "auto": true,
    "status": "ok",
    "count": 100,
-   "lastOk": "2027-01-01T19:05:17.196Z",
+   "lastOk": "2027-01-01T20:21:55.236Z",
    "rating": 0.9,
    "change": 0,
    "judged": 0,
@@ -9834,7 +9846,7 @@
    "auto": true,
    "status": "ok",
    "count": 0,
-   "lastOk": "2027-01-01T19:05:17.196Z",
+   "lastOk": "2027-01-01T20:21:55.236Z",
    "rating": 0.85,
    "change": 0,
    "judged": 0,
@@ -9849,7 +9861,7 @@
    "auto": true,
    "status": "ok",
    "count": 25,
-   "lastOk": "2027-01-01T19:05:17.196Z",
+   "lastOk": "2027-01-01T20:21:55.236Z",
    "rating": 0.9,
    "change": 0,
    "judged": 0,
@@ -9864,7 +9876,7 @@
    "auto": true,
    "status": "ok",
    "count": 10,
-   "lastOk": "2027-01-01T19:05:17.196Z",
+   "lastOk": "2027-01-01T20:21:55.236Z",
    "rating": 0.7,
    "change": 0,
    "judged": 0,
@@ -9879,7 +9891,7 @@
    "auto": true,
    "status": "ok",
    "count": 10,
-   "lastOk": "2027-01-01T19:05:17.196Z",
+   "lastOk": "2027-01-01T20:21:55.236Z",
    "rating": 0.8,
    "change": 0,
    "judged": 0,
@@ -9894,7 +9906,7 @@
    "auto": true,
    "status": "ok",
    "count": 100,
-   "lastOk": "2027-01-01T19:05:17.196Z",
+   "lastOk": "2027-01-01T20:21:55.236Z",
    "rating": 0.55,
    "change": 0,
    "judged": 0,
@@ -9909,7 +9921,7 @@
    "auto": true,
    "status": "ok",
    "count": 50,
-   "lastOk": "2027-01-01T19:05:17.196Z",
+   "lastOk": "2027-01-01T20:21:55.236Z",
    "rating": 0.6,
    "change": 0,
    "judged": 0,
@@ -9924,7 +9936,7 @@
    "auto": true,
    "status": "ok",
    "count": 4,
-   "lastOk": "2027-01-01T19:05:17.196Z",
+   "lastOk": "2027-01-01T20:21:55.236Z",
    "rating": 0.75,
    "change": 0,
    "judged": 0,
@@ -11897,7 +11909,7 @@
     "tbc": false
    }
   ],
-  "fixturesAt": 1798830317196,
+  "fixturesAt": 1798834915236,
   "lastMatch": 1798579942783,
   "next": "2027-01-01T20:00:00.000ZEverton",
   "squad": [
@@ -11926,11 +11938,11 @@
   "squadOf": "Everton",
   "rules": 12,
   "last": {
-   "opponent": "Hull City",
-   "home": false,
-   "venue": "MKM Stadium, Hull",
+   "opponent": "Everton",
+   "home": true,
+   "venue": "Elland Road, Leeds, West Yorkshire",
    "comp": "Premier League",
-   "date": "2026-12-29T19:30:00.000Z",
+   "date": "2027-01-01T20:00:00.000Z",
    "tbc": false
   },
   "pages": {
@@ -12382,11 +12394,12 @@
     }
    },
    "2027-01-01-everton": {
-    "at": 1798830317196,
+    "at": 1798834915236,
     "final": false,
     "date": "2027-01-01T20:00:00.000Z",
     "by": [
-     "Leeds United (official)"
+     "Leeds United (official)",
+     "Sky Sports"
     ],
     "us": {
      "xi": [
@@ -13838,7 +13851,7 @@
    "19": "down",
    "20": "down"
   },
-  "at": 1798830317196,
+  "at": 1798834915236,
   "fixtures": [
    {
     "week": 1,
@@ -16623,7 +16636,7 @@
     "date": "2027-01-03T16:30:00.000Z"
    }
   },
-  "oddsAt": 1798830317196,
+  "oddsAt": 1798834915236,
   "played": {
    "ARS_COV": "2026-08-21T19:00:00.000Z",
    "HUL_MUN": "2026-08-22T11:30:00.000Z",
@@ -18546,7 +18559,7 @@
     "r": "L"
    }
   ],
-  "at": 1798830317196
+  "at": 1798834915236
  },
  "rivalsFixed": true,
  "verdicts": [],
@@ -19310,7 +19323,7 @@
    {
     "id": "Voo3Zwr1WoU",
     "title": "Matchday Live | Leeds United v Everton",
-    "date": "2027-01-01T17:14:29Z",
+    "date": "2027-01-01T19:59:26Z",
     "ch": "UCyQcJHDN4uYfPa1DHzKVSnw"
    },
    {
@@ -19496,6 +19509,11 @@
    "Ipswich": "UCjNwxJec96lMWgCXjEDhXgQ",
    "Hull": "UC8MRV5E-Bi5qWomGjOF0ZQg"
   },
-  "at": 1798830317196
+  "at": 1798834915236
+ },
+ "passed": {
+  "https://www.leedsunited.com/en/news/kicking-off-2027-how-to-watch-leeds-united-vs-everton": 1798834915236,
+  "https://www.leedsunited.com/en/news/bringing-2026-to-a-close-how-to-watch-hull-city-vs-leeds-united": 1798834915236,
+  "https://www.leedsunited.com/en/news/boxing-day-clash-how-to-watch-aston-villa-vs-leeds-united": 1798834915236
  }
 }
