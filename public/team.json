@@ -606,5 +606,16 @@
    ["Goal on 1975", "https://www.goal.com/en/news/leeds-united-chant-explained-why-do-fans-sing-champions-of/dw7te82c0nhu1se3vjfnxgc8q"],
    ["Goal on I Predict a Riot", "https://www.goal.com/en/news/why-do-leeds-united-fans-sing-i-predict-a-riot-origin-lyrics-video-meaning-kaizer-chiefs-song/blta9085dfd191b1091"]
   ]
+ },
+ "podcasts": {
+  "checked": "2027-01-01",
+  "list": [
+   {"name": "The Square Ball", "by": "Fan-run, most days", "about": "Funny, honest and never short of an opinion, from the team behind the fanzine. Match reaction, guests and plenty of nonsense.", "awards": ["Club Podcast of the Year 2021, Football Supporters’ Association", "Fan Media of the Year 2022, Football Supporters’ Association"], "swearing": true, "url": "https://podcasts.apple.com/gb/podcast/the-square-ball-leeds-united-podcast/id349091786"},
+   {"name": "The Leeds View", "by": "Fan-run, daily", "about": "News, rumours, transfers and opinion, with a new episode every day.", "awards": ["Gold, Best Podcast – Premier League, Football Content Awards 2025", "Gold, Best Football Influencer, Football Content Awards 2026"], "url": "https://podcasts.apple.com/gb/podcast/the-leeds-view-podcast-and-news/id1848884874"},
+   {"name": "Don’t Go To Bed Just Yet", "by": "BBC Radio Leeds, weekly", "about": "Jonny Buchan, Leeds commentator Adam Pope and Simon Rix, the bass player in Kaiser Chiefs, on everything at Elland Road.", "url": "https://podcasts.apple.com/gb/podcast/dont-go-to-bed-just-yet-leeds-united/id1647544934"},
+   {"name": "All Leeds TV", "by": "Fan-run, weekly", "about": "Mike, Craig and guests review the games, rate the players and talk about life as a Leeds fan.", "awards": ["Silver, Best Podcast – Football League, Football Content Awards 2025"], "url": "https://podcasts.apple.com/gb/podcast/all-leeds-tv/id1771947433"},
+   {"name": "Inside Elland Road", "by": "Yorkshire Evening Post, about every two weeks", "about": "Chris O’Connor with Leeds writers Kyle Newbould and Lee Sobot, who cover the club for a living.", "url": "https://podcasts.apple.com/gb/podcast/leeds-united-inside-elland-road/id1405715506"},
+   {"name": "Leeds, That!", "by": "Fan-run, weekly", "about": "An independent show going since 2016, recorded after every game. Match reaction, previews, interviews and transfers.", "swearing": true, "url": "https://podcasts.apple.com/gb/podcast/leeds-that-the-ultimate-leeds-united-podcast/id1473091800"}
+  ]
  }
 }

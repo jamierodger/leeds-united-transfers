@@ -276,12 +276,23 @@
    {"name": "Come on Boro", "about": "Short and simple. You will hear it most when Boro win a corner.", "find": "Come on Boro chant Riverside"}
   ],
   "sources": [
-   ["Teesside Live on Pigbag", "https://www.gazettelive.co.uk/sport/football/football-news/pigbag-play-wembley-mark-page-9304412"],
+   ["Teesside Live on Pigbag", "https://www.gazettelive.co.uk/sport/football/football-news/middlesbroughs-eventful-wembley-build-up-18274643"],
    ["Teesside Live on EIO", "https://www.gazettelive.co.uk/sport/football/football-news/history-eio-boros-celebratory-vowels-12786909"],
    ["Wikipedia", "https://en.wikipedia.org/wiki/Papa%27s_Got_a_Brand_New_Pigbag"],
    ["Groundhopper Guides", "https://groundhopperguides.com/club/middlesbrough/"],
    ["Fantastic News of Middlesbrough", "https://fantasticnewsofmiddlesbrough.wordpress.com/2021/06/28/its-official-its-the-top-20-mfc-chants-of-all-time/"],
    ["FanChants", "https://www.fanchants.com/football-team/middlesbrough/"]
+  ]
+ },
+ "podcasts": {
+  "checked": "2027-01-01",
+  "list": [
+   {"name": "The Boro Breakdown", "by": "Fan-run, weekly", "about": "Jonny, Dana, Tom and Matt on every match, plus Opposition Show previews of the next one.", "awards": ["Bronze, Best Podcast – Football League, Football Content Awards 2023"], "swearing": true, "url": "https://podcasts.apple.com/gb/podcast/the-boro-breakdown-podcast/id1365160277"},
+   {"name": "You Are My Boro", "by": "The Northern Echo, twice a week", "about": "News, views and guests from the reporters who follow Boro every day.", "url": "https://podcasts.apple.com/gb/podcast/you-are-my-boro-podcast/id1695754149"},
+   {"name": "The Boropolis Podcast", "by": "Fan-run, weekly", "about": "Chris and Nathan on matches and transfers, sometimes with local Boro reporters.", "awards": ["Finalist, Best Club Content Creator – Football League, Football Content Awards 2026"], "swearing": true, "url": "https://podcasts.apple.com/gb/podcast/the-boropolis-podcast/id1579369157"},
+   {"name": "Typical Boro", "by": "Fan-run, weekly", "about": "Three fans with bold opinions and plenty of laughs. Former Boro defender Steve Vickers has been a guest.", "url": "https://podcasts.apple.com/gb/podcast/typical-boro-podcast/id1770194276"},
+   {"name": "Project Boro", "by": "Fan-run, weekly", "about": "A review of every Boro game, and previews of the next one.", "url": "https://podcasts.apple.com/gb/podcast/project-boro/id1713902514"},
+   {"name": "Total BS", "by": "Bernie Slaven, weekly", "about": "The former Boro striker says what he thinks, and talks to club greats from the past.", "swearing": true, "url": "https://podcasts.apple.com/gb/podcast/total-bs/id1519760314"}
   ]
  }
 }

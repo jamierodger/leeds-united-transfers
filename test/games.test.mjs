@@ -59,3 +59,7 @@ test('chants: both clubs have the same number, each with a story and a way to he
   const [a, b] = ['team.json', 'boro/team.json'].map(f => J(f).chants); assert.equal(a.list.length, b.list.length); assert.equal(a.list[0].name, 'Marching on Together'); assert.equal(b.list[0].name, 'Pigbag');
   for (const c of [a, b]) { assert.equal(new Set(c.list.map(x => x.name)).size, c.list.length); for (const x of c.list) assert.ok(x.about.length > 40 && x.find, x.name); for (const [n, u] of c.sources) { assert.ok(n); assert.match(u, /^https:\/\//); } }
 });
+test('podcasts: both clubs have the same number, each with a description and its own Apple Podcasts page', () => {
+  const [a, b] = ['team.json', 'boro/team.json'].map(f => J(f).podcasts); assert.equal(a.list.length, b.list.length); const all = [...a.list, ...b.list]; assert.equal(new Set(all.map(x => x.url)).size, all.length);
+  for (const x of all) { assert.ok(x.name && x.by && x.about.length > 40, x.name); assert.match(x.url, /^https:\/\/podcasts\.apple\.com\/gb\/podcast\/[\w-]+\/id\d+$/); }
+});
