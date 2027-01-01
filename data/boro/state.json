@@ -4397,7 +4397,7 @@
     "r": "L"
    }
   ],
-  "at": 1798840544345
+  "at": 1798841458954
  },
  "detailsAt": 1798839640012,
  "details": 2,
@@ -5682,7 +5682,7 @@
    "23": "down",
    "24": "down"
   },
-  "at": 1798840544345,
+  "at": 1798841458954,
   "played": {
    "WOL_BLB": "2026-08-14T19:00:00.000Z",
    "BOL_PNE": "2026-08-15T11:30:00.000Z",
@@ -10431,7 +10431,7 @@
     "date": "2027-01-01T17:30:00.000Z"
    }
   },
-  "oddsAt": 1798840544345,
+  "oddsAt": 1798841458954,
   "past": {
    "v": 2,
    "done": [
@@ -12368,7 +12368,7 @@
     "tbc": true
    }
   ],
-  "fixturesAt": 1798840544345,
+  "fixturesAt": 1798841458954,
   "lastMatch": 1798827037908,
   "next": "2027-01-09T12:15:00.000ZSunderland",
   "squad": [
@@ -13458,10 +13458,11 @@
    },
    "2027-01-01": {
     "ids": {
-     "club": "U9cnm9DjKVk"
+     "club": "U9cnm9DjKVk",
+     "efl": "iW-YKq3yqVk"
     },
     "tried": {
-     "efl": 1798839640012
+     "efl": 1798841458954
     }
    }
   },
@@ -13689,6 +13690,13 @@
     "embed": true,
     "secs": 836,
     "uk": true
+   },
+   "iW-YKq3yqVk": {
+    "at": 1798841458954,
+    "ok": true,
+    "embed": true,
+    "secs": 763,
+    "uk": true
    }
   },
   "club": [
@@ -13874,7 +13882,7 @@
    }
   ],
   "key": true,
-  "at": 1798840544345
+  "at": 1798841458954
  },
  "tv": {
   "list": [
@@ -13938,7 +13946,7 @@
    "auto": true,
    "status": "ok",
    "count": 0,
-   "lastOk": "2027-01-01T21:55:44.345Z",
+   "lastOk": "2027-01-01T22:10:58.954Z",
    "rating": 1,
    "change": 0,
    "judged": 0,
@@ -13953,7 +13961,7 @@
    "auto": true,
    "status": "ok",
    "count": 200,
-   "lastOk": "2027-01-01T21:55:44.345Z",
+   "lastOk": "2027-01-01T22:10:58.954Z",
    "rating": 0.9,
    "change": 0,
    "judged": 0,
@@ -13968,7 +13976,7 @@
    "auto": true,
    "status": "ok",
    "count": 0,
-   "lastOk": "2027-01-01T21:55:44.345Z",
+   "lastOk": "2027-01-01T22:10:58.954Z",
    "rating": 0.85,
    "change": 0,
    "judged": 0,
@@ -13983,7 +13991,7 @@
    "auto": true,
    "status": "ok",
    "count": 25,
-   "lastOk": "2027-01-01T21:55:44.345Z",
+   "lastOk": "2027-01-01T22:10:58.954Z",
    "rating": 0.9,
    "change": 0,
    "judged": 0,
@@ -13998,7 +14006,7 @@
    "auto": true,
    "status": "ok",
    "count": 50,
-   "lastOk": "2027-01-01T21:55:44.345Z",
+   "lastOk": "2027-01-01T22:10:58.954Z",
    "rating": 0.8,
    "change": 0,
    "judged": 0,
@@ -14013,7 +14021,7 @@
    "auto": true,
    "status": "ok",
    "count": 20,
-   "lastOk": "2027-01-01T21:55:44.345Z",
+   "lastOk": "2027-01-01T22:10:58.954Z",
    "rating": 0.85,
    "change": 0,
    "judged": 0,
@@ -14028,7 +14036,7 @@
    "auto": true,
    "status": "ok",
    "count": 10,
-   "lastOk": "2027-01-01T21:55:44.345Z",
+   "lastOk": "2027-01-01T22:10:58.954Z",
    "rating": 0.5,
    "change": 0,
    "judged": 0,
@@ -14042,8 +14050,8 @@
    "reliability": 0.35,
    "auto": true,
    "status": "ok",
-   "count": 199,
-   "lastOk": "2027-01-01T21:55:44.345Z",
+   "count": 200,
+   "lastOk": "2027-01-01T22:10:58.954Z",
    "rating": 0.35,
    "change": 0,
    "judged": 0,
@@ -14058,7 +14066,7 @@
    "auto": true,
    "status": "ok",
    "count": 50,
-   "lastOk": "2027-01-01T21:55:44.345Z",
+   "lastOk": "2027-01-01T22:10:58.954Z",
    "rating": 0.6,
    "change": 0,
    "judged": 0,
@@ -14073,7 +14081,7 @@
    "auto": true,
    "status": "ok",
    "count": 100,
-   "lastOk": "2027-01-01T21:55:44.345Z",
+   "lastOk": "2027-01-01T22:10:58.954Z",
    "rating": 0.55,
    "change": 0,
    "judged": 0,
@@ -14088,7 +14096,7 @@
    "auto": true,
    "status": "ok",
    "count": 21,
-   "lastOk": "2027-01-01T21:55:44.345Z",
+   "lastOk": "2027-01-01T22:10:58.954Z",
    "rating": 0.9,
    "change": 0,
    "judged": 0,
@@ -14103,7 +14111,7 @@
    "auto": true,
    "status": "ok",
    "count": 10,
-   "lastOk": "2027-01-01T21:55:44.345Z",
+   "lastOk": "2027-01-01T22:10:58.954Z",
    "rating": 0.8,
    "change": 0,
    "judged": 0,
@@ -14118,7 +14126,7 @@
    "auto": true,
    "status": "ok",
    "count": 0,
-   "lastOk": "2027-01-01T21:55:44.345Z",
+   "lastOk": "2027-01-01T22:10:58.954Z",
    "rating": 0.75,
    "change": 0,
    "judged": 0,
@@ -14133,7 +14141,7 @@
    "auto": true,
    "status": "ok",
    "count": 30,
-   "lastOk": "2027-01-01T21:55:44.345Z",
+   "lastOk": "2027-01-01T22:10:58.954Z",
    "rating": 0.8,
    "change": 0,
    "judged": 0,
@@ -14148,7 +14156,7 @@
    "auto": true,
    "status": "ok",
    "count": 10,
-   "lastOk": "2027-01-01T21:55:44.345Z",
+   "lastOk": "2027-01-01T22:10:58.954Z",
    "rating": 0.45,
    "change": 0,
    "judged": 0,
@@ -14163,7 +14171,7 @@
    "auto": true,
    "status": "ok",
    "count": 10,
-   "lastOk": "2027-01-01T21:55:44.345Z",
+   "lastOk": "2027-01-01T22:10:58.954Z",
    "rating": 0.4,
    "change": 0,
    "judged": 0,
@@ -14178,7 +14186,7 @@
    "auto": true,
    "status": "ok",
    "count": 1,
-   "lastOk": "2027-01-01T21:55:44.345Z",
+   "lastOk": "2027-01-01T22:10:58.954Z",
    "rating": 0.65,
    "change": 0,
    "judged": 0,
@@ -14193,7 +14201,7 @@
    "auto": true,
    "status": "ok",
    "count": 10,
-   "lastOk": "2027-01-01T21:55:44.345Z",
+   "lastOk": "2027-01-01T22:10:58.954Z",
    "rating": 0.35,
    "change": 0,
    "judged": 0,
@@ -14208,7 +14216,7 @@
    "auto": true,
    "status": "ok",
    "count": 10,
-   "lastOk": "2027-01-01T21:55:44.345Z",
+   "lastOk": "2027-01-01T22:10:58.954Z",
    "rating": 0.3,
    "change": 0,
    "judged": 0,
@@ -14223,7 +14231,7 @@
    "auto": true,
    "status": "ok",
    "count": 10,
-   "lastOk": "2027-01-01T21:55:44.345Z",
+   "lastOk": "2027-01-01T22:10:58.954Z",
    "rating": 0.35,
    "change": 0,
    "judged": 0,
@@ -14265,7 +14273,7 @@
    "right": 0
   }
  ],
- "updated": "2027-01-01T21:55:44.345Z",
+ "updated": "2027-01-01T22:10:58.954Z",
  "rivalsFixed": true,
  "lessons": [
   {
