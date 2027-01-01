@@ -116,7 +116,7 @@ export async function updateReport(state, items = [], { f = fetch, now = Date.no
   } catch (e) { if (now > ko + 3 * 36e5) R.tries = (R.tries || 0) + 1; log(`✗ Match report: ${e.message}`); }
   const next = (M.fixtures || []).find(q => +new Date(q.date) > ko + DAY), stop = Math.min(ko + 4 * DAY, next ? +new Date(next.date) : Infinity), opp = last1(x.opponent), nextOpp = next && last1(next.opponent), T = r => ` ${norm(r.title)} `;
   // Sky's report on the same match comes first: both managers and the man of the match are usually in it.
-  const sky = R.sky && `${SKY}/football/${R.sky.replace('/', '/report/')}`, first = sky && !(sky in R.seen) ? [{ r: { title: `${x.opponent} and ${club.short}`, url: sky, source: 'Sky Sports' } }] : [], text = new Map(items.map(i => [i.url, [i.desc, i.body].filter(Boolean).join('\n')])), shut = new Set();
+  const sky = R.sky && `${SKY}/football/${R.sky.replace('/', '/report/')}`, first = sky && !(sky in R.seen) ? [{ r: { title: `${x.opponent} and ${club.short}`, url: sky, source: 'Sky Sports' } }] : [], text = new Map(items.map(i => [i.url, [i.desc, i.body].filter(Boolean).join('\n')])), shut = new Set(), early = now < ko + 12 * 36e5; // Sky's report can go up late, or go up before the quotes do, so it is looked at again on the first day
   const list = (state.reports || []).filter(r => { const t = +new Date(r.date); return t > ko + fullTime(x) && t < stop && !(r.url in R.seen) && !(sky && /skysports\.com\/football\/.+\/report\//.test(r.url)) && !VIDEO.test(r.url) && !AHEAD.test(r.title) && !['Women and academy', 'Transfer talk', 'Kits'].includes(r.category) && !(nextOpp && nextOpp !== opp && T(r).includes(` ${nextOpp} `) && !T(r).includes(` ${opp} `)); })
     .map(r => ({ r, n: (T(r).includes(` ${opp} `) ? 3 : 0) + (TALK.test(r.title) ? 3 : 0) + (RECORD.test(r.title) ? 2 : 0) + (r.category === 'Matches' ? 1 : 0) + (r.source === club.official ? 1 : 0) })).filter(q => q.n >= 3).sort((a, b) => b.n - a.n || a.r.date.localeCompare(b.r.date));
   const team = [...squad.map(name => ({ name, role: club.short })), { name: club.manager, role: `${club.short} manager` }, ...(sheet?.them ? [...sheet.them.xi, ...sheet.them.subs].map(p => ({ name: p.name, role: x.opponent })) : [])];
@@ -124,13 +124,14 @@ export async function updateReport(state, items = [], { f = fetch, now = Date.no
     if (got >= 8 || Object.keys(R.seen).length >= 60) break;
     try {
       const a = await (shut.has(r.source) ? Promise.reject(new Error('closed to automatic readers')) : readPage(r.url, f)).then(h => { got++; return articleOf(h); }).catch(e => { // some sites only share the text in their feed
-        if (/answered 4|automatically|pay|closed/.test(e.message)) shut.add(r.source); const t = text.get(r.url); if (!t || t.length < 200) throw e; return { paras: t.split(/\n+|(?<=[.!?][”"]?)\s+(?=[“"])/) }; }); a.title = r.title; R.seen[r.url] = 1; if (!norm(a.title + ' ' + a.paras.join(' ')).includes(opp)) continue;
+        if (/answered 4|automatically|pay|closed/.test(e.message)) shut.add(r.source); const t = text.get(r.url); if (!t || t.length < 200) throw e; return { paras: t.split(/\n+|(?<=[.!?][”"]?)\s+(?=[“"])/) }; }); a.title = r.title; if (r.url !== sky || !early) R.seen[r.url] = 1; if (!norm(a.title + ' ' + a.paras.join(' ')).includes(opp)) continue;
       const boss = a.paras.join(' ').match(new RegExp(`(?:${x.opponent.split(' ')[0]}|Tigers)[\\p{L}' ’]{0,20}(?:boss|manager|head coach) (\\p{Lu}[\\p{L}'’-]+ \\p{Lu}[\\p{L}'’-]+)`, 'u'))?.[1]; if (boss && norm(boss) !== norm(club.manager)) R.boss ??= boss;
+      if (r.url === sky && /[“"]/.test(a.paras.join(' '))) R.seen[sky] = 1;
       const people = R.boss ? [...team, { name: R.boss, role: `${x.opponent} manager` }] : team, from = { source: r.source, url: r.url }, q = quotesFrom(a, people).sort((m, n) => n.score - m.score), c = recordsFrom(a, x.opponent).sort((m, n) => n.score - m.score);
       // A few are kept from each story, in case another outlet has the same words. At most two people are shown from one story.
       R.quotes.push(...q.filter((k, i) => q.slice(0, i).filter(z => z.name === k.name).length < 2).slice(0, 6).map(k => ({ ...k, ...from }))); R.records.push(...c.slice(0, 2).map(k => ({ ...k, ...from })));
       log(`  After the match: ${q.length} quotes, ${c.length} records [${r.source}] ${r.title.slice(0, 60)}`);
-    } catch (e) { R.seen[r.url] = 0; log(`  After the match: ${r.source} ${e.message}`); }
+    } catch (e) { if (r.url !== sky || !early) R.seen[r.url] = 0; log(`  After the match: ${r.source} ${e.message}`); }
   }
 }
 // ---- For the app
@@ -145,7 +146,7 @@ export function pickRecords(list, max = 3) { const out = []; for (const p of [..
 let past = null; const history = () => past ??= (() => { try { return JSON.parse(readFileSync(ownFile('public', 'history.json'), 'utf8')); } catch { return { games: [] }; } })();
 export function reportView(state, m, league, H = history()) {
   const R = state.matchday?.reports?.[m.id], now = (league?.results || []).filter(r => r.comp === club.league.name), first = now.at(-1)?.date; if (!R && !now.length) return null;
-  const old = H.games.map(([date, opponent, home, us, them]) => ({ date, opponent, home: !!home, us, them })).filter(g => !first || g.date < first.slice(0, 10)), games = [...old, ...now].sort((a, b) => a.date.localeCompare(b.date));
+  const old = H.games.map(([date, opponent, home, us, them]) => ({ date, opponent, home: !!home, us, them })).filter(g => !first || g.date < first.slice(0, 10)), played = [...old, ...now], games = (m.us != null && m.comp === club.league.name && !played.some(g => ukDay(g.date) === ukDay(m.date)) ? [...played, { date: m.date, opponent: m.opponent, home: m.home, us: m.us, them: m.them }] : played).sort((a, b) => a.date.localeCompare(b.date));
   // With seasons missing, nothing can be said about the time before the last gap.
   const gaps = [...String(H.gaps || '').matchAll(/(\d{4})\/\d\d/g)].map(g => +g[1] + 1), since = (H.from || '2100') + '-08-01', whole = gaps.length ? Math.max(...gaps) + '-08-01' : since;
   const facts = m.comp === club.league.name && m.us != null ? factsOf(m, games, { whole: old.length ? whole : '2100-01-01', since, season: first?.slice(0, 10) || '' }) : [];
