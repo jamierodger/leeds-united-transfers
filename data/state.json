@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T20:10:15.376Z",
+ "updated": "2027-01-01T20:37:00.439Z",
  "reports": [
   {
    "title": "Premier League transfer news: What every club plans to do in 2027 January window",
@@ -8568,6 +8568,18 @@
    "kind": "report",
    "opinion": false,
    "players": []
+  },
+  {
+   "title": "Okafor sends Elland Road wild with early opener against Everton",
+   "url": "https://www.skysports.com/watch/video/13629217/goal-n-okafor-9-leeds-1-0-everton",
+   "source": "Sky Sports",
+   "date": "2027-01-01T20:15:00.000Z",
+   "category": "Matches",
+   "origin": "Sky Sports",
+   "kind": "report",
+   "opinion": false,
+   "players": [],
+   "ai": 1
   }
  ],
  "players": {
@@ -9676,9 +9688,9 @@
    "note": "No RSS feed, so new articles are found through its sitemap. Only this source can confirm a deal",
    "reliability": 1,
    "auto": true,
-   "status": "failed",
-   "error": "Timed out",
-   "lastOk": "2027-01-01T19:05:17.196Z",
+   "status": "ok",
+   "count": 3,
+   "lastOk": "2027-01-01T20:37:00.439Z",
    "rating": 1,
    "change": 0,
    "judged": 0,
@@ -9693,7 +9705,7 @@
    "auto": true,
    "status": "ok",
    "count": 19,
-   "lastOk": "2027-01-01T20:10:15.376Z",
+   "lastOk": "2027-01-01T20:37:00.439Z",
    "rating": 0.85,
    "change": 0,
    "judged": 0,
@@ -9708,7 +9720,7 @@
    "auto": true,
    "status": "ok",
    "count": 15,
-   "lastOk": "2027-01-01T20:10:15.376Z",
+   "lastOk": "2027-01-01T20:37:00.439Z",
    "rating": 0.75,
    "change": 0,
    "judged": 0,
@@ -9723,7 +9735,7 @@
    "auto": true,
    "status": "ok",
    "count": 10,
-   "lastOk": "2027-01-01T20:10:15.376Z",
+   "lastOk": "2027-01-01T20:37:00.439Z",
    "rating": 0.5,
    "change": 0,
    "judged": 0,
@@ -9738,7 +9750,7 @@
    "auto": true,
    "status": "ok",
    "count": 81,
-   "lastOk": "2027-01-01T20:10:15.376Z",
+   "lastOk": "2027-01-01T20:37:00.439Z",
    "rating": 0.2571428571428571,
    "change": -4,
    "judged": 0,
@@ -9756,7 +9768,7 @@
    "auto": true,
    "status": "ok",
    "count": 198,
-   "lastOk": "2027-01-01T20:10:15.376Z",
+   "lastOk": "2027-01-01T20:37:00.439Z",
    "rating": 0.35,
    "change": 0,
    "judged": 0,
@@ -9771,7 +9783,7 @@
    "auto": true,
    "status": "ok",
    "count": 20,
-   "lastOk": "2027-01-01T20:10:15.376Z",
+   "lastOk": "2027-01-01T20:37:00.439Z",
    "rating": 0.9,
    "change": 0,
    "judged": 0,
@@ -9786,7 +9798,7 @@
    "auto": true,
    "status": "ok",
    "count": 5,
-   "lastOk": "2027-01-01T20:10:15.376Z",
+   "lastOk": "2027-01-01T20:37:00.439Z",
    "rating": 0.88,
    "change": 0,
    "judged": 0,
@@ -9801,7 +9813,7 @@
    "auto": true,
    "status": "ok",
    "count": 20,
-   "lastOk": "2027-01-01T20:10:15.376Z",
+   "lastOk": "2027-01-01T20:37:00.439Z",
    "rating": 0.85,
    "change": 0,
    "judged": 0,
@@ -9814,9 +9826,9 @@
    "note": "",
    "reliability": 0.6,
    "auto": true,
-   "status": "failed",
-   "error": "Site answered 403",
-   "lastOk": "2027-01-01T19:05:17.196Z",
+   "status": "ok",
+   "count": 25,
+   "lastOk": "2027-01-01T20:37:00.439Z",
    "rating": 0.6,
    "change": 0,
    "judged": 0,
@@ -9831,7 +9843,7 @@
    "auto": true,
    "status": "ok",
    "count": 100,
-   "lastOk": "2027-01-01T20:10:15.376Z",
+   "lastOk": "2027-01-01T20:37:00.439Z",
    "rating": 0.9,
    "change": 0,
    "judged": 0,
@@ -9846,7 +9858,7 @@
    "auto": true,
    "status": "ok",
    "count": 0,
-   "lastOk": "2027-01-01T20:10:15.376Z",
+   "lastOk": "2027-01-01T20:37:00.439Z",
    "rating": 0.85,
    "change": 0,
    "judged": 0,
@@ -9861,7 +9873,7 @@
    "auto": true,
    "status": "ok",
    "count": 25,
-   "lastOk": "2027-01-01T20:10:15.376Z",
+   "lastOk": "2027-01-01T20:37:00.439Z",
    "rating": 0.9,
    "change": 0,
    "judged": 0,
@@ -9876,7 +9888,7 @@
    "auto": true,
    "status": "ok",
    "count": 10,
-   "lastOk": "2027-01-01T20:10:15.376Z",
+   "lastOk": "2027-01-01T20:37:00.439Z",
    "rating": 0.7,
    "change": 0,
    "judged": 0,
@@ -9891,7 +9903,7 @@
    "auto": true,
    "status": "ok",
    "count": 10,
-   "lastOk": "2027-01-01T20:10:15.376Z",
+   "lastOk": "2027-01-01T20:37:00.439Z",
    "rating": 0.8,
    "change": 0,
    "judged": 0,
@@ -9906,7 +9918,7 @@
    "auto": true,
    "status": "ok",
    "count": 100,
-   "lastOk": "2027-01-01T20:10:15.376Z",
+   "lastOk": "2027-01-01T20:37:00.439Z",
    "rating": 0.55,
    "change": 0,
    "judged": 0,
@@ -9921,7 +9933,7 @@
    "auto": true,
    "status": "ok",
    "count": 50,
-   "lastOk": "2027-01-01T20:10:15.376Z",
+   "lastOk": "2027-01-01T20:37:00.439Z",
    "rating": 0.6,
    "change": 0,
    "judged": 0,
@@ -9936,7 +9948,7 @@
    "auto": true,
    "status": "ok",
    "count": 4,
-   "lastOk": "2027-01-01T20:10:15.376Z",
+   "lastOk": "2027-01-01T20:37:00.439Z",
    "rating": 0.75,
    "change": 0,
    "judged": 0,
@@ -11909,7 +11921,7 @@
     "tbc": false
    }
   ],
-  "fixturesAt": 1798834215376,
+  "fixturesAt": 1798835820439,
   "lastMatch": 1798579942783,
   "next": "2027-01-01T20:00:00.000ZEverton",
   "squad": [
@@ -12394,7 +12406,7 @@
     }
    },
    "2027-01-01-everton": {
-    "at": 1798834215376,
+    "at": 1798835820439,
     "final": false,
     "date": "2027-01-01T20:00:00.000Z",
     "by": [
@@ -13862,7 +13874,7 @@
    "19": "down",
    "20": "down"
   },
-  "at": 1798834215376,
+  "at": 1798835820439,
   "fixtures": [
    {
     "week": 1,
@@ -16647,7 +16659,7 @@
     "date": "2027-01-03T16:30:00.000Z"
    }
   },
-  "oddsAt": 1798834215376,
+  "oddsAt": 1798835820439,
   "played": {
    "ARS_COV": "2026-08-21T19:00:00.000Z",
    "HUL_MUN": "2026-08-22T11:30:00.000Z",
@@ -18570,7 +18582,7 @@
     "r": "L"
    }
   ],
-  "at": 1798834215376
+  "at": 1798835820439
  },
  "rivalsFixed": true,
  "verdicts": [],
@@ -19520,6 +19532,11 @@
    "Ipswich": "UCjNwxJec96lMWgCXjEDhXgQ",
    "Hull": "UC8MRV5E-Bi5qWomGjOF0ZQg"
   },
-  "at": 1798834215376
+  "at": 1798835820439
+ },
+ "passed": {
+  "https://www.leedsunited.com/en/news/kicking-off-2027-how-to-watch-leeds-united-vs-everton": 1798835820439,
+  "https://www.leedsunited.com/en/news/bringing-2026-to-a-close-how-to-watch-hull-city-vs-leeds-united": 1798835820439,
+  "https://www.leedsunited.com/en/news/boxing-day-clash-how-to-watch-aston-villa-vs-leeds-united": 1798835820439
  }
 }
