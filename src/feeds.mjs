@@ -45,6 +45,8 @@ export function robotsAllows(txt, path) {
 }
 const PAGE = 'text/html, application/xhtml+xml, application/xml;q=.9, */*;q=.8';
 const get = (u, f, accept) => f(u, { headers: { 'user-agent': UA, accept: accept || 'application/rss+xml, application/atom+xml, application/xml, text/xml, text/plain;q=.8' }, signal: AbortSignal.timeout(20000) });
+// Some publishers send automatic readers to a paid service. That is a no, so the page is left alone.
+const paid = r => { if (/^tollbit\./.test(r.url ? new URL(r.url).hostname : '')) throw new Error('Site asks automatic readers to pay'); };
 async function checkRobots(u, f) {
   const r = await get(u.origin + '/robots.txt', f).catch(() => null), txt = r?.ok ? await r.text() : '';
   if (txt && !robotsAllows(txt, u.pathname + u.search)) throw new Error('Site asks not to be read automatically');
@@ -62,12 +64,12 @@ export function aiWelcome(txt) {
 }
 export async function readPage(url, f = fetch) {
   await checkRobots(new URL(url), f);
-  const r = await get(url, f, PAGE); if (!r.ok) throw new Error(`Site answered ${r.status}`);
+  const r = await get(url, f, PAGE); paid(r); if (!r.ok) throw new Error(`Site answered ${r.status}`);
   return r.text();
 }
 export async function readFeed(src, f = fetch, { seen = new Set(), now = Date.now() } = {}) {
   const ai = await checkRobots(new URL(src.feed), f);
-  const res = await get(src.feed, f);
+  const res = await get(src.feed, f); paid(res);
   if (!res.ok) throw new Error(`Site answered ${res.status}`);
   const text = await res.text();
   const items = src.type === 'sitemap' ? await readSitemap(text, f, seen, now) : parseFeed(text); for (const i of items) i.ai = ai; return items;

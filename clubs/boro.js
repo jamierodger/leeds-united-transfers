@@ -23,6 +23,7 @@ export default {
   opponents: { Leeds: { news: 'https://www.leedsunited.com/en/news', bbc: 'leeds-united', wiki: 'Leeds United F.C.' }, Wrexham: { bbc: 'wrexham', wiki: 'Wrexham A.F.C.' }, Swansea: { bbc: 'swansea-city', wiki: 'Swansea City A.F.C.' }, Sunderland: { bbc: 'sunderland', wiki: 'Sunderland A.F.C.' } },
   // Headlines already sorted by hand for Leeds, with the names swapped, until Boro has enough of its own.
   lessonsFrom: leeds,
+  injuries: 'injuries.json', // long-term absences, typed by hand in config/boro
   store: 'boro',
   reserved: ['boro', 'middlesbrough', 'middlesbroughfc', 'mfc', 'hellberg', 'kimhellberg', 'stevegibson']
 };

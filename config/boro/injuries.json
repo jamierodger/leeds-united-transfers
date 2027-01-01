@@ -1,0 +1,41 @@
+{
+ "_help": "Long-term absences typed by hand, for when no outlet has repeated them lately. Each one drops off when he is named in a matchday squad, when a newer story says he is back, or after 'days' days.",
+ "players": [
+  {
+   "name": "Rokas Pukštas",
+   "status": "out",
+   "why": "hamstring",
+   "date": "2026-12-31T09:30:00.000Z",
+   "source": "WhoScored",
+   "url": "https://www.whoscored.com/matches/1989263/preview/england-championship-2026-2027-middlesbrough-preston",
+   "days": 60
+  },
+  {
+   "name": "Will Lankshear",
+   "status": "out",
+   "why": "hamstring",
+   "date": "2026-12-31T09:30:00.000Z",
+   "source": "WhoScored",
+   "url": "https://www.whoscored.com/matches/1989263/preview/england-championship-2026-2027-middlesbrough-preston",
+   "days": 14
+  },
+  {
+   "name": "Myles Peart-Harris",
+   "status": "out",
+   "why": "muscle",
+   "date": "2026-12-31T09:30:00.000Z",
+   "source": "WhoScored",
+   "url": "https://www.whoscored.com/matches/1989263/preview/england-championship-2026-2027-middlesbrough-preston",
+   "days": 14
+  },
+  {
+   "name": "Connor Barron",
+   "status": "out",
+   "why": "muscle",
+   "date": "2026-12-31T09:30:00.000Z",
+   "source": "WhoScored",
+   "url": "https://www.whoscored.com/matches/1989263/preview/england-championship-2026-2027-middlesbrough-preston",
+   "days": 14
+  }
+ ]
+}

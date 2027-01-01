@@ -85,6 +85,7 @@ export function updateSquad(state, { page = null, wiki = null, now = Date.now(),
       e.gap ??= now; if (now - e.gap >= 2 * DAY) { if (W.has(k)) change(k, e.name, 'returned', 'here', ['Wikipedia']); else if (!still(k, e)) change(k, e.name, 'left', 'left', ['Wikipedia']); }
     }
   }
+  for (const [n, pos] of Object.entries(squad.positions || {})) if (book[key(n)]) book[key(n)].pos = pos; // corrected by hand where Wikipedia is wrong
   for (const [k, e] of Object.entries(book)) if (e.status === 'left' && now - e.since > 90 * DAY) delete book[k];
   state.moves = state.moves.slice(0, 100); setBook(book); return state;
 }

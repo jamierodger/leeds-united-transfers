@@ -47,8 +47,8 @@ export function sides(teams, squad) {
 }
 export async function updateSheets(state, { f = fetch, now = Date.now(), log = () => {} } = {}) {
   const M = state.matchday; if (!M) return; const S = M.sheets ??= {}, squad = Object.values(state.book).filter(e => e.status === 'here').map(e => e.name);
-  for (const x of [...(M.fixtures || []).slice(0, 1), M.last].filter(Boolean)) {
-    const ko = +new Date(x.date), id = matchId(x), had = S[id]; if (x.tbc || now < ko - EARLY || now > ko + 5 * DAY || had?.final || (had?.tries || 0) > 12) continue;
+  for (const x of [...(M.fixtures || []).slice(0, 1), ...(M.before || [M.last])].filter(Boolean)) {
+    const ko = +new Date(x.date), id = matchId(x), had = S[id]; if (x.tbc || now < ko - EARLY || now > ko + (M.before ? 14 : 5) * DAY || had?.final || (had?.tries || 0) > 12) continue;
     let page = null, sky = null; const day = ukDay(x.date).replace(/-/g, '');
     try {
       M.pages ??= {}; if (RESULTS && !M.pages[day]) Object.assign(M.pages, matchPages(await readPage(RESULTS, f)));
@@ -56,7 +56,7 @@ export async function updateSheets(state, { f = fetch, now = Date.now(), log = (
     } catch (e) { log(`✗ Team sheet (club): ${e.message}`); }
     try {
       // Before kick-off Sky can still show each side's last line-up, so it only counts once the match has started.
-      if (now > ko) { const tag = norm(x.opponent).split(' ').slice(0, 2).join('-'), at = [...(await readPage(`${SKY}/${club.sky}-results`, f)).matchAll(/\/football\/([a-z0-9-]+-vs-[a-z0-9-]+)\/(\d+)/g)].find(m => { const [h, a] = m[1].split('-vs-'), o = x.home ? a : h; return (x.home ? h : a).startsWith(club.sky.split('-')[0]) && (o.startsWith(tag) || o.startsWith(tag.split('-')[0])); }); if (at) sky = parseSkySheet(await readPage(`${SKY}/football/${at[1]}/teams/${at[2]}`, f)); }
+      if (now > ko) { const tag = norm(x.opponent).split(' ').slice(0, 2).join('-'), html = await readPage(SKY + '/' + club.sky + (RESULTS ? '-results' : `-scores-fixtures/${ukDay(x.date).slice(0, 7)}-01`), f), at = [...html.matchAll(/\/football\/([a-z0-9-]+-vs-[a-z0-9-]+)\/(\d+)/g)].find(m => { const [h, a] = m[1].split('-vs-'), o = x.home ? a : h; return (x.home ? h : a).startsWith(club.sky.split('-')[0]) && (o.startsWith(tag) || o.startsWith(tag.split('-')[0])); }); if (!at) log(`  Sky Sports: no page found for ${x.opponent}. Addresses there: ` + [...new Set([...html.matchAll(/href="([^"]*(?:-vs-|middlesbrough)[^"]*)"/g)].map(m => m[1]))].slice(0, 14).join(' ')); else sky = parseSkySheet(await readPage(`${SKY}/football/${at[1]}/teams/${at[2]}`, f)); }
     } catch (e) { log(`✗ Team sheet (Sky): ${e.message}`); }
     const a = page && sides(page, squad), b = sky && sides(sky, squad), got = a || b; if (!got) { S[id] = { ...had, tries: (had?.tries || 0) + (now > ko + fullTime(x) ? 1 : 0) }; log(`  Team sheet: not out yet for ${x.opponent}`); continue; }
     const agree = a && b && sameXi(a.us, b.us); if (a && b && !agree) log(`  Team sheets differ for ${x.opponent}: using the club's`);
