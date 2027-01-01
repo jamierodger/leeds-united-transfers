@@ -1256,6 +1256,634 @@
    "kind": "report",
    "opinion": false,
    "players": []
+  },
+  {
+   "title": "Premier League strikers who may be available for loan as Middlesbrough seek Strelec replacement",
+   "url": "https://www.gazettelive.co.uk/sport/football/transfer-news/premier-league-strikers-who-available-35124284",
+   "source": "Teesside Live",
+   "date": "2026-12-31T17:43:51.000Z",
+   "category": "Transfer talk",
+   "unsure": false,
+   "origin": "Teesside Live",
+   "kind": "report",
+   "opinion": false,
+   "players": []
+  },
+  {
+   "title": "'Driving me mad!' - Bolton boss on Amario Cozier-Duberry's Middlesbrough loan success",
+   "url": "https://www.gazettelive.co.uk/sport/football/football-news/driving-mad-bolton-boss-amario-35122608",
+   "source": "Teesside Live",
+   "date": "2026-12-31T13:16:27.000Z",
+   "category": "Transfer talk",
+   "unsure": false,
+   "origin": "Teesside Live",
+   "kind": "report",
+   "opinion": false,
+   "players": [
+    {
+     "id": "amario-cozier-duberry",
+     "dir": "out",
+     "club": null,
+     "stage": "Interest",
+     "denied": false
+    }
+   ]
+  },
+  {
+   "title": "David Strelec's first words as Middlesbrough transfer exit is officially confirmed",
+   "url": "https://www.gazettelive.co.uk/sport/football/transfer-news/david-strelecs-first-words-middlesbrough-35122274",
+   "source": "Teesside Live",
+   "date": "2026-12-31T12:01:30.000Z",
+   "category": "Transfer talk",
+   "unsure": false,
+   "origin": "Teesside Live",
+   "kind": "report",
+   "opinion": false,
+   "players": [
+    {
+     "id": "david-strelec",
+     "dir": "out",
+     "club": null,
+     "stage": "Interest",
+     "denied": false
+    }
+   ]
+  },
+  {
+   "title": "Middlesbrough's January transfer priority and an added preference for a new signing",
+   "url": "https://www.gazettelive.co.uk/sport/football/transfer-news/middlesbroughs-january-transfer-priority-added-35120742",
+   "source": "Teesside Live",
+   "date": "2026-12-31T08:00:00.000Z",
+   "category": "Transfer talk",
+   "unsure": false,
+   "origin": "Teesside Live",
+   "kind": "report",
+   "opinion": false,
+   "players": []
+  },
+  {
+   "title": "Neto Borges reflects on massive Middlesbrough turnaround in 2026 and names one big motivation",
+   "url": "https://www.gazettelive.co.uk/sport/football/football-news/neto-borges-reflects-massive-middlesbrough-35120619",
+   "source": "Teesside Live",
+   "date": "2026-12-31T06:00:00.000Z",
+   "category": "Matches",
+   "unsure": true,
+   "origin": "Teesside Live",
+   "kind": "report",
+   "opinion": false,
+   "players": []
+  },
+  {
+   "title": "How off-ball movement was key as Middlesbrough targeted one area of the pitch in Bolton win",
+   "url": "https://www.gazettelive.co.uk/sport/football/football-news/how-ball-movement-key-middlesbrough-35118059",
+   "source": "Teesside Live",
+   "date": "2026-12-30T16:38:11.000Z",
+   "category": "Transfer talk",
+   "unsure": false,
+   "origin": "Teesside Live",
+   "kind": "report",
+   "opinion": false,
+   "players": []
+  },
+  {
+   "title": "Middlesbrough USA trio do their chances no harm as key figure attends Bolton win",
+   "url": "https://www.gazettelive.co.uk/sport/football/football-news/middlesbrough-usa-trio-chances-no-35118554",
+   "source": "Teesside Live",
+   "date": "2026-12-30T13:22:28.000Z",
+   "category": "Injuries and team news",
+   "unsure": true,
+   "origin": "Teesside Live",
+   "kind": "report",
+   "opinion": false,
+   "players": []
+  },
+  {
+   "title": "David Strelec Viktoria Plzen transfer agreement and what happens next for Middlesbrough",
+   "url": "https://www.gazettelive.co.uk/sport/football/transfer-news/david-strelec-viktoria-plzen-transfer-35117523",
+   "source": "Teesside Live",
+   "date": "2026-12-30T11:08:04.000Z",
+   "category": "Transfer talk",
+   "unsure": false,
+   "origin": "Teesside Live",
+   "kind": "report",
+   "opinion": false,
+   "players": [
+    {
+     "id": "david-strelec",
+     "dir": "out",
+     "club": "Viktoria Plzen",
+     "stage": "Interest",
+     "denied": false
+    }
+   ]
+  },
+  {
+   "title": "Steven Schumacher's glowing Middlesbrough verdict and Bolton improvement since October thrashing",
+   "url": "https://www.gazettelive.co.uk/sport/football/football-news/steven-schumachers-glowing-middlesbrough-verdict-35116675",
+   "source": "Teesside Live",
+   "date": "2026-12-30T08:00:00.000Z",
+   "category": "Matches",
+   "unsure": true,
+   "origin": "Teesside Live",
+   "kind": "report",
+   "opinion": false,
+   "players": []
+  },
+  {
+   "title": "'I was angry' - Kim Hellberg reveals pre-match warning that was pivotal to Middlesbrough win",
+   "url": "https://www.gazettelive.co.uk/sport/football/football-news/i-angry-kim-hellberg-reveals-35116672",
+   "source": "Teesside Live",
+   "date": "2026-12-30T06:00:00.000Z",
+   "category": "Matches",
+   "unsure": true,
+   "origin": "Teesside Live",
+   "kind": "opinion",
+   "opinion": true,
+   "players": []
+  },
+  {
+   "title": "Callum Brittain substitution explained as Kim Hellberg hails important Middlesbrough win",
+   "url": "https://www.gazettelive.co.uk/sport/football/football-news/callum-brittain-substitution-explained-kim-35116646",
+   "source": "Teesside Live",
+   "date": "2026-12-29T23:14:25.000Z",
+   "category": "Matches",
+   "unsure": true,
+   "origin": "Teesside Live",
+   "kind": "report",
+   "opinion": false,
+   "players": []
+  },
+  {
+   "title": "Middlesbrough player ratings vs Bolton with two 8s for key men involved in almost everything",
+   "url": "https://www.gazettelive.co.uk/sport/football/football-news/middlesbrough-player-ratings-vs-bolton-35116477",
+   "source": "Teesside Live",
+   "date": "2026-12-29T22:21:25.000Z",
+   "category": "Matches",
+   "unsure": false,
+   "origin": "Teesside Live",
+   "kind": "report",
+   "opinion": false,
+   "players": []
+  },
+  {
+   "title": "Middlesbrough 3-2 Bolton RECAP: Conway, Cozier-Duberry and Berhalter goals as year ends with win",
+   "url": "https://www.gazettelive.co.uk/sport/football/football-news/middlesbrough-vs-bolton-live-team-35114201",
+   "source": "Teesside Live",
+   "date": "2026-12-29T21:50:33.000Z",
+   "category": "Matches",
+   "unsure": true,
+   "origin": "Teesside Live",
+   "kind": "report",
+   "opinion": false,
+   "players": []
+  },
+  {
+   "title": "Middlesbrough learn first-half lesson to ensure they top the Championship at the end of 2026",
+   "url": "https://www.gazettelive.co.uk/sport/football/match-reports/middlesbrough-learn-first-half-lesson-35116474",
+   "source": "Teesside Live",
+   "date": "2026-12-29T21:49:52.000Z",
+   "category": "Premier League",
+   "unsure": true,
+   "origin": "Teesside Live",
+   "kind": "report",
+   "opinion": false,
+   "players": []
+  },
+  {
+   "title": "The new life of former Middlesbrough striker - from top goalscorer to hillside cafe owner",
+   "url": "https://www.gazettelive.co.uk/news/teesside-news/new-life-former-middlesbrough-striker-35115008",
+   "source": "Teesside Live",
+   "date": "2026-12-29T16:40:05.000Z",
+   "category": "Fans and community",
+   "unsure": true,
+   "origin": "Teesside Live",
+   "kind": "chat",
+   "opinion": false,
+   "players": []
+  },
+  {
+   "title": "Amario Cozier-Duberry's 'special skills' can be crucial to Middlesbrough's promotion push",
+   "url": "https://www.gazettelive.co.uk/sport/football/transfer-news/amario-cozier-duberrys-special-skills-35113808",
+   "source": "Teesside Live",
+   "date": "2026-12-29T11:46:10.000Z",
+   "category": "Other club news",
+   "unsure": false,
+   "origin": "Teesside Live",
+   "kind": "report",
+   "opinion": false,
+   "players": []
+  },
+  {
+   "title": "Tommy Conway on the key Middlesbrough lesson learnt in defeat and how they'll bounce back",
+   "url": "https://www.gazettelive.co.uk/sport/football/football-news/tommy-conway-key-middlesbrough-lesson-35112436",
+   "source": "Teesside Live",
+   "date": "2026-12-29T06:00:00.000Z",
+   "category": "Players",
+   "unsure": false,
+   "origin": "Teesside Live",
+   "kind": "report",
+   "opinion": false,
+   "players": []
+  },
+  {
+   "title": "Middlesbrough predicted team vs Bolton Wanderers with two changes after Sheffield United loss",
+   "url": "https://www.gazettelive.co.uk/sport/football/football-news/middlesbrough-predicted-team-vs-bolton-35110972",
+   "source": "Teesside Live",
+   "date": "2026-12-28T14:00:00.000Z",
+   "category": "Injuries and team news",
+   "unsure": false,
+   "origin": "Teesside Live",
+   "kind": "report",
+   "opinion": false,
+   "players": []
+  },
+  {
+   "title": "Middlesbrough's impressive attendance figures and what it says about the feeling at Boro",
+   "url": "https://www.gazettelive.co.uk/sport/football/football-news/middlesbroughs-impressive-attendance-figures-what-35110912",
+   "source": "Teesside Live",
+   "date": "2026-12-28T12:05:03.000Z",
+   "category": "Players",
+   "unsure": true,
+   "origin": "Teesside Live",
+   "kind": "report",
+   "opinion": false,
+   "players": []
+  },
+  {
+   "title": "Middlesbrough's January transfer needs, their position of strength and David Strelec sale reality",
+   "url": "https://www.gazettelive.co.uk/sport/football/transfer-news/middlesbroughs-january-transfer-needs-position-35107620",
+   "source": "Teesside Live",
+   "date": "2026-12-28T09:00:00.000Z",
+   "category": "Transfer talk",
+   "unsure": false,
+   "origin": "Teesside Live",
+   "kind": "report",
+   "opinion": false,
+   "players": [
+    {
+     "id": "david-strelec",
+     "dir": "out",
+     "club": null,
+     "stage": "Interest",
+     "denied": false
+    }
+   ]
+  },
+  {
+   "title": "Peart-Harris, McGree and Jones - Middlesbrough injury update ahead of Bolton clash",
+   "url": "https://www.gazettelive.co.uk/sport/football/football-news/peart-harris-mcgree-jones-middlesbrough-35108730",
+   "source": "Teesside Live",
+   "date": "2026-12-28T06:00:00.000Z",
+   "category": "Injuries and team news",
+   "unsure": false,
+   "origin": "Teesside Live",
+   "kind": "report",
+   "opinion": false,
+   "players": []
+  },
+  {
+   "title": "Sheffield United loss highlighted Middlesbrough transfer needs but cannot be solely blamed",
+   "url": "https://www.gazettelive.co.uk/sport/football/transfer-news/sheffield-united-loss-highlighted-middlesbrough-35107667",
+   "source": "Teesside Live",
+   "date": "2026-12-27T14:00:00.000Z",
+   "category": "Transfer talk",
+   "unsure": false,
+   "origin": "Teesside Live",
+   "kind": "report",
+   "opinion": false,
+   "players": []
+  },
+  {
+   "title": "Kim Hellberg explains Middlesbrough team selection and where it went wrong at Sheffield United",
+   "url": "https://www.gazettelive.co.uk/sport/football/football-news/kim-hellberg-explains-middlesbrough-team-35107611",
+   "source": "Teesside Live",
+   "date": "2026-12-27T12:00:00.000Z",
+   "category": "Players",
+   "unsure": true,
+   "origin": "Teesside Live",
+   "kind": "report",
+   "opinion": false,
+   "players": []
+  },
+  {
+   "title": "Chris Wilder's Middlesbrough opinion unchanged as he reveals the key to Sheffield United's win",
+   "url": "https://www.gazettelive.co.uk/sport/football/football-news/chris-wilders-middlesbrough-opinion-unchanged-35107524",
+   "source": "Teesside Live",
+   "date": "2026-12-27T09:29:17.000Z",
+   "category": "Players",
+   "unsure": false,
+   "origin": "Teesside Live",
+   "kind": "report",
+   "opinion": false,
+   "players": []
+  },
+  {
+   "title": "'Absolutely' - Kim Hellberg's telling response on Middlesbrough January transfer need",
+   "url": "https://www.gazettelive.co.uk/sport/football/transfer-news/absolutely-kim-hellbergs-telling-response-35107493",
+   "source": "Teesside Live",
+   "date": "2026-12-27T06:00:00.000Z",
+   "category": "Transfer talk",
+   "unsure": false,
+   "origin": "Teesside Live",
+   "kind": "report",
+   "opinion": false,
+   "players": []
+  },
+  {
+   "title": "‘They may just fall short’: Middlesbrough vs Preston North End predictions",
+   "url": "https://the72.co.uk/2026/12/31/middlesbrough-vs-preston-north-end-predictions/?utm_source=rss&utm_medium=rss&utm_campaign=middlesbrough-vs-preston-north-end-predictions",
+   "source": "The72",
+   "date": "2026-12-31T08:00:00.000Z",
+   "category": "Matches",
+   "unsure": false,
+   "origin": "The72",
+   "kind": "report",
+   "opinion": false,
+   "players": []
+  },
+  {
+   "title": "When David Strelec will leave Middlesbrough as January exit awaits",
+   "url": "https://the72.co.uk/2026/12/30/middlesbrough-david-strelec-exit-january/?utm_source=rss&utm_medium=rss&utm_campaign=middlesbrough-david-strelec-exit-january",
+   "source": "The72",
+   "date": "2026-12-30T13:57:40.000Z",
+   "category": "Transfer talk",
+   "unsure": false,
+   "origin": "The72",
+   "kind": "report",
+   "opinion": false,
+   "players": [
+    {
+     "id": "david-strelec",
+     "dir": "out",
+     "club": "Viktoria Plzen",
+     "stage": "Interest",
+     "denied": false
+    }
+   ]
+  },
+  {
+   "title": "Middlesbrough player a doubt for Bolton Wanderers clash after Sheffield United omission",
+   "url": "https://the72.co.uk/2026/12/28/middlesbrough-riley-mcgree-injury-update-pre-bolton-wanderers/?utm_source=rss&utm_medium=rss&utm_campaign=middlesbrough-riley-mcgree-injury-update-pre-bolton-wanderers",
+   "source": "The72",
+   "date": "2026-12-28T10:46:17.000Z",
+   "category": "Matches",
+   "unsure": true,
+   "origin": "The72",
+   "kind": "report",
+   "opinion": false,
+   "players": []
+  },
+  {
+   "title": "‘They’ll have no fear’: Middlesbrough vs Bolton Wanderers predictions",
+   "url": "https://the72.co.uk/2026/12/28/theyll-have-no-fear-middlesbrough-vs-bolton-wanderers-predictions/?utm_source=rss&utm_medium=rss&utm_campaign=theyll-have-no-fear-middlesbrough-vs-bolton-wanderers-predictions",
+   "source": "The72",
+   "date": "2026-12-28T08:21:48.000Z",
+   "category": "Matches",
+   "unsure": false,
+   "origin": "The72",
+   "kind": "report",
+   "opinion": false,
+   "players": []
+  },
+  {
+   "title": "£6.5m Middlesbrough man poised for January exit after Kim Hellberg’s revelation",
+   "url": "https://the72.co.uk/2026/12/27/middlesbrough-david-strelec-closes-in-on-exit/?utm_source=rss&utm_medium=rss&utm_campaign=middlesbrough-david-strelec-closes-in-on-exit",
+   "source": "The72",
+   "date": "2026-12-27T11:25:31.000Z",
+   "category": "Transfer talk",
+   "unsure": false,
+   "origin": "The72",
+   "kind": "report",
+   "opinion": false,
+   "note": "This is about David Strelec",
+   "players": [
+    {
+     "id": "david-strelec",
+     "dir": "out",
+     "club": "Viktoria Plzen",
+     "stage": "Interest",
+     "denied": false
+    }
+   ]
+  },
+  {
+   "title": "‘Need to be wary’: Sheffield United vs Middlesbrough predictions",
+   "url": "https://the72.co.uk/2026/12/24/sheffield-united-vs-middlesbrough-predictions/?utm_source=rss&utm_medium=rss&utm_campaign=sheffield-united-vs-middlesbrough-predictions",
+   "source": "The72",
+   "date": "2026-12-24T08:47:17.000Z",
+   "category": "Injuries and team news",
+   "unsure": true,
+   "origin": "The72",
+   "kind": "report",
+   "opinion": false,
+   "players": []
+  },
+  {
+   "title": "Middlesbrough, Stoke City and Birmingham City target in talks to join MLS side",
+   "url": "https://the72.co.uk/2026/12/24/middlesbrough-stoke-city-birmingham-city-target-liel-abada-to-join-atlanta-united-charlotte/?utm_source=rss&utm_medium=rss&utm_campaign=middlesbrough-stoke-city-birmingham-city-target-liel-abada-to-join-atlanta-united-charlotte",
+   "source": "The72",
+   "date": "2026-12-24T07:27:28.000Z",
+   "category": "Transfer talk",
+   "unsure": false,
+   "origin": "Tom Bogert",
+   "kind": "report",
+   "opinion": false,
+   "note": "This is about Liel Abada",
+   "players": [
+    {
+     "id": "liel-abada",
+     "dir": "in",
+     "club": "Charlotte",
+     "stage": "Talks",
+     "denied": false
+    }
+   ]
+  },
+  {
+   "title": "Middlesbrough man emerges as injury doubt ahead of Sheffield United trip",
+   "url": "https://the72.co.uk/2026/12/23/middlesbrough-riley-mcgree-injury-update-pre-sheffield-united/?utm_source=rss&utm_medium=rss&utm_campaign=middlesbrough-riley-mcgree-injury-update-pre-sheffield-united",
+   "source": "The72",
+   "date": "2026-12-23T10:25:28.000Z",
+   "category": "Injuries and team news",
+   "unsure": false,
+   "origin": "The72",
+   "kind": "report",
+   "opinion": false,
+   "players": []
+  },
+  {
+   "title": "3 positions Middlesbrough are considering strengthening in January, alongside new midfielder transfer plan",
+   "url": "https://the72.co.uk/2026/12/23/middlesbrough-4-positions-considered-january-signings/?utm_source=rss&utm_medium=rss&utm_campaign=middlesbrough-4-positions-considered-january-signings",
+   "source": "The72",
+   "date": "2026-12-23T09:32:02.000Z",
+   "category": "Transfer talk",
+   "unsure": false,
+   "origin": "Teesside Live",
+   "kind": "report",
+   "opinion": false,
+   "players": []
+  },
+  {
+   "title": "Wolves, Middlesbrough and Stoke City plot January move for 16-goal forward",
+   "url": "https://the72.co.uk/2026/12/21/wolves-middlesbrough-stoke-city-eye-idan-toklomati/?utm_source=rss&utm_medium=rss&utm_campaign=wolves-middlesbrough-stoke-city-eye-idan-toklomati",
+   "source": "The72",
+   "date": "2026-12-21T16:19:54.000Z",
+   "category": "Transfer talk",
+   "unsure": false,
+   "origin": "TEAMtalk",
+   "kind": "report",
+   "opinion": false,
+   "note": "This is about Idan Toklomati",
+   "players": [
+    {
+     "id": "idan-toklomati",
+     "dir": "in",
+     "club": "Charlotte",
+     "stage": "Interest",
+     "denied": false
+    }
+   ]
+  },
+  {
+   "title": "How many fans Middlesbrough are set to bring to Sunderland confirmed",
+   "url": "https://footballleagueworld.co.uk/how-many-tickets-middlesbrough-sold-sunderland-confirmed/",
+   "source": "Football League World",
+   "date": "2026-12-31T13:42:31.000Z",
+   "category": "Players",
+   "unsure": true,
+   "origin": "Football League World",
+   "kind": "report",
+   "opinion": false,
+   "players": []
+  },
+  {
+   "title": "Max Dowman update will alert Middlesbrough, Wolves & Stoke City",
+   "url": "https://footballleagueworld.co.uk/max-dowman-update-will-alert-middlesbrough-wolves-stoke-city/",
+   "source": "Football League World",
+   "date": "2026-12-31T12:46:06.000Z",
+   "category": "Matches",
+   "unsure": true,
+   "origin": "Football League World",
+   "kind": "report",
+   "opinion": false,
+   "players": []
+  },
+  {
+   "title": "Supercomputer predicts all 12 EFL Championship results on New Year’s Day",
+   "url": "https://footballleagueworld.co.uk/supercomputer-predicts-all-efl-championship-results-on-new-years-day/",
+   "source": "Football League World",
+   "date": "2026-12-30T12:09:59.000Z",
+   "category": "Premier League",
+   "unsure": false,
+   "origin": "Football League World",
+   "kind": "opinion",
+   "opinion": true,
+   "players": []
+  },
+  {
+   "title": "2 Middlesbrough priorities revealed ahead of January transfer window",
+   "url": "https://footballleagueworld.co.uk/middlesbrough-priorities-revealed-ahead-of-january-transfer-window/",
+   "source": "Football League World",
+   "date": "2026-12-30T11:47:48.000Z",
+   "category": "Transfer talk",
+   "unsure": false,
+   "origin": "Football League World",
+   "kind": "report",
+   "opinion": false,
+   "players": []
+  },
+  {
+   "title": "West Ham must beat Middlesbrough & Wolves to ‘goal hungry’ star",
+   "url": "https://footballleagueworld.co.uk/west-ham-must-beat-middlesbrough-wolves-to-goal-hungry-star/",
+   "source": "Football League World",
+   "date": "2026-12-29T11:39:55.000Z",
+   "category": "Matches",
+   "unsure": true,
+   "origin": "Football League World",
+   "kind": "report",
+   "opinion": false,
+   "players": []
+  },
+  {
+   "title": "3 David Strelec upgrades Middlesbrough must eye ASAP ft Aston Villa star",
+   "url": "https://footballleagueworld.co.uk/3-david-strelec-upgrades-middlesbrough-must-eye/",
+   "source": "Football League World",
+   "date": "2026-12-29T07:00:18.000Z",
+   "category": "Other club news",
+   "unsure": false,
+   "origin": "Football League World",
+   "kind": "report",
+   "opinion": false,
+   "players": []
+  },
+  {
+   "title": "Top 10 best EFL Championship players aged 22 or below",
+   "url": "https://footballleagueworld.co.uk/top-10-best-efl-championship-players-22-or-below/",
+   "source": "Football League World",
+   "date": "2026-12-29T06:24:26.000Z",
+   "category": "Premier League",
+   "unsure": true,
+   "origin": "Football League World",
+   "kind": "report",
+   "opinion": false,
+   "players": []
+  },
+  {
+   "title": "Supercomputer predicts all 12 EFL Championship results for midweek fixtures",
+   "url": "https://footballleagueworld.co.uk/supercomputer-predicts-all-12-efl-championship-results-for-midweek-fixtures/",
+   "source": "Football League World",
+   "date": "2026-12-28T14:37:54.000Z",
+   "category": "Premier League",
+   "unsure": true,
+   "origin": "Football League World",
+   "kind": "opinion",
+   "opinion": true,
+   "players": []
+  },
+  {
+   "title": "Birmingham City urged to beat Boro & Wolves to ace who had ‘decent record at Celtic’",
+   "url": "https://footballleagueworld.co.uk/birmingham-city-urged-beat-middlesbrough-wolves-liel-abada/",
+   "source": "Football League World",
+   "date": "2026-12-26T09:00:12.000Z",
+   "category": "Matches",
+   "unsure": true,
+   "origin": "Football League World",
+   "kind": "report",
+   "opinion": false,
+   "players": []
+  },
+  {
+   "title": "\"We need to upgrade” - Middlesbrough backed to take transfer action with 16-goal ace",
+   "url": "https://footballleagueworld.co.uk/we-need-to-upgrade-middlesbrough-backed-to-take-transfer-action-with-16-goal-ace/",
+   "source": "Football League World",
+   "date": "2026-12-26T08:30:12.000Z",
+   "category": "Transfer talk",
+   "unsure": false,
+   "origin": "Football League World",
+   "kind": "report",
+   "opinion": false,
+   "note": "This is about Idan Toklomati",
+   "players": [
+    {
+     "id": "idan-toklomati",
+     "dir": "in",
+     "club": "Charlotte",
+     "stage": "Interest",
+     "denied": false
+    }
+   ]
+  },
+  {
+   "title": "Five Clubs Circle Former Celtic Winger Abada",
+   "url": "https://vitalfootball.co.uk/former-celtic-winger-liel-abada-five-clubs/",
+   "source": "Vital Football",
+   "date": "2026-12-23T08:06:00.000Z",
+   "category": "Premier League",
+   "unsure": true,
+   "origin": "Vital Football",
+   "kind": "report",
+   "opinion": false,
+   "players": []
   }
  ],
  "players": {
@@ -1411,7 +2039,8 @@
     "club": "Middlesbrough",
     "apps": 19,
     "goals": 5
-   }
+   },
+   "known": true
   },
   "luke-ayling": {
    "name": "Luke Ayling",
@@ -1724,6 +2353,34 @@
     "apps": 37,
     "goals": 2
    }
+  },
+  "liel-abada": {
+   "name": "Liel Abada",
+   "wiki": "https://en.wikipedia.org/wiki/Liel_Abada",
+   "dob": "2001-10-03",
+   "nat": "Israeli",
+   "pos": "winger, forward",
+   "club": "Charlotte",
+   "parent": null,
+   "stats": {
+    "club": "Charlotte",
+    "apps": 83,
+    "goals": 22
+   }
+  },
+  "idan-toklomati": {
+   "name": "Idan Toklomati",
+   "wiki": "https://en.wikipedia.org/wiki/Idan_Toklomati",
+   "dob": "2004-08-09",
+   "nat": "Israeli",
+   "pos": "forward, winger",
+   "club": "Charlotte",
+   "parent": null,
+   "stats": {
+    "club": "Charlotte",
+    "apps": 62,
+    "goals": 26
+   }
   }
  },
  "lookups": {
@@ -1866,6 +2523,14 @@
   "sebastian tounekti": {
    "at": 1798767279132,
    "id": "sebastian-tounekti"
+  },
+  "liel abada": {
+   "at": 1798769684990,
+   "id": "liel-abada"
+  },
+  "idan toklomati": {
+   "at": 1798769684990,
+   "id": "idan-toklomati"
   }
  },
  "book": {
@@ -2209,7 +2874,7 @@
   "cruz ibeh": {
    "name": "Cruz Ibeh",
    "no": 44,
-   "pos": "MF",
+   "pos": "FW",
    "status": "here",
    "club": null,
    "until": null,
@@ -2286,6 +2951,20 @@
    "first": "2027-01-01T01:34:39.132Z",
    "last": 1797073200000,
    "active": false
+  },
+  "wikimedia-commons": {
+   "name": "Wikimedia Commons",
+   "seen": 6,
+   "days": [
+    "2026-12-31",
+    "2026-12-30",
+    "2026-12-28",
+    "2026-12-27",
+    "2026-12-23"
+   ],
+   "first": "2027-01-01T02:14:44.990Z",
+   "last": 1798704000000,
+   "active": true
   }
  },
  "honesty": {
@@ -2299,6 +2978,18 @@
   },
   "Sport Witness": {
    "n": 3,
+   "bad": 0
+  },
+  "Teesside Live": {
+   "n": 4,
+   "bad": 0
+  },
+  "The72": {
+   "n": 4,
+   "bad": 0
+  },
+  "Football League World": {
+   "n": 1,
    "bad": 0
   }
  },
@@ -2635,7 +3326,7 @@
     "r": "L"
    }
   ],
-  "at": 1798767551759
+  "at": 1798769684990
  },
  "detailsAt": 1798767279132,
  "details": 2,
@@ -8621,7 +9312,7 @@
     "date": "2027-01-01T17:30:00.000Z"
    }
   },
-  "oddsAt": 1798767551759,
+  "oddsAt": 1798769684990,
   "past": {
    "v": 2,
    "done": [
@@ -10318,6 +11009,46 @@
       "why": null
      }
     ]
+   },
+   "boro|https://www.gazettelive.co.uk/sport/football/football-news/peart-harris-mcgree-jones-middlesbrough-35108730": {
+    "at": 1798769684990,
+    "side": "boro",
+    "title": "Peart-Harris, McGree and Jones - Middlesbrough injury update ahead of Bolton clash",
+    "url": "https://www.gazettelive.co.uk/sport/football/football-news/peart-harris-mcgree-jones-middlesbrough-35108730",
+    "source": "Teesside Live",
+    "official": false,
+    "date": "2026-12-28T06:00:00.000Z",
+    "players": []
+   },
+   "boro|https://www.gazettelive.co.uk/sport/football/transfer-news/premier-league-strikers-who-available-35124284": {
+    "at": 1798769684990,
+    "side": "boro",
+    "title": "Premier League strikers who may be available for loan as Middlesbrough seek Strelec replacement",
+    "url": "https://www.gazettelive.co.uk/sport/football/transfer-news/premier-league-strikers-who-available-35124284",
+    "source": "Teesside Live",
+    "official": false,
+    "date": "2026-12-31T17:43:51.000Z",
+    "players": []
+   },
+   "boro|https://www.gazettelive.co.uk/sport/football/football-news/i-angry-kim-hellberg-reveals-35116672": {
+    "at": 1798769684990,
+    "side": "boro",
+    "title": "'I was angry' - Kim Hellberg reveals pre-match warning that was pivotal to Middlesbrough win",
+    "url": "https://www.gazettelive.co.uk/sport/football/football-news/i-angry-kim-hellberg-reveals-35116672",
+    "source": "Teesside Live",
+    "official": false,
+    "date": "2026-12-30T06:00:00.000Z",
+    "players": []
+   },
+   "boro|https://www.gazettelive.co.uk/sport/football/football-news/middlesbrough-predicted-team-vs-bolton-35110972": {
+    "at": 1798769684990,
+    "side": "boro",
+    "title": "Middlesbrough predicted team vs Bolton Wanderers with two changes after Sheffield United loss",
+    "url": "https://www.gazettelive.co.uk/sport/football/football-news/middlesbrough-predicted-team-vs-bolton-35110972",
+    "source": "Teesside Live",
+    "official": false,
+    "date": "2026-12-28T14:00:00.000Z",
+    "players": []
    }
   },
   "rules": 12,
@@ -10515,7 +11246,7 @@
     "tbc": true
    }
   ],
-  "fixturesAt": 1798767551759,
+  "fixturesAt": 1798769684990,
   "lastMatch": null,
   "next": "2027-01-01T15:00:00.000ZPreston North End",
   "squad": [
@@ -10551,10 +11282,42 @@
   "squadOf": "Preston North End",
   "sheets": {
    "2026-12-29-bolton-wanderers": {
-    "tries": 3
+    "tries": 4
+   },
+   "2026-12-26-sheffield-united": {
+    "tries": 1
+   },
+   "2026-12-19-portsmouth": {
+    "tries": 1
    }
   },
-  "pages": {}
+  "pages": {},
+  "before": [
+   {
+    "opponent": "Bolton Wanderers",
+    "home": true,
+    "venue": "Riverside Stadium",
+    "comp": "Championship",
+    "date": "2026-12-29T19:45:00.000Z",
+    "tbc": false
+   },
+   {
+    "opponent": "Sheffield United",
+    "home": false,
+    "venue": "",
+    "comp": "Championship",
+    "date": "2026-12-26T12:30:00.000Z",
+    "tbc": false
+   },
+   {
+    "opponent": "Portsmouth",
+    "home": true,
+    "venue": "Riverside Stadium",
+    "comp": "Championship",
+    "date": "2026-12-19T15:00:00.000Z",
+    "tbc": false
+   }
+  ]
  },
  "videos": {
   "matches": {
@@ -10645,7 +11408,7 @@
    "auto": true,
    "status": "ok",
    "count": 24,
-   "lastOk": "2027-01-01T01:39:11.759Z",
+   "lastOk": "2027-01-01T02:14:44.990Z",
    "rating": 0.9,
    "change": 0,
    "judged": 0,
@@ -10660,7 +11423,7 @@
    "auto": true,
    "status": "ok",
    "count": 50,
-   "lastOk": "2027-01-01T01:39:11.759Z",
+   "lastOk": "2027-01-01T02:14:44.990Z",
    "rating": 0.8,
    "change": 0,
    "judged": 0,
@@ -10675,7 +11438,7 @@
    "auto": true,
    "status": "ok",
    "count": 20,
-   "lastOk": "2027-01-01T01:39:11.759Z",
+   "lastOk": "2027-01-01T02:14:44.990Z",
    "rating": 0.85,
    "change": 0,
    "judged": 0,
@@ -10690,7 +11453,7 @@
    "auto": true,
    "status": "ok",
    "count": 0,
-   "lastOk": "2027-01-01T01:39:11.759Z",
+   "lastOk": "2027-01-01T02:14:44.990Z",
    "rating": 0.8,
    "change": 0,
    "judged": 0,
@@ -10705,7 +11468,7 @@
    "auto": true,
    "status": "ok",
    "count": 10,
-   "lastOk": "2027-01-01T01:39:11.759Z",
+   "lastOk": "2027-01-01T02:14:44.990Z",
    "rating": 0.5,
    "change": 0,
    "judged": 0,
@@ -10720,7 +11483,7 @@
    "auto": true,
    "status": "ok",
    "count": 157,
-   "lastOk": "2027-01-01T01:39:11.759Z",
+   "lastOk": "2027-01-01T02:14:44.990Z",
    "rating": 0.35,
    "change": 0,
    "judged": 0,
@@ -10735,7 +11498,7 @@
    "auto": true,
    "status": "ok",
    "count": 50,
-   "lastOk": "2027-01-01T01:39:11.759Z",
+   "lastOk": "2027-01-01T02:14:44.990Z",
    "rating": 0.6,
    "change": 0,
    "judged": 0,
@@ -10750,7 +11513,7 @@
    "auto": true,
    "status": "ok",
    "count": 100,
-   "lastOk": "2027-01-01T01:39:11.759Z",
+   "lastOk": "2027-01-01T02:14:44.990Z",
    "rating": 0.55,
    "change": 0,
    "judged": 0,
@@ -10765,7 +11528,7 @@
    "auto": true,
    "status": "ok",
    "count": 21,
-   "lastOk": "2027-01-01T01:39:11.759Z",
+   "lastOk": "2027-01-01T02:14:44.990Z",
    "rating": 0.9,
    "change": 0,
    "judged": 0,
@@ -10780,7 +11543,7 @@
    "auto": true,
    "status": "ok",
    "count": 10,
-   "lastOk": "2027-01-01T01:39:11.759Z",
+   "lastOk": "2027-01-01T02:14:44.990Z",
    "rating": 0.8,
    "change": 0,
    "judged": 0,
@@ -10795,7 +11558,7 @@
    "auto": true,
    "status": "ok",
    "count": 0,
-   "lastOk": "2027-01-01T01:39:11.759Z",
+   "lastOk": "2027-01-01T02:14:44.990Z",
    "rating": 0.75,
    "change": 0,
    "judged": 0,
@@ -10804,11 +11567,194 @@
   {
    "id": "teesside-live",
    "name": "Teesside Live",
-   "reliability": 0.8,
    "site": "https://www.gazettelive.co.uk/all-about/middlesbrough-fc",
-   "note": "The main local paper. It does not allow free automatic reading, so it is scored when others credit it",
-   "auto": false,
+   "note": "The main local paper. Craig Johns",
+   "reliability": 0.8,
+   "auto": true,
+   "status": "ok",
+   "count": 25,
+   "lastOk": "2027-01-01T02:14:44.990Z",
    "rating": 0.8,
+   "change": 0,
+   "judged": 0,
+   "right": 0
+  },
+  {
+   "id": "chronicle-live",
+   "name": "Chronicle Live",
+   "site": "https://www.chroniclelive.co.uk/all-about/middlesbrough-fc",
+   "note": "",
+   "reliability": 0.6,
+   "auto": true,
+   "status": "ok",
+   "count": 0,
+   "lastOk": "2027-01-01T02:14:44.990Z",
+   "rating": 0.6,
+   "change": 0,
+   "judged": 0,
+   "right": 0
+  },
+  {
+   "id": "sky",
+   "name": "Sky Sports",
+   "site": "https://www.skysports.com/middlesbrough",
+   "note": "",
+   "reliability": 0.85,
+   "auto": true,
+   "status": "failed",
+   "error": "Site answered 404",
+   "lastOk": null,
+   "rating": 0.85,
+   "change": 0,
+   "judged": 0,
+   "right": 0
+  },
+  {
+   "id": "the72",
+   "name": "The72",
+   "site": "https://the72.co.uk/tag/middlesbrough/",
+   "note": "EFL news and transfer talk",
+   "reliability": 0.45,
+   "auto": true,
+   "status": "ok",
+   "count": 10,
+   "lastOk": "2027-01-01T02:14:44.990Z",
+   "rating": 0.45,
+   "change": 0,
+   "judged": 0,
+   "right": 0
+  },
+  {
+   "id": "flw",
+   "name": "Football League World",
+   "site": "https://footballleagueworld.co.uk/tag/middlesbrough/",
+   "note": "EFL news, with a Boro fan pundit",
+   "reliability": 0.4,
+   "auto": true,
+   "status": "ok",
+   "count": 10,
+   "lastOk": "2027-01-01T02:14:44.990Z",
+   "rating": 0.4,
+   "change": 0,
+   "judged": 0,
+   "right": 0
+  },
+  {
+   "id": "teamtalk",
+   "name": "TEAMtalk",
+   "site": "https://www.teamtalk.com/middlesbrough",
+   "note": "",
+   "reliability": 0.45,
+   "auto": true,
+   "status": "failed",
+   "error": "Site answered 410",
+   "lastOk": null,
+   "rating": 0.45,
+   "change": 0,
+   "judged": 0,
+   "right": 0
+  },
+  {
+   "id": "hartlepool-mail",
+   "name": "Hartlepool Mail",
+   "site": "https://www.hartlepoolmail.co.uk/sport/football",
+   "note": "",
+   "reliability": 0.6,
+   "auto": true,
+   "status": "ok",
+   "count": 0,
+   "lastOk": "2027-01-01T02:14:44.990Z",
+   "rating": 0.6,
+   "change": 0,
+   "judged": 0,
+   "right": 0
+  },
+  {
+   "id": "athletic",
+   "name": "The Athletic",
+   "site": "https://www.nytimes.com/athletic/football/championship/",
+   "note": "Paywalled, so only headlines are read",
+   "reliability": 0.9,
+   "auto": true,
+   "status": "failed",
+   "error": "Site answered 404",
+   "lastOk": null,
+   "rating": 0.9,
+   "change": 0,
+   "judged": 0,
+   "right": 0
+  },
+  {
+   "id": "independent",
+   "name": "The Independent",
+   "site": "https://www.independent.co.uk/topic/middlesbrough",
+   "note": "",
+   "reliability": 0.65,
+   "auto": true,
+   "status": "ok",
+   "count": 1,
+   "lastOk": "2027-01-01T02:14:44.990Z",
+   "rating": 0.65,
+   "change": 0,
+   "judged": 0,
+   "right": 0
+  },
+  {
+   "id": "telegraph",
+   "name": "The Telegraph",
+   "site": "https://www.telegraph.co.uk/middlesbrough-fc/",
+   "note": "",
+   "reliability": 0.8,
+   "auto": true,
+   "status": "failed",
+   "error": "Site answered 403",
+   "lastOk": null,
+   "rating": 0.8,
+   "change": 0,
+   "judged": 0,
+   "right": 0
+  },
+  {
+   "id": "vital",
+   "name": "Vital Football",
+   "site": "https://vitalfootball.co.uk",
+   "note": "",
+   "reliability": 0.35,
+   "auto": true,
+   "status": "ok",
+   "count": 10,
+   "lastOk": "2027-01-01T02:14:44.990Z",
+   "rating": 0.35,
+   "change": 0,
+   "judged": 0,
+   "right": 0
+  },
+  {
+   "id": "boro-breakdown",
+   "name": "The Boro Breakdown",
+   "site": "https://theborobreakdown.com",
+   "note": "Fan media",
+   "reliability": 0.6,
+   "auto": true,
+   "status": "failed",
+   "error": "Site answered 404",
+   "lastOk": null,
+   "rating": 0.6,
+   "change": 0,
+   "judged": 0,
+   "right": 0
+  },
+  {
+   "id": "fmttm",
+   "name": "Fly Me To The Moon",
+   "site": "https://fmttm.co.uk",
+   "note": "Long-running Boro fanzine",
+   "reliability": 0.5,
+   "auto": true,
+   "status": "failed",
+   "error": "fetch failed",
+   "lastOk": null,
+   "rating": 0.5,
    "change": 0,
    "judged": 0,
    "right": 0
@@ -10824,8 +11770,19 @@
    "change": 0,
    "judged": 0,
    "right": 0
+  },
+  {
+   "id": "wikimedia-commons",
+   "name": "Wikimedia Commons",
+   "found": true,
+   "seen": 6,
+   "auto": false,
+   "rating": 0.25,
+   "change": 0,
+   "judged": 0,
+   "right": 0
   }
  ],
- "updated": "2027-01-01T01:39:11.759Z",
+ "updated": "2027-01-01T02:14:44.990Z",
  "rivalsFixed": true
 }
