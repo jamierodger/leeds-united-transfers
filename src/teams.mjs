@@ -4,7 +4,7 @@ import { readPage, clean } from './feeds.mjs';
 import { norm } from './extract.mjs';
 import { matchId, ukDay } from './details.mjs';
 import { club } from './club.mjs';
-const MIN = 6e4, DAY = 864e5, SITE = club.site, RESULTS = SITE + club.pages.results, SKY = 'https://www.skysports.com';
+const MIN = 6e4, DAY = 864e5, SITE = club.site, RESULTS = club.pages.results && SITE + club.pages.results, SKY = 'https://www.skysports.com';
 export const EARLY = 80 * MIN; // sheets come out 75 minutes before kick-off
 const fullTime = x => (/cup/i.test(x.comp) ? 170 : 120) * MIN; // cup ties can go to extra time and penalties
 const good = t => t && t.xi.length === 11 && t.subs.length > 2 && t.subs.length < 16;
@@ -51,7 +51,7 @@ export async function updateSheets(state, { f = fetch, now = Date.now(), log = (
     const ko = +new Date(x.date), id = matchId(x), had = S[id]; if (x.tbc || now < ko - EARLY || now > ko + 5 * DAY || had?.final || (had?.tries || 0) > 12) continue;
     let page = null, sky = null; const day = ukDay(x.date).replace(/-/g, '');
     try {
-      M.pages ??= {}; if (!M.pages[day]) Object.assign(M.pages, matchPages(await readPage(RESULTS, f)));
+      M.pages ??= {}; if (RESULTS && !M.pages[day]) Object.assign(M.pages, matchPages(await readPage(RESULTS, f)));
       if (M.pages[day]) page = parseClubSheet(await readPage(SITE + M.pages[day], f));
     } catch (e) { log(`✗ Team sheet (club): ${e.message}`); }
     try {

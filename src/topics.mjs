@@ -1,6 +1,6 @@
 // Decides what a story is about. Clear signs are used first. Anything unclear goes to a small model that learns from
 // config/lessons.json (headlines marked by hand), from the owner's corrections, and from stories where the rules and the AI reader agreed.
-import { club, US, BOSS, GROUND, low, rx, config } from './club.mjs';
+import { club, US, BOSS, GROUND, low, rx, lessonsOf } from './club.mjs';
 import { squad, clubNames, namesIn, inSquad, isTransferStory, namesClub, isRoundup } from './extract.mjs';
 export const TOPICS = ['Transfer talk', 'Matches', 'Injuries and team news', 'Players', 'Manager and staff', 'Kits', 'Stadium', 'Ownership and money', 'Women and academy', 'Fans and community', 'Premier League', 'Other club news'];
 const plain = s => String(s || '').normalize('NFD').replace(/\p{M}/gu, '').toLowerCase().replace(/[’‘]/g, "'");
@@ -42,7 +42,7 @@ export function guess(model, item, may = () => true) {
   const ws = [...words(item)].filter(w => model.all.has(w)), K = 6, score = Object.keys(model.docs).filter(may).map(t => { let s = Math.log((model.docs[t] + 4) / model.n); for (const w of ws) { const base = (model.all.get(w) + 0.5) / (model.n + 1); s += Math.log(((model.count[t].get(w) || 0) + K * base) / (model.docs[t] + K) / base) * (w.includes('_') ? 0.6 : 1); } return [t, s]; }).sort((a, b) => b[1] - a[1]);
   return { topic: score[0]?.[0], margin: score.length > 1 ? score[0][1] - score[1][1] : 0, known: ws.length };
 }
-const seed = config('lessons.json').topics;
+const seed = lessonsOf();
 export const lessonFor = title => lessons.find(l => l.title === title)?.topic ?? null;
 export const lessons = Object.entries(seed).flatMap(([topic, a]) => a.map(title => ({ title, topic })));
 let model = train(lessons), exact = new Map();

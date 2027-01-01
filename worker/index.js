@@ -6,7 +6,7 @@ import { owner, lessons } from './owner.js';
 import { feedback } from './feedback.js';
 import { alerts, check } from './alerts.js';
 import { leaving, farewell } from './moved.js';
-import { file } from './clubs.js';
+import { clubFrom, file } from './clubs.js';
 export { Votes } from './votes.js';
 export { League } from './league.js';
 export { Alerts } from './alerts.js';
@@ -46,8 +46,9 @@ export default {
   async fetch(req, env) {
     if (leaving(req)) return farewell();
     const path = new URL(req.url).pathname;
-    if (path.startsWith('/votes/')) return vote(req, env).catch(e => { console.log('Votes: ' + e.message); return Response.json({ error: 'Voting is not working right now' }, { status: 503 }); });
-    if (path.startsWith('/league/')) return league(req, env).catch(e => { console.log('League: ' + e.message); return Response.json({ error: 'The league is not working right now' }, { status: 503 }); });
+    const at = clubFrom(req);
+    if (at.path.startsWith('/votes/')) return vote(at.req, env, Date.now(), at.club).catch(e => { console.log('Votes: ' + e.message); return Response.json({ error: 'Voting is not working right now' }, { status: 503 }); });
+    if (at.path.startsWith('/league/')) return league(at.req, env, Date.now(), at.club).catch(e => { console.log('League: ' + e.message); return Response.json({ error: 'The league is not working right now' }, { status: 503 }); });
     if (path.startsWith('/alerts/')) return alerts(req, env).catch(e => { console.log('Alerts: ' + e.message); return Response.json({ error: 'Alerts are not working right now' }, { status: 503 }); });
     if (path.startsWith('/feedback/')) return feedback(req, env).catch(e => { console.log('Feedback: ' + e.message); return Response.json({ error: 'Feedback is not working right now' }, { status: 503 }); });
     if (path.startsWith('/owner/')) return owner(req, env).catch(e => { console.log('Owner: ' + e.message); return Response.json({ error: 'The owner page is not working right now' }, { status: 503 }); });

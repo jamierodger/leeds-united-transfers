@@ -39,7 +39,8 @@ export const isContract = r => CONTRACT.test(r.title) || /-contract(?:-|$|\/)/.t
 const CLUB = rx()`${whole(club.strict)}`, NOISE = /^watch .{0,90}\b(?:free|live streams?|tv channels?)\b|\blive streams?\b|\bhow to watch\b|\bcan i watch\b|\b(?:free bets?|betting (?:tips|offers?)|bet builder|promo code|sign-up offer)\b/i;
 export const isNoise = item => NOISE.test(item.title);
 // leedsOnly, or clubOnly: every story in the feed is about the club.
-export const aboutClub = (item, src) => !isNoise(item) && (src.clubOnly || src.leedsOnly || (src.topic ? ABOUT.test(item.title) : src.strict ? CLUB.test(item.title) || CLUB.test(item.desc) : ABOUT.test(item.title) || ABOUT.test(item.desc) || item.tags.some(t => ABOUT.test(t))));
+const NOT_US = club.notUs ? new RegExp(club.notUs) : null, other = item => !!NOT_US && NOT_US.test(item.title) && !item.title.includes(club.us[0]); // another club with the same nickname
+export const aboutClub = (item, src) => !isNoise(item) && !other(item) && (src.clubOnly || src.leedsOnly || (src.topic ? ABOUT.test(item.title) : src.strict ? CLUB.test(item.title) || CLUB.test(item.desc) : ABOUT.test(item.title) || ABOUT.test(item.desc) || item.tags.some(t => ABOUT.test(t))));
 const CALLED = rx()`\b${NICKWORD}\b|\b${BOSS}\b`;
 export const namesClub = item => ABOUT.test(item.title) || CALLED.test(item.title) || squad.players.some(p => has(norm(item.title), surname(p)));
 

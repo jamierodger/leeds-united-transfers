@@ -11,6 +11,12 @@ export const low = s => s.toLowerCase(), whole = list => list.map(w => `\\b${w}\
 export const rx = (flags = '') => (text, ...words) => new RegExp(String.raw(text, ...words), flags);
 const NAME = rx('i')`^${club.name}`, SHORT = rx('i')`^${US}`, LEAGUE = rx('i')`${club.league.name}`;
 export const isUs = name => NAME.test(name || ''), looksUs = name => SHORT.test(name || ''), inLeague = comp => LEAGUE.test(comp || '');
+// Another club's hand-sorted headlines, with its names changed to ours.
+export function lessonsOf() {
+  const from = club.lessonsFrom; if (!from) return config('lessons.json').topics;
+  const swaps = [[from.name, club.name], [from.ground, club.ground], ...from.us.map(w => [w, club.us[0]]), [from.nickWord, club.nickWord], [from.manager.split(' ')[0], FIRST], [from.manager.split(' ').slice(1).join(' '), BOSS]];
+  return Object.fromEntries(Object.entries(shared('lessons.json').topics).map(([t, a]) => [t, a.map(x => swaps.reduce((s, [p, q]) => s.replace(new RegExp(`\\b${p}\\b`, 'g'), q), x))]));
+}
 // Files: a club's own come from its folder. Facts that are the same for everyone, such as window dates, sit at the top of config/.
 export const ownFile = (dir, name) => new URL(`../${dir}/${club.folder}${name}`, import.meta.url);
 export const config = name => JSON.parse(readFileSync(ownFile('config', name), 'utf8')), shared = name => JSON.parse(readFileSync(new URL('../config/' + name, import.meta.url), 'utf8'));

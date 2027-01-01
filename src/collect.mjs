@@ -1,4 +1,4 @@
-import { readFile, writeFile, rename } from 'node:fs/promises';
+import { readFile, writeFile, rename, mkdir } from 'node:fs/promises';
 import { pathToFileURL } from 'node:url';
 import { readFeed, readPage, findFeed } from './feeds.mjs';
 import { sources, squad, norm, slug, aboutClub, isNoise, isOpinion, clubFor, inSquad, squadFrom, bookEntry, isRoundup, mayStay } from './extract.mjs';
@@ -19,9 +19,9 @@ import { secondRead, applyCorrections, applyLessons } from './reader.mjs';
 import { learnResults, noteHeadline, useHonesty, spotOutlets, useFoundOutlets, sourceNotes } from './learn.mjs';
 import { updateSocials } from './socials.mjs';
 import { updateVideos, videosView } from './videos.mjs';
-import { ownFile, looksUs } from './club.mjs';
+import { club, ownFile, looksUs } from './club.mjs';
 const STATE = ownFile('data', 'state.json'), OUT = ownFile('public', 'data.json'), DAY = 864e5;
-const save = async (u, d) => { const t = new URL(u.href + '.tmp'); await writeFile(t, JSON.stringify(d, null, 1)); await rename(t, u); };
+const save = async (u, d) => { const t = new URL(u.href + '.tmp'); await mkdir(new URL('.', u), { recursive: true }); await writeFile(t, JSON.stringify(d, null, 1)); await rename(t, u); };
 
 // Teams we play within a week of a story.
 export function rivalsAt(state, date) {
@@ -44,7 +44,7 @@ export async function run(state, { f = fetch, now = Date.now(), log = console.lo
     } catch (e) { log('  lookup failed:', name, e.message); if (/429|503|maxlag/.test(e.message)) budget = 0; return undefined; } // undefined = try again next run
   };
   let page = null, wikiSquad = null;
-  try {
+  if (squad.page) try {
     const names = squadFrom(await readPage(squad.page, f));
     if (names.length < 18) throw new Error(`only ${names.length} players found`); // page changed or half loaded
     page = names; log(`✓ Official squad: ${names.length} players`);
@@ -127,8 +127,10 @@ export async function run(state, { f = fetch, now = Date.now(), log = console.lo
   for (const e of Object.values(state.book)) if (e.status !== 'left') e.id = state.lookups[key(e.name)]?.id || e.id;
   // A few lines of each story for the AI summary, only from sites that allow AI. Held in memory, never saved.
   for (const { items } of results) for (const i of items || []) if (i.ai) gist.set(i.url, (i.body || i.desc).slice(0, 700));
+  // A club whose own fixture page cannot be read takes its fixtures from the league's list, so that has to come first.
+  const league = () => updateLeague(state, { f, now, log }).catch(e => log('✗ League: ' + e.message)), first = !club.pages.fixtures; if (first) await league();
   await updateMatchday(state, results.flatMap(r => (r.items || []).map(i => ({ ...i, source: r.s.name }))), { f, now, log });
-  await updateLeague(state, { f, now, log }).catch(e => log('✗ League: ' + e.message));
+  if (!first) await league();
   await updateSheets(state, { f, now, log }).catch(e => log('✗ Team sheets: ' + e.message));
   await updateVideos(state, leagueView(state, now)?.results || [], { items: results.flatMap(r => r.items || []), f, now, log }).catch(e => log('✗ Videos: ' + e.message));
   await updateDetails(state, { f, now, log }).catch(e => log('✗ Match details: ' + e.message));
