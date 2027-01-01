@@ -4397,7 +4397,7 @@
     "r": "L"
    }
   ],
-  "at": 1798841458954
+  "at": 1798844368720
  },
  "detailsAt": 1798839640012,
  "details": 2,
@@ -5682,7 +5682,7 @@
    "23": "down",
    "24": "down"
   },
-  "at": 1798841458954,
+  "at": 1798844368720,
   "played": {
    "WOL_BLB": "2026-08-14T19:00:00.000Z",
    "BOL_PNE": "2026-08-15T11:30:00.000Z",
@@ -10431,7 +10431,7 @@
     "date": "2027-01-01T17:30:00.000Z"
    }
   },
-  "oddsAt": 1798841458954,
+  "oddsAt": 1798844368720,
   "past": {
    "v": 2,
    "done": [
@@ -12368,7 +12368,7 @@
     "tbc": true
    }
   ],
-  "fixturesAt": 1798841458954,
+  "fixturesAt": 1798844368720,
   "lastMatch": 1798827037908,
   "next": "2027-01-09T12:15:00.000ZSunderland",
   "squad": [
@@ -13221,24 +13221,24 @@
     },
     "quotes": [
      {
-      "name": "Preston's Graham Alexander",
-      "role": null,
+      "name": "Graham Alexander",
+      "role": "Preston North End",
       "text": "It's disappointing because it's a big defeat after a massive victory just a few days ago.",
       "score": 2.5999999999999996,
       "source": "Sky Sports",
       "url": "https://www.skysports.com/football/middlesbrough-vs-preston-north-end/report/7446249937764883232"
      },
      {
-      "name": "Preston's Graham Alexander",
-      "role": null,
+      "name": "Graham Alexander",
+      "role": "Preston North End",
       "text": "They've got the quality to score goals, which they have been doing all season.",
       "score": 2.4000000000000004,
       "source": "Sky Sports",
       "url": "https://www.skysports.com/football/middlesbrough-vs-preston-north-end/report/7446249937764883232"
      },
      {
-      "name": "Middlesbrough's Kim Hellberg",
-      "role": null,
+      "name": "Kim Hellberg",
+      "role": "Boro manager",
       "text": "The energy in the stadium and the quality of the players, I think it's a massive day for everyone at the football club.",
       "score": 2,
       "source": "Sky Sports",
@@ -13275,12 +13275,6 @@
       "score": 3,
       "source": "Sky Sports",
       "url": "https://www.skysports.com/football/middlesbrough-vs-preston-north-end/report/7446249937764883232"
-     },
-     {
-      "text": "August Priske equalised in the 57th minute with his 11th goal of the season as the match swung the hosts way after the break.",
-      "score": 3,
-      "source": "The Guardian",
-      "url": "https://www.theguardian.com/football/2027/jan/01/championship-roundup-millwall-wolves-middlesbrough-southampton-west-ham"
      },
      {
       "text": "Berhalter’s corner was touched into the path of Byram, who claimed his first goal since moving to Teesside in the summer as he prodded home from inside the six-yard box.",
@@ -13882,7 +13876,7 @@
    }
   ],
   "key": true,
-  "at": 1798841458954
+  "at": 1798844368720
  },
  "tv": {
   "list": [
@@ -13946,7 +13940,7 @@
    "auto": true,
    "status": "ok",
    "count": 0,
-   "lastOk": "2027-01-01T22:10:58.954Z",
+   "lastOk": "2027-01-01T22:59:28.720Z",
    "rating": 1,
    "change": 0,
    "judged": 0,
@@ -13961,7 +13955,7 @@
    "auto": true,
    "status": "ok",
    "count": 200,
-   "lastOk": "2027-01-01T22:10:58.954Z",
+   "lastOk": "2027-01-01T22:59:28.720Z",
    "rating": 0.9,
    "change": 0,
    "judged": 0,
@@ -13976,7 +13970,7 @@
    "auto": true,
    "status": "ok",
    "count": 0,
-   "lastOk": "2027-01-01T22:10:58.954Z",
+   "lastOk": "2027-01-01T22:59:28.720Z",
    "rating": 0.85,
    "change": 0,
    "judged": 0,
@@ -13991,7 +13985,7 @@
    "auto": true,
    "status": "ok",
    "count": 25,
-   "lastOk": "2027-01-01T22:10:58.954Z",
+   "lastOk": "2027-01-01T22:59:28.720Z",
    "rating": 0.9,
    "change": 0,
    "judged": 0,
@@ -14006,7 +14000,7 @@
    "auto": true,
    "status": "ok",
    "count": 50,
-   "lastOk": "2027-01-01T22:10:58.954Z",
+   "lastOk": "2027-01-01T22:59:28.720Z",
    "rating": 0.8,
    "change": 0,
    "judged": 0,
@@ -14021,7 +14015,7 @@
    "auto": true,
    "status": "ok",
    "count": 20,
-   "lastOk": "2027-01-01T22:10:58.954Z",
+   "lastOk": "2027-01-01T22:59:28.720Z",
    "rating": 0.85,
    "change": 0,
    "judged": 0,
@@ -14036,7 +14030,7 @@
    "auto": true,
    "status": "ok",
    "count": 10,
-   "lastOk": "2027-01-01T22:10:58.954Z",
+   "lastOk": "2027-01-01T22:59:28.720Z",
    "rating": 0.5,
    "change": 0,
    "judged": 0,
@@ -14051,7 +14045,7 @@
    "auto": true,
    "status": "ok",
    "count": 200,
-   "lastOk": "2027-01-01T22:10:58.954Z",
+   "lastOk": "2027-01-01T22:59:28.720Z",
    "rating": 0.35,
    "change": 0,
    "judged": 0,
@@ -14066,7 +14060,7 @@
    "auto": true,
    "status": "ok",
    "count": 50,
-   "lastOk": "2027-01-01T22:10:58.954Z",
+   "lastOk": "2027-01-01T22:59:28.720Z",
    "rating": 0.6,
    "change": 0,
    "judged": 0,
@@ -14081,7 +14075,7 @@
    "auto": true,
    "status": "ok",
    "count": 100,
-   "lastOk": "2027-01-01T22:10:58.954Z",
+   "lastOk": "2027-01-01T22:59:28.720Z",
    "rating": 0.55,
    "change": 0,
    "judged": 0,
@@ -14096,7 +14090,7 @@
    "auto": true,
    "status": "ok",
    "count": 21,
-   "lastOk": "2027-01-01T22:10:58.954Z",
+   "lastOk": "2027-01-01T22:59:28.720Z",
    "rating": 0.9,
    "change": 0,
    "judged": 0,
@@ -14111,7 +14105,7 @@
    "auto": true,
    "status": "ok",
    "count": 10,
-   "lastOk": "2027-01-01T22:10:58.954Z",
+   "lastOk": "2027-01-01T22:59:28.720Z",
    "rating": 0.8,
    "change": 0,
    "judged": 0,
@@ -14126,7 +14120,7 @@
    "auto": true,
    "status": "ok",
    "count": 0,
-   "lastOk": "2027-01-01T22:10:58.954Z",
+   "lastOk": "2027-01-01T22:59:28.720Z",
    "rating": 0.75,
    "change": 0,
    "judged": 0,
@@ -14141,7 +14135,7 @@
    "auto": true,
    "status": "ok",
    "count": 30,
-   "lastOk": "2027-01-01T22:10:58.954Z",
+   "lastOk": "2027-01-01T22:59:28.720Z",
    "rating": 0.8,
    "change": 0,
    "judged": 0,
@@ -14156,7 +14150,7 @@
    "auto": true,
    "status": "ok",
    "count": 10,
-   "lastOk": "2027-01-01T22:10:58.954Z",
+   "lastOk": "2027-01-01T22:59:28.720Z",
    "rating": 0.45,
    "change": 0,
    "judged": 0,
@@ -14171,7 +14165,7 @@
    "auto": true,
    "status": "ok",
    "count": 10,
-   "lastOk": "2027-01-01T22:10:58.954Z",
+   "lastOk": "2027-01-01T22:59:28.720Z",
    "rating": 0.4,
    "change": 0,
    "judged": 0,
@@ -14186,7 +14180,7 @@
    "auto": true,
    "status": "ok",
    "count": 1,
-   "lastOk": "2027-01-01T22:10:58.954Z",
+   "lastOk": "2027-01-01T22:59:28.720Z",
    "rating": 0.65,
    "change": 0,
    "judged": 0,
@@ -14201,7 +14195,7 @@
    "auto": true,
    "status": "ok",
    "count": 10,
-   "lastOk": "2027-01-01T22:10:58.954Z",
+   "lastOk": "2027-01-01T22:59:28.720Z",
    "rating": 0.35,
    "change": 0,
    "judged": 0,
@@ -14216,7 +14210,7 @@
    "auto": true,
    "status": "ok",
    "count": 10,
-   "lastOk": "2027-01-01T22:10:58.954Z",
+   "lastOk": "2027-01-01T22:59:28.720Z",
    "rating": 0.3,
    "change": 0,
    "judged": 0,
@@ -14231,7 +14225,7 @@
    "auto": true,
    "status": "ok",
    "count": 10,
-   "lastOk": "2027-01-01T22:10:58.954Z",
+   "lastOk": "2027-01-01T22:59:28.720Z",
    "rating": 0.35,
    "change": 0,
    "judged": 0,
@@ -14273,7 +14267,7 @@
    "right": 0
   }
  ],
- "updated": "2027-01-01T22:10:58.954Z",
+ "updated": "2027-01-01T22:59:28.720Z",
  "rivalsFixed": true,
  "lessons": [
   {

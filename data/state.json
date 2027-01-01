@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T22:10:31.372Z",
+ "updated": "2027-01-01T22:59:05.051Z",
  "reports": [
   {
    "title": "Premier League transfer news: What every club plans to do in 2027 January window",
@@ -8748,6 +8748,90 @@
    "kind": "report",
    "opinion": false,
    "players": []
+  },
+  {
+   "title": "Leeds dominate Everton as Calvert-Lewin haunts former side",
+   "url": "https://www.skysports.com/watch/video/13629236/leeds-united-3-1-everton-premier-league-highlights",
+   "source": "Sky Sports",
+   "date": "2027-01-01T22:04:00.000Z",
+   "category": "Matches",
+   "origin": "Sky Sports",
+   "kind": "report",
+   "opinion": false,
+   "players": [],
+   "ai": 1
+  },
+  {
+   "title": "Calvert-Lewin describes win over Everton as 'more than football'",
+   "url": "https://www.skysports.com/watch/video/13629238/dominic-calvert-lewin-describes-win-as-more-than-football-after-difficult-end-to-everton-career",
+   "source": "Sky Sports",
+   "date": "2027-01-01T22:09:00.000Z",
+   "category": "Players",
+   "origin": "Sky Sports",
+   "kind": "report",
+   "opinion": false,
+   "players": [],
+   "ai": 1
+  },
+  {
+   "title": "MOT View: 9/10 duo shine but 4/10 attacker gets lowest score - Leeds player ratings vs Everton",
+   "url": "https://motleedsnews.com/match/leeds-united-player-ratings-vs-everton-910-noah-okafor-on-fire-410-lowest-score",
+   "source": "MOT Leeds News",
+   "date": "2027-01-01T22:10:00.000Z",
+   "category": "Matches",
+   "unsure": false,
+   "origin": "MOT Leeds News",
+   "kind": "opinion",
+   "opinion": true,
+   "players": []
+  },
+  {
+   "title": "I'm happy to have Calvert-Lewin - Farke",
+   "url": "https://www.bbc.co.uk/sport/football/videos/cm9wwk4nnle5o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Sport",
+   "date": "2027-01-01T22:46:49.000Z",
+   "category": "Players",
+   "origin": "BBC Sport",
+   "kind": "report",
+   "opinion": false,
+   "players": [],
+   "ai": 1
+  },
+  {
+   "title": "My family received death threats - Calvert-Lewin",
+   "url": "https://www.bbc.co.uk/sport/football/articles/crgqq3ny2q4no?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Sport",
+   "date": "2027-01-01T22:44:00.000Z",
+   "category": "Fans and community",
+   "origin": "BBC Sport",
+   "kind": "report",
+   "opinion": false,
+   "players": [],
+   "ai": 1
+  },
+  {
+   "title": "Leeds beat struggling Everton to jump into top four",
+   "url": "https://www.bbc.co.uk/sport/football/videos/cwkggnxm5n25o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Sport",
+   "date": "2027-01-01T22:39:12.000Z",
+   "category": "Matches",
+   "origin": "BBC Sport",
+   "kind": "report",
+   "opinion": false,
+   "players": [],
+   "ai": 1
+  },
+  {
+   "title": "Dominic Calvert-Lewin reveals him and his family received death threats from Everton fans after his move to Leeds in brutally honest live interview after scoring in win over former side",
+   "url": "https://www.dailymail.com/sport/football/article-16406311/Dominic-Calvert-Lewin-reveals-received-death-threats-Everton-fans-Leeds-brutally-honest-live-interview-scoring-win-former-side.html?ns_mchannel=rss&ito=1490&ns_campaign=1490",
+   "source": "Daily Mail",
+   "date": "2027-01-01T22:59:04.000Z",
+   "category": "Fans and community",
+   "origin": "Daily Mail",
+   "kind": "report",
+   "opinion": false,
+   "players": [],
+   "ai": 1
   }
  ],
  "players": {
@@ -9858,7 +9942,7 @@
    "auto": true,
    "status": "ok",
    "count": 0,
-   "lastOk": "2027-01-01T22:10:31.372Z",
+   "lastOk": "2027-01-01T22:59:05.051Z",
    "rating": 1,
    "change": 0,
    "judged": 0,
@@ -9873,7 +9957,7 @@
    "auto": true,
    "status": "ok",
    "count": 20,
-   "lastOk": "2027-01-01T22:10:31.372Z",
+   "lastOk": "2027-01-01T22:59:05.051Z",
    "rating": 0.85,
    "change": 0,
    "judged": 0,
@@ -9888,7 +9972,7 @@
    "auto": true,
    "status": "ok",
    "count": 15,
-   "lastOk": "2027-01-01T22:10:31.372Z",
+   "lastOk": "2027-01-01T22:59:05.051Z",
    "rating": 0.75,
    "change": 0,
    "judged": 0,
@@ -9903,7 +9987,7 @@
    "auto": true,
    "status": "ok",
    "count": 10,
-   "lastOk": "2027-01-01T22:10:31.372Z",
+   "lastOk": "2027-01-01T22:59:05.051Z",
    "rating": 0.5,
    "change": 0,
    "judged": 0,
@@ -9917,8 +10001,8 @@
    "reliability": 0.3,
    "auto": true,
    "status": "ok",
-   "count": 84,
-   "lastOk": "2027-01-01T22:10:31.372Z",
+   "count": 85,
+   "lastOk": "2027-01-01T22:59:05.051Z",
    "rating": 0.2571428571428571,
    "change": -4,
    "judged": 0,
@@ -9936,7 +10020,7 @@
    "auto": true,
    "status": "ok",
    "count": 200,
-   "lastOk": "2027-01-01T22:10:31.372Z",
+   "lastOk": "2027-01-01T22:59:05.051Z",
    "rating": 0.35,
    "change": 0,
    "judged": 0,
@@ -9950,8 +10034,8 @@
    "reliability": 0.9,
    "auto": true,
    "status": "ok",
-   "count": 20,
-   "lastOk": "2027-01-01T22:10:31.372Z",
+   "count": 23,
+   "lastOk": "2027-01-01T22:59:05.051Z",
    "rating": 0.9,
    "change": 0,
    "judged": 0,
@@ -9966,7 +10050,7 @@
    "auto": true,
    "status": "ok",
    "count": 7,
-   "lastOk": "2027-01-01T22:10:31.372Z",
+   "lastOk": "2027-01-01T22:59:05.051Z",
    "rating": 0.88,
    "change": 0,
    "judged": 0,
@@ -9981,7 +10065,7 @@
    "auto": true,
    "status": "ok",
    "count": 20,
-   "lastOk": "2027-01-01T22:10:31.372Z",
+   "lastOk": "2027-01-01T22:59:05.051Z",
    "rating": 0.85,
    "change": 0,
    "judged": 0,
@@ -9996,7 +10080,7 @@
    "auto": true,
    "status": "ok",
    "count": 25,
-   "lastOk": "2027-01-01T22:10:31.372Z",
+   "lastOk": "2027-01-01T22:59:05.051Z",
    "rating": 0.6,
    "change": 0,
    "judged": 0,
@@ -10011,7 +10095,7 @@
    "auto": true,
    "status": "ok",
    "count": 100,
-   "lastOk": "2027-01-01T22:10:31.372Z",
+   "lastOk": "2027-01-01T22:59:05.051Z",
    "rating": 0.9,
    "change": 0,
    "judged": 0,
@@ -10026,7 +10110,7 @@
    "auto": true,
    "status": "ok",
    "count": 2,
-   "lastOk": "2027-01-01T22:10:31.372Z",
+   "lastOk": "2027-01-01T22:59:05.051Z",
    "rating": 0.85,
    "change": 0,
    "judged": 0,
@@ -10041,7 +10125,7 @@
    "auto": true,
    "status": "ok",
    "count": 24,
-   "lastOk": "2027-01-01T22:10:31.372Z",
+   "lastOk": "2027-01-01T22:59:05.051Z",
    "rating": 0.9,
    "change": 0,
    "judged": 0,
@@ -10056,7 +10140,7 @@
    "auto": true,
    "status": "ok",
    "count": 10,
-   "lastOk": "2027-01-01T22:10:31.372Z",
+   "lastOk": "2027-01-01T22:59:05.051Z",
    "rating": 0.7,
    "change": 0,
    "judged": 0,
@@ -10071,7 +10155,7 @@
    "auto": true,
    "status": "ok",
    "count": 10,
-   "lastOk": "2027-01-01T22:10:31.372Z",
+   "lastOk": "2027-01-01T22:59:05.051Z",
    "rating": 0.8,
    "change": 0,
    "judged": 0,
@@ -10086,7 +10170,7 @@
    "auto": true,
    "status": "ok",
    "count": 100,
-   "lastOk": "2027-01-01T22:10:31.372Z",
+   "lastOk": "2027-01-01T22:59:05.051Z",
    "rating": 0.55,
    "change": 0,
    "judged": 0,
@@ -10101,7 +10185,7 @@
    "auto": true,
    "status": "ok",
    "count": 50,
-   "lastOk": "2027-01-01T22:10:31.372Z",
+   "lastOk": "2027-01-01T22:59:05.051Z",
    "rating": 0.6,
    "change": 0,
    "judged": 0,
@@ -10116,7 +10200,7 @@
    "auto": true,
    "status": "ok",
    "count": 4,
-   "lastOk": "2027-01-01T22:10:31.372Z",
+   "lastOk": "2027-01-01T22:59:05.051Z",
    "rating": 0.75,
    "change": 0,
    "judged": 0,
@@ -11991,6 +12075,25 @@
     "official": false,
     "date": "2027-01-01T22:03:05.000Z",
     "players": []
+   },
+   "them:Manchester City|https://www.mancity.com/news/mens/enzo-maresca-202627-manchester-city-tottenham-written-preview-63934394": {
+    "at": 1798844345051,
+    "players": []
+   },
+   "them:Manchester City|https://www.mancity.com/news/mens/enzo-maresca-202627-manchester-city-tottenham-preview-63934394": {
+    "at": 1798844345051,
+    "players": []
+   },
+   "them:Manchester City|https://www.mancity.com/citytv/mens/enzo-maresca-manchester-city-tottenham-202627-press-conference-63934394": {
+    "at": 1798844345051,
+    "side": "them",
+    "team": "Manchester City",
+    "title": "Watch: Maresca on Spurs identity and De Zerbi connection",
+    "url": "https://www.mancity.com/citytv/mens/enzo-maresca-manchester-city-tottenham-202627-press-conference-63934394",
+    "source": "Manchester City (official)",
+    "official": true,
+    "date": "2027-01-01T22:59:05.051Z",
+    "players": []
    }
   },
   "fixtures": [
@@ -12155,7 +12258,7 @@
     "tbc": false
    }
   ],
-  "fixturesAt": 1798841431372,
+  "fixturesAt": 1798844345051,
   "lastMatch": 1798840525894,
   "next": "2027-01-06T20:15:00.000ZManchester City",
   "squad": [
@@ -13323,11 +13426,13 @@
     },
     "seen": {
      "https://www.skysports.com/football/leeds-united-vs-everton/report/4698429843558961232": 1,
-     "https://www.theguardian.com/football/2027/jan/01/everton-leeds-premier-league-match-report": 1
+     "https://www.theguardian.com/football/2027/jan/01/everton-leeds-premier-league-match-report": 1,
+     "https://www.dailymail.com/sport/football/article-16406311/Dominic-Calvert-Lewin-reveals-received-death-threats-Everton-fans-Leeds-brutally-honest-live-interview-scoring-win-former-side.html?ns_mchannel=rss&ito=1490&ns_campaign=1490": 0,
+     "https://motleedsnews.com/match/leeds-united-player-ratings-vs-everton-910-noah-okafor-on-fire-410-lowest-score": 1
     },
     "quotes": [
      {
-      "name": "Sports' Jamie Redknapp",
+      "name": "Jamie Redknapp",
       "role": null,
       "text": "The Everton fans who have spent their money to go there will be so disappointed. You can see there's frustration there.",
       "score": 11,
@@ -13335,7 +13440,7 @@
       "url": "https://www.skysports.com/football/leeds-united-vs-everton/report/4698429843558961232"
      },
      {
-      "name": "Sports' Jamie Redknapp",
+      "name": "Jamie Redknapp",
       "role": null,
       "text": "Very concerning. They were excellent against Manchester City but today they were abysmal in every facet of the game.",
       "score": 4.9,
@@ -13446,36 +13551,20 @@
     ],
     "crowd": "37,060",
     "url": "https://www.skysports.com/football/leeds-united-vs-everton/stats/4698429843558961232",
-    "at": 1798841431372,
+    "at": 1798844345051,
     "final": false
    }
   }
  },
  "brief": {
-  "key": "v11|Leeds eye scoring sensation who's just enjoyed an 'astonishing' 2026 - report|Leeds United 3 Everton 1: Daniel Farke celebrates new deal in style as Whites carry intensity into 2027|Leeds fans taunt Jordan Pickford with chant after 'brilliant' scenes vs Everton|Sheffield Wednesday confirm January transfer decision on Leeds United youngster Harry Gray|Sam Matterface delivers reminder to Leeds fans in honest verdict on Daniel Farke's new contract|Troy Deeney delivers 'Unbelievable' verdict on Leeds ace after what he's seen elsewhere|How important is Calvert-Lewin for Leeds and can they make Europe this season?|Leeds player in loan club's squad today set for recall as next step lined up - report|'Wow' - Shearer & Richards share same reaction to mad Lineker reveal on Leeds|Leeds star reigns supreme he ranks ahead of Ballon d'Or winner in stat reveal|Abbie Graham donates Christmas presents to Healthy Holidays children|Leeds United players set to be joined by mascots with a difference as club says thank you to fans|Reuben Lopata-White extends Altrincham loan|Leeds United fans on Hull City ‘demolition’, Anton Stach hope & Everton predictions|Henry Winter shares two-word reaction to Daniel Farke contract news at Leeds|Everything Daniel Farke has said on January transfer window amid Leeds United outlook|Leeds United new signings January 2027: Full list of confirmed transfers in and out, plus net spend|Why Leeds' rotations have been a Premier League revelation this season|Daniel Farke explains why is playing down Leeds United’s Europe talk with candid remarks",
-  "at": "2027-01-01T22:10:51.908Z",
-  "overall": "Daniel Farke has signed a new contract extension at Elland Road until 2029 amidst various transfer reports.",
+  "key": "v11|Leeds eye scoring sensation who's just enjoyed an 'astonishing' 2026 - report|Dominic Calvert-Lewin reveals him and his family received death threats from Everton fans after his move to Leeds in brutally honest live interview after scoring in win over former side|I'm happy to have Calvert-Lewin - Farke|My family received death threats - Calvert-Lewin|Calvert-Lewin describes win over Everton as 'more than football'|Leeds United 3 Everton 1: Daniel Farke celebrates new deal in style as Whites carry intensity into 2027|Leeds fans taunt Jordan Pickford with chant after 'brilliant' scenes vs Everton|Sheffield Wednesday confirm January transfer decision on Leeds United youngster Harry Gray|Sam Matterface delivers reminder to Leeds fans in honest verdict on Daniel Farke's new contract|Troy Deeney delivers 'Unbelievable' verdict on Leeds ace after what he's seen elsewhere|How important is Calvert-Lewin for Leeds and can they make Europe this season?|Leeds player in loan club's squad today set for recall as next step lined up - report|'Wow' - Shearer & Richards share same reaction to mad Lineker reveal on Leeds|Leeds star reigns supreme he ranks ahead of Ballon d'Or winner in stat reveal|Abbie Graham donates Christmas presents to Healthy Holidays children|Leeds United players set to be joined by mascots with a difference as club says thank you to fans|Reuben Lopata-White extends Altrincham loan|Leeds United fans on Hull City ‘demolition’, Anton Stach hope & Everton predictions|Henry Winter shares two-word reaction to Daniel Farke contract news at Leeds|Everything Daniel Farke has said on January transfer window amid Leeds United outlook|Leeds United new signings January 2027: Full list of confirmed transfers in and out, plus net spend|Why Leeds' rotations have been a Premier League revelation this season|Daniel Farke explains why is playing down Leeds United’s Europe talk with candid remarks",
+  "at": "2027-01-01T22:59:23.334Z",
+  "overall": null,
   "points": [
-   {
-    "topic": "Transfers",
-    "text": "Leeds United are reportedly monitoring Cardiff City midfielder Jack Moylan.",
-    "from": [
-     {
-      "title": "Leeds eye scoring sensation who's just enjoyed an 'astonishing' 2026 - report",
-      "url": "https://motleedsnews.com/transfers/how-much-cardiff-city-are-after-as-leeds-united-eye-scoring-sensation-jack-moylan",
-      "source": "MOT Leeds News"
-     }
-    ]
-   },
    {
     "topic": "Transfers",
     "text": "Harry Gray is reportedly set to be recalled from his loan spell at Sheffield Wednesday.",
     "from": [
-     {
-      "title": "How important is Calvert-Lewin for Leeds and can they make Europe this season?",
-      "url": "https://www.skysports.com/watch/video/13629095/leeds-how-important-is-dominic-calvert-lewin-for-leeds-form-and-can-they-make-europe-this-season",
-      "source": "Sky Sports"
-     },
      {
       "title": "Leeds player in loan club's squad today set for recall as next step lined up - report",
       "url": "https://motleedsnews.com/transfers/what-leeds-united-now-have-planned-for-harry-gray-as-sheffield-wednesday-recall-imminent",
@@ -13496,7 +13585,7 @@
    },
    {
     "topic": "Manager",
-    "text": "Daniel Farke has committed to a two-year contract extension that will keep him at the club until the summer of 2029.",
+    "text": "Daniel Farke has committed to a two-year contract extension, keeping him at the club until the summer of 2029.",
     "from": [
      {
       "title": "Sam Matterface delivers reminder to Leeds fans in honest verdict on Daniel Farke's new contract",
@@ -13506,6 +13595,17 @@
      {
       "title": "Henry Winter shares two-word reaction to Daniel Farke contract news at Leeds",
       "url": "https://motleedsnews.com/match/henry-winter-shares-two-word-reaction-to-daniel-farke-contract-news-at-leeds",
+      "source": "MOT Leeds News"
+     }
+    ]
+   },
+   {
+    "topic": "Transfers",
+    "text": "Leeds United are reportedly monitoring Cardiff City midfielder Jack Moylan.",
+    "from": [
+     {
+      "title": "Leeds eye scoring sensation who's just enjoyed an 'astonishing' 2026 - report",
+      "url": "https://motleedsnews.com/transfers/how-much-cardiff-city-are-after-as-leeds-united-eye-scoring-sensation-jack-moylan",
       "source": "MOT Leeds News"
      }
     ]
@@ -13522,7 +13622,7 @@
     ]
    }
   ],
-  "stories": 19
+  "stories": 23
  },
  "league": {
   "season": "2026-27",
@@ -14285,7 +14385,7 @@
    "19": "down",
    "20": "down"
   },
-  "at": 1798841431372,
+  "at": 1798844345051,
   "fixtures": [
    {
     "week": 1,
@@ -17070,7 +17170,7 @@
     "date": "2027-01-03T16:30:00.000Z"
    }
   },
-  "oddsAt": 1798841431372,
+  "oddsAt": 1798844345051,
   "played": {
    "ARS_COV": "2026-08-21T19:00:00.000Z",
    "HUL_MUN": "2026-08-22T11:30:00.000Z",
@@ -18993,7 +19093,7 @@
     "r": "L"
    }
   ],
-  "at": 1798841431372
+  "at": 1798844345051
  },
  "rivalsFixed": true,
  "verdicts": [],
@@ -19071,7 +19171,14 @@
   "at": 1798827016619
  },
  "officials": {
-  "id": "2027-01-06-manchester-city"
+  "id": "2027-01-06-manchester-city",
+  "page": "https://www.premierleague.com/en/news/4809269/premier-league-referee-appointments-matchweek-20-officials",
+  "ref": "2645391",
+  "referee": "Paul Tierney",
+  "var": "Paul Howard",
+  "by": "Premier League",
+  "url": "https://www.premierleague.com/en/news/4809269/premier-league-referee-appointments-matchweek-20-officials",
+  "at": 1798844345051
  },
  "roundupsFixed": true,
  "instagram": {
@@ -19098,6 +19205,16 @@
  },
  "reader": 3,
  "lessons": [
+  {
+   "title": "Leeds dominate Everton as Calvert-Lewin haunts former side",
+   "topic": "Matches",
+   "by": "ai"
+  },
+  {
+   "title": "Leeds beat struggling Everton to jump into top four",
+   "topic": "Matches",
+   "by": "ai"
+  },
   {
    "title": "'I don't like it' - Redknapp blasts Calvert-Lewin's antics despite Leeds win vs Everton tonight",
    "topic": "Matches",
@@ -19454,12 +19571,16 @@
     "bbc": "https://www.bbc.co.uk/sport/football/videos/ck879wwwl4gpo"
    },
    "2027-01-01": {
-    "ids": {},
+    "ids": {
+     "sky": "pllvH1hVEmI",
+     "nbc": "bSN6UJMBBfQ"
+    },
     "tried": {
      "sky": 1798840525894,
-     "nbc": 1798840525894,
-     "them": 1798840525894
-    }
+     "nbc": 1798844345051,
+     "them": 1798844345051
+    },
+    "bbc": "https://www.bbc.co.uk/sport/football/videos/cm9wwk4nnle5o"
    }
   },
   "info": {
@@ -19596,13 +19717,6 @@
     "secs": 347,
     "uk": true
    },
-   "pC19JpkotUc": {
-    "at": 1798829421800,
-    "ok": true,
-    "embed": true,
-    "secs": 179,
-    "uk": true
-   },
    "HPXkPNdYqPU": {
     "at": 1798829421800,
     "ok": true,
@@ -19735,13 +19849,40 @@
     "embed": true,
     "secs": 0,
     "uk": true
+   },
+   "pllvH1hVEmI": {
+    "at": 1798844345051,
+    "ok": true,
+    "embed": true,
+    "secs": 180,
+    "uk": true
+   },
+   "bSN6UJMBBfQ": {
+    "at": 1798844345051,
+    "ok": true,
+    "embed": true,
+    "secs": 615,
+    "uk": false
+   },
+   "3Ls4CBHPDP0": {
+    "at": 1798844345051,
+    "ok": true,
+    "embed": true,
+    "secs": 173,
+    "uk": true
    }
   },
   "club": [
    {
+    "id": "3Ls4CBHPDP0",
+    "title": "“I’m delighted - really good goals” | Daniel Farke reaction | Leeds United 3-1 Everton",
+    "date": "2027-01-01T22:43:26Z",
+    "ch": "UCyQcJHDN4uYfPa1DHzKVSnw"
+   },
+   {
     "id": "rusysr6EQHk",
     "title": "Matchday Live: The Verdict |  Leeds United v Everton",
-    "date": "2027-01-01T20:56:37Z",
+    "date": "2027-01-01T22:32:43Z",
     "ch": "UCyQcJHDN4uYfPa1DHzKVSnw"
    },
    {
@@ -19911,12 +20052,6 @@
     "title": "Leeds United 3-0 Fulham | Premier League highlights | DCL at the double in 4th home win in a row!",
     "date": "2026-12-19T22:00:11Z",
     "ch": "UCyQcJHDN4uYfPa1DHzKVSnw"
-   },
-   {
-    "id": "pC19JpkotUc",
-    "title": "“A hard fought win” | Daniel Farke reaction | Leeds United 3-0 Fulham",
-    "date": "2026-12-19T17:57:19Z",
-    "ch": "UCyQcJHDN4uYfPa1DHzKVSnw"
    }
   ],
   "key": true,
@@ -19928,7 +20063,7 @@
    "Hull": "UC8MRV5E-Bi5qWomGjOF0ZQg",
    "Everton": "UCtK4QAczAN2mt2ow_jlGinQ"
   },
-  "at": 1798841431372
+  "at": 1798844345051
  },
  "passed": {
   "https://www.leedsunited.com/en/news/kicking-off-2027-how-to-watch-leeds-united-vs-everton": 1798835820439,
