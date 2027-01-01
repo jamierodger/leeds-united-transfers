@@ -64,8 +64,9 @@ export async function updateLeague(state, { f = fetch, now = Date.now(), log = (
   const step = async (name, go) => { try { log(`✓ ${name}: ${await go()}`); } catch (e) { log(`✗ ${name}: ${e.message}. Keeping the last copy`); } };
   await step('League table', async () => {
     const q = await wikiApi({ titles: `${S.long} ${LG.wiki}` }, f), wiki = parseWiki(q.pages?.[0]?.revisions?.[0]?.slots?.main?.content || ''); 
-    const n = Object.keys(wiki.results).length, had = Object.keys(L.results || {}).length;
+    const n = Object.keys(wiki.results).length, had = LISTED ? L.wikiHad || 0 : Object.keys(L.results || {}).length;
     if (n < had - 3) throw new Error(`only ${n} results, had ${had}`); // someone may have damaged the page
+    if (LISTED) { L.wikiHad = n; wiki.results = { ...L.results, ...wiki.results }; } // this page is filled in days late, so results found elsewhere are kept
     Object.assign(L, wiki, { at: now }); return `${n} results`;
   });
   if (!L.names) return;

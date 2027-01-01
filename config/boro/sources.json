@@ -30,15 +30,6 @@
    "checked": false
   },
   {
-   "id": "yorkshire-post",
-   "name": "Yorkshire Post",
-   "reliability": 0.8,
-   "clubOnly": true,
-   "feed": "https://www.yorkshirepost.co.uk/sport/football/middlesbrough/rss",
-   "site": "https://www.yorkshirepost.co.uk/sport/football/middlesbrough",
-   "checked": false
-  },
-  {
    "id": "sport-witness",
    "name": "Sport Witness",
    "reliability": 0.5,
@@ -122,24 +113,6 @@
    "note": "The main local paper. Craig Johns"
   },
   {
-   "id": "chronicle-live",
-   "name": "Chronicle Live",
-   "reliability": 0.6,
-   "clubOnly": true,
-   "feed": "https://www.chroniclelive.co.uk/all-about/middlesbrough-fc/?service=rss",
-   "site": "https://www.chroniclelive.co.uk/all-about/middlesbrough-fc",
-   "checked": false
-  },
-  {
-   "id": "sky",
-   "name": "Sky Sports",
-   "reliability": 0.85,
-   "clubOnly": false,
-   "feed": "https://www.skysports.com/rss/middlesbrough",
-   "site": "https://www.skysports.com/middlesbrough",
-   "checked": false
-  },
-  {
    "id": "the72",
    "name": "The72",
    "reliability": 0.45,
@@ -160,49 +133,12 @@
    "note": "EFL news, with a Boro fan pundit"
   },
   {
-   "id": "teamtalk",
-   "name": "TEAMtalk",
-   "reliability": 0.45,
-   "clubOnly": true,
-   "feed": "https://www.teamtalk.com/middlesbrough/feed",
-   "site": "https://www.teamtalk.com/middlesbrough",
-   "checked": false
-  },
-  {
-   "id": "hartlepool-mail",
-   "name": "Hartlepool Mail",
-   "reliability": 0.6,
-   "clubOnly": false,
-   "feed": "https://www.hartlepoolmail.co.uk/sport/football/middlesbrough/rss",
-   "site": "https://www.hartlepoolmail.co.uk/sport/football",
-   "checked": false
-  },
-  {
-   "id": "athletic",
-   "name": "The Athletic",
-   "reliability": 0.9,
-   "clubOnly": false,
-   "feed": "https://www.nytimes.com/athletic/rss/championship/",
-   "site": "https://www.nytimes.com/athletic/football/championship/",
-   "checked": false,
-   "note": "Paywalled, so only headlines are read"
-  },
-  {
    "id": "independent",
    "name": "The Independent",
    "reliability": 0.65,
    "clubOnly": false,
    "feed": "https://www.independent.co.uk/topic/middlesbrough/rss",
    "site": "https://www.independent.co.uk/topic/middlesbrough",
-   "checked": false
-  },
-  {
-   "id": "telegraph",
-   "name": "The Telegraph",
-   "reliability": 0.8,
-   "clubOnly": false,
-   "feed": "https://www.telegraph.co.uk/middlesbrough-fc/rss.xml",
-   "site": "https://www.telegraph.co.uk/middlesbrough-fc/",
    "checked": false
   },
   {
@@ -213,26 +149,6 @@
    "feed": "https://vitalfootball.co.uk/tag/middlesbrough/feed/",
    "site": "https://vitalfootball.co.uk",
    "checked": false
-  },
-  {
-   "id": "boro-breakdown",
-   "name": "The Boro Breakdown",
-   "reliability": 0.6,
-   "clubOnly": true,
-   "feed": "https://theborobreakdown.com/feed/",
-   "site": "https://theborobreakdown.com",
-   "checked": false,
-   "note": "Fan media"
-  },
-  {
-   "id": "fmttm",
-   "name": "Fly Me To The Moon",
-   "reliability": 0.5,
-   "clubOnly": true,
-   "feed": "https://fmttm.co.uk/feed/",
-   "site": "https://fmttm.co.uk",
-   "checked": false,
-   "note": "Long-running Boro fanzine"
   }
  ],
  "links": [
@@ -242,6 +158,34 @@
    "reliability": 1,
    "site": "https://www.mfc.co.uk/news",
    "note": "The club’s own site. No feed found yet, so it is not read directly"
+  },
+  {
+   "id": "sky",
+   "name": "Sky Sports",
+   "reliability": 0.85,
+   "site": "https://www.skysports.com/middlesbrough",
+   "note": "No Boro feed found. Scored when others credit it"
+  },
+  {
+   "id": "athletic",
+   "name": "The Athletic",
+   "reliability": 0.9,
+   "site": "https://www.nytimes.com/athletic/football/championship/",
+   "note": "Scored when others credit it"
+  },
+  {
+   "id": "teamtalk",
+   "name": "TEAMtalk",
+   "reliability": 0.45,
+   "site": "https://www.teamtalk.com/middlesbrough",
+   "note": "Its feed has closed. Scored when others credit it"
+  },
+  {
+   "id": "boro-breakdown",
+   "name": "The Boro Breakdown",
+   "reliability": 0.6,
+   "site": "https://www.youtube.com/results?search_query=the+boro+breakdown",
+   "note": "Fan podcast. No news feed found"
   }
  ],
  "cited": [
