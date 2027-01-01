@@ -11,6 +11,17 @@ The app was rebranded from Leeds Tracker to Our End on 27 December 2026, with fi
 - After changing the icon or name, run `python3 tools/opening.py public/fonts/gabarito.woff2`. The icon drawings are in `tools/icons`.
 - To try changes safely, push them to the `rebrand` branch. It has its own address and votes (`wrangler.preview.jsonc`, `worker/preview.js`), uses the live news, and has alerts, feedback and the owner page switched off.
 
+## One club's facts, one set of code
+
+Only Leeds is set up. Everything about the club is kept apart from the code that any club could use.
+
+- `clubs/leeds.js`: names, the words that mean the club, web addresses, league. The collector (`src/`) and the Worker (`worker/`) both read it.
+- `public/index.html`: a short copy of the same facts, in the block starting `const US=`. A test keeps the two the same.
+- `config/` and `public/`: news sources, squad, hand-typed facts and the finished data. Leeds uses the top level. Another club would use its own folder in each, named by `folder` in its file.
+- `CLUB=leeds node src/collect.mjs` runs one club. With nothing set, it is Leeds.
+- `store: 'all'` and names starting `leeds-` must stay as they are. They are where votes, alerts and settings are already saved.
+- Before publishing a change that should alter nothing: `git worktree add ../before main && node tools/compare.mjs ../before .` runs both copies on the same stored stories and compares what comes out.
+
 ## Run it on your computer
 1. Install Node.js 20 or later.
 2. In this folder run `npm start`, then open http://localhost:4919
