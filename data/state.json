@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T16:10:13.886Z",
+ "updated": "2027-01-01T17:01:17.856Z",
  "reports": [
   {
    "title": "Premier League transfer news: What every club plans to do in 2027 January window",
@@ -8435,6 +8435,18 @@
    "kind": "report",
    "opinion": false,
    "players": []
+  },
+  {
+   "title": "Troy Deeney delivers 'Unbelievable' verdict on Leeds ace after what he's seen elsewhere",
+   "url": "https://motleedsnews.com/match/deeney-delivers-unbelievable-verdict-on-leeds-ace-tarik-muharemovic-after-what-hes-noticed-elsewhere",
+   "source": "MOT Leeds News",
+   "date": "2027-01-01T16:30:00.000Z",
+   "category": "Matches",
+   "unsure": true,
+   "origin": "MOT Leeds News",
+   "kind": "report",
+   "opinion": false,
+   "players": []
   }
  ],
  "players": {
@@ -9541,7 +9553,7 @@
    "auto": true,
    "status": "ok",
    "count": 2,
-   "lastOk": "2027-01-01T16:10:13.886Z",
+   "lastOk": "2027-01-01T17:01:17.856Z",
    "rating": 1,
    "change": 0,
    "judged": 0,
@@ -9556,7 +9568,7 @@
    "auto": true,
    "status": "ok",
    "count": 19,
-   "lastOk": "2027-01-01T16:10:13.886Z",
+   "lastOk": "2027-01-01T17:01:17.856Z",
    "rating": 0.85,
    "change": 0,
    "judged": 0,
@@ -9571,7 +9583,7 @@
    "auto": true,
    "status": "ok",
    "count": 15,
-   "lastOk": "2027-01-01T16:10:13.886Z",
+   "lastOk": "2027-01-01T17:01:17.856Z",
    "rating": 0.75,
    "change": 0,
    "judged": 0,
@@ -9586,7 +9598,7 @@
    "auto": true,
    "status": "ok",
    "count": 10,
-   "lastOk": "2027-01-01T16:10:13.886Z",
+   "lastOk": "2027-01-01T17:01:17.856Z",
    "rating": 0.5,
    "change": 0,
    "judged": 0,
@@ -9600,8 +9612,8 @@
    "reliability": 0.3,
    "auto": true,
    "status": "ok",
-   "count": 80,
-   "lastOk": "2027-01-01T16:10:13.886Z",
+   "count": 81,
+   "lastOk": "2027-01-01T17:01:17.856Z",
    "rating": 0.2571428571428571,
    "change": -4,
    "judged": 0,
@@ -9619,7 +9631,7 @@
    "auto": true,
    "status": "ok",
    "count": 198,
-   "lastOk": "2027-01-01T16:10:13.886Z",
+   "lastOk": "2027-01-01T17:01:17.856Z",
    "rating": 0.35,
    "change": 0,
    "judged": 0,
@@ -9634,7 +9646,7 @@
    "auto": true,
    "status": "ok",
    "count": 20,
-   "lastOk": "2027-01-01T16:10:13.886Z",
+   "lastOk": "2027-01-01T17:01:17.856Z",
    "rating": 0.9,
    "change": 0,
    "judged": 0,
@@ -9648,8 +9660,8 @@
    "reliability": 0.88,
    "auto": true,
    "status": "ok",
-   "count": 4,
-   "lastOk": "2027-01-01T16:10:13.886Z",
+   "count": 3,
+   "lastOk": "2027-01-01T17:01:17.856Z",
    "rating": 0.88,
    "change": 0,
    "judged": 0,
@@ -9664,7 +9676,7 @@
    "auto": true,
    "status": "ok",
    "count": 20,
-   "lastOk": "2027-01-01T16:10:13.886Z",
+   "lastOk": "2027-01-01T17:01:17.856Z",
    "rating": 0.85,
    "change": 0,
    "judged": 0,
@@ -9679,7 +9691,7 @@
    "auto": true,
    "status": "ok",
    "count": 25,
-   "lastOk": "2027-01-01T16:10:13.886Z",
+   "lastOk": "2027-01-01T17:01:17.856Z",
    "rating": 0.6,
    "change": 0,
    "judged": 0,
@@ -9694,7 +9706,7 @@
    "auto": true,
    "status": "ok",
    "count": 100,
-   "lastOk": "2027-01-01T16:10:13.886Z",
+   "lastOk": "2027-01-01T17:01:17.856Z",
    "rating": 0.9,
    "change": 0,
    "judged": 0,
@@ -9709,7 +9721,7 @@
    "auto": true,
    "status": "ok",
    "count": 0,
-   "lastOk": "2027-01-01T16:10:13.886Z",
+   "lastOk": "2027-01-01T17:01:17.856Z",
    "rating": 0.85,
    "change": 0,
    "judged": 0,
@@ -9724,7 +9736,7 @@
    "auto": true,
    "status": "ok",
    "count": 25,
-   "lastOk": "2027-01-01T16:10:13.886Z",
+   "lastOk": "2027-01-01T17:01:17.856Z",
    "rating": 0.9,
    "change": 0,
    "judged": 0,
@@ -9739,7 +9751,7 @@
    "auto": true,
    "status": "ok",
    "count": 10,
-   "lastOk": "2027-01-01T16:10:13.886Z",
+   "lastOk": "2027-01-01T17:01:17.856Z",
    "rating": 0.7,
    "change": 0,
    "judged": 0,
@@ -9754,7 +9766,7 @@
    "auto": true,
    "status": "ok",
    "count": 10,
-   "lastOk": "2027-01-01T16:10:13.886Z",
+   "lastOk": "2027-01-01T17:01:17.856Z",
    "rating": 0.8,
    "change": 0,
    "judged": 0,
@@ -9769,7 +9781,7 @@
    "auto": true,
    "status": "ok",
    "count": 100,
-   "lastOk": "2027-01-01T16:10:13.886Z",
+   "lastOk": "2027-01-01T17:01:17.856Z",
    "rating": 0.55,
    "change": 0,
    "judged": 0,
@@ -9784,7 +9796,7 @@
    "auto": true,
    "status": "ok",
    "count": 50,
-   "lastOk": "2027-01-01T16:10:13.886Z",
+   "lastOk": "2027-01-01T17:01:17.856Z",
    "rating": 0.6,
    "change": 0,
    "judged": 0,
@@ -9799,7 +9811,7 @@
    "auto": true,
    "status": "ok",
    "count": 4,
-   "lastOk": "2027-01-01T16:10:13.886Z",
+   "lastOk": "2027-01-01T17:01:17.856Z",
    "rating": 0.75,
    "change": 0,
    "judged": 0,
@@ -11749,7 +11761,7 @@
     "tbc": false
    }
   ],
-  "fixturesAt": 1798819813886,
+  "fixturesAt": 1798822877856,
   "lastMatch": 1798579942783,
   "next": "2027-01-01T20:00:00.000ZEverton",
   "squad": [
@@ -12232,6 +12244,285 @@
       }
      ]
     }
+   }
+  },
+  "reports": {
+   "2026-12-29-hull-city": {
+    "date": "2026-12-29T19:30:00.000Z",
+    "match": {
+     "opponent": "Hull City",
+     "home": false,
+     "date": "2026-12-29T19:30:00.000Z",
+     "comp": "Premier League",
+     "venue": "MKM Stadium, Hull"
+    },
+    "seen": {
+     "https://www.skysports.com/football/hull-city-vs-leeds-united/report/5102089058151289232": 1,
+     "https://www.dailymail.com/sport/football/article-16396209/Five-star-Leeds-fourth-Daniel-Farkes-men-run-amok-reduce-Hulls-unbeaten-home-record-rubble-leave-fans-dreaming-Europe.html?ns_mchannel=rss&ito=1490&ns_campaign=1490": 0,
+     "https://www.leedsunited.com/en/news/perfect-balance-contrasting-approaches-and-a-send-off-to-remember-graham-smyths-hull-verdict": 1,
+     "https://www.yorkshireeveningpost.co.uk/sport/football/leeds-united/leeds-united-hull-city-daniel-farke-9531407": 0,
+     "https://www.leeds-live.co.uk/sport/leeds-united/daniel-farke-live-reaction-leeds-35114162": 1,
+     "https://www.yorkshireeveningpost.co.uk/sport/football/leeds-united/leeds-united-hull-city-sergej-jakirovic-reaction-9531483": 0,
+     "https://www.yorkshirepost.co.uk/sport/football/leeds-united/daniel-farke-pleased-to-see-leeds-uniteds-hunger-against-complicated-hull-city-9531498": 0,
+     "https://www.yorkshireeveningpost.co.uk/sport/football/leeds-united/leeds-united-hull-city-nico-elvedi-9531871": 0,
+     "https://www.theguardian.com/football/2026/dec/29/hull-leeds-premier-league-match-report": 1,
+     "https://motleedsnews.com/match/tarik-muharemovic-sends-nico-elvedi-message-after-leeds-united-win-vs-hull-city": 1,
+     "https://www.leeds-live.co.uk/sport/leeds-united/we-can-dream-big-nico-35117530": 1,
+     "https://www.leedsunited.com/en/news/nico-elvedi-on-very-special-first-leeds-united-goal": 1,
+     "https://www.leeds-live.co.uk/sport/leeds-united/anton-stach-makes-fitness-admission-35117922": 1
+    },
+    "quotes": [
+     {
+      "name": "Daniel Farke",
+      "role": "Leeds manager",
+      "text": "Perhaps it looked dominant and easy, but it was not. Hull had a nearly flawless home record. The best result you could get here was just a point.",
+      "score": 11,
+      "source": "Sky Sports",
+      "url": "https://www.skysports.com/football/hull-city-vs-leeds-united/report/5102089058151289232"
+     },
+     {
+      "name": "Sergej Jakirovic",
+      "role": "Hull City manager",
+      "text": "When you are short on positions, you know that you can't play your best.",
+      "score": 4.4,
+      "source": "Sky Sports",
+      "url": "https://www.skysports.com/football/hull-city-vs-leeds-united/report/5102089058151289232"
+     },
+     {
+      "name": "Sean Longstaff",
+      "role": "Leeds",
+      "text": "The weekend was disappointing, but we knew we had to move on quickly.",
+      "score": 4.3,
+      "source": "Sky Sports",
+      "url": "https://www.skysports.com/football/hull-city-vs-leeds-united/report/5102089058151289232"
+     },
+     {
+      "name": "Daniel Farke",
+      "role": "Leeds manager",
+      "text": "We were excellent today and showed exactly what was necessary.",
+      "score": 4,
+      "source": "Sky Sports",
+      "url": "https://www.skysports.com/football/hull-city-vs-leeds-united/report/5102089058151289232"
+     },
+     {
+      "name": "Sean Longstaff",
+      "role": "Leeds",
+      "text": "From the start of the game you could tell we were on it and I thought we played really well.",
+      "score": 2,
+      "source": "Sky Sports",
+      "url": "https://www.skysports.com/football/hull-city-vs-leeds-united/report/5102089058151289232"
+     },
+     {
+      "name": "Semi Ajayi’s",
+      "role": null,
+      "text": "When you are short in positions, you know that you cannot play your best. We were far from Premier League level, this is the reality tonight.",
+      "score": 5,
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/football/2026/dec/29/hull-leeds-premier-league-match-report"
+     },
+     {
+      "name": "Regan Slater",
+      "role": "Hull City",
+      "text": "It’s just embarrassing to be on the end of a defeat like that.",
+      "score": 2.3,
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/football/2026/dec/29/hull-leeds-premier-league-match-report"
+     },
+     {
+      "name": "Nico Elvedi",
+      "role": "Leeds",
+      "text": "It was an amazing delivery from Sean, and to see that everybody is happy for me, that it's a special moment.",
+      "score": 9,
+      "source": "Leeds Live",
+      "url": "https://www.leeds-live.co.uk/sport/leeds-united/we-can-dream-big-nico-35117530"
+     },
+     {
+      "name": "Nico Elvedi",
+      "role": "Leeds",
+      "text": "I’m very happy that I scored my first goal.",
+      "score": 6.9,
+      "source": "Leeds Live",
+      "url": "https://www.leeds-live.co.uk/sport/leeds-united/we-can-dream-big-nico-35117530"
+     },
+     {
+      "name": "Nico Elvedi",
+      "role": "Leeds",
+      "text": "I still have to realise that I scored. For me, it's very special and my teammates are also very happy for me.",
+      "score": 8,
+      "source": "Leeds United (official)",
+      "url": "https://www.leedsunited.com/en/news/nico-elvedi-on-very-special-first-leeds-united-goal"
+     },
+     {
+      "name": "Nico Elvedi",
+      "role": "Leeds",
+      "text": "I'm also very happy if he scores and he's very happy if I score. He's a very good friend and we have a good relationship on the pitch.",
+      "score": 8,
+      "source": "Leeds United (official)",
+      "url": "https://www.leedsunited.com/en/news/nico-elvedi-on-very-special-first-leeds-united-goal"
+     },
+     {
+      "name": "Anton Stach",
+      "role": "Leeds",
+      "text": "I hope that when it comes to the new year, it will change. I will be back at 100 per cent and I work hard for it.",
+      "score": 2,
+      "source": "Leeds Live",
+      "url": "https://www.leeds-live.co.uk/sport/leeds-united/anton-stach-makes-fitness-admission-35117922"
+     },
+     {
+      "name": "Anton Stach",
+      "role": "Leeds",
+      "text": "I feel good, obviously, because we were already 3-0 up, so my team made it easy to come into the game.",
+      "score": 2,
+      "source": "Leeds Live",
+      "url": "https://www.leeds-live.co.uk/sport/leeds-united/anton-stach-makes-fitness-admission-35117922"
+     }
+    ],
+    "records": [
+     {
+      "text": "Calvert-Lewin squeezes his spot-kick past Tzolakis going straight down the middle to score his 17th goal of 2026 in the Premier League.",
+      "score": 1,
+      "source": "Sky Sports",
+      "url": "https://www.skysports.com/football/hull-city-vs-leeds-united/report/5102089058151289232"
+     },
+     {
+      "text": "It was all too easy against a Hull team unable to compete on any level as their unbeaten home record was ended in style.",
+      "score": 4,
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/football/2026/dec/29/hull-leeds-premier-league-match-report"
+     },
+     {
+      "text": "The striker took control and thrashed the spot-kick down the middle for his 11th goal of the season.",
+      "score": 3,
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/football/2026/dec/29/hull-leeds-premier-league-match-report"
+     },
+     {
+      "text": "Leeds went up to fourth in the Premier League table upon their 5-0 mauling of Hull City, during which Elvedi headed home his first goal in a Leeds shirt.",
+      "score": 2,
+      "source": "Leeds Live",
+      "url": "https://www.leeds-live.co.uk/sport/leeds-united/we-can-dream-big-nico-35117530"
+     },
+     {
+      "text": "Stach netted his first goals since his rasping, match-winning free-kick against Nottingham Forest on the opening day of the season.",
+      "score": 3,
+      "source": "Leeds Live",
+      "url": "https://www.leeds-live.co.uk/sport/leeds-united/anton-stach-makes-fitness-admission-35117922"
+     },
+     {
+      "text": "His brace marked the first time he had netted twice in a single Leeds match since his arrival 18 months ago.",
+      "score": 3,
+      "source": "Leeds Live",
+      "url": "https://www.leeds-live.co.uk/sport/leeds-united/anton-stach-makes-fitness-admission-35117922"
+     }
+    ],
+    "sky": "hull-city-vs-leeds-united/5102089058151289232",
+    "score": [
+     5,
+     0
+    ],
+    "goals": {
+     "us": [
+      {
+       "name": "Dominic Calvert-Lewin",
+       "at": [
+        {
+         "min": "5",
+         "pen": true
+        }
+       ]
+      },
+      {
+       "name": "James Justin",
+       "at": [
+        {
+         "min": "37"
+        }
+       ]
+      },
+      {
+       "name": "Nico Elvedi",
+       "at": [
+        {
+         "min": "40"
+        }
+       ]
+      },
+      {
+       "name": "Anton Stach",
+       "at": [
+        {
+         "min": "80"
+        },
+        {
+         "min": "87"
+        }
+       ]
+      }
+     ],
+     "them": []
+    },
+    "stats": [
+     [
+      "Possession",
+      "70.9%",
+      "29.1%"
+     ],
+     [
+      "Expected goals",
+      "2.31",
+      "0.14"
+     ],
+     [
+      "Shots",
+      "15",
+      "2"
+     ],
+     [
+      "Shots on target",
+      "6",
+      "2"
+     ],
+     [
+      "Big chances missed",
+      "2",
+      "0"
+     ],
+     [
+      "Saves",
+      "2",
+      "1"
+     ],
+     [
+      "Corners",
+      "7",
+      "2"
+     ],
+     [
+      "Passes completed",
+      "89.1%",
+      "70.3%"
+     ],
+     [
+      "Fouls",
+      "4",
+      "13"
+     ],
+     [
+      "Yellow cards",
+      "0",
+      "3"
+     ],
+     [
+      "Red cards",
+      "0",
+      "0"
+     ]
+    ],
+    "crowd": "24,468",
+    "url": "https://www.skysports.com/football/hull-city-vs-leeds-united/stats/5102089058151289232",
+    "at": 1798822877856,
+    "final": true,
+    "boss": "Sergej Jakirovic"
    }
   }
  },
@@ -13080,7 +13371,7 @@
    "19": "down",
    "20": "down"
   },
-  "at": 1798819813886,
+  "at": 1798822877856,
   "fixtures": [
    {
     "week": 1,
@@ -15865,7 +16156,7 @@
     "date": "2027-01-03T16:30:00.000Z"
    }
   },
-  "oddsAt": 1798819813886,
+  "oddsAt": 1798822877856,
   "played": {
    "ARS_COV": "2026-08-21T19:00:00.000Z",
    "HUL_MUN": "2026-08-22T11:30:00.000Z",
@@ -17788,7 +18079,7 @@
     "r": "L"
    }
   ],
-  "at": 1798819813886
+  "at": 1798822877856
  },
  "rivalsFixed": true,
  "verdicts": [],
@@ -18733,6 +19024,6 @@
    "Ipswich": "UCjNwxJec96lMWgCXjEDhXgQ",
    "Hull": "UC8MRV5E-Bi5qWomGjOF0ZQg"
   },
-  "at": 1798819813886
+  "at": 1798822877856
  }
 }
