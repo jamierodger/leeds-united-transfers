@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T11:57:02.969Z",
+ "updated": "2027-01-01T12:04:10.277Z",
  "reports": [
   {
    "title": "Premier League transfer news: What every club plans to do in 2027 January window",
@@ -8313,6 +8313,18 @@
    "kind": "opinion",
    "opinion": true,
    "players": []
+  },
+  {
+   "title": "Abbie Graham donates Christmas presents to Healthy Holidays children",
+   "url": "https://www.leedsunited.com/en/news/abbie-graham-donates-christmas-presents-to-healthy-holidays-children",
+   "source": "Leeds United (official)",
+   "date": "2027-01-01T12:00:00.000Z",
+   "category": "Women and academy",
+   "unsure": false,
+   "origin": "Leeds United (official)",
+   "kind": "report",
+   "opinion": false,
+   "players": []
   }
  ],
  "players": {
@@ -9410,8 +9422,8 @@
    "reliability": 1,
    "auto": true,
    "status": "ok",
-   "count": 3,
-   "lastOk": "2027-01-01T11:57:02.969Z",
+   "count": 4,
+   "lastOk": "2027-01-01T12:04:10.277Z",
    "rating": 1,
    "change": 0,
    "judged": 0,
@@ -9426,7 +9438,7 @@
    "auto": true,
    "status": "ok",
    "count": 19,
-   "lastOk": "2027-01-01T11:57:02.969Z",
+   "lastOk": "2027-01-01T12:04:10.277Z",
    "rating": 0.85,
    "change": 0,
    "judged": 0,
@@ -9441,7 +9453,7 @@
    "auto": true,
    "status": "ok",
    "count": 15,
-   "lastOk": "2027-01-01T11:57:02.969Z",
+   "lastOk": "2027-01-01T12:04:10.277Z",
    "rating": 0.75,
    "change": 0,
    "judged": 0,
@@ -9456,7 +9468,7 @@
    "auto": true,
    "status": "ok",
    "count": 10,
-   "lastOk": "2027-01-01T11:57:02.969Z",
+   "lastOk": "2027-01-01T12:04:10.277Z",
    "rating": 0.5,
    "change": 0,
    "judged": 0,
@@ -9470,8 +9482,8 @@
    "reliability": 0.3,
    "auto": true,
    "status": "ok",
-   "count": 77,
-   "lastOk": "2027-01-01T11:57:02.969Z",
+   "count": 76,
+   "lastOk": "2027-01-01T12:04:10.277Z",
    "rating": 0.2571428571428571,
    "change": -4,
    "judged": 0,
@@ -9488,8 +9500,8 @@
    "reliability": 0.35,
    "auto": true,
    "status": "ok",
-   "count": 207,
-   "lastOk": "2027-01-01T11:57:02.969Z",
+   "count": 202,
+   "lastOk": "2027-01-01T12:04:10.277Z",
    "rating": 0.35,
    "change": 0,
    "judged": 0,
@@ -9504,7 +9516,7 @@
    "auto": true,
    "status": "ok",
    "count": 20,
-   "lastOk": "2027-01-01T11:57:02.969Z",
+   "lastOk": "2027-01-01T12:04:10.277Z",
    "rating": 0.9,
    "change": 0,
    "judged": 0,
@@ -9519,7 +9531,7 @@
    "auto": true,
    "status": "ok",
    "count": 5,
-   "lastOk": "2027-01-01T11:57:02.969Z",
+   "lastOk": "2027-01-01T12:04:10.277Z",
    "rating": 0.88,
    "change": 0,
    "judged": 0,
@@ -9534,7 +9546,7 @@
    "auto": true,
    "status": "ok",
    "count": 20,
-   "lastOk": "2027-01-01T11:57:02.969Z",
+   "lastOk": "2027-01-01T12:04:10.277Z",
    "rating": 0.85,
    "change": 0,
    "judged": 0,
@@ -9549,7 +9561,7 @@
    "auto": true,
    "status": "ok",
    "count": 25,
-   "lastOk": "2027-01-01T11:57:02.969Z",
+   "lastOk": "2027-01-01T12:04:10.277Z",
    "rating": 0.6,
    "change": 0,
    "judged": 0,
@@ -9564,7 +9576,7 @@
    "auto": true,
    "status": "ok",
    "count": 100,
-   "lastOk": "2027-01-01T11:57:02.969Z",
+   "lastOk": "2027-01-01T12:04:10.277Z",
    "rating": 0.9,
    "change": 0,
    "judged": 0,
@@ -9579,7 +9591,7 @@
    "auto": true,
    "status": "ok",
    "count": 1,
-   "lastOk": "2027-01-01T11:57:02.969Z",
+   "lastOk": "2027-01-01T12:04:10.277Z",
    "rating": 0.85,
    "change": 0,
    "judged": 0,
@@ -9594,7 +9606,7 @@
    "auto": true,
    "status": "ok",
    "count": 25,
-   "lastOk": "2027-01-01T11:57:02.969Z",
+   "lastOk": "2027-01-01T12:04:10.277Z",
    "rating": 0.9,
    "change": 0,
    "judged": 0,
@@ -9609,7 +9621,7 @@
    "auto": true,
    "status": "ok",
    "count": 10,
-   "lastOk": "2027-01-01T11:57:02.969Z",
+   "lastOk": "2027-01-01T12:04:10.277Z",
    "rating": 0.7,
    "change": 0,
    "judged": 0,
@@ -9624,7 +9636,7 @@
    "auto": true,
    "status": "ok",
    "count": 10,
-   "lastOk": "2027-01-01T11:57:02.969Z",
+   "lastOk": "2027-01-01T12:04:10.277Z",
    "rating": 0.8,
    "change": 0,
    "judged": 0,
@@ -9639,7 +9651,7 @@
    "auto": true,
    "status": "ok",
    "count": 100,
-   "lastOk": "2027-01-01T11:57:02.969Z",
+   "lastOk": "2027-01-01T12:04:10.277Z",
    "rating": 0.55,
    "change": 0,
    "judged": 0,
@@ -9654,7 +9666,7 @@
    "auto": true,
    "status": "ok",
    "count": 50,
-   "lastOk": "2027-01-01T11:57:02.969Z",
+   "lastOk": "2027-01-01T12:04:10.277Z",
    "rating": 0.6,
    "change": 0,
    "judged": 0,
@@ -9669,7 +9681,7 @@
    "auto": true,
    "status": "ok",
    "count": 4,
-   "lastOk": "2027-01-01T11:57:02.969Z",
+   "lastOk": "2027-01-01T12:04:10.277Z",
    "rating": 0.75,
    "change": 0,
    "judged": 0,
@@ -10186,27 +10198,17 @@
    "name": "Sam Chambers",
    "no": null,
    "pos": "MF",
-   "status": "left",
-   "club": null,
-   "until": null,
+   "status": "loan-out",
+   "club": "Northampton Town",
+   "until": "30 June 2027",
    "loanFrom": null,
-   "since": 1798803866135,
+   "since": 1798805050277,
    "onWiki": true,
    "page": "Sam Chambers",
    "id": "sam-chambers"
   }
  },
- "moves": [
-  {
-   "name": "Sam Chambers",
-   "type": "left",
-   "club": null,
-   "date": "2027-01-01T11:44:26.135Z",
-   "by": [
-    "Wikipedia"
-   ]
-  }
- ],
+ "moves": [],
  "track": {},
  "settled": {},
  "found": {
@@ -11611,7 +11613,7 @@
     "tbc": false
    }
   ],
-  "fixturesAt": 1798804622969,
+  "fixturesAt": 1798805050277,
   "lastMatch": 1798579942783,
   "next": "2027-01-01T20:00:00.000ZEverton",
   "squad": [
@@ -12098,45 +12100,13 @@
   }
  },
  "brief": {
-  "key": "v10|Leeds eye scoring sensation who's just enjoyed an 'astonishing' 2026 - report|£30m star poised to leave as Farke & Leeds want him already - report|Leeds United fans on Hull City ‘demolition’, Anton Stach hope & Everton predictions|Henry Winter shares two-word reaction to Daniel Farke contract news at Leeds|Everything Daniel Farke has said on January transfer window amid Leeds United outlook|Leeds United new signings January 2027: Full list of confirmed transfers in and out, plus net spend|Why Leeds' rotations have been a Premier League revelation this season|Daniel Farke explains why is playing down Leeds United’s Europe talk with candid remarks|Leeds United news: Daniel Farke signs new Elland Road deal with contract length revealed|Leeds United man makes January plan clear – Will be exploring his options|Gary Neville in one-word agreement as Leeds hailed on his own podcast|Daniel Farke's new contract gives him the chance to mould Leeds United his way|Daniel Farke’s first words after signing new Leeds United contract with Paraag Marathe statement|Dominic Calvert-Lewin finds his ‘flow state’ to continue Leeds renaissance|Farke signs new Leeds contract|Daniel Farke signs new Leeds United contact with length of deal revealed|Farke signs new Leeds deal until 2029|Daniel Farke’s new Leeds United contract length confirmed as Whites boss speaks out on new deal|Daniel Farke extends Leeds United contract and sets ' very, very, very long-term' sights on Premier League title|Leeds man responds to Barcelona rumours – Spain return would be welcomed|Matchday programmes on sale for Everton clash|Supporter information for New Years Day Everton fixture|Daniel Farke: The Leeds United story so far..|Daniel Farke hails supporters as ‘biggest asset’ to Leeds United|\"I fell in love\" Exclusive interview with Daniel Farke|Paraag Marathe and Robbie Evans on Daniel Farke’s new deal|Daniel Farke opens up on contract relief, Thorp Arch relationships and 2029 hopes|The boxes 'picky' Daniel Farke has ticked en route to a new Elland Road contract|Daniel Farke signs new contract with Leeds United|‘I am very happy here’ - Nico Elvedi on life in Leeds & superb start to the season|Gabi's apology, new contract, new hero and 'Air DCL' - Leeds United's best images of 2026|FPL: England international continues to impress|A look back on the top 10 moments of Daniel Farke's time at Leeds United",
-  "at": "2027-01-01T11:40:22.446Z",
-  "overall": "Daniel Farke has signed a new contract until 2029 amid several transfer reports and upcoming fixtures.",
+  "key": "v10|Leeds eye scoring sensation who's just enjoyed an 'astonishing' 2026 - report|Abbie Graham donates Christmas presents to Healthy Holidays children|Leeds United fans on Hull City ‘demolition’, Anton Stach hope & Everton predictions|Henry Winter shares two-word reaction to Daniel Farke contract news at Leeds|Everything Daniel Farke has said on January transfer window amid Leeds United outlook|Leeds United new signings January 2027: Full list of confirmed transfers in and out, plus net spend|Why Leeds' rotations have been a Premier League revelation this season|Daniel Farke explains why is playing down Leeds United’s Europe talk with candid remarks|Leeds United news: Daniel Farke signs new Elland Road deal with contract length revealed|Leeds United man makes January plan clear – Will be exploring his options|Gary Neville in one-word agreement as Leeds hailed on his own podcast|Daniel Farke's new contract gives him the chance to mould Leeds United his way|Daniel Farke’s first words after signing new Leeds United contract with Paraag Marathe statement|Dominic Calvert-Lewin finds his ‘flow state’ to continue Leeds renaissance|Farke signs new Leeds contract|Daniel Farke signs new Leeds United contact with length of deal revealed|Farke signs new Leeds deal until 2029|Daniel Farke’s new Leeds United contract length confirmed as Whites boss speaks out on new deal|Daniel Farke extends Leeds United contract and sets ' very, very, very long-term' sights on Premier League title|Leeds man responds to Barcelona rumours – Spain return would be welcomed",
+  "at": "2027-01-01T12:04:20.866Z",
+  "overall": null,
   "points": [
    {
-    "topic": "Transfers",
-    "text": "Reports suggest Leeds are monitoring Cardiff City midfielder Jack Moylan. Bilal El Khannouss is also being linked with a move to Elland Road from Stuttgart.",
-    "from": [
-     {
-      "title": "Leeds eye scoring sensation who's just enjoyed an 'astonishing' 2026 - report",
-      "url": "https://motleedsnews.com/transfers/how-much-cardiff-city-are-after-as-leeds-united-eye-scoring-sensation-jack-moylan",
-      "source": "MOT Leeds News"
-     },
-     {
-      "title": "£30m star poised to leave as Farke & Leeds want him already - report",
-      "url": "https://motleedsnews.com/transfers/bilal-el-khannouss-poised-to-quit-as-leeds-united-and-daniel-farke-want-30m-star",
-      "source": "MOT Leeds News"
-     }
-    ]
-   },
-   {
-    "topic": "Transfers",
-    "text": "Striker Mateo Joseph plans to look at his options at the end of the January transfer window.",
-    "from": [
-     {
-      "title": "Leeds United man makes January plan clear – Will be exploring his options",
-      "url": "https://sportwitness.co.uk/leeds-united-man-makes-january-plan-clear-will-be-exploring-his-options/",
-      "source": "Sport Witness"
-     },
-     {
-      "title": "Leeds man responds to Barcelona rumours – Spain return would be welcomed",
-      "url": "https://sportwitness.co.uk/leeds-man-responds-to-barcelona-rumours-spain-return-would-be-welcomed/",
-      "source": "Sport Witness"
-     }
-    ]
-   },
-   {
     "topic": "Manager",
-    "text": "Daniel Farke has signed a new contract extension at Elland Road which runs until at least the summer of 2029.",
+    "text": "Daniel Farke has signed a new contract extension at Elland Road which keeps him at the club until at least the summer of 2029.",
     "from": [
      {
       "title": "Henry Winter shares two-word reaction to Daniel Farke contract news at Leeds",
@@ -12162,22 +12132,17 @@
    },
    {
     "topic": "Other",
-    "text": "Leeds United will host Everton at Elland Road on New Year's Day.",
+    "text": "Women's forward Abbie Graham donated Christmas presents to children at Healthy Holidays.",
     "from": [
      {
-      "title": "Matchday programmes on sale for Everton clash",
-      "url": "https://www.leedsunited.com/en/news/matchday-programmes-on-sale-for-everton-clash",
-      "source": "Leeds United (official)"
-     },
-     {
-      "title": "Supporter information for New Years Day Everton fixture",
-      "url": "https://www.leedsunited.com/en/news/supporter-information-for-new-years-day-everton-fixture",
+      "title": "Abbie Graham donates Christmas presents to Healthy Holidays children",
+      "url": "https://www.leedsunited.com/en/news/abbie-graham-donates-christmas-presents-to-healthy-holidays-children",
       "source": "Leeds United (official)"
      }
     ]
    }
   ],
-  "stories": 33
+  "stories": 20
  },
  "league": {
   "season": "2026-27",
@@ -12936,7 +12901,7 @@
    "19": "down",
    "20": "down"
   },
-  "at": 1798804622969,
+  "at": 1798805050277,
   "fixtures": [
    {
     "week": 1,
@@ -15721,7 +15686,7 @@
     "date": "2027-01-03T16:30:00.000Z"
    }
   },
-  "oddsAt": 1798804622969,
+  "oddsAt": 1798805050277,
   "played": {
    "ARS_COV": "2026-08-21T19:00:00.000Z",
    "HUL_MUN": "2026-08-22T11:30:00.000Z",
@@ -17644,7 +17609,7 @@
     "r": "L"
    }
   ],
-  "at": 1798804622969
+  "at": 1798805050277
  },
  "rivalsFixed": true,
  "verdicts": [],
@@ -18584,6 +18549,6 @@
    "Ipswich": "UCjNwxJec96lMWgCXjEDhXgQ",
    "Hull": "UC8MRV5E-Bi5qWomGjOF0ZQg"
   },
-  "at": 1798804622969
+  "at": 1798805050277
  }
 }
