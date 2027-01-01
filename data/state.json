@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T18:50:21.800Z",
+ "updated": "2027-01-01T19:05:17.196Z",
  "reports": [
   {
    "title": "Premier League transfer news: What every club plans to do in 2027 January window",
@@ -8544,6 +8544,18 @@
    "kind": "report",
    "opinion": false,
    "players": []
+  },
+  {
+   "title": "Leeds United team news vs Everton confirmed with one change as recent injury absence starts",
+   "url": "https://www.yorkshireeveningpost.co.uk/sport/football/leeds-united/leeds-united-everton-team-news-9535644",
+   "source": "Yorkshire Evening Post",
+   "date": "2027-01-01T18:49:32.000Z",
+   "category": "Injuries and team news",
+   "unsure": false,
+   "origin": "Yorkshire Evening Post",
+   "kind": "report",
+   "opinion": false,
+   "players": []
   }
  ],
  "players": {
@@ -9654,7 +9666,7 @@
    "auto": true,
    "status": "ok",
    "count": 3,
-   "lastOk": "2027-01-01T18:50:21.800Z",
+   "lastOk": "2027-01-01T19:05:17.196Z",
    "rating": 1,
    "change": 0,
    "judged": 0,
@@ -9669,7 +9681,7 @@
    "auto": true,
    "status": "ok",
    "count": 19,
-   "lastOk": "2027-01-01T18:50:21.800Z",
+   "lastOk": "2027-01-01T19:05:17.196Z",
    "rating": 0.85,
    "change": 0,
    "judged": 0,
@@ -9684,7 +9696,7 @@
    "auto": true,
    "status": "ok",
    "count": 15,
-   "lastOk": "2027-01-01T18:50:21.800Z",
+   "lastOk": "2027-01-01T19:05:17.196Z",
    "rating": 0.75,
    "change": 0,
    "judged": 0,
@@ -9699,7 +9711,7 @@
    "auto": true,
    "status": "ok",
    "count": 10,
-   "lastOk": "2027-01-01T18:50:21.800Z",
+   "lastOk": "2027-01-01T19:05:17.196Z",
    "rating": 0.5,
    "change": 0,
    "judged": 0,
@@ -9714,7 +9726,7 @@
    "auto": true,
    "status": "ok",
    "count": 82,
-   "lastOk": "2027-01-01T18:50:21.800Z",
+   "lastOk": "2027-01-01T19:05:17.196Z",
    "rating": 0.2571428571428571,
    "change": -4,
    "judged": 0,
@@ -9731,8 +9743,8 @@
    "reliability": 0.35,
    "auto": true,
    "status": "ok",
-   "count": 194,
-   "lastOk": "2027-01-01T18:50:21.800Z",
+   "count": 196,
+   "lastOk": "2027-01-01T19:05:17.196Z",
    "rating": 0.35,
    "change": 0,
    "judged": 0,
@@ -9747,7 +9759,7 @@
    "auto": true,
    "status": "ok",
    "count": 20,
-   "lastOk": "2027-01-01T18:50:21.800Z",
+   "lastOk": "2027-01-01T19:05:17.196Z",
    "rating": 0.9,
    "change": 0,
    "judged": 0,
@@ -9761,8 +9773,8 @@
    "reliability": 0.88,
    "auto": true,
    "status": "ok",
-   "count": 3,
-   "lastOk": "2027-01-01T18:50:21.800Z",
+   "count": 4,
+   "lastOk": "2027-01-01T19:05:17.196Z",
    "rating": 0.88,
    "change": 0,
    "judged": 0,
@@ -9777,7 +9789,7 @@
    "auto": true,
    "status": "ok",
    "count": 20,
-   "lastOk": "2027-01-01T18:50:21.800Z",
+   "lastOk": "2027-01-01T19:05:17.196Z",
    "rating": 0.85,
    "change": 0,
    "judged": 0,
@@ -9792,7 +9804,7 @@
    "auto": true,
    "status": "ok",
    "count": 25,
-   "lastOk": "2027-01-01T18:50:21.800Z",
+   "lastOk": "2027-01-01T19:05:17.196Z",
    "rating": 0.6,
    "change": 0,
    "judged": 0,
@@ -9807,7 +9819,7 @@
    "auto": true,
    "status": "ok",
    "count": 100,
-   "lastOk": "2027-01-01T18:50:21.800Z",
+   "lastOk": "2027-01-01T19:05:17.196Z",
    "rating": 0.9,
    "change": 0,
    "judged": 0,
@@ -9822,7 +9834,7 @@
    "auto": true,
    "status": "ok",
    "count": 0,
-   "lastOk": "2027-01-01T18:50:21.800Z",
+   "lastOk": "2027-01-01T19:05:17.196Z",
    "rating": 0.85,
    "change": 0,
    "judged": 0,
@@ -9837,7 +9849,7 @@
    "auto": true,
    "status": "ok",
    "count": 25,
-   "lastOk": "2027-01-01T18:50:21.800Z",
+   "lastOk": "2027-01-01T19:05:17.196Z",
    "rating": 0.9,
    "change": 0,
    "judged": 0,
@@ -9852,7 +9864,7 @@
    "auto": true,
    "status": "ok",
    "count": 10,
-   "lastOk": "2027-01-01T18:50:21.800Z",
+   "lastOk": "2027-01-01T19:05:17.196Z",
    "rating": 0.7,
    "change": 0,
    "judged": 0,
@@ -9867,7 +9879,7 @@
    "auto": true,
    "status": "ok",
    "count": 10,
-   "lastOk": "2027-01-01T18:50:21.800Z",
+   "lastOk": "2027-01-01T19:05:17.196Z",
    "rating": 0.8,
    "change": 0,
    "judged": 0,
@@ -9882,7 +9894,7 @@
    "auto": true,
    "status": "ok",
    "count": 100,
-   "lastOk": "2027-01-01T18:50:21.800Z",
+   "lastOk": "2027-01-01T19:05:17.196Z",
    "rating": 0.55,
    "change": 0,
    "judged": 0,
@@ -9897,7 +9909,7 @@
    "auto": true,
    "status": "ok",
    "count": 50,
-   "lastOk": "2027-01-01T18:50:21.800Z",
+   "lastOk": "2027-01-01T19:05:17.196Z",
    "rating": 0.6,
    "change": 0,
    "judged": 0,
@@ -9912,7 +9924,7 @@
    "auto": true,
    "status": "ok",
    "count": 4,
-   "lastOk": "2027-01-01T18:50:21.800Z",
+   "lastOk": "2027-01-01T19:05:17.196Z",
    "rating": 0.75,
    "change": 0,
    "judged": 0,
@@ -11705,6 +11717,14 @@
     "official": false,
     "date": "2027-01-01T18:28:00.000Z",
     "players": []
+   },
+   "leeds|https://www.yorkshireeveningpost.co.uk/sport/football/leeds-united/leeds-united-everton-team-news-9535644": {
+    "at": 1798830317196,
+    "players": []
+   },
+   "them:Everton|https://www.yorkshireeveningpost.co.uk/sport/football/leeds-united/leeds-united-everton-team-news-9535644": {
+    "at": 1798830317196,
+    "players": []
    }
   },
   "fixtures": [
@@ -11877,7 +11897,7 @@
     "tbc": false
    }
   ],
-  "fixturesAt": 1798829421800,
+  "fixturesAt": 1798830317196,
   "lastMatch": 1798579942783,
   "next": "2027-01-01T20:00:00.000ZEverton",
   "squad": [
@@ -12362,7 +12382,184 @@
     }
    },
    "2027-01-01-everton": {
-    "tries": 0
+    "at": 1798830317196,
+    "final": false,
+    "date": "2027-01-01T20:00:00.000Z",
+    "by": [
+     "Leeds United (official)"
+    ],
+    "us": {
+     "xi": [
+      {
+       "name": "James Trafford",
+       "no": 1
+      },
+      {
+       "name": "Tarik Muharemović",
+       "no": 5
+      },
+      {
+       "name": "James Justin",
+       "no": 24
+      },
+      {
+       "name": "Nico Elvedi",
+       "no": 30
+      },
+      {
+       "name": "Jayden Bogle",
+       "no": 2
+      },
+      {
+       "name": "Gabriel Gudmundsson",
+       "no": 3
+      },
+      {
+       "name": "Ethan Ampadu",
+       "no": 4
+      },
+      {
+       "name": "Ao Tanaka",
+       "no": 22
+      },
+      {
+       "name": "Sean Longstaff",
+       "no": 8
+      },
+      {
+       "name": "Noah Okafor",
+       "no": 19
+      },
+      {
+       "name": "Dominic Calvert-Lewin",
+       "no": 9
+      }
+     ],
+     "subs": [
+      {
+       "name": "Joe Rodon",
+       "no": 6
+      },
+      {
+       "name": "Daniel James",
+       "no": 7
+      },
+      {
+       "name": "Harry Wilson",
+       "no": 10
+      },
+      {
+       "name": "Lukas Nmecha",
+       "no": 14
+      },
+      {
+       "name": "Jaka Bijol",
+       "no": 15
+      },
+      {
+       "name": "Michael Zetterer",
+       "no": 16
+      },
+      {
+       "name": "Anton Stach",
+       "no": 18
+      },
+      {
+       "name": "Melvin Bard",
+       "no": 26
+      },
+      {
+       "name": "Ilia Gruev",
+       "no": 44
+      }
+     ]
+    },
+    "them": {
+     "xi": [
+      {
+       "name": "Jordan Pickford",
+       "no": 1
+      },
+      {
+       "name": "Jarrad Branthwaite",
+       "no": 4
+      },
+      {
+       "name": "James Tarkowski",
+       "no": 6
+      },
+      {
+       "name": "Jake O'Brien",
+       "no": 15
+      },
+      {
+       "name": "Vitalii Mykolenko",
+       "no": 16
+      },
+      {
+       "name": "James Garner",
+       "no": 37
+      },
+      {
+       "name": "Harrison Armstrong",
+       "no": 45
+      },
+      {
+       "name": "Kiernan Dewsbury-Hall",
+       "no": 8
+      },
+      {
+       "name": "Charly Alcaraz",
+       "no": 24
+      },
+      {
+       "name": "Merlin Röhl",
+       "no": 34
+      },
+      {
+       "name": "Brennan Johnson",
+       "no": 22
+      }
+     ],
+     "subs": [
+      {
+       "name": "Ainsley Maitland-Niles",
+       "no": 2
+      },
+      {
+       "name": "Michael Keane",
+       "no": 5
+      },
+      {
+       "name": "Jack Grealish",
+       "no": 10
+      },
+      {
+       "name": "Thierno Barry",
+       "no": 11
+      },
+      {
+       "name": "Mark Travers",
+       "no": 12
+      },
+      {
+       "name": "Tyrique George",
+       "no": 19
+      },
+      {
+       "name": "Tyler Dibling",
+       "no": 20
+      },
+      {
+       "name": "Tom King",
+       "no": 31
+      },
+      {
+       "name": "Braiden Graham",
+       "no": 58
+      }
+     ]
+    }
    }
   },
   "reports": {
@@ -12420,7 +12617,17 @@
      "https://motleedsnews.com/match/tim-sherwood-names-club-ethan-ampadu-should-be-at-after-special-leeds-display": 1,
      "https://www.dailymail.com/sport/football/article-16401963/THE-BREAKDOWN-Leeds-Ethan-Ampadu-Dominic-Calvert-Lewin.html?ns_mchannel=rss&ito=1490&ns_campaign=1490": 0,
      "https://motleedsnews.com/match/joe-hart-raves-over-understated-leeds-united-ace-who-daniel-farke-will-love": 1,
-     "https://motleedsnews.com/match/jimmy-floyd-hasselbaink-amazed-by-absolutely-magnificent-leeds-star-who-has-it-all": 1
+     "https://motleedsnews.com/match/jimmy-floyd-hasselbaink-amazed-by-absolutely-magnificent-leeds-star-who-has-it-all": 1,
+     "https://motleedsnews.com/match/gabby-agbonlahor-names-key-to-leeds-european-chances-amid-terrible-thing-he-witnessed-recently": 1,
+     "https://www.yorkshireeveningpost.co.uk/sport/football/leeds-united/leeds-united-daniel-farke-sean-longstaff-9533581": 0,
+     "https://www.yorkshirepost.co.uk/sport/football/leeds-united/daniel-farke-extends-leeds-united-contract-and-sets-very-very-very-long-term-sights-on-premier-league-title-9533755": 0,
+     "https://www.yorkshireeveningpost.co.uk/sport/football/leeds-united/leeds-united-daniel-farke-signs-contract-length-9534350": 0,
+     "https://www.theguardian.com/football/2026/dec/31/dominic-calvert-lewin-id-like-everyone-on-the-planet-to-feel-the-way-im-feeling-now": 1,
+     "https://motleedsnews.com/match/henry-winter-shares-two-word-reaction-to-daniel-farke-contract-news-at-leeds": 1,
+     "https://motleedsnews.com/match/alan-shearer-and-micah-richards-share-same-reaction-to-mad-gary-lineker-reveal-on-leeds-wow": 1,
+     "https://motleedsnews.com/match/dominic-calvert-lewin-concern-raised-live-on-sky-sports-thats-a-massive-problem-for-leeds": 1,
+     "https://motleedsnews.com/match/deeney-delivers-unbelievable-verdict-on-leeds-ace-tarik-muharemovic-after-what-hes-noticed-elsewhere": 1,
+     "https://motleedsnews.com/next-manager/sam-matterface-delivers-reminder-to-leeds-fans-in-honest-verdict-on-daniel-farkes-new-contract": 1
     },
     "quotes": [
      {
@@ -12622,6 +12829,14 @@
       "score": 6.7,
       "source": "MOT Leeds News",
       "url": "https://motleedsnews.com/match/jimmy-floyd-hasselbaink-amazed-by-absolutely-magnificent-leeds-star-who-has-it-all"
+     },
+     {
+      "name": "Dominic Calvert-Lewin",
+      "role": "Leeds",
+      "text": "Scoring goals at Elland Road is my favourite thing to do. The Leeds fans have taken to me and I’ve taken to them.",
+      "score": 8,
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/football/2026/dec/31/dominic-calvert-lewin-id-like-everyone-on-the-planet-to-feel-the-way-im-feeling-now"
      }
     ],
     "records": [
@@ -12684,6 +12899,18 @@
       "score": 1,
       "source": "MOT Leeds News",
       "url": "https://motleedsnews.com/match/jimmy-floyd-hasselbaink-amazed-by-absolutely-magnificent-leeds-star-who-has-it-all"
+     },
+     {
+      "text": "Leeds ended the year in stunning fashion as they defeated Hull City 5-0 at the MKM Stadium on Tuesday - their biggest win of the season.",
+      "score": 3,
+      "source": "MOT Leeds News",
+      "url": "https://motleedsnews.com/match/gabby-agbonlahor-names-key-to-leeds-european-chances-amid-terrible-thing-he-witnessed-recently"
+     },
+     {
+      "text": "As pointed out by Lineker on Friday's The Rest is Football podcast, it was Leeds' joint-biggest away win ever.",
+      "score": 3,
+      "source": "MOT Leeds News",
+      "url": "https://motleedsnews.com/match/alan-shearer-and-micah-richards-share-same-reaction-to-mad-gary-lineker-reveal-on-leeds-wow"
      }
     ],
     "sky": "hull-city-vs-leeds-united/5102089058151289232",
@@ -13611,7 +13838,7 @@
    "19": "down",
    "20": "down"
   },
-  "at": 1798829421800,
+  "at": 1798830317196,
   "fixtures": [
    {
     "week": 1,
@@ -16396,7 +16623,7 @@
     "date": "2027-01-03T16:30:00.000Z"
    }
   },
-  "oddsAt": 1798829421800,
+  "oddsAt": 1798830317196,
   "played": {
    "ARS_COV": "2026-08-21T19:00:00.000Z",
    "HUL_MUN": "2026-08-22T11:30:00.000Z",
@@ -18319,7 +18546,7 @@
     "r": "L"
    }
   ],
-  "at": 1798829421800
+  "at": 1798830317196
  },
  "rivalsFixed": true,
  "verdicts": [],
@@ -19269,6 +19496,6 @@
    "Ipswich": "UCjNwxJec96lMWgCXjEDhXgQ",
    "Hull": "UC8MRV5E-Bi5qWomGjOF0ZQg"
   },
-  "at": 1798829421800
+  "at": 1798830317196
  }
 }

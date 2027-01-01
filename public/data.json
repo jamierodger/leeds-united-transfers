@@ -651,7 +651,7 @@
   }
  ],
  "moves": [],
- "updated": "2027-01-01T18:50:21.800Z",
+ "updated": "2027-01-01T19:05:17.196Z",
  "seeded": false,
  "players": [
   {
@@ -911,90 +911,6 @@
    ]
   },
   {
-   "id": "camilo-duran",
-   "name": "Camilo Durán",
-   "done": null,
-   "dir": "in",
-   "no": null,
-   "clubs": [
-    "Celtic"
-   ],
-   "age": 24,
-   "nat": "Colombian",
-   "pos": "forward",
-   "stats": {
-    "club": "Celtic",
-    "apps": 20,
-    "goals": 15
-   },
-   "wiki": "https://en.wikipedia.org/wiki/Camilo_Dur%C3%A1n",
-   "verified": true,
-   "stage": "Interest",
-   "firm": [
-    "Celtic"
-   ],
-   "cred": {
-    "score": 62,
-    "label": "Credible",
-    "why": [
-     "3 original sources, strongest: Daily Mail",
-     "Repeated on 4 days over 30 days"
-    ]
-   },
-   "heat": 0.58,
-   "trend": "hotter",
-   "days": [
-    0,
-    0,
-    1,
-    0,
-    0,
-    0,
-    1,
-    0,
-    0,
-    0,
-    0,
-    1,
-    0,
-    0
-   ],
-   "first": "2026-11-30T12:00:00.000Z",
-   "last": "2026-12-30T11:13:54.000Z",
-   "reports": [
-    {
-     "title": "Man Utd, Tottenham 'closely monitoring' Leeds United-linked attacker ahead of January transfer window",
-     "url": "https://www.sportsmole.co.uk/football/celtic/transfer-talk/news/man-utd-tottenham-monitoring-leeds-linked-attacker-ahead-of-january-window_612080.html",
-     "source": "Sports Mole",
-     "origin": "Sports Mole",
-     "date": "2026-12-30T11:13:54.000Z",
-     "note": "This is about Camilo Durán"
-    },
-    {
-     "title": "‘Decisive’ conditions for Leeds to seal record-breaking deal for £30m striker - report",
-     "url": "https://motleedsnews.com/transfers/what-could-be-decisive-for-leeds-to-seal-record-breaking-camilo-duran-transfer-from-celtic",
-     "source": "MOT Leeds News",
-     "origin": "MOT Leeds News",
-     "date": "2026-12-25T10:00:00.000Z",
-     "note": "This is about Camilo Durán"
-    },
-    {
-     "title": "Leeds may now be tempted to sign summer targets they've already identified in January - report",
-     "url": "https://motleedsnews.com/transfers/leeds-may-want-to-trigger-early-bilal-el-khannouss-or-camilo-duran-transfer-for-special-feat",
-     "source": "MOT Leeds News",
-     "origin": "Daily Mail",
-     "date": "2026-12-21T12:00:00.000Z"
-    },
-    {
-     "title": "‘Finished’ £25m Elland Road player could leave in January",
-     "url": "https://www.sportsmole.co.uk/football/leeds-united/transfer-talk/news/finished-elland-roads-gbp25m-leeds-star-could-leave-in-january_610196.html",
-     "source": "Sports Mole",
-     "origin": "Sports Mole",
-     "date": "2026-11-30T12:00:00.000Z"
-    }
-   ]
-  },
-  {
    "id": "conor-gallagher",
    "name": "Conor Gallagher",
    "done": null,
@@ -1069,6 +985,90 @@
      "origin": "TEAMtalk",
      "date": "2026-12-23T14:03:22.000Z",
      "note": "This is about Conor Gallagher"
+    }
+   ]
+  },
+  {
+   "id": "camilo-duran",
+   "name": "Camilo Durán",
+   "done": null,
+   "dir": "in",
+   "no": null,
+   "clubs": [
+    "Celtic"
+   ],
+   "age": 24,
+   "nat": "Colombian",
+   "pos": "forward",
+   "stats": {
+    "club": "Celtic",
+    "apps": 20,
+    "goals": 15
+   },
+   "wiki": "https://en.wikipedia.org/wiki/Camilo_Dur%C3%A1n",
+   "verified": true,
+   "stage": "Interest",
+   "firm": [
+    "Celtic"
+   ],
+   "cred": {
+    "score": 62,
+    "label": "Credible",
+    "why": [
+     "3 original sources, strongest: Daily Mail",
+     "Repeated on 4 days over 30 days"
+    ]
+   },
+   "heat": 0.57,
+   "trend": "hotter",
+   "days": [
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0
+   ],
+   "first": "2026-11-30T12:00:00.000Z",
+   "last": "2026-12-30T11:13:54.000Z",
+   "reports": [
+    {
+     "title": "Man Utd, Tottenham 'closely monitoring' Leeds United-linked attacker ahead of January transfer window",
+     "url": "https://www.sportsmole.co.uk/football/celtic/transfer-talk/news/man-utd-tottenham-monitoring-leeds-linked-attacker-ahead-of-january-window_612080.html",
+     "source": "Sports Mole",
+     "origin": "Sports Mole",
+     "date": "2026-12-30T11:13:54.000Z",
+     "note": "This is about Camilo Durán"
+    },
+    {
+     "title": "‘Decisive’ conditions for Leeds to seal record-breaking deal for £30m striker - report",
+     "url": "https://motleedsnews.com/transfers/what-could-be-decisive-for-leeds-to-seal-record-breaking-camilo-duran-transfer-from-celtic",
+     "source": "MOT Leeds News",
+     "origin": "MOT Leeds News",
+     "date": "2026-12-25T10:00:00.000Z",
+     "note": "This is about Camilo Durán"
+    },
+    {
+     "title": "Leeds may now be tempted to sign summer targets they've already identified in January - report",
+     "url": "https://motleedsnews.com/transfers/leeds-may-want-to-trigger-early-bilal-el-khannouss-or-camilo-duran-transfer-for-special-feat",
+     "source": "MOT Leeds News",
+     "origin": "Daily Mail",
+     "date": "2026-12-21T12:00:00.000Z"
+    },
+    {
+     "title": "‘Finished’ £25m Elland Road player could leave in January",
+     "url": "https://www.sportsmole.co.uk/football/leeds-united/transfer-talk/news/finished-elland-roads-gbp25m-leeds-star-could-leave-in-january_610196.html",
+     "source": "Sports Mole",
+     "origin": "Sports Mole",
+     "date": "2026-11-30T12:00:00.000Z"
     }
    ]
   },
@@ -1229,7 +1229,7 @@
      "Someone involved has denied or played it down"
     ]
    },
-   "heat": 0.5,
+   "heat": 0.49,
    "trend": "hotter",
    "days": [
     0,
@@ -1723,7 +1723,7 @@
      "1 original source, strongest: Tuttosport"
     ]
    },
-   "heat": 0.11,
+   "heat": 0.1,
    "trend": "colder",
    "days": [
     0,
@@ -2398,6 +2398,14 @@
    "origin": "The Guardian",
    "date": "2027-01-01T18:49:34.000Z",
    "category": "Matches"
+  },
+  {
+   "title": "Leeds United team news vs Everton confirmed with one change as recent injury absence starts",
+   "url": "https://www.yorkshireeveningpost.co.uk/sport/football/leeds-united/leeds-united-everton-team-news-9535644",
+   "source": "Yorkshire Evening Post",
+   "origin": "Yorkshire Evening Post",
+   "date": "2027-01-01T18:49:32.000Z",
+   "category": "Injuries and team news"
   },
   {
    "title": "Leeds vs Everton - Premier League LIVE: High-flying hosts welcome David Moyes' strugglers to Elland Road",
@@ -3600,14 +3608,6 @@
    "category": "Matches"
   },
   {
-   "title": "Premier League: Gianluigi Donnarumma DROPPED for Man City's visit to Everton, Brighton equalise at Spurs and Leeds beating Hull",
-   "url": "https://www.dailymail.com/sport/football/article-16396207/Everton-vs-Manchester-City-Premier-League-LIVE.html?ns_mchannel=rss&ito=1490&ns_campaign=1490",
-   "source": "Daily Mail",
-   "origin": "Daily Mail",
-   "date": "2026-12-29T20:40:16.000Z",
-   "category": "Premier League"
-  },
-  {
    "title": "Leeds United 27-28 Home Kit Info Leaked",
    "url": "https://www.footyheadlines.com/1041303232/leeds-united-27-28-home-kit-info-leaked.html",
    "source": "Footy Headlines",
@@ -3642,7 +3642,7 @@
    "auto": true,
    "status": "ok",
    "count": 3,
-   "lastOk": "2027-01-01T18:50:21.800Z",
+   "lastOk": "2027-01-01T19:05:17.196Z",
    "rating": 1,
    "change": 0,
    "judged": 0,
@@ -3657,7 +3657,7 @@
    "auto": true,
    "status": "ok",
    "count": 19,
-   "lastOk": "2027-01-01T18:50:21.800Z",
+   "lastOk": "2027-01-01T19:05:17.196Z",
    "rating": 0.85,
    "change": 0,
    "judged": 0,
@@ -3672,7 +3672,7 @@
    "auto": true,
    "status": "ok",
    "count": 15,
-   "lastOk": "2027-01-01T18:50:21.800Z",
+   "lastOk": "2027-01-01T19:05:17.196Z",
    "rating": 0.75,
    "change": 0,
    "judged": 0,
@@ -3687,7 +3687,7 @@
    "auto": true,
    "status": "ok",
    "count": 10,
-   "lastOk": "2027-01-01T18:50:21.800Z",
+   "lastOk": "2027-01-01T19:05:17.196Z",
    "rating": 0.5,
    "change": 0,
    "judged": 0,
@@ -3702,7 +3702,7 @@
    "auto": true,
    "status": "ok",
    "count": 82,
-   "lastOk": "2027-01-01T18:50:21.800Z",
+   "lastOk": "2027-01-01T19:05:17.196Z",
    "rating": 0.2571428571428571,
    "change": -4,
    "judged": 0,
@@ -3719,8 +3719,8 @@
    "reliability": 0.35,
    "auto": true,
    "status": "ok",
-   "count": 194,
-   "lastOk": "2027-01-01T18:50:21.800Z",
+   "count": 196,
+   "lastOk": "2027-01-01T19:05:17.196Z",
    "rating": 0.35,
    "change": 0,
    "judged": 0,
@@ -3735,7 +3735,7 @@
    "auto": true,
    "status": "ok",
    "count": 20,
-   "lastOk": "2027-01-01T18:50:21.800Z",
+   "lastOk": "2027-01-01T19:05:17.196Z",
    "rating": 0.9,
    "change": 0,
    "judged": 0,
@@ -3749,8 +3749,8 @@
    "reliability": 0.88,
    "auto": true,
    "status": "ok",
-   "count": 3,
-   "lastOk": "2027-01-01T18:50:21.800Z",
+   "count": 4,
+   "lastOk": "2027-01-01T19:05:17.196Z",
    "rating": 0.88,
    "change": 0,
    "judged": 0,
@@ -3765,7 +3765,7 @@
    "auto": true,
    "status": "ok",
    "count": 20,
-   "lastOk": "2027-01-01T18:50:21.800Z",
+   "lastOk": "2027-01-01T19:05:17.196Z",
    "rating": 0.85,
    "change": 0,
    "judged": 0,
@@ -3780,7 +3780,7 @@
    "auto": true,
    "status": "ok",
    "count": 25,
-   "lastOk": "2027-01-01T18:50:21.800Z",
+   "lastOk": "2027-01-01T19:05:17.196Z",
    "rating": 0.6,
    "change": 0,
    "judged": 0,
@@ -3795,7 +3795,7 @@
    "auto": true,
    "status": "ok",
    "count": 100,
-   "lastOk": "2027-01-01T18:50:21.800Z",
+   "lastOk": "2027-01-01T19:05:17.196Z",
    "rating": 0.9,
    "change": 0,
    "judged": 0,
@@ -3810,7 +3810,7 @@
    "auto": true,
    "status": "ok",
    "count": 0,
-   "lastOk": "2027-01-01T18:50:21.800Z",
+   "lastOk": "2027-01-01T19:05:17.196Z",
    "rating": 0.85,
    "change": 0,
    "judged": 0,
@@ -3825,7 +3825,7 @@
    "auto": true,
    "status": "ok",
    "count": 25,
-   "lastOk": "2027-01-01T18:50:21.800Z",
+   "lastOk": "2027-01-01T19:05:17.196Z",
    "rating": 0.9,
    "change": 0,
    "judged": 0,
@@ -3840,7 +3840,7 @@
    "auto": true,
    "status": "ok",
    "count": 10,
-   "lastOk": "2027-01-01T18:50:21.800Z",
+   "lastOk": "2027-01-01T19:05:17.196Z",
    "rating": 0.7,
    "change": 0,
    "judged": 0,
@@ -3855,7 +3855,7 @@
    "auto": true,
    "status": "ok",
    "count": 10,
-   "lastOk": "2027-01-01T18:50:21.800Z",
+   "lastOk": "2027-01-01T19:05:17.196Z",
    "rating": 0.8,
    "change": 0,
    "judged": 0,
@@ -3870,7 +3870,7 @@
    "auto": true,
    "status": "ok",
    "count": 100,
-   "lastOk": "2027-01-01T18:50:21.800Z",
+   "lastOk": "2027-01-01T19:05:17.196Z",
    "rating": 0.55,
    "change": 0,
    "judged": 0,
@@ -3885,7 +3885,7 @@
    "auto": true,
    "status": "ok",
    "count": 50,
-   "lastOk": "2027-01-01T18:50:21.800Z",
+   "lastOk": "2027-01-01T19:05:17.196Z",
    "rating": 0.6,
    "change": 0,
    "judged": 0,
@@ -3900,7 +3900,7 @@
    "auto": true,
    "status": "ok",
    "count": 4,
-   "lastOk": "2027-01-01T18:50:21.800Z",
+   "lastOk": "2027-01-01T19:05:17.196Z",
    "rating": 0.75,
    "change": 0,
    "judged": 0,
@@ -3968,7 +3968,217 @@
     "Sky Sports Main Event",
     "Sky Sports Premier League",
     "Sky Sports Ultra HDR"
-   ]
+   ],
+   "sheet": {
+    "final": false,
+    "by": [
+     "Leeds United (official)"
+    ],
+    "started": [
+     {
+      "name": "James Trafford",
+      "no": 1
+     },
+     {
+      "name": "Tarik Muharemović",
+      "no": 5
+     },
+     {
+      "name": "James Justin",
+      "no": 24
+     },
+     {
+      "name": "Nico Elvedi",
+      "no": 30
+     },
+     {
+      "name": "Jayden Bogle",
+      "no": 2
+     },
+     {
+      "name": "Gabriel Gudmundsson",
+      "no": 3
+     },
+     {
+      "name": "Ethan Ampadu",
+      "no": 4
+     },
+     {
+      "name": "Ao Tanaka",
+      "no": 22
+     },
+     {
+      "name": "Sean Longstaff",
+      "no": 8
+     },
+     {
+      "name": "Noah Okafor",
+      "no": 19
+     },
+     {
+      "name": "Dominic Calvert-Lewin",
+      "no": 9
+     }
+    ],
+    "on": [],
+    "unused": [
+     {
+      "name": "Joe Rodon",
+      "no": 6
+     },
+     {
+      "name": "Daniel James",
+      "no": 7
+     },
+     {
+      "name": "Harry Wilson",
+      "no": 10
+     },
+     {
+      "name": "Lukas Nmecha",
+      "no": 14
+     },
+     {
+      "name": "Jaka Bijol",
+      "no": 15
+     },
+     {
+      "name": "Michael Zetterer",
+      "no": 16
+     },
+     {
+      "name": "Anton Stach",
+      "no": 18
+     },
+     {
+      "name": "Melvin Bard",
+      "no": 26
+     },
+     {
+      "name": "Ilia Gruev",
+      "no": 44
+     }
+    ],
+    "missing": [
+     {
+      "name": "Brenden Aaronson",
+      "status": "out",
+      "why": "ankle"
+     },
+     {
+      "name": "Alex Cairns"
+     },
+     {
+      "name": "Jean-Mattéo Bahoya"
+     },
+     {
+      "name": "Rhys Chadwick"
+     },
+     {
+      "name": "Rory Mahady"
+     },
+     {
+      "name": "Alfie Cresswell"
+     },
+     {
+      "name": "Jayden Lienou"
+     },
+     {
+      "name": "Callum Mills"
+     },
+     {
+      "name": "Mateo Joseph",
+      "status": "out",
+      "why": "knee"
+     }
+    ],
+    "them": {
+     "xi": [
+      {
+       "name": "Jordan Pickford",
+       "no": 1
+      },
+      {
+       "name": "Jarrad Branthwaite",
+       "no": 4
+      },
+      {
+       "name": "James Tarkowski",
+       "no": 6
+      },
+      {
+       "name": "Jake O'Brien",
+       "no": 15
+      },
+      {
+       "name": "Vitalii Mykolenko",
+       "no": 16
+      },
+      {
+       "name": "James Garner",
+       "no": 37
+      },
+      {
+       "name": "Harrison Armstrong",
+       "no": 45
+      },
+      {
+       "name": "Kiernan Dewsbury-Hall",
+       "no": 8
+      },
+      {
+       "name": "Charly Alcaraz",
+       "no": 24
+      },
+      {
+       "name": "Merlin Röhl",
+       "no": 34
+      },
+      {
+       "name": "Brennan Johnson",
+       "no": 22
+      }
+     ],
+     "subs": [
+      {
+       "name": "Ainsley Maitland-Niles",
+       "no": 2
+      },
+      {
+       "name": "Michael Keane",
+       "no": 5
+      },
+      {
+       "name": "Jack Grealish",
+       "no": 10
+      },
+      {
+       "name": "Thierno Barry",
+       "no": 11
+      },
+      {
+       "name": "Mark Travers",
+       "no": 12
+      },
+      {
+       "name": "Tyrique George",
+       "no": 19
+      },
+      {
+       "name": "Tyler Dibling",
+       "no": 20
+      },
+      {
+       "name": "Tom King",
+       "no": 31
+      },
+      {
+       "name": "Braiden Graham",
+       "no": 58
+      }
+     ]
+    }
+   }
   },
   "fixtures": [
    {
@@ -3983,7 +4193,217 @@
      "Sky Sports Main Event",
      "Sky Sports Premier League",
      "Sky Sports Ultra HDR"
-    ]
+    ],
+    "sheet": {
+     "final": false,
+     "by": [
+      "Leeds United (official)"
+     ],
+     "started": [
+      {
+       "name": "James Trafford",
+       "no": 1
+      },
+      {
+       "name": "Tarik Muharemović",
+       "no": 5
+      },
+      {
+       "name": "James Justin",
+       "no": 24
+      },
+      {
+       "name": "Nico Elvedi",
+       "no": 30
+      },
+      {
+       "name": "Jayden Bogle",
+       "no": 2
+      },
+      {
+       "name": "Gabriel Gudmundsson",
+       "no": 3
+      },
+      {
+       "name": "Ethan Ampadu",
+       "no": 4
+      },
+      {
+       "name": "Ao Tanaka",
+       "no": 22
+      },
+      {
+       "name": "Sean Longstaff",
+       "no": 8
+      },
+      {
+       "name": "Noah Okafor",
+       "no": 19
+      },
+      {
+       "name": "Dominic Calvert-Lewin",
+       "no": 9
+      }
+     ],
+     "on": [],
+     "unused": [
+      {
+       "name": "Joe Rodon",
+       "no": 6
+      },
+      {
+       "name": "Daniel James",
+       "no": 7
+      },
+      {
+       "name": "Harry Wilson",
+       "no": 10
+      },
+      {
+       "name": "Lukas Nmecha",
+       "no": 14
+      },
+      {
+       "name": "Jaka Bijol",
+       "no": 15
+      },
+      {
+       "name": "Michael Zetterer",
+       "no": 16
+      },
+      {
+       "name": "Anton Stach",
+       "no": 18
+      },
+      {
+       "name": "Melvin Bard",
+       "no": 26
+      },
+      {
+       "name": "Ilia Gruev",
+       "no": 44
+      }
+     ],
+     "missing": [
+      {
+       "name": "Brenden Aaronson",
+       "status": "out",
+       "why": "ankle"
+      },
+      {
+       "name": "Alex Cairns"
+      },
+      {
+       "name": "Jean-Mattéo Bahoya"
+      },
+      {
+       "name": "Rhys Chadwick"
+      },
+      {
+       "name": "Rory Mahady"
+      },
+      {
+       "name": "Alfie Cresswell"
+      },
+      {
+       "name": "Jayden Lienou"
+      },
+      {
+       "name": "Callum Mills"
+      },
+      {
+       "name": "Mateo Joseph",
+       "status": "out",
+       "why": "knee"
+      }
+     ],
+     "them": {
+      "xi": [
+       {
+        "name": "Jordan Pickford",
+        "no": 1
+       },
+       {
+        "name": "Jarrad Branthwaite",
+        "no": 4
+       },
+       {
+        "name": "James Tarkowski",
+        "no": 6
+       },
+       {
+        "name": "Jake O'Brien",
+        "no": 15
+       },
+       {
+        "name": "Vitalii Mykolenko",
+        "no": 16
+       },
+       {
+        "name": "James Garner",
+        "no": 37
+       },
+       {
+        "name": "Harrison Armstrong",
+        "no": 45
+       },
+       {
+        "name": "Kiernan Dewsbury-Hall",
+        "no": 8
+       },
+       {
+        "name": "Charly Alcaraz",
+        "no": 24
+       },
+       {
+        "name": "Merlin Röhl",
+        "no": 34
+       },
+       {
+        "name": "Brennan Johnson",
+        "no": 22
+       }
+      ],
+      "subs": [
+       {
+        "name": "Ainsley Maitland-Niles",
+        "no": 2
+       },
+       {
+        "name": "Michael Keane",
+        "no": 5
+       },
+       {
+        "name": "Jack Grealish",
+        "no": 10
+       },
+       {
+        "name": "Thierno Barry",
+        "no": 11
+       },
+       {
+        "name": "Mark Travers",
+        "no": 12
+       },
+       {
+        "name": "Tyrique George",
+        "no": 19
+       },
+       {
+        "name": "Tyler Dibling",
+        "no": 20
+       },
+       {
+        "name": "Tom King",
+        "no": 31
+       },
+       {
+        "name": "Braiden Graham",
+        "no": 58
+       }
+      ]
+     }
+    }
    },
    {
     "opponent": "Manchester City",
@@ -4316,7 +4736,7 @@
     }
    ]
   },
-  "checked": "2027-01-01T18:50:21.800Z",
+  "checked": "2027-01-01T19:05:17.196Z",
   "tvAt": "2027-01-01T18:10:16.619Z",
   "officials": {
    "referee": "Farai Hallam",
@@ -5638,7 +6058,7 @@
     ]
    }
   ],
-  "at": "2027-01-01T18:50:21.800Z",
+  "at": "2027-01-01T19:05:17.196Z",
   "week": {
    "no": 19,
    "matches": [
@@ -5762,7 +6182,7 @@
     27,
     21
    ],
-   "at": "2027-01-01T18:50:21.800Z"
+   "at": "2027-01-01T19:05:17.196Z"
   }
  },
  "season": {
@@ -6304,7 +6724,7 @@
     "until": "8 January 2027"
    }
   ],
-  "at": "2027-01-01T18:50:21.800Z"
+  "at": "2027-01-01T19:05:17.196Z"
  },
  "window": {
   "name": "January 2027",
