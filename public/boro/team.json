@@ -1,10 +1,266 @@
 {
- "note": "Facts about the club for the page. Most screens that need more are switched off for Boro in public/index.html.",
+ "note": "Facts about the club for the page. Written in our own words from the pages linked in each part. Check them again each summer.",
  "checked": "2027-01-01",
  "club": "Middlesbrough",
  "short": "Boro",
  "season": "2026-27",
  "leaguePractice": true,
  "finishCloses": "2027-04-30T22:59:00Z",
- "teams": 24
+ "teams": 24,
+ "instagram": "theboroofficial",
+ "youtube": {
+  "url": "https://www.youtube.com/@MiddlesbroughFC",
+  "list": "UUdXWsJhkXzx5hFJGcxjy_5Q"
+ },
+ "ground": {
+  "name": "Riverside Stadium",
+  "capacity": "About 34,000",
+  "built": "Boro’s home since 1995",
+  "intro": "Tap a stand to see who sits there and the access.",
+  "stands": [
+   {
+    "id": "north",
+    "name": "North Stand",
+    "aka": "Behind the north goal",
+    "who": "Home fans, on two tiers. The Twe12th Man Bar here opens after full time.",
+    "access": "Ask the Disability Liaison Officer which seats suit you: 01642 757671."
+   },
+   {
+    "id": "east",
+    "name": "East Stand",
+    "aka": "Along the side of the pitch",
+    "who": "The family zone is here. Away fans have the south end of the lower tier, with room for about 3,000.",
+    "access": "Wheelchair spaces on the front row, and easy-access seats in the lower tier. Visiting fans have their own raised area."
+   },
+   {
+    "id": "south",
+    "name": "South Stand",
+    "aka": "Behind the south goal",
+    "who": "The singing end, and the loudest part of the ground. Safe standing was tried here in 2024/25.",
+    "access": "29 raised wheelchair spaces."
+   },
+   {
+    "id": "west",
+    "name": "West Stand",
+    "aka": "Along the side, with the tunnel and dugouts",
+    "who": "Home fans, with the boxes and hospitality.",
+    "access": "22 raised wheelchair spaces in the lower tier and more on the front row, easy-access seats, and a Changing Places toilet on the lower north concourse."
+   }
+  ],
+  "corners": [
+   [
+    "South west",
+    "30 raised wheelchair spaces."
+   ]
+  ],
+  "know": [
+   "For a 3pm game, the FanZone opens at 12pm and the family zone turnstiles at 1.30pm. The FanZone is open after full time too.",
+   "The FanZone has eight bars, and stalls for pies, cookies and ice cream.",
+   "Scan a phone ticket at the top of the turnstile reader, and a paper one at the bottom.",
+   "Under-14s must be with an adult.",
+   "There is a sensory room, and a quiet, warm space called Roary and River’s Retreat.",
+   "Audio commentary is available for blind and partially sighted fans."
+  ],
+  "sources": [
+   [
+    "Middlesbrough: matchday, 31 December 2026",
+    "https://www.mfc.co.uk/news/2026/december/31/Matchday-Info--Boro-v-Preston-North-End"
+   ],
+   [
+    "Middlesbrough: disabled supporters",
+    "https://www.mfc.co.uk/supporters/disabled-supporters/"
+   ],
+   [
+    "Football Ground Guide",
+    "https://footballgroundguide.com/leagues/england/championship/riverside-stadium-middlesbrough.html"
+   ]
+  ]
+ },
+ "travel": {
+  "tickets": [
+   "Tickets for home games are digital, and sold by the club online.",
+   "My Boro members can buy first and pay less.",
+   "For a 3pm game, the ticket office opens at 10am."
+  ],
+  "ways": [
+   [
+    "Train and walk",
+    "Middlesbrough station is a short walk away. Direct trains run from York, Leeds, Manchester and London. From elsewhere, change at Darlington or Eaglescliffe."
+   ],
+   [
+    "Bus",
+    "The bus station is 20 to 25 minutes on foot. No bus goes straight to the stadium."
+   ],
+   [
+    "Car",
+    "Take the A66 towards Middlesbrough and follow the signs for the Riverside Stadium."
+   ],
+   [
+    "Parking at the ground",
+    "£7 plus a £1.50 fee, while spaces last. Call 01642 929421. Cars cannot leave until 30 minutes after the final whistle."
+   ],
+   [
+    "If you cannot walk far",
+    "Ask the club for a Drop Off Pass, for a drop-off point at The Halyard."
+   ],
+   [
+    "Plane",
+    "Teesside International Airport is 12 miles away."
+   ]
+  ],
+  "roads": "Leeway closes to all vehicles an hour before kick-off. The car parks at the ground close to cars then too.",
+  "links": [
+   [
+    "Buy tickets",
+    "https://www.mfc.co.uk/tickets",
+    "Prices and sale dates for each game"
+   ],
+   [
+    "Travel",
+    "https://www.mfc.co.uk/supporters/matchdays-at-the-riverside/getting-here",
+    "The club’s own page"
+   ],
+   [
+    "Parking",
+    "https://www.mfc.co.uk/tickets/car-parking",
+    "Car parks at the ground"
+   ],
+   [
+    "Town centre car parks",
+    "https://www.google.com/maps/d/viewer?mid=17wBK36ztV_eXaqOQvYau70peHTKza_Z2",
+    "The club’s map"
+   ],
+   [
+    "Accessibility",
+    "https://www.mfc.co.uk/supporters/disabled-supporters/",
+    "Disability Liaison Officer: 01642 757671"
+   ],
+   [
+    "Club shop",
+    "https://shop.mfc.co.uk/",
+    "Shirts and gifts from the official store"
+   ]
+  ]
+ },
+ "clubs": {
+  "source": "https://www.mfc.co.uk/supporters/supporter-groups",
+  "tile": "Supporters’ groups here and around the world",
+  "intro": "supporters’ groups, at home and around the world",
+  "how": "Each group is run by fans and is independent of the club.",
+  "regions": {
+   "UK": [
+    [
+     "Middlesbrough",
+     [
+      "MDSA24",
+      "Boro Supporters Club 2020",
+      "Twe12th Man Boro",
+      "Red Faction",
+      "Rainbow Reds",
+      "Boro Fusion"
+     ]
+    ],
+    [
+     "South of England",
+     [
+      "Middlesbrough Supporters South"
+     ]
+    ],
+    [
+     "South West",
+     [
+      "Supporters Club South West"
+     ]
+    ]
+   ],
+   "Rest of the world": [
+    [
+     "US and Canada",
+     [
+      "Boro North America"
+     ]
+    ],
+    [
+     "Asia",
+     [
+      "Asia MFC Supporters Club"
+     ]
+    ],
+    [
+     "Hong Kong",
+     [
+      "Boro Hong Kong"
+     ]
+    ],
+    [
+     "Singapore",
+     [
+      "Boro Singapore"
+     ]
+    ],
+    [
+     "Thailand",
+     [
+      "Boro Thailand",
+      "Pattaya"
+     ]
+    ]
+   ]
+  },
+  "about": {
+   "MDSA24": "Disabled supporters",
+   "Boro Supporters Club 2020": "A social club for fans",
+   "Rainbow Reds": "LGBTQ+ fans",
+   "Boro Fusion": "Fans from ethnic communities",
+   "Middlesbrough Supporters South": "Southern England and exiles, since 1975",
+   "Pattaya": "Thailand, meets in bars"
+  },
+  "links": {
+   "MDSA24": "https://mdsa24.uk/",
+   "Boro Supporters Club 2020": "https://www.facebook.com/BSC2020/",
+   "Twe12th Man Boro": "https://x.com/Twe12thman",
+   "Red Faction": "https://www.facebook.com/RedFactionUltrasBoro",
+   "Middlesbrough Supporters South": "https://www.facebook.com/MiddlesbroughSupportersSouth/",
+   "Rainbow Reds": "https://www.facebook.com/groups/483339279100703/",
+   "Boro Fusion": "https://www.facebook.com/BoroFusion/",
+   "Boro North America": "https://www.facebook.com/groups/boronorthamerica/",
+   "Supporters Club South West": "https://www.facebook.com/groups/165949821808341/",
+   "Asia MFC Supporters Club": "https://asiamfcsupportersclub.com",
+   "Boro Thailand": "https://www.facebook.com/groups/ThailandBoro",
+   "Boro Hong Kong": "https://www.facebook.com/groups/HongKongBoro",
+   "Boro Singapore": "https://www.facebook.com/groups/SingaporeBoro"
+  }
+ },
+ "famous": {
+  "source": "https://footballleagueworld.co.uk/middlesbroughs-6-most-famous-supporters/",
+  "credit": "Football League World",
+  "people": [
+   [
+    "Bob Mortimer",
+    "The comedian grew up in Middlesbrough and is a lifelong fan."
+   ],
+   [
+    "James Arthur",
+    "The singer, and X Factor winner in 2012, is from Middlesbrough."
+   ],
+   [
+    "Chris Rea",
+    "The Middlesbrough-born singer of Driving Home for Christmas used to watch Boro at Ayresome Park. He died in December 2025.",
+    "https://www.aol.com/news/chris-rea-never-forgot-teesside-061555216.html",
+    "AOL"
+   ],
+   [
+    "Chris Kamara",
+    "The TV presenter has written about standing in the Holgate End at Ayresome Park.",
+    "https://footballleagueworld.co.uk/the-famous-people-that-supposedly-support-middlesbrough-did-you-know-this/",
+    "Football League World"
+   ],
+   [
+    "Glen Durrant",
+    "The former darts world champion.",
+    "https://footballleagueworld.co.uk/4-middlesbrough-supporting-celebrities-you-may-see-at-a-game-in-202324/",
+    "Football League World"
+   ]
+  ]
+ }
 }

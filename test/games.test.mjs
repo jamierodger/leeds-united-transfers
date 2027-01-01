@@ -33,6 +33,21 @@ test('higher or lower: always a clear answer, closer as the run grows, and keepe
   for (const k of ['games', 'goals']) for (const run of [0, 5, 20]) { const p = hlPairs(G.players, k, run), i = k === 'goals' ? 4 : 3; assert.ok(p.length > 100, k + run); for (const [a, b] of p) { assert.ok(a[i] !== b[i]); if (k === 'goals') assert.ok(a[2] !== 'GK' && b[2] !== 'GK'); } }
 });
 test('guess the season: seasons are split in the right place and every question has enough to go on', () => {
-  assert.equal(S.sOf('2020-07-22'), '2019/20'); assert.equal(S.sOf('2020-09-12'), '2020/21'); assert.equal(S.sOf('1999-08-07'), '1999/00');
+  assert.equal(S.sOf('2020-07-22'), '2019/20'); assert.equal(S.sOf('2020-09-12'), '2020/21'); assert.equal(S.sOf('1999-08-07'), '1999/00'); assert.equal(S.sOf('2022-07-30'), '2022/23');
   const m = S.sRes(H), all = Object.keys(m).filter(s => m[s].length >= 38).sort(); assert.ok(all.length > 30); for (const s of all) { assert.ok(m[s].length <= 46, s); assert.ok(S.sOpts(all, s).length >= 3); assert.equal(S.sClues(m[s]).length, 7); }
+});
+// Boro has the same games, with its own facts.
+const BC = J('boro/careers.json'), BG = J('boro/games.json'), BH = J('boro/history.json').games;
+test('Boro games: career paths, line-ups, pairs and seasons are all complete', () => {
+  assert.equal(new Set(BC.players.map(p => p.n)).size, BC.players.length); assert.ok(!BC.others.some(o => BC.players.some(p => p.n === o)));
+  for (const p of BC.players) { assert.ok(p.t.some(t => t[1] === 'Middlesbrough' && t[2] > 0), p.n); assert.ok(p.d >= 1 && p.d <= 4 && p.pos && p.nat, p.n); } for (let d = 1; d < 5; d++) assert.ok(BC.players.filter(p => p.d === d).length > 5);
+  const words = html.match(/const LP=\{([^}]*)\}/)[1]; assert.equal(new Set(BG.lineups.map(l => l.k)).size, BG.lineups.length);
+  for (const l of BG.lineups) { assert.equal(new Set(l.xi.map(x => x[1])).size, 11, l.k); assert.equal(l.xi.filter(x => x[0] === 'GK').length, 1, l.k); for (const [p] of l.xi) assert.ok(new RegExp(`\\b${p}:`).test(words), p); assert.match(l.w, /^https:\/\/en\.wikipedia/); assert.equal(S.sOf(new Date(l.d + ' 12:00Z').toISOString().slice(0, 10)), l.s, l.k); }
+  for (const k of ['games', 'goals']) for (const run of [0, 5, 20]) assert.ok(hlPairs(BG.players, k, run).length > 100, k + run); assert.equal(new Set(BG.players.map(p => p[0])).size, BG.players.length);
+  const m = S.sRes(BH), all = Object.keys(m).filter(s => m[s].length >= 38).sort(); assert.ok(all.length > 20); for (const s of all) { assert.ok(m[s].length <= 46, s); assert.ok(S.sOpts(all, s).length >= 3, s); assert.equal(S.sClues(m[s]).length, 7); }
+});
+test('club facts: both clubs have every part the page shows, and every fan club link belongs to a group', () => {
+  for (const f of ['team.json', 'boro/team.json']) { const t = J(f), names = Object.values(t.clubs.regions).flat().flatMap(x => x[1]); assert.ok(t.instagram && /^UU[\w-]{22}$/.test(t.youtube.list) && t.youtube.url, f);
+    assert.deepEqual(t.ground.stands.map(s => s.id).sort(), ['east', 'north', 'south', 'west']); for (const s of t.ground.stands) assert.ok(s.name && s.aka && s.who && s.access, s.id); assert.ok(t.travel.links.length > 1 && t.travel.ways.length && t.travel.roads && t.famous.people.length);
+    assert.equal(new Set(names).size, names.length); for (const k of [...Object.keys(t.clubs.links), ...Object.keys(t.clubs.about || {})]) assert.ok(names.includes(k), k); for (const u of [...Object.values(t.clubs.links), ...t.travel.links.map(x => x[1]), ...t.ground.sources.map(x => x[1])]) assert.match(u, /^https:\/\//); }
 });

@@ -9,7 +9,10 @@ from fontTools.ttLib import TTFont
 from fontTools.varLib.instancer import instantiateVariableFont
 from fontTools.pens.svgPathPen import SVGPathPen
 from fontTools.pens.transformPen import TransformPen
-NAME, SLOGAN, BLUE = 'Our End', ['By a Leeds fan,', 'for Leeds fans'], '#1a44c8'
+NAME, SLOGAN, BLUE = 'Our End', ['From a football fan,', 'for football fans'], '#1a44c8'
+# Boro's copies are the same drawings in red, kept in public/boro. The page recolours its own copy of the art.
+RED = {'#1a44c8': '#c8102e', '#0b1c55': '#3a0610', '#a9bdf7': '#f2b3bd', '#8ea6f3': '#e58a98', '#dbe4ff': '#ffe3e7', '#c3d1fb': '#f8cdd4', '#7f97ea': '#dd7a89'}
+red = lambda s: re.sub('#[0-9a-f]{6}', lambda m: RED.get(m[0], m[0]), s)
 PUB = Path(__file__).resolve().parent.parent / 'public'
 # Width and height in points, then pixels per point. Apple needs an exact picture for each size.
 PHONES = [(320,568,2),(375,667,2),(414,736,3),(375,812,3),(414,896,2),(414,896,3),(390,844,3),(393,852,3),(428,926,3),(430,932,3),(402,874,3),(420,912,3),(440,956,3),(466,678,3)]
@@ -34,10 +37,12 @@ big, links = art(), []
 def picture(w, h, r, land):
     a, b = (h, w) if land else (w, h); name = f'{a * r}x{b * r}.png'
     svg = f'<svg xmlns="http://www.w3.org/2000/svg" width="{a * r}" height="{b * r}" viewBox="0 0 {a} {b}"><rect width="{a}" height="{b}" fill="{BLUE}"/><svg x="{(a - W) / 2}" y="{(b - H) / 2}" width="{W}" height="{H}" viewBox="0 0 {W} {H}">{big}</svg></svg>'
-    png = subprocess.run(['rsvg-convert', '--unlimited'], input=svg.encode(), capture_output=True, check=True).stdout
-    im = Image.open(io.BytesIO(png)).convert('RGB'); assert im.size == (a * r, b * r); im.quantize(128, dither=Image.Dither.NONE).save(PUB / 'start' / name)
+    for s, to in ((svg, PUB), (red(svg), PUB / 'boro')):
+        png = subprocess.run(['rsvg-convert', '--unlimited'], input=s.encode(), capture_output=True, check=True).stdout
+        im = Image.open(io.BytesIO(png)).convert('RGB'); assert im.size == (a * r, b * r); im.quantize(128, dither=Image.Dither.NONE).save(to / 'start' / name)
     links.append(f'<link rel="apple-touch-startup-image" href="start/{name}" media="(device-width:{w}px) and (device-height:{h}px) and (-webkit-device-pixel-ratio:{r}) and (orientation:{"landscape" if land else "portrait"})">')
-for old in (PUB / 'start').glob('*.png'): old.unlink()
+(PUB / 'boro/start').mkdir(exist_ok=True)
+for old in [*(PUB / 'start').glob('*.png'), *(PUB / 'boro/start').glob('*.png')]: old.unlink()
 for s in PHONES: picture(*s, False)
 for s in TABLETS: picture(*s, False); picture(*s, True)
 page = PUB / 'index.html'; t = page.read_text()
@@ -47,4 +52,5 @@ page.write_text(t); print(len(links), 'pictures')
 # App icons. The maskable one is smaller inside, because Android cuts the corners off.
 for name, size, k in (('icon-180', 180, 1), ('icon-192', 192, 1), ('icon-512', 512, 1), ('icon-maskable', 512, .78)):
     v = 512 / k; svg = f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="{256 - v / 2} {256 - v / 2} {v} {v}">{MARK}</svg>'
-    Image.open(io.BytesIO(subprocess.run(['rsvg-convert', '-w', str(size)], input=svg.encode(), capture_output=True, check=True).stdout)).convert('RGB').save(PUB / f'{name}.png')
+    for s, to in ((svg, PUB), (red(svg), PUB / 'boro')):
+        Image.open(io.BytesIO(subprocess.run(['rsvg-convert', '-w', str(size)], input=s.encode(), capture_output=True, check=True).stdout)).convert('RGB').save(to / f'{name}.png')
