@@ -583,7 +583,7 @@
   }
  ],
  "moves": [],
- "updated": "2027-01-01T01:36:52.733Z",
+ "updated": "2027-01-01T01:39:11.759Z",
  "seeded": false,
  "players": [
   {
@@ -1652,7 +1652,7 @@
    "auto": true,
    "status": "ok",
    "count": 24,
-   "lastOk": "2027-01-01T01:36:52.733Z",
+   "lastOk": "2027-01-01T01:39:11.759Z",
    "rating": 0.9,
    "change": 0,
    "judged": 0,
@@ -1667,7 +1667,7 @@
    "auto": true,
    "status": "ok",
    "count": 50,
-   "lastOk": "2027-01-01T01:36:52.733Z",
+   "lastOk": "2027-01-01T01:39:11.759Z",
    "rating": 0.8,
    "change": 0,
    "judged": 0,
@@ -1682,7 +1682,7 @@
    "auto": true,
    "status": "ok",
    "count": 20,
-   "lastOk": "2027-01-01T01:36:52.733Z",
+   "lastOk": "2027-01-01T01:39:11.759Z",
    "rating": 0.85,
    "change": 0,
    "judged": 0,
@@ -1697,7 +1697,7 @@
    "auto": true,
    "status": "ok",
    "count": 0,
-   "lastOk": "2027-01-01T01:36:52.733Z",
+   "lastOk": "2027-01-01T01:39:11.759Z",
    "rating": 0.8,
    "change": 0,
    "judged": 0,
@@ -1712,7 +1712,7 @@
    "auto": true,
    "status": "ok",
    "count": 10,
-   "lastOk": "2027-01-01T01:36:52.733Z",
+   "lastOk": "2027-01-01T01:39:11.759Z",
    "rating": 0.5,
    "change": 0,
    "judged": 0,
@@ -1727,7 +1727,7 @@
    "auto": true,
    "status": "ok",
    "count": 157,
-   "lastOk": "2027-01-01T01:36:52.733Z",
+   "lastOk": "2027-01-01T01:39:11.759Z",
    "rating": 0.35,
    "change": 0,
    "judged": 0,
@@ -1742,7 +1742,7 @@
    "auto": true,
    "status": "ok",
    "count": 50,
-   "lastOk": "2027-01-01T01:36:52.733Z",
+   "lastOk": "2027-01-01T01:39:11.759Z",
    "rating": 0.6,
    "change": 0,
    "judged": 0,
@@ -1757,7 +1757,7 @@
    "auto": true,
    "status": "ok",
    "count": 100,
-   "lastOk": "2027-01-01T01:36:52.733Z",
+   "lastOk": "2027-01-01T01:39:11.759Z",
    "rating": 0.55,
    "change": 0,
    "judged": 0,
@@ -1772,7 +1772,7 @@
    "auto": true,
    "status": "ok",
    "count": 21,
-   "lastOk": "2027-01-01T01:36:52.733Z",
+   "lastOk": "2027-01-01T01:39:11.759Z",
    "rating": 0.9,
    "change": 0,
    "judged": 0,
@@ -1787,7 +1787,7 @@
    "auto": true,
    "status": "ok",
    "count": 10,
-   "lastOk": "2027-01-01T01:36:52.733Z",
+   "lastOk": "2027-01-01T01:39:11.759Z",
    "rating": 0.8,
    "change": 0,
    "judged": 0,
@@ -1802,7 +1802,7 @@
    "auto": true,
    "status": "ok",
    "count": 0,
-   "lastOk": "2027-01-01T01:36:52.733Z",
+   "lastOk": "2027-01-01T01:39:11.759Z",
    "rating": 0.75,
    "change": 0,
    "judged": 0,
@@ -2186,7 +2186,7 @@
     }
    ]
   },
-  "checked": "2027-01-01T01:36:52.733Z",
+  "checked": "2027-01-01T01:39:11.759Z",
   "tvAt": "2027-01-01T01:34:39.132Z",
   "last": {
    "id": "2026-12-29-bolton-wanderers",
@@ -2466,6 +2466,16 @@
     "comp": "Championship"
    },
    {
+    "comp": "EFL Cup",
+    "round": "Third round",
+    "date": "2026-09-08T12:00:00.000Z",
+    "home": false,
+    "opponent": "Crystal Palace",
+    "us": 0,
+    "them": 3,
+    "r": "L"
+   },
+   {
     "opponent": "QPR",
     "date": "2026-09-05T14:00:00.000Z",
     "home": false,
@@ -2493,6 +2503,16 @@
     "comp": "Championship"
    },
    {
+    "comp": "EFL Cup",
+    "round": "Second round",
+    "date": "2026-08-25T12:00:00.000Z",
+    "home": false,
+    "opponent": "Doncaster Rovers",
+    "us": 3,
+    "them": 1,
+    "r": "W"
+   },
+   {
     "opponent": "Blackburn",
     "date": "2026-08-22T14:00:00.000Z",
     "home": false,
@@ -2509,6 +2529,16 @@
     "them": 1,
     "r": "W",
     "comp": "Championship"
+   },
+   {
+    "comp": "EFL Cup",
+    "round": "First round",
+    "date": "2026-08-07T12:00:00.000Z",
+    "home": true,
+    "opponent": "Wrexham",
+    "us": 1,
+    "them": 0,
+    "r": "W"
    }
   ],
   "journey": [
@@ -3418,39 +3448,395 @@
     16,
     11
    ],
-   "at": "2027-01-01T01:36:52.733Z"
+   "at": "2027-01-01T01:39:11.759Z"
   }
  },
  "season": {
-  "deals": [],
-  "loans": [],
-  "at": null
+  "deals": [
+   {
+    "name": "David Strelec",
+    "pos": "CF",
+    "type": "out",
+    "club": "Viktoria Plzeň",
+    "fee": "£4,800,000",
+    "date": "2027-01-16T12:00:00.000Z",
+    "until": null,
+    "url": "https://www.mfc.co.uk/news/2026/december/31/david-strelec-transfer-deal-agreed/",
+    "by": "Wikipedia"
+   },
+   {
+    "name": "Morgan Whittaker",
+    "pos": "RW",
+    "type": "out",
+    "club": "Colorado Rapids",
+    "fee": "£7,900,000",
+    "date": "2026-09-04T12:00:00.000Z",
+    "until": null,
+    "url": "https://www.mfc.co.uk/news/2026/september/04/morgan-whittaker-joins-colorado-rapids/",
+    "by": "Wikipedia"
+   },
+   {
+    "name": "Connor Barron",
+    "pos": "CDM",
+    "type": "loan-in",
+    "club": "Rangers",
+    "fee": null,
+    "date": "2026-09-01T12:00:00.000Z",
+    "until": null,
+    "url": "https://www.mfc.co.uk/news/2026/september/01/connor-barron-arrives-on-loan-from-rangers/",
+    "by": "Wikipedia"
+   },
+   {
+    "name": "Amario Cozier-Duberry",
+    "pos": "RW",
+    "type": "loan-in",
+    "club": "Brighton & Hove Albion",
+    "fee": null,
+    "date": "2026-09-01T12:00:00.000Z",
+    "until": null,
+    "url": "https://www.mfc.co.uk/news/2026/september/01/amario-cozier-duberry-joins-on-loan-from-brighton/",
+    "by": "Wikipedia"
+   },
+   {
+    "name": "Rokas Pukstas",
+    "pos": "CAM",
+    "type": "in",
+    "club": "Hajduk Split",
+    "fee": "£4,300,000",
+    "date": "2026-08-31T12:00:00.000Z",
+    "until": null,
+    "url": "https://www.mfc.co.uk/news/2026/august/31/boro-sign-us-midfielder-rokas-puk-tas",
+    "by": "Wikipedia"
+   },
+   {
+    "name": "Abdoulaye Kanté",
+    "pos": "CDM",
+    "type": "out",
+    "club": "Al-Ettifaq",
+    "fee": "£3,000,000",
+    "date": "2026-08-30T12:00:00.000Z",
+    "until": null,
+    "url": "https://www.mfc.co.uk/news/2026/august/30/abdoulaye-kante-joins-al-ettifaq/",
+    "by": "Wikipedia"
+   },
+   {
+    "name": "Sam Byram",
+    "pos": "LB",
+    "type": "in",
+    "club": "Leeds United",
+    "fee": "Free",
+    "date": "2026-08-24T12:00:00.000Z",
+    "until": null,
+    "url": "https://www.mfc.co.uk/news/2026/august/24/sam-byram-joins-boro/",
+    "by": "Wikipedia"
+   },
+   {
+    "name": "Sontje Hansen",
+    "pos": "RW",
+    "type": "loan-out",
+    "club": "Gaziantep",
+    "fee": null,
+    "date": "2026-08-20T12:00:00.000Z",
+    "until": null,
+    "url": "https://www.mfc.co.uk/news/2026/august/20/sontje-hansen-loaned-to-/",
+    "by": "Wikipedia"
+   },
+   {
+    "name": "Seny Dieng",
+    "pos": "GK",
+    "type": "out",
+    "club": "Atromitos",
+    "fee": null,
+    "date": "2026-08-17T12:00:00.000Z",
+    "until": null,
+    "url": "https://www.mfc.co.uk/news/2026/august/17/seny-dieng-leaves-boro/",
+    "by": "Wikipedia"
+   },
+   {
+    "name": "Ashley Phillips",
+    "pos": "CB",
+    "type": "in",
+    "club": "Tottenham Hotspur",
+    "fee": "£7,000,000",
+    "date": "2026-08-15T12:00:00.000Z",
+    "until": null,
+    "url": "https://www.mfc.co.uk/news/2026/august/15/ashley-phillips-signs-for-boro-from-tottenham-hotspur/",
+    "by": "Wikipedia"
+   },
+   {
+    "name": "Finley Munroe",
+    "pos": "LB",
+    "type": "loan-out",
+    "club": "Blackpool",
+    "fee": null,
+    "date": "2026-08-10T12:00:00.000Z",
+    "until": null,
+    "url": "https://www.bbc.com/sport/football/articles/cdrvm01zlgjo",
+    "by": "Wikipedia"
+   },
+   {
+    "name": "Radek Vítek",
+    "pos": "GK",
+    "type": "in",
+    "club": "Manchester United",
+    "fee": "£7,000,000",
+    "date": "2026-08-08T12:00:00.000Z",
+    "until": null,
+    "url": "https://www.mfc.co.uk/news/2026/august/08/radek-vitek-joins-boro-from-manchester-united/",
+    "by": "Wikipedia"
+   },
+   {
+    "name": "Kaly Sène",
+    "pos": "CF",
+    "type": "out",
+    "club": "BSC Young Boys",
+    "fee": "£1,000,000",
+    "date": "2026-08-08T12:00:00.000Z",
+    "until": null,
+    "url": "https://www.mfc.co.uk/news/2026/august/08/kaly-s-ne-joins-bsc-young-boys/",
+    "by": "Wikipedia"
+   },
+   {
+    "name": "Delano Burgzorg",
+    "pos": "LW",
+    "type": "loan-out",
+    "club": "Preston North End",
+    "fee": null,
+    "date": "2026-08-07T12:00:00.000Z",
+    "until": null,
+    "url": "https://www.mfc.co.uk/news/2026/august/07/delano-burgzorg-joins-preston-on-loan/",
+    "by": "Wikipedia"
+   },
+   {
+    "name": "Max Arfsten",
+    "pos": "LB",
+    "type": "in",
+    "club": "Columbus Crew",
+    "fee": "£5,600,000",
+    "date": "2026-08-04T12:00:00.000Z",
+    "until": null,
+    "url": "https://www.mfc.co.uk/news/2026/august/04/max-arfsten-joins-boro//",
+    "by": "Wikipedia"
+   },
+   {
+    "name": "Sebastian Berhalter",
+    "pos": "CM",
+    "type": "in",
+    "club": "Vancouver Whitecaps",
+    "fee": "£1,650,000",
+    "date": "2026-07-28T12:00:00.000Z",
+    "until": null,
+    "url": "https://www.mfc.co.uk/news/2026/july/28/sebastian-berhalter-joins-boro/",
+    "by": "Wikipedia"
+   },
+   {
+    "name": "Will Lankshear",
+    "pos": "CF",
+    "type": "in",
+    "club": "Tottenham Hotspur",
+    "fee": "£10,000,000",
+    "date": "2026-07-22T12:00:00.000Z",
+    "until": null,
+    "url": "https://www.mfc.co.uk/news/2026/july/22/will-lankshear-joins/",
+    "by": "Wikipedia"
+   },
+   {
+    "name": "Kyle Joseph",
+    "pos": "CF",
+    "type": "in",
+    "club": "Hull City",
+    "fee": "£4,000,000",
+    "date": "2026-07-10T12:00:00.000Z",
+    "until": null,
+    "url": "https://www.mfc.co.uk/news/2026/july/10/kyle-joseph-signs-for-boro/",
+    "by": "Wikipedia"
+   },
+   {
+    "name": "Myles Peart-Harris",
+    "pos": "CAM",
+    "type": "in",
+    "club": "Oxford United",
+    "fee": "Free",
+    "date": "2026-07-03T12:00:00.000Z",
+    "until": null,
+    "url": "https://www.mfc.co.uk/news/2026/july/03/myles-peart-harris-signs-for-boro/",
+    "by": "Wikipedia"
+   },
+   {
+    "name": "Hayden Hackney",
+    "pos": "CDM",
+    "type": "out",
+    "club": "Everton",
+    "fee": "£17,000,000",
+    "date": "2026-07-02T12:00:00.000Z",
+    "until": null,
+    "url": "https://www.mfc.co.uk/news/2026/july/02/hayden-hackney-completes-everton-move/",
+    "by": "Wikipedia"
+   },
+   {
+    "name": "Daniel Barlaser",
+    "pos": "CDM",
+    "type": "out",
+    "club": "Milton Keynes Dons",
+    "fee": null,
+    "date": "2026-06-30T12:00:00.000Z",
+    "until": null,
+    "url": "https://www.mkdons.com/news/2026/july/04/dondeal---daniel-barlaser-is-a-don--/",
+    "by": "Wikipedia"
+   },
+   {
+    "name": "Dael Fry",
+    "pos": "CB",
+    "type": "out",
+    "club": "Birmingham City",
+    "fee": null,
+    "date": "2026-06-30T12:00:00.000Z",
+    "until": null,
+    "url": "https://www.mfc.co.uk/news/2026/july/03/dael-fry-joins-birmingham-city/",
+    "by": "Wikipedia"
+   },
+   {
+    "name": "Samuel Silvera",
+    "pos": "LW",
+    "type": "out",
+    "club": "Milton Keynes Dons",
+    "fee": null,
+    "date": "2026-06-30T12:00:00.000Z",
+    "until": null,
+    "url": "https://www.mkdons.com/news/2026/july/31/DonDeal---Sam-Silvera-Signs-for-MK-Dons/",
+    "by": "Wikipedia"
+   },
+   {
+    "name": "Alex Gilbert",
+    "pos": "CAM",
+    "type": "out",
+    "club": "Leyton Orient",
+    "fee": null,
+    "date": "2026-06-30T12:00:00.000Z",
+    "until": null,
+    "url": "https://www.leytonorient.com/news/2026/september/03/leyton-orient-sign-alex-gilbert-on-three-year-deal/",
+    "by": "Wikipedia"
+   },
+   {
+    "name": "Marcus Forss",
+    "pos": "CF",
+    "type": "out",
+    "club": "Neftchi Fergana",
+    "fee": null,
+    "date": "2026-06-30T12:00:00.000Z",
+    "until": null,
+    "url": "https://zamin.uz/en/sport/221189-euro-2020-star-in-fergana-neftchi-announces-transfer-of-finnish-goalscorer.html",
+    "by": "Wikipedia"
+   },
+   {
+    "name": "Darragh Lenihan",
+    "pos": "CB",
+    "type": "out",
+    "club": null,
+    "fee": null,
+    "date": "2026-06-30T12:00:00.000Z",
+    "until": null,
+    "url": null,
+    "by": "Wikipedia"
+   },
+   {
+    "name": "Jeremy Sarmiento",
+    "pos": "LW",
+    "type": "in",
+    "club": "Brighton & Hove Albion",
+    "fee": "£3,200,000",
+    "date": "2026-06-15T12:00:00.000Z",
+    "until": null,
+    "url": "https://www.mfc.co.uk/news/2026/may/28/boro-s-retained-list-submitted/",
+    "by": "Wikipedia"
+   }
+  ],
+  "loans": [
+   {
+    "name": "Delano Burgzorg",
+    "pos": "LW",
+    "club": "Preston North End",
+    "until": null,
+    "id": "delano-burgzorg",
+    "age": 28,
+    "nat": "Dutch",
+    "stats": {
+     "club": "Preston North End",
+     "apps": 21,
+     "goals": 2
+    },
+    "wiki": "https://en.wikipedia.org/wiki/Delano_Burgzorg"
+   },
+   {
+    "name": "Finley Munroe",
+    "pos": "LB",
+    "club": "Blackpool",
+    "until": null,
+    "id": "finley-munroe",
+    "age": 21,
+    "nat": "English",
+    "stats": {
+     "club": "Blackpool",
+     "apps": 17,
+     "goals": 1
+    },
+    "wiki": "https://en.wikipedia.org/wiki/Finley_Munroe"
+   },
+   {
+    "name": "Sontje Hansen",
+    "pos": "RW",
+    "club": "Gaziantep",
+    "until": null,
+    "id": "sontje-hansen",
+    "age": 24,
+    "nat": "Curaçaoan",
+    "stats": {
+     "club": "Gaziantep",
+     "apps": 4,
+     "goals": 0
+    },
+    "wiki": "https://en.wikipedia.org/wiki/Sontje_Hansen"
+   }
+  ],
+  "at": "2027-01-01T01:39:11.759Z"
  },
  "window": {
   "name": "January 2027",
   "opens": "2027-01-01T00:00:00Z",
   "closes": "2027-02-01T23:00:00Z",
-  "deals": [],
+  "deals": [
+   {
+    "name": "David Strelec",
+    "pos": "CF",
+    "type": "out",
+    "club": "Viktoria Plzeň",
+    "fee": "£4,800,000",
+    "date": "2027-01-16T12:00:00.000Z",
+    "until": null,
+    "url": "https://www.mfc.co.uk/news/2026/december/31/david-strelec-transfer-deal-agreed/",
+    "by": "Wikipedia"
+   }
+  ],
   "spent": {
    "n": 0,
    "sum": 0,
    "hidden": 0
   },
   "got": {
-   "n": 0,
-   "sum": 0,
+   "n": 1,
+   "sum": 4800000,
    "hidden": 0
   },
   "prev": {
    "name": "Summer 2026",
    "spent": {
-    "n": 0,
-    "sum": 0,
+    "n": 12,
+    "sum": 42750000,
     "hidden": 0
    },
    "got": {
-    "n": 0,
-    "sum": 0,
+    "n": 13,
+    "sum": 21000000,
     "hidden": 0
    }
   },
