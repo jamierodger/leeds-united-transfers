@@ -3531,7 +3531,7 @@
     "r": "L"
    }
   ],
-  "at": 1798819834280
+  "at": 1798821846550
  },
  "detailsAt": 1798767279132,
  "details": 2,
@@ -4772,7 +4772,7 @@
    "23": "down",
    "24": "down"
   },
-  "at": 1798819834280,
+  "at": 1798821846550,
   "played": {
    "WOL_BLB": "2026-08-14T19:00:00.000Z",
    "BOL_PNE": "2026-08-15T11:30:00.000Z",
@@ -9521,7 +9521,7 @@
     "date": "2027-01-01T17:30:00.000Z"
    }
   },
-  "oddsAt": 1798819834280,
+  "oddsAt": 1798821846550,
   "past": {
    "v": 2,
    "done": [
@@ -11466,7 +11466,7 @@
     "tbc": true
    }
   ],
-  "fixturesAt": 1798819834280,
+  "fixturesAt": 1798821846550,
   "lastMatch": null,
   "next": "2027-01-01T15:00:00.000ZPreston North End",
   "squad": [
@@ -12078,7 +12078,7 @@
     }
    },
    "2027-01-01-preston-north-end": {
-    "at": 1798819834280,
+    "at": 1798821846550,
     "final": false,
     "date": "2027-01-01T15:00:00.000Z",
     "by": [
@@ -12104,15 +12104,18 @@
       },
       {
        "name": "Ashley Phillips",
-       "no": 4
+       "no": 4,
+       "off": "83"
       },
       {
        "name": "Adilson Malanda",
-       "no": 29
+       "no": 29,
+       "off": "57"
       },
       {
        "name": "Amario Cozier-Duberry",
-       "no": 11
+       "no": 11,
+       "off": "57"
       },
       {
        "name": "Sebastian Berhalter",
@@ -12120,11 +12123,13 @@
       },
       {
        "name": "Tommy Conway",
-       "no": 9
+       "no": 9,
+       "off": "57"
       },
       {
        "name": "Riley McGree",
-       "no": 8
+       "no": 8,
+       "off": "71"
       },
       {
        "name": "Max Arfsten",
@@ -12138,7 +12143,8 @@
       },
       {
        "name": "Alfie Jones",
-       "no": 5
+       "no": 5,
+       "on": "57"
       },
       {
        "name": "Luke Ayling",
@@ -12146,15 +12152,18 @@
       },
       {
        "name": "Jeremy Sarmiento",
-       "no": 16
+       "no": 16,
+       "on": "57"
       },
       {
        "name": "Leo Castledine",
-       "no": 19
+       "no": 19,
+       "on": "71"
       },
       {
        "name": "Kyle Joseph",
-       "no": 22
+       "no": 22,
+       "on": "57"
       },
       {
        "name": "Sol Brynn",
@@ -12166,7 +12175,8 @@
       },
       {
        "name": "Josh Dede",
-       "no": 49
+       "no": 49,
+       "on": "83"
       }
      ]
     },
@@ -12190,7 +12200,8 @@
       },
       {
        "name": "Lewis Gibson",
-       "no": 19
+       "no": 19,
+       "off": "68"
       },
       {
        "name": "Ed Nolan",
@@ -12198,7 +12209,8 @@
       },
       {
        "name": "Greg Docherty",
-       "no": 5
+       "no": 5,
+       "off": "68"
       },
       {
        "name": "Jordan Thompson",
@@ -12224,7 +12236,8 @@
       },
       {
        "name": "Ali McCann",
-       "no": 8
+       "no": 8,
+       "on": "68"
       },
       {
        "name": "Caleb Wiley",
@@ -12232,7 +12245,8 @@
       },
       {
        "name": "Jordan Storey",
-       "no": 14
+       "no": 14,
+       "on": "68"
       },
       {
        "name": "Léo Leroy",
@@ -12284,7 +12298,175 @@
     "date": "2026-12-26T12:30:00.000Z",
     "tbc": false
    }
-  ]
+  ],
+  "reports": {
+   "2026-12-29-bolton-wanderers": {
+    "date": "2026-12-29T19:45:00.000Z",
+    "seen": {
+     "https://www.skysports.com/football/middlesbrough-vs-bolton-wanderers/report/7306843215778844232": 1,
+     "https://www.thenorthernecho.co.uk/sport/26853377.bolton-boss-steven-schumacher-middlesbrough-defeat/?ref=rss": 1,
+     "https://www.gazettelive.co.uk/sport/football/football-news/steven-schumachers-glowing-middlesbrough-verdict-35116675": 1,
+     "https://www.bbc.co.uk/sport/football/articles/cm2kkgky13zqo?at_medium=RSS&at_campaign=rss": 1,
+     "https://www.gazettelive.co.uk/sport/football/football-news/middlesbrough-vs-bolton-live-team-35114201": 1,
+     "https://www.gazettelive.co.uk/sport/football/football-news/middlesbrough-player-ratings-vs-bolton-35116477": 1,
+     "https://www.thenorthernecho.co.uk/sport/26853223.middlesbrough-player-ratings-bolton-win/?ref=rss": 1,
+     "https://www.gazettelive.co.uk/sport/football/football-news/callum-brittain-substitution-explained-kim-35116646": 1
+    },
+    "quotes": [
+     {
+      "name": "Bolton's Steven Schumacher",
+      "role": null,
+      "text": "The effort our players have put in and the energy we have had to play with against the best team in the league, I felt we deserved something.",
+      "score": 8,
+      "source": "Sky Sports",
+      "url": "https://www.skysports.com/football/middlesbrough-vs-bolton-wanderers/report/7306843215778844232"
+     },
+     {
+      "name": "Middlesbrough's Kim Hellberg",
+      "role": null,
+      "text": "You'd rather have four points than be on the other side, what you can do now is look at results and hope that they go your way.",
+      "score": 2,
+      "source": "Sky Sports",
+      "url": "https://www.skysports.com/football/middlesbrough-vs-bolton-wanderers/report/7306843215778844232"
+     },
+     {
+      "name": "Steven Schumacher",
+      "role": null,
+      "text": "And their execution of the final pass and people in the right areas is excellent.",
+      "score": 2.5,
+      "source": "The Northern Echo",
+      "url": "https://www.thenorthernecho.co.uk/sport/26853377.bolton-boss-steven-schumacher-middlesbrough-defeat/?ref=rss"
+     },
+     {
+      "name": "Steven Schumacher",
+      "role": "Bolton Wanderers manager",
+      "text": "Everything! They've got really, really good wide players and if they get any momentum and build up any speed, they're difficult to stop.",
+      "score": 2,
+      "source": "Teesside Live",
+      "url": "https://www.gazettelive.co.uk/sport/football/football-news/steven-schumachers-glowing-middlesbrough-verdict-35116675"
+     },
+     {
+      "name": "Kim Hellberg",
+      "role": "Boro manager",
+      "text": "We played a team that I think has been very, very impressive in their approach to every game they’ve played.",
+      "score": 2,
+      "source": "Teesside Live",
+      "url": "https://www.gazettelive.co.uk/sport/football/football-news/callum-brittain-substitution-explained-kim-35116646"
+     }
+    ],
+    "records": [
+     {
+      "text": "In Bolton, they face an opponent who they recorded their biggest win of the season against back in October.",
+      "score": 3,
+      "source": "Teesside Live",
+      "url": "https://www.gazettelive.co.uk/sport/football/football-news/middlesbrough-vs-bolton-live-team-35114201"
+     }
+    ],
+    "sky": "middlesbrough-vs-bolton-wanderers/7306843215778844232",
+    "score": [
+     3,
+     2
+    ],
+    "goals": {
+     "us": [
+      {
+       "name": "Tommy Conway",
+       "at": [
+        {
+         "min": "32"
+        }
+       ]
+      },
+      {
+       "name": "Amario Cozier-Duberry",
+       "at": [
+        {
+         "min": "65"
+        }
+       ]
+      },
+      {
+       "name": "Sebastian Berhalter",
+       "at": [
+        {
+         "min": "68"
+        }
+       ]
+      }
+     ],
+     "them": [
+      {
+       "name": "Chris Forino",
+       "at": [
+        {
+         "min": "39"
+        },
+        {
+         "min": "81"
+        }
+       ]
+      }
+     ]
+    },
+    "stats": [
+     [
+      "Possession",
+      "70.2%",
+      "29.8%"
+     ],
+     [
+      "Shots",
+      "21",
+      "14"
+     ],
+     [
+      "Shots on target",
+      "8",
+      "4"
+     ],
+     [
+      "Big chances missed",
+      "5",
+      "2"
+     ],
+     [
+      "Saves",
+      "2",
+      "5"
+     ],
+     [
+      "Corners",
+      "5",
+      "6"
+     ],
+     [
+      "Passes completed",
+      "83%",
+      "61.4%"
+     ],
+     [
+      "Fouls",
+      "5",
+      "10"
+     ],
+     [
+      "Yellow cards",
+      "2",
+      "1"
+     ],
+     [
+      "Red cards",
+      "0",
+      "0"
+     ]
+    ],
+    "crowd": "32,025",
+    "url": "https://www.skysports.com/football/middlesbrough-vs-bolton-wanderers/stats/7306843215778844232",
+    "at": 1798821846550,
+    "final": true,
+    "boss": "Steven Schumacher"
+   }
+  }
  },
  "videos": {
   "matches": {
@@ -12375,7 +12557,7 @@
    "auto": true,
    "status": "ok",
    "count": 24,
-   "lastOk": "2027-01-01T16:10:34.280Z",
+   "lastOk": "2027-01-01T16:44:06.550Z",
    "rating": 0.9,
    "change": 0,
    "judged": 0,
@@ -12390,7 +12572,7 @@
    "auto": true,
    "status": "ok",
    "count": 50,
-   "lastOk": "2027-01-01T16:10:34.280Z",
+   "lastOk": "2027-01-01T16:44:06.550Z",
    "rating": 0.8,
    "change": 0,
    "judged": 0,
@@ -12405,7 +12587,7 @@
    "auto": true,
    "status": "ok",
    "count": 20,
-   "lastOk": "2027-01-01T16:10:34.280Z",
+   "lastOk": "2027-01-01T16:44:06.550Z",
    "rating": 0.85,
    "change": 0,
    "judged": 0,
@@ -12420,7 +12602,7 @@
    "auto": true,
    "status": "ok",
    "count": 10,
-   "lastOk": "2027-01-01T16:10:34.280Z",
+   "lastOk": "2027-01-01T16:44:06.550Z",
    "rating": 0.5,
    "change": 0,
    "judged": 0,
@@ -12435,7 +12617,7 @@
    "auto": true,
    "status": "ok",
    "count": 198,
-   "lastOk": "2027-01-01T16:10:34.280Z",
+   "lastOk": "2027-01-01T16:44:06.550Z",
    "rating": 0.35,
    "change": 0,
    "judged": 0,
@@ -12450,7 +12632,7 @@
    "auto": true,
    "status": "ok",
    "count": 50,
-   "lastOk": "2027-01-01T16:10:34.280Z",
+   "lastOk": "2027-01-01T16:44:06.550Z",
    "rating": 0.6,
    "change": 0,
    "judged": 0,
@@ -12465,7 +12647,7 @@
    "auto": true,
    "status": "ok",
    "count": 100,
-   "lastOk": "2027-01-01T16:10:34.280Z",
+   "lastOk": "2027-01-01T16:44:06.550Z",
    "rating": 0.55,
    "change": 0,
    "judged": 0,
@@ -12480,7 +12662,7 @@
    "auto": true,
    "status": "ok",
    "count": 21,
-   "lastOk": "2027-01-01T16:10:34.280Z",
+   "lastOk": "2027-01-01T16:44:06.550Z",
    "rating": 0.9,
    "change": 0,
    "judged": 0,
@@ -12495,7 +12677,7 @@
    "auto": true,
    "status": "ok",
    "count": 10,
-   "lastOk": "2027-01-01T16:10:34.280Z",
+   "lastOk": "2027-01-01T16:44:06.550Z",
    "rating": 0.8,
    "change": 0,
    "judged": 0,
@@ -12510,7 +12692,7 @@
    "auto": true,
    "status": "ok",
    "count": 0,
-   "lastOk": "2027-01-01T16:10:34.280Z",
+   "lastOk": "2027-01-01T16:44:06.550Z",
    "rating": 0.75,
    "change": 0,
    "judged": 0,
@@ -12525,7 +12707,7 @@
    "auto": true,
    "status": "ok",
    "count": 25,
-   "lastOk": "2027-01-01T16:10:34.280Z",
+   "lastOk": "2027-01-01T16:44:06.550Z",
    "rating": 0.8,
    "change": 0,
    "judged": 0,
@@ -12540,7 +12722,7 @@
    "auto": true,
    "status": "ok",
    "count": 10,
-   "lastOk": "2027-01-01T16:10:34.280Z",
+   "lastOk": "2027-01-01T16:44:06.550Z",
    "rating": 0.45,
    "change": 0,
    "judged": 0,
@@ -12555,7 +12737,7 @@
    "auto": true,
    "status": "ok",
    "count": 10,
-   "lastOk": "2027-01-01T16:10:34.280Z",
+   "lastOk": "2027-01-01T16:44:06.550Z",
    "rating": 0.4,
    "change": 0,
    "judged": 0,
@@ -12570,7 +12752,7 @@
    "auto": true,
    "status": "ok",
    "count": 0,
-   "lastOk": "2027-01-01T16:10:34.280Z",
+   "lastOk": "2027-01-01T16:44:06.550Z",
    "rating": 0.65,
    "change": 0,
    "judged": 0,
@@ -12585,7 +12767,7 @@
    "auto": true,
    "status": "ok",
    "count": 10,
-   "lastOk": "2027-01-01T16:10:34.280Z",
+   "lastOk": "2027-01-01T16:44:06.550Z",
    "rating": 0.35,
    "change": 0,
    "judged": 0,
@@ -12663,7 +12845,7 @@
    "right": 0
   }
  ],
- "updated": "2027-01-01T16:10:34.280Z",
+ "updated": "2027-01-01T16:44:06.550Z",
  "rivalsFixed": true,
  "lessons": [
   {
