@@ -2101,6 +2101,66 @@
    "kind": "report",
    "opinion": false,
    "players": []
+  },
+  {
+   "title": "The Boro stars who scored 9 out of 10 - and unsung player who is proving important",
+   "url": "https://www.thenorthernecho.co.uk/sport/26859875.player-ratings-middlesbrough-7-preston-1---cozier-duberry-star-man/?ref=rss",
+   "source": "The Northern Echo",
+   "date": "2027-01-01T17:13:38.000Z",
+   "category": "Matches",
+   "unsure": false,
+   "origin": "The Northern Echo",
+   "kind": "report",
+   "opinion": false,
+   "players": []
+  },
+  {
+   "title": "The questions Boro emphatically answered in their biggest victory under Kim Hellberg",
+   "url": "https://www.thenorthernecho.co.uk/sport/26859849.middlesbrough-7-preston-1-boro-claim-biggest-win-hellberg/?ref=rss",
+   "source": "The Northern Echo",
+   "date": "2027-01-01T16:55:24.000Z",
+   "category": "Manager and staff",
+   "origin": "The Northern Echo",
+   "kind": "report",
+   "opinion": false,
+   "players": [],
+   "ai": 1
+  },
+  {
+   "title": "Championship roundup: Middlesbrough tighten grip at top with 7-1 mauling of Preston",
+   "url": "https://www.theguardian.com/football/2027/jan/01/championship-roundup-millwall-wolves-middlesbrough-southampton-west-ham",
+   "source": "The Guardian",
+   "date": "2027-01-01T17:53:33.000Z",
+   "category": "Matches",
+   "origin": "The Guardian",
+   "kind": "report",
+   "opinion": false,
+   "players": [],
+   "ai": 1
+  },
+  {
+   "title": "Middlesbrough player ratings vs Preston NE with two 9s and three 8s in massive 7-1 win",
+   "url": "https://www.gazettelive.co.uk/sport/football/football-news/middlesbrough-player-ratings-vs-preston-35126649",
+   "source": "Teesside Live",
+   "date": "2027-01-01T17:30:37.000Z",
+   "category": "Matches",
+   "unsure": false,
+   "origin": "Teesside Live",
+   "kind": "report",
+   "opinion": false,
+   "players": []
+  },
+  {
+   "title": "Preston plummet from highs of six-goal win to lose by six",
+   "url": "https://www.independent.co.uk/sport/football/preston-middlesbrough-goals-result-championship-b3111144.html",
+   "source": "The Independent",
+   "date": "2027-01-01T17:56:04.000Z",
+   "category": "Matches",
+   "origin": "The Independent",
+   "kind": "report",
+   "opinion": false,
+   "players": [],
+   "ai": 1
   }
  ],
  "players": {
@@ -3543,7 +3603,7 @@
     "r": "L"
    }
   ],
-  "at": 1798823476448
+  "at": 1798827037908
  },
  "detailsAt": 1798767279132,
  "details": 2,
@@ -4824,7 +4884,7 @@
    "23": "down",
    "24": "down"
   },
-  "at": 1798823476448,
+  "at": 1798827037908,
   "played": {
    "WOL_BLB": "2026-08-14T19:00:00.000Z",
    "BOL_PNE": "2026-08-15T11:30:00.000Z",
@@ -9573,7 +9633,7 @@
     "date": "2027-01-01T17:30:00.000Z"
    }
   },
-  "oddsAt": 1798823476448,
+  "oddsAt": 1798827037908,
   "past": {
    "v": 2,
    "done": [
@@ -11334,14 +11394,6 @@
   },
   "fixtures": [
    {
-    "opponent": "Preston North End",
-    "home": true,
-    "venue": "Riverside Stadium",
-    "comp": "Championship",
-    "date": "2027-01-01T15:00:00.000Z",
-    "tbc": false
-   },
-   {
     "opponent": "Sunderland",
     "home": false,
     "venue": "Stadium of Light",
@@ -11518,9 +11570,9 @@
     "tbc": true
    }
   ],
-  "fixturesAt": 1798823476448,
-  "lastMatch": null,
-  "next": "2027-01-01T15:00:00.000ZPreston North End",
+  "fixturesAt": 1798827037908,
+  "lastMatch": 1798827037908,
+  "next": "2027-01-09T12:15:00.000ZSunderland",
   "squad": [
    "Daniel Iversen",
    "Pol Valentín",
@@ -12361,9 +12413,32 @@
      "comp": "Championship",
      "venue": "Riverside Stadium"
     },
-    "seen": {},
+    "seen": {
+     "https://www.gazettelive.co.uk/sport/football/football-news/middlesbrough-player-ratings-vs-preston-35126649": 1,
+     "https://www.theguardian.com/football/2027/jan/01/championship-roundup-millwall-wolves-middlesbrough-southampton-west-ham": 1,
+     "https://www.independent.co.uk/sport/football/preston-middlesbrough-goals-result-championship-b3111144.html": 1
+    },
     "quotes": [],
-    "records": [],
+    "records": [
+     {
+      "text": "Berhalter's corner was touched into the path of Byram, who claimed his first goal since moving to Teesside in the summer as he prodded home from inside the six-yard box.",
+      "score": 3,
+      "source": "Sky Sports",
+      "url": "https://www.skysports.com/football/middlesbrough-vs-preston-north-end/report/7446249937764883232"
+     },
+     {
+      "text": "August Priske equalised in the 57th minute with his 11th goal of the season as the match swung the hosts way after the break.",
+      "score": 3,
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/football/2027/jan/01/championship-roundup-millwall-wolves-middlesbrough-southampton-west-ham"
+     },
+     {
+      "text": "Berhalter’s corner was touched into the path of Byram, who claimed his first goal since moving to Teesside in the summer as he prodded home from inside the six-yard box.",
+      "score": 3,
+      "source": "The Independent",
+      "url": "https://www.independent.co.uk/sport/football/preston-middlesbrough-goals-result-championship-b3111144.html"
+     }
+    ],
     "sky": "middlesbrough-vs-preston-north-end/7446249937764883232",
     "score": [
      7,
@@ -12484,7 +12559,7 @@
     ],
     "crowd": "31,739",
     "url": "https://www.skysports.com/football/middlesbrough-vs-preston-north-end/stats/7446249937764883232",
-    "at": 1798823476448,
+    "at": 1798827037908,
     "final": false
    }
   }
@@ -12563,10 +12638,10 @@
     ]
    }
   ],
-  "at": 1798803878190
+  "at": 1798827037908
  },
  "officials": {
-  "id": "2027-01-01-preston-north-end"
+  "id": "2027-01-09-sunderland"
  },
  "sources": [
   {
@@ -12578,7 +12653,7 @@
    "auto": true,
    "status": "ok",
    "count": 24,
-   "lastOk": "2027-01-01T17:11:16.448Z",
+   "lastOk": "2027-01-01T18:10:37.908Z",
    "rating": 0.9,
    "change": 0,
    "judged": 0,
@@ -12593,7 +12668,7 @@
    "auto": true,
    "status": "ok",
    "count": 50,
-   "lastOk": "2027-01-01T17:11:16.448Z",
+   "lastOk": "2027-01-01T18:10:37.908Z",
    "rating": 0.8,
    "change": 0,
    "judged": 0,
@@ -12608,7 +12683,7 @@
    "auto": true,
    "status": "ok",
    "count": 20,
-   "lastOk": "2027-01-01T17:11:16.448Z",
+   "lastOk": "2027-01-01T18:10:37.908Z",
    "rating": 0.85,
    "change": 0,
    "judged": 0,
@@ -12623,7 +12698,7 @@
    "auto": true,
    "status": "ok",
    "count": 10,
-   "lastOk": "2027-01-01T17:11:16.448Z",
+   "lastOk": "2027-01-01T18:10:37.908Z",
    "rating": 0.5,
    "change": 0,
    "judged": 0,
@@ -12637,8 +12712,8 @@
    "reliability": 0.35,
    "auto": true,
    "status": "ok",
-   "count": 196,
-   "lastOk": "2027-01-01T17:11:16.448Z",
+   "count": 194,
+   "lastOk": "2027-01-01T18:10:37.908Z",
    "rating": 0.35,
    "change": 0,
    "judged": 0,
@@ -12653,7 +12728,7 @@
    "auto": true,
    "status": "ok",
    "count": 50,
-   "lastOk": "2027-01-01T17:11:16.448Z",
+   "lastOk": "2027-01-01T18:10:37.908Z",
    "rating": 0.6,
    "change": 0,
    "judged": 0,
@@ -12668,7 +12743,7 @@
    "auto": true,
    "status": "ok",
    "count": 100,
-   "lastOk": "2027-01-01T17:11:16.448Z",
+   "lastOk": "2027-01-01T18:10:37.908Z",
    "rating": 0.55,
    "change": 0,
    "judged": 0,
@@ -12683,7 +12758,7 @@
    "auto": true,
    "status": "ok",
    "count": 21,
-   "lastOk": "2027-01-01T17:11:16.448Z",
+   "lastOk": "2027-01-01T18:10:37.908Z",
    "rating": 0.9,
    "change": 0,
    "judged": 0,
@@ -12698,7 +12773,7 @@
    "auto": true,
    "status": "ok",
    "count": 10,
-   "lastOk": "2027-01-01T17:11:16.448Z",
+   "lastOk": "2027-01-01T18:10:37.908Z",
    "rating": 0.8,
    "change": 0,
    "judged": 0,
@@ -12713,7 +12788,7 @@
    "auto": true,
    "status": "ok",
    "count": 0,
-   "lastOk": "2027-01-01T17:11:16.448Z",
+   "lastOk": "2027-01-01T18:10:37.908Z",
    "rating": 0.75,
    "change": 0,
    "judged": 0,
@@ -12728,7 +12803,7 @@
    "auto": true,
    "status": "ok",
    "count": 25,
-   "lastOk": "2027-01-01T17:11:16.448Z",
+   "lastOk": "2027-01-01T18:10:37.908Z",
    "rating": 0.8,
    "change": 0,
    "judged": 0,
@@ -12743,7 +12818,7 @@
    "auto": true,
    "status": "ok",
    "count": 10,
-   "lastOk": "2027-01-01T17:11:16.448Z",
+   "lastOk": "2027-01-01T18:10:37.908Z",
    "rating": 0.45,
    "change": 0,
    "judged": 0,
@@ -12758,7 +12833,7 @@
    "auto": true,
    "status": "ok",
    "count": 10,
-   "lastOk": "2027-01-01T17:11:16.448Z",
+   "lastOk": "2027-01-01T18:10:37.908Z",
    "rating": 0.4,
    "change": 0,
    "judged": 0,
@@ -12772,8 +12847,8 @@
    "reliability": 0.65,
    "auto": true,
    "status": "ok",
-   "count": 0,
-   "lastOk": "2027-01-01T17:11:16.448Z",
+   "count": 1,
+   "lastOk": "2027-01-01T18:10:37.908Z",
    "rating": 0.65,
    "change": 0,
    "judged": 0,
@@ -12788,7 +12863,7 @@
    "auto": true,
    "status": "ok",
    "count": 10,
-   "lastOk": "2027-01-01T17:11:16.448Z",
+   "lastOk": "2027-01-01T18:10:37.908Z",
    "rating": 0.35,
    "change": 0,
    "judged": 0,
@@ -12866,9 +12941,19 @@
    "right": 0
   }
  ],
- "updated": "2027-01-01T17:11:16.448Z",
+ "updated": "2027-01-01T18:10:37.908Z",
  "rivalsFixed": true,
  "lessons": [
+  {
+   "title": "Championship roundup: Middlesbrough tighten grip at top with 7-1 mauling of Preston",
+   "topic": "Matches",
+   "by": "ai"
+  },
+  {
+   "title": "Preston plummet from highs of six-goal win to lose by six",
+   "topic": "Matches",
+   "by": "ai"
+  },
   {
    "title": "Tommy Conway's honest admission about Boro's issues with 'physical side of the game'",
    "topic": "Players",
@@ -12891,13 +12976,13 @@
   }
  ],
  "brief": {
-  "key": "v11|'He had nothing to do' - David Strelec's dad reveals truth behind Middlesbrough exit|David Strelec's dad pinpoints striker's Middlesbrough 'turning point' after transfer|Strelec departs Middlesbrough for Viktoria Plzen|David Strelec's first words as Middlesbrough transfer exit is officially confirmed|'Driving me mad!' - Bolton boss on Amario Cozier-Duberry's Middlesbrough loan success|Boro dream goes on for lifelong fan Eric – thanks to kindness of football friends|Middlesbrough new signings January 2027: Full list of confirmed transfers in and out, plus net spend|Middlesbrough can solve £6.5m transfer issue by granting Cardiff City fans’ wish|Middlesbrough's bold January transfer plans revealed - three areas to be strengthened|Middlesbrough's January transfer window plan revealed with one crucial objective|Premier League strikers who may be available for loan as Middlesbrough seek Strelec replacement|Harriers extend Campbell loan and sign Saunders|How many fans Middlesbrough are set to bring to Sunderland confirmed|Drama & pain, hope & belief - time is now for Middlesbrough after year like no other|'Make or break' - Championship transfer window preview|Max Dowman update will alert Middlesbrough, Wolves & Stoke City|David Strelec plan revealed after Middlesbrough confirm January transfer agreement|Middlesbrough's January transfer priority and an added preference for a new signing|Middlesbrough star 'out to prove haters wrong' & relishing chance he didn't expect|Neto Borges reflects on massive Middlesbrough turnaround in 2026 and names one big motivation",
-  "at": "2027-01-01T14:10:36.789Z",
+  "key": "v11|'He had nothing to do' - David Strelec's dad reveals truth behind Middlesbrough exit|David Strelec's dad pinpoints striker's Middlesbrough 'turning point' after transfer|Strelec departs Middlesbrough for Viktoria Plzen|David Strelec's first words as Middlesbrough transfer exit is officially confirmed|'Driving me mad!' - Bolton boss on Amario Cozier-Duberry's Middlesbrough loan success|The questions Boro emphatically answered in their biggest victory under Kim Hellberg|Boro dream goes on for lifelong fan Eric – thanks to kindness of football friends|Middlesbrough new signings January 2027: Full list of confirmed transfers in and out, plus net spend|Middlesbrough can solve £6.5m transfer issue by granting Cardiff City fans’ wish|Middlesbrough's bold January transfer plans revealed - three areas to be strengthened|Middlesbrough's January transfer window plan revealed with one crucial objective|Premier League strikers who may be available for loan as Middlesbrough seek Strelec replacement|Harriers extend Campbell loan and sign Saunders|How many fans Middlesbrough are set to bring to Sunderland confirmed|Drama & pain, hope & belief - time is now for Middlesbrough after year like no other|'Make or break' - Championship transfer window preview|Max Dowman update will alert Middlesbrough, Wolves & Stoke City|David Strelec plan revealed after Middlesbrough confirm January transfer agreement|Middlesbrough's January transfer priority and an added preference for a new signing|Middlesbrough star 'out to prove haters wrong' & relishing chance he didn't expect|Neto Borges reflects on massive Middlesbrough turnaround in 2026 and names one big motivation",
+  "at": "2027-01-01T18:10:53.978Z",
   "overall": null,
   "points": [
    {
     "topic": "Transfers",
-    "text": "Striker David Strelec has left Middlesbrough to join Czech top flight side Viktoria Plzen for an undisclosed fee.",
+    "text": "Striker David Strelec has left Middlesbrough to join Viktoria Plzen for an undisclosed fee.",
     "from": [
      {
       "title": "Strelec departs Middlesbrough for Viktoria Plzen",
@@ -12908,12 +12993,23 @@
    },
    {
     "topic": "Transfers",
-    "text": "Layton Campbell's loan spell has been extended by Kidderminster Harriers.",
+    "text": "Layton Campbell has extended his loan spell with Kidderminster Harriers.",
     "from": [
      {
       "title": "Harriers extend Campbell loan and sign Saunders",
       "url": "https://www.bbc.co.uk/sport/football/articles/ck4gg75wl485o?at_medium=RSS&at_campaign=rss",
       "source": "BBC Sport"
+     }
+    ]
+   },
+   {
+    "topic": "Transfers",
+    "text": "Amario Cozier-Duberry has enjoyed success during his loan spell.",
+    "from": [
+     {
+      "title": "'Driving me mad!' - Bolton boss on Amario Cozier-Duberry's Middlesbrough loan success",
+      "url": "https://www.gazettelive.co.uk/sport/football/football-news/driving-mad-bolton-boss-amario-35122608",
+      "source": "Teesside Live"
      }
     ]
    },
@@ -12929,6 +13025,6 @@
     ]
    }
   ],
-  "stories": 20
+  "stories": 21
  }
 }

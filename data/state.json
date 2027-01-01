@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T17:10:57.760Z",
+ "updated": "2027-01-01T18:10:16.619Z",
  "reports": [
   {
    "title": "Premier League transfer news: What every club plans to do in 2027 January window",
@@ -8459,6 +8459,42 @@
    "opinion": false,
    "players": [],
    "ai": 1
+  },
+  {
+   "title": "Leeds United players set to be joined by mascots with a difference as club says thank you to fans",
+   "url": "https://www.leedsunited.com/en/news/leeds-united-players-set-to-be-joined-by-mascots-with-a-difference-as-club-says-thank-you-to-fans",
+   "source": "Leeds United (official)",
+   "date": "2027-01-01T12:00:00.000Z",
+   "category": "Fans and community",
+   "origin": "Leeds United (official)",
+   "kind": "report",
+   "opinion": false,
+   "players": [],
+   "ai": 1
+  },
+  {
+   "title": "View: Three players Leeds could look to sign as January transfer window officially opens",
+   "url": "https://motleedsnews.com/transfers/three-players-leeds-united-could-look-to-sign-as-january-transfer-window-officially-opens",
+   "source": "MOT Leeds News",
+   "date": "2027-01-01T18:00:00.000Z",
+   "category": "Transfer talk",
+   "unsure": false,
+   "origin": "MOT Leeds News",
+   "kind": "opinion",
+   "opinion": true,
+   "players": []
+  },
+  {
+   "title": "Leeds United vs Everton live goals and updates from first fixture of 2027",
+   "url": "https://www.leeds-live.co.uk/sport/leeds-united/leeds-united-vs-everton-live-35125885",
+   "source": "Leeds Live",
+   "date": "2027-01-01T17:45:25.000Z",
+   "category": "Matches",
+   "unsure": false,
+   "origin": "Leeds Live",
+   "kind": "report",
+   "opinion": false,
+   "players": []
   }
  ],
  "players": {
@@ -9564,8 +9600,8 @@
    "reliability": 1,
    "auto": true,
    "status": "ok",
-   "count": 2,
-   "lastOk": "2027-01-01T17:10:57.760Z",
+   "count": 5,
+   "lastOk": "2027-01-01T18:10:16.619Z",
    "rating": 1,
    "change": 0,
    "judged": 0,
@@ -9580,7 +9616,7 @@
    "auto": true,
    "status": "ok",
    "count": 19,
-   "lastOk": "2027-01-01T17:10:57.760Z",
+   "lastOk": "2027-01-01T18:10:16.619Z",
    "rating": 0.85,
    "change": 0,
    "judged": 0,
@@ -9595,7 +9631,7 @@
    "auto": true,
    "status": "ok",
    "count": 15,
-   "lastOk": "2027-01-01T17:10:57.760Z",
+   "lastOk": "2027-01-01T18:10:16.619Z",
    "rating": 0.75,
    "change": 0,
    "judged": 0,
@@ -9610,7 +9646,7 @@
    "auto": true,
    "status": "ok",
    "count": 10,
-   "lastOk": "2027-01-01T17:10:57.760Z",
+   "lastOk": "2027-01-01T18:10:16.619Z",
    "rating": 0.5,
    "change": 0,
    "judged": 0,
@@ -9625,7 +9661,7 @@
    "auto": true,
    "status": "ok",
    "count": 82,
-   "lastOk": "2027-01-01T17:10:57.760Z",
+   "lastOk": "2027-01-01T18:10:16.619Z",
    "rating": 0.2571428571428571,
    "change": -4,
    "judged": 0,
@@ -9642,8 +9678,8 @@
    "reliability": 0.35,
    "auto": true,
    "status": "ok",
-   "count": 196,
-   "lastOk": "2027-01-01T17:10:57.760Z",
+   "count": 194,
+   "lastOk": "2027-01-01T18:10:16.619Z",
    "rating": 0.35,
    "change": 0,
    "judged": 0,
@@ -9658,7 +9694,7 @@
    "auto": true,
    "status": "ok",
    "count": 20,
-   "lastOk": "2027-01-01T17:10:57.760Z",
+   "lastOk": "2027-01-01T18:10:16.619Z",
    "rating": 0.9,
    "change": 0,
    "judged": 0,
@@ -9673,7 +9709,7 @@
    "auto": true,
    "status": "ok",
    "count": 3,
-   "lastOk": "2027-01-01T17:10:57.760Z",
+   "lastOk": "2027-01-01T18:10:16.619Z",
    "rating": 0.88,
    "change": 0,
    "judged": 0,
@@ -9688,7 +9724,7 @@
    "auto": true,
    "status": "ok",
    "count": 20,
-   "lastOk": "2027-01-01T17:10:57.760Z",
+   "lastOk": "2027-01-01T18:10:16.619Z",
    "rating": 0.85,
    "change": 0,
    "judged": 0,
@@ -9703,7 +9739,7 @@
    "auto": true,
    "status": "ok",
    "count": 25,
-   "lastOk": "2027-01-01T17:10:57.760Z",
+   "lastOk": "2027-01-01T18:10:16.619Z",
    "rating": 0.6,
    "change": 0,
    "judged": 0,
@@ -9718,7 +9754,7 @@
    "auto": true,
    "status": "ok",
    "count": 100,
-   "lastOk": "2027-01-01T17:10:57.760Z",
+   "lastOk": "2027-01-01T18:10:16.619Z",
    "rating": 0.9,
    "change": 0,
    "judged": 0,
@@ -9733,7 +9769,7 @@
    "auto": true,
    "status": "ok",
    "count": 0,
-   "lastOk": "2027-01-01T17:10:57.760Z",
+   "lastOk": "2027-01-01T18:10:16.619Z",
    "rating": 0.85,
    "change": 0,
    "judged": 0,
@@ -9748,7 +9784,7 @@
    "auto": true,
    "status": "ok",
    "count": 25,
-   "lastOk": "2027-01-01T17:10:57.760Z",
+   "lastOk": "2027-01-01T18:10:16.619Z",
    "rating": 0.9,
    "change": 0,
    "judged": 0,
@@ -9763,7 +9799,7 @@
    "auto": true,
    "status": "ok",
    "count": 10,
-   "lastOk": "2027-01-01T17:10:57.760Z",
+   "lastOk": "2027-01-01T18:10:16.619Z",
    "rating": 0.7,
    "change": 0,
    "judged": 0,
@@ -9778,7 +9814,7 @@
    "auto": true,
    "status": "ok",
    "count": 10,
-   "lastOk": "2027-01-01T17:10:57.760Z",
+   "lastOk": "2027-01-01T18:10:16.619Z",
    "rating": 0.8,
    "change": 0,
    "judged": 0,
@@ -9793,7 +9829,7 @@
    "auto": true,
    "status": "ok",
    "count": 100,
-   "lastOk": "2027-01-01T17:10:57.760Z",
+   "lastOk": "2027-01-01T18:10:16.619Z",
    "rating": 0.55,
    "change": 0,
    "judged": 0,
@@ -9808,7 +9844,7 @@
    "auto": true,
    "status": "ok",
    "count": 50,
-   "lastOk": "2027-01-01T17:10:57.760Z",
+   "lastOk": "2027-01-01T18:10:16.619Z",
    "rating": 0.6,
    "change": 0,
    "judged": 0,
@@ -9823,7 +9859,7 @@
    "auto": true,
    "status": "ok",
    "count": 4,
-   "lastOk": "2027-01-01T17:10:57.760Z",
+   "lastOk": "2027-01-01T18:10:16.619Z",
    "rating": 0.75,
    "change": 0,
    "judged": 0,
@@ -11773,7 +11809,7 @@
     "tbc": false
    }
   ],
-  "fixturesAt": 1798823457760,
+  "fixturesAt": 1798827016619,
   "lastMatch": 1798579942783,
   "next": "2027-01-01T20:00:00.000ZEverton",
   "squad": [
@@ -12281,7 +12317,19 @@
      "https://motleedsnews.com/match/tarik-muharemovic-sends-nico-elvedi-message-after-leeds-united-win-vs-hull-city": 1,
      "https://www.leeds-live.co.uk/sport/leeds-united/we-can-dream-big-nico-35117530": 1,
      "https://www.leedsunited.com/en/news/nico-elvedi-on-very-special-first-leeds-united-goal": 1,
-     "https://www.leeds-live.co.uk/sport/leeds-united/anton-stach-makes-fitness-admission-35117922": 1
+     "https://www.leeds-live.co.uk/sport/leeds-united/anton-stach-makes-fitness-admission-35117922": 1,
+     "https://motleedsnews.com/match/ilia-gruev-sends-leeds-united-fans-heartfelt-message-as-video-emerges-after-incredible-hull-scenes": 1,
+     "https://motleedsnews.com/match/why-troy-deeney-has-highlighted-james-justin-after-leeds-united-scenes-vs-hull-city": 1,
+     "https://www.yorkshireeveningpost.co.uk/sport/football/leeds-united/leeds-united-hull-city-everton-anton-stach-9534450": 0,
+     "https://www.leedsunited.com/en/news/mauled-the-tigers-watch-leeds-5-0-win-away-to-hull-city": 1,
+     "https://www.leedsunited.com/en/news/leeds-fans-everywhere-nmecha-warm-up-antics-a-tiger-and-off-camera-moments-at-hull": 1,
+     "https://motleedsnews.com/match/keith-hackett-squashes-questions-after-leeds-united-controversy-vs-hull-it-was-spot-on": 1,
+     "https://www.yorkshirepost.co.uk/sport/football/leeds-united/gulf-in-hull-city-and-leeds-united-player-ratings-reflect-one-sided-game-9531563": 0,
+     "https://thesquareball.net/leeds-united/the-match-ball-hull-city-0-5-leeds-united-29th-december-2026/": 0,
+     "https://www.leeds-live.co.uk/sport/leeds-united/trio-exemplify-impressive-leeds-united-35116651": 1,
+     "https://motleedsnews.com/match/lee-hendrie-names-big-question-mark-daniel-farke-now-has-amid-outstanding-leeds-united-verdict": 1,
+     "https://www.yorkshireeveningpost.co.uk/sport/football/leeds-united/leeds-united-hull-city-sean-longstaff-james-justin-joe-rodon-anton-stach-ethan-ampadu-9530365": 0,
+     "https://www.leeds-live.co.uk/sport/leeds-united/every-word-daniel-farke-said-35116664": 1
     },
     "quotes": [
      {
@@ -12387,6 +12435,38 @@
       "score": 2,
       "source": "Leeds Live",
       "url": "https://www.leeds-live.co.uk/sport/leeds-united/anton-stach-makes-fitness-admission-35117922"
+     },
+     {
+      "name": "Daniel Farke",
+      "role": "Leeds manager",
+      "text": "I'm so, so proud of our supporters. This is also what embodies more or less what this club is all about.",
+      "score": 8,
+      "source": "Leeds Live",
+      "url": "https://www.leeds-live.co.uk/sport/leeds-united/trio-exemplify-impressive-leeds-united-35116651"
+     },
+     {
+      "name": "Lee Hendrie",
+      "role": null,
+      "text": "Lots of people will look at this result and feel that they were not expecting that - I thought it would be a hell of a lot closer.",
+      "score": 2,
+      "source": "MOT Leeds News",
+      "url": "https://motleedsnews.com/match/lee-hendrie-names-big-question-mark-daniel-farke-now-has-amid-outstanding-leeds-united-verdict"
+     },
+     {
+      "name": "Choose Leeds",
+      "role": null,
+      "text": "No, we get many compliments and I'm happy for this and grateful for this, but it's not like out of this I would change my mind.",
+      "score": 5,
+      "source": "Leeds Live",
+      "url": "https://www.leeds-live.co.uk/sport/leeds-united/every-word-daniel-farke-said-35116664"
+     },
+     {
+      "name": "Choose Leeds",
+      "role": null,
+      "text": "So, but for me it's more or less like step after step—in this term, a phrase—that I want to achieve first of all our first goal.",
+      "score": 3,
+      "source": "Leeds Live",
+      "url": "https://www.leeds-live.co.uk/sport/leeds-united/every-word-daniel-farke-said-35116664"
      }
     ],
     "records": [
@@ -12425,6 +12505,12 @@
       "score": 3,
       "source": "Leeds Live",
       "url": "https://www.leeds-live.co.uk/sport/leeds-united/anton-stach-makes-fitness-admission-35117922"
+     },
+     {
+      "text": "Gruev was given his first Premier League start of the season against Villa, a game in which he obviously struggled.",
+      "score": 3,
+      "source": "MOT Leeds News",
+      "url": "https://motleedsnews.com/match/ilia-gruev-sends-leeds-united-fans-heartfelt-message-as-video-emerges-after-incredible-hull-scenes"
      }
     ],
     "sky": "hull-city-vs-leeds-united/5102089058151289232",
@@ -12539,13 +12625,13 @@
   }
  },
  "brief": {
-  "key": "v11|Leeds eye scoring sensation who's just enjoyed an 'astonishing' 2026 - report|Sam Matterface delivers reminder to Leeds fans in honest verdict on Daniel Farke's new contract|Troy Deeney delivers 'Unbelievable' verdict on Leeds ace after what he's seen elsewhere|How important is Calvert-Lewin for Leeds and can they make Europe this season?|Leeds player in loan club's squad today set for recall as next step lined up - report|'Wow' - Shearer & Richards share same reaction to mad Lineker reveal on Leeds|Leeds star reigns supreme he ranks ahead of Ballon d'Or winner in stat reveal|Abbie Graham donates Christmas presents to Healthy Holidays children|Leeds United fans on Hull City ‘demolition’, Anton Stach hope & Everton predictions|Henry Winter shares two-word reaction to Daniel Farke contract news at Leeds|Everything Daniel Farke has said on January transfer window amid Leeds United outlook|Leeds United new signings January 2027: Full list of confirmed transfers in and out, plus net spend|Why Leeds' rotations have been a Premier League revelation this season|Daniel Farke explains why is playing down Leeds United’s Europe talk with candid remarks|Leeds United news: Daniel Farke signs new Elland Road deal with contract length revealed|Leeds United man makes January plan clear – Will be exploring his options",
-  "at": "2027-01-01T17:10:23.634Z",
+  "key": "v11|Leeds eye scoring sensation who's just enjoyed an 'astonishing' 2026 - report|Sam Matterface delivers reminder to Leeds fans in honest verdict on Daniel Farke's new contract|Troy Deeney delivers 'Unbelievable' verdict on Leeds ace after what he's seen elsewhere|How important is Calvert-Lewin for Leeds and can they make Europe this season?|Leeds player in loan club's squad today set for recall as next step lined up - report|'Wow' - Shearer & Richards share same reaction to mad Lineker reveal on Leeds|Leeds star reigns supreme he ranks ahead of Ballon d'Or winner in stat reveal|Abbie Graham donates Christmas presents to Healthy Holidays children|Leeds United players set to be joined by mascots with a difference as club says thank you to fans|Leeds United fans on Hull City ‘demolition’, Anton Stach hope & Everton predictions|Henry Winter shares two-word reaction to Daniel Farke contract news at Leeds|Everything Daniel Farke has said on January transfer window amid Leeds United outlook|Leeds United new signings January 2027: Full list of confirmed transfers in and out, plus net spend|Why Leeds' rotations have been a Premier League revelation this season|Daniel Farke explains why is playing down Leeds United’s Europe talk with candid remarks|Leeds United news: Daniel Farke signs new Elland Road deal with contract length revealed|Leeds United man makes January plan clear – Will be exploring his options",
+  "at": "2027-01-01T18:10:32.322Z",
   "overall": null,
   "points": [
    {
     "topic": "Manager",
-    "text": "Daniel Farke has signed a new contract extension that will keep him at the club until the summer of 2029.",
+    "text": "Daniel Farke has signed a new contract extension that will keep him at Elland Road until the summer of 2029.",
     "from": [
      {
       "title": "Sam Matterface delivers reminder to Leeds fans in honest verdict on Daniel Farke's new contract",
@@ -12587,7 +12673,7 @@
     ]
    }
   ],
-  "stories": 16
+  "stories": 17
  },
  "league": {
   "season": "2026-27",
@@ -13346,7 +13432,7 @@
    "19": "down",
    "20": "down"
   },
-  "at": 1798823457760,
+  "at": 1798827016619,
   "fixtures": [
    {
     "week": 1,
@@ -16131,7 +16217,7 @@
     "date": "2027-01-03T16:30:00.000Z"
    }
   },
-  "oddsAt": 1798823457760,
+  "oddsAt": 1798827016619,
   "played": {
    "ARS_COV": "2026-08-21T19:00:00.000Z",
    "HUL_MUN": "2026-08-22T11:30:00.000Z",
@@ -18054,7 +18140,7 @@
     "r": "L"
    }
   ],
-  "at": 1798823457760
+  "at": 1798827016619
  },
  "rivalsFixed": true,
  "verdicts": [],
@@ -18129,7 +18215,7 @@
     ]
    }
   ],
-  "at": 1798803866135
+  "at": 1798827016619
  },
  "officials": {
   "id": "2027-01-01-everton",
@@ -18675,13 +18761,6 @@
     "secs": 1960,
     "uk": true
    },
-   "iE6SQjTPhOw": {
-    "at": 1798756813671,
-    "ok": true,
-    "embed": true,
-    "secs": 1836,
-    "uk": true
-   },
    "HPXkPNdYqPU": {
     "at": 1798756813671,
     "ok": true,
@@ -18807,9 +18886,22 @@
     "embed": true,
     "secs": 13,
     "uk": true
+   },
+   "Voo3Zwr1WoU": {
+    "at": 1798827016619,
+    "ok": true,
+    "embed": true,
+    "secs": 0,
+    "uk": true
    }
   },
   "club": [
+   {
+    "id": "Voo3Zwr1WoU",
+    "title": "Matchday Live | Leeds United v Everton",
+    "date": "2027-01-01T17:14:29Z",
+    "ch": "UCyQcJHDN4uYfPa1DHzKVSnw"
+   },
    {
     "id": "McxaqTlZIcM",
     "title": "✍️ Daniel Farke 2029",
@@ -18983,12 +19075,6 @@
     "title": "Matchday Live: The Verdict | Leeds United v Fulham",
     "date": "2026-12-19T17:44:17Z",
     "ch": "UCyQcJHDN4uYfPa1DHzKVSnw"
-   },
-   {
-    "id": "iE6SQjTPhOw",
-    "title": "Matchday Live | Leeds United v Fulham",
-    "date": "2026-12-19T14:59:13Z",
-    "ch": "UCyQcJHDN4uYfPa1DHzKVSnw"
    }
   ],
   "key": true,
@@ -18999,6 +19085,6 @@
    "Ipswich": "UCjNwxJec96lMWgCXjEDhXgQ",
    "Hull": "UC8MRV5E-Bi5qWomGjOF0ZQg"
   },
-  "at": 1798823457760
+  "at": 1798827016619
  }
 }
