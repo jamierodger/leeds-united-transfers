@@ -61,7 +61,7 @@ export function parseBrief(raw, stories, rivals = [], squad = []) {
     // The AI sometimes cites the wrong item. Look for one story that holds every name and number in the point.
     .map(p => { if (!p.text || !checkText(p.text, p.from.map(text).join(' ')).length) return p; const words = norm(p.text).split(' ').filter(w => w.length > 3 && !COMMON.has(w)), like = s => { const t = ' ' + norm(text(s)) + ' '; return words.filter(w => t.includes(' ' + w)).length / words.length; };
       const fit = stories.filter(s => checkText(p.text, '').length && !checkText(p.text, text(s)).length && like(s) >= 0.4).sort((a, b) => like(b) - like(a)); return fit.length ? { ...p, from: fit.slice(0, 2) } : p; })
-    .filter(p => { const bad = /\b(?:suspen\w+|bans?|banned|injur\w+|ruled out|doubtful)\b/i.test(p.text) ? ['injury talk'] : /\b(?:little|no|limited) (?:new |further |current )?(?:news|information|updates?)\b|\bquiet\b/i.test(p.text) ? ['no news'] : !p.text || p.text.length > 330 || !p.from.length ? ['empty'] : p.topic === 'Transfers' && rivals.some(t => namesTeam(p.text, t) && !p.from.some(s => namesTeam(s.about || '', t))) ? ['match opponent named in a transfer'] : wrongArrival(p.text, squad) ? ['already at ' + club.short] : checkText(p.text, p.from.map(text).join(' ')); if (bad.length) dropped.push(p.text.slice(0, 60) + ' [' + bad.join(', ') + ']'); return !bad.length; });
+    .filter(p => { const bad = /\b(?:suspen\w+|bans?|banned|injur\w+|ruled out|doubtful)\b/i.test(p.text) ? ['injury talk'] : /\b(?:little|no|limited) (?:new |further |current )?(?:news|information|updates?)\b|\bquiet\b/i.test(p.text) ? ['no news'] : p.topic !== 'Transfers' && rivals.some(t => namesTeam(p.text, t)) && /\b(?:hosts?|faces?|plays?|visits?|travels? to|takes? on|welcomes?) \b/i.test(p.text) ? ['only the fixture'] : !p.text || p.text.length > 330 || !p.from.length ? ['empty'] : p.topic === 'Transfers' && rivals.some(t => namesTeam(p.text, t) && !p.from.some(s => namesTeam(s.about || '', t))) ? ['match opponent named in a transfer'] : wrongArrival(p.text, squad) ? ['already at ' + club.short] : checkText(p.text, p.from.map(text).join(' ')); if (bad.length) dropped.push(p.text.slice(0, 60) + ' [' + bad.join(', ') + ']'); return !bad.length; });
   if (points.length < 2) throw new Error('too few points passed the checks: ' + dropped.join(' | '));
   const overall = tidy(j.overall);
   return { overall: overall && overall.length < 240 && !wrongArrival(overall, squad) && !checkText(overall, stories.map(text).join(' ')).length ? overall : null, points, dropped };
@@ -81,12 +81,15 @@ export async function writeBrief(state, data, { f = fetch, now = Date.now(), log
   if (stories.length < 4) return;
   if (state.brief?.key === key && now - new Date(state.brief.at) < 12 * 36e5) return;
   const ask = await asker(f); if (!ask) return log('  AI summary: skipped, it only runs on GitHub');
+  let best = null; // a thin summary gets one more try, and the fuller of the two is kept
   for (let go = 0; go < 2; go++) try {
     const b = parseBrief(await ask(prompt(stories, rivals), go > 0), stories, rivals, data.squad); if (b.dropped.length) log('  AI points rejected: ' + b.dropped.join(' | '));
     // The other model checks first. If neither can check, nothing new is shown.
     let checked = null; for (const other of [go === 0, go > 0]) try { checked = applyChecks(await ask(checkPrompt(b.points), other), b.points); break; } catch (e) { log('  AI check failed: ' + e.message); }
     if (!checked) throw new Error('the points could not be checked'); if (checked.failed.length) log('  AI check removed: ' + checked.failed.join(' | '));
     if (!checked.points.length) throw new Error('no points passed the check');
-    state.brief = { key, at: new Date(now).toISOString(), overall: checked.failed.length ? null : b.overall, points: checked.points.map(p => ({ ...p, from: p.from.map(({ title, url, source }) => ({ title: title.slice(0, 160), url, source })) })), stories: stories.length }; log(`✓ AI summary: ${checked.points.length} points from ${stories.length} items, all checked`); return;
+    const brief = { key, at: new Date(now).toISOString(), overall: checked.failed.length ? null : b.overall, points: checked.points.map(p => ({ ...p, from: p.from.map(({ title, url, source }) => ({ title: title.slice(0, 160), url, source })) })), stories: stories.length }; if (!best || brief.points.length > best.points.length) best = brief;
+    if (go === 0 && best.points.length < 3) { log(`  AI summary: only ${best.points.length} points passed, so trying once more`); continue; } break;
   } catch (e) { log(`✗ AI summary (try ${go + 1}): ${e.message}`); }
+  if (best) { state.brief = best; log(`✓ AI summary: ${best.points.length} points from ${stories.length} items, all checked`); }
 }
