@@ -583,7 +583,7 @@
   }
  ],
  "moves": [],
- "updated": "2027-01-01T01:34:39.132Z",
+ "updated": "2027-01-01T01:36:52.733Z",
  "seeded": false,
  "players": [
   {
@@ -1652,7 +1652,7 @@
    "auto": true,
    "status": "ok",
    "count": 24,
-   "lastOk": "2027-01-01T01:34:39.132Z",
+   "lastOk": "2027-01-01T01:36:52.733Z",
    "rating": 0.9,
    "change": 0,
    "judged": 0,
@@ -1667,7 +1667,7 @@
    "auto": true,
    "status": "ok",
    "count": 50,
-   "lastOk": "2027-01-01T01:34:39.132Z",
+   "lastOk": "2027-01-01T01:36:52.733Z",
    "rating": 0.8,
    "change": 0,
    "judged": 0,
@@ -1682,7 +1682,7 @@
    "auto": true,
    "status": "ok",
    "count": 20,
-   "lastOk": "2027-01-01T01:34:39.132Z",
+   "lastOk": "2027-01-01T01:36:52.733Z",
    "rating": 0.85,
    "change": 0,
    "judged": 0,
@@ -1697,7 +1697,7 @@
    "auto": true,
    "status": "ok",
    "count": 0,
-   "lastOk": "2027-01-01T01:34:39.132Z",
+   "lastOk": "2027-01-01T01:36:52.733Z",
    "rating": 0.8,
    "change": 0,
    "judged": 0,
@@ -1712,7 +1712,7 @@
    "auto": true,
    "status": "ok",
    "count": 10,
-   "lastOk": "2027-01-01T01:34:39.132Z",
+   "lastOk": "2027-01-01T01:36:52.733Z",
    "rating": 0.5,
    "change": 0,
    "judged": 0,
@@ -1727,7 +1727,7 @@
    "auto": true,
    "status": "ok",
    "count": 157,
-   "lastOk": "2027-01-01T01:34:39.132Z",
+   "lastOk": "2027-01-01T01:36:52.733Z",
    "rating": 0.35,
    "change": 0,
    "judged": 0,
@@ -1742,7 +1742,7 @@
    "auto": true,
    "status": "ok",
    "count": 50,
-   "lastOk": "2027-01-01T01:34:39.132Z",
+   "lastOk": "2027-01-01T01:36:52.733Z",
    "rating": 0.6,
    "change": 0,
    "judged": 0,
@@ -1757,7 +1757,7 @@
    "auto": true,
    "status": "ok",
    "count": 100,
-   "lastOk": "2027-01-01T01:34:39.132Z",
+   "lastOk": "2027-01-01T01:36:52.733Z",
    "rating": 0.55,
    "change": 0,
    "judged": 0,
@@ -1772,7 +1772,7 @@
    "auto": true,
    "status": "ok",
    "count": 21,
-   "lastOk": "2027-01-01T01:34:39.132Z",
+   "lastOk": "2027-01-01T01:36:52.733Z",
    "rating": 0.9,
    "change": 0,
    "judged": 0,
@@ -1787,7 +1787,7 @@
    "auto": true,
    "status": "ok",
    "count": 10,
-   "lastOk": "2027-01-01T01:34:39.132Z",
+   "lastOk": "2027-01-01T01:36:52.733Z",
    "rating": 0.8,
    "change": 0,
    "judged": 0,
@@ -1802,7 +1802,7 @@
    "auto": true,
    "status": "ok",
    "count": 0,
-   "lastOk": "2027-01-01T01:34:39.132Z",
+   "lastOk": "2027-01-01T01:36:52.733Z",
    "rating": 0.75,
    "change": 0,
    "judged": 0,
@@ -2072,6 +2072,16 @@
   "boro": {
    "players": [
     {
+     "name": "Callum Brittain",
+     "status": "out",
+     "why": null,
+     "source": "The Northern Echo",
+     "official": false,
+     "url": "https://www.thenorthernecho.co.uk/sport/26832439.middlesbrough-team-news-vs-portsmouth-callum-brittain-absent/?ref=rss",
+     "date": "2026-12-19T13:47:10.000Z",
+     "also": []
+    },
+    {
      "name": "Myles Peart-Harris",
      "status": "out",
      "why": "hamstring",
@@ -2079,6 +2089,16 @@
      "official": false,
      "url": "https://www.thenorthernecho.co.uk/sport/26849029.middlesbrough-injury-update-ahead-bolton-championship-clash/?ref=rss",
      "date": "2026-12-28T06:00:00.000Z",
+     "also": []
+    },
+    {
+     "name": "Riley McGree",
+     "status": "out",
+     "why": "foot",
+     "source": "The Northern Echo",
+     "official": false,
+     "url": "https://www.thenorthernecho.co.uk/sport/26847715.major-middlesbrough-fitness-boost-ahead-key-championship-spell/?ref=rss",
+     "date": "2026-12-26T11:15:00.000Z",
      "also": []
     },
     {
@@ -2101,10 +2121,24 @@
      "official": false
     },
     {
+     "title": "Major Middlesbrough fitness boost but surprise absence for Sheffield United clash",
+     "url": "https://www.thenorthernecho.co.uk/sport/26847715.major-middlesbrough-fitness-boost-ahead-key-championship-spell/?ref=rss",
+     "source": "The Northern Echo",
+     "date": "2026-12-26T11:15:00.000Z",
+     "official": false
+    },
+    {
      "title": "Middlesbrough boss hoping for triple injury boost ahead of Boxing Day Blades game",
      "url": "https://www.thenorthernecho.co.uk/sport/26840280.middlesbrough-injury-update-brittain-mcgree-conway/?ref=rss",
      "source": "The Northern Echo",
      "date": "2026-12-22T14:56:07.000Z",
+     "official": false
+    },
+    {
+     "title": "Callum Brittain absence explained as Kim Hellberg makes three Boro changes for Pompey",
+     "url": "https://www.thenorthernecho.co.uk/sport/26832439.middlesbrough-team-news-vs-portsmouth-callum-brittain-absent/?ref=rss",
+     "source": "The Northern Echo",
+     "date": "2026-12-19T13:47:10.000Z",
      "official": false
     }
    ]
@@ -2152,7 +2186,7 @@
     }
    ]
   },
-  "checked": "2027-01-01T01:34:39.132Z",
+  "checked": "2027-01-01T01:36:52.733Z",
   "tvAt": "2027-01-01T01:34:39.132Z",
   "last": {
    "id": "2026-12-29-bolton-wanderers",
@@ -3384,7 +3418,7 @@
     16,
     11
    ],
-   "at": "2027-01-01T01:34:39.132Z"
+   "at": "2027-01-01T01:36:52.733Z"
   }
  },
  "season": {
