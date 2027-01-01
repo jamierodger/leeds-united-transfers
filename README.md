@@ -166,3 +166,12 @@ Club > Instagram shows the club's and players' latest posts in Instagram's own e
 ## Address
 
 The app lives at https://ourend.violetbirch.co.uk (also with www. in front). The older workers.dev address stays on, because it forwards people here and the hourly news update uses it. `worker/moved.js` does the forwarding and carries over what a browser had saved. To stop forwarding, set `MOVED` to `false` there and publish.
+
+## Last match
+
+Match > Last match, the same for both clubs. `src/report.mjs` collects it after each game and keeps the last two in `data/state.json`.
+
+- Score, scorers, attendance and stats: Sky Sports' match page, from two hours after kick-off, checked again until four hours after. Scorers only show if they add up to the score.
+- Facts: worked out from league results (`public/history.json` and this season). Boro's files have gaps before 1998, so nothing is claimed about the years before.
+- Quotes and records: copied word for word from Sky's report and the stories already in the news list, at most 30 words each, with the outlet named and linked. A quote is only used when the story makes clear who is speaking. No AI.
+- Some papers turn automatic readers away. Their stories are only used if their feed carries the text.

@@ -1,6 +1,7 @@
 // Match details: UK TV channels and the match officials. Read with fixed rules, never AI.
 // Officials: the Premier League's weekly list first, then the club's own article. TV: one listings page, read every six hours.
 import { sheetView } from './teams.mjs';
+import { reportView } from './report.mjs';
 import { readPage, clean } from './feeds.mjs';
 import { norm, slug } from './extract.mjs';
 import { articleOf, weighNews } from './matchday.mjs';
@@ -76,9 +77,13 @@ export function addDetails(state, md, league, now) {
   let last = state.matchday.last && +new Date(state.matchday.last.date) < now ? scored(state.matchday.last) : null;
   if (last && last.us == null && now - new Date(last.date) > 2 * DAY) last = null; // called off
   if (!last || (res[0] && ukDay(res[0].date) > ukDay(last.date))) last = res[0] || null;
+  // While a match is being played, the last one is still the one before it.
+  if (last && now - new Date(last.date) < 105 * 6e4) { const q = Object.values(state.matchday.reports || {}).filter(r => r.match && r.date < last.date).sort((a, b) => b.date.localeCompare(a.date))[0]; if (q) last = scored(q.match); }
   md.last = last ? { id: matchId(last), opponent: last.opponent, home: last.home, date: last.date, comp: last.comp, us: last.us ?? null, them: last.them ?? null } : null;
   // Who played, for man of the match and for checking the team news.
   const ours = Object.values(state.book || {}).filter(e => e.status === 'here').map(e => e.name);
   for (const x of [md.last, md.next]) if (x) { const sheet = sheetView(state, x, ours, x === md.next ? md[club.id]?.players ?? [] : weighNews(state, club.id, club.name, +new Date(x.date)).players); if (sheet) x.sheet = sheet; }
+  // Sky has the score sooner than the league's results do.
+  if (md.last) { const s = state.matchday.reports?.[md.last.id]?.score; if (md.last.us == null && s) [md.last.us, md.last.them] = s; const r = reportView(state, md.last, league); if (r) md.last.report = r; }
   return md;
 }
