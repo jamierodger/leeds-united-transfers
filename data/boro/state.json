@@ -2065,6 +2065,18 @@
    "kind": "report",
    "opinion": false,
    "players": []
+  },
+  {
+   "title": "Middlesbrough vs Preston NE LIVE: Two changes as McGree returns but Brittain drops to bench",
+   "url": "https://www.gazettelive.co.uk/sport/football/football-news/middlesbrough-vs-preston-north-end-35126127",
+   "source": "Teesside Live",
+   "date": "2027-01-01T14:00:16.000Z",
+   "category": "Injuries and team news",
+   "unsure": false,
+   "origin": "Teesside Live",
+   "kind": "report",
+   "opinion": false,
+   "players": []
   }
  ],
  "players": {
@@ -3507,7 +3519,7 @@
     "r": "L"
    }
   ],
-  "at": 1798809055783
+  "at": 1798812629550
  },
  "detailsAt": 1798767279132,
  "details": 2,
@@ -4744,7 +4756,7 @@
    "23": "down",
    "24": "down"
   },
-  "at": 1798809055783,
+  "at": 1798812629550,
   "played": {
    "WOL_BLB": "2026-08-14T19:00:00.000Z",
    "BOL_PNE": "2026-08-15T11:30:00.000Z",
@@ -9493,7 +9505,7 @@
     "date": "2027-01-01T17:30:00.000Z"
    }
   },
-  "oddsAt": 1798809055783,
+  "oddsAt": 1798812629550,
   "past": {
    "v": 2,
    "done": [
@@ -11231,6 +11243,16 @@
     "official": false,
     "date": "2026-12-28T14:00:00.000Z",
     "players": []
+   },
+   "boro|https://www.gazettelive.co.uk/sport/football/football-news/middlesbrough-vs-preston-north-end-35126127": {
+    "at": 1798812629550,
+    "side": "boro",
+    "title": "Middlesbrough vs Preston NE LIVE: Two changes as McGree returns but Brittain drops to bench",
+    "url": "https://www.gazettelive.co.uk/sport/football/football-news/middlesbrough-vs-preston-north-end-35126127",
+    "source": "Teesside Live",
+    "official": false,
+    "date": "2027-01-01T14:00:16.000Z",
+    "players": []
    }
   },
   "rules": 12,
@@ -11428,7 +11450,7 @@
     "tbc": true
    }
   ],
-  "fixturesAt": 1798809055783,
+  "fixturesAt": 1798812629550,
   "lastMatch": null,
   "next": "2027-01-01T15:00:00.000ZPreston North End",
   "squad": [
@@ -12038,6 +12060,9 @@
       }
      ]
     }
+   },
+   "2027-01-01-preston-north-end": {
+    "tries": 0
    }
   },
   "pages": {},
@@ -12157,7 +12182,7 @@
    "auto": true,
    "status": "ok",
    "count": 24,
-   "lastOk": "2027-01-01T13:10:55.783Z",
+   "lastOk": "2027-01-01T14:10:29.550Z",
    "rating": 0.9,
    "change": 0,
    "judged": 0,
@@ -12172,7 +12197,7 @@
    "auto": true,
    "status": "ok",
    "count": 50,
-   "lastOk": "2027-01-01T13:10:55.783Z",
+   "lastOk": "2027-01-01T14:10:29.550Z",
    "rating": 0.8,
    "change": 0,
    "judged": 0,
@@ -12187,7 +12212,7 @@
    "auto": true,
    "status": "ok",
    "count": 20,
-   "lastOk": "2027-01-01T13:10:55.783Z",
+   "lastOk": "2027-01-01T14:10:29.550Z",
    "rating": 0.85,
    "change": 0,
    "judged": 0,
@@ -12202,7 +12227,7 @@
    "auto": true,
    "status": "ok",
    "count": 10,
-   "lastOk": "2027-01-01T13:10:55.783Z",
+   "lastOk": "2027-01-01T14:10:29.550Z",
    "rating": 0.5,
    "change": 0,
    "judged": 0,
@@ -12217,7 +12242,7 @@
    "auto": true,
    "status": "ok",
    "count": 200,
-   "lastOk": "2027-01-01T13:10:55.783Z",
+   "lastOk": "2027-01-01T14:10:29.550Z",
    "rating": 0.35,
    "change": 0,
    "judged": 0,
@@ -12232,7 +12257,7 @@
    "auto": true,
    "status": "ok",
    "count": 50,
-   "lastOk": "2027-01-01T13:10:55.783Z",
+   "lastOk": "2027-01-01T14:10:29.550Z",
    "rating": 0.6,
    "change": 0,
    "judged": 0,
@@ -12247,7 +12272,7 @@
    "auto": true,
    "status": "ok",
    "count": 100,
-   "lastOk": "2027-01-01T13:10:55.783Z",
+   "lastOk": "2027-01-01T14:10:29.550Z",
    "rating": 0.55,
    "change": 0,
    "judged": 0,
@@ -12262,7 +12287,7 @@
    "auto": true,
    "status": "ok",
    "count": 21,
-   "lastOk": "2027-01-01T13:10:55.783Z",
+   "lastOk": "2027-01-01T14:10:29.550Z",
    "rating": 0.9,
    "change": 0,
    "judged": 0,
@@ -12277,7 +12302,7 @@
    "auto": true,
    "status": "ok",
    "count": 10,
-   "lastOk": "2027-01-01T13:10:55.783Z",
+   "lastOk": "2027-01-01T14:10:29.550Z",
    "rating": 0.8,
    "change": 0,
    "judged": 0,
@@ -12292,7 +12317,7 @@
    "auto": true,
    "status": "ok",
    "count": 0,
-   "lastOk": "2027-01-01T13:10:55.783Z",
+   "lastOk": "2027-01-01T14:10:29.550Z",
    "rating": 0.75,
    "change": 0,
    "judged": 0,
@@ -12307,7 +12332,7 @@
    "auto": true,
    "status": "ok",
    "count": 25,
-   "lastOk": "2027-01-01T13:10:55.783Z",
+   "lastOk": "2027-01-01T14:10:29.550Z",
    "rating": 0.8,
    "change": 0,
    "judged": 0,
@@ -12322,7 +12347,7 @@
    "auto": true,
    "status": "ok",
    "count": 10,
-   "lastOk": "2027-01-01T13:10:55.783Z",
+   "lastOk": "2027-01-01T14:10:29.550Z",
    "rating": 0.45,
    "change": 0,
    "judged": 0,
@@ -12337,7 +12362,7 @@
    "auto": true,
    "status": "ok",
    "count": 10,
-   "lastOk": "2027-01-01T13:10:55.783Z",
+   "lastOk": "2027-01-01T14:10:29.550Z",
    "rating": 0.4,
    "change": 0,
    "judged": 0,
@@ -12352,7 +12377,7 @@
    "auto": true,
    "status": "ok",
    "count": 0,
-   "lastOk": "2027-01-01T13:10:55.783Z",
+   "lastOk": "2027-01-01T14:10:29.550Z",
    "rating": 0.65,
    "change": 0,
    "judged": 0,
@@ -12367,7 +12392,7 @@
    "auto": true,
    "status": "ok",
    "count": 10,
-   "lastOk": "2027-01-01T13:10:55.783Z",
+   "lastOk": "2027-01-01T14:10:29.550Z",
    "rating": 0.35,
    "change": 0,
    "judged": 0,
@@ -12445,7 +12470,7 @@
    "right": 0
   }
  ],
- "updated": "2027-01-01T13:10:55.783Z",
+ "updated": "2027-01-01T14:10:29.550Z",
  "rivalsFixed": true,
  "lessons": [
   {
@@ -12470,13 +12495,24 @@
   }
  ],
  "brief": {
-  "key": "v11|'He had nothing to do' - David Strelec's dad reveals truth behind Middlesbrough exit|David Strelec's dad pinpoints striker's Middlesbrough 'turning point' after transfer|Strelec departs Middlesbrough for Viktoria Plzen|David Strelec's first words as Middlesbrough transfer exit is officially confirmed|When David Strelec will leave Middlesbrough as January exit awaits|'Driving me mad!' - Bolton boss on Amario Cozier-Duberry's Middlesbrough loan success|Boro dream goes on for lifelong fan Eric – thanks to kindness of football friends|Middlesbrough new signings January 2027: Full list of confirmed transfers in and out, plus net spend|Middlesbrough can solve £6.5m transfer issue by granting Cardiff City fans’ wish|Middlesbrough's bold January transfer plans revealed - three areas to be strengthened|Middlesbrough's January transfer window plan revealed with one crucial objective|Premier League strikers who may be available for loan as Middlesbrough seek Strelec replacement|Harriers extend Campbell loan and sign Saunders|How many fans Middlesbrough are set to bring to Sunderland confirmed|Drama & pain, hope & belief - time is now for Middlesbrough after year like no other|'Make or break' - Championship transfer window preview|Max Dowman update will alert Middlesbrough, Wolves & Stoke City|David Strelec plan revealed after Middlesbrough confirm January transfer agreement|Middlesbrough's January transfer priority and an added preference for a new signing|Middlesbrough star 'out to prove haters wrong' & relishing chance he didn't expect|Neto Borges reflects on massive Middlesbrough turnaround in 2026 and names one big motivation|Middlesbrough USA trio do their chances no harm as key figure attends Bolton win",
-  "at": "2027-01-01T12:24:16.177Z",
+  "key": "v11|'He had nothing to do' - David Strelec's dad reveals truth behind Middlesbrough exit|David Strelec's dad pinpoints striker's Middlesbrough 'turning point' after transfer|Strelec departs Middlesbrough for Viktoria Plzen|David Strelec's first words as Middlesbrough transfer exit is officially confirmed|'Driving me mad!' - Bolton boss on Amario Cozier-Duberry's Middlesbrough loan success|Boro dream goes on for lifelong fan Eric – thanks to kindness of football friends|Middlesbrough new signings January 2027: Full list of confirmed transfers in and out, plus net spend|Middlesbrough can solve £6.5m transfer issue by granting Cardiff City fans’ wish|Middlesbrough's bold January transfer plans revealed - three areas to be strengthened|Middlesbrough's January transfer window plan revealed with one crucial objective|Premier League strikers who may be available for loan as Middlesbrough seek Strelec replacement|Harriers extend Campbell loan and sign Saunders|How many fans Middlesbrough are set to bring to Sunderland confirmed|Drama & pain, hope & belief - time is now for Middlesbrough after year like no other|'Make or break' - Championship transfer window preview|Max Dowman update will alert Middlesbrough, Wolves & Stoke City|David Strelec plan revealed after Middlesbrough confirm January transfer agreement|Middlesbrough's January transfer priority and an added preference for a new signing|Middlesbrough star 'out to prove haters wrong' & relishing chance he didn't expect|Neto Borges reflects on massive Middlesbrough turnaround in 2026 and names one big motivation",
+  "at": "2027-01-01T14:10:36.789Z",
   "overall": null,
   "points": [
    {
     "topic": "Transfers",
-    "text": "Layton Campbell has extended his loan spell with Kidderminster Harriers.",
+    "text": "Striker David Strelec has left Middlesbrough to join Czech top flight side Viktoria Plzen for an undisclosed fee.",
+    "from": [
+     {
+      "title": "Strelec departs Middlesbrough for Viktoria Plzen",
+      "url": "https://www.bbc.co.uk/sport/football/articles/c6kgg1m89yndo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport"
+     }
+    ]
+   },
+   {
+    "topic": "Transfers",
+    "text": "Layton Campbell's loan spell has been extended by Kidderminster Harriers.",
     "from": [
      {
       "title": "Harriers extend Campbell loan and sign Saunders",
@@ -12495,19 +12531,8 @@
       "source": "Teesside Live"
      }
     ]
-   },
-   {
-    "topic": "Transfers",
-    "text": "Strelec's move to Viktoria Plzen is agreed and will happen when the Czech transfer window opens on January 16th.",
-    "from": [
-     {
-      "title": "When David Strelec will leave Middlesbrough as January exit awaits",
-      "url": "https://the72.co.uk/2026/12/30/middlesbrough-david-strelec-exit-january/?utm_source=rss&utm_medium=rss&utm_campaign=middlesbrough-david-strelec-exit-january",
-      "source": "The72"
-     }
-    ]
    }
   ],
-  "stories": 22
+  "stories": 20
  }
 }
