@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T12:04:10.277Z",
+ "updated": "2027-01-01T12:23:46.971Z",
  "reports": [
   {
    "title": "Premier League transfer news: What every club plans to do in 2027 January window",
@@ -8325,6 +8325,18 @@
    "kind": "report",
    "opinion": false,
    "players": []
+  },
+  {
+   "title": "'Wouldn't be surprised' - Saunders agrees with prediction he's told about 'Dangerous' Leeds ace vs Everton",
+   "url": "https://motleedsnews.com/match/dean-saunders-makes-calvert-lewin-calculation-in-dangerous-leeds-united-verdict-ahead-of-everton-clash",
+   "source": "MOT Leeds News",
+   "date": "2027-01-01T12:00:00.000Z",
+   "category": "Players",
+   "origin": "MOT Leeds News",
+   "kind": "opinion",
+   "opinion": true,
+   "players": [],
+   "ai": 1
   }
  ],
  "players": {
@@ -9422,8 +9434,8 @@
    "reliability": 1,
    "auto": true,
    "status": "ok",
-   "count": 4,
-   "lastOk": "2027-01-01T12:04:10.277Z",
+   "count": 3,
+   "lastOk": "2027-01-01T12:23:46.971Z",
    "rating": 1,
    "change": 0,
    "judged": 0,
@@ -9438,7 +9450,7 @@
    "auto": true,
    "status": "ok",
    "count": 19,
-   "lastOk": "2027-01-01T12:04:10.277Z",
+   "lastOk": "2027-01-01T12:23:46.971Z",
    "rating": 0.85,
    "change": 0,
    "judged": 0,
@@ -9453,7 +9465,7 @@
    "auto": true,
    "status": "ok",
    "count": 15,
-   "lastOk": "2027-01-01T12:04:10.277Z",
+   "lastOk": "2027-01-01T12:23:46.971Z",
    "rating": 0.75,
    "change": 0,
    "judged": 0,
@@ -9468,7 +9480,7 @@
    "auto": true,
    "status": "ok",
    "count": 10,
-   "lastOk": "2027-01-01T12:04:10.277Z",
+   "lastOk": "2027-01-01T12:23:46.971Z",
    "rating": 0.5,
    "change": 0,
    "judged": 0,
@@ -9482,8 +9494,8 @@
    "reliability": 0.3,
    "auto": true,
    "status": "ok",
-   "count": 76,
-   "lastOk": "2027-01-01T12:04:10.277Z",
+   "count": 77,
+   "lastOk": "2027-01-01T12:23:46.971Z",
    "rating": 0.2571428571428571,
    "change": -4,
    "judged": 0,
@@ -9501,7 +9513,7 @@
    "auto": true,
    "status": "ok",
    "count": 202,
-   "lastOk": "2027-01-01T12:04:10.277Z",
+   "lastOk": "2027-01-01T12:23:46.971Z",
    "rating": 0.35,
    "change": 0,
    "judged": 0,
@@ -9516,7 +9528,7 @@
    "auto": true,
    "status": "ok",
    "count": 20,
-   "lastOk": "2027-01-01T12:04:10.277Z",
+   "lastOk": "2027-01-01T12:23:46.971Z",
    "rating": 0.9,
    "change": 0,
    "judged": 0,
@@ -9531,7 +9543,7 @@
    "auto": true,
    "status": "ok",
    "count": 5,
-   "lastOk": "2027-01-01T12:04:10.277Z",
+   "lastOk": "2027-01-01T12:23:46.971Z",
    "rating": 0.88,
    "change": 0,
    "judged": 0,
@@ -9546,7 +9558,7 @@
    "auto": true,
    "status": "ok",
    "count": 20,
-   "lastOk": "2027-01-01T12:04:10.277Z",
+   "lastOk": "2027-01-01T12:23:46.971Z",
    "rating": 0.85,
    "change": 0,
    "judged": 0,
@@ -9561,7 +9573,7 @@
    "auto": true,
    "status": "ok",
    "count": 25,
-   "lastOk": "2027-01-01T12:04:10.277Z",
+   "lastOk": "2027-01-01T12:23:46.971Z",
    "rating": 0.6,
    "change": 0,
    "judged": 0,
@@ -9576,7 +9588,7 @@
    "auto": true,
    "status": "ok",
    "count": 100,
-   "lastOk": "2027-01-01T12:04:10.277Z",
+   "lastOk": "2027-01-01T12:23:46.971Z",
    "rating": 0.9,
    "change": 0,
    "judged": 0,
@@ -9591,7 +9603,7 @@
    "auto": true,
    "status": "ok",
    "count": 1,
-   "lastOk": "2027-01-01T12:04:10.277Z",
+   "lastOk": "2027-01-01T12:23:46.971Z",
    "rating": 0.85,
    "change": 0,
    "judged": 0,
@@ -9606,7 +9618,7 @@
    "auto": true,
    "status": "ok",
    "count": 25,
-   "lastOk": "2027-01-01T12:04:10.277Z",
+   "lastOk": "2027-01-01T12:23:46.971Z",
    "rating": 0.9,
    "change": 0,
    "judged": 0,
@@ -9621,7 +9633,7 @@
    "auto": true,
    "status": "ok",
    "count": 10,
-   "lastOk": "2027-01-01T12:04:10.277Z",
+   "lastOk": "2027-01-01T12:23:46.971Z",
    "rating": 0.7,
    "change": 0,
    "judged": 0,
@@ -9636,7 +9648,7 @@
    "auto": true,
    "status": "ok",
    "count": 10,
-   "lastOk": "2027-01-01T12:04:10.277Z",
+   "lastOk": "2027-01-01T12:23:46.971Z",
    "rating": 0.8,
    "change": 0,
    "judged": 0,
@@ -9651,7 +9663,7 @@
    "auto": true,
    "status": "ok",
    "count": 100,
-   "lastOk": "2027-01-01T12:04:10.277Z",
+   "lastOk": "2027-01-01T12:23:46.971Z",
    "rating": 0.55,
    "change": 0,
    "judged": 0,
@@ -9666,7 +9678,7 @@
    "auto": true,
    "status": "ok",
    "count": 50,
-   "lastOk": "2027-01-01T12:04:10.277Z",
+   "lastOk": "2027-01-01T12:23:46.971Z",
    "rating": 0.6,
    "change": 0,
    "judged": 0,
@@ -9681,7 +9693,7 @@
    "auto": true,
    "status": "ok",
    "count": 4,
-   "lastOk": "2027-01-01T12:04:10.277Z",
+   "lastOk": "2027-01-01T12:23:46.971Z",
    "rating": 0.75,
    "change": 0,
    "judged": 0,
@@ -11613,7 +11625,7 @@
     "tbc": false
    }
   ],
-  "fixturesAt": 1798805050277,
+  "fixturesAt": 1798806226971,
   "lastMatch": 1798579942783,
   "next": "2027-01-01T20:00:00.000ZEverton",
   "squad": [
@@ -12100,13 +12112,29 @@
   }
  },
  "brief": {
-  "key": "v10|Leeds eye scoring sensation who's just enjoyed an 'astonishing' 2026 - report|Abbie Graham donates Christmas presents to Healthy Holidays children|Leeds United fans on Hull City ‘demolition’, Anton Stach hope & Everton predictions|Henry Winter shares two-word reaction to Daniel Farke contract news at Leeds|Everything Daniel Farke has said on January transfer window amid Leeds United outlook|Leeds United new signings January 2027: Full list of confirmed transfers in and out, plus net spend|Why Leeds' rotations have been a Premier League revelation this season|Daniel Farke explains why is playing down Leeds United’s Europe talk with candid remarks|Leeds United news: Daniel Farke signs new Elland Road deal with contract length revealed|Leeds United man makes January plan clear – Will be exploring his options|Gary Neville in one-word agreement as Leeds hailed on his own podcast|Daniel Farke's new contract gives him the chance to mould Leeds United his way|Daniel Farke’s first words after signing new Leeds United contract with Paraag Marathe statement|Dominic Calvert-Lewin finds his ‘flow state’ to continue Leeds renaissance|Farke signs new Leeds contract|Daniel Farke signs new Leeds United contact with length of deal revealed|Farke signs new Leeds deal until 2029|Daniel Farke’s new Leeds United contract length confirmed as Whites boss speaks out on new deal|Daniel Farke extends Leeds United contract and sets ' very, very, very long-term' sights on Premier League title|Leeds man responds to Barcelona rumours – Spain return would be welcomed",
-  "at": "2027-01-01T12:04:20.866Z",
-  "overall": null,
+  "key": "v11|Leeds eye scoring sensation who's just enjoyed an 'astonishing' 2026 - report|Abbie Graham donates Christmas presents to Healthy Holidays children|Leeds United fans on Hull City ‘demolition’, Anton Stach hope & Everton predictions|Henry Winter shares two-word reaction to Daniel Farke contract news at Leeds|Everything Daniel Farke has said on January transfer window amid Leeds United outlook|Leeds United new signings January 2027: Full list of confirmed transfers in and out, plus net spend|Why Leeds' rotations have been a Premier League revelation this season|Daniel Farke explains why is playing down Leeds United’s Europe talk with candid remarks|Leeds United news: Daniel Farke signs new Elland Road deal with contract length revealed|Leeds United man makes January plan clear – Will be exploring his options|Gary Neville in one-word agreement as Leeds hailed on his own podcast|Daniel Farke's new contract gives him the chance to mould Leeds United his way|Daniel Farke’s first words after signing new Leeds United contract with Paraag Marathe statement|Dominic Calvert-Lewin finds his ‘flow state’ to continue Leeds renaissance|Farke signs new Leeds contract|Daniel Farke signs new Leeds United contact with length of deal revealed|Farke signs new Leeds deal until 2029|Daniel Farke’s new Leeds United contract length confirmed as Whites boss speaks out on new deal|Daniel Farke extends Leeds United contract and sets ' very, very, very long-term' sights on Premier League title|Leeds man responds to Barcelona rumours – Spain return would be welcomed",
+  "at": "2027-01-01T12:24:00.926Z",
+  "overall": "Daniel Farke has signed a new contract until 2029, while Leeds are reportedly monitoring Cardiff City midfielder Jack Moylan.",
   "points": [
    {
+    "topic": "Transfers",
+    "text": "Striker Mateo Joseph plans to use January to regain fitness and will explore his transfer options at the end of the window.",
+    "from": [
+     {
+      "title": "Leeds United man makes January plan clear – Will be exploring his options",
+      "url": "https://sportwitness.co.uk/leeds-united-man-makes-january-plan-clear-will-be-exploring-his-options/",
+      "source": "Sport Witness"
+     },
+     {
+      "title": "Leeds man responds to Barcelona rumours – Spain return would be welcomed",
+      "url": "https://sportwitness.co.uk/leeds-man-responds-to-barcelona-rumours-spain-return-would-be-welcomed/",
+      "source": "Sport Witness"
+     }
+    ]
+   },
+   {
     "topic": "Manager",
-    "text": "Daniel Farke has signed a new contract extension at Elland Road which keeps him at the club until at least the summer of 2029.",
+    "text": "Head coach Daniel Farke has signed a contract extension that keeps him at Elland Road until at least the summer of 2029.",
     "from": [
      {
       "title": "Henry Winter shares two-word reaction to Daniel Farke contract news at Leeds",
@@ -12132,7 +12160,7 @@
    },
    {
     "topic": "Other",
-    "text": "Women's forward Abbie Graham donated Christmas presents to children at Healthy Holidays.",
+    "text": "Abbie Graham has donated Christmas presents to children at Healthy Holidays.",
     "from": [
      {
       "title": "Abbie Graham donates Christmas presents to Healthy Holidays children",
@@ -12901,7 +12929,7 @@
    "19": "down",
    "20": "down"
   },
-  "at": 1798805050277,
+  "at": 1798806226971,
   "fixtures": [
    {
     "week": 1,
@@ -15686,7 +15714,7 @@
     "date": "2027-01-03T16:30:00.000Z"
    }
   },
-  "oddsAt": 1798805050277,
+  "oddsAt": 1798806226971,
   "played": {
    "ARS_COV": "2026-08-21T19:00:00.000Z",
    "HUL_MUN": "2026-08-22T11:30:00.000Z",
@@ -17609,7 +17637,7 @@
     "r": "L"
    }
   ],
-  "at": 1798805050277
+  "at": 1798806226971
  },
  "rivalsFixed": true,
  "verdicts": [],
@@ -18549,6 +18577,6 @@
    "Ipswich": "UCjNwxJec96lMWgCXjEDhXgQ",
    "Hull": "UC8MRV5E-Bi5qWomGjOF0ZQg"
   },
-  "at": 1798805050277
+  "at": 1798806226971
  }
 }
