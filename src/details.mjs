@@ -5,8 +5,9 @@ import { readPage, clean } from './feeds.mjs';
 import { norm, slug } from './extract.mjs';
 import { articleOf, weighNews } from './matchday.mjs';
 import { codeOf } from './league.mjs';
+import { club, inLeague } from './club.mjs';
 const HOUR = 36e5, DAY = 24 * HOUR, OVER = 2.5 * HOUR;
-const TV = 'https://www.live-footballontv.com/leeds-united-on-tv.html', PLMAP = 'https://www.premierleague.com/en/sitemap/news-1.xml';
+const TV = club.tv, REFS = club.league.officials;
 const MONTHS = ['january', 'february', 'march', 'april', 'may', 'june', 'july', 'august', 'september', 'october', 'november', 'december'];
 export const ukDay = d => new Date(d).toLocaleDateString('en-CA', { timeZone: 'Europe/London' });
 export const matchId = x => ukDay(x.date) + '-' + slug(x.opponent);
@@ -17,7 +18,7 @@ export function parseTv(html) {
     const d = clean(part.slice(0, part.indexOf('<'))).match(/(\d{1,2})(?:st|nd|rd|th) ([A-Z][a-z]+) (\d{4})/), m = d && MONTHS.indexOf(d[2].toLowerCase()); if (!d || m < 0) continue;
     const day = `${d[3]}-${String(m + 1).padStart(2, '0')}-${d[1].padStart(2, '0')}`;
     for (const x of part.split(/<div class="fixture">/).slice(1)) {
-      const teams = clean(x.match(/fixture__teams">([^<]*)/)?.[1]).split(/ v /); if (teams.length !== 2 || !teams.includes('Leeds United')) continue; // not the U21s or the women's team
+      const teams = clean(x.match(/fixture__teams">([^<]*)/)?.[1]).split(/ v /); if (teams.length !== 2 || !teams.includes(club.name)) continue; // not the U21s or the women's team
       out.push({ day, channels: [...x.matchAll(/channel-pill"[^>]*>([^<]+)/g)].map(c => clean(c[1])).filter(Boolean) });
     }
   }
@@ -40,21 +41,21 @@ export const sameRef = (a, b) => { const x = norm(a || '').split(' '), y = norm(
 
 export async function updateDetails(state, { f = fetch, now = Date.now(), log = () => {} } = {}) {
   const T = state.tv ??= {};
-  if (now - (T.at || 0) > 6 * HOUR) try { const list = parseTv(await readPage(TV, f)); if (!list.length) throw new Error('no Leeds matches recognised'); Object.assign(T, { list, at: now }); log(`✓ TV listings: ${list.length} Leeds matches`); } catch (e) { log(`✗ TV listings: ${e.message}. Keeping the last copy`); }
+  if (now - (T.at || 0) > 6 * HOUR) try { const list = parseTv(await readPage(TV, f)); if (!list.length) throw new Error(`no ${club.short} matches recognised`); Object.assign(T, { list, at: now }); log(`✓ TV listings: ${list.length} ${club.short} matches`); } catch (e) { log(`✗ TV listings: ${e.message}. Keeping the last copy`); }
   const next = (state.matchday?.fixtures || []).find(x => now - new Date(x.date) < OVER), away = next && new Date(next.date) - now; if (!next || away > 9 * DAY) return;
   const id = matchId(next); if (state.officials?.id !== id) state.officials = { id }; const O = state.officials;
   if (O.referee && now - O.at < 6 * HOUR) return; // appointments can change, so look again a few times a day
-  let got = null; const L = state.league, us = L?.names && codeOf('Leeds United', L.names), them = us && codeOf(next.opponent, L.names);
-  if (/premier league/i.test(next.comp) && them) try {
+  let got = null; const L = state.league, us = L?.names && codeOf(club.name, L.names), them = us && codeOf(next.opponent, L.names);
+  if (REFS && inLeague(next.comp) && them) try {
     const week = (L.fixtures || []).find(q => q.home === (next.home ? us : them) && q.away === (next.home ? them : us))?.week;
-    O.page ??= [...(await readPage(PLMAP, f)).matchAll(/<loc>([^<]+)/g)].map(m => m[1]).find(u => /officials/.test(u) && new RegExp(`matchweek-${week}(?!\\d)`).test(u)) || undefined;
+    O.page ??= [...(await readPage(REFS, f)).matchAll(/<loc>([^<]+)/g)].map(m => m[1]).find(u => /officials/.test(u) && new RegExp(`matchweek-${week}(?!\\d)`).test(u)) || undefined;
     if (O.page) {
       const all = parseOfficials(await readPage(O.page, f));
-      if (!all[O.ref]) { delete O.ref; for (const k of Object.keys(all)) { const t = (await readPage('https://www.premierleague.com/en/match/' + k, f)).match(/<title>([^<]*)/)?.[1] || ''; if (/Leeds United/.test(t)) { O.ref = k; break; } } }
+      if (!all[O.ref]) { delete O.ref; for (const k of Object.keys(all)) { const t = (await readPage('https://www.premierleague.com/en/match/' + k, f)).match(/<title>([^<]*)/)?.[1] || ''; if (t.includes(club.name)) { O.ref = k; break; } } }
       if (all[O.ref]) got = { ...all[O.ref], by: 'Premier League', url: O.page };
     }
   } catch (e) { log(`✗ Match officials (Premier League): ${e.message}`); }
-  if (!got && O.by !== 'Premier League') for (const r of (state.reports || []).filter(r => r.source === 'Leeds United (official)' && /official|referee/i.test(r.title) && new Date(next.date) - new Date(r.date) < 8 * DAY && new Date(r.date) < new Date(next.date)).sort((a, b) => b.date.localeCompare(a.date)).slice(0, 2)) try {
+  if (!got && O.by !== 'Premier League') for (const r of (state.reports || []).filter(r => r.source === club.official && /official|referee/i.test(r.title) && new Date(next.date) - new Date(r.date) < 8 * DAY && new Date(r.date) < new Date(next.date)).sort((a, b) => b.date.localeCompare(a.date)).slice(0, 2)) try {
     const text = articleOf(await readPage(r.url, f)).paras.join(' '); if (!norm(text).includes(norm(next.opponent).split(' ')[0])) continue;
     const o = clubOfficials(text); if (o) { got = { ...o, by: r.source, url: r.url }; break; }
   } catch (e) { log(`✗ Match officials (club): ${e.message}`); }
@@ -68,8 +69,8 @@ export function addDetails(state, md, league, now) {
   md.tvAt = state.tv?.at ? new Date(state.tv.at).toISOString() : null;
   const O = state.officials;
   if (md.next && O?.id === md.next.id && O.referee) {
-    const L = state.league, us = L?.names && codeOf('Leeds United', L.names), g = [...(L?.past?.games || []), ...Object.entries(L?.refs || {}).flatMap(([k, ref]) => { const [h, a] = k.split('_'), s = L.results?.[k]; return s && (h === us || a === us) ? [{ ref, us: s[h === us ? 0 : 1], them: s[h === us ? 1 : 0] }] : []; })].filter(x => sameRef(O.referee, x.ref));
-    md.officials = { referee: O.referee, var: O.var, by: O.by, url: O.url, leeds: g.length ? { p: g.length, w: g.filter(x => x.us > x.them).length, d: g.filter(x => x.us === x.them).length, l: g.filter(x => x.us < x.them).length } : null };
+    const L = state.league, us = L?.names && codeOf(club.name, L.names), g = [...(L?.past?.games || []), ...Object.entries(L?.refs || {}).flatMap(([k, ref]) => { const [h, a] = k.split('_'), s = L.results?.[k]; return s && (h === us || a === us) ? [{ ref, us: s[h === us ? 0 : 1], them: s[h === us ? 1 : 0] }] : []; })].filter(x => sameRef(O.referee, x.ref));
+    md.officials = { referee: O.referee, var: O.var, by: O.by, url: O.url, [club.id]: g.length ? { p: g.length, w: g.filter(x => x.us > x.them).length, d: g.filter(x => x.us === x.them).length, l: g.filter(x => x.us < x.them).length } : null };
   }
   const res = league?.results || [], scored = x => { const r = res.find(q => ukDay(q.date) === ukDay(x.date)); return r ? { ...x, us: r.us, them: r.them } : x; };
   let last = state.matchday.last && +new Date(state.matchday.last.date) < now ? scored(state.matchday.last) : null;
@@ -78,6 +79,6 @@ export function addDetails(state, md, league, now) {
   md.last = last ? { id: matchId(last), opponent: last.opponent, home: last.home, date: last.date, comp: last.comp, us: last.us ?? null, them: last.them ?? null } : null;
   // Who played, for man of the match and for checking the team news.
   const ours = Object.values(state.book || {}).filter(e => e.status === 'here').map(e => e.name);
-  for (const x of [md.last, md.next]) if (x) { const sheet = sheetView(state, x, ours, x === md.next ? md.leeds?.players ?? [] : weighNews(state, 'leeds', 'Leeds United', +new Date(x.date)).players); if (sheet) x.sheet = sheet; }
+  for (const x of [md.last, md.next]) if (x) { const sheet = sheetView(state, x, ours, x === md.next ? md[club.id]?.players ?? [] : weighNews(state, club.id, club.name, +new Date(x.date)).players); if (sheet) x.sheet = sheet; }
   return md;
 }

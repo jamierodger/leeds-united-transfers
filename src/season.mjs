@@ -1,7 +1,8 @@
-// Leeds' season page on Wikipedia (CC BY-SA): confirmed deals, loans and cup results.
+// The club's season page on Wikipedia (CC BY-SA): confirmed deals, loans and cup results.
 import { wikiApi, ageOn } from './players.mjs';
 import { norm } from './extract.mjs';
 import { season } from './league.mjs';
+import { club, looksUs } from './club.mjs';
 const DAY = 864e5;
 const day = s => { const m = String(s).match(/(\d{1,2}) ([A-Z][a-z]+) (20\d\d)/); return m ? new Date(`${m[1]} ${m[2]} ${m[3]} 12:00 UTC`).toISOString() : null; };
 const plain = s => s.replace(/\u0001[^\u0001]*\u0001/g, '').replace(/\[\[(?:[^\]|]*\|)?([^\]]*)\]\]/g, '$1').replace(/<[^>]+>/g, ' ').replace(/'{2,}/g, '').replace(/&nbsp;/g, ' ').replace(/\s+/g, ' ').trim();
@@ -37,7 +38,7 @@ export function parseSeason(text) {
   }
   for (const comp of ['FA Cup', 'EFL Cup']) for (const b of part(c, comp, 3).split(/\{\{\s*football box collapsible/i).slice(1)) {
     const f = k => plain(noTemplates(b.match(new RegExp(`\\|\\s*${k}\\s*=([^\\n]*)`))?.[1] || '')), s = f('score').match(/(\d+)\s*[–-]\s*(\d+)/), date = day(f('date')); if (!s || !date) continue;
-    const home = /^Leeds/.test(f('team1')), us = +s[home ? 1 : 2], them = +s[home ? 2 : 1], pens = f('penaltyscore').match(/(\d+)\s*[–-]\s*(\d+)/);
+    const home = looksUs(f('team1')), us = +s[home ? 1 : 2], them = +s[home ? 2 : 1], pens = f('penaltyscore').match(/(\d+)\s*[–-]\s*(\d+)/);
     cups.push({ comp, round: f('round'), date, home, opponent: f(home ? 'team2' : 'team1'), us, them, r: us > them ? 'W' : us < them ? 'L' : 'D', ...(pens && { pens: home ? [+pens[1], +pens[2]] : [+pens[2], +pens[1]] }) });
   }
   if (deals.length < 5) throw new Error(`only ${deals.length} deals found`);
@@ -46,7 +47,7 @@ export function parseSeason(text) {
 export async function updateSeason(state, { f = fetch, now = Date.now(), log = () => {} } = {}) {
   const S = season(now); if (state.season?.season !== S.dash) state.season = { season: S.dash, deals: [], cups: [] };
   try {
-    const q = await wikiApi({ titles: `${S.long} Leeds United F.C. season` }, f), got = parseSeason(q.pages?.[0]?.revisions?.[0]?.slots?.main?.content || '');
+    const q = await wikiApi({ titles: `${S.long} ${club.wikiSeason}` }, f), got = parseSeason(q.pages?.[0]?.revisions?.[0]?.slots?.main?.content || '');
     if (got.deals.length < state.season.deals.length - 3) throw new Error(`only ${got.deals.length} deals, had ${state.season.deals.length}`);
     Object.assign(state.season, got, { at: now }); log(`✓ Season page: ${got.deals.length} deals, ${got.cups.length} cup results`);
   } catch (e) { log(`✗ Season page: ${e.message}. Keeping the last copy`); }

@@ -11,6 +11,17 @@ The app was rebranded from Leeds Tracker to Our End on 27 December 2026, with fi
 - After changing the icon or name, run `python3 tools/opening.py public/fonts/gabarito.woff2`. The icon drawings are in `tools/icons`.
 - To try changes safely, push them to the `rebrand` branch. It has its own address and votes (`wrangler.preview.jsonc`, `worker/preview.js`), uses the live news, and has alerts, feedback and the owner page switched off.
 
+## One club's facts, one set of code
+
+Only Leeds is set up. Everything about the club is kept apart from the code that any club could use.
+
+- `clubs/leeds.js`: names, the words that mean the club, web addresses, league. The collector (`src/`) and the Worker (`worker/`) both read it.
+- `public/index.html`: a short copy of the same facts, in the block starting `const US=`. A test keeps the two the same.
+- `config/` and `public/`: news sources, squad, hand-typed facts and the finished data. Leeds uses the top level. Another club would use its own folder in each, named by `folder` in its file.
+- `CLUB=leeds node src/collect.mjs` runs one club. With nothing set, it is Leeds.
+- `store: 'all'` and names starting `leeds-` must stay as they are. They are where votes, alerts and settings are already saved.
+- Before publishing a change that should alter nothing: `git worktree add ../before main && node tools/compare.mjs ../before .` runs both copies on the same stored stories and compares what comes out.
+
 ## Run it on your computer
 1. Install Node.js 20 or later.
 2. In this folder run `npm start`, then open http://localhost:4919
@@ -149,7 +160,7 @@ Club > Instagram shows the club's and players' latest posts in Instagram's own e
 - Points: 3 for the exact score, 1 for the right result, worked out from the results in `data.json`. If a result is corrected, everyone's points are worked out again. Man of the match and final position score nothing.
 - A nickname belongs to the phone's random number. There is no email or password. A recovery code moves it to another phone, and only a scrambled copy of the code is kept.
 - Other people's scores are held back by the server until kick-off.
-- `worker/names.js` turns away rude names and names of people at the club. The owner page lists new nicknames and can remove them. A removed name cannot be used again, and three removals stop that phone setting another.
+- `worker/names.js` turns away rude names and names of people at the club. The owner page lists new nicknames, can remove them, and can give someone who lost their code a new one (the old code stops working, points stay). A removed name cannot be used again, and three removals stop that phone setting another.
 - Each summer: moving `season` on in `public/team.json` starts a fresh table and keeps the nicknames. Delete `leaguePractice` there when the real season starts.
 
 ## Address

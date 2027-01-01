@@ -1,6 +1,6 @@
 // Does the app read a story properly, or fall for the headline? The stories here are made up, but each copies a trick seen in real ones.
 import test from 'node:test'; import assert from 'node:assert/strict'; import { readFileSync } from 'node:fs';
-import { sources, squad, setBook, norm, aboutLeeds, isTransferStory, setHonesty, reliability } from '../src/extract.mjs';
+import { sources, squad, setBook, norm, aboutClub as aboutLeeds, isTransferStory, setHonesty, reliability } from '../src/extract.mjs';
 import { credit, shutDown, leaving, isSpeaker } from '../src/claims.mjs';
 import { readStory } from '../src/read.mjs';
 import { train, topicOf, topicFor, lessons, setLessons } from '../src/topics.mjs';

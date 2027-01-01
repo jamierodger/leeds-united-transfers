@@ -1,4 +1,5 @@
 // Reads RSS/Atom feeds. Checks each site's robots.txt first and only keeps headline-level data.
+import { club, rx } from './club.mjs';
 export const UA = process.env.TRACKER_UA || 'LeedsTransferTracker/0.2 (+https://github.com/jamierodger/leeds-united-transfers; non-commercial fan project)';
 const ENT = { amp: '&', lt: '<', gt: '>', quot: '"', apos: "'", nbsp: ' ', rsquo: '’', lsquo: '‘', rdquo: '”', ldquo: '“', ndash: '–', mdash: '—', hellip: '…', pound: '£', euro: '€' };
 const decodeOnce = s => s.replace(/&(#x?[0-9a-f]+|\w+);/gi, (m, e) => {
@@ -72,12 +73,13 @@ export async function readFeed(src, f = fetch, { seen = new Set(), now = Date.no
   const items = src.type === 'sitemap' ? await readSitemap(text, f, seen, now) : parseFeed(text); for (const i of items) i.ai = ai; return items;
 }
 
+const TITLE_END = rx('i')`\s*[|–-]\s*${club.titleEnd}\s*$`;
 // For a site with no feed: find recently changed articles in its sitemap, then read each new one's headline and date.
 const meta = (h, k) => { for (const [t] of h.matchAll(/<meta\b[^>]*>/gi)) if (new RegExp(`(?:property|name)=["']${k}["']`, 'i').test(t)) return clean(t.match(/content="([^"]*)"|content='([^']*)'/i)?.slice(1).find(x => x !== undefined)); return ''; };
 // A plain date shown on the page, such as "23 Dec 26".
 const printed = h => { const m = h.match(/>\s*(\d{1,2}) (Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Oct|Nov|Dec) (\d{2})\s*</); return m ? `${m[1]} ${m[2]} 20${m[3]} 12:00 UTC` : null; };
 export function parseArticle(html, url) {
-  const title = (meta(html, 'og:title') || clean(tag(html, 'h1')) || clean(tag(html, 'title'))).replace(/\s*[|–-]\s*Leeds United(?: F\.?C\.?)?\s*$/i, '');
+  const title = (meta(html, 'og:title') || clean(tag(html, 'h1')) || clean(tag(html, 'title'))).replace(TITLE_END, '');
   const date = new Date(meta(html, 'article:published_time') || html.match(/\\?"datePublished\\?"\s*:\s*\\?"([^"\\]+)/)?.[1] || printed(html) || NaN);
   return { title, url, date, desc: meta(html, 'og:description') || meta(html, 'description'), body: '', tags: [] };
 }

@@ -12,7 +12,7 @@ const setup = () => {
 const enter = async go => { const r = await go('login', { pass: ' four random words here' }); assert.equal(r.status, 200); const c = r.headers.get('set-cookie'); assert.match(c, /HttpOnly; Secure; SameSite=Strict/); return c.split(';')[0]; };
 test('owner: nothing without the passphrase', async () => {
   const { go, env } = setup();
-  for (const [p, b] of [['messages'], ['message', { do: 'delete', id: 1 }], ['alert', { on: true }], ['logout', {}]]) for (const c of [undefined, '__Secure-owner=' + 'a'.repeat(64), '__Secure-owner=x']) assert.equal((await go(p, b, c)).status, 401, p);
+  for (const [p, b] of [['messages'], ['name', { do: 'code', n: 1 }], ['message', { do: 'delete', id: 1 }], ['alert', { on: true }], ['logout', {}]]) for (const c of [undefined, '__Secure-owner=' + 'a'.repeat(64), '__Secure-owner=x']) assert.equal((await go(p, b, c)).status, 401, p);
   for (const pass of ['wrong', '', undefined, 5, ['four random words here']]) { const r = await go('login', { pass }); assert.equal(r.status, 403); assert.equal(r.headers.get('set-cookie'), null); }
   assert.equal((await go('login', { pass: 'four random words here' }, null, 'https://evil.com')).status, 403);
   for (let i = 5; i < 30; i++) await go('login', { pass: 'x' }); assert.equal((await go('login', { pass: 'four random words here' })).status, 429);

@@ -2,14 +2,14 @@
 // One code brings the nickname, votes and settings to any other device, and keeps them all in step. It also works without a nickname.
 // 3 points for the exact score, 1 for the right result. Every prediction is copied here from votes.js, and only people with a nickname are listed.
 import { checkName } from './names.js';
+import { LEEDS, file as asset } from './clubs.js';
 const reply = (o, status = 200) => Response.json(o, { status, headers: { 'cache-control': 'no-store' } });
 const ID = /^[0-9a-f]{8}(?:-[0-9a-f]{4}){3}-[0-9a-f]{12}$/, ABC = '0123456789ABCDEFGHJKMNPQRSTVWXYZ'; // no I, L, O or U, so a code is easy to copy out
 const sha = async s => [...new Uint8Array(await crypto.subtle.digest('SHA-256', new TextEncoder().encode(s)))].map(b => b.toString(16).padStart(2, '0')).join('');
 const newCode = () => [...crypto.getRandomValues(new Uint8Array(12))].map(b => ABC[b & 31]).join('').replace(/(.{4})(?=.)/g, '$1-');
 export const tidyCode = s => String(s ?? '').toUpperCase().replace(/O/g, '0').replace(/[IL]/g, '1').replace(/[^0-9A-Z]/g, '');
 export const points = (pick, us, them) => { const [a, b] = pick.split('-').map(Number); return a === us && b === them ? 3 : Math.sign(a - b) === Math.sign(us - them) ? 1 : 0; };
-const box = env => env.LEAGUE.get(env.LEAGUE.idFromName('all')), call = (env, path, body) => box(env).fetch('https://league.local/' + path, { method: 'POST', body: JSON.stringify(body) });
-const asset = (env, n) => env.ASSETS.fetch('https://assets.local/' + n).then(r => r.json());
+const box = (env, club = LEEDS) => env.LEAGUE.get(env.LEAGUE.idFromName(club.store)), call = (env, path, body) => box(env).fetch('https://league.local/' + path, { method: 'POST', body: JSON.stringify(body) });
 // The season runs from 1 July. Results come from the app's own data.
 const season = (team, data) => { const from = team.season.slice(0, 4) + '-07-01'; return { season: team.season, from, results: (data.league?.results || []).filter(r => r.us != null && r.them != null).map(r => [ukDay(r.date), r.us, r.them]) }; };
 const ukDay = d => new Date(d).toLocaleDateString('en-CA', { timeZone: 'Europe/London' });
@@ -115,6 +115,11 @@ export class League {
     if (path === 'restore') { const m = this.all('SELECT id FROM sync WHERE code = ?', b.code)[0] || this.all('SELECT id FROM players WHERE code = ?', b.code)[0]; return m ? reply({ voter: m.id, name: this.all('SELECT name FROM players WHERE id = ?', m.id)[0]?.name ?? null }) : reply({ error: 'That code was not found. Check it and try again' }, 404); }
     // For the owner's page. Device numbers never leave here.
     if (path === 'names') return reply({ total: this.all('SELECT COUNT(*) AS n FROM players')[0].n, names: this.all('SELECT n, name, at, p FROM players ORDER BY n DESC LIMIT 100') });
+    // For someone who has lost their code. The old one stops working. Their nickname, points and predictions stay as they are.
+    if (path === 'recode') {
+      const m = this.all('SELECT id, name FROM players WHERE n = ?', b.n)[0]; if (!m) return reply({ error: 'That nickname has gone' }, 404);
+      this.sql.exec('UPDATE players SET code = ? WHERE id = ?', b.code, m.id); this.sql.exec('INSERT INTO sync (id, code, data, rev, at) VALUES (?, ?, NULL, 0, ?) ON CONFLICT (id) DO UPDATE SET code = excluded.code, at = excluded.at', m.id, b.code, b.at); return reply({ name: m.name });
+    }
     if (path === 'remove') {
       const m = this.all('SELECT id, key FROM players WHERE n = ?', b.n)[0]; if (!m) return reply({ error: 'That nickname has already gone' }, 404);
       this.sql.exec('DELETE FROM players WHERE n = ?', b.n); this.sql.exec('INSERT OR IGNORE INTO banned (key) VALUES (?)', m.key); this.sql.exec('INSERT INTO gone (id, times) VALUES (?, 1) ON CONFLICT (id) DO UPDATE SET times = times + 1', m.id); return reply({ done: true });
@@ -123,3 +128,4 @@ export class League {
   }
 }
 export const names = async env => (await call(env, 'names', {})).json(), removeName = (env, n) => call(env, 'remove', { n });
+export async function newCodeFor(env, n) { const code = newCode(), r = await call(env, 'recode', { n, code: await sha(tidyCode(code)), at: Date.now() }); return r.ok ? reply({ ...await r.json(), code }) : r; }

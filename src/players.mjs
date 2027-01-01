@@ -1,6 +1,7 @@
 // Age, position, club and league record from Wikipedia (text licensed CC BY-SA). Cached, and refreshed weekly.
 import { UA } from './feeds.mjs';
 import { norm } from './extract.mjs';
+import { isUs } from './club.mjs';
 const strip = s => s.replace(/<ref[^>]*\/>|<ref[\s\S]*?<\/ref>|<!--[\s\S]*?-->/g, '').replace(/\[\[(?:[^\]|]*\|)?([^\]]*)\]\]/g, '$1').replace(/\{\{(?:nowrap|small)\|([^{}]*)\}\}/gi, '$1').replace(/\{\{[^{}]*\}\}/g, '').replace(/<[^>]+>/g, ' ').replace(/'{2,}/g, '').replace(/\s+/g, ' ').trim();
 // The country he plays for, as a word for the person. Anything not listed falls back to the opening line of his page.
 const PEOPLE = Object.fromEntries(`England English|Scotland Scottish|Wales Welsh|Northern Ireland/Northern Irish|Republic of Ireland/Irish|Ireland Irish|France French|Germany German|Spain Spanish|Portugal Portuguese|Italy Italian|Netherlands Dutch|Belgium Belgian|Switzerland Swiss|Austria Austrian|Denmark Danish|Sweden Swedish|Norway Norwegian|Finland Finnish|Iceland Icelandic|Poland Polish|Czech Republic/Czech|Czechia Czech|Slovakia Slovak|Slovenia Slovenian|Croatia Croatian|Serbia Serbian|Bosnia and Herzegovina/Bosnian|Montenegro Montenegrin|North Macedonia/Macedonian|Albania Albanian|Kosovo Kosovan|Greece Greek|Turkey Turkish|Türkiye Turkish|Bulgaria Bulgarian|Romania Romanian|Hungary Hungarian|Ukraine Ukrainian|Russia Russian|Belarus Belarusian|Georgia Georgian|Armenia Armenian|Israel Israeli|Cyprus Cypriot|Luxembourg Luxembourgish|Estonia Estonian|Latvia Latvian|Lithuania Lithuanian|Malta Maltese|Brazil Brazilian|Argentina Argentine|Uruguay Uruguayan|Paraguay Paraguayan|Chile Chilean|Colombia Colombian|Ecuador Ecuadorian|Peru Peruvian|Venezuela Venezuelan|Bolivia Bolivian|Mexico Mexican|United States/American|Canada Canadian|Jamaica Jamaican|Costa Rica/Costa Rican|Panama Panamanian|Honduras Honduran|Haiti Haitian|Trinidad and Tobago/Trinidadian|Curaçao Curaçaoan|Suriname Surinamese|Nigeria Nigerian|Ghana Ghanaian|Ivory Coast/Ivorian|Senegal Senegalese|Mali Malian|Guinea Guinean|Guinea-Bissau/Bissau-Guinean|Gambia Gambian|The Gambia/Gambian|Burkina Faso/Burkinabé|Cameroon Cameroonian|Gabon Gabonese|DR Congo/Congolese|Congo Congolese|Angola Angolan|Cape Verde/Cape Verdean|Morocco Moroccan|Algeria Algerian|Tunisia Tunisian|Egypt Egyptian|South Africa/South African|Zambia Zambian|Zimbabwe Zimbabwean|Sierra Leone/Sierra Leonean|Liberia Liberian|Togo Togolese|Benin Beninese|Equatorial Guinea/Equatorial Guinean|Mozambique Mozambican|Madagascar Malagasy|Comoros Comorian|Japan Japanese|South Korea/South Korean|China Chinese|Australia Australian|New Zealand/New Zealander|Iran Iranian|Iraq Iraqi|Saudi Arabia/Saudi|Uzbekistan Uzbek|Jordan Jordanian|Indonesia Indonesian|Philippines Filipino`.split('|').map(x => { const [c, p] = x.includes('/') ? x.split('/') : x.split(' '); return [c.toLowerCase(), p]; }));
@@ -60,7 +61,7 @@ export async function lookupPages(titles, f = fetch, now = Date.now()) {
   }
   return out;
 }
-export async function lookup(name, f = fetch, now = Date.now(), leedsPlayer = false) {
+export async function lookup(name, f = fetch, now = Date.now(), ourPlayer = false) {
   const q = await wikiApi({ generator: 'search', gsrsearch: `${name} footballer`, gsrlimit: '6', rvsection: '0' }, f);
   const want = norm(name).split(' '), found = [];
   for (const p of (q.pages || []).sort((a, b) => a.index - b.index)) {
@@ -68,7 +69,7 @@ export async function lookup(name, f = fetch, now = Date.now(), leedsPlayer = fa
     if (t.at(-1) !== want.at(-1) || !(t[0].startsWith(want[0].slice(0, 3)) || want[0].startsWith(t[0].slice(0, 3)))) continue;
     const d = fromPage(p, now); if (d) found.push(d);
   }
-  // Several footballers can share a name, so for our own players prefer the one listed at Leeds.
-  if (leedsPlayer) return found.find(p => /^Leeds United/i.test(p.club || '') || /^Leeds United/i.test(p.parent || '')) ?? (found.length === 1 ? found[0] : null);
+  // Several footballers can share a name, so for our own players prefer the one listed at the club.
+  if (ourPlayer) return found.find(p => isUs(p.club) || isUs(p.parent)) ?? (found.length === 1 ? found[0] : null);
   return found[0] ?? null;
 }

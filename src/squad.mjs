@@ -1,9 +1,10 @@
-// The squad book: who is at Leeds, out on loan or gone. It updates itself by comparing three things:
+// The squad book: who is at the club, out on loan or gone. It updates itself by comparing three things:
 //   1. the official squad page, 2. completed deals in the news, 3. Wikipedia's squad section.
 // A move counts at once if the club announces it, or if two trusted outlets independently report it as done.
 import { norm, squad, alias, baseReliability, setBook } from './extract.mjs';
 import { wikiApi } from './players.mjs';
-const DAY = 864e5, OFFICIAL = 'Leeds United (official)', TRUST = 0.8;
+import { club, isUs } from './club.mjs';
+const DAY = 864e5, OFFICIAL = club.official, TRUST = 0.8;
 const POS = { goalkeeper: 'GK', defender: 'DF', midfielder: 'MF', forward: 'FW' };
 export const key = n => norm(alias(n));
 
@@ -40,9 +41,9 @@ export function updateSquad(state, { page = null, wiki = null, now = Date.now(),
     if (first) return;
     state.moves.unshift({ name: e.name, type, club: x.club ?? x.loanFrom ?? null, date: new Date(date).toISOString(), by }); log(`★ ${e.name}: ${type}${e.club ? ' (' + e.club + ')' : ''}, from ${by.join(' and ')}`);
   };
-  // Missing from the squad pages is not proof of leaving: an injured player can be left off. If his own Wikipedia page still says Leeds, he stays.
-  const still = (k, e) => { const i = state.players?.[e.id] || Object.values(state.players || {}).find(p => key(p.name) === k); return /^Leeds United/i.test(i?.club || '') || /^Leeds United/i.test(i?.parent || ''); };
-  for (const m of [...(state.moves || [])]) { const k = key(m.name), e = book[k]; if (m.type === 'left' && !m.club && e?.status === 'left' && (m.by || []).every(b => /squad page|Wikipedia/.test(b)) && now - new Date(m.date) < 30 * DAY && still(k, e)) { e.status = 'here'; e.club = null; e.since = now; delete e.gone; delete e.gap; state.moves.splice(state.moves.indexOf(m), 1); log(`  ${e.name} put back in the squad: no club has announced him, and his page still says Leeds`); } }
+  // Missing from the squad pages is not proof of leaving: an injured player can be left off. If his own Wikipedia page still names us, he stays.
+  const still = (k, e) => { const i = state.players?.[e.id] || Object.values(state.players || {}).find(p => key(p.name) === k); return isUs(i?.club) || isUs(i?.parent); };
+  for (const m of [...(state.moves || [])]) { const k = key(m.name), e = book[k]; if (m.type === 'left' && !m.club && e?.status === 'left' && (m.by || []).every(b => /squad page|Wikipedia/.test(b)) && now - new Date(m.date) < 30 * DAY && still(k, e)) { e.status = 'here'; e.club = null; e.since = now; delete e.gone; delete e.gap; state.moves.splice(state.moves.indexOf(m), 1); log(`  ${e.name} put back in the squad: no club has announced him, and his page still says ${club.short}`); } }
   // 1. Completed deals in the news.
   const deals = new Map();
   for (const r of state.reports || []) for (const p of r.players) {

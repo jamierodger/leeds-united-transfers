@@ -1,5 +1,6 @@
 // Phone alerts (web push). Off unless someone turns them on. One Durable Object keeps each device's push address and the alert types it
 // chose, and works out what is new each time the app's data changes. No names, accounts or IP addresses are stored.
+import { LEEDS, file } from './clubs.js';
 const MIN = 60000, DAY = 864e5, BATCH = 40, MAX = 5000, SITE = 'https://ourend.violetbirch.co.uk';
 export const TYPES = ['deals', 'links', 'match', 'team'], STRONG = 65; // 65 is where the app's "Strong" label starts
 const reply = (o, status = 200) => Response.json(o, { status, headers: { 'cache-control': 'no-store' } });
@@ -29,16 +30,17 @@ export async function pass(endpoint, keys, now) {
 }
 
 // Everything in the app's data worth an alert. Each has a key, so it is only ever sent once. None of them gives a score away.
-export function events(d, now) {
+export function events(d, now, club = LEEDS) {
+  const us = club.short;
   const out = [], next = d.matchday?.next, clock = t => new Date(t).toLocaleTimeString('en-GB', { hour: '2-digit', minute: '2-digit', timeZone: 'Europe/London' });
-  const T = { in: ['has signed for Leeds', 'From '], 'loan-in': ['has joined Leeds on loan', 'From '], out: ['has left Leeds', 'To '], 'loan-out': ['has left Leeds on loan', 'To '] };
+  const T = { in: [`has signed for ${us}`, 'From '], 'loan-in': [`has joined ${us} on loan`, 'From '], out: [`has left ${us}`, 'To '], 'loan-out': [`has left ${us} on loan`, 'To '] };
   for (const x of d.season?.deals || []) { const age = now - new Date(x.date); if (T[x.type] && age < 7 * DAY && age > -DAY) out.push({ key: `deal-${x.type}-${slug(x.name)}`, type: 'deals', name: x.name, title: `${x.name} ${T[x.type][0]}`, body: x.club ? T[x.type][1] + x.club : 'Tap for the details', url: '#deals' }); }
   for (const p of d.players || []) if (!p.done && p.cred.score >= STRONG && p.stage !== 'Contract talks' && !p.cred.why.some(w => /denied/.test(w)))
-    out.push({ key: `link-${p.dir}-${p.id}`, type: 'links', name: p.name, title: p.dir === 'stay' ? `${p.name}: permanent move reported` : `${p.name}: strong link ${p.dir === 'in' ? 'to Leeds' : 'away'}`, body: `${p.clubs.length ? (p.dir === 'stay' ? 'On loan from ' : p.dir === 'in' ? 'From ' : 'To ') + p.clubs.join(' or ') + '. ' : ''}Credibility ${p.cred.score} out of 100`, url: '#player-' + p.id });
+    out.push({ key: `link-${p.dir}-${p.id}`, type: 'links', name: p.name, title: p.dir === 'stay' ? `${p.name}: permanent move reported` : `${p.name}: strong link ${p.dir === 'in' ? 'to ' + us : 'away'}`, body: `${p.clubs.length ? (p.dir === 'stay' ? 'On loan from ' : p.dir === 'in' ? 'From ' : 'To ') + p.clubs.join(' or ') + '. ' : ''}Credibility ${p.cred.score} out of 100`, url: '#player-' + p.id });
   const left = next && !next.tbc ? new Date(next.date) - now : -1;
-  if (left > 0 && left <= 65 * MIN) out.push({ key: 'match-' + next.id, type: 'match', name: next.opponent, title: next.home ? `Leeds v ${next.opponent}` : `${next.opponent} v Leeds`, body: `Kick-off at ${clock(next.date)}${next.tv?.length ? ` on ${next.tv.filter(c => !/Ultimate|Ultra HDR/.test(c)).join(', ') || next.tv[0]}` : ''}`, url: '#match' });
+  if (left > 0 && left <= 65 * MIN) out.push({ key: 'match-' + next.id, type: 'match', name: next.opponent, title: next.home ? `${us} v ${next.opponent}` : `${next.opponent} v ${us}`, body: `Kick-off at ${clock(next.date)}${next.tv?.length ? ` on ${next.tv.filter(c => !/Ultimate|Ultra HDR/.test(c)).join(', ') || next.tv[0]}` : ''}`, url: '#match' });
   const S = { suspended: 'suspended', out: 'out', doubt: 'doubtful', back: 'could return' };
-  if (left > 0) for (const p of d.matchday.leeds?.players || []) if (S[p.status] && !(p.status === 'back' && p.why === 'suspension')) out.push({ key: `team-${next.id}-${slug(p.name)}-${p.status}`, type: 'team', name: `${p.name} ${S[p.status]}`, title: `Team news for ${next.opponent}`, body: `${p.name}: ${S[p.status]}`, url: '#match' });
+  if (left > 0) for (const p of d.matchday[club.id]?.players || []) if (S[p.status] && !(p.status === 'back' && p.why === 'suspension')) out.push({ key: `team-${next.id}-${slug(p.name)}-${p.status}`, type: 'team', name: `${p.name} ${S[p.status]}`, title: `Team news for ${next.opponent}`, body: `${p.name}: ${S[p.status]}`, url: '#match' });
   return out;
 }
 // Several of the same kind at once become one alert.
@@ -51,7 +53,7 @@ export function bundle(list) {
 }
 export const quiet = now => { const h = +new Date(now).toLocaleString('en-GB', { hour: '2-digit', hourCycle: 'h23', timeZone: 'Europe/London' }); return h >= 22 || h < 8; };
 
-const box = env => env.ALERTS.get(env.ALERTS.idFromName('all'));
+const box = (env, club = LEEDS) => env.ALERTS.get(env.ALERTS.idFromName(club.store));
 export const newFeedback = async (env, message) => box(env).fetch('https://alerts.local/feedback', { method: 'POST', body: JSON.stringify({ message }) });
 export const check = env => box(env).fetch('https://alerts.local/check', { method: 'POST' });
 export async function alerts(req, env) {
@@ -110,7 +112,7 @@ export class Alerts {
     if (path.startsWith('/owner/')) return this.owner(path.slice(7), await req.json());
     if (path === '/feedback') { this.meta('waiting', +(this.meta('waiting') || 0) + 1); this.meta('latest', (await req.json()).message.slice(0, 200)); return reply({ told: await this.tellOwner() }); }
     if (path === '/check') await this.tellOwner();
-    if (path === '/check') return reply(await this.check(await this.env.ASSETS.fetch('https://assets.local/data.json').then(r => r.json())));
+    if (path === '/check') return reply(await this.check(await file(this.env, 'data.json')));
     const { endpoint, p256dh, auth, types, ip } = await req.json();
     if (!types.length) { this.sql.exec('DELETE FROM devices WHERE endpoint = ?', endpoint); this.sql.exec('DELETE FROM queue WHERE endpoint = ? AND endpoint NOT IN (SELECT endpoint FROM owners)', endpoint); return reply({ on: false }); }
     const known = this.one('SELECT 1 AS y FROM devices WHERE endpoint = ?', endpoint);

@@ -4,6 +4,7 @@
 // 3. shutDown(): does the text say the move is not happening?
 // 4. leaving(): does it really say one of our players may go, or is it about cover for him, or a new contract?
 import { norm, sources, sentences, isOpinion, foundOutlets, looksLikeOutlet, squad } from './extract.mjs';
+import { US, NICK, BOSS, low, rx } from './club.mjs';
 const outlets = sources.cited.map(c => ({ name: c.name, src: `(?:${c.match})` }));
 const esc = s => s.replace(/[.*+?^${}()|[\]\\]/g, '\\$&'), W = `(?:[\\p{L}\\d'’.-]+\\s+){0,5}?`;
 const SAYS = `(?:report(?:s|ed|ing)?|explain(?:s|ed)?|back(?:s|ed)? up|pick(?:s|ed)? up|carr(?:y|ies|ied)|cover(?:s|ed)?|not(?:es|ed)|detail(?:s|ed)?|highlight(?:s|ed)?|insist(?:s|ed)?|ask(?:s|ed)?|claim(?:s|ed|ing)?|understands?|reveal(?:s|ed)?|state[sd]?|suggest(?:s|ed)?|writes?|wrote|add(?:s|ed)?|believes?|share[sd]?|confirm(?:s|ed)?|relay(?:s|ed)?|name[sd]?|say(?:s)?|said|ha(?:s|ve) (?:learned|learnt|been told|reported|claimed|revealed|named|said|shared)|exclusive(?:ly)?|exclusive:|sources|journalist|reporter|transfer (?:expert|insider|reporter))`;
@@ -34,9 +35,9 @@ export function credit(item, src, near = []) {
 }
 const WHO = /(?:[Aa]ccording to|[Aa]s per|[Rr]eported by|[Rr]eports? (?:from|by)|[Cc]laims? (?:from|by))\s+(?:the\s+)?(?:\p{Ll}+\s+){0,3}(\p{Lu}[\p{L}\d'’&-]+(?:\s+\p{Lu}[\p{L}\d'’&-]+){1,2})/u;
 const MOVE = /\b(?:transfer|sign(?:s|ed|ing)?|loan|bid|offer|move|interest(?:ed)?|talks|want(?:s|ed)?|keen|target(?:s|ed)?|exit|leave|deal|fee|sale|sell|buy|approach|enquir\w+)\b/i;
-const PUNDIT = /\b(?:pundit|[Ee]x-(?:Leeds|England|leeds|scout|player|striker|defender|midfielder|goalkeeper|premier league)\b|[Ff]ormer (?:Leeds|England|player|scout)|fan\b|supporters?\b|(?:Gary )?Neville|Carragher|Sherwood|Jenas|O'Hara|Merson|Shearer|Lineker|Hutton|Whelan|Robinson|Rooney|Keane|Redknapp|Jordan|Cundy|Goldstein|Micky Gray|Michael Gray|Rory Jennings|Saunders)\b/;
+const PUNDIT = rx()`\b(?:pundit|[Ee]x-(?:${US}|England|${low(US)}|scout|player|striker|defender|midfielder|goalkeeper|premier league)\b|[Ff]ormer (?:${US}|England|player|scout)|fan\b|supporters?\b|(?:Gary )?Neville|Carragher|Sherwood|Jenas|O'Hara|Merson|Shearer|Lineker|Hutton|Whelan|Robinson|Rooney|Keane|Redknapp|Jordan|Cundy|Goldstein|Micky Gray|Michael Gray|Rory Jennings|Saunders)\b`;
 const CHAT = /\b(?:speaking|spoke|talking|appearing|said|told|discuss\w*|reflect\w*)\b.{0,50}\b(?:talkSPORT|Sky Sports|TNT|BBC (?:Radio|Sounds|Five)|podcast|YouTube|show|Overlap|Monday Night|programme)\b|\bI (?:think|reckon|feel|believe|would|wouldn['’]t|can see|can't see)\b/;
-export const IF_TITLE = /\b(?:could|might|would)\b.{0,45}\b(?:tempt|consider|force|convince|persuade|prompt|think about)\b|\bwhat if\b|\bif (?:Leeds|he|they)\b|\btongue-in-cheek\b|\bdream\b.{0,20}\b(?:window|xi|signing)/i;
+export const IF_TITLE = rx('i')`\b(?:could|might|would)\b.{0,45}\b(?:tempt|consider|force|convince|persuade|prompt|think about)\b|\bwhat if\b|\bif (?:${US}|he|they)\b|\btongue-in-cheek\b|\bdream\b.{0,20}\b(?:window|xi|signing)`;
 const SOLID = /\b(?:report(?:s|ed)? (?:that|on|this)|it is understood|understands? that|have learned|has learned|according to|sources|have made (?:an? )?(?:enquiry|contact|approach|bid|offer)|submitted|held talks|in talks)\b/i;
 export function kindOf(item, near = [], origin = null, src = {}) {
   const t = item.title, text = near.filter(x => x !== t).join(' ');
@@ -54,11 +55,11 @@ const SHUT = [
   [/\bnot for sale\b|\bnot up for sale\b|\buntouchable\b|\bwill not be (?:sold|leaving)\b/i, 'not-for-sale'],
   [/\b(?:den(?:y|ies|ied)|dismiss(?:es|ed)?|rubbish(?:es|ed)?|play(?:s|ed) down|reject(?:s|ed)?|quash(?:es|ed)?|shut(?:s)? down)\b.{0,60}\b(?:reports?|claims?|rumours?|links?|talk|speculation|interest|suggestions?|move|transfer|exit|sale|bid|offer|approach)\b|\bwide of the mark\b|(?:\bnot|n['’]t) (?:one of|among) (?:those|the|our|their) (?:names|targets|options)\b|\bno truth\b/i, 'denied'],
   [/\b(?:agreed|agrees|signed|signs|set|decided|close) (?:to )?(?:an? |his |on )?(?:\w+ ){0,2}(?:extend|extension|renew(?:al)?|new (?:contract|deal)|stay|contract extension)\b/i, 'staying'],
-  [/\b(?:reach(?:ed)?|sign(?:ed)?|agree[ds]?|strike|struck) (?:an? |the )?(?:agreement|deal|terms)? ?(?:to extend|for (?:the |a |his )?(?:renewal|extension|new contract)|on (?:a |the )?(?:new contract|renewal|extension))|\b(?:soon|now|officially) sign (?:an? )?(?:extension|new (?:deal|contract)|renewal)\b|\bending (?:Leeds|the Whites)\b.{0,20}\binterest\b|\bbeaten (?:them|Leeds|the Whites) to it\b/i, 'staying'],
-  [/\b(?:Leeds|the Whites|Farke)\b.{0,30}\b(?:missed out on|miss out on|lost the race|beaten to|snubbed by|turned down by)\b/i, 'elsewhere'],
+  [rx('i')`\b(?:reach(?:ed)?|sign(?:ed)?|agree[ds]?|strike|struck) (?:an? |the )?(?:agreement|deal|terms)? ?(?:to extend|for (?:the |a |his )?(?:renewal|extension|new contract)|on (?:a |the )?(?:new contract|renewal|extension))|\b(?:soon|now|officially) sign (?:an? )?(?:extension|new (?:deal|contract)|renewal)\b|\bending (?:${US}|${NICK})\b.{0,20}\binterest\b|\bbeaten (?:them|${US}|${NICK}) to it\b`, 'staying'],
+  [rx('i')`\b(?:${US}|${NICK}|${BOSS})\b.{0,30}\b(?:missed out on|miss out on|lost the race|beaten to|snubbed by|turned down by)\b`, 'elsewhere'],
   [/\b(?:will|wants? to|expected to|set to|happy to|prefers? to|plans? to) (?:stay|remain)\b(?! (?:in touch|patient|calm|unbeaten))/i, 'staying'],
-  [/\b(?:set to|will|has|have|agreed to|about to|on the verge of|close to) (?:sign(?:ed|ing)?|join(?:ed|ing)?)(?: for)? (?!Leeds|the Whites|up\b)\p{Lu}/u, 'elsewhere'],
-  [/\b(?:joining|joins|joined|a move to|a switch to) (?!Leeds|the Whites)\p{Lu}[\p{L}]+.{0,60}\b(?:instead|medical|agreed|done|complete)/u, 'elsewhere']
+  [rx('u')`\b(?:set to|will|has|have|agreed to|about to|on the verge of|close to) (?:sign(?:ed|ing)?|join(?:ed|ing)?)(?: for)? (?!${US}|${NICK}|up\b)\p{Lu}`, 'elsewhere'],
+  [rx('u')`\b(?:joining|joins|joined|a move to|a switch to) (?!${US}|${NICK})\p{Lu}[\p{L}]+.{0,60}\b(?:instead|medical|agreed|done|complete)`, 'elsewhere']
 ];
 const NEVERMIND = /\b(?:unless|report(?:s|ed)? (?:den|reject)|bid (?:was |has been )?rejected|reject(?:ed|s)? (?:an? )?(?:bid|offer|approach))\b/i;
 export function shutDown(item, near, dir) {
@@ -81,7 +82,8 @@ export function isSpeaker(item, who, near = []) {
 const name = n => norm(n).split(' ').slice(1).join(' ') || norm(n);
 const COVER = s => new RegExp(`\\b(?:replace(?:ment)?s?|cover|back-?ups?|deputy|alternatives?|competition|successors?|heir|partners?|understudy|support|without|absence of|like|similar to)\\b(?: \\w+){0,3} (?:\\w+ )?${s}\\b|\\b${s}(?: s)? (?:\\w+ )?(?:problem|replacement|absence|cover|back up|backup|competition|successor|heir|partner|understudy|dilemma|role|void|suspension|ban)\\b`);
 const GO = /\bend(?:s|ing)? .{0,40}\bloan\b|\bemergency brake\b|\bbring (?:him|their \w+|\w+) back\b|\b(?:escapes?|leav(?:e|es|ing)|exit|depart\w*|sell(?:ing)?|sale|sold|offload\w*|cash in|suitors?|(?:interest|bids?|offers?|approach|enquir\w+) (?:from|for)|wanted|targeted|(?:keen|interested|interest) (?:on|in)|want(?:s|ed)? (?:to sign|him)|target(?:s|ing)?|eye(?:s|d|ing)?|pursu\w+|admirers?|move (?:to|away)|loan (?:move|deal|exit|out)|on loan|recall\w*|join|buy(?:ing)?|(?:release|exit|buy ?-?back) clause|poach\w*|talk to (?:\w+ )?clubs|speak to (?:\w+ )?clubs|option to (?:buy|sign)|transfer value|swoop|(?:set|poised|likely|expected) to go)\b/i;
-export const aboutCover = (item, who) => COVER(name(who)).test(norm(item.title)) || /\binstead of (?:an? )?Leeds\b/i.test(item.title);
+const NOT_US = rx('i')`\binstead of (?:an? )?${US}\b`;
+export const aboutCover = (item, who) => COVER(name(who)).test(norm(item.title)) || NOT_US.test(item.title);
 export function leaving(item, near, who) {
   if (aboutCover(item, who)) return false;
   return [item.title, ...near.slice(0, 8)].some(x => GO.test(x));
