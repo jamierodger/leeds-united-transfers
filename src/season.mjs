@@ -16,7 +16,7 @@ export function readTable(text) {
   const blocks = t.slice(from, t.indexOf('\n|}', from) < 0 ? undefined : t.indexOf('\n|}', from)).split(/\n\|-[^\n]*/).slice(1);
   let heads = null; const rows = [], open = [];
   for (const b of blocks) {
-    if (/^\s*!/m.test(b) && !heads) { heads = b.split(/\n!|!!/).map(plain).filter(Boolean); continue; }
+    if (/^\s*!/m.test(b) && !heads) { heads = b.replace(/^\s*!/, '').split(/\n!|!!/).map(h => plain(h.replace(/^\s*(?:[\w-]+\s*=\s*(?:"[^"]*"|[^\s|]+)\s*)+\|/, ''))).filter(Boolean); continue; }
     const cells = b.replace(/^\s*\|/, '').split(/\|\||\n\|/); if (!heads || !b.trim()) continue; const row = [];
     for (let c = 0; c < heads.length;) {
       if (open[c]?.left > 0) { row[c] = open[c].v; open[c++].left--; continue; }
@@ -34,10 +34,10 @@ export function looseDeals(c) {
   const out = []; let head = [], from = 0;
   for (const m of c.matchAll(/^(={2,5})\s*(.*?)\s*\1\s*$|^\{\|/gm)) {
     if (m[1]) { head = [...head.filter(h => h.n < m[1].length), { n: m[1].length, t: m[2] }]; continue; } if (m.index < from) continue;
-    const end = c.indexOf('\n|}', m.index), t = c.slice(m.index, end < 0 ? undefined : end + 3), where = head.map(h => h.t).join(' > ') + ' ' + (t.match(/^\|\+(.*)$/m)?.[1] || ''); from = end < 0 ? c.length : end;
+    const end = c.indexOf('\n|}', m.index), t = c.slice(m.index, end < 0 ? undefined : end + 3).replace(/\n\|-[^\n]*\n!\s*colspan[^\n]*(?:academy|under-)[\s\S]*?(?=\n\|\}|$)/i, '').replace(/^!\s*colspan\s*=\s*"?\d+"?[^\n]*$/gm, ''), where = head.map(h => h.t).join(' > ') + ' ' + (t.match(/^\|\+(.*)$/m)?.[1] || ''); from = end < 0 ? c.length : end;
     if (/academy|under[- ]?\d|youth|women|friendl|contract/i.test(where)) continue;
     for (const r of readTable(t)) {
-      const k = re => Object.keys(r).find(x => re.test(x)), who = k(/^(?:player|name)$/i), to = k(/^(?:to|loaned to|to club|joined|new club)$/i), by = k(/^(?:from|loaned from|from club|previous club)$/i), on = k(/^(?:date|date from|start date|from date)$/i), till = k(/^(?:date to|date until|until|end date|on loan until|expires)$/i); if (!who || !on || !(to || by)) continue;
+      const k = re => Object.keys(r).find(x => re.test(x)), who = k(/^(?:player|name)$/i), to = k(/^(?:to|loaned to|to club|joined|new club|subsequent club)$/i), by = k(/^(?:from|loaned from|from club|previous club)$/i), on = k(/^(?:date|date from|start date|from date)$/i), till = k(/^(?:date to|date until|until|end date|on loan until|loaned until|expires)$/i); if (!who || !on || !(to || by)) continue;
       const loan = /loan/i.test(where) || !!till || /loan/i.test(Object.keys(r).join(' ')), side = to ? 'out' : 'in', name = plain(r[who]), date = day(plain(r[on])), other = plain(r[to || by]), fee = plain(r[k(/^fee$/i)] || ''); if (!name || !date) continue;
       out.push({ name, page: r[who].match(/\[\[(?!File:|Image:)([^\]|#]+)/)?.[1].trim() || null, pos: plain(r[k(/^pos/i)] || ''), type: loan ? 'loan-' + side : side, club: /^(unattached|released|retired|free agent)?$/i.test(other) ? null : other, fee: /released/i.test(fee + other) ? 'Released' : fee || null, date, until: till ? plain(r[till]).match(/\d{1,2} [A-Z][a-z]+ 20\d\d/)?.[0] || null : null, url: Object.values(r).join('').match(/\u0001(https?:[^\u0001]+)\u0001/)?.[1] || null });
     }
