@@ -1,65 +1,11 @@
-import { UA, parseFeed, robotsAllows, clean } from '../src/feeds.mjs';
-const C = `https://www.skysports.com/middlesbrough-news
-https://www.skysports.com/rss/11691
-https://www.skysports.com/rss/12040
-https://www.gazettelive.co.uk/sport/football/transfer-news/?service=rss
-https://www.gazettelive.co.uk/sport/football/football-news/?service=rss
-https://www.chroniclelive.co.uk/all-about/middlesbrough-fc/?service=rss
-https://www.mirror.co.uk/all-about/middlesbrough-fc/?service=rss
-https://www.hartlepoolmail.co.uk/sport/football/middlesbrough/rss
-https://www.sunderlandecho.com/topic/middlesbrough/rss
-https://www.telegraph.co.uk/middlesbrough-fc/rss.xml
-https://www.yorkshirepost.co.uk/sport/football/middlesbrough/rss
-https://www.teamtalk.com/middlesbrough/feed
-https://www.teamtalk.com/tag/middlesbrough/feed
-https://thehardtackle.com/tag/middlesbrough/feed/
-https://www.footballinsider247.com/tag/middlesbrough/feed/
-https://www.footballinsider247.com/category/middlesbrough/feed/
-https://www.insidefutbol.com/tag/middlesbrough/feed/
-https://insidefutbol.com/category/middlesbrough/feed/
-https://www.givemesport.com/feed/tag/middlesbrough/
-https://tbrfootball.com/topic/middlesbrough/feed/
-https://tbrfootball.com/tag/middlesbrough/feed/
-https://www.caughtoffside.com/tag/middlesbrough/feed/
-https://www.football-talk.co.uk/topics/middlesbrough/feed/
-https://www.90min.com/teams/middlesbrough.rss
-https://www.football365.com/middlesbrough/feed
-https://www.planetfootball.com/tag/middlesbrough/feed
-https://www.theguardian.com/football/championship/rss
-https://www.theguardian.com/football/transfer-window/rss
-https://www.nytimes.com/athletic/rss/championship/
-https://www.nytimes.com/athletic/rss/football/middlesbrough/
-https://feeds.bbci.co.uk/sport/football/championship/rss.xml
-https://feeds.bbci.co.uk/sport/football/gossip/rss.xml
-https://feeds.bbci.co.uk/sport/football/rss.xml
-https://www.efl.com/news
-https://www.efl.com/sitemap.xml
-https://www.efl.com/rss
-https://www.efl.com/news/2026/december/28/referee-appointments--29-december---2-january/
-https://www.mfc.co.uk/news
-https://www.mfc.co.uk/sitemap.xml
-https://www.footballtransfers.com/en/rss
-https://www.onefootball.com/en/team/middlesbrough-44
-https://www.standard.co.uk/topic/middlesbrough-fc/rss
-https://www.itv.com/news/tyne-tees
-https://www.espn.co.uk/espn/rss/football/news
-https://readboro.com/feed/
-https://www.boropolis.com/feed/
-https://boroguide.co.uk/feed/
-https://onthesnout.wordpress.com/feed/
-https://www.sportsmole.co.uk/football/transfer-talk.xml`.split('\n');
-const robots = {};
-for (const u of C) {
-  const x = new URL(u); let out = u + ' | ';
-  try {
-    robots[x.origin] ??= await fetch(x.origin + '/robots.txt', { headers: { 'user-agent': UA }, signal: AbortSignal.timeout(12000) }).then(async r => [r.status, r.ok ? await r.text() : '']).catch(e => [0, '']);
-    const [rs, txt] = robots[x.origin], ok = !/^\s*</.test(txt) && txt ? robotsAllows(txt, x.pathname + x.search) : true; out += `robots ${rs} ${ok ? 'allowed' : 'NOT ALLOWED'} | `;
-    if (!ok) { console.log('P ' + out); continue; }
-    const r = await fetch(u, { headers: { 'user-agent': UA }, signal: AbortSignal.timeout(15000) }), t = await r.text(); out += `${r.status} ${r.headers.get('content-type')} ${t.length} ${r.url === u ? '' : '-> ' + r.url} | `;
-    if (/<(rss|feed|rdf:RDF)[\s>]/i.test(t.slice(0, 3000))) { const i = parseFeed(t), b = i.filter(z => /Middlesbrough|\bBoro\b/.test(z.title + ' ' + z.desc + z.tags)); out += `FEED ${i.length} items, ${b.length} Boro, newest ${i[0]?.date?.toISOString?.()}`; console.log('P ' + out); for (const z of b.slice(0, 5)) console.log('P      ' + z.date.toISOString().slice(0, 10) + ' ' + z.title.slice(0, 130)); continue; }
-    const links = [...new Set([...t.matchAll(/href="([^"]*(?:rss|referee-appoint|\/feed|middlesbrough[^"]*news|\/news\/2026|\/news\/2027)[^"]*)"/gi)].map(m => m[1]))].slice(0, 12); out += 'page ' + clean(t.match(/<title>([^<]*)/)?.[1] || '') + ' ' + JSON.stringify(links) + ` refs:${(t.match(/Referee:/g) || []).length}`;
-    if (/referee-app/.test(u)) { const k = t.indexOf('Middlesbrough v'); console.log('P RAW ' + JSON.stringify(t.slice(k - 300, k + 700))); }
-    if (/skysports.com\/midd/.test(u)) { const k = t.indexOf('lankshear-transfer'); console.log('P RAW ' + JSON.stringify(t.slice(k - 1500, k + 700))); }
-    console.log('P ' + out);
-  } catch (e) { console.log('P ' + out + 'FAILED ' + e.message + ' ' + (e.cause?.code || '')); }
-}
+import { readPage, parseArticle } from '../src/feeds.mjs';
+const P = (...a) => console.log('P', ...a.map(x => typeof x === 'string' ? x : JSON.stringify(x)));
+const go = async (n, fn) => { try { await fn(); } catch (e) { P('FAILED', n, e.message); } };
+let art;
+await go('mfc', async () => { const t = await readPage('https://www.mfc.co.uk/sitemap.xml'); P('MFC', t.slice(0, 600)); const u = [...t.matchAll(/<url>([\s\S]*?)<\/url>/g)].map(m => [m[1].match(/<loc>([^<]*)/)?.[1], m[1].match(/<lastmod>([^<]*)/)?.[1]]); P(u.length, 'news', u.filter(x => /news/.test(x[0])).length, u.filter(x => /news/.test(x[0])).sort((a, b) => String(b[1]).localeCompare(String(a[1]))).slice(0, 25)); });
+await go('mfcnews', async () => { const t = await readPage('https://www.mfc.co.uk/news/'); const l = [...new Set([...t.matchAll(/\/news\/20\d\d\/[a-z]+\/\d+\/[a-z0-9-]+\/?/g)].map(m => m[0]))]; P('NEWSPAGE', l.length, l.slice(0, 20)); const k = t.search(/Strelec|Preston/i); P(t.slice(k - 700, k + 900)); art = l[0]; });
+await go('mfcart', async () => { if (!art) return; const u = 'https://www.mfc.co.uk' + art, t = await readPage(u); P('ARTICLE', parseArticle(t, u), t.length, [...t.matchAll(/<p>([^<]{40,200})/g)].slice(0, 3).map(m => m[1])); });
+await go('sky', async () => { const u = 'https://www.skysports.com/football/news/13622323/will-lankshear-transfer-news-middlesbrough-insist-striker-not-for-sale-amid-interest-from-everton-and-newcastle', t = await readPage(u); P('SKY', parseArticle(t, u)); });
+await go('efl', async () => { const t = await readPage('https://www.efl.com/sitemap.xml'); const u = [...t.matchAll(/<url>([\s\S]*?)<\/url>/g)].map(m => [m[1].match(/<loc>([^<]*)/)?.[1], m[1].match(/<lastmod>([^<]*)/)?.[1]]).filter(x => /referee/.test(x[0])); P('EFL', u.length, u.slice(-8), u.filter(x => /2026|2027/.test(x[0])).slice(0, 12), t.slice(0, 400)); });
+await go('eflnews', async () => { const t = await readPage('https://www.efl.com/news/'); P('EFLNEWS', [...new Set([...t.matchAll(/\/news\/20\d\d\/[^"'\\\s]+/g)].map(m => m[0]))].slice(0, 50)); });
+await go('fa', async () => { const t = await readPage('https://www.thefa.com/competitions/thefacup/match-officials'); P('FA', t.length, (t.match(/Referee/g) || []).length); });
