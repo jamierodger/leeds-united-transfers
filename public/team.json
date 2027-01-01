@@ -584,5 +584,27 @@
     ""
    ]
   ]
+ },
+ "chants": {
+  "checked": "2027-01-01",
+  "list": [
+   {"name": "Marching on Together", "about": "Written by Les Reed and Barry Mason for the 1972 FA Cup final. Its real title is “Leeds! Leeds! Leeds!”, and it was only the B-side, but fans took to it more than the main song. Elland Road stands up to sing it, and “MOT” is how many Leeds fans sign off a message.", "tune": "Its own, which is rare for a football song", "find": "Leeds Leeds Leeds Marching on Together"},
+   {"name": "We Are Leeds", "about": "The simplest one of all: who we are, over and over, and louder each time.", "tune": "“The Stars and Stripes Forever”, an American march from 1897", "find": "We Are Leeds chant Elland Road"},
+   {"name": "Glory Glory Leeds United", "about": "Ronnie Hilton’s 1968 single marked that year’s League Cup and Fairs Cup wins. The club never released it officially, but fans made it their own.", "tune": "“John Brown’s Body”", "find": "Glory Glory Leeds United Ronnie Hilton"},
+   {"name": "We Are the Champions, Champions of Europe", "about": "A protest about the 1975 European Cup final in Paris. Leeds had a Peter Lorimer goal ruled out and two penalty claims turned down, and Bayern Munich won 2–0. Fans still sing it as the rightful winners.", "find": "Leeds United Champions of Europe chant"},
+   {"name": "And We Play All the Way for Leeds United", "about": "The chorus of “Leeds United”, the A-side of the 1972 Cup final record. The verses go through the team of the day, and it reached number 10 in the charts.", "tune": "“Sally Sunshine”, an earlier Les Reed song", "find": "Leeds United 1972 FA Cup final song Leeds United team"},
+   {"name": "All Leeds, Aren’t We", "about": "Short, and repeated until the whole stand has joined in. Nobody seems sure where it began.", "find": "All Leeds Aren't We chant"},
+   {"name": "I Predict a Riot", "about": "Kaiser Chiefs are from Leeds, and fans made their song an unofficial anthem soon after it came out.", "tune": "The Kaiser Chiefs song", "find": "I Predict a Riot Elland Road Leeds fans"},
+   {"name": "Leeds Are Falling Apart Again", "about": "Rival fans sing it when things go wrong for Leeds. Leeds fans sing it too, as a joke, usually when things are going well.", "tune": "“Love Will Tear Us Apart” by Joy Division, from 1980", "find": "Leeds fans sing Leeds Are Falling Apart Again"}
+  ],
+  "sources": [
+   ["Wikipedia", "https://en.wikipedia.org/wiki/Marching_On_Together"],
+   ["The Irish Times", "https://www.irishtimes.com/sport/soccer/no-chorus-of-disapproval-from-leeds-faithful-for-marching-on-together-1.1659233"],
+   ["Wikipedia on the 1972 single", "https://en.wikipedia.org/wiki/Leeds_United_(song)"],
+   ["Wikipedia on Glory Glory", "https://en.wikipedia.org/wiki/Glory_Glory_(football_chant)"],
+   ["FansNetwork", "https://www.fansnetwork.co.uk/football/leedsunited/amp/news/32258/so-where-do-our-songs-come-from"],
+   ["Goal on 1975", "https://www.goal.com/en/news/leeds-united-chant-explained-why-do-fans-sing-champions-of/dw7te82c0nhu1se3vjfnxgc8q"],
+   ["Goal on I Predict a Riot", "https://www.goal.com/en/news/why-do-leeds-united-fans-sing-i-predict-a-riot-origin-lyrics-video-meaning-kaizer-chiefs-song/blta9085dfd191b1091"]
+  ]
  }
 }

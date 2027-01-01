@@ -55,3 +55,7 @@ test('both teams have as many games to play', () => {
   const C = J('careers.json'), G = J('games.json'); assert.ok(BC.players.length >= C.players.length); assert.ok(BG.lineups.length >= G.lineups.length);
   for (const p of BC.players) assert.ok(p.t.some(x => x[1] === 'Middlesbrough' && x[2]), p.n);
 });
+test('chants: both clubs have the same number, each with a story and a way to hear it', () => {
+  const [a, b] = ['team.json', 'boro/team.json'].map(f => J(f).chants); assert.equal(a.list.length, b.list.length); assert.equal(a.list[0].name, 'Marching on Together'); assert.equal(b.list[0].name, 'Pigbag');
+  for (const c of [a, b]) { assert.equal(new Set(c.list.map(x => x.name)).size, c.list.length); for (const x of c.list) assert.ok(x.about.length > 40 && x.find, x.name); for (const [n, u] of c.sources) { assert.ok(n); assert.match(u, /^https:\/\//); } }
+});

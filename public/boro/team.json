@@ -262,5 +262,26 @@
     "Football League World"
    ]
   ]
+ },
+ "chants": {
+  "checked": "2027-01-01",
+  "list": [
+   {"name": "Pigbag", "about": "More a tune than a song, and the sound of the Riverside. It was a favourite in the ground’s early days, then came back as the run-out music in 2014–15, in place of “The Power Game”.", "tune": "“Reach Up (Papa’s Got a Brand New Pigbag)” by Perfecto Allstarz, a 1995 dance version of a 1981 hit", "find": "Perfecto Allstarz Reach Up Pigbag Middlesbrough Riverside"},
+   {"name": "You Are My Boro", "about": "The sentimental one, about sticking by the club through the bad times as well as the good.", "tune": "“You Are My Sunshine”", "find": "You Are My Boro chant Middlesbrough fans"},
+   {"name": "EIO", "about": "Not so much a song as a goal celebration: bouncing, punching the air and chanting together. It took off in 1986, as the club came back from liquidation with Bruce Rioch’s young team. It may be a shortened version of an older chant for Eric McMordie.", "find": "Middlesbrough EIO celebration Boro fans"},
+   {"name": "We’re Just a Small Town in Europe", "about": "A joke about Boro’s size, next to the big clubs they were facing. It began on the first European run, in 2004–05.", "find": "Small town in Europe Middlesbrough fans chant"},
+   {"name": "We’re Middlesbrough", "about": "A newer one that tells everybody who we are, with the “o” held as long as you can manage.", "find": "We're Middlesbrough chant Boro fans"},
+   {"name": "The Finest Team", "about": "One for the good days, usually when Boro are winning.", "find": "The Finest Team Middlesbrough chant"},
+   {"name": "Who’s That Team We Call the Boro?", "about": "Fans ask the question, then answer it themselves. Some versions include swearing.", "find": "Who's that team we call the Boro chant"},
+   {"name": "Come on Boro", "about": "Short and simple. You will hear it most when Boro win a corner.", "find": "Come on Boro chant Riverside"}
+  ],
+  "sources": [
+   ["Teesside Live on Pigbag", "https://www.gazettelive.co.uk/sport/football/football-news/pigbag-play-wembley-mark-page-9304412"],
+   ["Teesside Live on EIO", "https://www.gazettelive.co.uk/sport/football/football-news/history-eio-boros-celebratory-vowels-12786909"],
+   ["Wikipedia", "https://en.wikipedia.org/wiki/Papa%27s_Got_a_Brand_New_Pigbag"],
+   ["Groundhopper Guides", "https://groundhopperguides.com/club/middlesbrough/"],
+   ["Fantastic News of Middlesbrough", "https://fantasticnewsofmiddlesbrough.wordpress.com/2021/06/28/its-official-its-the-top-20-mfc-chants-of-all-time/"],
+   ["FanChants", "https://www.fanchants.com/football-team/middlesbrough/"]
+  ]
  }
 }
