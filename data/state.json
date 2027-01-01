@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T14:10:14.146Z",
+ "updated": "2027-01-01T15:10:17.414Z",
  "reports": [
   {
    "title": "Premier League transfer news: What every club plans to do in 2027 January window",
@@ -8361,6 +8361,18 @@
    "opinion": false,
    "players": [],
    "ai": 1
+  },
+  {
+   "title": "Alex Crook shares 'catastrophic' take on Leeds favourite in prediction for 2027",
+   "url": "https://motleedsnews.com/match/alex-crook-shares-catastrophic-take-on-leeds-favourite-james-trafford-in-2027-prediction",
+   "source": "MOT Leeds News",
+   "date": "2027-01-01T14:45:00.000Z",
+   "category": "Players",
+   "origin": "talkSPORT",
+   "kind": "opinion",
+   "opinion": true,
+   "players": [],
+   "ai": 1
   }
  ],
  "players": {
@@ -9447,6 +9459,10 @@
   "air dcl": {
    "at": 1798742418704,
    "id": null
+  },
+  "loaning gray": {
+   "at": 1798816217414,
+   "id": null
   }
  },
  "sources": [
@@ -9459,7 +9475,7 @@
    "auto": true,
    "status": "ok",
    "count": 3,
-   "lastOk": "2027-01-01T14:10:14.146Z",
+   "lastOk": "2027-01-01T15:10:17.414Z",
    "rating": 1,
    "change": 0,
    "judged": 0,
@@ -9474,7 +9490,7 @@
    "auto": true,
    "status": "ok",
    "count": 19,
-   "lastOk": "2027-01-01T14:10:14.146Z",
+   "lastOk": "2027-01-01T15:10:17.414Z",
    "rating": 0.85,
    "change": 0,
    "judged": 0,
@@ -9489,7 +9505,7 @@
    "auto": true,
    "status": "ok",
    "count": 15,
-   "lastOk": "2027-01-01T14:10:14.146Z",
+   "lastOk": "2027-01-01T15:10:17.414Z",
    "rating": 0.75,
    "change": 0,
    "judged": 0,
@@ -9504,7 +9520,7 @@
    "auto": true,
    "status": "ok",
    "count": 10,
-   "lastOk": "2027-01-01T14:10:14.146Z",
+   "lastOk": "2027-01-01T15:10:17.414Z",
    "rating": 0.5,
    "change": 0,
    "judged": 0,
@@ -9518,8 +9534,8 @@
    "reliability": 0.3,
    "auto": true,
    "status": "ok",
-   "count": 79,
-   "lastOk": "2027-01-01T14:10:14.146Z",
+   "count": 81,
+   "lastOk": "2027-01-01T15:10:17.414Z",
    "rating": 0.2571428571428571,
    "change": -4,
    "judged": 0,
@@ -9536,8 +9552,8 @@
    "reliability": 0.35,
    "auto": true,
    "status": "ok",
-   "count": 200,
-   "lastOk": "2027-01-01T14:10:14.146Z",
+   "count": 199,
+   "lastOk": "2027-01-01T15:10:17.414Z",
    "rating": 0.35,
    "change": 0,
    "judged": 0,
@@ -9552,7 +9568,7 @@
    "auto": true,
    "status": "ok",
    "count": 20,
-   "lastOk": "2027-01-01T14:10:14.146Z",
+   "lastOk": "2027-01-01T15:10:17.414Z",
    "rating": 0.9,
    "change": 0,
    "judged": 0,
@@ -9566,8 +9582,8 @@
    "reliability": 0.88,
    "auto": true,
    "status": "ok",
-   "count": 4,
-   "lastOk": "2027-01-01T14:10:14.146Z",
+   "count": 3,
+   "lastOk": "2027-01-01T15:10:17.414Z",
    "rating": 0.88,
    "change": 0,
    "judged": 0,
@@ -9582,7 +9598,7 @@
    "auto": true,
    "status": "ok",
    "count": 20,
-   "lastOk": "2027-01-01T14:10:14.146Z",
+   "lastOk": "2027-01-01T15:10:17.414Z",
    "rating": 0.85,
    "change": 0,
    "judged": 0,
@@ -9597,7 +9613,7 @@
    "auto": true,
    "status": "ok",
    "count": 25,
-   "lastOk": "2027-01-01T14:10:14.146Z",
+   "lastOk": "2027-01-01T15:10:17.414Z",
    "rating": 0.6,
    "change": 0,
    "judged": 0,
@@ -9612,7 +9628,7 @@
    "auto": true,
    "status": "ok",
    "count": 100,
-   "lastOk": "2027-01-01T14:10:14.146Z",
+   "lastOk": "2027-01-01T15:10:17.414Z",
    "rating": 0.9,
    "change": 0,
    "judged": 0,
@@ -9627,7 +9643,7 @@
    "auto": true,
    "status": "ok",
    "count": 0,
-   "lastOk": "2027-01-01T14:10:14.146Z",
+   "lastOk": "2027-01-01T15:10:17.414Z",
    "rating": 0.85,
    "change": 0,
    "judged": 0,
@@ -9642,7 +9658,7 @@
    "auto": true,
    "status": "ok",
    "count": 25,
-   "lastOk": "2027-01-01T14:10:14.146Z",
+   "lastOk": "2027-01-01T15:10:17.414Z",
    "rating": 0.9,
    "change": 0,
    "judged": 0,
@@ -9657,7 +9673,7 @@
    "auto": true,
    "status": "ok",
    "count": 10,
-   "lastOk": "2027-01-01T14:10:14.146Z",
+   "lastOk": "2027-01-01T15:10:17.414Z",
    "rating": 0.7,
    "change": 0,
    "judged": 0,
@@ -9672,7 +9688,7 @@
    "auto": true,
    "status": "ok",
    "count": 10,
-   "lastOk": "2027-01-01T14:10:14.146Z",
+   "lastOk": "2027-01-01T15:10:17.414Z",
    "rating": 0.8,
    "change": 0,
    "judged": 0,
@@ -9687,7 +9703,7 @@
    "auto": true,
    "status": "ok",
    "count": 100,
-   "lastOk": "2027-01-01T14:10:14.146Z",
+   "lastOk": "2027-01-01T15:10:17.414Z",
    "rating": 0.55,
    "change": 0,
    "judged": 0,
@@ -9702,7 +9718,7 @@
    "auto": true,
    "status": "ok",
    "count": 50,
-   "lastOk": "2027-01-01T14:10:14.146Z",
+   "lastOk": "2027-01-01T15:10:17.414Z",
    "rating": 0.6,
    "change": 0,
    "judged": 0,
@@ -9717,7 +9733,7 @@
    "auto": true,
    "status": "ok",
    "count": 4,
-   "lastOk": "2027-01-01T14:10:14.146Z",
+   "lastOk": "2027-01-01T15:10:17.414Z",
    "rating": 0.75,
    "change": 0,
    "judged": 0,
@@ -11649,7 +11665,7 @@
     "tbc": false
    }
   ],
-  "fixturesAt": 1798812614146,
+  "fixturesAt": 1798816217414,
   "lastMatch": 1798579942783,
   "next": "2027-01-01T20:00:00.000ZEverton",
   "squad": [
@@ -12970,7 +12986,7 @@
    "19": "down",
    "20": "down"
   },
-  "at": 1798812614146,
+  "at": 1798816217414,
   "fixtures": [
    {
     "week": 1,
@@ -15755,7 +15771,7 @@
     "date": "2027-01-03T16:30:00.000Z"
    }
   },
-  "oddsAt": 1798812614146,
+  "oddsAt": 1798816217414,
   "played": {
    "ARS_COV": "2026-08-21T19:00:00.000Z",
    "HUL_MUN": "2026-08-22T11:30:00.000Z",
@@ -17678,7 +17694,7 @@
     "r": "L"
    }
   ],
-  "at": 1798812614146
+  "at": 1798816217414
  },
  "rivalsFixed": true,
  "verdicts": [],
@@ -17763,7 +17779,7 @@
   "var": "John Brooks",
   "by": "Premier League",
   "url": "https://www.premierleague.com/en/news/4803819/premier-league-referee-appointments-matchweek-19-officials",
-  "at": 1798792817025
+  "at": 1798816217414
  },
  "roundupsFixed": true,
  "instagram": {
@@ -18132,7 +18148,7 @@
     "tried": {
      "sky": 1798579942783,
      "nbc": 1798584139471,
-     "them": 1798803866135
+     "them": 1798816217414
     },
     "bbc": "https://www.bbc.co.uk/sport/football/videos/ck879wwwl4gpo"
    }
@@ -18623,6 +18639,6 @@
    "Ipswich": "UCjNwxJec96lMWgCXjEDhXgQ",
    "Hull": "UC8MRV5E-Bi5qWomGjOF0ZQg"
   },
-  "at": 1798812614146
+  "at": 1798816217414
  }
 }

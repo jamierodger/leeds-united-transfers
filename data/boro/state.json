@@ -3519,7 +3519,7 @@
     "r": "L"
    }
   ],
-  "at": 1798812629550
+  "at": 1798816229918
  },
  "detailsAt": 1798767279132,
  "details": 2,
@@ -4738,6 +4738,10 @@
    "WOL_SWA": [
     2,
     2
+   ],
+   "MIL_WOL": [
+    2,
+    0
    ]
   },
   "adjust": {
@@ -4756,7 +4760,7 @@
    "23": "down",
    "24": "down"
   },
-  "at": 1798812629550,
+  "at": 1798816229918,
   "played": {
    "WOL_BLB": "2026-08-14T19:00:00.000Z",
    "BOL_PNE": "2026-08-15T11:30:00.000Z",
@@ -9505,7 +9509,7 @@
     "date": "2027-01-01T17:30:00.000Z"
    }
   },
-  "oddsAt": 1798812629550,
+  "oddsAt": 1798816229918,
   "past": {
    "v": 2,
    "done": [
@@ -11019,7 +11023,7 @@
     }
    ]
   },
-  "wikiHad": 271
+  "wikiHad": 272
  },
  "matchday": {
   "read": {
@@ -11257,11 +11261,11 @@
   },
   "rules": 12,
   "last": {
-   "opponent": "Bolton Wanderers",
+   "opponent": "Preston North End",
    "home": true,
    "venue": "Riverside Stadium",
    "comp": "Championship",
-   "date": "2026-12-29T19:45:00.000Z",
+   "date": "2027-01-01T15:00:00.000Z",
    "tbc": false
   },
   "fixtures": [
@@ -11450,7 +11454,7 @@
     "tbc": true
    }
   ],
-  "fixturesAt": 1798812629550,
+  "fixturesAt": 1798816229918,
   "lastMatch": null,
   "next": "2027-01-01T15:00:00.000ZPreston North End",
   "squad": [
@@ -12062,11 +12066,196 @@
     }
    },
    "2027-01-01-preston-north-end": {
-    "tries": 0
+    "at": 1798816229918,
+    "final": false,
+    "date": "2027-01-01T15:00:00.000Z",
+    "by": [
+     "Sky Sports"
+    ],
+    "us": {
+     "xi": [
+      {
+       "name": "Radek Vítek",
+       "no": 1
+      },
+      {
+       "name": "Sam Byram",
+       "no": 3
+      },
+      {
+       "name": "Neto Borges",
+       "no": 30
+      },
+      {
+       "name": "Aidan Morris",
+       "no": 10
+      },
+      {
+       "name": "Ashley Phillips",
+       "no": 4
+      },
+      {
+       "name": "Adilson Malanda",
+       "no": 29
+      },
+      {
+       "name": "Amario Cozier-Duberry",
+       "no": 11
+      },
+      {
+       "name": "Sebastian Berhalter",
+       "no": 6
+      },
+      {
+       "name": "Tommy Conway",
+       "no": 9
+      },
+      {
+       "name": "Riley McGree",
+       "no": 8
+      },
+      {
+       "name": "Max Arfsten",
+       "no": 17
+      }
+     ],
+     "subs": [
+      {
+       "name": "Callum Brittain",
+       "no": 2
+      },
+      {
+       "name": "Alfie Jones",
+       "no": 5
+      },
+      {
+       "name": "Luke Ayling",
+       "no": 12
+      },
+      {
+       "name": "Jeremy Sarmiento",
+       "no": 16
+      },
+      {
+       "name": "Leo Castledine",
+       "no": 19
+      },
+      {
+       "name": "Kyle Joseph",
+       "no": 22
+      },
+      {
+       "name": "Sol Brynn",
+       "no": 31
+      },
+      {
+       "name": "Cruz Ibeh",
+       "no": 44
+      },
+      {
+       "name": "Josh Dede",
+       "no": 49
+      }
+     ]
+    },
+    "them": {
+     "xi": [
+      {
+       "name": "Lee Nicholls",
+       "no": 21
+      },
+      {
+       "name": "Stanley Mills",
+       "no": 17
+      },
+      {
+       "name": "Thierry Small",
+       "no": 11
+      },
+      {
+       "name": "Odeluga Offiah",
+       "no": 24
+      },
+      {
+       "name": "Lewis Gibson",
+       "no": 19
+      },
+      {
+       "name": "Ed Nolan",
+       "no": 32
+      },
+      {
+       "name": "Jordan Thompson",
+       "no": 15
+      },
+      {
+       "name": "Greg Docherty",
+       "no": 5
+      },
+      {
+       "name": "Jusef Erabi",
+       "no": 9
+      },
+      {
+       "name": "Andrew Moran",
+       "no": 23
+      },
+      {
+       "name": "Alfie Devine",
+       "no": 7
+      }
+     ],
+     "subs": [
+      {
+       "name": "Daniel Iversen",
+       "no": 1
+      },
+      {
+       "name": "Ali McCann",
+       "no": 8
+      },
+      {
+       "name": "Caleb Wiley",
+       "no": 12
+      },
+      {
+       "name": "Jordan Storey",
+       "no": 14
+      },
+      {
+       "name": "Léo Leroy",
+       "no": 27
+      },
+      {
+       "name": "Clayton Lescott",
+       "no": 29
+      },
+      {
+       "name": "George Gryba",
+       "no": 30
+      },
+      {
+       "name": "Isaac Irwin",
+       "no": 35
+      },
+      {
+       "name": "Cathal O'Sullivan",
+       "no": 39
+      }
+     ]
+    }
    }
   },
   "pages": {},
   "before": [
+   {
+    "opponent": "Preston North End",
+    "home": true,
+    "venue": "Riverside Stadium",
+    "comp": "Championship",
+    "date": "2027-01-01T15:00:00.000Z",
+    "tbc": false
+   },
    {
     "opponent": "Bolton Wanderers",
     "home": true,
@@ -12081,14 +12270,6 @@
     "venue": "",
     "comp": "Championship",
     "date": "2026-12-26T12:30:00.000Z",
-    "tbc": false
-   },
-   {
-    "opponent": "Portsmouth",
-    "home": true,
-    "venue": "Riverside Stadium",
-    "comp": "Championship",
-    "date": "2026-12-19T15:00:00.000Z",
     "tbc": false
    }
   ]
@@ -12182,7 +12363,7 @@
    "auto": true,
    "status": "ok",
    "count": 24,
-   "lastOk": "2027-01-01T14:10:29.550Z",
+   "lastOk": "2027-01-01T15:10:29.918Z",
    "rating": 0.9,
    "change": 0,
    "judged": 0,
@@ -12197,7 +12378,7 @@
    "auto": true,
    "status": "ok",
    "count": 50,
-   "lastOk": "2027-01-01T14:10:29.550Z",
+   "lastOk": "2027-01-01T15:10:29.918Z",
    "rating": 0.8,
    "change": 0,
    "judged": 0,
@@ -12212,7 +12393,7 @@
    "auto": true,
    "status": "ok",
    "count": 20,
-   "lastOk": "2027-01-01T14:10:29.550Z",
+   "lastOk": "2027-01-01T15:10:29.918Z",
    "rating": 0.85,
    "change": 0,
    "judged": 0,
@@ -12227,7 +12408,7 @@
    "auto": true,
    "status": "ok",
    "count": 10,
-   "lastOk": "2027-01-01T14:10:29.550Z",
+   "lastOk": "2027-01-01T15:10:29.918Z",
    "rating": 0.5,
    "change": 0,
    "judged": 0,
@@ -12241,8 +12422,8 @@
    "reliability": 0.35,
    "auto": true,
    "status": "ok",
-   "count": 200,
-   "lastOk": "2027-01-01T14:10:29.550Z",
+   "count": 199,
+   "lastOk": "2027-01-01T15:10:29.918Z",
    "rating": 0.35,
    "change": 0,
    "judged": 0,
@@ -12257,7 +12438,7 @@
    "auto": true,
    "status": "ok",
    "count": 50,
-   "lastOk": "2027-01-01T14:10:29.550Z",
+   "lastOk": "2027-01-01T15:10:29.918Z",
    "rating": 0.6,
    "change": 0,
    "judged": 0,
@@ -12272,7 +12453,7 @@
    "auto": true,
    "status": "ok",
    "count": 100,
-   "lastOk": "2027-01-01T14:10:29.550Z",
+   "lastOk": "2027-01-01T15:10:29.918Z",
    "rating": 0.55,
    "change": 0,
    "judged": 0,
@@ -12287,7 +12468,7 @@
    "auto": true,
    "status": "ok",
    "count": 21,
-   "lastOk": "2027-01-01T14:10:29.550Z",
+   "lastOk": "2027-01-01T15:10:29.918Z",
    "rating": 0.9,
    "change": 0,
    "judged": 0,
@@ -12302,7 +12483,7 @@
    "auto": true,
    "status": "ok",
    "count": 10,
-   "lastOk": "2027-01-01T14:10:29.550Z",
+   "lastOk": "2027-01-01T15:10:29.918Z",
    "rating": 0.8,
    "change": 0,
    "judged": 0,
@@ -12317,7 +12498,7 @@
    "auto": true,
    "status": "ok",
    "count": 0,
-   "lastOk": "2027-01-01T14:10:29.550Z",
+   "lastOk": "2027-01-01T15:10:29.918Z",
    "rating": 0.75,
    "change": 0,
    "judged": 0,
@@ -12332,7 +12513,7 @@
    "auto": true,
    "status": "ok",
    "count": 25,
-   "lastOk": "2027-01-01T14:10:29.550Z",
+   "lastOk": "2027-01-01T15:10:29.918Z",
    "rating": 0.8,
    "change": 0,
    "judged": 0,
@@ -12347,7 +12528,7 @@
    "auto": true,
    "status": "ok",
    "count": 10,
-   "lastOk": "2027-01-01T14:10:29.550Z",
+   "lastOk": "2027-01-01T15:10:29.918Z",
    "rating": 0.45,
    "change": 0,
    "judged": 0,
@@ -12362,7 +12543,7 @@
    "auto": true,
    "status": "ok",
    "count": 10,
-   "lastOk": "2027-01-01T14:10:29.550Z",
+   "lastOk": "2027-01-01T15:10:29.918Z",
    "rating": 0.4,
    "change": 0,
    "judged": 0,
@@ -12377,7 +12558,7 @@
    "auto": true,
    "status": "ok",
    "count": 0,
-   "lastOk": "2027-01-01T14:10:29.550Z",
+   "lastOk": "2027-01-01T15:10:29.918Z",
    "rating": 0.65,
    "change": 0,
    "judged": 0,
@@ -12392,7 +12573,7 @@
    "auto": true,
    "status": "ok",
    "count": 10,
-   "lastOk": "2027-01-01T14:10:29.550Z",
+   "lastOk": "2027-01-01T15:10:29.918Z",
    "rating": 0.35,
    "change": 0,
    "judged": 0,
@@ -12470,7 +12651,7 @@
    "right": 0
   }
  ],
- "updated": "2027-01-01T14:10:29.550Z",
+ "updated": "2027-01-01T15:10:29.918Z",
  "rivalsFixed": true,
  "lessons": [
   {
