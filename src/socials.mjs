@@ -3,7 +3,7 @@ import { config } from './club.mjs';
 import { UA } from './feeds.mjs';
 import { norm } from './extract.mjs';
 const DAY = 864e5, OK = /^[a-z0-9_.]{1,30}$/i, VERIFIED = 'Q28378282';
-const checked = new Map(Object.entries(config('instagram.json').players).map(([n, h]) => [norm(n), h]));
+const list = config('instagram.json'), checked = new Map([...Object.entries(list.players), ...Object.entries(list.named || {}).map(([n, [h]]) => [n, h])].map(([n, h]) => [norm(n), h]));
 // One name, or nothing if it is unclear. Old accounts have an end date or a lower rank.
 export function handle(claims = {}) {
   const live = (claims.P2003 || []).filter(c => c.rank !== 'deprecated' && !c.qualifiers?.P582 && OK.test(c.mainsnak?.datavalue?.value || ''));

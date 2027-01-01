@@ -1,5 +1,6 @@
 import test from 'node:test'; import assert from 'node:assert/strict'; import { DatabaseSync } from 'node:sqlite';
 import { createECDH, createDecipheriv, hkdfSync, randomBytes, createPublicKey, verify } from 'node:crypto';
+import boro from '../clubs/boro.js';
 import { Alerts, alerts, bundle, events, pushHost, quiet } from '../worker/alerts.js';
 const noon = Date.parse('2026-12-26T12:00:00Z');
 const data = (o = {}) => ({ players: [], season: { deals: [] }, matchday: { next: { id: '2026-12-29-hull-city', opponent: 'Hull City', home: true, date: '2026-12-29T19:30:00Z', tv: ['Sky Sports+'] }, leeds: { players: [] } }, ...o });
@@ -38,11 +39,34 @@ test('alerts: sent once, to the right devices, and readable only by them', async
   got = []; assert.deepEqual(await box.check(data({ players: [link('old', 70)] }), noon), { alerts: 0, queued: 0 }); // already in the app when alerts began
   const two = data({ players: [link('old', 70), link('new', 80)] }), night = Date.parse('2026-12-26T23:00:00Z'), morning = Date.parse('2026-12-27T08:00:00Z');
   assert.equal((await box.check(two, night)).queued, 0); assert.equal((await box.check(two, morning)).queued, 1); assert.equal((await box.check(two, morning)).queued, 0);
-  await box.send(post, morning); assert.equal(got.length, 1); assert.deepEqual(open(a, got[0][1].body), { title: 'new: strong link to Leeds', body: 'From Celtic. Credibility 80 out of 100', url: '#player-new' }); assert.throws(() => open(b, got[0][1].body));
+  await box.send(post, morning); assert.equal(got.length, 1); assert.deepEqual(open(a, got[0][1].body), { title: 'new: strong link to Leeds', body: 'From Celtic. Credibility 80 out of 100', url: '#player-new', team: 'leeds' }); assert.throws(() => open(b, got[0][1].body));
 });
 test('alerts: retries a busy service, forgets a device that has gone', async () => {
   const { box } = make(), a = phone('a'); await join(box, a, ['links']); let n = 0; const now = Date.now(), count = t => box.one('SELECT COUNT(*) AS n FROM ' + t).n;
   await box.send(async () => { n++; return new Response('', { status: 503 }); }, now); assert.equal(count('queue'), 1);
   await box.send(async () => { n++; return new Response('', { status: 410 }); }, now); assert.equal(n, 2); assert.equal(count('devices'), 0); assert.equal(count('queue'), 0);
   await join(box, a, ['links']); await join(box, a, []); assert.equal(count('devices'), 0); assert.equal(count('queue'), 0);
+});
+const joinB = (box, p, types) => box.fetch(new Request('https://alerts.local/device', { method: 'POST', body: JSON.stringify({ ...p.sub, types, club: 'boro', ip: '1.1.1.1' }) }));
+test('alerts: each club has its own fans, and one phone can follow both', async () => {
+  const { box } = make(), l = phone('leeds'), b = phone('boro'), two = phone('two'), count = t => box.one('SELECT COUNT(*) AS n FROM ' + t).n;
+  await join(box, l, ['links']); await joinB(box, b, ['links']); await join(box, two, ['links']); await joinB(box, two, ['links']); assert.equal(count('devices'), 2); assert.equal(count('fans'), 2);
+  const got = [], post = async (u, o) => { got.push([u, o]); return new Response(null, { status: 201 }); }, D = (...p) => data({ players: p, matchday: { next: null, boro: { players: [] }, leeds: { players: [] } } }); await box.send(post, Date.now());
+  assert.deepEqual(got.filter(g => g[0] === two.endpoint).map(g => open(two, g[1].body).title).sort(), ['Alerts are on', 'Boro alerts are on']); got.length = 0;
+  // Each club starts quietly, whichever is checked first, and the same player can be news for both.
+  assert.equal((await box.check(D(link('old', 70)), noon)).alerts, 0); assert.equal((await box.check(D(link('old', 70)), noon, boro)).alerts, 0);
+  assert.equal((await box.check(D(link('old', 70), link('new', 80)), noon, boro)).queued, 2); assert.equal((await box.check(D(link('old', 70), link('new', 80)), noon, boro)).queued, 0); await box.send(post, noon);
+  assert.deepEqual(got.map(g => g[0]).sort(), [b.endpoint, two.endpoint].sort()); assert.deepEqual(open(b, got.find(g => g[0] === b.endpoint)[1].body), { title: 'new: strong link to Boro', body: 'From Celtic. Credibility 80 out of 100', url: '#player-new', team: 'boro' }); got.length = 0;
+  assert.equal((await box.check(D(link('old', 70), link('new', 80)), noon)).queued, 2);
+  assert.equal((await box.check(D(link('old', 70), link('new', 80), link('c', 80), link('d', 80)), noon, boro)).queued, 2); await box.send(post, noon); assert.ok(got.some(g => g[0] === b.endpoint && open(b, g[1].body).title === 'Boro: 2 strong transfer links'));
+  // Turning one team off leaves the other on.
+  await joinB(box, two, []); assert.equal(count('devices'), 2); assert.equal(count('fans'), 1); await join(box, two, []); assert.equal(count('devices'), 1);
+  const env = { ALERTS: { idFromName: x => x, get: id => ({ fetch: async (u, o) => Response.json({ id, club: JSON.parse(o.body).club }) }) } }, go = club => alerts(new Request('https://t.co/alerts/device', { method: 'POST', body: JSON.stringify({ ...b.sub, types: ['deals'] }) }), env, club).then(r => r.json());
+  assert.deepEqual(await go(undefined), { id: 'all', club: 'leeds' }); assert.deepEqual(await go(boro), { id: 'all', club: 'boro' });
+});
+test('alerts: one club\u2019s news failing does not stop the other, and the phone count covers both', async () => {
+  const { box } = make(), b = phone('b'); await joinB(box, b, ['links']); await join(box, b, ['links']); let down = 'boro/data.json';
+  box.env = { ASSETS: { fetch: async u => { if (String(u).endsWith(down)) throw new Error('gone'); return Response.json(data()); } } };
+  assert.equal((await box.fetch(new Request('https://alerts.local/check', { method: 'POST' }))).status, 200); down = 'data.json'; await assert.rejects(box.fetch(new Request('https://alerts.local/check', { method: 'POST' })));
+  assert.equal((await (await box.owner('who', { hash: 'x' })).json()).phones, 1);
 });

@@ -49,7 +49,7 @@ export default {
     const at = clubFrom(req);
     if (at.path.startsWith('/votes/')) return vote(at.req, env, Date.now(), at.club).catch(e => { console.log('Votes: ' + e.message); return Response.json({ error: 'Voting is not working right now' }, { status: 503 }); });
     if (at.path.startsWith('/league/')) return league(at.req, env, Date.now(), at.club).catch(e => { console.log('League: ' + e.message); return Response.json({ error: 'The league is not working right now' }, { status: 503 }); });
-    if (path.startsWith('/alerts/')) return alerts(req, env).catch(e => { console.log('Alerts: ' + e.message); return Response.json({ error: 'Alerts are not working right now' }, { status: 503 }); });
+    if (at.path.startsWith('/alerts/')) return alerts(at.req, env, at.club).catch(e => { console.log('Alerts: ' + e.message); return Response.json({ error: 'Alerts are not working right now' }, { status: 503 }); });
     if (path.startsWith('/feedback/')) return feedback(req, env).catch(e => { console.log('Feedback: ' + e.message); return Response.json({ error: 'Feedback is not working right now' }, { status: 503 }); });
     if (path.startsWith('/owner/')) return owner(req, env).catch(e => { console.log('Owner: ' + e.message); return Response.json({ error: 'The owner page is not working right now' }, { status: 503 }); });
     if (path === '/ai/lessons' && req.method === 'GET') return lessons(env).then(l => Response.json(l, { headers: { 'cache-control': 'public, max-age=60' } })).catch(e => { console.log('Lessons: ' + e.message); return Response.json({ error: 'Not available' }, { status: 503 }); });

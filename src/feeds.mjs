@@ -72,7 +72,7 @@ export async function readFeed(src, f = fetch, { seen = new Set(), now = Date.no
   const res = await get(src.feed, f); paid(res);
   if (!res.ok) throw new Error(`Site answered ${res.status}`);
   const text = await res.text();
-  const items = src.type === 'sitemap' ? await readSitemap(text, f, seen, now) : parseFeed(text); for (const i of items) i.ai = ai; return items;
+  const items = src.type === 'sitemap' ? await readSitemap(text, f, seen, now, src.paths) : src.type === 'list' ? await readList(text, f, seen, src) : parseFeed(text); for (const i of items) i.ai = ai; return items;
 }
 
 const TITLE_END = rx('i')`\s*[|–-]\s*${club.titleEnd}\s*$`;
@@ -85,18 +85,28 @@ export function parseArticle(html, url) {
   const date = new Date(meta(html, 'article:published_time') || html.match(/\\?"datePublished\\?"\s*:\s*\\?"([^"\\]+)/)?.[1] || printed(html) || NaN);
   return { title, url, date, desc: meta(html, 'og:description') || meta(html, 'description'), body: '', tags: [] };
 }
-export async function readSitemap(xml, f, seen, now) {
+export async function readSitemap(xml, f, seen, now, paths = '/en/news/[^/]+/?$') {
   if (!/<urlset[\s>]/i.test(xml)) throw new Error('Not a sitemap');
+  const fits = new RegExp(paths), twice = new Set();
   const list = [...xml.matchAll(/<url>([\s\S]*?)<\/url>/gi)].map(([, x]) => ({ url: safeUrl(clean(tag(x, 'loc'))), mod: new Date(clean(tag(x, 'lastmod'))) }))
-    .filter(x => x.url && /\/en\/news\/[^/]+\/?$/.test(x.url) && now - x.mod < 14 * 864e5 && !seen.has(x.url)).sort((a, b) => b.mod - a.mod).slice(0, 20);
+    .filter(x => x.url && fits.test(x.url) && !twice.has(x.url) && twice.add(x.url) && now - x.mod < 14 * 864e5 && !seen.has(x.url)).sort((a, b) => b.mod - a.mod).slice(0, 20);
   const out = []; let failed = 0;
   for (const x of list) {
     const r = await get(x.url, f).catch(() => null); if (!r?.ok) { failed++; continue; }
     const a = parseArticle(await r.text(), x.url); if (!a.title) { failed++; continue; }
-    if (isNaN(a.date)) a.date = x.mod; // the page gave no publish date, so use when it last changed
+    if (isNaN(a.date)) a.date = now - x.mod < 864e5 && x.mod.toISOString().endsWith('T00:00:00.000Z') ? new Date(now) : x.mod; // no publish date on the page, so use when it last changed. Some sites give only the day
     out.push(a);
   }
   if (list.length && failed === list.length) throw new Error('Articles could not be read');
+  return out;
+}
+
+// For a site whose news page lists its stories but has no feed: read each new story's headline and date. paths says which links are stories.
+export async function readList(html, f, seen, src) {
+  const all = [...new Set([...html.matchAll(new RegExp(src.paths, 'g'))].map(m => new URL(m[0], src.feed).href))]; if (!all.length) throw new Error('No stories found on the page');
+  const out = [], list = all.filter(u => !seen.has(u)).slice(0, 10); let failed = 0;
+  for (const u of list) { const r = await get(u, f, PAGE).catch(() => null), a = r?.ok && parseArticle(await r.text(), u); if (a?.title && !isNaN(a.date)) out.push(a); else failed++; }
+  if (list.length && failed === list.length) throw new Error('Stories could not be read');
   return out;
 }
 
