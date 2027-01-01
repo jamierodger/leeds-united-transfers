@@ -6,9 +6,9 @@ import { readPage, clean } from './feeds.mjs';
 import { norm } from './extract.mjs';
 import { articleOf } from './matchday.mjs';
 import { matchId, ukDay } from './details.mjs';
-import { known, skyMatch } from './teams.mjs';
+import { known, skyMatch, fullTime } from './teams.mjs';
 import { club, ownFile } from './club.mjs';
-const MIN = 6e4, DAY = 864e5, OVER = 105 * MIN, SKY = 'https://www.skysports.com';
+const DAY = 864e5, SKY = 'https://www.skysports.com';
 
 // ---- Score, scorers and stats
 // The page is read as lines of text, in order, so a change of design does not matter as long as the words stay.
@@ -32,32 +32,33 @@ export function parseStats(html) {
   const crowd = h.join(' ').match(/Attendance[:\s]*(?:Attendance)?[:\s]*(\d{1,3}(?:,\d{3})+)/)?.[1];
   // Scorers are only used when they add up to the score.
   const right = score.length === 2 && goals.every((g, i) => g.reduce((n, p) => n + p.at.length, 0) === score[i]);
-  return { score: score.length === 2 ? score : null, goals: right ? goals : null, stats, done: /\b(?:FT|AET|Full Time)\b/.test(h.slice(0, 40).join(' ')), ...(crowd && { crowd }) };
+  return { score: score.length === 2 ? score : null, goals: right ? goals : null, stats, ...(crowd && { crowd }) };
 }
 
 // ---- What people said
 const SAID = '(?:said|says|told|added|adds|admitted|admits|explained|insisted|insists|claimed|reflected|continued|joked|wrote|revealed|reckons|believes)';
-const PERSON = "(\\p{Lu}[\\p{L}'’-]+(?: \\p{Lu}[\\p{L}'’-]+){0,2})", BEFORE = new RegExp(`${PERSON} (?:also |has |later )?${SAID}\\b`, 'gu'), AFTER = new RegExp(`\\b${SAID} (?:the )?(?:[\\p{Ll}-]+ ){0,3}${PERSON}`, 'gu'), HE = new RegExp(`\\b(?:he|the [\\p{Ll}-]+(?: [\\p{Ll}-]+)?) (?:also |then )?${SAID}\\b`, 'iu');
+const PERSON = "(\\p{Lu}[\\p{L}'’-]+(?: \\p{Lu}[\\p{L}'’-]+){0,2})", BEFORE = new RegExp(`${PERSON} (?:also |has |later )?${SAID}\\b`, 'gu'), AFTER = new RegExp(`\\b${SAID} (?:the )?(?:[\\p{Ll}-]+ ){0,3}${PERSON}`, 'gu'), INTRO = new RegExp(`${PERSON}(?: (?:to|on|speaking|talking)\\b[^:]{2,60})?:\\s*(?:“”|$)`, 'gu'), HE = new RegExp(`\\b(?:he|the [\\p{Ll}-]+(?: [\\p{Ll}-]+)?) (?:also |then )?${SAID}\\b`, 'iu');
 const NOBODY = /^(?:He|She|They|It|We|I|The|And|But|When|After|Speaking|Sky|BBC|TNT|Amazon|Premier|Championship|Post|Yorkshire|Teesside|Asked|Football|MOT|League|City|United|Town)\b/;
-const quotesIn = p => [...p.matchAll(/[“"]([^“”"]{20,900})(?:[”"]|$)/g)].map(m => m[1].trim()), bare = p => p.replace(/[“"][^“”"]*(?:[”"]|$)/g, ' “” ');
+// Speech opens after a space and closes before one, so the writer's words between two quotes are never taken for speech.
+const QUOTE = /(^|[\s(:])["“](?=\S)([^"“”]{1,900}?)(?:["”](?=[\s.,;:)\]–-]|$)|$)/g, quotesIn = p => [...p.matchAll(QUOTE)].map(m => m[2].trim()).filter(x => x.length > 20), bare = p => p.replace(QUOTE, '$1“” ');
 const words = s => s.split(/\s+/).filter(Boolean).length;
 const SPARK = /\b(?:proud|best|brilliant|special|dream|outstanding|fantastic|unbelievable|incredible|perfect|dominant|disappoint\w*|embarrass\w*|unacceptable|deserve\w*|record|history|magnificent|excellent|amazing|love[ds]?|never|world-class|exceptional|sensational|class|worst|angry|frustrat\w*|character|pleased|happy|sorry|apologi[sz]e\w*|goals?|supporters|fans)\b/gi;
 const DULL = /\b(?:transfer window|january|contract|agent|injur\w*|scan|hamstring|next (?:game|match|week)|press conference|podcast|subscribe)\b/i;
 // The liveliest sentence or two, never more than 30 words and never cut in the middle of one.
 export function bestLine(q) {
   const s = (q.match(/[^.!?]+[.!?]+(?=\s|$)|[^.!?]+$/g) || []).map(x => x.trim()), out = [];
-  for (let i = 0; i < s.length; i++) for (let j = i; j < Math.min(i + 3, s.length); j++) { const t = s.slice(i, j + 1).join(' '), n = words(t); if (n < 7 || n > 30 || DULL.test(t)) continue; out.push({ t, score: (t.match(SPARK) || []).length * 3 + Math.min(n, 20) / 10 - (/^(?:And|But|So|That|It|This|He|They|Because)\b/.test(t) ? 1 : 0) }); }
-  return out.sort((a, b) => b.score - a.score)[0] || null;
+  for (let i = 0; i < s.length; i++) for (let j = i; j < Math.min(i + 3, s.length); j++) { const t = s.slice(i, j + 1).join(' '), n = words(t); if (n < 7 || n > 30 || DULL.test(t) || !/^[\p{Lu}\d]/u.test(t)) continue; out.push({ t: t.replace(/[,;]$/, '.'), score: (t.match(SPARK) || []).length * 3 + Math.min(n, 20) / 10 - (/^(?:And|But|So|Then|That|It|This|He|They|Because)\b/.test(t) ? 2 : 0) }); }
+  return out.filter(x => x.score >= 2).sort((a, b) => b.score - a.score)[0] || null;
 }
 // people: everyone who could be speaking, as { name, role }. Someone else counts only when the story gives a full name.
 export function quotesFrom(a, people) {
   const text = a.paras.join(' '), tail = n => norm(n).split(' ').at(-1), full = new Map(); for (const m of text.matchAll(/\p{Lu}[\p{L}'’-]+ \p{Lu}[\p{L}'’-]+/gu)) if (!NOBODY.test(m[0])) full.set(tail(m[0]), m[0]);
   const find = raw => { if (!raw || NOBODY.test(raw)) return null; const t = tail(raw), us = people.filter(p => norm(p.name) === norm(raw)), by = us.length ? us : people.filter(p => tail(p.name) === t && (!raw.includes(' ') || norm(p.name)[0] === norm(raw)[0])); if (by.length === 1) return by[0]; if (by.length) return null; const n = raw.includes(' ') ? raw : full.get(t); return n ? { name: n, role: null } : null; };
-  const named = people.filter(p => ` ${norm(a.title)} `.includes(` ${tail(p.name)} `)), only = named.length === 1 ? named[0] : null, out = []; let last = null, age = 9;
+  const named = people.filter(p => ` ${norm(a.title)} `.includes(` ${tail(p.name)} `)), only = named.length === 1 ? named[0] : null, all = only && /\b(?:every(?:thing| word)|in full|full transcript|q&a)\b/i.test(a.title), out = []; let last = null, age = 9;
   for (const p of a.paras) {
-    const b = bare(p), found = [...b.matchAll(BEFORE), ...b.matchAll(AFTER)].map(m => find(m[1])).filter(Boolean), names = [...new Map(found.map(x => [x.name, x])).values()], qs = quotesIn(p);
+    const b = bare(p), found = [...b.matchAll(BEFORE), ...b.matchAll(AFTER), ...b.matchAll(INTRO)].map(m => find(m[1])).filter(Boolean), names = [...new Map(found.map(x => [x.name, x])).values()], qs = quotesIn(p);
     // "He said" is the person just quoted, or the one person the headline is about. Two names in one paragraph is too close to call.
-    const who = names.length === 1 ? names[0] : names.length ? null : HE.test(b) || !words(b.replace(/“”/g, '')) ? (age < 2 ? last : null) || (HE.test(b) ? only : null) : null;
+    const who = names.length === 1 ? names[0] : names.length ? null : HE.test(b) || !words(b.replace(/“”/g, '')) ? (age < 2 ? last : null) || (HE.test(b) || all ? only : null) : null;
     if (names.length === 1) { last = names[0]; age = 0; } else if (names.length || words(b.replace(/“”/g, '')) > 12) { age = 9; if (names.length) last = null; } else age++;
     if (who) for (const q of qs) { const best = bestLine(q); if (best) out.push({ ...who, text: best.t, score: best.score }); }
   }
@@ -65,12 +66,12 @@ export function quotesFrom(a, people) {
 }
 
 // ---- Records and firsts, as reported
-const FIRST = /\b(?:record (?:win|victory|defeat|run|score|crowd|attendance)|(?:set|broke|breaks|breaking|broken|equal\w*|smash\w*|shatter\w*|new) (?:a |an |the |their |his |club )*(?:[\w-]+ ){0,3}record|for the first time (?:since|in|ever)|first time (?:since|in|ever)|first [\w' -]{3,50} (?:since|in (?:the )?(?:club|their|his)\b|for the club)|(?:biggest|heaviest|longest|highest) [\w' -]{3,60}(?:since|ever|in (?:the |their )?(?:club['’]?s? )?history)|unbeaten (?:home |away |league )?(?:run|record)|first (?:home |away |league )?(?:defeat|win|goal)|\d+(?:st|nd|rd|th) (?:goal|appearance|clean sheet|start))\b/i;
+const FIRST = /\b(?:record (?:win|victory|defeat|run|score|crowd|attendance)|(?:set|broke|breaks|breaking|broken|equal\w*|smash\w*|shatter\w*|new) (?:a |an |the |their |his |club )*(?:[\w-]+ ){0,3}record|for the first time (?:since|in|ever)|first time (?:since|in|ever)|first [\w' -]{3,50} (?:since|in (?:the )?(?:club|their|his)\b|for the club)|(?:biggest|heaviest|longest|highest) [\w' -]{3,60}(?:since|ever|in (?:the |their )?(?:club['’]?s? )?history)|unbeaten (?:home |away |league )?(?:run|record)|(?:his|their|the club['’]s|[\p{L}]+['’]s?) first (?:[\w-]+ ){0,3}(?:defeat|win|goal|start|point)|(?:biggest|heaviest) [\w' -]{3,40} of the season|\d+(?:st|nd|rd|th) (?:goal|appearance|clean sheet|start))\b/iu;
 const NOT_REC = /\b(?:transfer|signing|sign(?:ed)?|fee|£|bid|contract|deal|ticket|subscribe|odds|bet|women|under-\d+|U\d\d|next (?:game|match)|could|would|if)\b|[“”"?]/i;
 export function recordsFrom(a, opponent) {
   const sure = new RegExp(`\\b(?:${[...club.us, club.nickWord, club.name.split(' ')[0], norm(opponent).split(' ')[0]].join('|')})\\b`, 'i');
   return a.paras.flatMap(p => p.match(/[^.!?]+[.!?]+(?=\s|$)|[^.!?]+$/g) || []).map(s => s.trim()).filter(s => FIRST.test(s) && !NOT_REC.test(s) && words(s) >= 7 && words(s) <= 30 && /^\p{Lu}/u.test(s) && /[.!]$/.test(s) && (sure.test(s) || /\b(?:his|their|the club|the hosts|the visitors)\b/i.test(s)))
-    .map(text => ({ text, score: (/\brecord\b/i.test(text) ? 3 : 0) + (/\bsince\b|\bever\b|history/i.test(text) ? 2 : 0) + (sure.test(text) ? 1 : 0) }));
+    .map(text => ({ text, score: (/\brecord\b/i.test(text) ? 3 : 0) + (/\bsince\b|\bever\b|history|of the season/i.test(text) ? 2 : 0) + (sure.test(text) ? 1 : 0) + (/\b(?:his|their) first\b|\d(?:st|nd|rd|th) /i.test(text) ? 1 : 0) })).filter(r => r.score);
 }
 
 // ---- Facts worked out from league results
@@ -98,13 +99,13 @@ export function factsOf(x, games, { whole, since, season }) {
 const TALK = /[‘“'"][^’”'"]{6,}[’”'"]|\b(?:said|says|reacts?|reaction|verdict|every word|post-match|admits?|admission|praise\w*|raves?|hails?|boss|message|honest|statement|proud)\b/i, RECORD = /\b(?:record|first|history|milestone|unbeaten|stat|stats)\b/i;
 const AHEAD = /\b(?:preview|predicted|prediction|how to watch|ahead of|transfer|tickets?|odds|tv channel|supercomputer|bookies|window|line-?up v|head-to-head|podcast)\b/i, VIDEO = /\/(?:watch|videos?)\//;
 const last1 = n => norm(n).split(' ')[0];
-export async function updateReport(state, { f = fetch, now = Date.now(), log = () => {} } = {}) {
-  const M = state.matchday; if (!M) return; const x = [...(M.fixtures || []).slice(0, 1), ...(M.before || []), M.last].filter(q => q && !q.tbc && now > +new Date(q.date) + OVER).sort((a, b) => b.date.localeCompare(a.date))[0]; if (!x) return;
+export async function updateReport(state, items = [], { f = fetch, now = Date.now(), log = () => {} } = {}) {
+  const M = state.matchday; if (!M) return; const x = [...(M.fixtures || []).slice(0, 1), ...(M.before || []), M.last].filter(q => q && !q.tbc && now > +new Date(q.date) + fullTime(q)).sort((a, b) => b.date.localeCompare(a.date))[0]; if (!x) return;
   const ko = +new Date(x.date), id = matchId(x), R = (M.reports ??= {})[id] ??= { date: x.date, seen: {}, quotes: [], records: [] }, sheet = M.sheets?.[id], squad = Object.values(state.book || {}).filter(e => e.status === 'here').map(e => e.name);
   for (const k of Object.keys(M.reports).sort((a, b) => M.reports[b].date.localeCompare(M.reports[a].date)).slice(2)) delete M.reports[k];
   if (!R.final && (R.tries || 0) < 15 && now < ko + 5 * DAY) try {
     const at = R.sky ? { path: R.sky } : await skyMatch(x, f); if (!at?.path) throw new Error('no page found'); R.sky = at.path;
-    const url = `${SKY}/football/${at.path.replace('/', '/stats/')}`, s = parseStats(await readPage(url, f)); if (!s.score || !s.done) throw new Error(`not finished or not understood (score ${s.score}, ${s.stats.length} stats)`);
+    const url = `${SKY}/football/${at.path.replace('/', '/stats/')}`, s = parseStats(await readPage(url, f)); if (!s.score) throw new Error(`not understood (${s.stats.length} stats)`);
     const flip = a => a && (x.home ? a : [a[1], a[0]]), g = flip(s.goals), theirs = sheet?.them ? [...sheet.them.xi, ...sheet.them.subs].map(p => p.name) : [];
     // An own goal is listed under the team it counted for, so its scorer is on the other side.
     const both = l => l && l.map(p => ({ ...p, name: known(p.name, p.at.some(a => a.og) ? [...theirs, ...squad] : l === g[0] ? squad : theirs) }));
@@ -112,17 +113,20 @@ export async function updateReport(state, { f = fetch, now = Date.now(), log = (
     log(`✓ Match report v ${x.opponent}: ${R.score.join('-')}, ${g ? g.flat().length + ' scorers' : 'scorers did not add up'}, ${s.stats.length} stats`);
   } catch (e) { if (now > ko + 3 * 36e5) R.tries = (R.tries || 0) + 1; log(`✗ Match report: ${e.message}`); }
   const next = (M.fixtures || []).find(q => +new Date(q.date) > ko + DAY), stop = Math.min(ko + 4 * DAY, next ? +new Date(next.date) : Infinity), opp = last1(x.opponent), nextOpp = next && last1(next.opponent), T = r => ` ${norm(r.title)} `;
-  const list = (state.reports || []).filter(r => { const t = +new Date(r.date); return t > ko + OVER && t < stop && !(r.url in R.seen) && !VIDEO.test(r.url) && !AHEAD.test(r.title) && !['Women and academy', 'Transfer talk', 'Kits'].includes(r.category) && !(nextOpp && nextOpp !== opp && T(r).includes(` ${nextOpp} `) && !T(r).includes(` ${opp} `)); })
+  // Sky's report on the same match comes first: both managers and the man of the match are usually in it.
+  const sky = R.sky && `${SKY}/football/${R.sky.replace('/', '/report/')}`, first = sky && !(sky in R.seen) ? [{ r: { title: `${x.opponent} and ${club.short}`, url: sky, source: 'Sky Sports' } }] : [], text = new Map(items.map(i => [i.url, [i.desc, i.body].filter(Boolean).join('\n')])), shut = new Set();
+  const list = (state.reports || []).filter(r => { const t = +new Date(r.date); return t > ko + fullTime(x) && t < stop && !(r.url in R.seen) && !(sky && /skysports\.com\/football\/.+\/report\//.test(r.url)) && !VIDEO.test(r.url) && !AHEAD.test(r.title) && !['Women and academy', 'Transfer talk', 'Kits'].includes(r.category) && !(nextOpp && nextOpp !== opp && T(r).includes(` ${nextOpp} `) && !T(r).includes(` ${opp} `)); })
     .map(r => ({ r, n: (T(r).includes(` ${opp} `) ? 3 : 0) + (TALK.test(r.title) ? 3 : 0) + (RECORD.test(r.title) ? 2 : 0) + (r.category === 'Matches' ? 1 : 0) + (r.source === club.official ? 1 : 0) })).filter(q => q.n >= 3).sort((a, b) => b.n - a.n || a.r.date.localeCompare(b.r.date));
   const team = [...squad.map(name => ({ name, role: club.short })), { name: club.manager, role: `${club.short} manager` }, ...(sheet?.them ? [...sheet.them.xi, ...sheet.them.subs].map(p => ({ name: p.name, role: x.opponent })) : [])];
-  let got = 0; for (const { r } of list) {
-    if (got >= 8 || Object.keys(R.seen).length >= 40) break; got++;
+  let got = 0; for (const { r } of [...first, ...list]) {
+    if (got >= 8 || Object.keys(R.seen).length >= 60) break;
     try {
-      const a = articleOf(await readPage(r.url, f)); a.title = r.title; R.seen[r.url] = 1; if (!norm(a.title + ' ' + a.paras.join(' ')).includes(opp)) continue;
-      const text = a.paras.join(' '), boss = text.match(new RegExp(`(?:${x.opponent.split(' ')[0]}|Tigers)[\\p{L}' ’]{0,20}(?:boss|manager|head coach) (\\p{Lu}[\\p{L}'’-]+ \\p{Lu}[\\p{L}'’-]+)`, 'u'))?.[1]; if (boss && norm(boss) !== norm(club.manager)) R.boss ??= boss;
+      const a = await (shut.has(r.source) ? Promise.reject(new Error('closed to automatic readers')) : readPage(r.url, f)).then(h => { got++; return articleOf(h); }).catch(e => { // some sites only share the text in their feed
+        if (/answered 4|automatically|pay|closed/.test(e.message)) shut.add(r.source); const t = text.get(r.url); if (!t || t.length < 200) throw e; return { paras: t.split(/\n+|(?<=[.!?][”"]?)\s+(?=[“"])/) }; }); a.title = r.title; R.seen[r.url] = 1; if (!norm(a.title + ' ' + a.paras.join(' ')).includes(opp)) continue;
+      const boss = a.paras.join(' ').match(new RegExp(`(?:${x.opponent.split(' ')[0]}|Tigers)[\\p{L}' ’]{0,20}(?:boss|manager|head coach) (\\p{Lu}[\\p{L}'’-]+ \\p{Lu}[\\p{L}'’-]+)`, 'u'))?.[1]; if (boss && norm(boss) !== norm(club.manager)) R.boss ??= boss;
       const people = R.boss ? [...team, { name: R.boss, role: `${x.opponent} manager` }] : team, from = { source: r.source, url: r.url }, q = quotesFrom(a, people).sort((m, n) => n.score - m.score), c = recordsFrom(a, x.opponent).sort((m, n) => n.score - m.score);
-      // Two are kept from each story, in case another outlet has the same words. Only one is ever shown.
-      R.quotes.push(...q.slice(0, 2).map(k => ({ ...k, ...from }))); R.records.push(...c.slice(0, 2).map(k => ({ ...k, ...from })));
+      // A few are kept from each story, in case another outlet has the same words. At most two people are shown from one story.
+      R.quotes.push(...q.filter((k, i) => q.slice(0, i).filter(z => z.name === k.name).length < 2).slice(0, 6).map(k => ({ ...k, ...from }))); R.records.push(...c.slice(0, 2).map(k => ({ ...k, ...from })));
       log(`  After the match: ${q.length} quotes, ${c.length} records [${r.source}] ${r.title.slice(0, 60)}`);
     } catch (e) { R.seen[r.url] = 0; log(`  After the match: ${r.source} ${e.message}`); }
   }
@@ -130,7 +134,7 @@ export async function updateReport(state, { f = fetch, now = Date.now(), log = (
 // ---- For the app
 const alike = (a, b) => { const A = new Set(norm(a).split(' ').filter(w => w.length > 3)), B = norm(b).split(' ').filter(w => w.length > 3); return B.filter(w => A.has(w)).length / Math.max(1, Math.min(A.size, B.length)) > 0.5; };
 export function pickQuotes(list, max = 6) {
-  const out = [], all = [...list].sort((a, b) => b.score - a.score), take = p => { if (out.length < max && !out.some(q => q.url === p.url || alike(q.text, p.text)) && out.filter(q => q.name === p.name).length < 2) out.push(p); };
+  const out = [], all = [...list].sort((a, b) => b.score - a.score), take = p => { if (out.length < max && !out.some(q => (q.url === p.url && q.name === p.name) || alike(q.text, p.text)) && out.filter(q => q.url === p.url).length < 2 && out.filter(q => q.name === p.name).length < 2) out.push(p); };
   const kind = p => !p.role ? 'other' : /manager$/.test(p.role) ? (p.role.startsWith(club.short) ? 'boss' : 'their boss') : p.role === club.short ? 'player' : 'theirs';
   for (const k of ['boss', 'player', 'their boss', 'other', 'theirs']) { const p = all.find(q => kind(q) === k); if (p) take(p); } all.forEach(take);
   return out.map(({ name, role, text, source, url }) => ({ name, ...(role && { role }), text, source, url }));
@@ -143,5 +147,5 @@ export function reportView(state, m, league, H = history()) {
   // With seasons missing, nothing can be said about the time before the last gap.
   const gaps = [...String(H.gaps || '').matchAll(/(\d{4})\/\d\d/g)].map(g => +g[1] + 1), since = (H.from || '2100') + '-08-01', whole = gaps.length ? Math.max(...gaps) + '-08-01' : since;
   const facts = m.comp === club.league.name && m.us != null ? factsOf(m, games, { whole: old.length ? whole : '2100-01-01', since, season: first?.slice(0, 10) || '' }) : [];
-  return { ...(R?.score && { goals: R.goals, stats: R.stats, ...(R.crowd && { crowd: R.crowd }), url: R.url }), facts, quotes: pickQuotes(R?.quotes || []), records: pickRecords(R?.records || []) };
+  return { ...(R?.score && { goals: R.goals, stats: R.stats, ...(R.crowd && { crowd: R.crowd }), url: R.url }), facts, quotes: pickQuotes((R?.quotes || []).map(q => q.name === R.boss ? { ...q, role: `${m.opponent} manager` } : q)), records: pickRecords(R?.records || []) };
 }

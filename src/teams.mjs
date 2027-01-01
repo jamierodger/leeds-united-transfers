@@ -6,7 +6,7 @@ import { matchId, ukDay } from './details.mjs';
 import { club } from './club.mjs';
 const MIN = 6e4, DAY = 864e5, SITE = club.site, RESULTS = club.pages.results && SITE + club.pages.results, SKY = 'https://www.skysports.com';
 export const EARLY = 80 * MIN; // sheets come out 75 minutes before kick-off
-const fullTime = x => (/cup/i.test(x.comp) ? 170 : 120) * MIN; // cup ties can go to extra time and penalties
+export const fullTime = x => (/cup/i.test(x.comp) ? 170 : 120) * MIN; // cup ties can go to extra time and penalties
 const good = t => t && t.xi.length === 11 && t.subs.length > 2 && t.subs.length < 16;
 const both = teams => teams.length === 2 && teams.every(good) ? teams : null;
 
@@ -47,8 +47,9 @@ export function sides(teams, squad) {
 }
 // Finds a match on Sky's list of our results. path is like "hull-city-vs-leeds-united/559619".
 export async function skyMatch(x, f) {
-  const tag = norm(x.opponent).split(' ').slice(0, 2).join('-'), html = await readPage(SKY + '/' + club.sky + (RESULTS ? '-results' : `-scores-fixtures/${ukDay(x.date).slice(0, 7)}-01`), f);
-  const at = [...html.matchAll(/\/football\/([a-z0-9-]+-vs-[a-z0-9-]+)\/(\d+)/g)].find(m => { const [h, a] = m[1].split('-vs-'), o = x.home ? a : h; return (x.home ? h : a).startsWith(club.sky.split('-')[0]) && (o.startsWith(tag) || o.startsWith(tag.split('-')[0])); });
+  // The results page only shows the current month, so the page for the match's own month is tried too.
+  const tag = norm(x.opponent).split(' ').slice(0, 2).join('-'), month = `-scores-fixtures/${ukDay(x.date).slice(0, 7)}-01`; let html = '', at = null;
+  for (const p of RESULTS ? ['-results', month] : [month]) { if (at) break; try { html = await readPage(SKY + '/' + club.sky + p, f); } catch (e) { if (p === month) throw e; continue; } at = [...html.matchAll(/\/football\/([a-z0-9-]+-vs-[a-z0-9-]+)\/(\d+)/g)].find(m => { const [h, a] = m[1].split('-vs-'), o = x.home ? a : h; return (x.home ? h : a).startsWith(club.sky.split('-')[0]) && (o.startsWith(tag) || o.startsWith(tag.split('-')[0])); }); }
   return at ? { path: at[1] + '/' + at[2] } : { path: null, seen: [...new Set([...html.matchAll(/href="([^"]*(?:-vs-|middlesbrough)[^"]*)"/g)].map(m => m[1]))].slice(0, 14).join(' ') };
 }
 export async function updateSheets(state, { f = fetch, now = Date.now(), log = () => {} } = {}) {
