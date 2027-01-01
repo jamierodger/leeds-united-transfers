@@ -39,6 +39,8 @@ export function parseStats(html) {
 const SAID = '(?:said|says|told|added|adds|admitted|admits|explained|insisted|insists|claimed|reflected|continued|joked|wrote|revealed|reckons|believes)';
 const PERSON = "(\\p{Lu}[\\p{L}'’-]+(?: \\p{Lu}[\\p{L}'’-]+){0,2})", BEFORE = new RegExp(`${PERSON} (?:also |has |later )?${SAID}\\b`, 'gu'), AFTER = new RegExp(`\\b${SAID} (?:the )?(?:[\\p{Ll}-]+ ){0,3}${PERSON}`, 'gu'), INTRO = new RegExp(`${PERSON}(?: (?:to|on|speaking|talking)\\b[^:]{2,60})?:\\s*(?:“”|$)`, 'gu'), HE = new RegExp(`\\b(?:he|the [\\p{Ll}-]+(?: [\\p{Ll}-]+)?) (?:also |then )?${SAID}\\b`, 'iu');
 const NOBODY = /^(?:He|She|They|It|We|I|The|And|But|When|After|Speaking|Sky|BBC|TNT|Amazon|Premier|Championship|Post|Yorkshire|Teesside|Asked|Football|MOT|League|City|United|Town)\b/;
+// "Man-of-the-match Sean Longstaff" and "Captain Ethan Ampadu" are the man, not part of his name.
+const JOB = /^(?:(?:Man-of-the-[Mm]atch|Ex-[\p{L}-]+|Former|Captain|Skipper|Goalkeeper|Keeper|Defender|Midfielder|Winger|Striker|Forward|Boss|Manager|Coach|Pundit|Head|Assistant) )+/u;
 // Speech opens after a space and closes before one, so the writer's words between two quotes are never taken for speech.
 const QUOTE = /(^|[\s(:])["“](?=\S)([^"“”]{1,900}?)(?:["”](?=[\s.,;:)\]–-]|$)|$)/g, quotesIn = p => [...p.matchAll(QUOTE)].map(m => m[2].trim()).filter(x => x.length > 20), bare = p => p.replace(QUOTE, '$1“” ');
 const words = s => s.split(/\s+/).filter(Boolean).length;
@@ -53,7 +55,7 @@ export function bestLine(q) {
 // people: everyone who could be speaking, as { name, role }. Someone else counts only when the story gives a full name.
 export function quotesFrom(a, people) {
   const text = a.paras.join(' '), tail = n => norm(n).split(' ').at(-1), full = new Map(); for (const m of text.matchAll(/\p{Lu}[\p{L}'’-]+ \p{Lu}[\p{L}'’-]+/gu)) if (!NOBODY.test(m[0])) full.set(tail(m[0]), m[0]);
-  const find = raw => { if (!raw || NOBODY.test(raw)) return null; const t = tail(raw), us = people.filter(p => norm(p.name) === norm(raw)), by = us.length ? us : people.filter(p => tail(p.name) === t && (!raw.includes(' ') || norm(p.name)[0] === norm(raw)[0])); if (by.length === 1) return by[0]; if (by.length) return null; const n = raw.includes(' ') ? raw : full.get(t); return n ? { name: n, role: null } : null; };
+  const find = said => { const raw = said?.replace(JOB, ''); if (!raw || NOBODY.test(raw)) return null; const t = tail(raw), us = people.filter(p => norm(p.name) === norm(raw)), by = us.length ? us : people.filter(p => tail(p.name) === t && (!raw.includes(' ') || norm(p.name)[0] === norm(raw)[0])); if (by.length === 1) return by[0]; if (by.length) return null; const n = raw.includes(' ') ? raw : full.get(t); return n ? { name: n, role: null } : null; };
   const named = people.filter(p => ` ${norm(a.title)} `.includes(` ${tail(p.name)} `)), only = named.length === 1 ? named[0] : null, all = only && /\b(?:every(?:thing| word)|in full|full transcript|q&a)\b/i.test(a.title), out = []; let last = null, age = 9;
   for (const p of a.paras) {
     const b = bare(p), found = [...b.matchAll(BEFORE), ...b.matchAll(AFTER), ...b.matchAll(INTRO)].map(m => find(m[1])).filter(Boolean), names = [...new Map(found.map(x => [x.name, x])).values()], qs = quotesIn(p);
