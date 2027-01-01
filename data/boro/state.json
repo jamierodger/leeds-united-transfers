@@ -66,12 +66,13 @@
    "url": "https://www.bbc.co.uk/sport/football/articles/cm2kkgky13zqo?at_medium=RSS&at_campaign=rss",
    "source": "BBC Sport",
    "date": "2026-12-30T13:30:29.000Z",
-   "category": "Fans and community",
+   "category": "Matches",
    "origin": "BBC Sport",
    "kind": "report",
    "opinion": false,
    "players": [],
-   "ai": 1
+   "ai": 1,
+   "unsure": false
   },
   {
    "title": "Quiz: How well do you remember the Championship in 2026?",
@@ -384,12 +385,13 @@
    "url": "https://www.thenorthernecho.co.uk/sport/26853377.bolton-boss-steven-schumacher-middlesbrough-defeat/?ref=rss",
    "source": "The Northern Echo",
    "date": "2026-12-30T08:00:00.000Z",
-   "category": "Manager and staff",
+   "category": "Matches",
    "origin": "The Northern Echo",
    "kind": "report",
    "opinion": false,
    "players": [],
-   "ai": 1
+   "ai": 1,
+   "unsure": false
   },
   {
    "title": "The 'world class' Middlesbrough moment Hellberg plans to show his players on repeat",
@@ -1429,36 +1431,39 @@
    "url": "https://www.gazettelive.co.uk/sport/football/football-news/steven-schumachers-glowing-middlesbrough-verdict-35116675",
    "source": "Teesside Live",
    "date": "2026-12-30T08:00:00.000Z",
-   "category": "Manager and staff",
+   "category": "Matches",
    "origin": "Teesside Live",
    "kind": "report",
    "opinion": false,
    "players": [],
-   "ai": 1
+   "ai": 1,
+   "unsure": false
   },
   {
    "title": "'I was angry' - Kim Hellberg reveals pre-match warning that was pivotal to Middlesbrough win",
    "url": "https://www.gazettelive.co.uk/sport/football/football-news/i-angry-kim-hellberg-reveals-35116672",
    "source": "Teesside Live",
    "date": "2026-12-30T06:00:00.000Z",
-   "category": "Manager and staff",
+   "category": "Matches",
    "origin": "Teesside Live",
    "kind": "opinion",
    "opinion": true,
    "players": [],
-   "ai": 1
+   "ai": 1,
+   "unsure": false
   },
   {
    "title": "Callum Brittain substitution explained as Kim Hellberg hails important Middlesbrough win",
    "url": "https://www.gazettelive.co.uk/sport/football/football-news/callum-brittain-substitution-explained-kim-35116646",
    "source": "Teesside Live",
    "date": "2026-12-29T23:14:25.000Z",
-   "category": "Manager and staff",
+   "category": "Matches",
    "origin": "Teesside Live",
    "kind": "report",
    "opinion": false,
    "players": [],
-   "ai": 1
+   "ai": 1,
+   "unsure": false
   },
   {
    "title": "Middlesbrough player ratings vs Bolton with two 8s for key men involved in almost everything",
@@ -1892,12 +1897,13 @@
    "url": "https://footballleagueworld.co.uk/supercomputer-predicts-all-12-efl-championship-results-for-midweek-fixtures/",
    "source": "Football League World",
    "date": "2026-12-28T14:37:54.000Z",
-   "category": "Matches",
+   "category": "Premier League",
    "origin": "Football League World",
    "kind": "opinion",
    "opinion": true,
    "players": [],
-   "ai": 1
+   "ai": 1,
+   "unsure": false
   },
   {
    "title": "Birmingham City urged to beat Boro & Wolves to ace who had ‘decent record at Celtic’",
@@ -2024,6 +2030,38 @@
    "category": "Transfer talk",
    "unsure": false,
    "origin": "Teesside Live",
+   "kind": "report",
+   "opinion": false,
+   "players": []
+  },
+  {
+   "title": "'He had nothing to do' - David Strelec's dad reveals truth behind Middlesbrough exit",
+   "url": "https://footballleagueworld.co.uk/he-had-nothing-to-do-david-strelecs-dad-reveals-truth-behind-middlesbrough-exit/",
+   "source": "Football League World",
+   "date": "2027-01-01T11:18:10.000Z",
+   "category": "Transfer talk",
+   "unsure": false,
+   "origin": "Football League World",
+   "kind": "report",
+   "opinion": false,
+   "players": [
+    {
+     "id": "david-strelec",
+     "dir": "out",
+     "club": null,
+     "stage": "Interest",
+     "denied": false
+    }
+   ]
+  },
+  {
+   "title": "Middlesbrough can solve £6.5m transfer issue by granting Cardiff City fans’ wish",
+   "url": "https://footballleagueworld.co.uk/middlesbrough-can-solve-65m-transfer-issue-by-granting-cardiff-city-fans-wish/",
+   "source": "Football League World",
+   "date": "2027-01-01T08:15:18.000Z",
+   "category": "Transfer talk",
+   "unsure": false,
+   "origin": "Football League World",
    "kind": "report",
    "opinion": false,
    "players": []
@@ -3132,7 +3170,7 @@
    "bad": 0
   },
   "Football League World": {
-   "n": 1,
+   "n": 2,
    "bad": 0
   }
  },
@@ -3469,7 +3507,7 @@
     "r": "L"
    }
   ],
-  "at": 1798803878190
+  "at": 1798804631046
  },
  "detailsAt": 1798767279132,
  "details": 2,
@@ -4706,7 +4744,7 @@
    "23": "down",
    "24": "down"
   },
-  "at": 1798803878190,
+  "at": 1798804631046,
   "played": {
    "WOL_BLB": "2026-08-14T19:00:00.000Z",
    "BOL_PNE": "2026-08-15T11:30:00.000Z",
@@ -9455,7 +9493,7 @@
     "date": "2027-01-01T17:30:00.000Z"
    }
   },
-  "oddsAt": 1798803878190,
+  "oddsAt": 1798804631046,
   "past": {
    "v": 2,
    "done": [
@@ -11390,7 +11428,7 @@
     "tbc": true
    }
   ],
-  "fixturesAt": 1798803878190,
+  "fixturesAt": 1798804631046,
   "lastMatch": null,
   "next": "2027-01-01T15:00:00.000ZPreston North End",
   "squad": [
@@ -12119,7 +12157,7 @@
    "auto": true,
    "status": "ok",
    "count": 24,
-   "lastOk": "2027-01-01T11:44:38.190Z",
+   "lastOk": "2027-01-01T11:57:11.046Z",
    "rating": 0.9,
    "change": 0,
    "judged": 0,
@@ -12134,7 +12172,7 @@
    "auto": true,
    "status": "ok",
    "count": 50,
-   "lastOk": "2027-01-01T11:44:38.190Z",
+   "lastOk": "2027-01-01T11:57:11.046Z",
    "rating": 0.8,
    "change": 0,
    "judged": 0,
@@ -12149,7 +12187,7 @@
    "auto": true,
    "status": "ok",
    "count": 20,
-   "lastOk": "2027-01-01T11:44:38.190Z",
+   "lastOk": "2027-01-01T11:57:11.046Z",
    "rating": 0.85,
    "change": 0,
    "judged": 0,
@@ -12164,7 +12202,7 @@
    "auto": true,
    "status": "ok",
    "count": 10,
-   "lastOk": "2027-01-01T11:44:38.190Z",
+   "lastOk": "2027-01-01T11:57:11.046Z",
    "rating": 0.5,
    "change": 0,
    "judged": 0,
@@ -12179,7 +12217,7 @@
    "auto": true,
    "status": "ok",
    "count": 207,
-   "lastOk": "2027-01-01T11:44:38.190Z",
+   "lastOk": "2027-01-01T11:57:11.046Z",
    "rating": 0.35,
    "change": 0,
    "judged": 0,
@@ -12194,7 +12232,7 @@
    "auto": true,
    "status": "ok",
    "count": 50,
-   "lastOk": "2027-01-01T11:44:38.190Z",
+   "lastOk": "2027-01-01T11:57:11.046Z",
    "rating": 0.6,
    "change": 0,
    "judged": 0,
@@ -12209,7 +12247,7 @@
    "auto": true,
    "status": "ok",
    "count": 100,
-   "lastOk": "2027-01-01T11:44:38.190Z",
+   "lastOk": "2027-01-01T11:57:11.046Z",
    "rating": 0.55,
    "change": 0,
    "judged": 0,
@@ -12224,7 +12262,7 @@
    "auto": true,
    "status": "ok",
    "count": 21,
-   "lastOk": "2027-01-01T11:44:38.190Z",
+   "lastOk": "2027-01-01T11:57:11.046Z",
    "rating": 0.9,
    "change": 0,
    "judged": 0,
@@ -12239,7 +12277,7 @@
    "auto": true,
    "status": "ok",
    "count": 10,
-   "lastOk": "2027-01-01T11:44:38.190Z",
+   "lastOk": "2027-01-01T11:57:11.046Z",
    "rating": 0.8,
    "change": 0,
    "judged": 0,
@@ -12254,7 +12292,7 @@
    "auto": true,
    "status": "ok",
    "count": 0,
-   "lastOk": "2027-01-01T11:44:38.190Z",
+   "lastOk": "2027-01-01T11:57:11.046Z",
    "rating": 0.75,
    "change": 0,
    "judged": 0,
@@ -12269,7 +12307,7 @@
    "auto": true,
    "status": "ok",
    "count": 25,
-   "lastOk": "2027-01-01T11:44:38.190Z",
+   "lastOk": "2027-01-01T11:57:11.046Z",
    "rating": 0.8,
    "change": 0,
    "judged": 0,
@@ -12284,7 +12322,7 @@
    "auto": true,
    "status": "ok",
    "count": 10,
-   "lastOk": "2027-01-01T11:44:38.190Z",
+   "lastOk": "2027-01-01T11:57:11.046Z",
    "rating": 0.45,
    "change": 0,
    "judged": 0,
@@ -12297,9 +12335,9 @@
    "note": "EFL news, with a Boro fan pundit",
    "reliability": 0.4,
    "auto": true,
-   "status": "failed",
-   "error": "fetch failed",
-   "lastOk": "2027-01-01T02:19:42.456Z",
+   "status": "ok",
+   "count": 10,
+   "lastOk": "2027-01-01T11:57:11.046Z",
    "rating": 0.4,
    "change": 0,
    "judged": 0,
@@ -12314,7 +12352,7 @@
    "auto": true,
    "status": "ok",
    "count": 1,
-   "lastOk": "2027-01-01T11:44:38.190Z",
+   "lastOk": "2027-01-01T11:57:11.046Z",
    "rating": 0.65,
    "change": 0,
    "judged": 0,
@@ -12329,7 +12367,7 @@
    "auto": true,
    "status": "ok",
    "count": 10,
-   "lastOk": "2027-01-01T11:44:38.190Z",
+   "lastOk": "2027-01-01T11:57:11.046Z",
    "rating": 0.35,
    "change": 0,
    "judged": 0,
@@ -12407,7 +12445,7 @@
    "right": 0
   }
  ],
- "updated": "2027-01-01T11:44:38.190Z",
+ "updated": "2027-01-01T11:57:11.046Z",
  "rivalsFixed": true,
  "lessons": [
   {
@@ -12432,10 +12470,21 @@
   }
  ],
  "brief": {
-  "key": "v10|David Strelec's dad pinpoints striker's Middlesbrough 'turning point' after transfer|Strelec departs Middlesbrough for Viktoria Plzen|David Strelec's first words as Middlesbrough transfer exit is officially confirmed|When David Strelec will leave Middlesbrough as January exit awaits|'Driving me mad!' - Bolton boss on Amario Cozier-Duberry's Middlesbrough loan success|Boro dream goes on for lifelong fan Eric – thanks to kindness of football friends|Middlesbrough new signings January 2027: Full list of confirmed transfers in and out, plus net spend|Middlesbrough's bold January transfer plans revealed - three areas to be strengthened|Middlesbrough's January transfer window plan revealed with one crucial objective|Premier League strikers who may be available for loan as Middlesbrough seek Strelec replacement|Harriers extend Campbell loan and sign Saunders|How many fans Middlesbrough are set to bring to Sunderland confirmed|Drama & pain, hope & belief - time is now for Middlesbrough after year like no other|'Make or break' - Championship transfer window preview|Max Dowman update will alert Middlesbrough, Wolves & Stoke City|David Strelec plan revealed after Middlesbrough confirm January transfer agreement|Middlesbrough's January transfer priority and an added preference for a new signing|Middlesbrough star 'out to prove haters wrong' & relishing chance he didn't expect|Neto Borges reflects on massive Middlesbrough turnaround in 2026 and names one big motivation|Boro 3-2 Bolton - the fans' verdict|Middlesbrough USA trio do their chances no harm as key figure attends Bolton win|2 Middlesbrough priorities revealed ahead of January transfer window",
-  "at": "2027-01-01T11:44:58.636Z",
-  "overall": null,
+  "key": "v10|'He had nothing to do' - David Strelec's dad reveals truth behind Middlesbrough exit|David Strelec's dad pinpoints striker's Middlesbrough 'turning point' after transfer|Strelec departs Middlesbrough for Viktoria Plzen|David Strelec's first words as Middlesbrough transfer exit is officially confirmed|'Driving me mad!' - Bolton boss on Amario Cozier-Duberry's Middlesbrough loan success|Boro dream goes on for lifelong fan Eric – thanks to kindness of football friends|Middlesbrough new signings January 2027: Full list of confirmed transfers in and out, plus net spend|Middlesbrough can solve £6.5m transfer issue by granting Cardiff City fans’ wish|Middlesbrough's bold January transfer plans revealed - three areas to be strengthened|Middlesbrough's January transfer window plan revealed with one crucial objective|Premier League strikers who may be available for loan as Middlesbrough seek Strelec replacement|Harriers extend Campbell loan and sign Saunders|How many fans Middlesbrough are set to bring to Sunderland confirmed|Drama & pain, hope & belief - time is now for Middlesbrough after year like no other|'Make or break' - Championship transfer window preview|Max Dowman update will alert Middlesbrough, Wolves & Stoke City",
+  "at": "2027-01-01T11:57:19.119Z",
+  "overall": "David Strelec has officially left Middlesbrough to join Viktoria Plzen, while Layton Campbell's loan extension has been confirmed.",
   "points": [
+   {
+    "topic": "Transfers",
+    "text": "Striker David Strelec has left Middlesbrough to join Czech top flight side Viktoria Plzen for an undisclosed fee.",
+    "from": [
+     {
+      "title": "Strelec departs Middlesbrough for Viktoria Plzen",
+      "url": "https://www.bbc.co.uk/sport/football/articles/c6kgg1m89yndo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport"
+     }
+    ]
+   },
    {
     "topic": "Transfers",
     "text": "Layton Campbell has extended his loan spell with Kidderminster Harriers.",
@@ -12448,6 +12497,6 @@
     ]
    }
   ],
-  "stories": 22
+  "stories": 16
  }
 }
