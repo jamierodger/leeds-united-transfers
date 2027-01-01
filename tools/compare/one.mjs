@@ -75,7 +75,7 @@ for (const wiped of [false, true]) {
   result[wiped ? 'fresh' : 'stored'] = { state: J(root + '/data/state.json'), app: J(root + '/public/data.json') };
 }
 // 2. Each reading rule on its own, over every stored headline, every hand-sorted headline and the made-up story text.
-const wants = X.wantedByClub || X.wantedByLeeds, ours = X.aboutClub || X.aboutLeeds, rules = [];
+const wants = X.wantedByClub || (X.wantedByLeeds ?? X.wantedByUs), ours = X.aboutClub || X.aboutLeeds, rules = [];
 for (const [i, r] of [...all, ...lessons.map(t => ({ title: t, url: 'https://x.test/football/' + t.toLowerCase().replace(/[^a-z0-9]+/g, '-') }))].entries()) {
   const it = { title: r.title, url: r.url, desc: body(r.title, 2), body: body(r.title + 'q', 8), tags: [pick(names, r.title)] }, s = src.feeds[i % src.feeds.length], near = X.sentences(it.body), who = pick(names, r.title + 'w');
   rules.push([r.title, T.topicFor(it), T.topicFor({ ...it, source: src.feeds[0].name }), X.isTransferStory(it), X.isRoundup(it), X.namesClub(it), src.feeds.map(q => +ours(it, q)).join(''), wants(near), near.map(x => +wants([x])).join(''), X.namesIn(it.title + '. ' + it.body), X.subjects(it, names).map(x => [x.name, x.score]), X.clubFor(it, near, { own: !!(i % 2), name: who, rivals: [clubs[i % clubs.length]] }), X.stage(it, near, s), X.doneDir(it, who), X.isOpinion(it), X.mayStay(it, near), X.moveProof(it, near), X.isContract(it), X.looksLikeOutlet(who), X.looksLikeOutlet('Leeds Live'), X.looksLikeOutlet('Farke'),
