@@ -651,7 +651,7 @@
   }
  ],
  "moves": [],
- "updated": "2027-01-01T16:10:13.886Z",
+ "updated": "2027-01-01T17:10:14.606Z",
  "seeded": false,
  "players": [
   {
@@ -685,7 +685,7 @@
      "Repeated on 4 days over 11 days"
     ]
    },
-   "heat": 1.09,
+   "heat": 1.08,
    "trend": "hotter",
    "days": [
     0,
@@ -768,7 +768,7 @@
      "2 original sources, strongest: Sports Mole"
     ]
    },
-   "heat": 0.99,
+   "heat": 0.98,
    "trend": "new",
    "days": [
     0,
@@ -840,10 +840,10 @@
      "Repeated on 5 days over 9 days"
     ]
    },
-   "heat": 0.71,
+   "heat": 0.7,
    "trend": "colder",
    "days": [
-    1,
+    0,
     0,
     1,
     1,
@@ -907,84 +907,6 @@
      "origin": "MOT Leeds News",
      "date": "2026-12-18T17:00:00.000Z",
      "kind": "opinion"
-    }
-   ]
-  },
-  {
-   "id": "conor-gallagher",
-   "name": "Conor Gallagher",
-   "done": null,
-   "dir": "in",
-   "no": null,
-   "clubs": [
-    "Tottenham Hotspur"
-   ],
-   "age": 26,
-   "nat": "English",
-   "pos": "midfielder",
-   "stats": {
-    "club": "Tottenham Hotspur",
-    "apps": 29,
-    "goals": 2
-   },
-   "wiki": "https://en.wikipedia.org/wiki/Conor_Gallagher",
-   "verified": true,
-   "stage": "Interest",
-   "firm": [
-    "Tottenham Hotspur"
-   ],
-   "cred": {
-    "score": 38,
-    "label": "Rumour",
-    "why": [
-     "2 original sources, strongest: TEAMtalk"
-    ]
-   },
-   "heat": 0.6,
-   "trend": "hotter",
-   "days": [
-    0,
-    0,
-    0,
-    0,
-    1,
-    0,
-    1,
-    0,
-    0,
-    0,
-    0,
-    1,
-    0,
-    0
-   ],
-   "first": "2026-12-23T14:03:22.000Z",
-   "last": "2026-12-30T11:36:05.000Z",
-   "reports": [
-    {
-     "title": "Tottenham transfer news: Spurs 'plan to accept' offers for out-of-favour player this January",
-     "url": "https://www.sportsmole.co.uk/football/spurs/transfer-talk/news/spurs-plan-to-accept-offers-for-midfield-outcast-in-january-window_612082.html",
-     "source": "Sports Mole",
-     "origin": "Sports Mole",
-     "date": "2026-12-30T11:36:05.000Z",
-     "note": "This is about Conor Gallagher"
-    },
-    {
-     "title": "View: Leeds have got greenlight to sign 163 PL app ace after transfer kitty reveal",
-     "url": "https://motleedsnews.com/transfers/how-leeds-united-have-got-greenlight-for-conor-gallagher-after-transfer-kitty-reveal",
-     "source": "MOT Leeds News",
-     "origin": "TEAMtalk",
-     "date": "2026-12-25T15:00:00.000Z",
-     "note": "This is about Conor Gallagher",
-     "kind": "opinion"
-    },
-    {
-     "title": "Leeds kept updated about 'priceless' midfielder with representatives on alert - report",
-     "url": "https://motleedsnews.com/transfers/conor-gallagher-representatives-on-alert-as-contact-made-with-leeds-united",
-     "source": "MOT Leeds News",
-     "origin": "TEAMtalk",
-     "date": "2026-12-23T14:03:22.000Z",
-     "note": "This is about Conor Gallagher"
     }
    ]
   },
@@ -1073,6 +995,84 @@
    ]
   },
   {
+   "id": "conor-gallagher",
+   "name": "Conor Gallagher",
+   "done": null,
+   "dir": "in",
+   "no": null,
+   "clubs": [
+    "Tottenham Hotspur"
+   ],
+   "age": 26,
+   "nat": "English",
+   "pos": "midfielder",
+   "stats": {
+    "club": "Tottenham Hotspur",
+    "apps": 29,
+    "goals": 2
+   },
+   "wiki": "https://en.wikipedia.org/wiki/Conor_Gallagher",
+   "verified": true,
+   "stage": "Interest",
+   "firm": [
+    "Tottenham Hotspur"
+   ],
+   "cred": {
+    "score": 38,
+    "label": "Rumour",
+    "why": [
+     "2 original sources, strongest: TEAMtalk"
+    ]
+   },
+   "heat": 0.59,
+   "trend": "hotter",
+   "days": [
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
+    1,
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0
+   ],
+   "first": "2026-12-23T14:03:22.000Z",
+   "last": "2026-12-30T11:36:05.000Z",
+   "reports": [
+    {
+     "title": "Tottenham transfer news: Spurs 'plan to accept' offers for out-of-favour player this January",
+     "url": "https://www.sportsmole.co.uk/football/spurs/transfer-talk/news/spurs-plan-to-accept-offers-for-midfield-outcast-in-january-window_612082.html",
+     "source": "Sports Mole",
+     "origin": "Sports Mole",
+     "date": "2026-12-30T11:36:05.000Z",
+     "note": "This is about Conor Gallagher"
+    },
+    {
+     "title": "View: Leeds have got greenlight to sign 163 PL app ace after transfer kitty reveal",
+     "url": "https://motleedsnews.com/transfers/how-leeds-united-have-got-greenlight-for-conor-gallagher-after-transfer-kitty-reveal",
+     "source": "MOT Leeds News",
+     "origin": "TEAMtalk",
+     "date": "2026-12-25T15:00:00.000Z",
+     "note": "This is about Conor Gallagher",
+     "kind": "opinion"
+    },
+    {
+     "title": "Leeds kept updated about 'priceless' midfielder with representatives on alert - report",
+     "url": "https://motleedsnews.com/transfers/conor-gallagher-representatives-on-alert-as-contact-made-with-leeds-united",
+     "source": "MOT Leeds News",
+     "origin": "TEAMtalk",
+     "date": "2026-12-23T14:03:22.000Z",
+     "note": "This is about Conor Gallagher"
+    }
+   ]
+  },
+  {
    "id": "mo-missanga",
    "name": "Mo Missanga",
    "done": null,
@@ -1098,7 +1098,7 @@
      "1 original source, strongest: Daily Mail"
     ]
    },
-   "heat": 0.58,
+   "heat": 0.57,
    "trend": "new",
    "days": [
     0,
@@ -1112,8 +1112,8 @@
     0,
     0,
     0,
-    0,
     1,
+    0,
     0
    ],
    "first": "2026-12-30T17:00:00.000Z",
@@ -1159,7 +1159,7 @@
      "2 original sources, strongest: Leicestershire Live"
     ]
    },
-   "heat": 0.57,
+   "heat": 0.56,
    "trend": "colder",
    "days": [
     0,
@@ -1170,8 +1170,8 @@
     0,
     0,
     0,
-    0,
-    2,
+    1,
+    1,
     0,
     0,
     0,
@@ -1229,7 +1229,7 @@
      "Someone involved has denied or played it down"
     ]
    },
-   "heat": 0.51,
+   "heat": 0.5,
    "trend": "hotter",
    "days": [
     0,
@@ -1730,8 +1730,8 @@
     0,
     0,
     0,
-    0,
     1,
+    0,
     0,
     0,
     0,
@@ -1783,7 +1783,7 @@
      "1 original source, strongest: NUFC Blog"
     ]
    },
-   "heat": 0.1,
+   "heat": 0.09,
    "trend": "colder",
    "days": [
     0,
@@ -1843,7 +1843,7 @@
      "1 original source, strongest: NUFC Blog"
     ]
    },
-   "heat": 0.1,
+   "heat": 0.09,
    "trend": "colder",
    "days": [
     0,
@@ -1911,8 +1911,8 @@
     0,
     0,
     0,
-    0,
     1,
+    0,
     0,
     0,
     0,
@@ -2048,8 +2048,8 @@
    "days": [
     0,
     0,
-    0,
     1,
+    0,
     0,
     0,
     0,
@@ -2391,6 +2391,23 @@
   }
  ],
  "news": [
+  {
+   "title": "Sam Matterface delivers reminder to Leeds fans in honest verdict on Daniel Farke's new contract",
+   "url": "https://motleedsnews.com/next-manager/sam-matterface-delivers-reminder-to-leeds-fans-in-honest-verdict-on-daniel-farkes-new-contract",
+   "source": "MOT Leeds News",
+   "origin": "MOT Leeds News",
+   "date": "2027-01-01T17:00:00.000Z",
+   "category": "Manager and staff",
+   "contract": true
+  },
+  {
+   "title": "Troy Deeney delivers 'Unbelievable' verdict on Leeds ace after what he's seen elsewhere",
+   "url": "https://motleedsnews.com/match/deeney-delivers-unbelievable-verdict-on-leeds-ace-tarik-muharemovic-after-what-hes-noticed-elsewhere",
+   "source": "MOT Leeds News",
+   "origin": "MOT Leeds News",
+   "date": "2027-01-01T16:30:00.000Z",
+   "category": "Players"
+  },
   {
    "title": "Leeds United vs Everton: Early team news as star drops hint, predicted line-up, TV details",
    "url": "https://www.yorkshireeveningpost.co.uk/sport/football/leeds-united/leeds-united-everton-anton-stach-noah-okafor-gabi-gudmundsson-joe-rodon-sean-longstaff-9535474",
@@ -3591,22 +3608,6 @@
    "category": "Injuries and team news"
   },
   {
-   "title": "Premier League underdogs: Hull vs. Leeds, Everton vs. Man City",
-   "url": "https://www.sportsmole.co.uk/football/hull-city/feature/midweek-underdogs-making-the-case-for-hull-and-everton-to-upset-the-odds_611743.html",
-   "source": "Sports Mole",
-   "origin": "Sports Mole",
-   "date": "2026-12-29T18:04:00.000Z",
-   "category": "Premier League"
-  },
-  {
-   "title": "Joe Gelhardt reveals how Leeds made his dreams come true ahead of Hull reunion",
-   "url": "https://motleedsnews.com/match/joe-gelhardt-reveals-how-leeds-united-made-his-dreams-come-true-before-hull-reunion",
-   "source": "MOT Leeds News",
-   "origin": "MOT Leeds News",
-   "date": "2026-12-29T18:00:00.000Z",
-   "category": "Players"
-  },
-  {
    "title": "Leeds United 27-28 Home Kit Info Leaked",
    "url": "https://www.footyheadlines.com/1041303232/leeds-united-27-28-home-kit-info-leaked.html",
    "source": "Footy Headlines",
@@ -3641,7 +3642,7 @@
    "auto": true,
    "status": "ok",
    "count": 2,
-   "lastOk": "2027-01-01T16:10:13.886Z",
+   "lastOk": "2027-01-01T17:10:14.606Z",
    "rating": 1,
    "change": 0,
    "judged": 0,
@@ -3656,7 +3657,7 @@
    "auto": true,
    "status": "ok",
    "count": 19,
-   "lastOk": "2027-01-01T16:10:13.886Z",
+   "lastOk": "2027-01-01T17:10:14.606Z",
    "rating": 0.85,
    "change": 0,
    "judged": 0,
@@ -3671,7 +3672,7 @@
    "auto": true,
    "status": "ok",
    "count": 15,
-   "lastOk": "2027-01-01T16:10:13.886Z",
+   "lastOk": "2027-01-01T17:10:14.606Z",
    "rating": 0.75,
    "change": 0,
    "judged": 0,
@@ -3686,7 +3687,7 @@
    "auto": true,
    "status": "ok",
    "count": 10,
-   "lastOk": "2027-01-01T16:10:13.886Z",
+   "lastOk": "2027-01-01T17:10:14.606Z",
    "rating": 0.5,
    "change": 0,
    "judged": 0,
@@ -3700,8 +3701,8 @@
    "reliability": 0.3,
    "auto": true,
    "status": "ok",
-   "count": 80,
-   "lastOk": "2027-01-01T16:10:13.886Z",
+   "count": 82,
+   "lastOk": "2027-01-01T17:10:14.606Z",
    "rating": 0.2571428571428571,
    "change": -4,
    "judged": 0,
@@ -3718,8 +3719,8 @@
    "reliability": 0.35,
    "auto": true,
    "status": "ok",
-   "count": 198,
-   "lastOk": "2027-01-01T16:10:13.886Z",
+   "count": 196,
+   "lastOk": "2027-01-01T17:10:14.606Z",
    "rating": 0.35,
    "change": 0,
    "judged": 0,
@@ -3734,7 +3735,7 @@
    "auto": true,
    "status": "ok",
    "count": 20,
-   "lastOk": "2027-01-01T16:10:13.886Z",
+   "lastOk": "2027-01-01T17:10:14.606Z",
    "rating": 0.9,
    "change": 0,
    "judged": 0,
@@ -3748,8 +3749,8 @@
    "reliability": 0.88,
    "auto": true,
    "status": "ok",
-   "count": 4,
-   "lastOk": "2027-01-01T16:10:13.886Z",
+   "count": 3,
+   "lastOk": "2027-01-01T17:10:14.606Z",
    "rating": 0.88,
    "change": 0,
    "judged": 0,
@@ -3764,7 +3765,7 @@
    "auto": true,
    "status": "ok",
    "count": 20,
-   "lastOk": "2027-01-01T16:10:13.886Z",
+   "lastOk": "2027-01-01T17:10:14.606Z",
    "rating": 0.85,
    "change": 0,
    "judged": 0,
@@ -3779,7 +3780,7 @@
    "auto": true,
    "status": "ok",
    "count": 25,
-   "lastOk": "2027-01-01T16:10:13.886Z",
+   "lastOk": "2027-01-01T17:10:14.606Z",
    "rating": 0.6,
    "change": 0,
    "judged": 0,
@@ -3794,7 +3795,7 @@
    "auto": true,
    "status": "ok",
    "count": 100,
-   "lastOk": "2027-01-01T16:10:13.886Z",
+   "lastOk": "2027-01-01T17:10:14.606Z",
    "rating": 0.9,
    "change": 0,
    "judged": 0,
@@ -3809,7 +3810,7 @@
    "auto": true,
    "status": "ok",
    "count": 0,
-   "lastOk": "2027-01-01T16:10:13.886Z",
+   "lastOk": "2027-01-01T17:10:14.606Z",
    "rating": 0.85,
    "change": 0,
    "judged": 0,
@@ -3824,7 +3825,7 @@
    "auto": true,
    "status": "ok",
    "count": 25,
-   "lastOk": "2027-01-01T16:10:13.886Z",
+   "lastOk": "2027-01-01T17:10:14.606Z",
    "rating": 0.9,
    "change": 0,
    "judged": 0,
@@ -3839,7 +3840,7 @@
    "auto": true,
    "status": "ok",
    "count": 10,
-   "lastOk": "2027-01-01T16:10:13.886Z",
+   "lastOk": "2027-01-01T17:10:14.606Z",
    "rating": 0.7,
    "change": 0,
    "judged": 0,
@@ -3854,7 +3855,7 @@
    "auto": true,
    "status": "ok",
    "count": 10,
-   "lastOk": "2027-01-01T16:10:13.886Z",
+   "lastOk": "2027-01-01T17:10:14.606Z",
    "rating": 0.8,
    "change": 0,
    "judged": 0,
@@ -3869,7 +3870,7 @@
    "auto": true,
    "status": "ok",
    "count": 100,
-   "lastOk": "2027-01-01T16:10:13.886Z",
+   "lastOk": "2027-01-01T17:10:14.606Z",
    "rating": 0.55,
    "change": 0,
    "judged": 0,
@@ -3884,7 +3885,7 @@
    "auto": true,
    "status": "ok",
    "count": 50,
-   "lastOk": "2027-01-01T16:10:13.886Z",
+   "lastOk": "2027-01-01T17:10:14.606Z",
    "rating": 0.6,
    "change": 0,
    "judged": 0,
@@ -3899,7 +3900,7 @@
    "auto": true,
    "status": "ok",
    "count": 4,
-   "lastOk": "2027-01-01T16:10:13.886Z",
+   "lastOk": "2027-01-01T17:10:14.606Z",
    "rating": 0.75,
    "change": 0,
    "judged": 0,
@@ -4315,7 +4316,7 @@
     }
    ]
   },
-  "checked": "2027-01-01T16:10:13.886Z",
+  "checked": "2027-01-01T17:10:14.606Z",
   "tvAt": "2027-01-01T11:44:26.135Z",
   "officials": {
    "referee": "Farai Hallam",
@@ -5469,7 +5470,7 @@
     ]
    }
   ],
-  "at": "2027-01-01T16:10:13.886Z",
+  "at": "2027-01-01T17:10:14.606Z",
   "week": {
    "no": 19,
    "matches": [
@@ -5593,7 +5594,7 @@
     27,
     21
    ],
-   "at": "2027-01-01T16:10:13.886Z"
+   "at": "2027-01-01T17:10:14.606Z"
   }
  },
  "season": {
@@ -6135,7 +6136,7 @@
     "until": "8 January 2027"
    }
   ],
-  "at": "2027-01-01T16:10:13.886Z"
+  "at": "2027-01-01T17:10:14.606Z"
  },
  "window": {
   "name": "January 2027",
@@ -6564,22 +6565,27 @@
   ]
  },
  "brief": {
-  "at": "2027-01-01T16:10:26.809Z",
-  "overall": "Daniel Farke has signed a new contract until 2029 amid several transfer reports and a recent major victory.",
+  "at": "2027-01-01T17:10:23.634Z",
+  "overall": null,
   "points": [
    {
-    "topic": "Transfers",
-    "text": "Leeds are reportedly monitoring Cardiff City midfielder Jack Moylan. Bilal El Khannouss is also being linked with a move to Elland Road from Stuttgart.",
+    "topic": "Manager",
+    "text": "Daniel Farke has signed a new contract extension that will keep him at the club until the summer of 2029.",
     "from": [
      {
-      "title": "Leeds eye scoring sensation who's just enjoyed an 'astonishing' 2026 - report",
-      "url": "https://motleedsnews.com/transfers/how-much-cardiff-city-are-after-as-leeds-united-eye-scoring-sensation-jack-moylan",
+      "title": "Sam Matterface delivers reminder to Leeds fans in honest verdict on Daniel Farke's new contract",
+      "url": "https://motleedsnews.com/next-manager/sam-matterface-delivers-reminder-to-leeds-fans-in-honest-verdict-on-daniel-farkes-new-contract",
       "source": "MOT Leeds News"
      },
      {
-      "title": "£30m star poised to leave as Farke & Leeds want him already - report",
-      "url": "https://motleedsnews.com/transfers/bilal-el-khannouss-poised-to-quit-as-leeds-united-and-daniel-farke-want-30m-star",
+      "title": "Henry Winter shares two-word reaction to Daniel Farke contract news at Leeds",
+      "url": "https://motleedsnews.com/match/henry-winter-shares-two-word-reaction-to-daniel-farke-contract-news-at-leeds",
       "source": "MOT Leeds News"
+     },
+     {
+      "title": "Leeds United news: Daniel Farke signs new Elland Road deal with contract length revealed",
+      "url": "https://www.sportsmole.co.uk/football/leeds-united/news/how-long-farke-contract-length-revealed-following-leeds-annoucement_612246.html",
+      "source": "Sports Mole"
      }
     ]
    },
@@ -6595,48 +6601,6 @@
     ]
    },
    {
-    "topic": "Manager",
-    "text": "Daniel Farke has signed a new contract extension that will keep him at the club until at least the summer of 2029.",
-    "from": [
-     {
-      "title": "Henry Winter shares two-word reaction to Daniel Farke contract news at Leeds",
-      "url": "https://motleedsnews.com/match/henry-winter-shares-two-word-reaction-to-daniel-farke-contract-news-at-leeds",
-      "source": "MOT Leeds News"
-     },
-     {
-      "title": "Leeds United news: Daniel Farke signs new Elland Road deal with contract length revealed",
-      "url": "https://www.sportsmole.co.uk/football/leeds-united/news/how-long-farke-contract-length-revealed-following-leeds-annoucement_612246.html",
-      "source": "Sports Mole"
-     },
-     {
-      "title": "Farke signs new Leeds contract",
-      "url": "https://www.skysports.com/football/news/11715/13628918/daniel-farke-leeds-manager-signs-new-contract-until-the-summer-of-2029",
-      "source": "Sky Sports"
-     },
-     {
-      "title": "Daniel Farke signs new Leeds United contact with length of deal revealed",
-      "url": "https://www.leeds-live.co.uk/sport/leeds-united/daniel-farke-signs-new-leeds-35123042",
-      "source": "Leeds Live"
-     }
-    ]
-   },
-   {
-    "topic": "Other",
-    "text": "Mateo Joseph is planning to use January to regain fitness before exploring his transfer options at the end of the window.",
-    "from": [
-     {
-      "title": "Leeds United man makes January plan clear – Will be exploring his options",
-      "url": "https://sportwitness.co.uk/leeds-united-man-makes-january-plan-clear-will-be-exploring-his-options/",
-      "source": "Sport Witness"
-     },
-     {
-      "title": "Leeds man responds to Barcelona rumours – Spain return would be welcomed",
-      "url": "https://sportwitness.co.uk/leeds-man-responds-to-barcelona-rumours-spain-return-would-be-welcomed/",
-      "source": "Sport Witness"
-     }
-    ]
-   },
-   {
     "topic": "Other",
     "text": "Abbie Graham donated Christmas presents to children at Healthy Holidays.",
     "from": [
@@ -6648,6 +6612,6 @@
     ]
    }
   ],
-  "stories": 45
+  "stories": 16
  }
 }
