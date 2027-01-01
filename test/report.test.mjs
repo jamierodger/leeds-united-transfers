@@ -1,4 +1,5 @@
 // The last match: score, scorers, stats, facts, quotes and records. The page and the stories are small made-up copies.
+import { readFileSync } from 'node:fs';
 import test from 'node:test'; import assert from 'node:assert/strict'; import { execFileSync } from 'node:child_process';
 import { parseStats, bestLine, quotesFrom, recordsFrom, factsOf, pickQuotes, pickRecords, updateReport, reportView } from '../src/report.mjs'; import { addDetails } from '../src/details.mjs';
 const stat = (k, h, a) => `<div><h4>${k}</h4><div><div><span>Hull City:</span>${h}</div><div><span>Leeds:</span>${a}</div></div></div>`, goal = (n, ...m) => `<li>${n} (${m.map(([t, x = '']) => `<span><span aria-hidden="true">${t}&#x27;</span><span class="hide">${t}th minute</span></span>${x}`).join(', ')})</li>`;
@@ -68,4 +69,14 @@ test('last match page: its own tab for both clubs, with the vote on it and no sc
   const { readFileSync } = await import('node:fs'), html = readFileSync(new URL('../public/index.html', import.meta.url), 'utf8');
   assert.match(html, /match:\['match','match','Next match'\],last:\['match','last','Last match'\]/); const at = html.indexOf('<section id="v-last"'), next = html.slice(html.indexOf('<section id="v-match"'), at), last = html.slice(at, html.indexOf('</section>', at));
   assert.ok(!/id="motm"/.test(next) && /id="motm"/.test(last)); assert.ok(!/off:\[[^\]]*'last'/.test(html)); assert.ok(!/href="#match"><span>Man of the match/.test(html)); assert.match(html, /if\(shut\)\{set\('lteams',''\)/);
+});
+test('the page never mixes two opponents, and the summary has the latest result', () => {
+  const html = readFileSync(new URL('../public/index.html', import.meta.url), 'utf8'), cut = (a, b) => html.slice(html.indexOf(a), html.indexOf(b, html.indexOf(a)));
+  const code = cut('const over=x=>', 'const today='), run = (D, now, hidden = null) => new Function('D', 'Date', 'US', 'lastM', 'hid', 'E', 'TZ', 'surn', code + ';return {ready:ready(),next:nextF()[0]?.id,line:resLine()}')(D, class extends Date { constructor(...a) { super(...(a.length ? a : [now])); } static now() { return now; } }, { short: 'Boro' }, () => D.matchday.last, () => hidden, x => x, { timeZone: 'Europe/London' }, n => n.split(' ').slice(1).join(' ') || n);
+  const a = { id: 'a', date: '2027-01-01T15:00:00Z' }, b = { id: 'b', date: '2027-01-09T12:15:00Z' }, last = { id: 'a', opponent: 'Preston North End', comp: 'Championship', date: a.date, us: 7, them: 1, report: { goals: { us: [{ name: 'Aidan Morris', at: [{ min: '16' }, { min: '35' }] }, { name: 'Sam Byram', at: [{ min: '48' }] }], them: [] } } }, at = t => Date.parse('2027-01-01T' + t + ':00Z');
+  const D = { matchday: { next: a, fixtures: [a, b], last } };
+  let r = run(D, at('17:20')); assert.deepEqual([r.ready, r.next], [true, 'a']); r = run(D, at('17:45')); assert.deepEqual([r.ready, r.next], [false, 'b']); // the details are still about the old opponent
+  D.matchday.next = b; r = run(D, at('18:15')); assert.deepEqual([r.ready, r.next], [true, 'b']);
+  assert.match(r.line, /Boro won 7–1 against Preston North End in the Championship on Friday\. Scorers: Morris \(2\), Byram\./); assert.equal(run(D, at('18:15'), last).line, ''); assert.equal(run(D, at('18:15') + 3 * 864e5).line, '');
+  last.us = 0; last.them = 2; last.report = null; assert.match(run(D, at('18:15')).line, /Boro lost 2–0 to Preston North End in the Championship on Friday\.<span/); last.them = 0; assert.match(run(D, at('18:15')).line, /Boro drew 0–0 with Preston/);
 });
