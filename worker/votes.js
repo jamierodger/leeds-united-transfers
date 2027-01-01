@@ -1,6 +1,6 @@
 // Fan votes: one small counter per match, and one per season for the final position. It keeps a random device number and the vote, and no names or addresses.
 import { keepPick } from './league.js';
-import { file } from './clubs.js';
+import { LEEDS, boxName, file } from './clubs.js';
 const HOUR = 36e5, DAY = 24 * HOUR;
 export const OPENS = 105 * 60000, FOR = 5 * DAY; // man of the match opens 1h45 after kick-off and runs until the next kick-off, for at most five days
 const reply = (o, status = 200) => Response.json(o, { status, headers: { 'cache-control': 'no-store' } });
@@ -16,14 +16,14 @@ export function openFor(data, id, now) {
   return { score: now < ko && !m.tbc, motm: now >= ko + OPENS && now < Math.min(after, ko + FOR), players: voteFor(data, m) };
 }
 // Where will the club finish? One prediction each season, open until the date in public/team.json.
-async function finish(req, env, id, now) {
+async function finish(req, env, id, now, club) {
   if (req.method !== 'GET' && req.method !== 'POST') return reply({ error: 'Not allowed' }, 405);
-  const team = await file(env, 'team.json').catch(() => null); if (!team || id !== 'finish-' + team.season) return reply({ error: 'No such vote' }, 404);
-  const box = env.VOTES.get(env.VOTES.idFromName(id)); if (req.method === 'GET') return box.fetch('https://votes.local/');
+  const team = await file(env, 'team.json', club).catch(() => null); if (!team || id !== 'finish-' + team.season) return reply({ error: 'No such vote' }, 404);
+  const box = env.VOTES.get(env.VOTES.idFromName(boxName(club, id))); if (req.method === 'GET') return box.fetch('https://votes.local/');
   const b = await ballot(req); if (b instanceof Response) return b;
   if (b.kind !== 'finish' || !/^[1-9]\d?$/.test(b.value) || +b.value > team.teams) return reply({ error: 'Vote not understood' }, 400);
   if (now > Date.parse(team.finishCloses)) return reply({ error: 'Predictions have closed' }, 409);
-  return cast(env, id, box, req, b, now);
+  return cast(env, id, box, req, b, now, club);
 }
 // Reads a vote, and turns away anything from another website or without a proper device number.
 async function ballot(req) {
@@ -31,17 +31,17 @@ async function ballot(req) {
   const text = await req.text(); let b; try { b = text.length < 400 ? JSON.parse(text) : null; } catch { b = null; }
   return b && /^[0-9a-f]{8}(?:-[0-9a-f]{4}){3}-[0-9a-f]{12}$/.test(b.voter) ? b : reply({ error: 'Vote not understood' }, 400);
 }
-const cast = async (env, id, box, req, b, now) => { const r = await box.fetch('https://votes.local/', { method: 'POST', body: JSON.stringify({ kind: b.kind, value: b.value, voter: b.voter, ip: req.headers.get('cf-connecting-ip') || '' }) }); if (r.ok) await keepPick(env, id, b, now); return r; };
-export async function vote(req, env, now = Date.now()) {
-  const id = new URL(req.url).pathname.slice('/votes/'.length); if (id.startsWith('finish-')) return finish(req, env, id, now);
+const cast = async (env, id, box, req, b, now, club) => { const r = await box.fetch('https://votes.local/', { method: 'POST', body: JSON.stringify({ kind: b.kind, value: b.value, voter: b.voter, ip: req.headers.get('cf-connecting-ip') || '' }) }); if (r.ok) await keepPick(env, id, b, now, club); return r; };
+export async function vote(req, env, now = Date.now(), club = LEEDS) {
+  const id = new URL(req.url).pathname.slice('/votes/'.length); if (id.startsWith('finish-')) return finish(req, env, id, now, club);
   if (!/^\d{4}-\d\d-\d\d-[a-z0-9-]{2,40}$/.test(id)) return reply({ error: 'No such match' }, 404);
   if (req.method !== 'GET' && req.method !== 'POST') return reply({ error: 'Not allowed' }, 405);
-  const data = await file(env, 'data.json').catch(() => null), open = openFor(data, id, now); if (!open) return reply({ error: 'No such match' }, 404);
-  const box = env.VOTES.get(env.VOTES.idFromName(id)); if (req.method === 'GET') return box.fetch('https://votes.local/');
+  const data = await file(env, 'data.json', club).catch(() => null), open = openFor(data, id, now); if (!open) return reply({ error: 'No such match' }, 404);
+  const box = env.VOTES.get(env.VOTES.idFromName(boxName(club, id))); if (req.method === 'GET') return box.fetch('https://votes.local/');
   const b = await ballot(req); if (b instanceof Response) return b;
   if (b.kind === 'score' ? !/^(?:\d|1\d)-(?:\d|1\d)$/.test(b.value) : b.kind !== 'motm' || !open.players.some(p => flat(p) === flat(b.value))) return reply({ error: 'Vote not understood' }, 400);
   if (!open[b.kind]) return reply({ error: b.kind === 'score' ? 'Predictions closed at kick-off' : 'Voting is closed' }, 409);
-  return cast(env, id, box, req, b, now);
+  return cast(env, id, box, req, b, now, club);
 }
 export class Votes {
   constructor(ctx) {

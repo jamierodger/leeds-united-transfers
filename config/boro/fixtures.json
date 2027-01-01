@@ -1,0 +1,48 @@
+{
+ "_help": "Typed by hand, as the club's own fixture page cannot be read. Cup ties go here, and league games whose time has been announced but is not in the league's list yet. Times are UK times. Checked 1 January 2027 on ESPN and live TV listings.",
+ "games": [
+  {
+   "date": "2027-01-01",
+   "time": "15:00",
+   "opponent": "Preston North End",
+   "home": true,
+   "comp": "Championship"
+  },
+  {
+   "date": "2027-01-09",
+   "time": "12:15",
+   "opponent": "Sunderland",
+   "home": false,
+   "comp": "FA Cup",
+   "venue": "Stadium of Light"
+  },
+  {
+   "date": "2027-01-16",
+   "time": "15:00",
+   "opponent": "Cardiff City",
+   "home": false,
+   "comp": "Championship"
+  },
+  {
+   "date": "2027-01-23",
+   "time": "15:00",
+   "opponent": "Charlton Athletic",
+   "home": false,
+   "comp": "Championship"
+  },
+  {
+   "date": "2027-01-27",
+   "time": "19:45",
+   "opponent": "Wrexham",
+   "home": true,
+   "comp": "Championship"
+  },
+  {
+   "date": "2027-01-30",
+   "time": "15:00",
+   "opponent": "Watford",
+   "home": true,
+   "comp": "Championship"
+  }
+ ]
+}

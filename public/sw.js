@@ -1,6 +1,6 @@
 // The app opens from its saved copy straight away, and fetches any newer version in the background for next time.
 // The news is always asked for fresh. If that takes over 2.5 seconds, or there is no signal, the last copy is shown.
-const CACHE = 'our-end-30', SHELL = ['./', 'data.json', 'manifest.webmanifest', 'icon-192.png', 'team.json', 'history.json', 'careers.json', 'games.json', 'contracts.json', 'fonts/gabarito.woff2', 'fonts/hanken.woff2'];
+const CACHE = 'our-end-31', SHELL = ['./', 'data.json', 'manifest.webmanifest', 'icon-192.png', 'team.json', 'history.json', 'careers.json', 'games.json', 'contracts.json', 'fonts/gabarito.woff2', 'fonts/hanken.woff2'];
 self.addEventListener('install', e => e.waitUntil(caches.open(CACHE).then(c => c.addAll(SHELL.map(u => new Request(u, { cache: 'reload' })))).then(() => self.skipWaiting())));
 // Pages from before our-end-9 cannot refresh themselves when a new version arrives, so they are reopened from here. Newer pages do it in index.html.
 self.addEventListener('activate', e => e.waitUntil(caches.keys().then(async ks => {
@@ -10,7 +10,7 @@ self.addEventListener('activate', e => e.waitUntil(caches.keys().then(async ks =
 })));
 self.addEventListener('fetch', e => {
   const u = new URL(e.request.url), font = /^fonts\.(googleapis|gstatic)\.com$/.test(u.hostname);
-  if (e.request.method !== 'GET' || /^\/(votes|league|alerts|feedback|owner)\//.test(u.pathname) || (u.origin !== location.origin && !font)) return;
+  if (e.request.method !== 'GET' || /^\/(?:boro\/)?(votes|league|alerts|feedback|owner)\//.test(u.pathname) || (u.origin !== location.origin && !font)) return;
   const page = e.request.mode === 'navigate' && u.pathname === new URL('./', self.registration.scope).pathname, news = u.pathname.endsWith('/data.json'), key = page ? './' : e.request;
   const cache = caches.open(CACHE), get = async () => { const c = await cache, r = await fetch(e.request); if (r.ok || r.type === 'opaque') await c.put(key, r.clone()); return r; };
   const saved = () => cache.then(c => c.match(key, { ignoreSearch: !font }));

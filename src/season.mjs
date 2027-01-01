@@ -16,7 +16,7 @@ export function readTable(text) {
   const blocks = t.slice(from, t.indexOf('\n|}', from) < 0 ? undefined : t.indexOf('\n|}', from)).split(/\n\|-[^\n]*/).slice(1);
   let heads = null; const rows = [], open = [];
   for (const b of blocks) {
-    if (/^\s*!/m.test(b) && !heads) { heads = b.split(/\n!|!!/).map(plain).filter(Boolean); continue; }
+    if (/^\s*!/m.test(b) && !heads) { heads = b.replace(/^\s*!/, '').split(/\n!|!!/).map(h => plain(h.replace(/^\s*(?:[\w-]+\s*=\s*(?:"[^"]*"|[^\s|]+)\s*)+\|/, ''))).filter(Boolean); continue; }
     const cells = b.replace(/^\s*\|/, '').split(/\|\||\n\|/); if (!heads || !b.trim()) continue; const row = [];
     for (let c = 0; c < heads.length;) {
       if (open[c]?.left > 0) { row[c] = open[c].v; open[c++].left--; continue; }
@@ -29,6 +29,21 @@ export function readTable(text) {
   return rows;
 }
 const part = (c, title, level) => { const m = c.match(new RegExp(`^={${level}}\\s*${title}\\s*={${level}}\\s*$`, 'm')); if (!m) return ''; const s = c.slice(m.index + m[0].length), e = s.search(new RegExp(`^={2,${level}}[^=]`, 'm')); return e < 0 ? s : s.slice(0, e); };
+// Some clubs' season pages use other headings and columns. Each table is then known by its columns and the heading above it.
+export function looseDeals(c) {
+  const out = []; let head = [], from = 0;
+  for (const m of c.matchAll(/^(={2,5})\s*(.*?)\s*\1\s*$|^\{\|/gm)) {
+    if (m[1]) { head = [...head.filter(h => h.n < m[1].length), { n: m[1].length, t: m[2] }]; continue; } if (m.index < from) continue;
+    const end = c.indexOf('\n|}', m.index), t = c.slice(m.index, end < 0 ? undefined : end + 3).replace(/\n\|-[^\n]*\n!\s*colspan[^\n]*(?:academy|under-)[\s\S]*?(?=\n\|\}|$)/i, '').replace(/^!\s*colspan\s*=\s*"?\d+"?[^\n]*$/gm, '').replace(/^(\{\|[^\n]*(?:\n\|\+[^\n]*)?)\n+(?=\s*!)/, '$1\n|-\n'), where = head.map(h => h.t).join(' > ') + ' ' + (t.match(/^\|\+(.*)$/m)?.[1] || ''); from = end < 0 ? c.length : end;
+    if (/academy|under[- ]?\d|youth|women|friendl/i.test(where)) continue;
+    for (const r of readTable(t)) {
+      const k = re => Object.keys(r).find(x => re.test(x)), who = k(/^(?:player|name)$/i), to = k(/^(?:to|loaned to|to club|joined|new club|subsequent club)$/i), by = k(/^(?:from|loaned from|from club|previous club)$/i), on = k(/^(?:date|date from|start date|from date)$/i), till = k(/^(?:date to|date until|until|end date|on loan until|loaned until|expires)$/i); if (!who || !on || !(to || by)) continue;
+      const loan = /loan/i.test(where) || !!till || /loan/i.test(Object.keys(r).join(' ')), side = to ? 'out' : 'in', name = plain(r[who]), date = day(plain(r[on])), other = plain(r[to || by]), fee = plain(r[k(/^fee$/i)] || ''); if (!name || !date) continue;
+      out.push({ name, page: r[who].match(/\[\[(?!File:|Image:)([^\]|#]+)/)?.[1].trim() || null, pos: plain(r[k(/^pos/i)] || ''), type: loan ? 'loan-' + side : side, club: /^(unattached|released|retired|free agent)?$/i.test(other) ? null : other, fee: /released/i.test(fee + other) ? 'Released' : fee || null, date, until: till ? plain(r[till]).match(/\d{1,2} [A-Z][a-z]+ 20\d\d/)?.[0] || null : null, url: Object.values(r).join('').match(/\u0001(https?:[^\u0001]+)\u0001/)?.[1] || null });
+    }
+  }
+  return out;
+}
 export function parseSeason(text) {
   const c = text.replace(/<!--[\s\S]*?-->/g, ''), deals = [], cups = [];
   for (const [title, type] of [['In', 'in'], ['Out', 'out'], ['Loan in', 'loan-in'], ['Loan out', 'loan-out']]) for (const r of readTable(part(c, title, 3))) {
@@ -36,12 +51,13 @@ export function parseSeason(text) {
     const club = plain(r.From || r.To || ''), fee = plain(r.Fee || ''), pos = plain(r['Pos.'] || '');
     deals.push({ name, page: raw.match(/\[\[([^\]|#]+)/)?.[1].trim() || null, pos, type, club: /^(unattached|released|retired|free agent)?$/i.test(club) ? null : club, fee: /released/i.test(fee + club) ? 'Released' : fee || null, date, until: r['Date to'] ? plain(r['Date to']).match(/\d{1,2} [A-Z][a-z]+ 20\d\d/)?.[0] || null : null, url: Object.values(r).join('').match(/\u0001(https?:[^\u0001]+)\u0001/)?.[1] || null });
   }
+  if (!deals.length) deals.push(...looseDeals(c));
   for (const comp of ['FA Cup', 'EFL Cup']) for (const b of part(c, comp, 3).split(/\{\{\s*football box collapsible/i).slice(1)) {
     const f = k => plain(noTemplates(b.match(new RegExp(`\\|\\s*${k}\\s*=([^\\n]*)`))?.[1] || '')), s = f('score').match(/(\d+)\s*[–-]\s*(\d+)/), date = day(f('date')); if (!s || !date) continue;
     const home = looksUs(f('team1')), us = +s[home ? 1 : 2], them = +s[home ? 2 : 1], pens = f('penaltyscore').match(/(\d+)\s*[–-]\s*(\d+)/);
     cups.push({ comp, round: f('round'), date, home, opponent: f(home ? 'team2' : 'team1'), us, them, r: us > them ? 'W' : us < them ? 'L' : 'D', ...(pens && { pens: home ? [+pens[1], +pens[2]] : [+pens[2], +pens[1]] }) });
   }
-  if (deals.length < 5) throw new Error(`only ${deals.length} deals found`);
+  if (deals.length < 5) throw new Error(`only ${deals.length} deals found. Headings and columns: ` + [...c.matchAll(/^={2,5}.*=+\s*$|^!.*$/gm)].map(m => m[0].trim()).filter((x, i, a) => a.indexOf(x) === i).join(' ¦ ').slice(0, 700) + ' First table: ' + JSON.stringify(part(c, '(?:In|Transfers in|Incoming)', 3).slice(0, 1500)));
   return { deals, cups };
 }
 export async function updateSeason(state, { f = fetch, now = Date.now(), log = () => {} } = {}) {

@@ -7,8 +7,10 @@ import { norm } from './extract.mjs';
 import { club, inLeague } from './club.mjs';
 const LG = club.league, DIVISIONS = { E0: 'Premier League', E1: 'Championship' }, HOUR = 36e5, DAY = 24 * HOUR, OVER = 2.5 * HOUR;
 export const season = now => { const d = new Date(now), y = d.getUTCFullYear() - (d.getUTCMonth() < 6 ? 1 : 0); return { long: `${y}–${String(y + 1).slice(2)}`, dash: `${y}-${String(y + 1).slice(2)}`, short: String(y).slice(2) + String(y + 1).slice(2) }; };
-const SHORT = { 'Manchester City': 'Man City', 'Manchester United': 'Man Utd', 'Nottingham Forest': 'Nott’m Forest', 'Brighton & Hove Albion': 'Brighton', 'Tottenham Hotspur': 'Tottenham', 'Newcastle United': 'Newcastle', 'West Ham United': 'West Ham', 'Wolverhampton Wanderers': 'Wolves', 'Leeds United': 'Leeds', 'Coventry City': 'Coventry', 'Hull City': 'Hull', 'Ipswich Town': 'Ipswich', 'Leicester City': 'Leicester' };
-const ALIAS = { 'man city': 'manchester city', 'man united': 'manchester united', 'man utd': 'manchester united', "nott'm forest": 'nottingham forest', 'nottm forest': 'nottingham forest', spurs: 'tottenham hotspur', wolves: 'wolverhampton wanderers' };
+const LISTED = !club.pages.fixtures; // our fixtures come from the league's list, so it has to say which times are not known yet
+const SHORT = { 'Manchester City': 'Man City', 'Manchester United': 'Man Utd', 'Nottingham Forest': 'Nott’m Forest', 'Brighton & Hove Albion': 'Brighton', 'Tottenham Hotspur': 'Tottenham', 'Newcastle United': 'Newcastle', 'West Ham United': 'West Ham', 'Wolverhampton Wanderers': 'Wolves', 'Leeds United': 'Leeds', 'Coventry City': 'Coventry', 'Hull City': 'Hull', 'Ipswich Town': 'Ipswich', 'Leicester City': 'Leicester', 'Preston North End': 'Preston', 'West Bromwich Albion': 'West Brom', 'Queens Park Rangers': 'QPR', 'Birmingham City': 'Birmingham', 'Stoke City': 'Stoke', 'Norwich City': 'Norwich', 'Derby County': 'Derby', 'Swansea City': 'Swansea', 'Cardiff City': 'Cardiff', 'Charlton Athletic': 'Charlton', 'Blackburn Rovers': 'Blackburn', 'Lincoln City': 'Lincoln', 'Bolton Wanderers': 'Bolton' };
+if (club.short !== club.us[0]) SHORT[club.name] = club.short;
+const ALIAS = { 'man city': 'manchester city', 'man united': 'manchester united', 'man utd': 'manchester united', "nott'm forest": 'nottingham forest', 'nottm forest': 'nottingham forest', spurs: 'tottenham hotspur', wolves: 'wolverhampton wanderers', 'west brom': 'west bromwich albion', qpr: 'queens park rangers', [club.short.toLowerCase()]: club.name };
 const tidy = s => norm(String(s).replace(/&/g, ' ').replace(/\band\b/g, ' ').replace(/\b(?:A\.?F\.?C\.?|F\.?C\.?)(?=\s|$)/g, ' ')).replace(/\s+/g, ' ').trim();
 // Matches any source's spelling of a club to the table's own code.
 export function codeOf(name, names) {
@@ -27,7 +29,7 @@ export function parseWiki(text) {
   for (const [, h, a, v] of t.matchAll(/\|\s*match_([A-Z0-9]+)_([A-Z0-9]+)\s*=([^\n]*)/g)) { const s = v.replace(/<ref[\s\S]*?(?:\/>|<\/ref>)/g, '').match(/(?:^|\||\s)(\d{1,2})\s*[–-]\s*(\d{1,2})(?=\]|\s|$)/); if (s) results[h + '_' + a] ??= [+s[1], +s[2]]; }
   for (const [, k, v] of t.matchAll(/\|\s*adjust_points_([A-Z0-9]+)\s*=\s*([−-]?\d+)/g)) adjust[k] ??= +v.replace('−', '-');
   for (const [, p, k] of t.matchAll(/\|\s*result(\d+)\s*=\s*(\w+)/g)) zones[p] ??= k;
-  for (const [, k, v] of t.matchAll(/\|\s*text_(\w+)\s*=([^\n]*)/g)) labels[k] ??= /relegat/i.test(v) ? 'down' : /Champions League/i.test(v) ? 'cl' : /Europa League/i.test(v) ? 'el' : /Conference League/i.test(v) ? 'ecl' : null;
+  for (const [, k, v] of t.matchAll(/\|\s*text_(\w+)\s*=([^\n]*)/g)) labels[k] ??= /relegat/i.test(v) ? 'down' : /Champions League/i.test(v) ? 'cl' : /Europa League/i.test(v) ? 'el' : /Conference League/i.test(v) ? 'ecl' : /play-?offs?/i.test(v) ? 'po' : /promot/i.test(v) ? 'up' : null;
   for (const p in zones) { zones[p] = labels[zones[p]]; if (!zones[p]) delete zones[p]; }
   if (Object.keys(names).length !== LG.clubs) throw new Error(`found ${Object.keys(names).length} clubs, not ${LG.clubs}`);
   return { names, results, adjust, zones };
@@ -73,12 +75,12 @@ export async function updateLeague(state, { f = fetch, now = Date.now(), log = (
     return `${rows.length} compared, ${added} added, ${fixed} corrected`;
   });
   await step('Game weeks', async () => {
-    const m = JSON.parse(await readPage(`https://raw.githubusercontent.com/openfootball/football.json/master/${S.dash}/${LG.json}.json`, f)).matches, x = m.map(q => ({ week: parseInt(q.round.match(/\d+/)), home: codeOf(q.team1, L.names), away: codeOf(q.team2, L.names), date: ukTime(q.date, q.time) }));
-    if (x.length !== LG.matches || x.some(q => !q.home || !q.away || !q.week)) throw new Error('fixture list not recognised'); for (const q of x) q.date = L.played?.[q.home + '_' + q.away] || q.date; L.fixtures = x; return `${x.length} fixtures`;
+    const m = JSON.parse(await readPage(`https://raw.githubusercontent.com/openfootball/football.json/master/${S.dash}/${LG.json}.json`, f)).matches, x = m.map(q => ({ week: parseInt(q.round.match(/\d+/)), home: codeOf(q.team1, L.names), away: codeOf(q.team2, L.names), date: ukTime(q.date, q.time), ...(LISTED && !q.time && { tbc: true }) }));
+    if (x.length !== LG.matches || x.some(q => !q.home || !q.away || !q.week)) throw new Error('fixture list not recognised'); for (const q of x) { const at = L.played?.[q.home + '_' + q.away]; if (at) { q.date = at; delete q.tbc; } } L.fixtures = x; return `${x.length} fixtures`;
   });
   await step('Odds', async () => {
     const rows = parseCsv(await readPage('https://www.football-data.co.uk/fixtures.csv', f)); L.odds = {}; L.oddsAt = now;
-    for (const r of rows) { const h = codeOf(r.HomeTeam, L.names), a = codeOf(r.AwayTeam, L.names); if (!h || !a) continue; const date = ukTime(isoDay(r.Date), r.Time), x = (L.fixtures || []).find(q => q.home === h && q.away === a); if (x) x.date = date; const o = oddsOf(r); if (o) L.odds[h + '_' + a] = { ...o, date }; }
+    for (const r of rows) { const h = codeOf(r.HomeTeam, L.names), a = codeOf(r.AwayTeam, L.names); if (!h || !a) continue; const date = ukTime(isoDay(r.Date), r.Time), x = (L.fixtures || []).find(q => q.home === h && q.away === a); if (x) { x.date = date; delete x.tbc; } const o = oddsOf(r); if (o) L.odds[h + '_' + a] = { ...o, date }; }
     return `${Object.keys(L.odds).length} matches`;
   });
   // Past league meetings with this season's clubs. Finished seasons never change, so each file is read once.

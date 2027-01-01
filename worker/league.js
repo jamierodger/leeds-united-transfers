@@ -9,7 +9,7 @@ const sha = async s => [...new Uint8Array(await crypto.subtle.digest('SHA-256', 
 const newCode = () => [...crypto.getRandomValues(new Uint8Array(12))].map(b => ABC[b & 31]).join('').replace(/(.{4})(?=.)/g, '$1-');
 export const tidyCode = s => String(s ?? '').toUpperCase().replace(/O/g, '0').replace(/[IL]/g, '1').replace(/[^0-9A-Z]/g, '');
 export const points = (pick, us, them) => { const [a, b] = pick.split('-').map(Number); return a === us && b === them ? 3 : Math.sign(a - b) === Math.sign(us - them) ? 1 : 0; };
-const box = (env, club = LEEDS) => env.LEAGUE.get(env.LEAGUE.idFromName(club.store)), call = (env, path, body) => box(env).fetch('https://league.local/' + path, { method: 'POST', body: JSON.stringify(body) });
+const box = (env, club = LEEDS) => env.LEAGUE.get(env.LEAGUE.idFromName(club.store)), call = (env, path, body, club) => box(env, club).fetch('https://league.local/' + path, { method: 'POST', body: JSON.stringify(body) });
 // The season runs from 1 July. Results come from the app's own data.
 const season = (team, data) => { const from = team.season.slice(0, 4) + '-07-01'; return { season: team.season, from, results: (data.league?.results || []).filter(r => r.us != null && r.them != null).map(r => [ukDay(r.date), r.us, r.them]) }; };
 const ukDay = d => new Date(d).toLocaleDateString('en-CA', { timeZone: 'Europe/London' });
@@ -18,33 +18,33 @@ const LIST = v => Array.isArray(v) && v.length <= 60 && v.every(x => typeof x ==
 const KEEP = { size: ONE(/^(small|standard|large|xl)$/), theme: ONE(/^(auto|light|dark|retro)$/), cards: ONE(/^(detailed|compact)$/), tab: ONE(/^[a-z]{2,12}$/), min: v => [0, 25, 45, 65].includes(v), mute: LIST, skip: LIST, rivals: LIST, spoil: YN, insta: YN, video: YN };
 export const tidySettings = o => o && typeof o === 'object' && !Array.isArray(o) ? Object.fromEntries(Object.entries(KEEP).filter(([k, ok]) => ok(o[k])).map(([k]) => [k, o[k]])) : null;
 // Copies a vote that votes.js has already checked. Voting still works if this fails.
-export async function keepPick(env, match, { kind, value, voter }, now = Date.now()) {
-  if (!env.LEAGUE) return; for (let go = 0; go < 2; go++) try { if ((await call(env, 'pick', { id: voter, kind, match, value, at: now })).ok) return; } catch (e) { console.log('League: ' + e.message); }
+export async function keepPick(env, match, { kind, value, voter }, now = Date.now(), club = LEEDS) {
+  if (!env.LEAGUE) return; for (let go = 0; go < 2; go++) try { if ((await call(env, 'pick', { id: voter, kind, match, value, at: now }, club)).ok) return; } catch (e) { console.log('League: ' + e.message); }
 }
-export async function league(req, env, now = Date.now()) {
+export async function league(req, env, now = Date.now(), club = LEEDS) {
   const u = new URL(req.url), path = u.pathname.slice('/league/'.length), post = req.method === 'POST'; if (!post && req.method !== 'GET') return reply({ error: 'Not allowed' }, 405);
-  if (!post && path === 'table') { const [t, d] = await Promise.all([asset(env, 'team.json'), asset(env, 'data.json')]); return reply({ ...await call(env, 'table', season(t, d)).then(r => r.json()), season: t.season, practice: !!t.leaguePractice }); }
+  if (!post && path === 'table') { const [t, d] = await Promise.all([asset(env, 'team.json', club), asset(env, 'data.json', club)]); return reply({ ...await call(env, 'table', season(t, d), club).then(r => r.json()), season: t.season, practice: !!t.leaguePractice }); }
   if (!post && path.startsWith('picks/')) {
-    const id = path.slice(6), md = (await asset(env, 'data.json')).matchday; if (!/^(?:\d{4}-\d\d-\d\d|finish)-[a-z0-9-]{2,40}$/.test(id)) return reply({ error: 'No such match' }, 404);
+    const id = path.slice(6), md = (await asset(env, 'data.json', club)).matchday; if (!/^(?:\d{4}-\d\d-\d\d|finish)-[a-z0-9-]{2,40}$/.test(id)) return reply({ error: 'No such match' }, 404);
     // Scores stay hidden until kick-off, so nobody can copy.
     const early = [md?.next, md?.last].some(m => m?.id === id && now < Date.parse(m.date)) || (!id.startsWith('finish-') && ![md?.next?.id, md?.last?.id].includes(id) && id.slice(0, 10) >= ukDay(now));
-    return call(env, 'picks', { match: id, early });
+    return call(env, 'picks', { match: id, early }, club);
   }
   if (!post) return reply({ error: 'Not found' }, 404);
   if (req.headers.get('origin') !== u.origin) return reply({ error: 'Not allowed' }, 403);
   const text = await req.text(); let b; try { b = text.length < (path === 'sync' ? 6000 : 600) ? JSON.parse(text) : null; } catch { b = null; } if (!b || typeof b !== 'object') return reply({ error: 'Not understood' }, 400);
   if (path !== 'restore' && !ID.test(b.voter)) return reply({ error: 'Not understood' }, 400);
-  if (path === 'me') { const [t, d] = await Promise.all([asset(env, 'team.json'), asset(env, 'data.json')]); return call(env, 'me', { id: b.voter, ...season(t, d) }); }
-  if (path === 'sync') return call(env, 'sync', { id: b.voter, rev: Number.isSafeInteger(b.rev) ? b.rev : 0, data: tidySettings(b.settings), at: now });
+  if (path === 'me') { const [t, d] = await Promise.all([asset(env, 'team.json', club), asset(env, 'data.json', club)]); return call(env, 'me', { id: b.voter, ...season(t, d) }, club); }
+  if (path === 'sync') return call(env, 'sync', { id: b.voter, rev: Number.isSafeInteger(b.rev) ? b.rev : 0, data: tidySettings(b.settings), at: now }, club);
   if (!['name', 'code', 'forget', 'restore', 'unsync'].includes(path)) return reply({ error: 'Not found' }, 404);
   const ip = req.headers.get('cf-connecting-ip') || 'none'; if (env.LEAGUE_LIMIT && !(await env.LEAGUE_LIMIT.limit({ key: ip })).success) return reply({ error: 'Too many tries. Wait a minute' }, 429);
-  if (path === 'unsync') return call(env, 'unsync', { id: b.voter });
-  if (path === 'forget') return call(env, 'forget', { id: b.voter });
-  if (path === 'restore') { const c = tidyCode(b.code); return c.length === 12 ? call(env, 'restore', { code: await sha(c) }) : reply({ error: 'A code has 12 letters and numbers' }, 400); }
+  if (path === 'unsync') return call(env, 'unsync', { id: b.voter }, club);
+  if (path === 'forget') return call(env, 'forget', { id: b.voter }, club);
+  if (path === 'restore') { const c = tidyCode(b.code); return c.length === 12 ? call(env, 'restore', { code: await sha(c) }, club) : reply({ error: 'A code has 12 letters and numbers' }, 400); }
   const code = newCode(), hash = await sha(tidyCode(code));
-  if (path === 'code') { const r = await call(env, 'code', { id: b.voter, code: hash, ip, at: now }); return r.ok ? reply({ code }) : r; }
-  const d = await asset(env, 'data.json').catch(() => ({})), t = await asset(env, 'team.json'), n = checkName(b.name, (d.squad || []).map(p => p.name)); if (n.error) return reply(n, 400);
-  const r = await call(env, 'name', { id: b.voter, ...n, code: hash, ip, at: now, ...season(t, d) }), j = await r.json(); return r.ok ? reply({ name: j.name, ...(j.made && { code }) }) : reply(j, r.status);
+  if (path === 'code') { const r = await call(env, 'code', { id: b.voter, code: hash, ip, at: now }, club); return r.ok ? reply({ code }) : r; }
+  const d = await asset(env, 'data.json', club).catch(() => ({})), t = await asset(env, 'team.json', club), n = checkName(b.name, (d.squad || []).map(p => p.name), club); if (n.error) return reply(n, 400);
+  const r = await call(env, 'name', { id: b.voter, ...n, code: hash, ip, at: now, ...season(t, d) }, club), j = await r.json(); return r.ok ? reply({ name: j.name, ...(j.made && { code }) }) : reply(j, r.status);
 }
 export class League {
   constructor(ctx) {

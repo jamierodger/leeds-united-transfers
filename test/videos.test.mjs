@@ -38,7 +38,7 @@ test('videos: only real first-team highlights of the right match', () => {
   n('Leeds United Women v Hull City highlights', 'Hull City'); n('U21 highlights: Hull City v Leeds', 'Hull City'); n('Hull City 1-2 Leeds | reaction and highlights', 'Hull City'); n('Hull v Everton highlights', 'Hull City'); assert.deepEqual([secs('PT1H2M3S'), secs('PT45S'), secs('')], [3723, 45, null]);
 });
 test('screens: rival names, red for out, compact for new people, and videos only after a yes', () => {
-  const rv = /const RV=(\{.*?\}),ASIS/.exec(html)[1], RV = eval(`(${rv})`); assert.deepEqual(Object.keys(RV), ['mu', 'mc', 'ht', 'sw']); assert.ok(!Object.values(RV).some(v => /chelsea/i.test(v[0])));
+  const rv = /rivals:(\{.*?\})\},\nboro:/.exec(html)[1], RV = eval(`(${rv})`); assert.deepEqual(Object.keys(RV), ['mu', 'mc', 'ht', 'sw']); assert.ok(!Object.values(RV).some(v => /chelsea/i.test(v[0])));
   for (const [k, a] of Object.entries({ mu: ['Man Utd', 'Manchester United', 'Man United'], mc: ['Man City', 'Manchester City'], ht: ['Huddersfield'], sw: ['Sheffield Wednesday', 'Sheff Wed'] })) for (const x of a) assert.ok(RV[k][2].test(x), x); assert.ok(!Object.values(RV).some(v => ['Sheffield United', 'Leeds', 'Manchester City sign striker'].some(x => v[2].test(x))));
   assert.match(html, /\.st\.out,\.st\.suspended\{background:#b91c2c\}/); assert.match(html, /rivals:\[\],spoil:false,insta:false,video:false/); assert.match(html, /cards:localStorage\.getItem\(US\.saved\+'seen'\)\?'detailed':START/); assert.match(html, /START=screen\.width>=1100&&matchMedia\('\(hover:hover\) and \(pointer:fine\)'\)\.matches\?'detailed':'compact'/); assert.ok(!/<(?:iframe|script)[^>]*src="https:\/\/www\.youtube/.test(html)); assert.match(html, /youtube-nocookie/);
 });

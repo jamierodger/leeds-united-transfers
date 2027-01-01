@@ -1,0 +1,193 @@
+{
+ "_help": "Only the starting point, from Wikipedia on 1 January 2027. The tracker keeps its own squad record after the first run.",
+ "page": null,
+ "wikipedia": "Middlesbrough F.C.",
+ "squad": [
+  {
+   "number": 1,
+   "name": "Radek Vítek",
+   "position": "Goalkeeper"
+  },
+  {
+   "number": 2,
+   "name": "Callum Brittain",
+   "position": "Defender"
+  },
+  {
+   "number": 3,
+   "name": "Sam Byram",
+   "position": "Defender"
+  },
+  {
+   "number": 4,
+   "name": "Ashley Phillips",
+   "position": "Defender"
+  },
+  {
+   "number": 5,
+   "name": "Alfie Jones",
+   "position": "Defender"
+  },
+  {
+   "number": 6,
+   "name": "Sebastian Berhalter",
+   "position": "Midfielder"
+  },
+  {
+   "number": 7,
+   "name": "Will Lankshear",
+   "position": "Forward"
+  },
+  {
+   "number": 8,
+   "name": "Riley McGree",
+   "position": "Midfielder"
+  },
+  {
+   "number": 9,
+   "name": "Tommy Conway",
+   "position": "Forward"
+  },
+  {
+   "number": 10,
+   "name": "Aidan Morris",
+   "position": "Midfielder"
+  },
+  {
+   "number": 11,
+   "name": "Amario Cozier-Duberry",
+   "position": "Forward",
+   "loanFrom": "Brighton & Hove Albion"
+  },
+  {
+   "number": 12,
+   "name": "Luke Ayling",
+   "position": "Defender"
+  },
+  {
+   "number": 13,
+   "name": "David Strelec",
+   "position": "Forward"
+  },
+  {
+   "number": 14,
+   "name": "Myles Peart-Harris",
+   "position": "Midfielder"
+  },
+  {
+   "number": 16,
+   "name": "Jeremy Sarmiento",
+   "position": "Midfielder"
+  },
+  {
+   "number": 17,
+   "name": "Max Arfsten",
+   "position": "Defender"
+  },
+  {
+   "number": 18,
+   "name": "Connor Barron",
+   "position": "Midfielder",
+   "loanFrom": "Rangers"
+  },
+  {
+   "number": 19,
+   "name": "Leo Castledine",
+   "position": "Midfielder"
+  },
+  {
+   "number": 21,
+   "name": "Rokas Pukštas",
+   "position": "Midfielder"
+  },
+  {
+   "number": 22,
+   "name": "Kyle Joseph",
+   "position": "Forward"
+  },
+  {
+   "number": 25,
+   "name": "George Edmundson",
+   "position": "Defender"
+  },
+  {
+   "number": 28,
+   "name": "Law McCabe",
+   "position": "Midfielder"
+  },
+  {
+   "number": 29,
+   "name": "Adilson Malanda",
+   "position": "Defender"
+  },
+  {
+   "number": 30,
+   "name": "Neto Borges",
+   "position": "Defender"
+  },
+  {
+   "number": 31,
+   "name": "Sol Brynn",
+   "position": "Goalkeeper"
+  },
+  {
+   "number": 33,
+   "name": "Jon McLaughlin",
+   "position": "Goalkeeper"
+  },
+  {
+   "number": 44,
+   "name": "Cruz Ibeh",
+   "position": "Midfielder"
+  }
+ ],
+ "onLoan": [
+  {
+   "name": "Finley Munroe",
+   "position": "Defender",
+   "club": "Blackpool",
+   "until": "30 June 2027"
+  },
+  {
+   "name": "Sontje Hansen",
+   "position": "Forward",
+   "club": "Gaziantep",
+   "until": "30 June 2027"
+  },
+  {
+   "name": "Delano Burgzorg",
+   "position": "Forward",
+   "club": "Preston North End",
+   "until": "30 June 2027"
+  },
+  {
+   "name": "Fin Cartwright",
+   "position": "Midfielder",
+   "club": "Grimsby Town",
+   "until": "30 June 2027"
+  }
+ ],
+ "aliases": {
+  "Radek Vitek": "Radek Vítek",
+  "Rokas Pukstas": "Rokas Pukštas"
+ },
+ "ignore": [
+  "Kim Hellberg",
+  "Steve Gibson",
+  "Neil Bausor",
+  "Kieran Scott",
+  "Michael Carrick",
+  "Chris Wilder",
+  "Steve McClaren",
+  "Gareth Southgate",
+  "Dominic Shaw",
+  "Scott Wilson",
+  "Fabrizio Romano",
+  "David Ornstein",
+  "Troy Deeney",
+  "Dean Saunders",
+  "Rory Jennings",
+  "Boxing Day",
+  "Merry Christmas"
+ ]
+}

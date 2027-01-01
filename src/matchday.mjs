@@ -3,11 +3,11 @@
 import { readPage, readFeed, clean, safeUrl } from './feeds.mjs';
 import { norm, reliability } from './extract.mjs';
 import { matchPages } from './teams.mjs';
-import { codeOf } from './league.mjs';
+import { codeOf, ukTime } from './league.mjs';
 import { readWikiSquad } from './squad.mjs';
-import { club, US, BOSS, looksUs, rx, shared } from './club.mjs';
-const DAY = 864e5, FIXTURES = club.site + club.pages.fixtures;
-const clubs = shared('opponents.json'), OURS = rx()`\b${US}\b`, EACH = rx('g')`\b${US}\b`, OURS_OR_BOSS = rx('i')`${US}|${BOSS}`, SITE_NAME = rx()`\s*[-|]\s*(?:${club.name}|Aston Villa).*$`;
+import { club, US, BOSS, looksUs, rx, shared, config } from './club.mjs';
+const DAY = 864e5, FIXTURES = club.pages.fixtures && club.site + club.pages.fixtures;
+const clubs = { ...shared('opponents.json'), ...club.opponents }, OURS = rx()`\b${US}\b`, EACH = rx('g')`\b${US}\b`, OURS_OR_BOSS = rx('i')`${US}|${BOSS}`, SITE_NAME = rx()`\s*[-|]\s*(?:${club.name}|Aston Villa).*$`;
 export const clubInfo = name => { const k = Object.keys(clubs).find(c => c !== '_help' && norm(name).includes(norm(c))); return k ? clubs[k] : { bbc: norm(name).replace(/ /g, '-'), wiki: name + ' F.C.' }; };
 const RULES = 12; // raise this when the reading rules change, so pages are read again
 const MONTHS = ['jan', 'feb', 'mar', 'apr', 'may', 'jun', 'jul', 'aug', 'sep', 'oct', 'nov', 'dec'];
@@ -22,6 +22,12 @@ export function parseFixtures(html) {
     // The page's times are UTC, so a 3pm summer kick-off is printed as 14:00.
     out.push({ opponent: t[i + 1], home: t[i] === 'H', venue: t[i + 2] || '', comp: t[i + 3] || '', date: new Date(Date.UTC(+year, m, parseInt(day), ...(time || '12:00').split(':').map(Number))).toISOString(), tbc: !time });
   }
+  return out.sort((a, b) => a.date.localeCompare(b.date));
+}
+// For a club whose own fixture page cannot be read: the league's list, plus cup ties and announced times typed in config.
+export function listedFixtures(L, typed = []) {
+  const us = L?.names && codeOf(club.name, L.names), out = us ? (L.fixtures || []).filter(x => x.home === us || x.away === us).map(x => { const home = x.home === us; return { opponent: L.names[home ? x.away : x.home], home, venue: home ? club.ground : '', comp: club.league.name, date: x.date, tbc: !!x.tbc }; }) : [];
+  for (const t of typed) { const date = ukTime(t.date, t.time), hit = out.find(x => x.comp === t.comp && x.home === t.home && x.opponent === t.opponent); if (!hit) out.push({ opponent: t.opponent, home: t.home, venue: t.venue || (t.home ? club.ground : ''), comp: t.comp, date, tbc: !t.time }); else if (hit.tbc && t.time) Object.assign(hit, { date, tbc: false }); }
   return out.sort((a, b) => a.date.localeCompare(b.date));
 }
 const NAMED = { uml: '\u0308', acute: '\u0301', grave: '\u0300', circ: '\u0302', tilde: '\u0303', cedil: '\u0327', ring: '\u030a', caron: '\u030c' };
@@ -109,7 +115,8 @@ const NOT = /women|u-?(?:18|21|23)s?\b|under-|academy|youth|fpl|ticket|guide|how
 const KEEP = 14 * DAY, HALF = 3 * DAY; // how long team news lasts, and how fast it fades
 export async function updateMatchday(state, items, { f = fetch, now = Date.now(), log = () => {} } = {}) {
   const M = state.matchday ??= {}; if (M.rules !== RULES) { M.read = {}; M.rules = RULES; } M.read ??= {};
-  try { const page = await readPage(FIXTURES, f), x = parseFixtures(page); if (!x.length) throw new Error('no fixtures recognised'); M.last = [M.last, ...(M.fixtures || []), ...x].filter(q => q && +new Date(q.date) < now).sort((a, b) => b.date.localeCompare(a.date))[0]; M.fixtures = x; M.fixturesAt = now; M.pages = Object.fromEntries(Object.entries({ ...M.pages, ...matchPages(page) }).sort().slice(-60)); log(`✓ Fixtures: ${x.length}`); } catch (e) { log(`✗ Fixtures: ${e.message}. Keeping the last list`); }
+  if (!FIXTURES) { const all = listedFixtures(state.league, config('fixtures.json').games); if (all.length) { M.last = all.filter(q => +new Date(q.date) < now).at(-1) || M.last; M.fixtures = all.filter(q => now - new Date(q.date) < 2.5 * 36e5); M.fixturesAt = now; } log(`${all.length ? '✓' : '✗'} Fixtures: ${M.fixtures?.length || 0} to come, from the league's list`); }
+  else try { const page = await readPage(FIXTURES, f), x = parseFixtures(page); if (!x.length) throw new Error('no fixtures recognised'); M.last = [M.last, ...(M.fixtures || []), ...x].filter(q => q && +new Date(q.date) < now).sort((a, b) => b.date.localeCompare(a.date))[0]; M.fixtures = x; M.fixturesAt = now; M.pages = Object.fromEntries(Object.entries({ ...M.pages, ...matchPages(page) }).sort().slice(-60)); log(`✓ Fixtures: ${x.length}`); } catch (e) { log(`✗ Fixtures: ${e.message}. Keeping the last list`); }
   const over = x => now - new Date(x.date) > 2.5 * 36e5, next = (M.fixtures || []).find(x => !over(x)); if (!next) return;
   if (M.next !== next.date + next.opponent) { M.lastMatch = M.next ? now : null; M.next = next.date + next.opponent; for (const k in M.read) if (now - M.read[k].at > 25 * DAY) delete M.read[k]; }
   // Reports about an opponent carry its name, so the last opponent's players can never show as the next one's.

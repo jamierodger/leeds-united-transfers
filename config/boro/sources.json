@@ -1,0 +1,448 @@
+{
+ "_help": "As config/sources.json. Ratings are a starting judgement.",
+ "feeds": [
+  {
+   "id": "bbc",
+   "name": "BBC Sport",
+   "reliability": 0.9,
+   "clubOnly": true,
+   "feed": "https://feeds.bbci.co.uk/sport/football/teams/middlesbrough/rss.xml",
+   "site": "https://www.bbc.co.uk/sport/football/teams/middlesbrough",
+   "checked": false
+  },
+  {
+   "id": "northern-echo",
+   "name": "The Northern Echo",
+   "reliability": 0.8,
+   "clubOnly": true,
+   "feed": "https://www.thenorthernecho.co.uk/sport/football/middlesbrough/rss/",
+   "site": "https://www.thenorthernecho.co.uk/sport/football/middlesbrough/",
+   "checked": false,
+   "note": "Regional daily covering Teesside"
+  },
+  {
+   "id": "guardian",
+   "name": "The Guardian",
+   "reliability": 0.85,
+   "clubOnly": true,
+   "feed": "https://www.theguardian.com/football/middlesbrough/rss",
+   "site": "https://www.theguardian.com/football/middlesbrough",
+   "checked": false
+  },
+  {
+   "id": "yorkshire-post",
+   "name": "Yorkshire Post",
+   "reliability": 0.8,
+   "clubOnly": true,
+   "feed": "https://www.yorkshirepost.co.uk/sport/football/middlesbrough/rss",
+   "site": "https://www.yorkshirepost.co.uk/sport/football/middlesbrough",
+   "checked": false
+  },
+  {
+   "id": "sport-witness",
+   "name": "Sport Witness",
+   "reliability": 0.5,
+   "clubOnly": true,
+   "feed": "https://sportwitness.co.uk/category/middlesbrough/feed/",
+   "site": "https://sportwitness.co.uk/category/middlesbrough/",
+   "checked": false,
+   "note": "Translates the foreign press and names its source"
+  },
+  {
+   "id": "sports-mole",
+   "name": "Sports Mole",
+   "reliability": 0.35,
+   "clubOnly": false,
+   "feed": "https://www.sportsmole.co.uk/football/middlesbrough.xml",
+   "site": "https://www.sportsmole.co.uk/football/middlesbrough/",
+   "checked": false,
+   "relays": true,
+   "note": "Feed covers all football, so it is filtered for Boro"
+  },
+  {
+   "id": "fourfourtwo",
+   "name": "FourFourTwo",
+   "reliability": 0.6,
+   "clubOnly": false,
+   "feed": "https://www.fourfourtwo.com/feeds/tag/middlesbrough",
+   "site": "https://www.fourfourtwo.com/tag/middlesbrough",
+   "checked": false
+  },
+  {
+   "id": "daily-mail",
+   "name": "Daily Mail",
+   "reliability": 0.55,
+   "clubOnly": false,
+   "feed": "https://www.dailymail.co.uk/sport/teampages/middlesbrough.rss",
+   "site": "https://www.dailymail.co.uk/sport/teampages/middlesbrough.html",
+   "checked": false
+  },
+  {
+   "id": "bbc-tees",
+   "name": "BBC Tees",
+   "reliability": 0.9,
+   "clubOnly": false,
+   "feed": "https://feeds.bbci.co.uk/news/england/tees/rss.xml",
+   "site": "https://www.bbc.co.uk/news/england/tees",
+   "checked": false,
+   "strict": true,
+   "sister": "BBC Sport",
+   "note": "Local news; only stories naming the football club are kept"
+  },
+  {
+   "id": "training-ground-guru",
+   "name": "Training Ground Guru",
+   "reliability": 0.8,
+   "clubOnly": false,
+   "feed": "https://trainingground.guru/feed",
+   "site": "https://trainingground.guru",
+   "checked": false,
+   "strict": true,
+   "note": "Coaches, scouts and other club staff"
+  },
+  {
+   "id": "footy-headlines",
+   "name": "Footy Headlines",
+   "reliability": 0.75,
+   "clubOnly": false,
+   "feed": "https://www.footyheadlines.com/feeds/posts/default",
+   "site": "https://www.footyheadlines.com",
+   "checked": false,
+   "topic": "Kits",
+   "note": "Kit leaks; covers every club, so it is filtered for Boro"
+  }
+ ],
+ "links": [
+  {
+   "id": "teesside-live",
+   "name": "Teesside Live",
+   "reliability": 0.8,
+   "site": "https://www.gazettelive.co.uk/all-about/middlesbrough-fc",
+   "note": "The main local paper. It does not allow free automatic reading, so it is scored when others credit it"
+  },
+  {
+   "id": "official",
+   "name": "Middlesbrough (official)",
+   "reliability": 1,
+   "site": "https://www.mfc.co.uk/news",
+   "note": "The club’s own site. No feed found yet, so it is not read directly"
+  }
+ ],
+ "cited": [
+  {
+   "name": "Middlesbrough (official)",
+   "match": "mfc\\.co\\.uk|club (?:statement|website)",
+   "reliability": 1
+  },
+  {
+   "name": "Teesside Live",
+   "match": "Teesside Live|Teesside Gazette|The Gazette|Gazette Live",
+   "reliability": 0.8
+  },
+  {
+   "name": "Yorkshire Post",
+   "match": "Yorkshire Post",
+   "reliability": 0.85
+  },
+  {
+   "name": "Sport Bild",
+   "match": "Sport ?B(?:ild|ILD)",
+   "reliability": 0.65
+  },
+  {
+   "name": "Daily Record",
+   "match": "Daily Record",
+   "reliability": 0.55
+  },
+  {
+   "name": "David Ornstein",
+   "match": "Ornstein",
+   "reliability": 0.95
+  },
+  {
+   "name": "The Athletic",
+   "match": "The Athletic|Beren Cross",
+   "reliability": 0.9
+  },
+  {
+   "name": "BBC Sport",
+   "match": "BBC",
+   "reliability": 0.9
+  },
+  {
+   "name": "Yorkshire Evening Post",
+   "match": "Yorkshire Evening Post|\\bYEP\\b|Graham Smyth",
+   "reliability": 0.88
+  },
+  {
+   "name": "Fabrizio Romano",
+   "match": "Fabrizio Romano",
+   "reliability": 0.88
+  },
+  {
+   "name": "Sky Sports",
+   "match": "Sky Sports|Sky Germany|Sky Deutschland",
+   "reliability": 0.85
+  },
+  {
+   "name": "The Guardian",
+   "match": "The Guardian",
+   "reliability": 0.85
+  },
+  {
+   "name": "L'Equipe",
+   "match": "L.[EÉ]quipe",
+   "reliability": 0.8
+  },
+  {
+   "name": "Kicker",
+   "match": "\\bKicker\\b",
+   "reliability": 0.8
+  },
+  {
+   "name": "The Times",
+   "match": "The Times",
+   "reliability": 0.8
+  },
+  {
+   "name": "The Telegraph",
+   "match": "Telegraph",
+   "reliability": 0.8
+  },
+  {
+   "name": "Bild",
+   "match": "\\bB(?:ild|ILD)\\b",
+   "reliability": 0.7
+  },
+  {
+   "name": "Gazzetta dello Sport",
+   "match": "Gazzetta dello Sport",
+   "reliability": 0.65
+  },
+  {
+   "name": "Leeds Live",
+   "match": "Leeds Live",
+   "reliability": 0.6
+  },
+  {
+   "name": "Record",
+   "match": "Portuguese (?:newspaper|outlet) Record|\\bA? ?Record (?:report|claim|say|state)",
+   "reliability": 0.6
+  },
+  {
+   "name": "Marca",
+   "match": "\\bM(?:arca|ARCA)\\b",
+   "reliability": 0.6
+  },
+  {
+   "name": "Foot Mercato",
+   "match": "Foot ?Mercato",
+   "reliability": 0.6
+  },
+  {
+   "name": "Daily Mail",
+   "match": "Daily Mail|Mail Sport",
+   "reliability": 0.55
+  },
+  {
+   "name": "Tuttosport",
+   "match": "Tutto ?[Ss]port",
+   "reliability": 0.5
+  },
+  {
+   "name": "Tuttomercatoweb",
+   "match": "Tutto ?[Mm]ercato ?[Ww]eb",
+   "reliability": 0.5
+  },
+  {
+   "name": "talkSPORT",
+   "match": "talkSPORT",
+   "reliability": 0.5
+  },
+  {
+   "name": "TEAMtalk",
+   "match": "TEAMtalk",
+   "reliability": 0.35
+  },
+  {
+   "name": "GiveMeSport",
+   "match": "Give ?Me ?Sport",
+   "reliability": 0.35
+  },
+  {
+   "name": "Football Insider",
+   "match": "Football Insider",
+   "reliability": 0.3
+  },
+  {
+   "name": "Phil Hay",
+   "match": "Phil Hay(?! Years)",
+   "reliability": 0.88
+  },
+  {
+   "name": "The Independent",
+   "match": "The Independent|Independent (?:report|claim)",
+   "reliability": 0.75
+  },
+  {
+   "name": "ESPN",
+   "match": "\\bESPN\\b",
+   "reliability": 0.75
+  },
+  {
+   "name": "i Paper",
+   "match": "\\bi Paper\\b|\\binews\\b",
+   "reliability": 0.7
+  },
+  {
+   "name": "Leicestershire Live",
+   "match": "Leicestershire ?Live|Leicester Mercury",
+   "reliability": 0.65
+  },
+  {
+   "name": "Chronicle Live",
+   "match": "Chronicle ?Live|Newcastle Chronicle",
+   "reliability": 0.6
+  },
+  {
+   "name": "Hull Live",
+   "match": "Hull ?Live|Hull Daily Mail",
+   "reliability": 0.65
+  },
+  {
+   "name": "Birmingham Live",
+   "match": "Birmingham ?Live|Birmingham Mail",
+   "reliability": 0.55
+  },
+  {
+   "name": "Florian Plettenberg",
+   "match": "Plettenberg",
+   "reliability": 0.75
+  },
+  {
+   "name": "Ben Jacobs",
+   "match": "Ben Jacobs",
+   "reliability": 0.65
+  },
+  {
+   "name": "Matteo Moretto",
+   "match": "Moretto",
+   "reliability": 0.75
+  },
+  {
+   "name": "Gianluca Di Marzio",
+   "match": "Di Marzio",
+   "reliability": 0.75
+  },
+  {
+   "name": "Alfredo Pedulla",
+   "match": "Pedull[àa]",
+   "reliability": 0.6
+  },
+  {
+   "name": "Nicolo Schira",
+   "match": "Schira",
+   "reliability": 0.5
+  },
+  {
+   "name": "Alan Nixon",
+   "match": "Alan Nixon|\\bNixon\\b",
+   "reliability": 0.5
+  },
+  {
+   "name": "Sacha Tavolieri",
+   "match": "Tavolieri",
+   "reliability": 0.6
+  },
+  {
+   "name": "RMC Sport",
+   "match": "\\bRMC\\b",
+   "reliability": 0.7
+  },
+  {
+   "name": "Diario AS",
+   "match": "\\bAS (?:report|claim|say|state)|(?:outlet|newspaper|daily|Diario) AS\\b",
+   "reliability": 0.55
+  },
+  {
+   "name": "Mundo Deportivo",
+   "match": "Mundo Deportivo",
+   "reliability": 0.45
+  },
+  {
+   "name": "Corriere dello Sport",
+   "match": "Corriere dello Sport",
+   "reliability": 0.55
+  },
+  {
+   "name": "A Bola",
+   "match": "\\bA Bola\\b",
+   "reliability": 0.6
+  },
+  {
+   "name": "O Jogo",
+   "match": "\\bO Jogo\\b",
+   "reliability": 0.6
+  },
+  {
+   "name": "Footy-Africa",
+   "match": "Footy-? ?Africa",
+   "reliability": 0.45
+  },
+  {
+   "name": "The Sun",
+   "match": "The Sun(?! )|The Sun (?:report|claim|say|on Sunday)|\\bSunSport\\b",
+   "reliability": 0.35
+  },
+  {
+   "name": "Daily Mirror",
+   "match": "Daily Mirror|\\bMirror (?:Football|report|claim|Sport)|Mirror\\.co\\.uk",
+   "reliability": 0.45
+  },
+  {
+   "name": "Daily Express",
+   "match": "(?:Daily )?Express (?:report|claim|Sport)|Daily Express",
+   "reliability": 0.35
+  },
+  {
+   "name": "Metro",
+   "match": "\\bMetro (?:report|claim|say)",
+   "reliability": 0.4
+  },
+  {
+   "name": "The Leeds Press",
+   "match": "The Leeds Press",
+   "reliability": 0.4
+  },
+  {
+   "name": "CaughtOffside",
+   "match": "Caught ?Offside",
+   "reliability": 0.2
+  },
+  {
+   "name": "TBR Football",
+   "match": "TBR Football|\\bTBR\\b",
+   "reliability": 0.3
+  },
+  {
+   "name": "Football League World",
+   "match": "Football League World|\\bFLW\\b",
+   "reliability": 0.3
+  },
+  {
+   "name": "Fichajes",
+   "match": "Fichajes",
+   "reliability": 0.15
+  },
+  {
+   "name": "Footy Headlines",
+   "match": "Footy ?Headlines",
+   "reliability": 0.75
+  },
+  {
+   "name": "Ekrem Konur",
+   "match": "Konur",
+   "reliability": 0.3
+  }
+ ]
+}
