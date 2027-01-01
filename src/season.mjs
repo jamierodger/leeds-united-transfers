@@ -35,7 +35,7 @@ export function looseDeals(c) {
   for (const m of c.matchAll(/^(={2,5})\s*(.*?)\s*\1\s*$|^\{\|/gm)) {
     if (m[1]) { head = [...head.filter(h => h.n < m[1].length), { n: m[1].length, t: m[2] }]; continue; } if (m.index < from) continue;
     const end = c.indexOf('\n|}', m.index), t = c.slice(m.index, end < 0 ? undefined : end + 3).replace(/\n\|-[^\n]*\n!\s*colspan[^\n]*(?:academy|under-)[\s\S]*?(?=\n\|\}|$)/i, '').replace(/^!\s*colspan\s*=\s*"?\d+"?[^\n]*$/gm, '').replace(/^(\{\|[^\n]*(?:\n\|\+[^\n]*)?)\n+(?=\s*!)/, '$1\n|-\n'), where = head.map(h => h.t).join(' > ') + ' ' + (t.match(/^\|\+(.*)$/m)?.[1] || ''); from = end < 0 ? c.length : end;
-    if (/academy|under[- ]?\d|youth|women|friendl|contract/i.test(where)) continue;
+    if (/academy|under[- ]?\d|youth|women|friendl/i.test(where)) continue;
     for (const r of readTable(t)) {
       const k = re => Object.keys(r).find(x => re.test(x)), who = k(/^(?:player|name)$/i), to = k(/^(?:to|loaned to|to club|joined|new club|subsequent club)$/i), by = k(/^(?:from|loaned from|from club|previous club)$/i), on = k(/^(?:date|date from|start date|from date)$/i), till = k(/^(?:date to|date until|until|end date|on loan until|loaned until|expires)$/i); if (!who || !on || !(to || by)) continue;
       const loan = /loan/i.test(where) || !!till || /loan/i.test(Object.keys(r).join(' ')), side = to ? 'out' : 'in', name = plain(r[who]), date = day(plain(r[on])), other = plain(r[to || by]), fee = plain(r[k(/^fee$/i)] || ''); if (!name || !date) continue;
