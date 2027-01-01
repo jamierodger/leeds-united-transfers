@@ -175,3 +175,11 @@ Match > Last match, the same for both clubs. `src/report.mjs` collects it after 
 - Facts: worked out from league results (`public/history.json` and this season). Boro's files have gaps before 1998, so nothing is claimed about the years before.
 - Quotes and records: copied word for word from Sky's report and the stories already in the news list, at most 30 words each, with the outlet named and linked. A quote is only used when the story makes clear who is speaking. No AI.
 - Some papers turn automatic readers away. Their stories are only used if their feed carries the text.
+
+## Boro: alerts, referees and news (1 January 2027)
+
+- **Alerts:** a browser has one push address for the whole app, so both clubs share one Alerts object and its key. Leeds phones are in `devices`, other clubs' in `fans`. Each club remembers what it has sent. A tapped alert opens `?alert=<club>`, which switches to that team.
+- **Referees:** league games come from the EFL's "Referee appointments" pages (`officials.efl` in `clubs/boro.js`). Cup ties rely on the club or a trusted outlet naming one. FotMob is not read: its terms forbid automatic use without written permission.
+- **Sources:** in `config/boro/sources.json`, `type: sitemap` reads the club's own stories, `type: list` reads a news page with no feed, `also` adds the same outlet's other feeds, and `titled` needs the club's name in the headline. Pages already opened and not kept are remembered in `state.passed`.
+- **Denials:** a "not for sale" stands for a month, until someone at least as reliable says otherwise.
+- **Instagram:** `players` were seen with a blue tick. `named` have other evidence, given beside each.
