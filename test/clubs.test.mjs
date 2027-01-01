@@ -47,3 +47,16 @@ test('Boro: stories, names and fixtures are read from Boro\u2019s side', () => {
   assert.deepEqual(out.about, [true, false, false]); assert.deepEqual(out.fx.map(x => [x.opponent, x.home, x.comp, x.date, x.tbc]), [['Preston North End', true, 'Championship', '2027-01-01T15:00:00.000Z', false], ['Sunderland', false, 'FA Cup', '2027-01-09T12:15:00.000Z', false]]);
   assert.deepEqual(out.zones, { 1: 'up', 3: 'po', 22: 'down' }); assert.deepEqual(out.names, ['Boro', 'MID', 'MID'.replace('MID', 'PNE')]); assert.ok(out.topic);
 });
+
+test('a season page with other headings: signings, sales and loans are told apart by their columns', async () => {
+  const { looseDeals } = await import('../src/season.mjs'), row = (...c) => '|-\n| ' + c.join(' || ') + '\n', tb = (heads, ...rows) => '{| class="wikitable"\n|-\n! ' + heads.join(' !! ') + '\n' + rows.join('') + '|}\n';
+  const d = looseDeals('==Transfers==\n===First team===\n' + tb(['Date', 'Pos.', 'Player', 'From', 'Fee'], row('15 June 2026', 'LW', '{{flagicon|ECU}} [[Ann Example]]', '[[Some Town F.C.|Some Town]]', '£3,200,000')) + tb(['Date', 'Pos.', 'Player', 'To', 'Fee'], row('1 July 2026', 'GK', 'Bo Example', 'Released', '')) + '===Loans===\n' + tb(['Date from', 'Pos.', 'Player', 'To', 'Date until'], row('2 August 2026', 'CB', 'Cy Example', 'Port Vale', '30 June 2027')) + '===Academy===\n' + tb(['Date', 'Pos.', 'Player', 'From', 'Fee'], row('3 July 2026', 'CB', 'Di Example', 'X', '')));
+  assert.deepEqual(d.map(x => [x.name, x.type, x.club, x.fee, x.until]), [['Ann Example', 'in', 'Some Town', '£3,200,000', null], ['Bo Example', 'out', null, 'Released', null], ['Cy Example', 'loan-out', 'Port Vale', null, '30 June 2027']]); assert.equal(d[0].page, 'Ann Example');
+});
+
+test('choosing a team: new people are asked, and anyone already using the app stays on Leeds', () => {
+  const code = /let ASK=false;const US=\(\(\)=>\{[\s\S]*?\}\)\(\);/.exec(html)[0], start = (saved, hash = '') => new Function('CLUBS', 'localStorage', 'location', code + 'return [US.id,ASK]')(PAGE, Object.defineProperty({ ...saved }, 'getItem', { value: k => saved[k] ?? null }), { hash });
+  assert.deepEqual(start({}), ['leeds', true]); assert.deepEqual(start({ 'leeds-seen': '{}' }), ['leeds', false]); assert.deepEqual(start({ 'our-end-team': 'boro', 'leeds-seen': '{}' }), ['boro', false]);
+  assert.deepEqual(start({ 'our-end-team': 'gone' }), ['leeds', true]); assert.deepEqual(start({}, '#moved=x'), ['leeds', false]);
+  assert.ok(html.includes('if(!ASK)load()'), 'nothing is saved or fetched before choosing');
+});
