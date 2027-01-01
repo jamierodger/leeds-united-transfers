@@ -651,7 +651,7 @@
   }
  ],
  "moves": [],
- "updated": "2027-01-01T01:40:12.384Z",
+ "updated": "2027-01-01T02:40:13.231Z",
  "seeded": false,
  "players": [
   {
@@ -685,7 +685,7 @@
      "Repeated on 4 days over 11 days"
     ]
    },
-   "heat": 1.25,
+   "heat": 1.24,
    "trend": "hotter",
    "days": [
     0,
@@ -771,7 +771,7 @@
      "Repeated on 5 days over 9 days"
     ]
    },
-   "heat": 0.81,
+   "heat": 0.8,
    "trend": "colder",
    "days": [
     1,
@@ -871,7 +871,7 @@
      "2 original sources, strongest: TEAMtalk"
     ]
    },
-   "heat": 0.69,
+   "heat": 0.68,
    "trend": "hotter",
    "days": [
     0,
@@ -950,7 +950,7 @@
      "Repeated on 4 days over 30 days"
     ]
    },
-   "heat": 0.68,
+   "heat": 0.67,
    "trend": "hotter",
    "days": [
     0,
@@ -1299,7 +1299,7 @@
      "Only opinion or pundit talk, so scored low"
     ]
    },
-   "heat": 0.49,
+   "heat": 0.48,
    "trend": "steady",
    "days": [
     0,
@@ -1436,7 +1436,7 @@
      "The Athletic reports no plan for this to happen"
     ]
    },
-   "heat": 0.44,
+   "heat": 0.43,
    "trend": "colder",
    "days": [
     0,
@@ -1654,7 +1654,7 @@
      "1 original source, strongest: MOT Leeds News"
     ]
    },
-   "heat": 0.26,
+   "heat": 0.25,
    "trend": "colder",
    "days": [
     0,
@@ -3632,7 +3632,7 @@
    "auto": true,
    "status": "ok",
    "count": 3,
-   "lastOk": "2027-01-01T01:40:12.384Z",
+   "lastOk": "2027-01-01T02:40:13.231Z",
    "rating": 1,
    "change": 0,
    "judged": 0,
@@ -3647,7 +3647,7 @@
    "auto": true,
    "status": "ok",
    "count": 19,
-   "lastOk": "2027-01-01T01:40:12.384Z",
+   "lastOk": "2027-01-01T02:40:13.231Z",
    "rating": 0.85,
    "change": 0,
    "judged": 0,
@@ -3662,7 +3662,7 @@
    "auto": true,
    "status": "ok",
    "count": 15,
-   "lastOk": "2027-01-01T01:40:12.384Z",
+   "lastOk": "2027-01-01T02:40:13.231Z",
    "rating": 0.75,
    "change": 0,
    "judged": 0,
@@ -3677,7 +3677,7 @@
    "auto": true,
    "status": "ok",
    "count": 10,
-   "lastOk": "2027-01-01T01:40:12.384Z",
+   "lastOk": "2027-01-01T02:40:13.231Z",
    "rating": 0.5,
    "change": 0,
    "judged": 0,
@@ -3692,7 +3692,7 @@
    "auto": true,
    "status": "ok",
    "count": 74,
-   "lastOk": "2027-01-01T01:40:12.384Z",
+   "lastOk": "2027-01-01T02:40:13.231Z",
    "rating": 0.25555555555555554,
    "change": -4,
    "judged": 0,
@@ -3710,7 +3710,7 @@
    "auto": true,
    "status": "ok",
    "count": 157,
-   "lastOk": "2027-01-01T01:40:12.384Z",
+   "lastOk": "2027-01-01T02:40:13.231Z",
    "rating": 0.35,
    "change": 0,
    "judged": 0,
@@ -3725,7 +3725,7 @@
    "auto": true,
    "status": "ok",
    "count": 20,
-   "lastOk": "2027-01-01T01:40:12.384Z",
+   "lastOk": "2027-01-01T02:40:13.231Z",
    "rating": 0.9,
    "change": 0,
    "judged": 0,
@@ -3740,7 +3740,7 @@
    "auto": true,
    "status": "ok",
    "count": 5,
-   "lastOk": "2027-01-01T01:40:12.384Z",
+   "lastOk": "2027-01-01T02:40:13.231Z",
    "rating": 0.88,
    "change": 0,
    "judged": 0,
@@ -3755,7 +3755,7 @@
    "auto": true,
    "status": "ok",
    "count": 20,
-   "lastOk": "2027-01-01T01:40:12.384Z",
+   "lastOk": "2027-01-01T02:40:13.231Z",
    "rating": 0.85,
    "change": 0,
    "judged": 0,
@@ -3770,7 +3770,7 @@
    "auto": true,
    "status": "ok",
    "count": 25,
-   "lastOk": "2027-01-01T01:40:12.384Z",
+   "lastOk": "2027-01-01T02:40:13.231Z",
    "rating": 0.6,
    "change": 0,
    "judged": 0,
@@ -3785,7 +3785,7 @@
    "auto": true,
    "status": "ok",
    "count": 100,
-   "lastOk": "2027-01-01T01:40:12.384Z",
+   "lastOk": "2027-01-01T02:40:13.231Z",
    "rating": 0.9,
    "change": 0,
    "judged": 0,
@@ -3800,7 +3800,7 @@
    "auto": true,
    "status": "ok",
    "count": 3,
-   "lastOk": "2027-01-01T01:40:12.384Z",
+   "lastOk": "2027-01-01T02:40:13.231Z",
    "rating": 0.85,
    "change": 0,
    "judged": 0,
@@ -3815,7 +3815,7 @@
    "auto": true,
    "status": "ok",
    "count": 25,
-   "lastOk": "2027-01-01T01:40:12.384Z",
+   "lastOk": "2027-01-01T02:40:13.231Z",
    "rating": 0.9,
    "change": 0,
    "judged": 0,
@@ -3830,7 +3830,7 @@
    "auto": true,
    "status": "ok",
    "count": 10,
-   "lastOk": "2027-01-01T01:40:12.384Z",
+   "lastOk": "2027-01-01T02:40:13.231Z",
    "rating": 0.7,
    "change": 0,
    "judged": 0,
@@ -3845,7 +3845,7 @@
    "auto": true,
    "status": "ok",
    "count": 10,
-   "lastOk": "2027-01-01T01:40:12.384Z",
+   "lastOk": "2027-01-01T02:40:13.231Z",
    "rating": 0.8,
    "change": 0,
    "judged": 0,
@@ -3860,7 +3860,7 @@
    "auto": true,
    "status": "ok",
    "count": 100,
-   "lastOk": "2027-01-01T01:40:12.384Z",
+   "lastOk": "2027-01-01T02:40:13.231Z",
    "rating": 0.55,
    "change": 0,
    "judged": 0,
@@ -3875,7 +3875,7 @@
    "auto": true,
    "status": "ok",
    "count": 50,
-   "lastOk": "2027-01-01T01:40:12.384Z",
+   "lastOk": "2027-01-01T02:40:13.231Z",
    "rating": 0.6,
    "change": 0,
    "judged": 0,
@@ -3890,7 +3890,7 @@
    "auto": true,
    "status": "ok",
    "count": 4,
-   "lastOk": "2027-01-01T01:40:12.384Z",
+   "lastOk": "2027-01-01T02:40:13.231Z",
    "rating": 0.75,
    "change": 0,
    "judged": 0,
@@ -4307,7 +4307,7 @@
     }
    ]
   },
-  "checked": "2027-01-01T01:40:12.384Z",
+  "checked": "2027-01-01T02:40:13.231Z",
   "tvAt": "2026-12-31T23:40:15.084Z",
   "officials": {
    "referee": "Farai Hallam",
@@ -5461,7 +5461,7 @@
     ]
    }
   ],
-  "at": "2027-01-01T01:40:12.384Z",
+  "at": "2027-01-01T02:40:13.231Z",
   "week": {
    "no": 19,
    "matches": [
@@ -5585,7 +5585,7 @@
     27,
     21
    ],
-   "at": "2027-01-01T01:40:12.384Z"
+   "at": "2027-01-01T02:40:13.231Z"
   }
  },
  "season": {
@@ -6127,7 +6127,7 @@
     "until": "8 January 2027"
    }
   ],
-  "at": "2027-01-01T01:40:12.384Z"
+  "at": "2027-01-01T02:40:13.231Z"
  },
  "window": {
   "name": "January 2027",
@@ -6549,12 +6549,28 @@
   ]
  },
  "brief": {
-  "at": "2027-01-01T00:40:29.251Z",
+  "at": "2027-01-01T02:40:21.840Z",
   "overall": null,
   "points": [
    {
+    "topic": "Transfers",
+    "text": "Mateo Joseph plans to explore his transfer options at the end of the January window.",
+    "from": [
+     {
+      "title": "Leeds United man makes January plan clear – Will be exploring his options",
+      "url": "https://sportwitness.co.uk/leeds-united-man-makes-january-plan-clear-will-be-exploring-his-options/",
+      "source": "Sport Witness"
+     },
+     {
+      "title": "Leeds man responds to Barcelona rumours – Spain return would be welcomed",
+      "url": "https://sportwitness.co.uk/leeds-man-responds-to-barcelona-rumours-spain-return-would-be-welcomed/",
+      "source": "Sport Witness"
+     }
+    ]
+   },
+   {
     "topic": "Manager",
-    "text": "Head coach Daniel Farke has signed a new contract at Elland Road which runs until the summer of 2029.",
+    "text": "Daniel Farke has signed a new contract at Elland Road which runs until the summer of 2029.",
     "from": [
      {
       "title": "Leeds United news: Daniel Farke signs new Elland Road deal with contract length revealed",
@@ -6562,23 +6578,23 @@
       "source": "Sports Mole"
      },
      {
-      "title": "Daniel Farke's new contract gives him the chance to mould Leeds United his way",
-      "url": "https://www.nytimes.com/athletic/7396416/2026/12/31/daniel-farke-leeds-new-contract/",
-      "source": "The Athletic"
-     },
-     {
-      "title": "Daniel Farke’s first words after signing new Leeds United contract with Paraag Marathe statement",
-      "url": "https://www.leeds-live.co.uk/sport/leeds-united/daniel-farkes-first-words-after-35123319",
-      "source": "Leeds Live"
-     },
-     {
       "title": "Farke signs new Leeds contract",
       "url": "https://www.skysports.com/football/news/11715/13628918/daniel-farke-leeds-manager-signs-new-contract-until-the-summer-of-2029",
       "source": "Sky Sports"
+     },
+     {
+      "title": "Daniel Farke signs new Leeds United contact with length of deal revealed",
+      "url": "https://www.leeds-live.co.uk/sport/leeds-united/daniel-farke-signs-new-leeds-35123042",
+      "source": "Leeds Live"
+     },
+     {
+      "title": "Farke signs new Leeds deal until 2029",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cw244qg6n9d2o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport"
      }
     ]
    }
   ],
-  "stories": 33
+  "stories": 32
  }
 }
