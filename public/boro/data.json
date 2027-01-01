@@ -583,7 +583,7 @@
   }
  ],
  "moves": [],
- "updated": "2027-01-01T17:11:16.448Z",
+ "updated": "2027-01-01T18:10:37.908Z",
  "seeded": false,
  "players": [
   {
@@ -616,7 +616,7 @@
      "5 original sources, strongest: BBC Sport"
     ]
    },
-   "heat": 7.19,
+   "heat": 7.12,
    "trend": "hotter",
    "days": [
     0,
@@ -759,7 +759,7 @@
      "1 original source, strongest: Teesside Live"
     ]
    },
-   "heat": 0.92,
+   "heat": 0.91,
    "trend": "new",
    "days": [
     0,
@@ -1102,12 +1102,52 @@
  ],
  "news": [
   {
+   "title": "Preston plummet from highs of six-goal win to lose by six",
+   "url": "https://www.independent.co.uk/sport/football/preston-middlesbrough-goals-result-championship-b3111144.html",
+   "source": "The Independent",
+   "origin": "The Independent",
+   "date": "2027-01-01T17:56:04.000Z",
+   "category": "Matches"
+  },
+  {
+   "title": "Championship roundup: Middlesbrough tighten grip at top with 7-1 mauling of Preston",
+   "url": "https://www.theguardian.com/football/2027/jan/01/championship-roundup-millwall-wolves-middlesbrough-southampton-west-ham",
+   "source": "The Guardian",
+   "origin": "The Guardian",
+   "date": "2027-01-01T17:53:33.000Z",
+   "category": "Matches"
+  },
+  {
+   "title": "Middlesbrough player ratings vs Preston NE with two 9s and three 8s in massive 7-1 win",
+   "url": "https://www.gazettelive.co.uk/sport/football/football-news/middlesbrough-player-ratings-vs-preston-35126649",
+   "source": "Teesside Live",
+   "origin": "Teesside Live",
+   "date": "2027-01-01T17:30:37.000Z",
+   "category": "Matches"
+  },
+  {
+   "title": "The Boro stars who scored 9 out of 10 - and unsung player who is proving important",
+   "url": "https://www.thenorthernecho.co.uk/sport/26859875.player-ratings-middlesbrough-7-preston-1---cozier-duberry-star-man/?ref=rss",
+   "source": "The Northern Echo",
+   "origin": "The Northern Echo",
+   "date": "2027-01-01T17:13:38.000Z",
+   "category": "Matches"
+  },
+  {
    "title": "Rampant Middlesbrough start the new year with a bang in massive 7-1 win over Preston North End",
    "url": "https://www.gazettelive.co.uk/sport/football/match-reports/rampant-middlesbrough-start-new-year-35126634",
    "source": "Teesside Live",
    "origin": "Teesside Live",
    "date": "2027-01-01T16:57:50.000Z",
    "category": "Matches"
+  },
+  {
+   "title": "The questions Boro emphatically answered in their biggest victory under Kim Hellberg",
+   "url": "https://www.thenorthernecho.co.uk/sport/26859849.middlesbrough-7-preston-1-boro-claim-biggest-win-hellberg/?ref=rss",
+   "source": "The Northern Echo",
+   "origin": "The Northern Echo",
+   "date": "2027-01-01T16:55:24.000Z",
+   "category": "Manager and staff"
   },
   {
    "title": "Middlesbrough vs Preston NE LIVE: Two changes as McGree returns but Brittain drops to bench",
@@ -2216,7 +2256,7 @@
    "auto": true,
    "status": "ok",
    "count": 24,
-   "lastOk": "2027-01-01T17:11:16.448Z",
+   "lastOk": "2027-01-01T18:10:37.908Z",
    "rating": 0.9,
    "change": 0,
    "judged": 0,
@@ -2231,7 +2271,7 @@
    "auto": true,
    "status": "ok",
    "count": 50,
-   "lastOk": "2027-01-01T17:11:16.448Z",
+   "lastOk": "2027-01-01T18:10:37.908Z",
    "rating": 0.8,
    "change": 0,
    "judged": 0,
@@ -2246,7 +2286,7 @@
    "auto": true,
    "status": "ok",
    "count": 20,
-   "lastOk": "2027-01-01T17:11:16.448Z",
+   "lastOk": "2027-01-01T18:10:37.908Z",
    "rating": 0.85,
    "change": 0,
    "judged": 0,
@@ -2261,7 +2301,7 @@
    "auto": true,
    "status": "ok",
    "count": 10,
-   "lastOk": "2027-01-01T17:11:16.448Z",
+   "lastOk": "2027-01-01T18:10:37.908Z",
    "rating": 0.5,
    "change": 0,
    "judged": 0,
@@ -2275,8 +2315,8 @@
    "reliability": 0.35,
    "auto": true,
    "status": "ok",
-   "count": 196,
-   "lastOk": "2027-01-01T17:11:16.448Z",
+   "count": 194,
+   "lastOk": "2027-01-01T18:10:37.908Z",
    "rating": 0.35,
    "change": 0,
    "judged": 0,
@@ -2291,7 +2331,7 @@
    "auto": true,
    "status": "ok",
    "count": 50,
-   "lastOk": "2027-01-01T17:11:16.448Z",
+   "lastOk": "2027-01-01T18:10:37.908Z",
    "rating": 0.6,
    "change": 0,
    "judged": 0,
@@ -2306,7 +2346,7 @@
    "auto": true,
    "status": "ok",
    "count": 100,
-   "lastOk": "2027-01-01T17:11:16.448Z",
+   "lastOk": "2027-01-01T18:10:37.908Z",
    "rating": 0.55,
    "change": 0,
    "judged": 0,
@@ -2321,7 +2361,7 @@
    "auto": true,
    "status": "ok",
    "count": 21,
-   "lastOk": "2027-01-01T17:11:16.448Z",
+   "lastOk": "2027-01-01T18:10:37.908Z",
    "rating": 0.9,
    "change": 0,
    "judged": 0,
@@ -2336,7 +2376,7 @@
    "auto": true,
    "status": "ok",
    "count": 10,
-   "lastOk": "2027-01-01T17:11:16.448Z",
+   "lastOk": "2027-01-01T18:10:37.908Z",
    "rating": 0.8,
    "change": 0,
    "judged": 0,
@@ -2351,7 +2391,7 @@
    "auto": true,
    "status": "ok",
    "count": 0,
-   "lastOk": "2027-01-01T17:11:16.448Z",
+   "lastOk": "2027-01-01T18:10:37.908Z",
    "rating": 0.75,
    "change": 0,
    "judged": 0,
@@ -2366,7 +2406,7 @@
    "auto": true,
    "status": "ok",
    "count": 25,
-   "lastOk": "2027-01-01T17:11:16.448Z",
+   "lastOk": "2027-01-01T18:10:37.908Z",
    "rating": 0.8,
    "change": 0,
    "judged": 0,
@@ -2381,7 +2421,7 @@
    "auto": true,
    "status": "ok",
    "count": 10,
-   "lastOk": "2027-01-01T17:11:16.448Z",
+   "lastOk": "2027-01-01T18:10:37.908Z",
    "rating": 0.45,
    "change": 0,
    "judged": 0,
@@ -2396,7 +2436,7 @@
    "auto": true,
    "status": "ok",
    "count": 10,
-   "lastOk": "2027-01-01T17:11:16.448Z",
+   "lastOk": "2027-01-01T18:10:37.908Z",
    "rating": 0.4,
    "change": 0,
    "judged": 0,
@@ -2410,8 +2450,8 @@
    "reliability": 0.65,
    "auto": true,
    "status": "ok",
-   "count": 0,
-   "lastOk": "2027-01-01T17:11:16.448Z",
+   "count": 1,
+   "lastOk": "2027-01-01T18:10:37.908Z",
    "rating": 0.65,
    "change": 0,
    "judged": 0,
@@ -2426,7 +2466,7 @@
    "auto": true,
    "status": "ok",
    "count": 10,
-   "lastOk": "2027-01-01T17:11:16.448Z",
+   "lastOk": "2027-01-01T18:10:37.908Z",
    "rating": 0.35,
    "change": 0,
    "judged": 0,
@@ -2506,482 +2546,20 @@
  ],
  "matchday": {
   "next": {
-   "opponent": "Preston North End",
-   "home": true,
-   "venue": "Riverside Stadium",
-   "comp": "Championship",
-   "date": "2027-01-01T15:00:00.000Z",
+   "opponent": "Sunderland",
+   "home": false,
+   "venue": "Stadium of Light",
+   "comp": "FA Cup",
+   "date": "2027-01-09T12:15:00.000Z",
    "tbc": false,
-   "id": "2027-01-01-preston-north-end",
+   "id": "2027-01-09-sunderland",
    "tv": [
-    "Sky Sports+"
-   ],
-   "sheet": {
-    "final": true,
-    "by": [
-     "Sky Sports"
-    ],
-    "started": [
-     {
-      "name": "Radek Vítek",
-      "no": 1
-     },
-     {
-      "name": "Sam Byram",
-      "no": 3
-     },
-     {
-      "name": "Neto Borges",
-      "no": 30
-     },
-     {
-      "name": "Aidan Morris",
-      "no": 10
-     },
-     {
-      "name": "Ashley Phillips",
-      "no": 4,
-      "off": "83"
-     },
-     {
-      "name": "Adilson Malanda",
-      "no": 29,
-      "off": "57"
-     },
-     {
-      "name": "Amario Cozier-Duberry",
-      "no": 11,
-      "off": "57"
-     },
-     {
-      "name": "Sebastian Berhalter",
-      "no": 6
-     },
-     {
-      "name": "Tommy Conway",
-      "no": 9,
-      "off": "57"
-     },
-     {
-      "name": "Riley McGree",
-      "no": 8,
-      "off": "71"
-     },
-     {
-      "name": "Max Arfsten",
-      "no": 17
-     }
-    ],
-    "on": [
-     {
-      "name": "Alfie Jones",
-      "no": 5,
-      "on": "57"
-     },
-     {
-      "name": "Jeremy Sarmiento",
-      "no": 16,
-      "on": "57"
-     },
-     {
-      "name": "Leo Castledine",
-      "no": 19,
-      "on": "71"
-     },
-     {
-      "name": "Kyle Joseph",
-      "no": 22,
-      "on": "57"
-     },
-     {
-      "name": "Josh Dede",
-      "no": 49,
-      "on": "83"
-     }
-    ],
-    "unused": [
-     {
-      "name": "Callum Brittain",
-      "no": 2
-     },
-     {
-      "name": "Luke Ayling",
-      "no": 12
-     },
-     {
-      "name": "Sol Brynn",
-      "no": 31
-     },
-     {
-      "name": "Cruz Ibeh",
-      "no": 44
-     }
-    ],
-    "missing": [
-     {
-      "name": "Will Lankshear",
-      "status": "out",
-      "why": "hamstring"
-     },
-     {
-      "name": "David Strelec"
-     },
-     {
-      "name": "Myles Peart-Harris",
-      "status": "out",
-      "why": "muscle"
-     },
-     {
-      "name": "Connor Barron",
-      "status": "out",
-      "why": "muscle"
-     },
-     {
-      "name": "Rokas Pukštas",
-      "status": "out",
-      "why": "hamstring"
-     },
-     {
-      "name": "George Edmundson"
-     },
-     {
-      "name": "Law McCabe"
-     },
-     {
-      "name": "Jon McLaughlin"
-     }
-    ],
-    "them": {
-     "xi": [
-      {
-       "name": "Lee Nicholls",
-       "no": 21
-      },
-      {
-       "name": "Stanley Mills",
-       "no": 17
-      },
-      {
-       "name": "Thierry Small",
-       "no": 11
-      },
-      {
-       "name": "Odeluga Offiah",
-       "no": 24
-      },
-      {
-       "name": "Lewis Gibson",
-       "no": 19,
-       "off": "68"
-      },
-      {
-       "name": "Ed Nolan",
-       "no": 32
-      },
-      {
-       "name": "Greg Docherty",
-       "no": 5,
-       "off": "68"
-      },
-      {
-       "name": "Jordan Thompson",
-       "no": 15
-      },
-      {
-       "name": "Jusef Erabi",
-       "no": 9
-      },
-      {
-       "name": "Alfie Devine",
-       "no": 7
-      },
-      {
-       "name": "Andrew Moran",
-       "no": 23
-      }
-     ],
-     "subs": [
-      {
-       "name": "Daniel Iversen",
-       "no": 1
-      },
-      {
-       "name": "Ali McCann",
-       "no": 8,
-       "on": "68"
-      },
-      {
-       "name": "Caleb Wiley",
-       "no": 12
-      },
-      {
-       "name": "Jordan Storey",
-       "no": 14,
-       "on": "68"
-      },
-      {
-       "name": "Léo Leroy",
-       "no": 27
-      },
-      {
-       "name": "Clayton Lescott",
-       "no": 29
-      },
-      {
-       "name": "George Gryba",
-       "no": 30
-      },
-      {
-       "name": "Isaac Irwin",
-       "no": 35
-      },
-      {
-       "name": "Cathal O'Sullivan",
-       "no": 39
-      }
-     ]
-    }
-   }
+    "TNT Sports 1",
+    "TNT Sports Ultimate",
+    "HBO Max"
+   ]
   },
   "fixtures": [
-   {
-    "opponent": "Preston North End",
-    "home": true,
-    "venue": "Riverside Stadium",
-    "comp": "Championship",
-    "date": "2027-01-01T15:00:00.000Z",
-    "tbc": false,
-    "id": "2027-01-01-preston-north-end",
-    "tv": [
-     "Sky Sports+"
-    ],
-    "sheet": {
-     "final": true,
-     "by": [
-      "Sky Sports"
-     ],
-     "started": [
-      {
-       "name": "Radek Vítek",
-       "no": 1
-      },
-      {
-       "name": "Sam Byram",
-       "no": 3
-      },
-      {
-       "name": "Neto Borges",
-       "no": 30
-      },
-      {
-       "name": "Aidan Morris",
-       "no": 10
-      },
-      {
-       "name": "Ashley Phillips",
-       "no": 4,
-       "off": "83"
-      },
-      {
-       "name": "Adilson Malanda",
-       "no": 29,
-       "off": "57"
-      },
-      {
-       "name": "Amario Cozier-Duberry",
-       "no": 11,
-       "off": "57"
-      },
-      {
-       "name": "Sebastian Berhalter",
-       "no": 6
-      },
-      {
-       "name": "Tommy Conway",
-       "no": 9,
-       "off": "57"
-      },
-      {
-       "name": "Riley McGree",
-       "no": 8,
-       "off": "71"
-      },
-      {
-       "name": "Max Arfsten",
-       "no": 17
-      }
-     ],
-     "on": [
-      {
-       "name": "Alfie Jones",
-       "no": 5,
-       "on": "57"
-      },
-      {
-       "name": "Jeremy Sarmiento",
-       "no": 16,
-       "on": "57"
-      },
-      {
-       "name": "Leo Castledine",
-       "no": 19,
-       "on": "71"
-      },
-      {
-       "name": "Kyle Joseph",
-       "no": 22,
-       "on": "57"
-      },
-      {
-       "name": "Josh Dede",
-       "no": 49,
-       "on": "83"
-      }
-     ],
-     "unused": [
-      {
-       "name": "Callum Brittain",
-       "no": 2
-      },
-      {
-       "name": "Luke Ayling",
-       "no": 12
-      },
-      {
-       "name": "Sol Brynn",
-       "no": 31
-      },
-      {
-       "name": "Cruz Ibeh",
-       "no": 44
-      }
-     ],
-     "missing": [
-      {
-       "name": "Will Lankshear",
-       "status": "out",
-       "why": "hamstring"
-      },
-      {
-       "name": "David Strelec"
-      },
-      {
-       "name": "Myles Peart-Harris",
-       "status": "out",
-       "why": "muscle"
-      },
-      {
-       "name": "Connor Barron",
-       "status": "out",
-       "why": "muscle"
-      },
-      {
-       "name": "Rokas Pukštas",
-       "status": "out",
-       "why": "hamstring"
-      },
-      {
-       "name": "George Edmundson"
-      },
-      {
-       "name": "Law McCabe"
-      },
-      {
-       "name": "Jon McLaughlin"
-      }
-     ],
-     "them": {
-      "xi": [
-       {
-        "name": "Lee Nicholls",
-        "no": 21
-       },
-       {
-        "name": "Stanley Mills",
-        "no": 17
-       },
-       {
-        "name": "Thierry Small",
-        "no": 11
-       },
-       {
-        "name": "Odeluga Offiah",
-        "no": 24
-       },
-       {
-        "name": "Lewis Gibson",
-        "no": 19,
-        "off": "68"
-       },
-       {
-        "name": "Ed Nolan",
-        "no": 32
-       },
-       {
-        "name": "Greg Docherty",
-        "no": 5,
-        "off": "68"
-       },
-       {
-        "name": "Jordan Thompson",
-        "no": 15
-       },
-       {
-        "name": "Jusef Erabi",
-        "no": 9
-       },
-       {
-        "name": "Alfie Devine",
-        "no": 7
-       },
-       {
-        "name": "Andrew Moran",
-        "no": 23
-       }
-      ],
-      "subs": [
-       {
-        "name": "Daniel Iversen",
-        "no": 1
-       },
-       {
-        "name": "Ali McCann",
-        "no": 8,
-        "on": "68"
-       },
-       {
-        "name": "Caleb Wiley",
-        "no": 12
-       },
-       {
-        "name": "Jordan Storey",
-        "no": 14,
-        "on": "68"
-       },
-       {
-        "name": "Léo Leroy",
-        "no": 27
-       },
-       {
-        "name": "Clayton Lescott",
-        "no": 29
-       },
-       {
-        "name": "George Gryba",
-        "no": 30
-       },
-       {
-        "name": "Isaac Irwin",
-        "no": 35
-       },
-       {
-        "name": "Cathal O'Sullivan",
-        "no": 39
-       }
-      ]
-     }
-    }
-   },
    {
     "opponent": "Sunderland",
     "home": false,
@@ -3202,7 +2780,8 @@
      "official": false,
      "url": "https://www.whoscored.com/matches/1989263/preview/england-championship-2026-2027-middlesbrough-preston",
      "date": "2026-12-31T09:30:00.000Z",
-     "also": []
+     "also": [],
+     "missed": true
     },
     {
      "name": "Myles Peart-Harris",
@@ -3225,7 +2804,8 @@
      "official": false,
      "url": "https://www.whoscored.com/matches/1989263/preview/england-championship-2026-2027-middlesbrough-preston",
      "date": "2026-12-31T09:30:00.000Z",
-     "also": []
+     "also": [],
+     "missed": true
     },
     {
      "name": "Will Lankshear",
@@ -3235,7 +2815,8 @@
      "official": false,
      "url": "https://www.whoscored.com/matches/1989263/preview/england-championship-2026-2027-middlesbrough-preston",
      "date": "2026-12-31T09:30:00.000Z",
-     "also": []
+     "also": [],
+     "missed": true
     }
    ],
    "from": [
@@ -3270,50 +2851,11 @@
    ]
   },
   "them": {
-   "players": [
-    {
-     "name": "Callum Lang",
-     "status": "out",
-     "why": null,
-     "source": "Sports Mole",
-     "official": false,
-     "url": "https://www.sportsmole.co.uk/football/middlesbrough/championship-promotion-race/preview/middlesbrough-vs-preston-prediction-team-news-lineups_612117.html",
-     "date": "2026-12-30T17:09:00.000Z",
-     "also": []
-    },
-    {
-     "name": "Harry Clarke",
-     "status": "out",
-     "why": null,
-     "source": "Sports Mole",
-     "official": false,
-     "url": "https://www.sportsmole.co.uk/football/middlesbrough/championship-promotion-race/preview/middlesbrough-vs-preston-prediction-team-news-lineups_612117.html",
-     "date": "2026-12-30T17:09:00.000Z",
-     "also": []
-    },
-    {
-     "name": "Pol Valentín",
-     "status": "out",
-     "why": null,
-     "source": "Sports Mole",
-     "official": false,
-     "url": "https://www.sportsmole.co.uk/football/middlesbrough/championship-promotion-race/preview/middlesbrough-vs-preston-prediction-team-news-lineups_612117.html",
-     "date": "2026-12-30T17:09:00.000Z",
-     "also": []
-    }
-   ],
-   "from": [
-    {
-     "title": "Middlesbrough vs Preston North End - prediction, team news, lineups",
-     "url": "https://www.sportsmole.co.uk/football/middlesbrough/championship-promotion-race/preview/middlesbrough-vs-preston-prediction-team-news-lineups_612117.html",
-     "source": "Sports Mole",
-     "date": "2026-12-30T17:09:00.000Z",
-     "official": false
-    }
-   ]
+   "players": [],
+   "from": []
   },
-  "checked": "2027-01-01T17:11:16.448Z",
-  "tvAt": "2027-01-01T11:44:38.190Z",
+  "checked": "2027-01-01T18:10:37.908Z",
+  "tvAt": "2027-01-01T18:10:37.908Z",
   "last": {
    "id": "2027-01-01-preston-north-end",
    "opponent": "Preston North End",
@@ -3672,105 +3214,23 @@
      "Boro beat Preston home and away this season."
     ],
     "quotes": [],
-    "records": []
+    "records": [
+     {
+      "text": "Berhalter's corner was touched into the path of Byram, who claimed his first goal since moving to Teesside in the summer as he prodded home from inside the six-yard box.",
+      "source": "Sky Sports",
+      "url": "https://www.skysports.com/football/middlesbrough-vs-preston-north-end/report/7446249937764883232"
+     },
+     {
+      "text": "August Priske equalised in the 57th minute with his 11th goal of the season as the match swung the hosts way after the break.",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/football/2027/jan/01/championship-roundup-millwall-wolves-middlesbrough-southampton-west-ham"
+     }
+    ]
    }
   }
  },
  "league": {
-  "preview": {
-   "them": {
-    "code": "PNE",
-    "name": "Preston",
-    "pos": 24,
-    "form": [
-     "L",
-     "D",
-     "D",
-     "W",
-     "L"
-    ],
-    "venue": "away",
-    "rec": {
-     "p": 13,
-     "w": 2,
-     "d": 4,
-     "l": 7,
-     "f": 19,
-     "a": 27
-    }
-   },
-   "us": {
-    "code": "MID",
-    "name": "Boro",
-    "pos": 1,
-    "form": [
-     "W",
-     "W",
-     "L",
-     "W",
-     "W"
-    ],
-    "venue": "home",
-    "rec": {
-     "p": 13,
-     "w": 10,
-     "d": 3,
-     "l": 0,
-     "f": 33,
-     "a": 14
-    }
-   },
-   "meetings": [
-    {
-     "date": "2027-01-01T15:00:00.000Z",
-     "home": true,
-     "us": 7,
-     "them": 1,
-     "r": "W",
-     "comp": "Championship"
-    },
-    {
-     "date": "2026-12-12T12:30:00.000Z",
-     "home": false,
-     "us": 3,
-     "them": 1,
-     "r": "W",
-     "comp": "Championship"
-    },
-    {
-     "date": "2026-01-24T12:30:00.000Z",
-     "home": true,
-     "us": 4,
-     "them": 0,
-     "r": "W",
-     "comp": "Championship"
-    },
-    {
-     "date": "2025-09-13T11:30:00.000Z",
-     "home": false,
-     "us": 2,
-     "them": 2,
-     "r": "D",
-     "comp": "Championship"
-    },
-    {
-     "date": "2025-01-25T15:00:00.000Z",
-     "home": false,
-     "us": 1,
-     "them": 2,
-     "r": "L",
-     "comp": "Championship"
-    },
-    {
-     "date": "2024-09-14T14:00:00.000Z",
-     "home": true,
-     "us": 1,
-     "them": 1,
-     "r": "D",
-     "comp": "Championship"
-    }
-   ]
-  },
+  "preview": null,
   "results": [
    {
     "opponent": "Preston",
@@ -4289,7 +3749,7 @@
    }
   ],
   "us": "MID",
-  "them": "PNE",
+  "them": null,
   "table": [
    {
     "pos": 1,
@@ -4797,7 +4257,7 @@
     ]
    }
   ],
-  "at": "2027-01-01T17:11:16.448Z",
+  "at": "2027-01-01T18:10:37.908Z",
   "week": {
    "no": 25,
    "matches": [
@@ -4920,56 +4380,7 @@
     }
    ]
   },
-  "odds": {
-   "books": [
-    {
-     "name": "Bet365",
-     "odds": [
-      1.3,
-      5.75,
-      9
-     ]
-    },
-    {
-     "name": "Paddy Power",
-     "odds": [
-      1.29,
-      5.5,
-      9.5
-     ]
-    },
-    {
-     "name": "Sky Bet",
-     "odds": [
-      1.29,
-      6,
-      9
-     ]
-    },
-    {
-     "name": "Betfred",
-     "odds": [
-      1.25,
-      5.5,
-      8.5
-     ]
-    },
-    {
-     "name": "BetVictor",
-     "odds": [
-      1.25,
-      5.5,
-      9.5
-     ]
-    }
-   ],
-   "chance": [
-    73,
-    16,
-    11
-   ],
-   "at": "2027-01-01T17:11:16.448Z"
-  }
+  "odds": null
  },
  "season": {
   "deals": [
@@ -5318,7 +4729,7 @@
     "wiki": "https://en.wikipedia.org/wiki/Sontje_Hansen"
    }
   ],
-  "at": "2027-01-01T17:11:16.448Z"
+  "at": "2027-01-01T18:10:37.908Z"
  },
  "window": {
   "name": "January 2027",
@@ -5489,12 +4900,12 @@
   "club": []
  },
  "brief": {
-  "at": "2027-01-01T14:10:36.789Z",
+  "at": "2027-01-01T18:10:53.978Z",
   "overall": null,
   "points": [
    {
     "topic": "Transfers",
-    "text": "Striker David Strelec has left Middlesbrough to join Czech top flight side Viktoria Plzen for an undisclosed fee.",
+    "text": "Striker David Strelec has left Middlesbrough to join Viktoria Plzen for an undisclosed fee.",
     "from": [
      {
       "title": "Strelec departs Middlesbrough for Viktoria Plzen",
@@ -5505,12 +4916,23 @@
    },
    {
     "topic": "Transfers",
-    "text": "Layton Campbell's loan spell has been extended by Kidderminster Harriers.",
+    "text": "Layton Campbell has extended his loan spell with Kidderminster Harriers.",
     "from": [
      {
       "title": "Harriers extend Campbell loan and sign Saunders",
       "url": "https://www.bbc.co.uk/sport/football/articles/ck4gg75wl485o?at_medium=RSS&at_campaign=rss",
       "source": "BBC Sport"
+     }
+    ]
+   },
+   {
+    "topic": "Transfers",
+    "text": "Amario Cozier-Duberry has enjoyed success during his loan spell.",
+    "from": [
+     {
+      "title": "'Driving me mad!' - Bolton boss on Amario Cozier-Duberry's Middlesbrough loan success",
+      "url": "https://www.gazettelive.co.uk/sport/football/football-news/driving-mad-bolton-boss-amario-35122608",
+      "source": "Teesside Live"
      }
     ]
    },
@@ -5526,6 +4948,6 @@
     ]
    }
   ],
-  "stories": 20
+  "stories": 21
  }
 }
