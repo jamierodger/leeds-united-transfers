@@ -3326,7 +3326,7 @@
     "r": "L"
    }
   ],
-  "at": 1798769862609
+  "at": 1798769982456
  },
  "detailsAt": 1798767279132,
  "details": 2,
@@ -4563,7 +4563,7 @@
    "23": "down",
    "24": "down"
   },
-  "at": 1798769862609,
+  "at": 1798769982456,
   "played": {
    "WOL_BLB": "2026-08-14T19:00:00.000Z",
    "BOL_PNE": "2026-08-15T11:30:00.000Z",
@@ -9312,7 +9312,7 @@
     "date": "2027-01-01T17:30:00.000Z"
    }
   },
-  "oddsAt": 1798769862609,
+  "oddsAt": 1798769982456,
   "past": {
    "v": 2,
    "done": [
@@ -11247,7 +11247,7 @@
     "tbc": true
    }
   ],
-  "fixturesAt": 1798769862609,
+  "fixturesAt": 1798769982456,
   "lastMatch": null,
   "next": "2027-01-01T15:00:00.000ZPreston North End",
   "squad": [
@@ -11283,13 +11283,580 @@
   "squadOf": "Preston North End",
   "sheets": {
    "2026-12-29-bolton-wanderers": {
-    "tries": 5
+    "at": 1798769982456,
+    "final": true,
+    "date": "2026-12-29T19:45:00.000Z",
+    "by": [
+     "Sky Sports"
+    ],
+    "us": {
+     "xi": [
+      {
+       "name": "Radek Vítek",
+       "no": 1
+      },
+      {
+       "name": "Callum Brittain",
+       "no": 2,
+       "off": "46"
+      },
+      {
+       "name": "Neto Borges",
+       "no": 30
+      },
+      {
+       "name": "Aidan Morris",
+       "no": 10
+      },
+      {
+       "name": "Ashley Phillips",
+       "no": 4
+      },
+      {
+       "name": "Adilson Malanda",
+       "no": 29
+      },
+      {
+       "name": "Amario Cozier-Duberry",
+       "no": 11,
+       "off": "89"
+      },
+      {
+       "name": "Sebastian Berhalter",
+       "no": 6
+      },
+      {
+       "name": "Kyle Joseph",
+       "no": 22
+      },
+      {
+       "name": "Tommy Conway",
+       "no": 9,
+       "off": "77"
+      },
+      {
+       "name": "Max Arfsten",
+       "no": 17,
+       "off": "85"
+      }
+     ],
+     "subs": [
+      {
+       "name": "Sam Byram",
+       "no": 3,
+       "on": "46"
+      },
+      {
+       "name": "Alfie Jones",
+       "no": 5,
+       "on": "85"
+      },
+      {
+       "name": "Riley McGree",
+       "no": 8,
+       "on": "89"
+      },
+      {
+       "name": "Luke Ayling",
+       "no": 12
+      },
+      {
+       "name": "Jeremy Sarmiento",
+       "no": 16
+      },
+      {
+       "name": "Leo Castledine",
+       "no": 19,
+       "on": "77"
+      },
+      {
+       "name": "Sol Brynn",
+       "no": 31
+      },
+      {
+       "name": "Cruz Ibeh",
+       "no": 44
+      },
+      {
+       "name": "Isaac Greenup",
+       "no": 48
+      }
+     ]
+    },
+    "them": {
+     "xi": [
+      {
+       "name": "Jack Bonham",
+       "no": 1
+      },
+      {
+       "name": "Luca Stephenson",
+       "no": 27,
+       "off": "63"
+      },
+      {
+       "name": "Max Conway",
+       "no": 25
+      },
+      {
+       "name": "Lewis Brunt",
+       "no": 5
+      },
+      {
+       "name": "Chris Forino",
+       "no": 3
+      },
+      {
+       "name": "Eoin Toal",
+       "no": 18
+      },
+      {
+       "name": "Atsuki Ito",
+       "no": 17,
+       "off": "78"
+      },
+      {
+       "name": "Josh Sheehan",
+       "no": 8
+      },
+      {
+       "name": "Ryan Hardie",
+       "no": 39,
+       "off": "59"
+      },
+      {
+       "name": "Sam Dalby",
+       "no": 10,
+       "off": "78"
+      },
+      {
+       "name": "Ethan Erhahon",
+       "no": 21,
+       "off": "78"
+      }
+     ],
+     "subs": [
+      {
+       "name": "Xavier Simons",
+       "no": 4,
+       "on": "78"
+      },
+      {
+       "name": "Ben Davies",
+       "no": 6
+      },
+      {
+       "name": "Theo Bair",
+       "no": 9,
+       "on": "78"
+      },
+      {
+       "name": "Nathan Broome",
+       "no": 13
+      },
+      {
+       "name": "Samuel Iling-Junior",
+       "no": 16,
+       "on": "59"
+      },
+      {
+       "name": "Rúben Rodrigues",
+       "no": 20,
+       "on": "78"
+      },
+      {
+       "name": "Gaizka Larrazabal",
+       "no": 22,
+       "on": "63"
+      },
+      {
+       "name": "Jayden Nelson",
+       "no": 26
+      },
+      {
+       "name": "Max Lott",
+       "no": 35
+      }
+     ]
+    }
    },
    "2026-12-26-sheffield-united": {
-    "tries": 2
+    "at": 1798769982456,
+    "final": true,
+    "date": "2026-12-26T12:30:00.000Z",
+    "by": [
+     "Sky Sports"
+    ],
+    "us": {
+     "xi": [
+      {
+       "name": "Radek Vítek",
+       "no": 1
+      },
+      {
+       "name": "Callum Brittain",
+       "no": 2
+      },
+      {
+       "name": "Neto Borges",
+       "no": 30
+      },
+      {
+       "name": "Aidan Morris",
+       "no": 10
+      },
+      {
+       "name": "Ashley Phillips",
+       "no": 4
+      },
+      {
+       "name": "Adilson Malanda",
+       "no": 29
+      },
+      {
+       "name": "Amario Cozier-Duberry",
+       "no": 11
+      },
+      {
+       "name": "Sebastian Berhalter",
+       "no": 6,
+       "off": "82"
+      },
+      {
+       "name": "Leo Castledine",
+       "no": 19,
+       "off": "63"
+      },
+      {
+       "name": "Tommy Conway",
+       "no": 9
+      },
+      {
+       "name": "Jeremy Sarmiento",
+       "no": 16,
+       "off": "63"
+      }
+     ],
+     "subs": [
+      {
+       "name": "Sam Byram",
+       "no": 3
+      },
+      {
+       "name": "Alfie Jones",
+       "no": 5
+      },
+      {
+       "name": "Luke Ayling",
+       "no": 12,
+       "on": "82"
+      },
+      {
+       "name": "Max Arfsten",
+       "no": 17,
+       "on": "63"
+      },
+      {
+       "name": "Kyle Joseph",
+       "no": 22,
+       "on": "63"
+      },
+      {
+       "name": "Sol Brynn",
+       "no": 31
+      },
+      {
+       "name": "George McCormick",
+       "no": 40
+      },
+      {
+       "name": "Isaac Greenup",
+       "no": 48
+      }
+     ]
+    },
+    "them": {
+     "xi": [
+      {
+       "name": "Adam Davies",
+       "no": 17
+      },
+      {
+       "name": "Hamza Choudhury",
+       "no": 8
+      },
+      {
+       "name": "Harrison Burrows",
+       "no": 14,
+       "off": "85"
+      },
+      {
+       "name": "Rhys Norrington-Davies",
+       "no": 30
+      },
+      {
+       "name": "Liam Kitching",
+       "no": 15
+      },
+      {
+       "name": "Japhet Tanganga",
+       "no": 5
+      },
+      {
+       "name": "Ben Brereton",
+       "no": 22
+      },
+      {
+       "name": "Oliver Arblaster",
+       "no": 4
+      },
+      {
+       "name": "Jordan Ayew",
+       "no": 10
+      },
+      {
+       "name": "Patrick Bamford",
+       "no": 45
+      },
+      {
+       "name": "Sydie Peck",
+       "no": 42
+      }
+     ],
+     "subs": [
+      {
+       "name": "Sam McCallum",
+       "no": 3,
+       "on": "85"
+      },
+      {
+       "name": "Joe Rothwell",
+       "no": 7
+      },
+      {
+       "name": "Thomas Cannon",
+       "no": 9
+      },
+      {
+       "name": "Romelle Donovan",
+       "no": 11
+      },
+      {
+       "name": "Tyrese Campbell",
+       "no": 23
+      },
+      {
+       "name": "Mark McGuinness",
+       "no": 25
+      },
+      {
+       "name": "Tommy Betts",
+       "no": 31
+      },
+      {
+       "name": "Jamal Baptiste",
+       "no": 33
+      },
+      {
+       "name": "Jairo Riedewald",
+       "no": 44
+      }
+     ]
+    }
    },
    "2026-12-19-portsmouth": {
-    "tries": 2
+    "at": 1798769982456,
+    "final": true,
+    "date": "2026-12-19T15:00:00.000Z",
+    "by": [
+     "Sky Sports"
+    ],
+    "us": {
+     "xi": [
+      {
+       "name": "Radek Vítek",
+       "no": 1
+      },
+      {
+       "name": "Sam Byram",
+       "no": 3
+      },
+      {
+       "name": "Max Arfsten",
+       "no": 17
+      },
+      {
+       "name": "Sebastian Berhalter",
+       "no": 6
+      },
+      {
+       "name": "Ashley Phillips",
+       "no": 4
+      },
+      {
+       "name": "Adilson Malanda",
+       "no": 29
+      },
+      {
+       "name": "Amario Cozier-Duberry",
+       "no": 11
+      },
+      {
+       "name": "Aidan Morris",
+       "no": 10
+      },
+      {
+       "name": "Kyle Joseph",
+       "no": 22,
+       "off": "65"
+      },
+      {
+       "name": "Leo Castledine",
+       "no": 19,
+       "off": "75"
+      },
+      {
+       "name": "Tommy Conway",
+       "no": 9,
+       "off": "65"
+      }
+     ],
+     "subs": [
+      {
+       "name": "Riley McGree",
+       "no": 8,
+       "on": "75",
+       "off": "84"
+      },
+      {
+       "name": "Luke Ayling",
+       "no": 12
+      },
+      {
+       "name": "David Strelec",
+       "no": 13,
+       "on": "65"
+      },
+      {
+       "name": "Jeremy Sarmiento",
+       "no": 16,
+       "on": "65"
+      },
+      {
+       "name": "Neto Borges",
+       "no": 30,
+       "on": "84"
+      },
+      {
+       "name": "Sol Brynn",
+       "no": 31
+      },
+      {
+       "name": "Isaac Greenup",
+       "no": 48
+      },
+      {
+       "name": "Josh Dede",
+       "no": 49
+      }
+     ]
+    },
+    "them": {
+     "xi": [
+      {
+       "name": "Nicolas Schmid",
+       "no": 1
+      },
+      {
+       "name": "Terry Devlin",
+       "no": 24
+      },
+      {
+       "name": "Zak Swanson",
+       "no": 22
+      },
+      {
+       "name": "Iyad Mohamed",
+       "no": 37,
+       "off": "20"
+      },
+      {
+       "name": "Regan Poole",
+       "no": 5
+      },
+      {
+       "name": "Madiodio Dia",
+       "no": 55,
+       "off": "46"
+      },
+      {
+       "name": "Abu Kamara",
+       "no": 11,
+       "off": "81"
+      },
+      {
+       "name": "Ebou Adams",
+       "no": 38
+      },
+      {
+       "name": "Tyrese Shade",
+       "no": 17,
+       "off": "81"
+      },
+      {
+       "name": "Odin Bailey",
+       "no": 27
+      },
+      {
+       "name": "Adrian Segecic",
+       "no": 10,
+       "off": "69"
+      }
+     ],
+     "subs": [
+      {
+       "name": "Marlon Pack",
+       "no": 7
+      },
+      {
+       "name": "John Swift",
+       "no": 8,
+       "on": "81"
+      },
+      {
+       "name": "Franco Umeh-Chibueze",
+       "no": 15,
+       "on": "81"
+      },
+      {
+       "name": "Rocco Shein",
+       "no": 19,
+       "on": "20"
+      },
+      {
+       "name": "Ryan Kavuma-McQueen",
+       "no": 25,
+       "on": "69"
+      },
+      {
+       "name": "Daniel Bielica",
+       "no": 31
+      },
+      {
+       "name": "Eoin Kenny",
+       "no": 32,
+       "on": "46"
+      },
+      {
+       "name": "Brandon Downey",
+       "no": 42
+      },
+      {
+       "name": "Ashton Sizer",
+       "no": 43
+      }
+     ]
+    }
    }
   },
   "pages": {},
@@ -11409,7 +11976,7 @@
    "auto": true,
    "status": "ok",
    "count": 24,
-   "lastOk": "2027-01-01T02:17:42.609Z",
+   "lastOk": "2027-01-01T02:19:42.456Z",
    "rating": 0.9,
    "change": 0,
    "judged": 0,
@@ -11424,7 +11991,7 @@
    "auto": true,
    "status": "ok",
    "count": 50,
-   "lastOk": "2027-01-01T02:17:42.609Z",
+   "lastOk": "2027-01-01T02:19:42.456Z",
    "rating": 0.8,
    "change": 0,
    "judged": 0,
@@ -11439,7 +12006,7 @@
    "auto": true,
    "status": "ok",
    "count": 20,
-   "lastOk": "2027-01-01T02:17:42.609Z",
+   "lastOk": "2027-01-01T02:19:42.456Z",
    "rating": 0.85,
    "change": 0,
    "judged": 0,
@@ -11454,7 +12021,7 @@
    "auto": true,
    "status": "ok",
    "count": 10,
-   "lastOk": "2027-01-01T02:17:42.609Z",
+   "lastOk": "2027-01-01T02:19:42.456Z",
    "rating": 0.5,
    "change": 0,
    "judged": 0,
@@ -11469,7 +12036,7 @@
    "auto": true,
    "status": "ok",
    "count": 157,
-   "lastOk": "2027-01-01T02:17:42.609Z",
+   "lastOk": "2027-01-01T02:19:42.456Z",
    "rating": 0.35,
    "change": 0,
    "judged": 0,
@@ -11484,7 +12051,7 @@
    "auto": true,
    "status": "ok",
    "count": 50,
-   "lastOk": "2027-01-01T02:17:42.609Z",
+   "lastOk": "2027-01-01T02:19:42.456Z",
    "rating": 0.6,
    "change": 0,
    "judged": 0,
@@ -11499,7 +12066,7 @@
    "auto": true,
    "status": "ok",
    "count": 100,
-   "lastOk": "2027-01-01T02:17:42.609Z",
+   "lastOk": "2027-01-01T02:19:42.456Z",
    "rating": 0.55,
    "change": 0,
    "judged": 0,
@@ -11514,7 +12081,7 @@
    "auto": true,
    "status": "ok",
    "count": 21,
-   "lastOk": "2027-01-01T02:17:42.609Z",
+   "lastOk": "2027-01-01T02:19:42.456Z",
    "rating": 0.9,
    "change": 0,
    "judged": 0,
@@ -11529,7 +12096,7 @@
    "auto": true,
    "status": "ok",
    "count": 10,
-   "lastOk": "2027-01-01T02:17:42.609Z",
+   "lastOk": "2027-01-01T02:19:42.456Z",
    "rating": 0.8,
    "change": 0,
    "judged": 0,
@@ -11544,7 +12111,7 @@
    "auto": true,
    "status": "ok",
    "count": 0,
-   "lastOk": "2027-01-01T02:17:42.609Z",
+   "lastOk": "2027-01-01T02:19:42.456Z",
    "rating": 0.75,
    "change": 0,
    "judged": 0,
@@ -11559,7 +12126,7 @@
    "auto": true,
    "status": "ok",
    "count": 25,
-   "lastOk": "2027-01-01T02:17:42.609Z",
+   "lastOk": "2027-01-01T02:19:42.456Z",
    "rating": 0.8,
    "change": 0,
    "judged": 0,
@@ -11574,7 +12141,7 @@
    "auto": true,
    "status": "ok",
    "count": 10,
-   "lastOk": "2027-01-01T02:17:42.609Z",
+   "lastOk": "2027-01-01T02:19:42.456Z",
    "rating": 0.45,
    "change": 0,
    "judged": 0,
@@ -11589,7 +12156,7 @@
    "auto": true,
    "status": "ok",
    "count": 10,
-   "lastOk": "2027-01-01T02:17:42.609Z",
+   "lastOk": "2027-01-01T02:19:42.456Z",
    "rating": 0.4,
    "change": 0,
    "judged": 0,
@@ -11604,7 +12171,7 @@
    "auto": true,
    "status": "ok",
    "count": 1,
-   "lastOk": "2027-01-01T02:17:42.609Z",
+   "lastOk": "2027-01-01T02:19:42.456Z",
    "rating": 0.65,
    "change": 0,
    "judged": 0,
@@ -11619,7 +12186,7 @@
    "auto": true,
    "status": "ok",
    "count": 10,
-   "lastOk": "2027-01-01T02:17:42.609Z",
+   "lastOk": "2027-01-01T02:19:42.456Z",
    "rating": 0.35,
    "change": 0,
    "judged": 0,
@@ -11697,6 +12264,6 @@
    "right": 0
   }
  ],
- "updated": "2027-01-01T02:17:42.609Z",
+ "updated": "2027-01-01T02:19:42.456Z",
  "rivalsFixed": true
 }
