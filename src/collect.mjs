@@ -81,8 +81,8 @@ export async function run(state, { f = fetch, now = Date.now(), log = console.lo
     const src = { ...s, feed: state.feeds?.[s.id] || s.feed }, seen = new Set([...urls, ...Object.keys(state.passed)]);
     try {
       const items = await readFeed(src, f, { seen, now });
-      // also: the same outlet's other feeds. They can cover more than the club, so each story has to name it.
-      for (const u of s.also || []) try { const had = new Set(items.map(i => i.url)); items.push(...(await readFeed({ ...src, feed: u }, f, { now })).filter(i => !had.has(i.url) && aboutClub(i, { ...s, clubOnly: false }))); } catch (e) { log(`  ${s.name}, second feed: ${e.message}`); }
+      // also: the same outlet's other feeds. They can cover more than the club, so the headline has to name it.
+      for (const u of s.also || []) try { const had = new Set(items.map(i => i.url)); items.push(...(await readFeed({ ...src, feed: u }, f, { now })).filter(i => !had.has(i.url) && aboutClub(i, { ...s, clubOnly: false, titled: true }))); } catch (e) { log(`  ${s.name}, second feed: ${e.message}`); }
       return { s, items };
     }
     catch (e) {

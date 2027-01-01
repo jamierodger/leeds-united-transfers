@@ -1,5 +1,5 @@
 {
- "_help": "As config/sources.json. Ratings are a starting judgement. also: the same outlet's other feeds. type list: a news page with no feed, whose stories are the links that fit paths.",
+ "_help": "As config/sources.json. Ratings are a starting judgement. also: the same outlet's other feeds. type list: a news page with no feed, whose stories are the links that fit paths. titled: the headline itself has to name Boro.",
  "feeds": [
   {
    "id": "official",
@@ -21,7 +21,8 @@
    "feed": "https://www.nytimes.com/athletic/rss/football/middlesbrough/",
    "site": "https://www.nytimes.com/athletic/football/championship/",
    "checked": true,
-   "note": "Its stories about Boro. Needs a subscription to read in full"
+   "note": "Its stories about Boro. Needs a subscription to read in full",
+   "titled": true
   },
   {
    "id": "sky",
@@ -64,10 +65,7 @@
    "clubOnly": true,
    "feed": "https://www.theguardian.com/football/middlesbrough/rss",
    "site": "https://www.theguardian.com/football/middlesbrough",
-   "checked": false,
-   "also": [
-    "https://www.theguardian.com/football/championship/rss"
-   ]
+   "checked": false
   },
   {
    "id": "sport-witness",
@@ -213,7 +211,8 @@
    "feed": "https://www.givemesport.com/feed/tag/middlesbrough/",
    "site": "https://www.givemesport.com/tag/middlesbrough/",
    "checked": true,
-   "note": "National site. Some of its own transfer stories, many repeated"
+   "note": "National site. Some of its own transfer stories, many repeated",
+   "titled": true
   }
  ],
  "links": [
