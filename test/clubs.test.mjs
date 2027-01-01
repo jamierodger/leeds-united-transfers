@@ -61,3 +61,16 @@ test('choosing a team: new people are asked, and anyone already using the app st
   assert.deepEqual(start({ 'our-end-team': 'gone' }), ['leeds', true]); assert.deepEqual(start({}, '#moved=x'), ['leeds', false]);
   assert.ok(html.includes('if(!ASK)load()'), 'nothing is saved or fetched before choosing');
 });
+
+test('Boro: injuries typed by hand, positions corrected, and a player left out once is not shown as injured', () => {
+  const out = JSON.parse(execFileSync(process.execPath, ['--input-type=module', '-e', `
+    import { weighNews } from './src/matchday.mjs'; import { updateSquad } from './src/squad.mjs';
+    const now = Date.parse('2027-01-01T10:00:00Z'), read = (name, status, why, date) => ({ side: 'boro', source: 'The Northern Echo', url: 'https://x.test/' + name, title: 't', date, players: [{ name, status, why }] }), state = { matchday: { last: { date: '2026-12-29T19:45:00Z' }, read: { a: read('Callum Brittain', 'out', null, '2026-12-19T13:00:00Z'), b: read('Riley McGree', 'out', 'foot', '2026-12-26T11:00:00Z') } } };
+    const s = updateSquad({}, { now }); console.log(JSON.stringify([weighNews(state, 'boro', 'Middlesbrough', now).players.map(p => [p.name, p.status, p.why]), Object.values(s.book).find(e => e.name === 'Cruz Ibeh').pos]));`], { cwd: new URL('..', import.meta.url), env: { ...process.env, CLUB: 'boro' } }));
+  assert.ok(!out[0].some(p => p[0] === 'Callum Brittain')); assert.ok(out[0].some(p => p[0] === 'Rokas Pukštas' && p[2] === 'hamstring')); assert.ok(out[0].some(p => p[0] === 'Riley McGree')); assert.equal(out[1], 'FW');
+});
+test('Boro: contracts and past results are complete', () => {
+  const c = JSON.parse(read('public/boro/contracts.json')), h = JSON.parse(read('public/boro/history.json'));
+  for (const p of c.players) { assert.ok(/^https:/.test(p.url), p.n); if (!p.loan) for (const [d, y] of p.deals) assert.ok(/^20\d\d-\d\d-\d\d$/.test(d) && y >= 2026 && y < 2033, p.n); }
+  assert.ok(h.games.length > 1250); for (const g of h.games) assert.ok(/^\d{4}-\d\d-\d\d$/.test(g[0]) && g[1] && [0, 1].includes(g[2]) && g[3] >= 0 && g[4] >= 0 && [0, 1].includes(g[5]), g.join());
+});

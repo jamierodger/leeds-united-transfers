@@ -110,16 +110,132 @@
    "checked": false,
    "topic": "Kits",
    "note": "Kit leaks; covers every club, so it is filtered for Boro"
-  }
- ],
- "links": [
+  },
   {
    "id": "teesside-live",
    "name": "Teesside Live",
    "reliability": 0.8,
+   "clubOnly": true,
+   "feed": "https://www.gazettelive.co.uk/all-about/middlesbrough-fc/?service=rss",
    "site": "https://www.gazettelive.co.uk/all-about/middlesbrough-fc",
-   "note": "The main local paper. It does not allow free automatic reading, so it is scored when others credit it"
+   "checked": false,
+   "note": "The main local paper. Craig Johns"
   },
+  {
+   "id": "chronicle-live",
+   "name": "Chronicle Live",
+   "reliability": 0.6,
+   "clubOnly": true,
+   "feed": "https://www.chroniclelive.co.uk/all-about/middlesbrough-fc/?service=rss",
+   "site": "https://www.chroniclelive.co.uk/all-about/middlesbrough-fc",
+   "checked": false
+  },
+  {
+   "id": "sky",
+   "name": "Sky Sports",
+   "reliability": 0.85,
+   "clubOnly": false,
+   "feed": "https://www.skysports.com/rss/middlesbrough",
+   "site": "https://www.skysports.com/middlesbrough",
+   "checked": false
+  },
+  {
+   "id": "the72",
+   "name": "The72",
+   "reliability": 0.45,
+   "clubOnly": true,
+   "feed": "https://the72.co.uk/tag/middlesbrough/feed/",
+   "site": "https://the72.co.uk/tag/middlesbrough/",
+   "checked": false,
+   "note": "EFL news and transfer talk"
+  },
+  {
+   "id": "flw",
+   "name": "Football League World",
+   "reliability": 0.4,
+   "clubOnly": true,
+   "feed": "https://footballleagueworld.co.uk/feed/tag/middlesbrough/",
+   "site": "https://footballleagueworld.co.uk/tag/middlesbrough/",
+   "checked": false,
+   "note": "EFL news, with a Boro fan pundit"
+  },
+  {
+   "id": "teamtalk",
+   "name": "TEAMtalk",
+   "reliability": 0.45,
+   "clubOnly": true,
+   "feed": "https://www.teamtalk.com/middlesbrough/feed",
+   "site": "https://www.teamtalk.com/middlesbrough",
+   "checked": false
+  },
+  {
+   "id": "hartlepool-mail",
+   "name": "Hartlepool Mail",
+   "reliability": 0.6,
+   "clubOnly": false,
+   "feed": "https://www.hartlepoolmail.co.uk/sport/football/middlesbrough/rss",
+   "site": "https://www.hartlepoolmail.co.uk/sport/football",
+   "checked": false
+  },
+  {
+   "id": "athletic",
+   "name": "The Athletic",
+   "reliability": 0.9,
+   "clubOnly": false,
+   "feed": "https://www.nytimes.com/athletic/rss/championship/",
+   "site": "https://www.nytimes.com/athletic/football/championship/",
+   "checked": false,
+   "note": "Paywalled, so only headlines are read"
+  },
+  {
+   "id": "independent",
+   "name": "The Independent",
+   "reliability": 0.65,
+   "clubOnly": false,
+   "feed": "https://www.independent.co.uk/topic/middlesbrough/rss",
+   "site": "https://www.independent.co.uk/topic/middlesbrough",
+   "checked": false
+  },
+  {
+   "id": "telegraph",
+   "name": "The Telegraph",
+   "reliability": 0.8,
+   "clubOnly": false,
+   "feed": "https://www.telegraph.co.uk/middlesbrough-fc/rss.xml",
+   "site": "https://www.telegraph.co.uk/middlesbrough-fc/",
+   "checked": false
+  },
+  {
+   "id": "vital",
+   "name": "Vital Football",
+   "reliability": 0.35,
+   "clubOnly": false,
+   "feed": "https://vitalfootball.co.uk/tag/middlesbrough/feed/",
+   "site": "https://vitalfootball.co.uk",
+   "checked": false
+  },
+  {
+   "id": "boro-breakdown",
+   "name": "The Boro Breakdown",
+   "reliability": 0.6,
+   "clubOnly": true,
+   "feed": "https://theborobreakdown.com/feed/",
+   "site": "https://theborobreakdown.com",
+   "checked": false,
+   "note": "Fan media"
+  },
+  {
+   "id": "fmttm",
+   "name": "Fly Me To The Moon",
+   "reliability": 0.5,
+   "clubOnly": true,
+   "feed": "https://fmttm.co.uk/feed/",
+   "site": "https://fmttm.co.uk",
+   "checked": false,
+   "note": "Long-running Boro fanzine"
+  }
+ ],
+ "links": [
   {
    "id": "official",
    "name": "Middlesbrough (official)",

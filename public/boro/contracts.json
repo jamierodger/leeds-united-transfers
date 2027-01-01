@@ -1,0 +1,356 @@
+{
+ "note": "As public/contracts.json. Mostly from Teesside Live and signing reports, as found in search results, not from the club. Not found: Sam Byram, Cruz Ibeh, Fin Cartwright.",
+ "checked": "2027-01-01",
+ "players": [
+  {
+   "n": "Radek Vítek",
+   "deals": [
+    [
+     "2026-08-08",
+     2031
+    ]
+   ],
+   "by": "press",
+   "fee": 7,
+   "url": "https://www.gazettelive.co.uk/sport/football/transfer-news/full-deal-details-middlesbrough-complete-34408691",
+   "feeUrl": "https://en.wikipedia.org/wiki/2026–27_Middlesbrough_F.C._season",
+   "vary": "Add-ons could double the fee."
+  },
+  {
+   "n": "Ashley Phillips",
+   "deals": [
+    [
+     "2026-08-15",
+     2031
+    ]
+   ],
+   "by": "press",
+   "fee": 7,
+   "url": "https://sports.yahoo.com/articles/summer-signing-number-eight-middlesbrough-124904621.html",
+   "feeUrl": "https://en.wikipedia.org/wiki/2026–27_Middlesbrough_F.C._season"
+  },
+  {
+   "n": "Will Lankshear",
+   "deals": [
+    [
+     "2026-07-22",
+     2031
+    ]
+   ],
+   "by": "press",
+   "fee": 10,
+   "url": "https://www.playmakerstats.com/news/middlesbrough-complete-the-signing-of-will-lankshear/1160452",
+   "feeUrl": "https://en.wikipedia.org/wiki/2026–27_Middlesbrough_F.C._season",
+   "vary": "Add-ons could take the fee to £20m."
+  },
+  {
+   "n": "Rokas Pukštas",
+   "deals": [
+    [
+     "2026-08-31",
+     2031
+    ]
+   ],
+   "by": "press",
+   "fee": 4.3,
+   "url": "https://sbisoccer.com/2026/08/rokas-pukstas-joins-middlesbrough-in-permanent-deal",
+   "feeUrl": "https://en.wikipedia.org/wiki/2026–27_Middlesbrough_F.C._season"
+  },
+  {
+   "n": "Max Arfsten",
+   "deals": [
+    [
+     "2026-08-04",
+     2030
+    ]
+   ],
+   "by": "press",
+   "fee": 5.6,
+   "url": "https://uk.sports.yahoo.com/news/full-transfer-details-middlesbrough-complete-152528367.html",
+   "feeUrl": "https://en.wikipedia.org/wiki/2026–27_Middlesbrough_F.C._season"
+  },
+  {
+   "n": "Sebastian Berhalter",
+   "deals": [
+    [
+     "2026-07-28",
+     2030
+    ]
+   ],
+   "by": "press",
+   "fee": 1.65,
+   "url": "https://www.salaryleaks.com/football/sebastian-berhalter",
+   "feeUrl": "https://en.wikipedia.org/wiki/2026–27_Middlesbrough_F.C._season"
+  },
+  {
+   "n": "Kyle Joseph",
+   "deals": [
+    [
+     "2026-07-10",
+     2030
+    ]
+   ],
+   "by": "press",
+   "fee": 4,
+   "url": "https://www.spotrac.com/epl/middlesbrough/payroll",
+   "feeUrl": "https://en.wikipedia.org/wiki/2026–27_Middlesbrough_F.C._season"
+  },
+  {
+   "n": "Jeremy Sarmiento",
+   "deals": [
+    [
+     "2026-06-15",
+     2030
+    ]
+   ],
+   "by": "press",
+   "fee": 3.2,
+   "url": "https://www.spotrac.com/epl/middlesbrough/payroll",
+   "feeUrl": "https://en.wikipedia.org/wiki/2026–27_Middlesbrough_F.C._season"
+  },
+  {
+   "n": "Myles Peart-Harris",
+   "deals": [
+    [
+     "2026-07-03",
+     2030
+    ]
+   ],
+   "by": "press",
+   "fee": 0,
+   "url": "https://footballleagueworld.co.uk/middlesbrough-transfer-ambition-questioned-after-underwhelming-winger-deal-confirmed/"
+  },
+  {
+   "n": "Adilson Malanda",
+   "deals": [
+    [
+     "2025-08-20",
+     2031
+    ]
+   ],
+   "by": "press",
+   "fee": 7.4,
+   "url": "https://www.gazettelive.co.uk/sport/football/transfer-news/every-middlesbrough-players-contract-how-33095974",
+   "feeUrl": "https://en.wikipedia.org/wiki/2025–26_Middlesbrough_F.C._season"
+  },
+  {
+   "n": "Leo Castledine",
+   "deals": [
+    [
+     "2026-01-09",
+     2030
+    ]
+   ],
+   "by": "press",
+   "fee": 1,
+   "url": "https://www.fotmob.com/teams/8549/transfers/middlesbrough/players",
+   "feeUrl": "https://en.wikipedia.org/wiki/2025–26_Middlesbrough_F.C._season"
+  },
+  {
+   "n": "Callum Brittain",
+   "deals": [
+    [
+     "2025-08-04",
+     2029
+    ]
+   ],
+   "by": "press",
+   "fee": 3.5,
+   "url": "https://www.gazettelive.co.uk/sport/football/transfer-news/every-middlesbrough-players-contract-how-33095974",
+   "feeUrl": "https://en.wikipedia.org/wiki/2025–26_Middlesbrough_F.C._season"
+  },
+  {
+   "n": "Alfie Jones",
+   "deals": [
+    [
+     "2025-07-25",
+     2029
+    ]
+   ],
+   "by": "press",
+   "fee": 3,
+   "url": "https://www.gazettelive.co.uk/sport/football/transfer-news/every-middlesbrough-players-contract-how-33095974",
+   "feeUrl": "https://en.wikipedia.org/wiki/2025–26_Middlesbrough_F.C._season"
+  },
+  {
+   "n": "Sontje Hansen",
+   "deals": [
+    [
+     "2025-08-13",
+     2029
+    ]
+   ],
+   "by": "press",
+   "fee": 3,
+   "url": "https://www.gazettelive.co.uk/sport/football/transfer-news/every-middlesbrough-players-contract-how-33095974",
+   "feeUrl": "https://en.wikipedia.org/wiki/2025–26_Middlesbrough_F.C._season"
+  },
+  {
+   "n": "Finley Munroe",
+   "deals": [
+    [
+     "2026-01-15",
+     2030
+    ]
+   ],
+   "by": "press",
+   "fee": 0.3,
+   "url": "https://www.gazettelive.co.uk/sport/football/transfer-news/middlesbrough-complete-second-january-transfer-33231683",
+   "feeUrl": "https://en.wikipedia.org/wiki/2025–26_Middlesbrough_F.C._season"
+  },
+  {
+   "n": "Sol Brynn",
+   "deals": [
+    [
+     "2024-10-15",
+     2028
+    ],
+    [
+     "2025-12-22",
+     2030
+    ]
+   ],
+   "by": "press",
+   "fee": 0,
+   "url": "https://www.gazettelive.co.uk/sport/football/transfer-news/every-middlesbrough-players-contract-how-33095974"
+  },
+  {
+   "n": "Delano Burgzorg",
+   "deals": [
+    [
+     "2024-06-14",
+     2028
+    ]
+   ],
+   "by": "press",
+   "fee": null,
+   "url": "https://www.gazettelive.co.uk/sport/football/transfer-news/every-middlesbrough-players-contract-how-33095974"
+  },
+  {
+   "n": "Aidan Morris",
+   "deals": [
+    [
+     "2024-06-28",
+     2028
+    ]
+   ],
+   "by": "press",
+   "fee": null,
+   "url": "https://www.gazettelive.co.uk/sport/football/transfer-news/middlesbrough-contracts-under-consideration-deals-34982644"
+  },
+  {
+   "n": "Tommy Conway",
+   "deals": [
+    [
+     "2024-08-16",
+     2028
+    ]
+   ],
+   "by": "press",
+   "fee": null,
+   "url": "https://www.gazettelive.co.uk/sport/football/transfer-news/middlesbrough-contracts-under-consideration-deals-34982644"
+  },
+  {
+   "n": "Riley McGree",
+   "deals": [
+    [
+     "2022-01-14",
+     2028
+    ]
+   ],
+   "by": "press",
+   "fee": null,
+   "url": "https://www.gazettelive.co.uk/sport/football/transfer-news/middlesbrough-contracts-under-consideration-deals-34982644"
+  },
+  {
+   "n": "Law McCabe",
+   "deals": [
+    [
+     "2023-12-08",
+     2028
+    ]
+   ],
+   "by": "press",
+   "fee": 0,
+   "url": "https://www.gazettelive.co.uk/sport/football/transfer-news/middlesbrough-contracts-under-consideration-deals-34982644"
+  },
+  {
+   "n": "Luke Ayling",
+   "deals": [
+    [
+     "2024-07-01",
+     2026
+    ],
+    [
+     "2026-03-30",
+     2027
+    ]
+   ],
+   "by": "press",
+   "fee": 0,
+   "url": "https://en.wikipedia.org/wiki/2025–26_Middlesbrough_F.C._season"
+  },
+  {
+   "n": "Jon McLaughlin",
+   "deals": [
+    [
+     "2025-09-01",
+     2026
+    ],
+    [
+     "2026-07-27",
+     2027
+    ]
+   ],
+   "by": "press",
+   "fee": 0,
+   "url": "https://en.wikipedia.org/wiki/2026–27_Middlesbrough_F.C._season"
+  },
+  {
+   "n": "Neto Borges",
+   "deals": [
+    [
+     "2024-08-27",
+     2027
+    ]
+   ],
+   "by": "press",
+   "fee": null,
+   "url": "https://www.gazettelive.co.uk/sport/football/transfer-news/middlesbrough-contracts-under-consideration-deals-34982644"
+  },
+  {
+   "n": "George Edmundson",
+   "deals": [
+    [
+     "2025-01-25",
+     2027
+    ]
+   ],
+   "by": "press",
+   "fee": null,
+   "url": "https://www.gazettelive.co.uk/sport/football/transfer-news/middlesbrough-contracts-under-consideration-deals-34982644"
+  },
+  {
+   "n": "Connor Barron",
+   "deals": [],
+   "by": "press",
+   "fee": null,
+   "url": "https://en.wikipedia.org/wiki/2026–27_Middlesbrough_F.C._season",
+   "loan": {
+    "from": "Rangers",
+    "until": "2027-05-31"
+   }
+  },
+  {
+   "n": "Amario Cozier-Duberry",
+   "deals": [],
+   "by": "press",
+   "fee": null,
+   "url": "https://en.wikipedia.org/wiki/2026–27_Middlesbrough_F.C._season",
+   "loan": {
+    "from": "Brighton & Hove Albion",
+    "until": "2027-05-31"
+   }
+  }
+ ]
+}

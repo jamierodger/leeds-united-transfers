@@ -138,7 +138,7 @@
   {
    "number": 44,
    "name": "Cruz Ibeh",
-   "position": "Midfielder"
+   "position": "Forward"
   }
  ],
  "onLoan": [
@@ -189,5 +189,8 @@
   "Rory Jennings",
   "Boxing Day",
   "Merry Christmas"
- ]
+ ],
+ "positions": {
+  "Cruz Ibeh": "FW"
+ }
 }
