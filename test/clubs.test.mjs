@@ -74,3 +74,12 @@ test('Boro: contracts and past results are complete', () => {
   for (const p of c.players) { assert.ok(/^https:/.test(p.url), p.n); if (!p.loan) for (const [d, y] of p.deals) assert.ok(/^20\d\d-\d\d-\d\d$/.test(d) && y >= 2026 && y < 2033, p.n); }
   assert.ok(h.games.length > 1250); for (const g of h.games) assert.ok(/^\d{4}-\d\d-\d\d$/.test(g[0]) && g[1] && [0, 1].includes(g[2]) && g[3] >= 0 && g[4] >= 0 && [0, 1].includes(g[5]), g.join());
 });
+
+test('home screen icon: blue for Leeds, red for Boro, and installed Leeds apps are not changed', () => {
+  const m = f => JSON.parse(readFileSync(new URL('../public/' + f, import.meta.url))), old = m('manifest.webmanifest'), leeds = m('leeds.webmanifest'), boro = m('boro/manifest.webmanifest');
+  assert.deepEqual([old.id, old.start_url], ['./', './']); assert.deepEqual({ ...leeds, start_url: './' }, old); assert.equal(leeds.start_url, './?team=leeds');
+  assert.notEqual(boro.id, old.id); assert.equal(boro.start_url, '../?team=boro'); assert.equal(boro.name, old.name); for (const i of boro.icons) readFileSync(new URL('../public/boro/' + i.src, import.meta.url));
+  const code = /try\{const L=localStorage,q=[\s\S]*?\}catch\{\}/.exec(html)[0], open = (saved, search) => { const L = Object.defineProperties({ ...saved }, { getItem: { value: k => L[k] ?? null }, setItem: { value: (k, v) => { L[k] = v; } } }); new Function('localStorage', 'location', 'document', code)(L, { search }, { documentElement: { dataset: {} } }); return L['our-end-team']; };
+  assert.equal(open({}, '?team=boro'), 'boro'); assert.equal(open({}, '?team=leeds'), 'leeds'); assert.equal(open({}, ''), undefined); assert.equal(open({}, '?team=arsenal'), undefined);
+  assert.equal(open({ 'our-end-team': 'leeds' }, '?team=boro'), 'leeds'); assert.equal(open({ 'leeds-seen': '{}' }, '?team=boro'), undefined); // a saved choice, or using the app before there was one, always wins
+});

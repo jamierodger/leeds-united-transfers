@@ -2,7 +2,7 @@
 // secret called OWNER_KEY. Signing in gives the phone a random pass in a cookie the page's own code cannot read. Changing OWNER_KEY signs everyone out.
 import { names, newCodeFor, removeName } from './league.js';
 import { EC, pushHost, un64 } from './alerts.js';
-import { LEEDS } from './clubs.js';
+import { CLUBS, LEEDS } from './clubs.js';
 const YEAR = 365 * 864e5, COOKIE = '__Secure-owner', reply = (o, status = 200, h = {}) => Response.json(o, { status, headers: { 'cache-control': 'no-store', ...h } });
 const sha = async s => [...new Uint8Array(await crypto.subtle.digest('SHA-256', new TextEncoder().encode(s)))].map(b => b.toString(16).padStart(2, '0')).join('');
 export const tagOf = env => sha('owner:' + env.OWNER_KEY); // marks alerts as belonging to the current passphrase
@@ -35,9 +35,12 @@ export async function owner(req, env) {
   const who = hash ? await ask(env, 'who', { hash }).then(r => r.json()) : null;
   if (!who?.ok) return reply({ error: 'Sign in first' }, 401);
   if (path === 'logout' && post) { await ask(env, 'logout', { hash }); return reply({ in: false }, 200, cookie('', 0)); }
-  if (path === 'messages' && !post) { const r = await env.FEEDBACK.prepare('SELECT id, at, message, read FROM feedback ORDER BY id DESC LIMIT 200').all(), n = await env.FEEDBACK.prepare('SELECT COUNT(*) AS n FROM feedback WHERE read = 0').first(); return reply({ messages: r.results, unread: n.n, phones: who.phones, league: await names(env).catch(() => null), fixed: await fixed(env).catch(() => ({})) }); }
+  if (path === 'messages' && !post) { const r = await env.FEEDBACK.prepare('SELECT id, at, message, read FROM feedback ORDER BY id DESC LIMIT 200').all(), n = await env.FEEDBACK.prepare('SELECT COUNT(*) AS n FROM feedback WHERE read = 0').first(); return reply({ messages: r.results, unread: n.n, phones: who.phones, league: await names(env).catch(() => null), leagues: { boro: await names(env, CLUBS.boro).catch(() => null) }, fixed: await fixed(env).catch(() => ({})) }); }
   if (path === 'sort' && post) { const r = await sortStory(env, b); return r ? reply(r) : reply({ error: 'Not understood' }, 400); }
-  if (path === 'name' && post) return Number.isInteger(b.n) && b.do === 'remove' ? removeName(env, b.n) : Number.isInteger(b.n) && b.do === 'code' ? newCodeFor(env, b.n) : reply({ error: 'Not understood' }, 400);
+  if (path === 'name' && post) { // Both clubs number their nicknames from 1, so the club matters. Pages from before there were two do not send one, and mean Leeds.
+    const club = b.club === undefined ? LEEDS : typeof b.club === 'string' && Object.hasOwn(CLUBS, b.club) ? CLUBS[b.club] : null; if (!club || !Number.isInteger(b.n)) return reply({ error: 'Not understood' }, 400);
+    return b.do === 'remove' ? removeName(env, b.n, club) : b.do === 'code' ? newCodeFor(env, b.n, club) : reply({ error: 'Not understood' }, 400);
+  }
   if (path === 'message' && post) {
     const id = Number.isInteger(b.id) ? b.id : 0, q = { read: 'UPDATE feedback SET read = 1 WHERE id = ?', unread: 'UPDATE feedback SET read = 0 WHERE id = ?', delete: 'DELETE FROM feedback WHERE id = ?', all: 'UPDATE feedback SET read = 1 WHERE id <= ?' }[b.do];
     if (!q || id < 1) return reply({ error: 'Not understood' }, 400); await env.FEEDBACK.prepare(q).bind(id).run(); return reply({ done: true });
