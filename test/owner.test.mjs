@@ -42,3 +42,14 @@ test('owner: puts a story in the right topic, and the collector can read the fix
   assert.deepEqual((await (await go('sort', fix, c)).json()).fixed, { 'https://m.co/a': { topic: 'Players', flag: null } });
   await go('sort', { url: fix.url, title: fix.title, flag: 'misleading' }, c); const l = await lessons(env); assert.deepEqual([l.length, l[0].topic, l[0].flag, Object.keys(l[0]).join()], [1, 'Players', 'misleading', 'url,title,topic,flag,at']);
 });
+test('owner: nicknames for both clubs, and removing one never touches the other club', async () => {
+  const { go, env } = setup(), c = await enter(go), boxes = {}, { League } = await import('../worker/league.js');
+  env.LEAGUE = { idFromName: x => x, get: x => ({ fetch: (u, r) => (boxes[x] ??= (() => { const db = new DatabaseSync(':memory:'); return new League({ storage: { sql: { exec: (q, ...a) => { const s = db.prepare(q); return /^SELECT/.test(q) ? s.all(...a) : (s.run(...a), []); } } } }); })()).fetch(new Request(u, r)) }) };
+  const join = (x, n, name) => env.LEAGUE.get(x).fetch('https://league.local/name', { method: 'POST', body: JSON.stringify({ id: 'p' + n, name, key: name.toLowerCase(), code: 'c' + n, ip: 'none', at: 1, season: '2026-27', results: [], from: '', to: '' }) });
+  await join('all', 1, 'Emma'); await join('all', 2, 'Raj'); await join('boro', 1, 'Emma'); await join('boro', 3, 'Rita');
+  const list = async () => { const d = await (await go('messages', null, c)).json(); return [d.league.names.map(x => x.name).sort(), d.leagues.boro.names.map(x => x.name).sort()]; };
+  assert.deepEqual(await list(), [['Emma', 'Raj'], ['Emma', 'Rita']]);
+  assert.equal((await go('name', { do: 'remove', n: 1, club: 'boro' }, c)).status, 200); assert.deepEqual(await list(), [['Emma', 'Raj'], ['Rita']]);
+  assert.equal((await go('name', { do: 'remove', n: 2 }, c)).status, 200); assert.deepEqual(await list(), [['Emma'], ['Rita']]); // an older page sends no club, and means Leeds
+  for (const club of ['arsenal', 'constructor', null, 5]) assert.equal((await go('name', { do: 'remove', n: 1, club }, c)).status, 400); assert.deepEqual(await list(), [['Emma'], ['Rita']]);
+});

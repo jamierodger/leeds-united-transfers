@@ -127,5 +127,5 @@ export class League {
     return reply({ error: 'Not found' }, 404);
   }
 }
-export const names = async env => (await call(env, 'names', {})).json(), removeName = (env, n) => call(env, 'remove', { n });
-export async function newCodeFor(env, n) { const code = newCode(), r = await call(env, 'recode', { n, code: await sha(tidyCode(code)), at: Date.now() }); return r.ok ? reply({ ...await r.json(), code }) : r; }
+export const names = async (env, club) => (await call(env, 'names', {}, club)).json(), removeName = (env, n, club) => call(env, 'remove', { n }, club);
+export async function newCodeFor(env, n, club) { const code = newCode(), r = await call(env, 'recode', { n, code: await sha(tidyCode(code)), at: Date.now() }, club); return r.ok ? reply({ ...await r.json(), code }) : r; }
