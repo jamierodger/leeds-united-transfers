@@ -128,10 +128,15 @@ test('a loan that has not run out is not a departure, and one wrongly marked as 
 });
 test('AI summary: a thin one gets a second try, and a fixture is not news', async () => {
   const { writeBrief, parseBrief } = await import('../src/brief.mjs'), now = Date.now(), news = ['Alpha', 'Bravo', 'Carlo', 'Delta', 'Echo'].map((n, i) => ({ title: `Club agree ${n} plan`, url: 'https://a.co/' + n, source: 'BBC Sport', category: 'Ownership and money', date: new Date(now - i * 1e3).toISOString() })), point = (n, i) => ({ topic: 'Club', text: `The club agree the ${n} plan.`, ids: [i] });
-  const run = async answers => { const env = { ...process.env }; process.env.ACTIONS_ID_TOKEN_REQUEST_URL = 'https://t.co/?x'; process.env.ACTIONS_ID_TOKEN_REQUEST_TOKEN = 'made-up'; let asked = 0; const state = {};
+  const run = async (answers, state = {}) => { const env = { ...process.env }; process.env.ACTIONS_ID_TOKEN_REQUEST_URL = 'https://t.co/?x'; process.env.ACTIONS_ID_TOKEN_REQUEST_TOKEN = 'made-up'; let asked = 0;
     try { await writeBrief(state, { news, players: [], squad: [] }, { now, log() {}, f: async (u, o) => { if (String(u).startsWith('https://t.co')) return Response.json({ value: 'x' }); asked++; return Response.json({ text: JSON.stringify(answers.shift()) }); } }); } finally { process.env = env; } return [state.brief?.points.length, asked]; };
   const ok = (...t) => ({ checks: t.map((x, i) => ({ point: i + 1, ok: x })) }), two = { points: [point('Alpha', 1), point('Bravo', 2)] }, three = { points: [...two.points, point('Carlo', 3)] };
   assert.deepEqual(await run([three, ok(true, true, true)]), [3, 2]); assert.deepEqual(await run([two, ok(true, false), three, ok(true, true, true)]), [3, 4]); assert.deepEqual(await run([two, ok(true, true), two, ok(true, false)]), [2, 4]); assert.deepEqual(await run([two, ok(true, true), {}]), [2, 3]);
+  // What passed in either try is put together, and points from the last summary stay while their stories are still current.
+  assert.deepEqual(await run([two, ok(true, false), { points: [point('Carlo', 3), point('Delta', 4)] }, ok(true, true)]), [3, 4]);
+  const last = (n, ago = 1) => ({ brief: { at: new Date(now - ago * 36e5).toISOString(), points: [{ topic: 'Club', text: `The club agree the ${n} plan.`, from: [{ url: 'https://a.co/' + n }] }] } });
+  assert.deepEqual(await run([two, ok(true, true)], last('Delta')), [3, 2]); assert.deepEqual(await run([two, ok(true, true), two, ok(true, true)], last('Alpha')), [2, 4]); // same story, so the new wording wins
+  assert.deepEqual(await run([two, ok(true, true), two, ok(true, true)], last('Gone')), [2, 4]); assert.deepEqual(await run([two, ok(true, true), two, ok(true, true)], last('Delta', 30)), [2, 4]);
   const S = [{ id: 1, title: 'Programmes on sale for Everton clash', source: 'Club', url: 'https://a.co/p' }, { id: 2, title: 'Alpha plan agreed', source: 'BBC', url: 'https://a.co/a' }, { id: 3, title: 'Bravo plan agreed', source: 'BBC', url: 'https://a.co/b' }];
   const b = parseBrief(JSON.stringify({ points: [{ topic: 'Other', text: 'Leeds will host Everton.', ids: [1] }, { topic: 'Club', text: 'The Alpha plan is agreed.', ids: [2] }, { topic: 'Club', text: 'The Bravo plan is agreed.', ids: [3] }] }), S, ['Everton']); assert.equal(b.points.length, 2); assert.match(b.dropped[0], /only the fixture/);
 });
