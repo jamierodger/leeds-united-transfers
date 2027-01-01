@@ -583,7 +583,7 @@
   }
  ],
  "moves": [],
- "updated": "2027-01-01T12:24:06.038Z",
+ "updated": "2027-01-01T13:10:55.783Z",
  "seeded": false,
  "players": [
   {
@@ -616,7 +616,7 @@
      "5 original sources, strongest: BBC Sport"
     ]
    },
-   "heat": 7.53,
+   "heat": 7.48,
    "trend": "hotter",
    "days": [
     0,
@@ -759,7 +759,7 @@
      "1 original source, strongest: Teesside Live"
     ]
    },
-   "heat": 0.96,
+   "heat": 0.95,
    "trend": "new",
    "days": [
     0,
@@ -2192,7 +2192,7 @@
    "auto": true,
    "status": "ok",
    "count": 24,
-   "lastOk": "2027-01-01T12:24:06.038Z",
+   "lastOk": "2027-01-01T13:10:55.783Z",
    "rating": 0.9,
    "change": 0,
    "judged": 0,
@@ -2207,7 +2207,7 @@
    "auto": true,
    "status": "ok",
    "count": 50,
-   "lastOk": "2027-01-01T12:24:06.038Z",
+   "lastOk": "2027-01-01T13:10:55.783Z",
    "rating": 0.8,
    "change": 0,
    "judged": 0,
@@ -2222,7 +2222,7 @@
    "auto": true,
    "status": "ok",
    "count": 20,
-   "lastOk": "2027-01-01T12:24:06.038Z",
+   "lastOk": "2027-01-01T13:10:55.783Z",
    "rating": 0.85,
    "change": 0,
    "judged": 0,
@@ -2237,7 +2237,7 @@
    "auto": true,
    "status": "ok",
    "count": 10,
-   "lastOk": "2027-01-01T12:24:06.038Z",
+   "lastOk": "2027-01-01T13:10:55.783Z",
    "rating": 0.5,
    "change": 0,
    "judged": 0,
@@ -2251,8 +2251,8 @@
    "reliability": 0.35,
    "auto": true,
    "status": "ok",
-   "count": 202,
-   "lastOk": "2027-01-01T12:24:06.038Z",
+   "count": 200,
+   "lastOk": "2027-01-01T13:10:55.783Z",
    "rating": 0.35,
    "change": 0,
    "judged": 0,
@@ -2267,7 +2267,7 @@
    "auto": true,
    "status": "ok",
    "count": 50,
-   "lastOk": "2027-01-01T12:24:06.038Z",
+   "lastOk": "2027-01-01T13:10:55.783Z",
    "rating": 0.6,
    "change": 0,
    "judged": 0,
@@ -2282,7 +2282,7 @@
    "auto": true,
    "status": "ok",
    "count": 100,
-   "lastOk": "2027-01-01T12:24:06.038Z",
+   "lastOk": "2027-01-01T13:10:55.783Z",
    "rating": 0.55,
    "change": 0,
    "judged": 0,
@@ -2297,7 +2297,7 @@
    "auto": true,
    "status": "ok",
    "count": 21,
-   "lastOk": "2027-01-01T12:24:06.038Z",
+   "lastOk": "2027-01-01T13:10:55.783Z",
    "rating": 0.9,
    "change": 0,
    "judged": 0,
@@ -2312,7 +2312,7 @@
    "auto": true,
    "status": "ok",
    "count": 10,
-   "lastOk": "2027-01-01T12:24:06.038Z",
+   "lastOk": "2027-01-01T13:10:55.783Z",
    "rating": 0.8,
    "change": 0,
    "judged": 0,
@@ -2327,7 +2327,7 @@
    "auto": true,
    "status": "ok",
    "count": 0,
-   "lastOk": "2027-01-01T12:24:06.038Z",
+   "lastOk": "2027-01-01T13:10:55.783Z",
    "rating": 0.75,
    "change": 0,
    "judged": 0,
@@ -2342,7 +2342,7 @@
    "auto": true,
    "status": "ok",
    "count": 25,
-   "lastOk": "2027-01-01T12:24:06.038Z",
+   "lastOk": "2027-01-01T13:10:55.783Z",
    "rating": 0.8,
    "change": 0,
    "judged": 0,
@@ -2357,7 +2357,7 @@
    "auto": true,
    "status": "ok",
    "count": 10,
-   "lastOk": "2027-01-01T12:24:06.038Z",
+   "lastOk": "2027-01-01T13:10:55.783Z",
    "rating": 0.45,
    "change": 0,
    "judged": 0,
@@ -2372,7 +2372,7 @@
    "auto": true,
    "status": "ok",
    "count": 10,
-   "lastOk": "2027-01-01T12:24:06.038Z",
+   "lastOk": "2027-01-01T13:10:55.783Z",
    "rating": 0.4,
    "change": 0,
    "judged": 0,
@@ -2386,8 +2386,8 @@
    "reliability": 0.65,
    "auto": true,
    "status": "ok",
-   "count": 1,
-   "lastOk": "2027-01-01T12:24:06.038Z",
+   "count": 0,
+   "lastOk": "2027-01-01T13:10:55.783Z",
    "rating": 0.65,
    "change": 0,
    "judged": 0,
@@ -2402,7 +2402,7 @@
    "auto": true,
    "status": "ok",
    "count": 10,
-   "lastOk": "2027-01-01T12:24:06.038Z",
+   "lastOk": "2027-01-01T13:10:55.783Z",
    "rating": 0.35,
    "change": 0,
    "judged": 0,
@@ -2836,7 +2836,7 @@
     }
    ]
   },
-  "checked": "2027-01-01T12:24:06.038Z",
+  "checked": "2027-01-01T13:10:55.783Z",
   "tvAt": "2027-01-01T11:44:38.190Z",
   "last": {
    "id": "2026-12-29-bolton-wanderers",
@@ -4186,7 +4186,7 @@
     ]
    }
   ],
-  "at": "2027-01-01T12:24:06.038Z",
+  "at": "2027-01-01T13:10:55.783Z",
   "week": {
    "no": 25,
    "matches": [
@@ -4324,7 +4324,7 @@
     16,
     11
    ],
-   "at": "2027-01-01T12:24:06.038Z"
+   "at": "2027-01-01T13:10:55.783Z"
   }
  },
  "season": {
@@ -4674,7 +4674,7 @@
     "wiki": "https://en.wikipedia.org/wiki/Sontje_Hansen"
    }
   ],
-  "at": "2027-01-01T12:24:06.038Z"
+  "at": "2027-01-01T13:10:55.783Z"
  },
  "window": {
   "name": "January 2027",
