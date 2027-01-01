@@ -3326,7 +3326,7 @@
     "r": "L"
    }
   ],
-  "at": 1798769684990
+  "at": 1798769862609
  },
  "detailsAt": 1798767279132,
  "details": 2,
@@ -4563,7 +4563,7 @@
    "23": "down",
    "24": "down"
   },
-  "at": 1798767279132,
+  "at": 1798769862609,
   "played": {
    "WOL_BLB": "2026-08-14T19:00:00.000Z",
    "BOL_PNE": "2026-08-15T11:30:00.000Z",
@@ -9312,7 +9312,7 @@
     "date": "2027-01-01T17:30:00.000Z"
    }
   },
-  "oddsAt": 1798769684990,
+  "oddsAt": 1798769862609,
   "past": {
    "v": 2,
    "done": [
@@ -10825,7 +10825,8 @@
      "ref": "M Donohue"
     }
    ]
-  }
+  },
+  "wikiHad": 271
  },
  "matchday": {
   "read": {
@@ -11246,7 +11247,7 @@
     "tbc": true
    }
   ],
-  "fixturesAt": 1798769684990,
+  "fixturesAt": 1798769862609,
   "lastMatch": null,
   "next": "2027-01-01T15:00:00.000ZPreston North End",
   "squad": [
@@ -11282,13 +11283,13 @@
   "squadOf": "Preston North End",
   "sheets": {
    "2026-12-29-bolton-wanderers": {
-    "tries": 4
+    "tries": 5
    },
    "2026-12-26-sheffield-united": {
-    "tries": 1
+    "tries": 2
    },
    "2026-12-19-portsmouth": {
-    "tries": 1
+    "tries": 2
    }
   },
   "pages": {},
@@ -11408,7 +11409,7 @@
    "auto": true,
    "status": "ok",
    "count": 24,
-   "lastOk": "2027-01-01T02:14:44.990Z",
+   "lastOk": "2027-01-01T02:17:42.609Z",
    "rating": 0.9,
    "change": 0,
    "judged": 0,
@@ -11423,7 +11424,7 @@
    "auto": true,
    "status": "ok",
    "count": 50,
-   "lastOk": "2027-01-01T02:14:44.990Z",
+   "lastOk": "2027-01-01T02:17:42.609Z",
    "rating": 0.8,
    "change": 0,
    "judged": 0,
@@ -11438,23 +11439,8 @@
    "auto": true,
    "status": "ok",
    "count": 20,
-   "lastOk": "2027-01-01T02:14:44.990Z",
+   "lastOk": "2027-01-01T02:17:42.609Z",
    "rating": 0.85,
-   "change": 0,
-   "judged": 0,
-   "right": 0
-  },
-  {
-   "id": "yorkshire-post",
-   "name": "Yorkshire Post",
-   "site": "https://www.yorkshirepost.co.uk/sport/football/middlesbrough",
-   "note": "",
-   "reliability": 0.8,
-   "auto": true,
-   "status": "ok",
-   "count": 0,
-   "lastOk": "2027-01-01T02:14:44.990Z",
-   "rating": 0.8,
    "change": 0,
    "judged": 0,
    "right": 0
@@ -11468,7 +11454,7 @@
    "auto": true,
    "status": "ok",
    "count": 10,
-   "lastOk": "2027-01-01T02:14:44.990Z",
+   "lastOk": "2027-01-01T02:17:42.609Z",
    "rating": 0.5,
    "change": 0,
    "judged": 0,
@@ -11483,7 +11469,7 @@
    "auto": true,
    "status": "ok",
    "count": 157,
-   "lastOk": "2027-01-01T02:14:44.990Z",
+   "lastOk": "2027-01-01T02:17:42.609Z",
    "rating": 0.35,
    "change": 0,
    "judged": 0,
@@ -11498,7 +11484,7 @@
    "auto": true,
    "status": "ok",
    "count": 50,
-   "lastOk": "2027-01-01T02:14:44.990Z",
+   "lastOk": "2027-01-01T02:17:42.609Z",
    "rating": 0.6,
    "change": 0,
    "judged": 0,
@@ -11513,7 +11499,7 @@
    "auto": true,
    "status": "ok",
    "count": 100,
-   "lastOk": "2027-01-01T02:14:44.990Z",
+   "lastOk": "2027-01-01T02:17:42.609Z",
    "rating": 0.55,
    "change": 0,
    "judged": 0,
@@ -11528,7 +11514,7 @@
    "auto": true,
    "status": "ok",
    "count": 21,
-   "lastOk": "2027-01-01T02:14:44.990Z",
+   "lastOk": "2027-01-01T02:17:42.609Z",
    "rating": 0.9,
    "change": 0,
    "judged": 0,
@@ -11543,7 +11529,7 @@
    "auto": true,
    "status": "ok",
    "count": 10,
-   "lastOk": "2027-01-01T02:14:44.990Z",
+   "lastOk": "2027-01-01T02:17:42.609Z",
    "rating": 0.8,
    "change": 0,
    "judged": 0,
@@ -11558,7 +11544,7 @@
    "auto": true,
    "status": "ok",
    "count": 0,
-   "lastOk": "2027-01-01T02:14:44.990Z",
+   "lastOk": "2027-01-01T02:17:42.609Z",
    "rating": 0.75,
    "change": 0,
    "judged": 0,
@@ -11573,38 +11559,8 @@
    "auto": true,
    "status": "ok",
    "count": 25,
-   "lastOk": "2027-01-01T02:14:44.990Z",
+   "lastOk": "2027-01-01T02:17:42.609Z",
    "rating": 0.8,
-   "change": 0,
-   "judged": 0,
-   "right": 0
-  },
-  {
-   "id": "chronicle-live",
-   "name": "Chronicle Live",
-   "site": "https://www.chroniclelive.co.uk/all-about/middlesbrough-fc",
-   "note": "",
-   "reliability": 0.6,
-   "auto": true,
-   "status": "ok",
-   "count": 0,
-   "lastOk": "2027-01-01T02:14:44.990Z",
-   "rating": 0.6,
-   "change": 0,
-   "judged": 0,
-   "right": 0
-  },
-  {
-   "id": "sky",
-   "name": "Sky Sports",
-   "site": "https://www.skysports.com/middlesbrough",
-   "note": "",
-   "reliability": 0.85,
-   "auto": true,
-   "status": "failed",
-   "error": "Site answered 404",
-   "lastOk": null,
-   "rating": 0.85,
    "change": 0,
    "judged": 0,
    "right": 0
@@ -11618,7 +11574,7 @@
    "auto": true,
    "status": "ok",
    "count": 10,
-   "lastOk": "2027-01-01T02:14:44.990Z",
+   "lastOk": "2027-01-01T02:17:42.609Z",
    "rating": 0.45,
    "change": 0,
    "judged": 0,
@@ -11633,53 +11589,8 @@
    "auto": true,
    "status": "ok",
    "count": 10,
-   "lastOk": "2027-01-01T02:14:44.990Z",
+   "lastOk": "2027-01-01T02:17:42.609Z",
    "rating": 0.4,
-   "change": 0,
-   "judged": 0,
-   "right": 0
-  },
-  {
-   "id": "teamtalk",
-   "name": "TEAMtalk",
-   "site": "https://www.teamtalk.com/middlesbrough",
-   "note": "",
-   "reliability": 0.45,
-   "auto": true,
-   "status": "failed",
-   "error": "Site answered 410",
-   "lastOk": null,
-   "rating": 0.45,
-   "change": 0,
-   "judged": 0,
-   "right": 0
-  },
-  {
-   "id": "hartlepool-mail",
-   "name": "Hartlepool Mail",
-   "site": "https://www.hartlepoolmail.co.uk/sport/football",
-   "note": "",
-   "reliability": 0.6,
-   "auto": true,
-   "status": "ok",
-   "count": 0,
-   "lastOk": "2027-01-01T02:14:44.990Z",
-   "rating": 0.6,
-   "change": 0,
-   "judged": 0,
-   "right": 0
-  },
-  {
-   "id": "athletic",
-   "name": "The Athletic",
-   "site": "https://www.nytimes.com/athletic/football/championship/",
-   "note": "Paywalled, so only headlines are read",
-   "reliability": 0.9,
-   "auto": true,
-   "status": "failed",
-   "error": "Site answered 404",
-   "lastOk": null,
-   "rating": 0.9,
    "change": 0,
    "judged": 0,
    "right": 0
@@ -11693,23 +11604,8 @@
    "auto": true,
    "status": "ok",
    "count": 1,
-   "lastOk": "2027-01-01T02:14:44.990Z",
+   "lastOk": "2027-01-01T02:17:42.609Z",
    "rating": 0.65,
-   "change": 0,
-   "judged": 0,
-   "right": 0
-  },
-  {
-   "id": "telegraph",
-   "name": "The Telegraph",
-   "site": "https://www.telegraph.co.uk/middlesbrough-fc/",
-   "note": "",
-   "reliability": 0.8,
-   "auto": true,
-   "status": "failed",
-   "error": "Site answered 403",
-   "lastOk": null,
-   "rating": 0.8,
    "change": 0,
    "judged": 0,
    "right": 0
@@ -11723,38 +11619,8 @@
    "auto": true,
    "status": "ok",
    "count": 10,
-   "lastOk": "2027-01-01T02:14:44.990Z",
+   "lastOk": "2027-01-01T02:17:42.609Z",
    "rating": 0.35,
-   "change": 0,
-   "judged": 0,
-   "right": 0
-  },
-  {
-   "id": "boro-breakdown",
-   "name": "The Boro Breakdown",
-   "site": "https://theborobreakdown.com",
-   "note": "Fan media",
-   "reliability": 0.6,
-   "auto": true,
-   "status": "failed",
-   "error": "Site answered 404",
-   "lastOk": null,
-   "rating": 0.6,
-   "change": 0,
-   "judged": 0,
-   "right": 0
-  },
-  {
-   "id": "fmttm",
-   "name": "Fly Me To The Moon",
-   "site": "https://fmttm.co.uk",
-   "note": "Long-running Boro fanzine",
-   "reliability": 0.5,
-   "auto": true,
-   "status": "failed",
-   "error": "fetch failed",
-   "lastOk": null,
-   "rating": 0.5,
    "change": 0,
    "judged": 0,
    "right": 0
@@ -11772,6 +11638,54 @@
    "right": 0
   },
   {
+   "id": "sky",
+   "name": "Sky Sports",
+   "reliability": 0.85,
+   "site": "https://www.skysports.com/middlesbrough",
+   "note": "No Boro feed found. Scored when others credit it",
+   "auto": false,
+   "rating": 0.85,
+   "change": 0,
+   "judged": 0,
+   "right": 0
+  },
+  {
+   "id": "athletic",
+   "name": "The Athletic",
+   "reliability": 0.9,
+   "site": "https://www.nytimes.com/athletic/football/championship/",
+   "note": "Scored when others credit it",
+   "auto": false,
+   "rating": 0.9,
+   "change": 0,
+   "judged": 0,
+   "right": 0
+  },
+  {
+   "id": "teamtalk",
+   "name": "TEAMtalk",
+   "reliability": 0.45,
+   "site": "https://www.teamtalk.com/middlesbrough",
+   "note": "Its feed has closed. Scored when others credit it",
+   "auto": false,
+   "rating": 0.45,
+   "change": 0,
+   "judged": 0,
+   "right": 0
+  },
+  {
+   "id": "boro-breakdown",
+   "name": "The Boro Breakdown",
+   "reliability": 0.6,
+   "site": "https://www.youtube.com/results?search_query=the+boro+breakdown",
+   "note": "Fan podcast. No news feed found",
+   "auto": false,
+   "rating": 0.6,
+   "change": 0,
+   "judged": 0,
+   "right": 0
+  },
+  {
    "id": "wikimedia-commons",
    "name": "Wikimedia Commons",
    "found": true,
@@ -11783,6 +11697,6 @@
    "right": 0
   }
  ],
- "updated": "2027-01-01T02:14:44.990Z",
+ "updated": "2027-01-01T02:17:42.609Z",
  "rivalsFixed": true
 }
