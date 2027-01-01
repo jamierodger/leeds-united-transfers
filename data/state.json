@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T18:10:16.619Z",
+ "updated": "2027-01-01T18:23:47.147Z",
  "reports": [
   {
    "title": "Premier League transfer news: What every club plans to do in 2027 January window",
@@ -8495,6 +8495,19 @@
    "kind": "report",
    "opinion": false,
    "players": []
+  },
+  {
+   "title": "Reuben Lopata-White extends Altrincham loan",
+   "url": "https://www.leedsunited.com/en/news/reuben-lopata-white-extends-altrincham-loan",
+   "source": "Leeds United (official)",
+   "date": "2027-01-01T12:00:00.000Z",
+   "category": "Transfer talk",
+   "unsure": false,
+   "origin": "Leeds United (official)",
+   "kind": "report",
+   "opinion": false,
+   "players": [],
+   "ai": 1
   }
  ],
  "players": {
@@ -9589,6 +9602,10 @@
   "hopefully gray": {
    "at": 1798819813886,
    "id": null
+  },
+  "reuben lopata white": {
+   "at": 1798827827147,
+   "id": null
   }
  },
  "sources": [
@@ -9600,8 +9617,8 @@
    "reliability": 1,
    "auto": true,
    "status": "ok",
-   "count": 5,
-   "lastOk": "2027-01-01T18:10:16.619Z",
+   "count": 4,
+   "lastOk": "2027-01-01T18:23:47.147Z",
    "rating": 1,
    "change": 0,
    "judged": 0,
@@ -9616,7 +9633,7 @@
    "auto": true,
    "status": "ok",
    "count": 19,
-   "lastOk": "2027-01-01T18:10:16.619Z",
+   "lastOk": "2027-01-01T18:23:47.147Z",
    "rating": 0.85,
    "change": 0,
    "judged": 0,
@@ -9631,7 +9648,7 @@
    "auto": true,
    "status": "ok",
    "count": 15,
-   "lastOk": "2027-01-01T18:10:16.619Z",
+   "lastOk": "2027-01-01T18:23:47.147Z",
    "rating": 0.75,
    "change": 0,
    "judged": 0,
@@ -9646,7 +9663,7 @@
    "auto": true,
    "status": "ok",
    "count": 10,
-   "lastOk": "2027-01-01T18:10:16.619Z",
+   "lastOk": "2027-01-01T18:23:47.147Z",
    "rating": 0.5,
    "change": 0,
    "judged": 0,
@@ -9661,7 +9678,7 @@
    "auto": true,
    "status": "ok",
    "count": 82,
-   "lastOk": "2027-01-01T18:10:16.619Z",
+   "lastOk": "2027-01-01T18:23:47.147Z",
    "rating": 0.2571428571428571,
    "change": -4,
    "judged": 0,
@@ -9679,7 +9696,7 @@
    "auto": true,
    "status": "ok",
    "count": 194,
-   "lastOk": "2027-01-01T18:10:16.619Z",
+   "lastOk": "2027-01-01T18:23:47.147Z",
    "rating": 0.35,
    "change": 0,
    "judged": 0,
@@ -9694,7 +9711,7 @@
    "auto": true,
    "status": "ok",
    "count": 20,
-   "lastOk": "2027-01-01T18:10:16.619Z",
+   "lastOk": "2027-01-01T18:23:47.147Z",
    "rating": 0.9,
    "change": 0,
    "judged": 0,
@@ -9709,7 +9726,7 @@
    "auto": true,
    "status": "ok",
    "count": 3,
-   "lastOk": "2027-01-01T18:10:16.619Z",
+   "lastOk": "2027-01-01T18:23:47.147Z",
    "rating": 0.88,
    "change": 0,
    "judged": 0,
@@ -9724,7 +9741,7 @@
    "auto": true,
    "status": "ok",
    "count": 20,
-   "lastOk": "2027-01-01T18:10:16.619Z",
+   "lastOk": "2027-01-01T18:23:47.147Z",
    "rating": 0.85,
    "change": 0,
    "judged": 0,
@@ -9739,7 +9756,7 @@
    "auto": true,
    "status": "ok",
    "count": 25,
-   "lastOk": "2027-01-01T18:10:16.619Z",
+   "lastOk": "2027-01-01T18:23:47.147Z",
    "rating": 0.6,
    "change": 0,
    "judged": 0,
@@ -9754,7 +9771,7 @@
    "auto": true,
    "status": "ok",
    "count": 100,
-   "lastOk": "2027-01-01T18:10:16.619Z",
+   "lastOk": "2027-01-01T18:23:47.147Z",
    "rating": 0.9,
    "change": 0,
    "judged": 0,
@@ -9769,7 +9786,7 @@
    "auto": true,
    "status": "ok",
    "count": 0,
-   "lastOk": "2027-01-01T18:10:16.619Z",
+   "lastOk": "2027-01-01T18:23:47.147Z",
    "rating": 0.85,
    "change": 0,
    "judged": 0,
@@ -9784,7 +9801,7 @@
    "auto": true,
    "status": "ok",
    "count": 25,
-   "lastOk": "2027-01-01T18:10:16.619Z",
+   "lastOk": "2027-01-01T18:23:47.147Z",
    "rating": 0.9,
    "change": 0,
    "judged": 0,
@@ -9799,7 +9816,7 @@
    "auto": true,
    "status": "ok",
    "count": 10,
-   "lastOk": "2027-01-01T18:10:16.619Z",
+   "lastOk": "2027-01-01T18:23:47.147Z",
    "rating": 0.7,
    "change": 0,
    "judged": 0,
@@ -9814,7 +9831,7 @@
    "auto": true,
    "status": "ok",
    "count": 10,
-   "lastOk": "2027-01-01T18:10:16.619Z",
+   "lastOk": "2027-01-01T18:23:47.147Z",
    "rating": 0.8,
    "change": 0,
    "judged": 0,
@@ -9829,7 +9846,7 @@
    "auto": true,
    "status": "ok",
    "count": 100,
-   "lastOk": "2027-01-01T18:10:16.619Z",
+   "lastOk": "2027-01-01T18:23:47.147Z",
    "rating": 0.55,
    "change": 0,
    "judged": 0,
@@ -9844,7 +9861,7 @@
    "auto": true,
    "status": "ok",
    "count": 50,
-   "lastOk": "2027-01-01T18:10:16.619Z",
+   "lastOk": "2027-01-01T18:23:47.147Z",
    "rating": 0.6,
    "change": 0,
    "judged": 0,
@@ -9859,7 +9876,7 @@
    "auto": true,
    "status": "ok",
    "count": 4,
-   "lastOk": "2027-01-01T18:10:16.619Z",
+   "lastOk": "2027-01-01T18:23:47.147Z",
    "rating": 0.75,
    "change": 0,
    "judged": 0,
@@ -11809,7 +11826,7 @@
     "tbc": false
    }
   ],
-  "fixturesAt": 1798827016619,
+  "fixturesAt": 1798827827147,
   "lastMatch": 1798579942783,
   "next": "2027-01-01T20:00:00.000ZEverton",
   "squad": [
@@ -12329,7 +12346,17 @@
      "https://www.leeds-live.co.uk/sport/leeds-united/trio-exemplify-impressive-leeds-united-35116651": 1,
      "https://motleedsnews.com/match/lee-hendrie-names-big-question-mark-daniel-farke-now-has-amid-outstanding-leeds-united-verdict": 1,
      "https://www.yorkshireeveningpost.co.uk/sport/football/leeds-united/leeds-united-hull-city-sean-longstaff-james-justin-joe-rodon-anton-stach-ethan-ampadu-9530365": 0,
-     "https://www.leeds-live.co.uk/sport/leeds-united/every-word-daniel-farke-said-35116664": 1
+     "https://www.leeds-live.co.uk/sport/leeds-united/every-word-daniel-farke-said-35116664": 1,
+     "https://www.yorkshirepost.co.uk/sport/football/regan-slater-and-sergej-jakirovic-take-different-views-of-hull-citys-5-0-hammering-by-leeds-united-9532374": 0,
+     "https://thesquareball.net/leeds-united/hull-city-0-5-leeds-united-claws-out/": 0,
+     "https://motleedsnews.com/transfers/why-latest-daniel-farke-comments-are-not-reassuring-for-ilia-gruevs-future-at-leeds": 1,
+     "https://motleedsnews.com/match/why-leeds-ace-dominic-calvert-lewin-is-head-and-shoulders-above-liverpool-struggler-alexander-isak": 1,
+     "https://www.leedsunited.com/en/news/daniel-farke-hails-supporters-as-biggest-asset-to-leeds-united": 1,
+     "https://www.leedsunited.com/en/news/i-feel-in-love-with-this-club-exclusive-interview-with-daniel-farke": 1,
+     "https://www.leedsunited.com/en/news/i-am-very-happy-here-nico-elvedi-on-life-in-leeds-and-superb-start-to-the-season": 1,
+     "https://www.leedsunited.com/en/news/gabis-apology-new-contract-new-hero-and-air-dcl-leeds-uniteds-best-images-of-2026": 1,
+     "https://www.leedsunited.com/en/news/leeds-united-players-set-to-be-joined-by-mascots-with-a-difference-as-club-says-thank-you-to-fans": 1,
+     "https://www.bbc.co.uk/sport/football/articles/cqrkkn8jzlgpo?at_medium=RSS&at_campaign=rss": 1
     },
     "quotes": [
      {
@@ -12467,6 +12494,30 @@
       "score": 3,
       "source": "Leeds Live",
       "url": "https://www.leeds-live.co.uk/sport/leeds-united/every-word-daniel-farke-said-35116664"
+     },
+     {
+      "name": "Nico Elvedi",
+      "role": "Leeds",
+      "text": "When I came to this club, everyone said it is very special here at Elland Road and it is.",
+      "score": 4.9,
+      "source": "Leeds United (official)",
+      "url": "https://www.leedsunited.com/en/news/i-am-very-happy-here-nico-elvedi-on-life-in-leeds-and-superb-start-to-the-season"
+     },
+     {
+      "name": "Nico Elvedi",
+      "role": "Leeds",
+      "text": "Every matchday at home, I am looking forward to it, to play in front of these fans.",
+      "score": 4.7,
+      "source": "Leeds United (official)",
+      "url": "https://www.leedsunited.com/en/news/i-am-very-happy-here-nico-elvedi-on-life-in-leeds-and-superb-start-to-the-season"
+     },
+     {
+      "name": "Daniel Farke",
+      "role": "Leeds manager",
+      "text": "Create standards in terms of culture and mentality, behaviour within the group. Hard work in the scouting, we can't spend a fortune on players.",
+      "score": 2,
+      "source": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cqrkkn8jzlgpo?at_medium=RSS&at_campaign=rss"
      }
     ],
     "records": [
@@ -12625,10 +12676,32 @@
   }
  },
  "brief": {
-  "key": "v11|Leeds eye scoring sensation who's just enjoyed an 'astonishing' 2026 - report|Sam Matterface delivers reminder to Leeds fans in honest verdict on Daniel Farke's new contract|Troy Deeney delivers 'Unbelievable' verdict on Leeds ace after what he's seen elsewhere|How important is Calvert-Lewin for Leeds and can they make Europe this season?|Leeds player in loan club's squad today set for recall as next step lined up - report|'Wow' - Shearer & Richards share same reaction to mad Lineker reveal on Leeds|Leeds star reigns supreme he ranks ahead of Ballon d'Or winner in stat reveal|Abbie Graham donates Christmas presents to Healthy Holidays children|Leeds United players set to be joined by mascots with a difference as club says thank you to fans|Leeds United fans on Hull City ‘demolition’, Anton Stach hope & Everton predictions|Henry Winter shares two-word reaction to Daniel Farke contract news at Leeds|Everything Daniel Farke has said on January transfer window amid Leeds United outlook|Leeds United new signings January 2027: Full list of confirmed transfers in and out, plus net spend|Why Leeds' rotations have been a Premier League revelation this season|Daniel Farke explains why is playing down Leeds United’s Europe talk with candid remarks|Leeds United news: Daniel Farke signs new Elland Road deal with contract length revealed|Leeds United man makes January plan clear – Will be exploring his options",
-  "at": "2027-01-01T18:10:32.322Z",
-  "overall": null,
+  "key": "v11|Leeds eye scoring sensation who's just enjoyed an 'astonishing' 2026 - report|Sam Matterface delivers reminder to Leeds fans in honest verdict on Daniel Farke's new contract|Troy Deeney delivers 'Unbelievable' verdict on Leeds ace after what he's seen elsewhere|How important is Calvert-Lewin for Leeds and can they make Europe this season?|Leeds player in loan club's squad today set for recall as next step lined up - report|'Wow' - Shearer & Richards share same reaction to mad Lineker reveal on Leeds|Leeds star reigns supreme he ranks ahead of Ballon d'Or winner in stat reveal|Abbie Graham donates Christmas presents to Healthy Holidays children|Leeds United players set to be joined by mascots with a difference as club says thank you to fans|Reuben Lopata-White extends Altrincham loan|Leeds United fans on Hull City ‘demolition’, Anton Stach hope & Everton predictions|Henry Winter shares two-word reaction to Daniel Farke contract news at Leeds|Everything Daniel Farke has said on January transfer window amid Leeds United outlook|Leeds United new signings January 2027: Full list of confirmed transfers in and out, plus net spend|Why Leeds' rotations have been a Premier League revelation this season|Daniel Farke explains why is playing down Leeds United’s Europe talk with candid remarks|Leeds United news: Daniel Farke signs new Elland Road deal with contract length revealed|Leeds United man makes January plan clear – Will be exploring his options",
+  "at": "2027-01-01T18:23:59.909Z",
+  "overall": "Daniel Farke has signed a new contract extension and there are several updates regarding player transfers and squad movements.",
   "points": [
+   {
+    "topic": "Transfers",
+    "text": "Harry Gray is reportedly set to be recalled from his loan spell at Sheffield Wednesday.",
+    "from": [
+     {
+      "title": "Leeds player in loan club's squad today set for recall as next step lined up - report",
+      "url": "https://motleedsnews.com/transfers/what-leeds-united-now-have-planned-for-harry-gray-as-sheffield-wednesday-recall-imminent",
+      "source": "MOT Leeds News"
+     }
+    ]
+   },
+   {
+    "topic": "Transfers",
+    "text": "Defender Reuben Lopata-White has extended his loan move with Altrincham.",
+    "from": [
+     {
+      "title": "Reuben Lopata-White extends Altrincham loan",
+      "url": "https://www.leedsunited.com/en/news/reuben-lopata-white-extends-altrincham-loan",
+      "source": "Leeds United (official)"
+     }
+    ]
+   },
    {
     "topic": "Manager",
     "text": "Daniel Farke has signed a new contract extension that will keep him at Elland Road until the summer of 2029.",
@@ -12651,17 +12724,6 @@
     ]
    },
    {
-    "topic": "Transfers",
-    "text": "Harry Gray is reportedly set to be recalled from his loan spell at Sheffield Wednesday.",
-    "from": [
-     {
-      "title": "Leeds player in loan club's squad today set for recall as next step lined up - report",
-      "url": "https://motleedsnews.com/transfers/what-leeds-united-now-have-planned-for-harry-gray-as-sheffield-wednesday-recall-imminent",
-      "source": "MOT Leeds News"
-     }
-    ]
-   },
-   {
     "topic": "Other",
     "text": "Abbie Graham donated Christmas presents to children at Healthy Holidays.",
     "from": [
@@ -12673,7 +12735,7 @@
     ]
    }
   ],
-  "stories": 17
+  "stories": 18
  },
  "league": {
   "season": "2026-27",
@@ -13432,7 +13494,7 @@
    "19": "down",
    "20": "down"
   },
-  "at": 1798827016619,
+  "at": 1798827827147,
   "fixtures": [
    {
     "week": 1,
@@ -16217,7 +16279,7 @@
     "date": "2027-01-03T16:30:00.000Z"
    }
   },
-  "oddsAt": 1798827016619,
+  "oddsAt": 1798827827147,
   "played": {
    "ARS_COV": "2026-08-21T19:00:00.000Z",
    "HUL_MUN": "2026-08-22T11:30:00.000Z",
@@ -18140,7 +18202,7 @@
     "r": "L"
    }
   ],
-  "at": 1798827016619
+  "at": 1798827827147
  },
  "rivalsFixed": true,
  "verdicts": [],
@@ -18594,7 +18656,7 @@
     "tried": {
      "sky": 1798579942783,
      "nbc": 1798584139471,
-     "them": 1798816217414
+     "them": 1798827827147
     },
     "bbc": "https://www.bbc.co.uk/sport/football/videos/ck879wwwl4gpo"
    }
@@ -19085,6 +19147,6 @@
    "Ipswich": "UCjNwxJec96lMWgCXjEDhXgQ",
    "Hull": "UC8MRV5E-Bi5qWomGjOF0ZQg"
   },
-  "at": 1798827016619
+  "at": 1798827827147
  }
 }
