@@ -651,7 +651,7 @@
   }
  ],
  "moves": [],
- "updated": "2027-01-01T00:40:19.355Z",
+ "updated": "2027-01-01T01:40:12.384Z",
  "seeded": false,
  "players": [
   {
@@ -685,7 +685,7 @@
      "Repeated on 4 days over 11 days"
     ]
    },
-   "heat": 1.27,
+   "heat": 1.25,
    "trend": "hotter",
    "days": [
     0,
@@ -771,7 +771,7 @@
      "Repeated on 5 days over 9 days"
     ]
    },
-   "heat": 0.82,
+   "heat": 0.81,
    "trend": "colder",
    "days": [
     1,
@@ -838,90 +838,6 @@
      "origin": "MOT Leeds News",
      "date": "2026-12-18T17:00:00.000Z",
      "kind": "opinion"
-    }
-   ]
-  },
-  {
-   "id": "camilo-duran",
-   "name": "Camilo Durán",
-   "done": null,
-   "dir": "in",
-   "no": null,
-   "clubs": [
-    "Celtic"
-   ],
-   "age": 24,
-   "nat": "Colombian",
-   "pos": "forward",
-   "stats": {
-    "club": "Celtic",
-    "apps": 20,
-    "goals": 15
-   },
-   "wiki": "https://en.wikipedia.org/wiki/Camilo_Dur%C3%A1n",
-   "verified": true,
-   "stage": "Interest",
-   "firm": [
-    "Celtic"
-   ],
-   "cred": {
-    "score": 62,
-    "label": "Credible",
-    "why": [
-     "3 original sources, strongest: Daily Mail",
-     "Repeated on 4 days over 30 days"
-    ]
-   },
-   "heat": 0.69,
-   "trend": "hotter",
-   "days": [
-    0,
-    0,
-    0,
-    1,
-    0,
-    0,
-    0,
-    1,
-    0,
-    0,
-    0,
-    0,
-    1,
-    0
-   ],
-   "first": "2026-11-30T12:00:00.000Z",
-   "last": "2026-12-30T11:13:54.000Z",
-   "reports": [
-    {
-     "title": "Man Utd, Tottenham 'closely monitoring' Leeds United-linked attacker ahead of January transfer window",
-     "url": "https://www.sportsmole.co.uk/football/celtic/transfer-talk/news/man-utd-tottenham-monitoring-leeds-linked-attacker-ahead-of-january-window_612080.html",
-     "source": "Sports Mole",
-     "origin": "Sports Mole",
-     "date": "2026-12-30T11:13:54.000Z",
-     "note": "This is about Camilo Durán"
-    },
-    {
-     "title": "‘Decisive’ conditions for Leeds to seal record-breaking deal for £30m striker - report",
-     "url": "https://motleedsnews.com/transfers/what-could-be-decisive-for-leeds-to-seal-record-breaking-camilo-duran-transfer-from-celtic",
-     "source": "MOT Leeds News",
-     "origin": "MOT Leeds News",
-     "date": "2026-12-25T10:00:00.000Z",
-     "note": "This is about Camilo Durán"
-    },
-    {
-     "title": "Leeds may now be tempted to sign summer targets they've already identified in January - report",
-     "url": "https://motleedsnews.com/transfers/leeds-may-want-to-trigger-early-bilal-el-khannouss-or-camilo-duran-transfer-for-special-feat",
-     "source": "MOT Leeds News",
-     "origin": "Daily Mail",
-     "date": "2026-12-21T12:00:00.000Z"
-    },
-    {
-     "title": "‘Finished’ £25m Elland Road player could leave in January",
-     "url": "https://www.sportsmole.co.uk/football/leeds-united/transfer-talk/news/finished-elland-roads-gbp25m-leeds-star-could-leave-in-january_610196.html",
-     "source": "Sports Mole",
-     "origin": "Sports Mole",
-     "date": "2026-11-30T12:00:00.000Z"
     }
    ]
   },
@@ -1004,6 +920,90 @@
    ]
   },
   {
+   "id": "camilo-duran",
+   "name": "Camilo Durán",
+   "done": null,
+   "dir": "in",
+   "no": null,
+   "clubs": [
+    "Celtic"
+   ],
+   "age": 24,
+   "nat": "Colombian",
+   "pos": "forward",
+   "stats": {
+    "club": "Celtic",
+    "apps": 20,
+    "goals": 15
+   },
+   "wiki": "https://en.wikipedia.org/wiki/Camilo_Dur%C3%A1n",
+   "verified": true,
+   "stage": "Interest",
+   "firm": [
+    "Celtic"
+   ],
+   "cred": {
+    "score": 62,
+    "label": "Credible",
+    "why": [
+     "3 original sources, strongest: Daily Mail",
+     "Repeated on 4 days over 30 days"
+    ]
+   },
+   "heat": 0.68,
+   "trend": "hotter",
+   "days": [
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    0,
+    1,
+    0
+   ],
+   "first": "2026-11-30T12:00:00.000Z",
+   "last": "2026-12-30T11:13:54.000Z",
+   "reports": [
+    {
+     "title": "Man Utd, Tottenham 'closely monitoring' Leeds United-linked attacker ahead of January transfer window",
+     "url": "https://www.sportsmole.co.uk/football/celtic/transfer-talk/news/man-utd-tottenham-monitoring-leeds-linked-attacker-ahead-of-january-window_612080.html",
+     "source": "Sports Mole",
+     "origin": "Sports Mole",
+     "date": "2026-12-30T11:13:54.000Z",
+     "note": "This is about Camilo Durán"
+    },
+    {
+     "title": "‘Decisive’ conditions for Leeds to seal record-breaking deal for £30m striker - report",
+     "url": "https://motleedsnews.com/transfers/what-could-be-decisive-for-leeds-to-seal-record-breaking-camilo-duran-transfer-from-celtic",
+     "source": "MOT Leeds News",
+     "origin": "MOT Leeds News",
+     "date": "2026-12-25T10:00:00.000Z",
+     "note": "This is about Camilo Durán"
+    },
+    {
+     "title": "Leeds may now be tempted to sign summer targets they've already identified in January - report",
+     "url": "https://motleedsnews.com/transfers/leeds-may-want-to-trigger-early-bilal-el-khannouss-or-camilo-duran-transfer-for-special-feat",
+     "source": "MOT Leeds News",
+     "origin": "Daily Mail",
+     "date": "2026-12-21T12:00:00.000Z"
+    },
+    {
+     "title": "‘Finished’ £25m Elland Road player could leave in January",
+     "url": "https://www.sportsmole.co.uk/football/leeds-united/transfer-talk/news/finished-elland-roads-gbp25m-leeds-star-could-leave-in-january_610196.html",
+     "source": "Sports Mole",
+     "origin": "Sports Mole",
+     "date": "2026-11-30T12:00:00.000Z"
+    }
+   ]
+  },
+  {
    "id": "mo-missanga",
    "name": "Mo Missanga",
    "done": null,
@@ -1029,7 +1029,7 @@
      "1 original source, strongest: Daily Mail"
     ]
    },
-   "heat": 0.67,
+   "heat": 0.66,
    "trend": "new",
    "days": [
     0,
@@ -1090,7 +1090,7 @@
      "2 original sources, strongest: Leicestershire Live"
     ]
    },
-   "heat": 0.66,
+   "heat": 0.65,
    "trend": "colder",
    "days": [
     0,
@@ -1160,7 +1160,7 @@
      "Someone involved has denied or played it down"
     ]
    },
-   "heat": 0.59,
+   "heat": 0.58,
    "trend": "hotter",
    "days": [
     0,
@@ -1230,7 +1230,7 @@
      "2 original sources, strongest: Sports Mole"
     ]
    },
-   "heat": 0.56,
+   "heat": 0.55,
    "trend": "colder",
    "days": [
     0,
@@ -1468,70 +1468,6 @@
    ]
   },
   {
-   "id": "ilia-gruev",
-   "name": "Ilia Gruev",
-   "done": null,
-   "dir": "out",
-   "no": 44,
-   "clubs": [],
-   "age": 26,
-   "nat": "Bulgarian",
-   "pos": "defensive midfielder",
-   "stats": {
-    "club": "Leeds United",
-    "apps": 78,
-    "goals": 0
-   },
-   "wiki": "https://en.wikipedia.org/wiki/Ilia_Gruev_(footballer%2C_born_2000)",
-   "verified": true,
-   "stage": "Contract talks",
-   "firm": [],
-   "cred": {
-    "score": 60,
-    "label": "Credible",
-    "why": [
-     "1 original source, strongest: Sky Sports"
-    ]
-   },
-   "heat": 0.28,
-   "trend": "colder",
-   "days": [
-    0,
-    0,
-    0,
-    0,
-    2,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0
-   ],
-   "first": "2026-12-22T13:51:00.000Z",
-   "last": "2026-12-22T16:00:00.000Z",
-   "reports": [
-    {
-     "title": "Leeds player free to talk to clubs abroad in January despite Farke being 'big admirer' - Sky Sports",
-     "url": "https://motleedsnews.com/transfers/sky-sports-share-ilia-gruev-transfer-update-as-daniel-farkes-admiration-revealed",
-     "source": "MOT Leeds News",
-     "origin": "Sky Sports",
-     "date": "2026-12-22T16:00:00.000Z",
-     "note": "This is about Ilia Gruev"
-    },
-    {
-     "title": "Premier League transfer news: What every club plans to do in 2027 January window",
-     "url": "https://www.skysports.com/football/news/13626605/premier-league-transfer-news-what-every-club-plans-to-do-in-2027-january-window",
-     "source": "Sky Sports",
-     "origin": "Sky Sports",
-     "date": "2026-12-22T13:51:00.000Z"
-    }
-   ]
-  },
-  {
    "id": "lukas-nmecha",
    "name": "Lukas Nmecha",
    "done": null,
@@ -1621,6 +1557,70 @@
      "source": "Sports Mole",
      "origin": "Bild",
      "date": "2026-10-21T12:00:00.000Z"
+    }
+   ]
+  },
+  {
+   "id": "ilia-gruev",
+   "name": "Ilia Gruev",
+   "done": null,
+   "dir": "out",
+   "no": 44,
+   "clubs": [],
+   "age": 26,
+   "nat": "Bulgarian",
+   "pos": "defensive midfielder",
+   "stats": {
+    "club": "Leeds United",
+    "apps": 78,
+    "goals": 0
+   },
+   "wiki": "https://en.wikipedia.org/wiki/Ilia_Gruev_(footballer%2C_born_2000)",
+   "verified": true,
+   "stage": "Contract talks",
+   "firm": [],
+   "cred": {
+    "score": 60,
+    "label": "Credible",
+    "why": [
+     "1 original source, strongest: Sky Sports"
+    ]
+   },
+   "heat": 0.27,
+   "trend": "colder",
+   "days": [
+    0,
+    0,
+    0,
+    0,
+    2,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "first": "2026-12-22T13:51:00.000Z",
+   "last": "2026-12-22T16:00:00.000Z",
+   "reports": [
+    {
+     "title": "Leeds player free to talk to clubs abroad in January despite Farke being 'big admirer' - Sky Sports",
+     "url": "https://motleedsnews.com/transfers/sky-sports-share-ilia-gruev-transfer-update-as-daniel-farkes-admiration-revealed",
+     "source": "MOT Leeds News",
+     "origin": "Sky Sports",
+     "date": "2026-12-22T16:00:00.000Z",
+     "note": "This is about Ilia Gruev"
+    },
+    {
+     "title": "Premier League transfer news: What every club plans to do in 2027 January window",
+     "url": "https://www.skysports.com/football/news/13626605/premier-league-transfer-news-what-every-club-plans-to-do-in-2027-january-window",
+     "source": "Sky Sports",
+     "origin": "Sky Sports",
+     "date": "2026-12-22T13:51:00.000Z"
     }
    ]
   },
@@ -1715,7 +1715,7 @@
      "1 original source, strongest: Tuttosport"
     ]
    },
-   "heat": 0.13,
+   "heat": 0.12,
    "trend": "colder",
    "days": [
     0,
@@ -1866,82 +1866,6 @@
    ]
   },
   {
-   "id": "daniel-james",
-   "name": "Daniel James",
-   "done": null,
-   "dir": "out",
-   "no": 7,
-   "clubs": [
-    "Sheffield United"
-   ],
-   "age": 29,
-   "nat": "Welsh",
-   "pos": "right winger, right wing-back",
-   "stats": {
-    "club": "Leeds United",
-    "apps": 137,
-    "goals": 30
-   },
-   "wiki": "https://en.wikipedia.org/wiki/Daniel_James_(footballer)",
-   "verified": true,
-   "stage": "Interest",
-   "firm": [
-    "Sheffield United"
-   ],
-   "cred": {
-    "score": 49,
-    "label": "Credible",
-    "why": [
-     "3 original sources, strongest: TEAMtalk",
-     "Repeated on 3 days over 84 days"
-    ]
-   },
-   "heat": 0.09,
-   "trend": "colder",
-   "days": [
-    0,
-    0,
-    0,
-    0,
-    1,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0
-   ],
-   "first": "2026-09-29T12:00:00.000Z",
-   "last": "2026-12-22T18:00:00.000Z",
-   "reports": [
-    {
-     "title": "Sheffield United eye another Leeds player to reunite with Phillips & Bamford - report",
-     "url": "https://motleedsnews.com/transfers/what-daniel-james-has-said-on-january-transfer-as-sheffield-united-eye-latest-leeds-swoop",
-     "source": "MOT Leeds News",
-     "origin": "TEAMtalk",
-     "date": "2026-12-22T18:00:00.000Z",
-     "note": "This is about Daniel James"
-    },
-    {
-     "title": "‘Finished’ £25m Elland Road player could leave in January",
-     "url": "https://www.sportsmole.co.uk/football/leeds-united/transfer-talk/news/finished-elland-roads-gbp25m-leeds-star-could-leave-in-january_610196.html",
-     "source": "Sports Mole",
-     "origin": "Sports Mole",
-     "date": "2026-11-30T12:00:00.000Z"
-    },
-    {
-     "title": "Whites' Dan James stance 'revealed' ahead of January window",
-     "url": "https://www.sportsmole.co.uk/football/leeds-united/transfer-talk/news/down-the-order-leeds-james-stance-revealed-ahead-of-january_605961.html",
-     "source": "Sports Mole",
-     "origin": "Football Insider",
-     "date": "2026-09-29T12:00:00.000Z"
-    }
-   ]
-  },
-  {
    "id": "georginio-rutter",
    "name": "Georginio Rutter",
    "done": null,
@@ -2001,6 +1925,82 @@
      "date": "2026-12-23T17:00:00.000Z",
      "note": "This is about Georginio Rutter",
      "kind": "opinion"
+    }
+   ]
+  },
+  {
+   "id": "daniel-james",
+   "name": "Daniel James",
+   "done": null,
+   "dir": "out",
+   "no": 7,
+   "clubs": [
+    "Sheffield United"
+   ],
+   "age": 29,
+   "nat": "Welsh",
+   "pos": "right winger, right wing-back",
+   "stats": {
+    "club": "Leeds United",
+    "apps": 137,
+    "goals": 30
+   },
+   "wiki": "https://en.wikipedia.org/wiki/Daniel_James_(footballer)",
+   "verified": true,
+   "stage": "Interest",
+   "firm": [
+    "Sheffield United"
+   ],
+   "cred": {
+    "score": 49,
+    "label": "Credible",
+    "why": [
+     "3 original sources, strongest: TEAMtalk",
+     "Repeated on 3 days over 84 days"
+    ]
+   },
+   "heat": 0.08,
+   "trend": "colder",
+   "days": [
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "first": "2026-09-29T12:00:00.000Z",
+   "last": "2026-12-22T18:00:00.000Z",
+   "reports": [
+    {
+     "title": "Sheffield United eye another Leeds player to reunite with Phillips & Bamford - report",
+     "url": "https://motleedsnews.com/transfers/what-daniel-james-has-said-on-january-transfer-as-sheffield-united-eye-latest-leeds-swoop",
+     "source": "MOT Leeds News",
+     "origin": "TEAMtalk",
+     "date": "2026-12-22T18:00:00.000Z",
+     "note": "This is about Daniel James"
+    },
+    {
+     "title": "‘Finished’ £25m Elland Road player could leave in January",
+     "url": "https://www.sportsmole.co.uk/football/leeds-united/transfer-talk/news/finished-elland-roads-gbp25m-leeds-star-could-leave-in-january_610196.html",
+     "source": "Sports Mole",
+     "origin": "Sports Mole",
+     "date": "2026-11-30T12:00:00.000Z"
+    },
+    {
+     "title": "Whites' Dan James stance 'revealed' ahead of January window",
+     "url": "https://www.sportsmole.co.uk/football/leeds-united/transfer-talk/news/down-the-order-leeds-james-stance-revealed-ahead-of-january_605961.html",
+     "source": "Sports Mole",
+     "origin": "Football Insider",
+     "date": "2026-09-29T12:00:00.000Z"
     }
    ]
   },
@@ -3631,8 +3631,8 @@
    "reliability": 1,
    "auto": true,
    "status": "ok",
-   "count": 4,
-   "lastOk": "2027-01-01T00:40:19.355Z",
+   "count": 3,
+   "lastOk": "2027-01-01T01:40:12.384Z",
    "rating": 1,
    "change": 0,
    "judged": 0,
@@ -3647,7 +3647,7 @@
    "auto": true,
    "status": "ok",
    "count": 19,
-   "lastOk": "2027-01-01T00:40:19.355Z",
+   "lastOk": "2027-01-01T01:40:12.384Z",
    "rating": 0.85,
    "change": 0,
    "judged": 0,
@@ -3662,7 +3662,7 @@
    "auto": true,
    "status": "ok",
    "count": 15,
-   "lastOk": "2027-01-01T00:40:19.355Z",
+   "lastOk": "2027-01-01T01:40:12.384Z",
    "rating": 0.75,
    "change": 0,
    "judged": 0,
@@ -3677,7 +3677,7 @@
    "auto": true,
    "status": "ok",
    "count": 10,
-   "lastOk": "2027-01-01T00:40:19.355Z",
+   "lastOk": "2027-01-01T01:40:12.384Z",
    "rating": 0.5,
    "change": 0,
    "judged": 0,
@@ -3692,7 +3692,7 @@
    "auto": true,
    "status": "ok",
    "count": 74,
-   "lastOk": "2027-01-01T00:40:19.355Z",
+   "lastOk": "2027-01-01T01:40:12.384Z",
    "rating": 0.25555555555555554,
    "change": -4,
    "judged": 0,
@@ -3709,8 +3709,8 @@
    "reliability": 0.35,
    "auto": true,
    "status": "ok",
-   "count": 155,
-   "lastOk": "2027-01-01T00:40:19.355Z",
+   "count": 157,
+   "lastOk": "2027-01-01T01:40:12.384Z",
    "rating": 0.35,
    "change": 0,
    "judged": 0,
@@ -3725,7 +3725,7 @@
    "auto": true,
    "status": "ok",
    "count": 20,
-   "lastOk": "2027-01-01T00:40:19.355Z",
+   "lastOk": "2027-01-01T01:40:12.384Z",
    "rating": 0.9,
    "change": 0,
    "judged": 0,
@@ -3740,7 +3740,7 @@
    "auto": true,
    "status": "ok",
    "count": 5,
-   "lastOk": "2027-01-01T00:40:19.355Z",
+   "lastOk": "2027-01-01T01:40:12.384Z",
    "rating": 0.88,
    "change": 0,
    "judged": 0,
@@ -3755,7 +3755,7 @@
    "auto": true,
    "status": "ok",
    "count": 20,
-   "lastOk": "2027-01-01T00:40:19.355Z",
+   "lastOk": "2027-01-01T01:40:12.384Z",
    "rating": 0.85,
    "change": 0,
    "judged": 0,
@@ -3770,7 +3770,7 @@
    "auto": true,
    "status": "ok",
    "count": 25,
-   "lastOk": "2027-01-01T00:40:19.355Z",
+   "lastOk": "2027-01-01T01:40:12.384Z",
    "rating": 0.6,
    "change": 0,
    "judged": 0,
@@ -3785,7 +3785,7 @@
    "auto": true,
    "status": "ok",
    "count": 100,
-   "lastOk": "2027-01-01T00:40:19.355Z",
+   "lastOk": "2027-01-01T01:40:12.384Z",
    "rating": 0.9,
    "change": 0,
    "judged": 0,
@@ -3800,7 +3800,7 @@
    "auto": true,
    "status": "ok",
    "count": 3,
-   "lastOk": "2027-01-01T00:40:19.355Z",
+   "lastOk": "2027-01-01T01:40:12.384Z",
    "rating": 0.85,
    "change": 0,
    "judged": 0,
@@ -3815,7 +3815,7 @@
    "auto": true,
    "status": "ok",
    "count": 25,
-   "lastOk": "2027-01-01T00:40:19.355Z",
+   "lastOk": "2027-01-01T01:40:12.384Z",
    "rating": 0.9,
    "change": 0,
    "judged": 0,
@@ -3830,7 +3830,7 @@
    "auto": true,
    "status": "ok",
    "count": 10,
-   "lastOk": "2027-01-01T00:40:19.355Z",
+   "lastOk": "2027-01-01T01:40:12.384Z",
    "rating": 0.7,
    "change": 0,
    "judged": 0,
@@ -3845,7 +3845,7 @@
    "auto": true,
    "status": "ok",
    "count": 10,
-   "lastOk": "2027-01-01T00:40:19.355Z",
+   "lastOk": "2027-01-01T01:40:12.384Z",
    "rating": 0.8,
    "change": 0,
    "judged": 0,
@@ -3860,7 +3860,7 @@
    "auto": true,
    "status": "ok",
    "count": 100,
-   "lastOk": "2027-01-01T00:40:19.355Z",
+   "lastOk": "2027-01-01T01:40:12.384Z",
    "rating": 0.55,
    "change": 0,
    "judged": 0,
@@ -3875,7 +3875,7 @@
    "auto": true,
    "status": "ok",
    "count": 50,
-   "lastOk": "2027-01-01T00:40:19.355Z",
+   "lastOk": "2027-01-01T01:40:12.384Z",
    "rating": 0.6,
    "change": 0,
    "judged": 0,
@@ -3890,7 +3890,7 @@
    "auto": true,
    "status": "ok",
    "count": 4,
-   "lastOk": "2027-01-01T00:40:19.355Z",
+   "lastOk": "2027-01-01T01:40:12.384Z",
    "rating": 0.75,
    "change": 0,
    "judged": 0,
@@ -4307,7 +4307,7 @@
     }
    ]
   },
-  "checked": "2027-01-01T00:40:19.355Z",
+  "checked": "2027-01-01T01:40:12.384Z",
   "tvAt": "2026-12-31T23:40:15.084Z",
   "officials": {
    "referee": "Farai Hallam",
@@ -5461,7 +5461,7 @@
     ]
    }
   ],
-  "at": "2027-01-01T00:40:19.355Z",
+  "at": "2027-01-01T01:40:12.384Z",
   "week": {
    "no": 19,
    "matches": [
@@ -5585,7 +5585,7 @@
     27,
     21
    ],
-   "at": "2027-01-01T00:40:19.355Z"
+   "at": "2027-01-01T01:40:12.384Z"
   }
  },
  "season": {
@@ -6127,7 +6127,7 @@
     "until": "8 January 2027"
    }
   ],
-  "at": "2027-01-01T00:40:19.355Z"
+  "at": "2027-01-01T01:40:12.384Z"
  },
  "window": {
   "name": "January 2027",
