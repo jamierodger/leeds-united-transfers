@@ -80,3 +80,15 @@ test('the page never mixes two opponents, and the summary has the latest result'
   assert.match(r.line, /Boro won 7–1 against Preston North End in the Championship on Friday\. Scorers: Morris \(2\), Byram\./); assert.equal(run(D, at('18:15'), last).line, ''); assert.equal(run(D, at('18:15') + 3 * 864e5).line, '');
   last.us = 0; last.them = 2; last.report = null; assert.match(run(D, at('18:15')).line, /Boro lost 2–0 to Preston North End in the Championship on Friday\.<span/); last.them = 0; assert.match(run(D, at('18:15')).line, /Boro drew 0–0 with Preston/);
 });
+
+test('last match: a man is not named after his team or outlet, and a round-up only gives what belongs to our match', async () => {
+  assert.deepEqual(who('Report', "Sky Sports' Jamie Redknapp said: “They were excellent against the champions but today they were abysmal.”"), [['Jamie Redknapp', 'They were excellent against the champions but today they were abysmal.']]);
+  assert.equal(who('Report', "Leeds' Daniel Farke said: “I am so proud of this brilliant performance from every single player.”")[0][0], 'Daniel Farke');
+  const other = 'August Priske equalised in the 57th minute with his 11th goal of the season as the match swung.', mine = 'Sean Longstaff then curled in his first goal since the opening day of the season.', R = (title, url) => recordsFrom({ title, url, paras: [other, mine] }, 'Hull City', ['Sean Longstaff']).map(r => r.text);
+  assert.deepEqual(R('Championship roundup: Leeds win again'), [mine]); assert.deepEqual(R('', 'https://x.test/championship-round-up-leeds'), [mine]); assert.equal(R('Leeds 5-0 Hull City').length, 2);
+  // What was saved before is put right, without reading anything again.
+  const date = '2026-12-29T19:30:00.000Z', q = (name, n) => ({ name, role: null, text: `Line number ${n} about the match that was played.`, score: 5, source: 'Sky Sports', url: 'https://x.test/' + n }), id = '2026-12-29-hull-city';
+  const s = { book: {}, reports: [], matchday: { fixtures: [], last: { opponent: 'Hull City', home: false, date, comp: 'Premier League', us: 5, them: 0 }, reports: { [id]: { date, match: {}, final: true, seen: {}, quotes: [q("Sports' Jamie Redknapp", 1), q("Hull's Sam Smith", 2), q("Leeds' Daniel Farke", 3), q("Dara O'Shea", 4)], records: [{ text: other, url: 'https://x.test/championship-roundup-hull' }, { text: mine, url: 'https://x.test/report' }] } } } };
+  await updateReport(s, [], { now: +new Date(date) + 864e5, f: async () => { throw new Error('offline'); } }); const r = s.matchday.reports[id];
+  assert.deepEqual(r.quotes.map(k => [k.name, k.role]), [['Jamie Redknapp', null], ['Sam Smith', 'Hull City'], ['Daniel Farke', 'Leeds manager'], ["Dara O'Shea", null]]); assert.deepEqual(r.records.map(k => k.text), [mine]);
+});

@@ -41,6 +41,10 @@ const PERSON = "(\\p{Lu}[\\p{L}'’-]+(?: \\p{Lu}[\\p{L}'’-]+){0,2})", BEFORE 
 const NOBODY = /^(?:He|She|They|It|We|I|The|And|But|When|After|Speaking|Sky|BBC|TNT|Amazon|Premier|Championship|Post|Yorkshire|Teesside|Asked|Football|MOT|League|City|United|Town)\b/;
 // "Man-of-the-match Sean Longstaff" and "Captain Ethan Ampadu" are the man, not part of his name.
 const JOB = /^(?:(?:Man-of-the-[Mm]atch|Ex-[\p{L}-]+|Former|Captain|Skipper|Goalkeeper|Keeper|Defender|Midfielder|Winger|Striker|Forward|Boss|Manager|Coach|Pundit|Head|Assistant) )+/u;
+// "Preston's Graham Alexander" and "Sky Sports' Jamie Redknapp" are the man, and who he is with.
+const OWNER = /^(?:[\p{L}'’.-]+ )*?([\p{L}.-]+)(?:['’]s|s['’]) (?=\p{Lu})/u;
+// A round-up covers several matches, so only what clearly belongs to ours is used from it.
+const ROUND = /\bround[- ]?up\b/i, roundUp = (title, url = '') => ROUND.test(title || '') || ROUND.test(url);
 // Speech opens after a space and closes before one, so the writer's words between two quotes are never taken for speech.
 const QUOTE = /(^|[\s(:])["“](?=\S)([^"“”]{1,900}?)(?:["”](?=[\s.,;:)\]–-]|$)|$)/g, quotesIn = p => [...p.matchAll(QUOTE)].map(m => m[2].trim()).filter(x => x.length > 20), bare = p => p.replace(QUOTE, '$1“” ');
 const words = s => s.split(/\s+/).filter(Boolean).length;
@@ -55,7 +59,7 @@ export function bestLine(q) {
 // people: everyone who could be speaking, as { name, role }. Someone else counts only when the story gives a full name.
 export function quotesFrom(a, people) {
   const text = a.paras.join(' '), tail = n => norm(n).split(' ').at(-1), full = new Map(); for (const m of text.matchAll(/\p{Lu}[\p{L}'’-]+ \p{Lu}[\p{L}'’-]+/gu)) if (!NOBODY.test(m[0])) full.set(tail(m[0]), m[0]);
-  const find = said => { const raw = said?.replace(JOB, ''); if (!raw || NOBODY.test(raw)) return null; const t = tail(raw), us = people.filter(p => norm(p.name) === norm(raw)), by = us.length ? us : people.filter(p => tail(p.name) === t && (!raw.includes(' ') || norm(p.name)[0] === norm(raw)[0])); if (by.length === 1) return by[0]; if (by.length) return null; const n = raw.includes(' ') ? raw : full.get(t); return n ? { name: n, role: null } : null; };
+  const find = said => { const of = said?.match(OWNER)?.[1], raw = said?.replace(OWNER, '').replace(JOB, ''); if (!raw || NOBODY.test(raw)) return null; const t = tail(raw), us = people.filter(p => norm(p.name) === norm(raw)), by = us.length ? us : people.filter(p => tail(p.name) === t && (!raw.includes(' ') || norm(p.name)[0] === norm(raw)[0])); if (by.length === 1) return by[0]; if (by.length) return null; const n = raw.includes(' ') ? raw : full.get(t); return n ? { name: n, role: null, ...(of && { of }) } : null; };
   const named = people.filter(p => ` ${norm(a.title)} `.includes(` ${tail(p.name)} `)), only = named.length === 1 ? named[0] : null, all = only && /\b(?:every(?:thing| word)|in full|full transcript|q&a)\b/i.test(a.title), out = []; let last = null, age = 9;
   for (const p of a.paras) {
     const b = bare(p), found = [...b.matchAll(BEFORE), ...b.matchAll(AFTER), ...b.matchAll(INTRO)].map(m => find(m[1])).filter(Boolean), names = [...new Map(found.map(x => [x.name, x])).values()], qs = quotesIn(p);
@@ -70,9 +74,10 @@ export function quotesFrom(a, people) {
 // ---- Records and firsts, as reported
 const FIRST = /\b(?:record (?:win|victory|defeat|run|score|crowd|attendance)|(?:set|broke|breaks|breaking|broken|equal\w*|smash\w*|shatter\w*|new) (?:a |an |the |their |his |club )*(?:[\w-]+ ){0,3}record|for the first time (?:since|in|ever)|first time (?:since|in|ever)|first [\w' -]{3,50} (?:since|in (?:the )?(?:club|their|his)\b|for the club)|(?:biggest|heaviest|longest|highest) [\w' -]{3,60}(?:since|ever|in (?:the |their )?(?:club['’]?s? )?history)|unbeaten (?:home |away |league )?(?:run|record)|(?:his|their|the club['’]s|[\p{L}]+['’]s?) first (?:[\w-]+ ){0,3}(?:defeat|win|goal|start|point)|(?:biggest|heaviest) [\w' -]{3,40} of the season|\d+(?:st|nd|rd|th) (?:goal|appearance|clean sheet|start))\b/iu;
 const NOT_REC = /\b(?:transfer|signing|sign(?:ed)?|fee|£|bid|contract|deal|ticket|subscribe|odds|bet|women|under-\d+|U\d\d|next (?:game|match)|could|would|if)\b|[“”"?]/i;
-export function recordsFrom(a, opponent) {
+export function recordsFrom(a, opponent, names = []) {
   const sure = new RegExp(`\\b(?:${[...club.us, club.nickWord, club.name.split(' ')[0], norm(opponent).split(' ')[0]].join('|')})\\b`, 'i');
-  return a.paras.flatMap(p => p.match(/[^.!?]+[.!?]+(?=\s|$)|[^.!?]+$/g) || []).map(s => s.replace(/\s+([,.;:])/g, '$1').trim()).filter(s => FIRST.test(s) && !NOT_REC.test(s) && words(s) >= 7 && words(s) <= 30 && /^\p{Lu}/u.test(s) && /[.!]$/.test(s) && (sure.test(s) || /\b(?:his|their|the club|the hosts|the visitors)\b/i.test(s)))
+  const several = roundUp(a.title, a.url), ours = s => sure.test(s) || names.some(n => { const t = norm(n).split(' ').at(-1); return t.length > 3 && ` ${norm(s)} `.includes(` ${t} `); });
+  return a.paras.flatMap(p => p.match(/[^.!?]+[.!?]+(?=\s|$)|[^.!?]+$/g) || []).map(s => s.replace(/\s+([,.;:])/g, '$1').trim()).filter(s => FIRST.test(s) && !NOT_REC.test(s) && words(s) >= 7 && words(s) <= 30 && /^\p{Lu}/u.test(s) && /[.!]$/.test(s) && (several ? ours(s) : sure.test(s) || /\b(?:his|their|the club|the hosts|the visitors)\b/i.test(s)))
     .map(text => ({ text, score: (/\brecord\b/i.test(text) ? 3 : 0) + (/\bsince\b|\bever\b|history|of the season/i.test(text) ? 2 : 0) + (sure.test(text) ? 1 : 0) + (/\b(?:his|their) first\b|\d(?:st|nd|rd|th) /i.test(text) ? 1 : 0) })).filter(r => r.score);
 }
 
@@ -120,14 +125,19 @@ export async function updateReport(state, items = [], { f = fetch, now = Date.no
   const list = (state.reports || []).filter(r => { const t = +new Date(r.date); return t > ko + fullTime(x) && t < stop && !(r.url in R.seen) && !(sky && /skysports\.com\/football\/.+\/report\//.test(r.url)) && !VIDEO.test(r.url) && !AHEAD.test(r.title) && !['Women and academy', 'Transfer talk', 'Kits'].includes(r.category) && !(nextOpp && nextOpp !== opp && T(r).includes(` ${nextOpp} `) && !T(r).includes(` ${opp} `)); })
     .map(r => ({ r, n: (T(r).includes(` ${opp} `) ? 3 : 0) + (TALK.test(r.title) ? 3 : 0) + (RECORD.test(r.title) ? 2 : 0) + (r.category === 'Matches' ? 1 : 0) + (r.source === club.official ? 1 : 0) })).filter(q => q.n >= 3).sort((a, b) => b.n - a.n || a.r.date.localeCompare(b.r.date));
   const team = [...squad.map(name => ({ name, role: club.short })), { name: club.manager, role: `${club.short} manager` }, ...(sheet?.them ? [...sheet.them.xi, ...sheet.them.subs].map(p => ({ name: p.name, role: x.opponent })) : [])];
+  // Who someone is with is only said when it is the other team. In a round-up, only people from our match count.
+  const placed = (q, title, url) => q.flatMap(({ of, ...k }) => { const theirs = of && opp === last1(of); return !k.role && !theirs && roundUp(title, url) ? [] : [{ ...k, role: k.role || (theirs ? x.opponent : null) }]; });
+  // Lines saved before these two rules are put right as well.
+  R.quotes = R.quotes.flatMap(q => { const m = q.name.match(OWNER); if (!m) return [q]; const name = q.name.replace(OWNER, ''), known1 = team.find(p => norm(p.name) === norm(name)); return placed([{ ...q, name, role: known1?.role || null, of: m[1] }], '', q.url); });
+  R.records = R.records.filter(c => !roundUp('', c.url) || recordsFrom({ url: c.url, paras: [c.text] }, x.opponent, team.map(p => p.name)).length);
   let got = 0; for (const { r } of [...first, ...list]) {
     if (got >= 8 || Object.keys(R.seen).length >= 60) break;
     try {
       const a = await (shut.has(r.source) ? Promise.reject(new Error('closed to automatic readers')) : readPage(r.url, f)).then(h => { got++; return articleOf(h); }).catch(e => { // some sites only share the text in their feed
-        if (/answered 4|automatically|pay|closed/.test(e.message)) shut.add(r.source); const t = text.get(r.url); if (!t || t.length < 200) throw e; return { paras: t.split(/\n+|(?<=[.!?][”"]?)\s+(?=[“"])/) }; }); a.title = r.title; if (r.url !== sky || !early) R.seen[r.url] = 1; if (!norm(a.title + ' ' + a.paras.join(' ')).includes(opp)) continue;
+        if (/answered 4|automatically|pay|closed/.test(e.message)) shut.add(r.source); const t = text.get(r.url); if (!t || t.length < 200) throw e; return { paras: t.split(/\n+|(?<=[.!?][”"]?)\s+(?=[“"])/) }; }); a.title = r.title; a.url = r.url; if (r.url !== sky || !early) R.seen[r.url] = 1; if (!norm(a.title + ' ' + a.paras.join(' ')).includes(opp)) continue;
       const boss = a.paras.join(' ').match(new RegExp(`(?:${x.opponent.split(' ')[0]}|Tigers)[\\p{L}' ’]{0,20}(?:boss|manager|head coach) (\\p{Lu}[\\p{L}'’-]+ \\p{Lu}[\\p{L}'’-]+)`, 'u'))?.[1]; if (boss && norm(boss) !== norm(club.manager)) R.boss ??= boss;
       if (r.url === sky && /[“"]/.test(a.paras.join(' '))) R.seen[sky] = 1;
-      const people = R.boss ? [...team, { name: R.boss, role: `${x.opponent} manager` }] : team, from = { source: r.source, url: r.url }, q = quotesFrom(a, people).sort((m, n) => n.score - m.score), c = recordsFrom(a, x.opponent).sort((m, n) => n.score - m.score);
+      const people = R.boss ? [...team, { name: R.boss, role: `${x.opponent} manager` }] : team, from = { source: r.source, url: r.url }, q = placed(quotesFrom(a, people), r.title, r.url).sort((m, n) => n.score - m.score), c = recordsFrom(a, x.opponent, people.map(p => p.name)).sort((m, n) => n.score - m.score);
       // A few are kept from each story, in case another outlet has the same words. At most two people are shown from one story.
       R.quotes.push(...q.filter((k, i) => q.slice(0, i).filter(z => z.name === k.name).length < 2).slice(0, 6).map(k => ({ ...k, ...from }))); R.records.push(...c.slice(0, 2).map(k => ({ ...k, ...from })));
       log(`  After the match: ${q.length} quotes, ${c.length} records [${r.source}] ${r.title.slice(0, 60)}`);
