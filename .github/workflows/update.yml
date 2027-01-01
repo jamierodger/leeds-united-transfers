@@ -6,9 +6,7 @@ on:
     inputs:
       clubs: { description: 'Which clubs to update, with a space between', default: 'leeds boro', type: string }
 permissions:
-  contents: write
-  id-token: write   # lets the workflow prove who it is to the AI route
-concurrency: update-news
+  contents: read
 jobs:
   update:
     runs-on: ubuntu-latest
@@ -16,40 +14,6 @@ jobs:
     steps:
       - uses: actions/checkout@v4
         with: { ref: '${{ github.ref_name }}' }   # the newest copy, even if this run waited behind another one
-      - name: Skip if the last check was under 40 minutes ago
-        id: due
-        run: |
-          last=$(date -d "$(jq -r .updated public/data.json)" +%s || echo 0)
-          if [ "$GITHUB_EVENT_NAME" = schedule ] && [ $(( $(date +%s) - last )) -lt 2400 ]; then echo "go=no"; else echo "go=yes"; fi >> "$GITHUB_OUTPUT"
-      - if: steps.due.outputs.go == 'yes'
-        uses: actions/setup-node@v4
+      - uses: actions/setup-node@v4
         with: { node-version: 22 }
-      - if: steps.due.outputs.go == 'yes'
-        run: node --test
-      - if: steps.due.outputs.go == 'yes'
-        run: |
-          ok=0
-          for c in $CLUBS; do   # one club failing does not stop the other
-            echo "== $c"
-            if [ "$c" = leeds ]; then node src/collect.mjs && ok=1; else CLUB="$c" node src/collect.mjs && ok=1; fi
-          done
-          [ $ok = 1 ]
-        env:
-          CLUBS: ${{ inputs.clubs || 'leeds boro' }}
-          YOUTUBE_KEY: ${{ secrets.YOUTUBE_KEY }}   # finds match highlights. Without it, only the hand-picked list is used
-      - name: Save the results
-        if: steps.due.outputs.go == 'yes'
-        run: |
-          git config user.name "news-bot"
-          git config user.email "actions@users.noreply.github.com"
-          for f in data/state.json public/data.json data/boro/state.json public/boro/data.json; do [ -f $f ] && git add $f; done
-          git diff --cached --quiet && exit 0
-          git commit -m "Update news"
-          for try in 1 2 3; do
-            git push && exit 0
-            git fetch origin "$GITHUB_REF_NAME"
-            # Another run saved newer news first: keep that. Anything else, such as a code change: add this update on top.
-            if ! git diff --quiet HEAD~1 FETCH_HEAD -- data public/data.json public/boro/data.json; then echo "Newer news is already saved"; exit 0; fi
-            git rebase FETCH_HEAD
-          done
-          exit 1
+      - run: node tools/probe.mjs
