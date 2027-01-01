@@ -651,7 +651,7 @@
   }
  ],
  "moves": [],
- "updated": "2027-01-01T18:23:47.147Z",
+ "updated": "2027-01-01T18:50:21.800Z",
  "seeded": false,
  "players": [
   {
@@ -685,7 +685,7 @@
      "Repeated on 4 days over 11 days"
     ]
    },
-   "heat": 1.07,
+   "heat": 1.06,
    "trend": "hotter",
    "days": [
     0,
@@ -846,8 +846,8 @@
     0,
     0,
     1,
-    1,
-    1,
+    2,
+    0,
     0,
     0,
     1,
@@ -1073,75 +1073,6 @@
    ]
   },
   {
-   "id": "louis-page",
-   "name": "Louis Page",
-   "done": null,
-   "dir": "in",
-   "no": null,
-   "clubs": [
-    "Leicester City"
-   ],
-   "age": 18,
-   "nat": "English",
-   "pos": "midfielder",
-   "stats": {
-    "club": "Leicester City",
-    "apps": 37,
-    "goals": 2
-   },
-   "wiki": "https://en.wikipedia.org/wiki/Louis_Page_(footballer%2C_born_2008)",
-   "verified": true,
-   "stage": "Talks",
-   "firm": [
-    "Leicester City"
-   ],
-   "cred": {
-    "score": 56,
-    "label": "Credible",
-    "why": [
-     "2 original sources, strongest: Leicestershire Live"
-    ]
-   },
-   "heat": 0.56,
-   "trend": "colder",
-   "days": [
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    1,
-    1,
-    0,
-    0,
-    0,
-    0
-   ],
-   "first": "2026-12-27T17:00:00.000Z",
-   "last": "2026-12-27T22:31:40.000Z",
-   "reports": [
-    {
-     "title": "Leeds United transfer news: Whites 'prepare move' for Leicester City youngster",
-     "url": "https://www.sportsmole.co.uk/football/leeds-united/transfer-talk/news/leeds-prepare-move-for-man-utd-liverpool-linked-youngster_611927.html",
-     "source": "Sports Mole",
-     "origin": "Sports Mole",
-     "date": "2026-12-27T22:31:40.000Z",
-     "note": "This is about Louis Page"
-    },
-    {
-     "title": "Leeds have green light to open talks for new January signing, bid ready - report",
-     "url": "https://motleedsnews.com/transfers/leeds-united-prepare-move-for-teenage-sensation-louis-page-as-leicesters-sale-stance-emerges",
-     "source": "MOT Leeds News",
-     "origin": "Leicestershire Live",
-     "date": "2026-12-27T17:00:00.000Z",
-     "note": "This is about Louis Page"
-    }
-   ]
-  },
-  {
    "id": "mo-missanga",
    "name": "Mo Missanga",
    "done": null,
@@ -1195,6 +1126,75 @@
      "origin": "Daily Mail",
      "date": "2026-12-30T17:00:00.000Z",
      "note": "This is about Mo Missanga"
+    }
+   ]
+  },
+  {
+   "id": "louis-page",
+   "name": "Louis Page",
+   "done": null,
+   "dir": "in",
+   "no": null,
+   "clubs": [
+    "Leicester City"
+   ],
+   "age": 18,
+   "nat": "English",
+   "pos": "midfielder",
+   "stats": {
+    "club": "Leicester City",
+    "apps": 37,
+    "goals": 2
+   },
+   "wiki": "https://en.wikipedia.org/wiki/Louis_Page_(footballer%2C_born_2008)",
+   "verified": true,
+   "stage": "Talks",
+   "firm": [
+    "Leicester City"
+   ],
+   "cred": {
+    "score": 56,
+    "label": "Credible",
+    "why": [
+     "2 original sources, strongest: Leicestershire Live"
+    ]
+   },
+   "heat": 0.55,
+   "trend": "colder",
+   "days": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    1,
+    0,
+    0,
+    0,
+    0
+   ],
+   "first": "2026-12-27T17:00:00.000Z",
+   "last": "2026-12-27T22:31:40.000Z",
+   "reports": [
+    {
+     "title": "Leeds United transfer news: Whites 'prepare move' for Leicester City youngster",
+     "url": "https://www.sportsmole.co.uk/football/leeds-united/transfer-talk/news/leeds-prepare-move-for-man-utd-liverpool-linked-youngster_611927.html",
+     "source": "Sports Mole",
+     "origin": "Sports Mole",
+     "date": "2026-12-27T22:31:40.000Z",
+     "note": "This is about Louis Page"
+    },
+    {
+     "title": "Leeds have green light to open talks for new January signing, bid ready - report",
+     "url": "https://motleedsnews.com/transfers/leeds-united-prepare-move-for-teenage-sensation-louis-page-as-leicesters-sale-stance-emerges",
+     "source": "MOT Leeds News",
+     "origin": "Leicestershire Live",
+     "date": "2026-12-27T17:00:00.000Z",
+     "note": "This is about Louis Page"
     }
    ]
   },
@@ -1368,7 +1368,7 @@
      "Only opinion or pundit talk, so scored low"
     ]
    },
-   "heat": 0.42,
+   "heat": 0.41,
    "trend": "colder",
    "days": [
     0,
@@ -2391,6 +2391,30 @@
   }
  ],
  "news": [
+  {
+   "title": "Leeds United v Everton: Premier League – live",
+   "url": "https://www.theguardian.com/football/live/2027/jan/01/leeds-united-v-everton-premier-league-live-score-updates",
+   "source": "The Guardian",
+   "origin": "The Guardian",
+   "date": "2027-01-01T18:49:34.000Z",
+   "category": "Matches"
+  },
+  {
+   "title": "Leeds vs Everton - Premier League LIVE: High-flying hosts welcome David Moyes' strugglers to Elland Road",
+   "url": "https://www.dailymail.com/sport/football/article-16404601/Leeds-vs-Everton-Premier-League-LIVE-High-flying-hosts-welcome-David-Moyes-strugglers-Elland-Road.html?ns_mchannel=rss&ito=1490&ns_campaign=1490",
+   "source": "Daily Mail",
+   "origin": "Daily Mail",
+   "date": "2027-01-01T18:48:26.000Z",
+   "category": "Matches"
+  },
+  {
+   "title": "Leeds vs Everton team news LIVE!",
+   "url": "https://www.skysports.com/football/leeds-united-vs-everton/live/559629",
+   "source": "Sky Sports",
+   "origin": "Sky Sports",
+   "date": "2027-01-01T18:28:00.000Z",
+   "category": "Injuries and team news"
+  },
   {
    "title": "View: Three players Leeds could look to sign as January transfer window officially opens",
    "url": "https://motleedsnews.com/transfers/three-players-leeds-united-could-look-to-sign-as-january-transfer-window-officially-opens",
@@ -3584,30 +3608,6 @@
    "category": "Premier League"
   },
   {
-   "title": "Mike Dean immediately reacts to Sorba Thomas controversy in Hull v Leeds",
-   "url": "https://motleedsnews.com/match/mike-dean-immediately-reacts-to-sorba-thomas-controversy-in-leeds-united-vs-hull",
-   "source": "MOT Leeds News",
-   "origin": "MOT Leeds News",
-   "date": "2026-12-29T20:28:09.000Z",
-   "category": "Matches"
-  },
-  {
-   "title": "'Peach of a header!' - Elvedi makes it THREE for Leeds at Hull",
-   "url": "https://www.skysports.com/watch/video/13628416/goal-n-elvedi-40-hull-0-3-leeds",
-   "source": "Sky Sports",
-   "origin": "Sky Sports",
-   "date": "2026-12-29T20:14:00.000Z",
-   "category": "Matches"
-  },
-  {
-   "title": "'Leeds at the double' - Justin adds to scoresheet at Hull",
-   "url": "https://www.skysports.com/watch/video/13628415/goal-j-justin-37-hull-0-2-leeds",
-   "source": "Sky Sports",
-   "origin": "Sky Sports",
-   "date": "2026-12-29T20:12:00.000Z",
-   "category": "Matches"
-  },
-  {
    "title": "Leeds United 27-28 Home Kit Info Leaked",
    "url": "https://www.footyheadlines.com/1041303232/leeds-united-27-28-home-kit-info-leaked.html",
    "source": "Footy Headlines",
@@ -3641,8 +3641,8 @@
    "reliability": 1,
    "auto": true,
    "status": "ok",
-   "count": 4,
-   "lastOk": "2027-01-01T18:23:47.147Z",
+   "count": 3,
+   "lastOk": "2027-01-01T18:50:21.800Z",
    "rating": 1,
    "change": 0,
    "judged": 0,
@@ -3657,7 +3657,7 @@
    "auto": true,
    "status": "ok",
    "count": 19,
-   "lastOk": "2027-01-01T18:23:47.147Z",
+   "lastOk": "2027-01-01T18:50:21.800Z",
    "rating": 0.85,
    "change": 0,
    "judged": 0,
@@ -3672,7 +3672,7 @@
    "auto": true,
    "status": "ok",
    "count": 15,
-   "lastOk": "2027-01-01T18:23:47.147Z",
+   "lastOk": "2027-01-01T18:50:21.800Z",
    "rating": 0.75,
    "change": 0,
    "judged": 0,
@@ -3687,7 +3687,7 @@
    "auto": true,
    "status": "ok",
    "count": 10,
-   "lastOk": "2027-01-01T18:23:47.147Z",
+   "lastOk": "2027-01-01T18:50:21.800Z",
    "rating": 0.5,
    "change": 0,
    "judged": 0,
@@ -3702,7 +3702,7 @@
    "auto": true,
    "status": "ok",
    "count": 82,
-   "lastOk": "2027-01-01T18:23:47.147Z",
+   "lastOk": "2027-01-01T18:50:21.800Z",
    "rating": 0.2571428571428571,
    "change": -4,
    "judged": 0,
@@ -3720,7 +3720,7 @@
    "auto": true,
    "status": "ok",
    "count": 194,
-   "lastOk": "2027-01-01T18:23:47.147Z",
+   "lastOk": "2027-01-01T18:50:21.800Z",
    "rating": 0.35,
    "change": 0,
    "judged": 0,
@@ -3735,7 +3735,7 @@
    "auto": true,
    "status": "ok",
    "count": 20,
-   "lastOk": "2027-01-01T18:23:47.147Z",
+   "lastOk": "2027-01-01T18:50:21.800Z",
    "rating": 0.9,
    "change": 0,
    "judged": 0,
@@ -3750,7 +3750,7 @@
    "auto": true,
    "status": "ok",
    "count": 3,
-   "lastOk": "2027-01-01T18:23:47.147Z",
+   "lastOk": "2027-01-01T18:50:21.800Z",
    "rating": 0.88,
    "change": 0,
    "judged": 0,
@@ -3765,7 +3765,7 @@
    "auto": true,
    "status": "ok",
    "count": 20,
-   "lastOk": "2027-01-01T18:23:47.147Z",
+   "lastOk": "2027-01-01T18:50:21.800Z",
    "rating": 0.85,
    "change": 0,
    "judged": 0,
@@ -3780,7 +3780,7 @@
    "auto": true,
    "status": "ok",
    "count": 25,
-   "lastOk": "2027-01-01T18:23:47.147Z",
+   "lastOk": "2027-01-01T18:50:21.800Z",
    "rating": 0.6,
    "change": 0,
    "judged": 0,
@@ -3795,7 +3795,7 @@
    "auto": true,
    "status": "ok",
    "count": 100,
-   "lastOk": "2027-01-01T18:23:47.147Z",
+   "lastOk": "2027-01-01T18:50:21.800Z",
    "rating": 0.9,
    "change": 0,
    "judged": 0,
@@ -3810,7 +3810,7 @@
    "auto": true,
    "status": "ok",
    "count": 0,
-   "lastOk": "2027-01-01T18:23:47.147Z",
+   "lastOk": "2027-01-01T18:50:21.800Z",
    "rating": 0.85,
    "change": 0,
    "judged": 0,
@@ -3825,7 +3825,7 @@
    "auto": true,
    "status": "ok",
    "count": 25,
-   "lastOk": "2027-01-01T18:23:47.147Z",
+   "lastOk": "2027-01-01T18:50:21.800Z",
    "rating": 0.9,
    "change": 0,
    "judged": 0,
@@ -3840,7 +3840,7 @@
    "auto": true,
    "status": "ok",
    "count": 10,
-   "lastOk": "2027-01-01T18:23:47.147Z",
+   "lastOk": "2027-01-01T18:50:21.800Z",
    "rating": 0.7,
    "change": 0,
    "judged": 0,
@@ -3855,7 +3855,7 @@
    "auto": true,
    "status": "ok",
    "count": 10,
-   "lastOk": "2027-01-01T18:23:47.147Z",
+   "lastOk": "2027-01-01T18:50:21.800Z",
    "rating": 0.8,
    "change": 0,
    "judged": 0,
@@ -3870,7 +3870,7 @@
    "auto": true,
    "status": "ok",
    "count": 100,
-   "lastOk": "2027-01-01T18:23:47.147Z",
+   "lastOk": "2027-01-01T18:50:21.800Z",
    "rating": 0.55,
    "change": 0,
    "judged": 0,
@@ -3885,7 +3885,7 @@
    "auto": true,
    "status": "ok",
    "count": 50,
-   "lastOk": "2027-01-01T18:23:47.147Z",
+   "lastOk": "2027-01-01T18:50:21.800Z",
    "rating": 0.6,
    "change": 0,
    "judged": 0,
@@ -3900,7 +3900,7 @@
    "auto": true,
    "status": "ok",
    "count": 4,
-   "lastOk": "2027-01-01T18:23:47.147Z",
+   "lastOk": "2027-01-01T18:50:21.800Z",
    "rating": 0.75,
    "change": 0,
    "judged": 0,
@@ -4316,7 +4316,7 @@
     }
    ]
   },
-  "checked": "2027-01-01T18:23:47.147Z",
+  "checked": "2027-01-01T18:50:21.800Z",
   "tvAt": "2027-01-01T18:10:16.619Z",
   "officials": {
    "referee": "Farai Hallam",
@@ -5638,7 +5638,7 @@
     ]
    }
   ],
-  "at": "2027-01-01T18:23:47.147Z",
+  "at": "2027-01-01T18:50:21.800Z",
   "week": {
    "no": 19,
    "matches": [
@@ -5762,7 +5762,7 @@
     27,
     21
    ],
-   "at": "2027-01-01T18:23:47.147Z"
+   "at": "2027-01-01T18:50:21.800Z"
   }
  },
  "season": {
@@ -6304,7 +6304,7 @@
     "until": "8 January 2027"
    }
   ],
-  "at": "2027-01-01T18:23:47.147Z"
+  "at": "2027-01-01T18:50:21.800Z"
  },
  "window": {
   "name": "January 2027",
@@ -6733,8 +6733,8 @@
   ]
  },
  "brief": {
-  "at": "2027-01-01T18:23:59.909Z",
-  "overall": "Daniel Farke has signed a new contract extension and there are several updates regarding player transfers and squad movements.",
+  "at": "2027-01-01T18:50:34.597Z",
+  "overall": null,
   "points": [
    {
     "topic": "Transfers",
@@ -6749,7 +6749,7 @@
    },
    {
     "topic": "Transfers",
-    "text": "Defender Reuben Lopata-White has extended his loan move with Altrincham.",
+    "text": "Reuben Lopata-White has extended his loan move at Altrincham.",
     "from": [
      {
       "title": "Reuben Lopata-White extends Altrincham loan",
@@ -6760,7 +6760,7 @@
    },
    {
     "topic": "Manager",
-    "text": "Daniel Farke has signed a new contract extension that will keep him at Elland Road until the summer of 2029.",
+    "text": "Daniel Farke has committed to a two-year contract extension, which will keep him at the club until the summer of 2029.",
     "from": [
      {
       "title": "Sam Matterface delivers reminder to Leeds fans in honest verdict on Daniel Farke's new contract",
@@ -6771,11 +6771,6 @@
       "title": "Henry Winter shares two-word reaction to Daniel Farke contract news at Leeds",
       "url": "https://motleedsnews.com/match/henry-winter-shares-two-word-reaction-to-daniel-farke-contract-news-at-leeds",
       "source": "MOT Leeds News"
-     },
-     {
-      "title": "Leeds United news: Daniel Farke signs new Elland Road deal with contract length revealed",
-      "url": "https://www.sportsmole.co.uk/football/leeds-united/news/how-long-farke-contract-length-revealed-following-leeds-annoucement_612246.html",
-      "source": "Sports Mole"
      }
     ]
    },
@@ -6791,6 +6786,6 @@
     ]
    }
   ],
-  "stories": 18
+  "stories": 16
  }
 }

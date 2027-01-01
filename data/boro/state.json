@@ -2161,6 +2161,30 @@
    "opinion": false,
    "players": [],
    "ai": 1
+  },
+  {
+   "title": "What Kim Hellberg thought was 'massive' in Preston win - and lesson from Sheff U game",
+   "url": "https://www.thenorthernecho.co.uk/sport/26859922.kim-hellberg-thought-massive-boro-win-preston/?ref=rss",
+   "source": "The Northern Echo",
+   "date": "2027-01-01T18:02:20.000Z",
+   "category": "Matches",
+   "unsure": false,
+   "origin": "The Northern Echo",
+   "kind": "report",
+   "opinion": false,
+   "players": []
+  },
+  {
+   "title": "'It's a massive day for everyone' - Middlesbrough boss Kim Hellberg's verdict after Preston win",
+   "url": "https://www.gazettelive.co.uk/sport/football/football-news/its-massive-day-everyone-middlesbrough-35127418",
+   "source": "Teesside Live",
+   "date": "2027-01-01T18:22:53.000Z",
+   "category": "Manager and staff",
+   "origin": "Teesside Live",
+   "kind": "report",
+   "opinion": false,
+   "players": [],
+   "ai": 1
   }
  ],
  "players": {
@@ -3603,7 +3627,7 @@
     "r": "L"
    }
   ],
-  "at": 1798827845115
+  "at": 1798829442171
  },
  "detailsAt": 1798767279132,
  "details": 2,
@@ -4884,7 +4908,7 @@
    "23": "down",
    "24": "down"
   },
-  "at": 1798827845115,
+  "at": 1798829442171,
   "played": {
    "WOL_BLB": "2026-08-14T19:00:00.000Z",
    "BOL_PNE": "2026-08-15T11:30:00.000Z",
@@ -9633,7 +9657,7 @@
     "date": "2027-01-01T17:30:00.000Z"
    }
   },
-  "oddsAt": 1798827845115,
+  "oddsAt": 1798829442171,
   "past": {
    "v": 2,
    "done": [
@@ -11570,7 +11594,7 @@
     "tbc": true
    }
   ],
-  "fixturesAt": 1798827845115,
+  "fixturesAt": 1798829442171,
   "lastMatch": 1798827037908,
   "next": "2027-01-09T12:15:00.000ZSunderland",
   "squad": [
@@ -12417,7 +12441,9 @@
      "https://www.gazettelive.co.uk/sport/football/football-news/middlesbrough-player-ratings-vs-preston-35126649": 1,
      "https://www.theguardian.com/football/2027/jan/01/championship-roundup-millwall-wolves-middlesbrough-southampton-west-ham": 1,
      "https://www.independent.co.uk/sport/football/preston-middlesbrough-goals-result-championship-b3111144.html": 1,
-     "https://www.skysports.com/football/middlesbrough-vs-preston-north-end/report/7446249937764883232": 1
+     "https://www.skysports.com/football/middlesbrough-vs-preston-north-end/report/7446249937764883232": 1,
+     "https://www.thenorthernecho.co.uk/sport/26859922.kim-hellberg-thought-massive-boro-win-preston/?ref=rss": 1,
+     "https://www.gazettelive.co.uk/sport/football/football-news/its-massive-day-everyone-middlesbrough-35127418": 1
     },
     "quotes": [
      {
@@ -12443,6 +12469,30 @@
       "score": 2,
       "source": "Sky Sports",
       "url": "https://www.skysports.com/football/middlesbrough-vs-preston-north-end/report/7446249937764883232"
+     },
+     {
+      "name": "Kim Hellberg",
+      "role": "Boro manager",
+      "text": "We were disappointed after the Sheffield United game because we weren’t running the way we usually run in that game, we were a bit passive.",
+      "score": 5,
+      "source": "The Northern Echo",
+      "url": "https://www.thenorthernecho.co.uk/sport/26859922.kim-hellberg-thought-massive-boro-win-preston/?ref=rss"
+     },
+     {
+      "name": "Kim Hellberg",
+      "role": "Boro manager",
+      "text": "We were disappointed after the Sheffield United game because we weren’t running the way we usually run in that game, we were a bit passive.",
+      "score": 5,
+      "source": "Teesside Live",
+      "url": "https://www.gazettelive.co.uk/sport/football/football-news/its-massive-day-everyone-middlesbrough-35127418"
+     },
+     {
+      "name": "Kim Hellberg",
+      "role": "Boro manager",
+      "text": "The energy in the stadium and the quality of the players, I think it’s a massive day for everyone at the football club.",
+      "score": 2,
+      "source": "Teesside Live",
+      "url": "https://www.gazettelive.co.uk/sport/football/football-news/its-massive-day-everyone-middlesbrough-35127418"
      }
     ],
     "records": [
@@ -12591,7 +12641,7 @@
     ],
     "crowd": "31,739",
     "url": "https://www.skysports.com/football/middlesbrough-vs-preston-north-end/stats/7446249937764883232",
-    "at": 1798827845115,
+    "at": 1798829442171,
     "final": false
    }
   }
@@ -12637,7 +12687,7 @@
      "club": "U9cnm9DjKVk"
     },
     "tried": {
-     "efl": 1798827845115
+     "efl": 1798829442171
     }
    }
   },
@@ -13050,7 +13100,7 @@
    }
   ],
   "key": true,
-  "at": 1798827845115
+  "at": 1798829442171
  },
  "tv": {
   "list": [
@@ -13114,7 +13164,7 @@
    "auto": true,
    "status": "ok",
    "count": 24,
-   "lastOk": "2027-01-01T18:24:05.115Z",
+   "lastOk": "2027-01-01T18:50:42.171Z",
    "rating": 0.9,
    "change": 0,
    "judged": 0,
@@ -13129,7 +13179,7 @@
    "auto": true,
    "status": "ok",
    "count": 50,
-   "lastOk": "2027-01-01T18:24:05.115Z",
+   "lastOk": "2027-01-01T18:50:42.171Z",
    "rating": 0.8,
    "change": 0,
    "judged": 0,
@@ -13144,7 +13194,7 @@
    "auto": true,
    "status": "ok",
    "count": 20,
-   "lastOk": "2027-01-01T18:24:05.115Z",
+   "lastOk": "2027-01-01T18:50:42.171Z",
    "rating": 0.85,
    "change": 0,
    "judged": 0,
@@ -13159,7 +13209,7 @@
    "auto": true,
    "status": "ok",
    "count": 10,
-   "lastOk": "2027-01-01T18:24:05.115Z",
+   "lastOk": "2027-01-01T18:50:42.171Z",
    "rating": 0.5,
    "change": 0,
    "judged": 0,
@@ -13174,7 +13224,7 @@
    "auto": true,
    "status": "ok",
    "count": 194,
-   "lastOk": "2027-01-01T18:24:05.115Z",
+   "lastOk": "2027-01-01T18:50:42.171Z",
    "rating": 0.35,
    "change": 0,
    "judged": 0,
@@ -13189,7 +13239,7 @@
    "auto": true,
    "status": "ok",
    "count": 50,
-   "lastOk": "2027-01-01T18:24:05.115Z",
+   "lastOk": "2027-01-01T18:50:42.171Z",
    "rating": 0.6,
    "change": 0,
    "judged": 0,
@@ -13204,7 +13254,7 @@
    "auto": true,
    "status": "ok",
    "count": 100,
-   "lastOk": "2027-01-01T18:24:05.115Z",
+   "lastOk": "2027-01-01T18:50:42.171Z",
    "rating": 0.55,
    "change": 0,
    "judged": 0,
@@ -13219,7 +13269,7 @@
    "auto": true,
    "status": "ok",
    "count": 21,
-   "lastOk": "2027-01-01T18:24:05.115Z",
+   "lastOk": "2027-01-01T18:50:42.171Z",
    "rating": 0.9,
    "change": 0,
    "judged": 0,
@@ -13234,7 +13284,7 @@
    "auto": true,
    "status": "ok",
    "count": 10,
-   "lastOk": "2027-01-01T18:24:05.115Z",
+   "lastOk": "2027-01-01T18:50:42.171Z",
    "rating": 0.8,
    "change": 0,
    "judged": 0,
@@ -13249,7 +13299,7 @@
    "auto": true,
    "status": "ok",
    "count": 0,
-   "lastOk": "2027-01-01T18:24:05.115Z",
+   "lastOk": "2027-01-01T18:50:42.171Z",
    "rating": 0.75,
    "change": 0,
    "judged": 0,
@@ -13264,7 +13314,7 @@
    "auto": true,
    "status": "ok",
    "count": 25,
-   "lastOk": "2027-01-01T18:24:05.115Z",
+   "lastOk": "2027-01-01T18:50:42.171Z",
    "rating": 0.8,
    "change": 0,
    "judged": 0,
@@ -13279,7 +13329,7 @@
    "auto": true,
    "status": "ok",
    "count": 10,
-   "lastOk": "2027-01-01T18:24:05.115Z",
+   "lastOk": "2027-01-01T18:50:42.171Z",
    "rating": 0.45,
    "change": 0,
    "judged": 0,
@@ -13294,7 +13344,7 @@
    "auto": true,
    "status": "ok",
    "count": 10,
-   "lastOk": "2027-01-01T18:24:05.115Z",
+   "lastOk": "2027-01-01T18:50:42.171Z",
    "rating": 0.4,
    "change": 0,
    "judged": 0,
@@ -13309,7 +13359,7 @@
    "auto": true,
    "status": "ok",
    "count": 1,
-   "lastOk": "2027-01-01T18:24:05.115Z",
+   "lastOk": "2027-01-01T18:50:42.171Z",
    "rating": 0.65,
    "change": 0,
    "judged": 0,
@@ -13324,7 +13374,7 @@
    "auto": true,
    "status": "ok",
    "count": 10,
-   "lastOk": "2027-01-01T18:24:05.115Z",
+   "lastOk": "2027-01-01T18:50:42.171Z",
    "rating": 0.35,
    "change": 0,
    "judged": 0,
@@ -13402,7 +13452,7 @@
    "right": 0
   }
  ],
- "updated": "2027-01-01T18:24:05.115Z",
+ "updated": "2027-01-01T18:50:42.171Z",
  "rivalsFixed": true,
  "lessons": [
   {
@@ -13437,13 +13487,13 @@
   }
  ],
  "brief": {
-  "key": "v11|'He had nothing to do' - David Strelec's dad reveals truth behind Middlesbrough exit|David Strelec's dad pinpoints striker's Middlesbrough 'turning point' after transfer|Strelec departs Middlesbrough for Viktoria Plzen|David Strelec's first words as Middlesbrough transfer exit is officially confirmed|'Driving me mad!' - Bolton boss on Amario Cozier-Duberry's Middlesbrough loan success|The questions Boro emphatically answered in their biggest victory under Kim Hellberg|Boro dream goes on for lifelong fan Eric – thanks to kindness of football friends|Middlesbrough new signings January 2027: Full list of confirmed transfers in and out, plus net spend|Middlesbrough can solve £6.5m transfer issue by granting Cardiff City fans’ wish|Middlesbrough's bold January transfer plans revealed - three areas to be strengthened|Middlesbrough's January transfer window plan revealed with one crucial objective|Premier League strikers who may be available for loan as Middlesbrough seek Strelec replacement|Harriers extend Campbell loan and sign Saunders|How many fans Middlesbrough are set to bring to Sunderland confirmed|Drama & pain, hope & belief - time is now for Middlesbrough after year like no other|'Make or break' - Championship transfer window preview|Max Dowman update will alert Middlesbrough, Wolves & Stoke City|David Strelec plan revealed after Middlesbrough confirm January transfer agreement|Middlesbrough's January transfer priority and an added preference for a new signing|Middlesbrough star 'out to prove haters wrong' & relishing chance he didn't expect|Neto Borges reflects on massive Middlesbrough turnaround in 2026 and names one big motivation",
-  "at": "2027-01-01T18:10:53.978Z",
-  "overall": null,
+  "key": "v11|'He had nothing to do' - David Strelec's dad reveals truth behind Middlesbrough exit|David Strelec's dad pinpoints striker's Middlesbrough 'turning point' after transfer|Strelec departs Middlesbrough for Viktoria Plzen|David Strelec's first words as Middlesbrough transfer exit is officially confirmed|'Driving me mad!' - Bolton boss on Amario Cozier-Duberry's Middlesbrough loan success|'It's a massive day for everyone' - Middlesbrough boss Kim Hellberg's verdict after Preston win|The questions Boro emphatically answered in their biggest victory under Kim Hellberg|Boro dream goes on for lifelong fan Eric – thanks to kindness of football friends|Middlesbrough new signings January 2027: Full list of confirmed transfers in and out, plus net spend|Middlesbrough can solve £6.5m transfer issue by granting Cardiff City fans’ wish|Middlesbrough's bold January transfer plans revealed - three areas to be strengthened|Middlesbrough's January transfer window plan revealed with one crucial objective|Premier League strikers who may be available for loan as Middlesbrough seek Strelec replacement|Harriers extend Campbell loan and sign Saunders|How many fans Middlesbrough are set to bring to Sunderland confirmed|Drama & pain, hope & belief - time is now for Middlesbrough after year like no other|'Make or break' - Championship transfer window preview|Max Dowman update will alert Middlesbrough, Wolves & Stoke City|David Strelec plan revealed after Middlesbrough confirm January transfer agreement|Middlesbrough's January transfer priority and an added preference for a new signing|Middlesbrough star 'out to prove haters wrong' & relishing chance he didn't expect|Neto Borges reflects on massive Middlesbrough turnaround in 2026 and names one big motivation",
+  "at": "2027-01-01T18:50:54.983Z",
+  "overall": "David Strelec has officially left Middlesbrough to join Viktoria Plzen, while transfer plans for January continue to develop.",
   "points": [
    {
     "topic": "Transfers",
-    "text": "Striker David Strelec has left Middlesbrough to join Viktoria Plzen for an undisclosed fee.",
+    "text": "Striker David Strelec has left Middlesbrough to join Czech top flight side Viktoria Plzen for an undisclosed fee.",
     "from": [
      {
       "title": "Strelec departs Middlesbrough for Viktoria Plzen",
@@ -13454,7 +13504,7 @@
    },
    {
     "topic": "Transfers",
-    "text": "Layton Campbell has extended his loan spell with Kidderminster Harriers.",
+    "text": "Kidderminster Harriers have extended the loan of Middlesbrough striker Layton Campbell.",
     "from": [
      {
       "title": "Harriers extend Campbell loan and sign Saunders",
@@ -13465,11 +13515,22 @@
    },
    {
     "topic": "Transfers",
-    "text": "Amario Cozier-Duberry has enjoyed success during his loan spell.",
+    "text": "Bolton's manager has commented on the success of Amario Cozier-Duberry's loan spell.",
     "from": [
      {
       "title": "'Driving me mad!' - Bolton boss on Amario Cozier-Duberry's Middlesbrough loan success",
       "url": "https://www.gazettelive.co.uk/sport/football/football-news/driving-mad-bolton-boss-amario-35122608",
+      "source": "Teesside Live"
+     }
+    ]
+   },
+   {
+    "topic": "Manager",
+    "text": "Kim Hellberg has given his verdict following the win against Preston.",
+    "from": [
+     {
+      "title": "'It's a massive day for everyone' - Middlesbrough boss Kim Hellberg's verdict after Preston win",
+      "url": "https://www.gazettelive.co.uk/sport/football/football-news/its-massive-day-everyone-middlesbrough-35127418",
       "source": "Teesside Live"
      }
     ]
@@ -13486,6 +13547,6 @@
     ]
    }
   ],
-  "stories": 21
+  "stories": 22
  }
 }
