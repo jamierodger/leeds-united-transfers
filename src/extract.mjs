@@ -40,7 +40,7 @@ const CLUB = rx()`${whole(club.strict)}`, NOISE = /^watch .{0,90}\b(?:free|live 
 export const isNoise = item => NOISE.test(item.title);
 // leedsOnly, or clubOnly: every story in the feed is about the club. titled: a loose feed, so the headline itself has to name the club.
 const NOT_US = club.notUs ? new RegExp(club.notUs) : null, other = item => !!NOT_US && NOT_US.test(item.title) && !item.title.includes(club.us[0]); // another club with the same nickname
-export const aboutClub = (item, src) => !isNoise(item) && !other(item) && (src.clubOnly || src.leedsOnly || (src.topic || src.titled ? ABOUT.test(item.title) : src.strict ? CLUB.test(item.title) || CLUB.test(item.desc) : ABOUT.test(item.title) || ABOUT.test(item.desc) || item.tags.some(t => ABOUT.test(t))));
+export const aboutClub = (item, src) => !item.skip && !isNoise(item) && !other(item) && (src.clubOnly || src.leedsOnly || (src.topic || src.titled ? ABOUT.test(item.title) : src.strict ? CLUB.test(item.title) || CLUB.test(item.desc) : ABOUT.test(item.title) || ABOUT.test(item.desc) || item.tags.some(t => ABOUT.test(t))));
 const CALLED = rx()`\b${NICKWORD}\b|\b${BOSS}\b`;
 export const namesClub = item => ABOUT.test(item.title) || CALLED.test(item.title) || squad.players.some(p => has(norm(item.title), surname(p)));
 
@@ -113,7 +113,9 @@ export function subjects(item, known = []) {
 export const isTease = t => /\b(?:attacker|striker|forward|midfielder|defender|winger|goalkeeper|keeper|(?:left|right|full|centre)-back|player|star|ace|loanee|target|playmaker|sensation|youngster|teenager|wonderkid|starlet|signing|arrival|figure|man)\b/i.test(t);
 // For someone who is not ours, the text must tie them to us as a possible signing.
 const TIED = rx('i')`\b(?:${US}|${NICKWORD}|${BOSS}|${GROUND})\b.{0,90}\b(?:sign|target|interest|want|keen|talks|enquir|pursu|ey(?:e|ing)|link|bid|approach|contact|monitor|track|return|consider|list|offer|scout|radar|tabs|race|hunt|admir|look at|watch)|\b(?:sign|target|interest|link|move|talks|bid|join|return|scouts?|radar|race|hunt|sights)\w*\b.{0,70}\b(?:${US}|${NICKWORD}|${GROUND})\b`;
-export const wantedByUs = near => near.some(x => TIED.test(x));
+// "A move for Leeds striker Smith" is about our player going, not about anyone coming here.
+const OUR_MAN = rx('gi')`\b(?:${US}|${NICKWORD})(?:['’]s?)? (?:star|ace|striker|winger|midfielder|defender|goalkeeper|keeper|forward|attacker|playmaker|hitman|captain|hotshot|talisman|frontman|sensation|(?:left|right|full|centre)-back)s?\b(?! (?:targets?|search|hunt|links?|chase|move|pursuit|bid|swoop|deal|role|signing|race)\b)`;
+export const wantedByUs = near => near.some(x => TIED.test(x.replace(OUR_MAN, ' ')));
 // A club only counts when the words around it are about a move, not about a match.
 const PLAYED = /(?:\b(?:vs?|versus|against|fac(?:e|es|ed|ing)|beat(?:s|ing)?|play(?:s|ed|ing)?|host(?:s|ed|ing)?|take(?:s)? on|taking on|clash with|(?:trip|travel(?:s|ling)?|visit|journey|defeat|loss|lost) to|(?:win|victory) (?:over|at|against)|defeat (?:by|at)|draw (?:with|at)|(?:game|match|display|tie|fixture) (?:at|with|v))\.?)\s+(?:the\s+|\p{Lu}[\p{L}’']+\s+)?$/iu;
 // Where he used to be: "after four years at Wolfsburg", "signed from Udinese".

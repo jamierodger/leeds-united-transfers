@@ -89,10 +89,10 @@ function realTitle(html, url) {
 }
 export function parseArticle(html, url) {
   let title = (meta(html, 'og:title') || clean(tag(html, 'h1')) || clean(tag(html, 'title'))).replace(TITLE_END, '');
-  if (isUs(title.replace(/ F\.?C\.?$/, '')) || /^(?:news|home)?$/i.test(title)) title = realTitle(html, url);
+  const made = isUs(title.replace(/ F\.?C\.?$/, '')) || /^(?:news|home)$/i.test(title); if (made) title = realTitle(html, url); // one word, such as "Ticket", is no headline
   const date = new Date(meta(html, 'article:published_time') || html.match(/\\?"datePublished\\?"\s*:\s*\\?"([^"\\]+)/)?.[1] || printed(html) || NaN);
   const day = isNaN(date) && new URL(url).pathname.match(/\/(20\d\d)\/([a-z]{3})[a-z]*\/(\d\d)\//i); if (day) date.setTime(Date.parse(`${day[3]} ${day[2]} ${day[1]} 12:00 UTC`)); // the day is in the address
-  return { title, url, date, desc: meta(html, 'og:description') || meta(html, 'description'), body: '', tags: [] };
+  return { ...(made && !/\s/.test(title) && { skip: true }), title, url, date, desc: meta(html, 'og:description') || meta(html, 'description'), body: '', tags: [] };
 }
 export async function readSitemap(xml, f, seen, now, paths = '/en/news/[^/]+/?$') {
   if (!/<urlset[\s>]/i.test(xml)) throw new Error('Not a sitemap');
