@@ -1,5 +1,13 @@
 {
- "note": "None checked yet.",
- "checked": null,
- "players": {}
+ "note": "Official Instagram accounts, each checked by eye for Instagram’s blue tick on the date below. Players not listed here are looked up on Wikidata.",
+ "checked": "2027-01-01",
+ "players": {
+  "Ashley Phillips": "ashleyphillips",
+  "Will Lankshear": "will.lankshear",
+  "Riley McGree": "rileymcgree",
+  "Amario Cozier-Duberry": "cozierduberry",
+  "Jeremy Sarmiento": "jeremy7official",
+  "Leo Castledine": "leo.castledine",
+  "Sontje Hansen": "sontje.hansen"
+ }
 }

@@ -44,14 +44,16 @@ export async function updateVideos(state, results, { items = [], f = fetch, now 
     const mine = (l, r, own) => l.find(i => new Date(i.date) > new Date(r.date) && new Date(i.date) - new Date(r.date) < 6 * DAY && isHighlights(i.title, r.opponent, own) && (!own || /extended/i.test(i.title)));
     const up = tidy((await listed(config.club.channel.replace(/^UC/, 'UU'))).items || []);
     for (const s of ['sky', 'nbc']) if (config.sources[s]?.playlist && recent.some(r => !v.matches[ukDay(r.date)].ids[s])) { const l = tidy((await listed(config.sources[s].playlist).catch(() => ({}))).items || []).filter(i => i.ch === config.sources[s].channel); for (const r of recent) { const hit = mine(l, r); if (hit) v.matches[ukDay(r.date)].ids[s] ??= hit.id; } }
-    for (const r of recent) { const m = v.matches[ukDay(r.date)], hit = mine(up, r); if (hit) m.ids.club = hit.id; }
+    // A club that posts a short and a long version of each match has both, one from each pile.
+    const both = !!config.sources.ext, isLong = i => /extended/i.test(i.title), src = [...Object.keys(config.sources), ...(config.long.includes('them') ? ['them'] : [])].filter(s => s !== 'club' && s !== 'ext');
+    for (const r of recent) { const m = v.matches[ukDay(r.date)], hit = mine(both ? up.filter(i => !isLong(i)) : up, r), ext = both && mine(up.filter(isLong), r); if (hit) m.ids.club = hit.id; if (ext) m.ids.ext = ext.id; }
     v.club = up.slice(0, 30);
-    let n = 0; for (const r of recent) for (const s of ['sky', 'nbc', 'them']) {
-      const m = v.matches[ukDay(r.date)], age = now - new Date(r.date), last = m.tried[s]; if (m.ids[s] || s !== 'them' && !config.sources[s] || last && now - last < wait(age) || n >= 8) continue; n++; m.tried[s] = now;
+    let n = 0; for (const r of recent) for (const s of src) {
+      const m = v.matches[ukDay(r.date)], age = now - new Date(r.date), last = m.tried[s]; if (m.ids[s] || last && now - last < wait(age) || n >= 8) continue; n++; m.tried[s] = now;
       const ch = s !== 'them' ? config.sources[s].channel : (v.channels ??= {})[r.opponent] ??= await channelOf(r.opponent, f, ask).catch(() => null); if (!ch) continue;
-      if (age < 4 * DAY) { const hit = mine(await uploads(ch, new Date(r.date)).catch(e => (log(`  Videos: ${s} ${e.message}`), [])), r, s === 'them'); if (hit) m.ids[s] = hit.id; continue; } // search often leaves out new videos
+      if (age < 4 * DAY) { const got = await uploads(ch, new Date(r.date)).catch(e => (log(`  Videos: ${s} ${e.message}`), [])), hit = mine(config.sources[s]?.extended ? got.filter(isLong) : got, r, s === 'them'); if (hit) m.ids[s] = hit.id; continue; } // search often leaves out new videos
       const found = await ask('search', { part: 'snippet', type: 'video', channelId: ch, q: `${us.short} ${r.opponent} highlights`, publishedAfter: new Date(r.date).toISOString().replace(/\.\d+/, ''), publishedBefore: new Date(+new Date(r.date) + 6 * DAY).toISOString().replace(/\.\d+/, ''), maxResults: 10 });
-      const hit = found.find(i => i.snippet.channelId === ch && (s !== 'them' || /extended/i.test(i.snippet.title)) && isHighlights(i.snippet.title.replace(/&amp;/g, '&').replace(/&#39;/g, '’'), r.opponent, s === 'them')); if (hit) m.ids[s] = hit.id.videoId;
+      const hit = found.find(i => i.snippet.channelId === ch && (s !== 'them' && !config.sources[s]?.extended || /extended/i.test(i.snippet.title)) && isHighlights(i.snippet.title.replace(/&amp;/g, '&').replace(/&#39;/g, '’'), r.opponent, s === 'them')); if (hit) m.ids[s] = hit.id.videoId;
     }
     // Length, whether it may be shown in other apps, and whether it plays in the UK. Checked again each day, so anything taken down goes.
     const want = [...new Set([...Object.values(v.matches).flatMap(m => Object.values(m.ids).filter(i => ID.test(i))), ...v.club.map(i => i.id)])], stale = want.filter(i => !(now - v.info[i]?.at < 20 * HOUR));
@@ -64,7 +66,7 @@ export async function updateVideos(state, results, { items = [], f = fetch, now 
 export function videosView(state, results, config = CONFIG) {
   const v = state.videos; if (!v) return null;
   // Some clubs do not let their videos play in other apps. Those are kept apart, to link to.
-  const list = (m, kind, opponent, out = false) => config[kind].filter(s => m.ids[s] && (v.info[m.ids[s]]?.embed === false) === out && v.info[m.ids[s]]?.ok !== false && (kind !== 'long' || s === 'nbc' || (v.info[m.ids[s]] ? v.info[m.ids[s]].secs >= LONG : s === 'them'))).map(s => { const i = v.info[m.ids[s]]; return { id: m.ids[s], by: config.sources[s]?.name || opponent, ...(i?.secs && { secs: i.secs }), ...((i?.uk ?? config.sources[s]?.uk) === false && { uk: false }) }; });
+  const list = (m, kind, opponent, out = false) => config[kind].filter(s => m.ids[s] && (v.info[m.ids[s]]?.embed === false) === out && v.info[m.ids[s]]?.ok !== false && (kind !== 'long' || s === 'nbc' || (v.info[m.ids[s]] ? v.info[m.ids[s]].secs >= LONG : s === 'them' || config.sources[s]?.extended))).map(s => { const i = v.info[m.ids[s]]; return { id: m.ids[s], by: config.sources[s]?.name || opponent, ...(i?.secs && { secs: i.secs }), ...((i?.uk ?? config.sources[s]?.uk) === false && { uk: false }) }; });
   const matches = results.map(r => ({ r, m: r.us != null && v.matches[ukDay(r.date)] })).filter(x => x.m).map(({ r, m }) => { const short = list(m, 'short'); return { id: ukDay(r.date), date: r.date, opponent: r.opponent, home: r.home, us: r.us, them: r.them, comp: r.comp, short, ...(m.bbc || m.ids.bbc ? { bbc: m.bbc || m.ids.bbc } : {}), out: list(m, 'long', r.opponent, true).filter(x => x.uk !== false), long: list(m, 'long', r.opponent).filter(x => x.id !== short[0]?.id) }; });
   return { matches, club: v.club.filter(i => v.info[i.id]?.ok !== false && v.info[i.id]?.embed !== false && v.info[i.id]?.uk !== false).map(i => ({ ...i, secs: v.info[i.id]?.secs })).filter(i => !(i.secs < 61)).slice(0, 16) };
 }

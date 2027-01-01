@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Builds public/careers.json for Guess the player. Each line is typed from the player's Wikipedia page (CC BY-SA) and checked against its total.
 Line: name | born | position | country | senior caps | total league games on the page, or - if it gives none | years,club,games[,loan]; ...   (? = no figure given)
-Add new players at the end, so the daily order already played does not move. Then run: python3 tools/careers.py"""
+Add new players at the end, so the daily order already played does not move. Then run: python3 tools/careers.py (Leeds) or python3 tools/careers.py boro"""
 import json, re, sys, pathlib
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 RAW = """
@@ -52,13 +52,50 @@ Gordon Strachan|1957|Midfielder|Scotland|50|635|1974–1977,Dundee,69;1977–198
 David Batty|1968|Midfielder|England|42|438|1987–1993,Leeds United,211;1993–1996,Blackburn Rovers,54;1996–1998,Newcastle United,83;1998–2004,Leeds United,90
 Robbie Fowler|1975|Striker|England|26|459|1993–2001,Liverpool,236;2001–2003,Leeds United,30;2003–2006,Manchester City,80;2006–2007,Liverpool,30;2007–2008,Cardiff City,13;2008,Blackburn Rovers,3;2009–2010,North Queensland Fury,26;2010–2011,Perth Glory,28;2011–2012,Muangthong United,13
 """
+# Boro. "@Name" takes that player's line from the Leeds list above. The other names offered come from public/boro/games.json.
+BORO = """
+Gareth Southgate|1970|Defender|England|57|503|1988–1995,Crystal Palace,152;1995–2001,Aston Villa,191;2001–2006,Middlesbrough,160
+Fabrizio Ravanelli|1968|Striker|Italy|22|521|1986–1989,Perugia,90;1989,Avellino,7;1989–1990,Casertana,27;1990–1992,Reggiana,66;1992–1996,Juventus,111;1996–1997,Middlesbrough,35;1997–1999,Marseille,64;1999–2001,Lazio,27;2001–2003,Derby County,50;2003–2004,Dundee,5;2004–2005,Perugia,39
+Stewart Downing|1984|Winger|England|35|597|2001–2009,Middlesbrough,181;2003,Sunderland,7,l;2009–2011,Aston Villa,63;2011–2013,Liverpool,65;2013–2015,West Ham United,69;2015–2019,Middlesbrough,153;2019–2021,Blackburn Rovers,59
+Graeme Souness|1953|Midfielder|Scotland|54|545?|1970–1972,Tottenham Hotspur,0;1972,Montreal Olympique,10,l;1972–1978,Middlesbrough,201;1977,West Adelaide Hellas,6,l;1978–1984,Liverpool,247;1984–1986,Sampdoria,56;1986–1991,Rangers,50
+Britt Assombalonga|1992|Forward|DR Congo|10|-|2011–2013,Watford,4;2011–2012,Wealdstone,11,l;2012,Braintree Town,5,l;2012–2013,Southend United,43,l;2013–2014,Peterborough United,43;2014–2017,Nottingham Forest,65;2017–2021,Middlesbrough,152;2021–2023,Adana Demirspor,49;2023,Watford,11;2023–2024,Antalyaspor,22;2024–2025,Amedspor,18;2025–2026,Barnet,16;2026–,Harborough Town,18
+Juninho|1973|Attacking midfielder|Brazil|49|359|1993–1995,São Paulo,44;1995–1997,Middlesbrough,57;1997–2002,Atlético Madrid,55;1999–2000,Middlesbrough,28,l;2000–2001,Vasco da Gama,47,l;2002,Flamengo,0,l;2002–2004,Middlesbrough,35;2004–2005,Celtic,14;2005–2006,Palmeiras,63;2007,Flamengo,0;2007–2008,Sydney FC,14;2010,Ituano,2
+Bernie Slaven|1960|Forward|Republic of Ireland|7|467?|1981–1983,Greenock Morton,21;1983,Airdrieonians,2;1983,Queen of the South,2;1983–1985,Albion Rovers,42;1985–1993,Middlesbrough,307;1993–1994,Port Vale,33;1994–1995,Darlington,37;1997–1999,Billingham Synthonia,21
+Mark Schwarzer|1972|Goalkeeper|Australia|109|625|1990–1994,Marconi Stallions,58;1994–1995,Dynamo Dresden,2;1995–1996,Kaiserslautern,4;1996–1997,Bradford City,13;1997–2008,Middlesbrough,366;2008–2013,Fulham,172;2013–2015,Chelsea,4;2015–2016,Leicester City,6
+Albert Adomah|1987|Winger|Ghana|19|-|2006–2008,Harrow Borough,69;2008–2010,Barnet,112;2010–2013,Bristol City,131;2013–2016,Middlesbrough,130;2016–2019,Aston Villa,113;2019–2020,Nottingham Forest,24;2020,Cardiff City,9,l;2020–2024,Queens Park Rangers,121;2024–,Walsall,95
+@Mark Viduka
+Gary Pallister|1965|Defender|England|22|535|1982–1984,Billingham Town,?;1985–1989,Middlesbrough,156;1985,Darlington,7,l;1989–1998,Manchester United,317;1998–2001,Middlesbrough,55
+Massimo Maccarone|1979|Striker|Italy|2|682|1998–2000,AC Milan,0;1998,Modena,0,l;1998–1999,Prato,21,l;1999,Varese,3,l;1999–2000,Prato,28;2000–2002,Empoli,68;2002–2007,Middlesbrough,80;2004–2005,Parma,7,l;2005,Siena,17,l;2007–2010,Siena,113;2010–2011,Palermo,18;2011–2014,Sampdoria,38;2012–2014,Empoli,105,l;2014–2017,Empoli,99;2017–2018,Brisbane Roar,28;2018–2020,Carrarese,57
+Brian Clough|1935|Striker|England|2|274|1955–1961,Middlesbrough,213;1961–1964,Sunderland,61
+@Patrick Bamford
+Gaizka Mendieta|1974|Midfielder|Spain|40|395|1992,Castellón,16;1992–1994,Valencia B,34;1993–2001,Valencia,230;2001–2004,Lazio,20;2002–2003,Barcelona,33,l;2003–2004,Middlesbrough,31,l;2004–2008,Middlesbrough,31
+Tony Mowbray|1963|Defender|England|0|553|1982–1991,Middlesbrough,348;1991–1995,Celtic,77;1995–2000,Ipswich Town,128
+Paul Merson|1968|Forward|England|21|626|1985–1997,Arsenal,327;1987,Brentford,7,l;1997–1998,Middlesbrough,48;1998–2002,Aston Villa,117;2002–2003,Portsmouth,45;2003–2006,Walsall,77;2006,Tamworth,1;2012,Welshpool Town,1;2017–2018,Caerau,1;2019–2020,Hanworth Villa,2
+@Jonathan Woodgate
+Craig Hignett|1970|Midfielder|England|0|463?|1988–1992,Crewe Alexandra,121;1992,Stafford Rangers,14,l;1992–1998,Middlesbrough,155;1998,Aberdeen,13;1998–2000,Barnsley,66;2000–2003,Blackburn Rovers,53;2002,Coventry City,8,l;2003–2004,Leicester City,13;2004,Crewe Alexandra,15,l;2004,Leeds United,0;2004–2005,Darlington,19;2005–2006,Apollon Limassol,11;2006–2007,Spennymoor United,0;2007,Hartlepool United,2;2008–2009,Billingham Synthonia,2
+Yakubu|1982|Striker|Nigeria|58|424?|1998–1999,Julius Berger,?;1999–2003,Maccabi Haifa,49;1999–2000,Hapoel Kfar Saba,23,l;2003,Portsmouth,14,l;2003–2005,Portsmouth,67;2005–2007,Middlesbrough,73;2007–2011,Everton,82;2011,Leicester City,20,l;2011–2012,Blackburn Rovers,30;2012–2013,Guangzhou R&F,43;2014–2015,Al-Rayyan,10;2015,Reading,7;2015–2016,Kayserispor,12;2017,Coventry City,3
+@Brian Deane
+Paul Ince|1967|Midfielder|England|53|609|1986–1989,West Ham United,72;1989–1995,Manchester United,206;1995–1997,Inter Milan,54;1997–1999,Liverpool,65;1999–2002,Middlesbrough,93;2002–2006,Wolverhampton Wanderers,115;2006,Swindon Town,3;2007,Macclesfield Town,1
+Afonso Alves|1981|Striker|Brazil|8|227?|2001–2002,Atlético Mineiro,?;2002–2003,Örgryte,39;2004–2006,Malmö FF,55;2006–2008,Heerenveen,39;2008–2009,Middlesbrough,42;2009–2010,Al Sadd,13;2010,Al-Rayyan,7,l;2010–2012,Al-Rayyan,27;2012–2013,Al-Gharafa,4
+Ugo Ehiogu|1972|Defender|England|4|406|1989–1991,West Bromwich Albion,2;1991–2000,Aston Villa,237;2000–2007,Middlesbrough,126;2006–2007,Leeds United,6,l;2007–2008,Rangers,9;2008–2009,Sheffield United,26;2012,Wembley,0
+@Jimmy Floyd Hasselbaink
+Boudewijn Zenden|1976|Midfielder|Netherlands|54|410|1993–1998,PSV,112;1998–2001,Barcelona,64;2001–2004,Chelsea,43;2003–2004,Middlesbrough,31,l;2004–2005,Middlesbrough,36;2005–2007,Liverpool,23;2007–2009,Marseille,54;2009–2011,Sunderland,47
+Álvaro Negredo|1985|Striker|Spain|21|629|2003–2005,Rayo Vallecano B,40;2004–2005,Rayo Vallecano,12;2005–2007,Real Madrid B,65;2007–2009,Almería,70;2009,Real Madrid,0;2009–2013,Sevilla,139;2013–2015,Manchester City,32;2014–2015,Valencia,30,l;2015–2017,Valencia,25;2016–2017,Middlesbrough,36,l;2017–2018,Beşiktaş,35;2018–2020,Al-Nasr,36;2020–2024,Cádiz,97;2024,Valladolid,12
+@Danny Mills
+George Boateng|1975|Midfielder|Netherlands|4|499|1994–1995,Excelsior,9;1995–1997,Feyenoord,68;1997–1999,Coventry City,46;1999–2002,Aston Villa,103;2002–2008,Middlesbrough,182;2008–2010,Hull City,52;2010–2011,Skoda Xanthi,19;2011–2012,Nottingham Forest,5;2012–2013,T-Team,15
+"""
 # Other names offered as you type, so the list does not give the answer away. All played for Leeds.
 OTHERS = "Jack Charlton|Norman Hunter|Johnny Giles|Allan Clarke|Mick Jones|Eddie Gray|Paul Madeley|Terry Cooper|Gary Sprake|David Harvey|Gordon McQueen|Trevor Cherry|Tony Currie|Frank Worthington|Kenny Burns|Arthur Graham|John Sheridan|Ian Baird|John Lukic|Chris Whyte|Chris Fairclough|Mel Sterland|Steve Hodge|David Rocastle|Phil Masinga|Carlton Palmer|Tomas Brolin|Lee Sharpe|Lee Bowyer|Lucas Radebe|Gary Kelly|Alf-Inge Haaland|David Hopkin|Gunnar Halle|Alan Smith|Stephen McPhail|Michael Duberry|Darren Huckerby|Dominic Matteo|Seth Johnson|Paul Robinson|Nick Barmby|Roque Júnior|Jermaine Pennant|Scott Carson|Noel Whelan|Rob Hulse|David Healy|Robbie Blake|Shaun Derry|Neil Sullivan|Matthew Kilgallon|Jonny Howson|Bradley Johnson|Andros Townsend|Tom Lees|Sam Byram|Paddy Kenny|El Hadji Diouf|Luke Varney|Steve Morison|Lewis Cook|Alex Mowatt|Charlie Taylor|Mirco Antenucci|Souleymane Doukara|Billy Sharp|Chris Wood|Robert Green|Kyle Bartley|Liam Cooper|Stuart Dallas|Pablo Hernández|Ronaldo Vieira|Samuel Sáiz|Ezgjan Alioski|Kemar Roofe|Gaetano Berardi|Adam Forshaw|Jack Harrison|Jack Clarke|Tyler Roberts|Eddie Nketiah|Ben White|Hélder Costa|Illan Meslier|Rodrigo|Robin Koch|Diego Llorente|Pascal Struijk|Junior Firpo|Joe Gelhardt|Tyler Adams|Marc Roca|Luis Sinisterra|Rasmus Kristensen|Weston McKennie|Georginio Rutter|Charlie Cresswell|Archie Gray|Glen Kamara|Jaidon Anthony|Djed Spence|Manor Solomon".split('|')
-# Difficulty: the more prestigious the whole career, the easier. Out of 100: senior caps (45, full marks from 45 caps), league games for the biggest clubs (35), league games for Leeds (20).
+BOROS = sys.argv[1:] == ['boro']; US = 'Middlesbrough' if BOROS else 'Leeds United'
+if BOROS:
+    line = {l.split('|')[0]: l for l in RAW.strip().splitlines()}; RAW = '\n'.join(line[l[1:]] if l[0] == '@' else l for l in BORO.strip().splitlines())
+    names = {l.split('|')[0] for l in RAW.splitlines()}; OTHERS = [p[0] for p in json.loads((ROOT / 'public/boro/games.json').read_text())['players'] if p[0] not in names]
+# Difficulty: the more prestigious the whole career, the easier. Out of 100: senior caps (45, full marks from 45 caps), league games for the biggest clubs (35), league games for the club itself (20).
 BIG = {'Manchester United','Manchester City','Liverpool','Chelsea','Arsenal','Tottenham Hotspur','Newcastle United','Everton','Aston Villa','Celtic','Rangers','Real Madrid','Barcelona','Atlético Madrid','Juventus','Inter Milan','AC Milan','Roma','Marseille','Galatasaray','Benfica','Sporting CP','Leicester City'}
 def prestige(p):
-    big = sum(t[2] or 0 for t in p['t'] if t[1] in BIG); leeds = sum(t[2] or 0 for t in p['t'] if t[1] == 'Leeds United')
-    return round(45 * min(p["caps"], 45) / 45 + 35 * min(big, 250) / 250 + 20 * min(leeds, 250) / 250)
+    big = sum(t[2] or 0 for t in p['t'] if t[1] in BIG); leeds = sum(t[2] or 0 for t in p['t'] if t[1] == US)
+    c, b, u = (30, 20, 50) if BOROS else (45, 35, 20)  # Boro fans know the club's own players best, so games for Boro count for most.
+    return round(c * min(p["caps"], 45) / 45 + b * min(big, 250) / 250 + u * min(leeds, 250) / 250)
 out = []
 for line in RAW.strip().splitlines():
     n, b, pos, nat, caps, total, path = line.split('|'); t = []
@@ -68,11 +105,12 @@ for line in RAW.strip().splitlines():
     s = sum(x[2] or 0 for x in t)
     if total.isdigit() and int(total) != s: sys.exit(f'{n}: games add up to {s}, the page says {total}')
     if total.endswith('?'): print(f'{n}: adds up to {s}, the page says {total[:-1]}')
-    assert any(x[1] == 'Leeds United' and x[2] for x in t), n + ' has no league game for Leeds'
+    assert any(x[1] == US and x[2] for x in t), n + ' has no league game for ' + US
     p = {'n': n, 'pos': pos, 'nat': nat, 'caps': int(caps), 't': t}; p['pr'] = prestige(p); out.append(p)
 rank = sorted(out, key=lambda p: -p['pr'])
 for i, p in enumerate(rank): p['d'] = 1 + i * 4 // len(rank)
 for p in rank: print(p['pr'], p['d'], p['n'])
 for p in out: del p['pr']
 assert len({p['n'] for p in out}) == len(out) and not {p['n'] for p in out} & set(OTHERS)
-(ROOT / 'public/careers.json').write_text('{\n "note": "Made by tools/careers.py. Career records from Wikipedia, CC BY-SA. League games only.",\n "checked": "2026-12-31",\n "start": "2026-12-31",\n "others": ' + json.dumps(OTHERS, ensure_ascii=False) + ',\n "players": [\n' + ',\n'.join('  ' + json.dumps(p, ensure_ascii=False, separators=(',', ':')) for p in out) + '\n ]\n}\n', encoding='utf-8')
+DAY = '2027-01-01' if BOROS else '2026-12-31'
+(ROOT / ('public/boro/careers.json' if BOROS else 'public/careers.json')).write_text('{\n "note": "Made by tools/careers.py. Career records from Wikipedia, CC BY-SA. League games only.",\n "checked": "' + DAY + '",\n "start": "' + DAY + '",\n "others": ' + json.dumps(OTHERS, ensure_ascii=False) + ',\n "players": [\n' + ',\n'.join('  ' + json.dumps(p, ensure_ascii=False, separators=(',', ':')) for p in out) + '\n ]\n}\n', encoding='utf-8')

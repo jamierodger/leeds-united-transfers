@@ -64,3 +64,9 @@ test('screens: how the app looks is never shared between devices, and wide scree
   assert.match(html, /filter\(\(\[k\]\)=>SY\.includes\(k\)\)/); assert.ok(!/max-width:1500px/.test(html));
 });
 test('news: changing topic holds the page still', () => { assert.match(html, /steady\(\$\('newslist'\),news\)/); assert.match(html, /el\.style\.minHeight='';draw\(\)/); });
+test('videos: a club that posts a short and a long version has both, with the league’s own as a stand-in', async () => {
+  const cfg = JSON.parse(readFileSync(new URL('../config/boro/videos.json', import.meta.url), 'utf8')); cfg.found = {}; const C = cfg.club.channel, E = cfg.sources.efl.channel, r = [{ ...results[0], us: 1, them: 0 }]; // told as a Leeds match, because these tests run as Leeds
+  const t = tube([{ id: vid('long'), ch: C, t: 'PT12M33S', date: '2026-12-30T12:00:00Z', title: 'Extended Highlights | Leeds 1 Hull 0 | Matchday 24' }, { id: vid('brief'), ch: C, t: 'PT2M32S', date: '2026-12-29T23:00:00Z', title: 'Highlights | Leeds 1 Hull City 0 | Matchday 24' }, { id: vid('eflshort'), ch: E, t: 'PT2M', date: '2026-12-30T09:00:00Z', title: 'Leeds v Hull City highlights' }, { id: vid('efl'), ch: E, t: 'PT12M34S', date: '2026-12-30T08:00:00Z', title: 'THREE POINTS! | Leeds v Hull City Extended Highlights' }]);
+  const s = {}; await updateVideos(s, r, { f: t.f, now: at(20), key: 'k', config: cfg }); const m = videosView(s, r, cfg).matches[0]; assert.deepEqual(m.short.map(x => x.id), [vid('brief')]); assert.deepEqual(m.long.map(x => [x.id, x.by]), [[vid('long'), 'Middlesbrough'], [vid('efl'), 'EFL']]); assert.ok(!t.calls.some(c => /wikidata/.test(c[1])));
+  const h = {}; await updateVideos(h, r, { now: at(20), key: '', config: { ...cfg, found: { '2026-12-29': { club: vid('a'), ext: vid('b'), efl: vid('c') } } } }); const q = videosView(h, r, cfg).matches[0]; assert.deepEqual([q.short.length, q.long.length], [1, 2]);
+});

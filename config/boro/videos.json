@@ -1,11 +1,60 @@
 {
- "_help": "No videos for this club yet.",
+ "_help": "See config/videos.json. The club posts a short and a long version of each match, so 'ext' is the long one from the same channel. 'extended' means only videos that say so count. 'found' lists videos found by hand.",
  "club": {
   "name": "Middlesbrough",
-  "channel": ""
+  "channel": "UCdXWsJhkXzx5hFJGcxjy_5Q"
  },
- "sources": {},
- "short": [],
- "long": [],
- "found": {}
+ "sources": {
+  "club": {
+   "name": "Middlesbrough",
+   "channel": "UCdXWsJhkXzx5hFJGcxjy_5Q"
+  },
+  "ext": {
+   "name": "Middlesbrough",
+   "channel": "UCdXWsJhkXzx5hFJGcxjy_5Q",
+   "extended": true
+  },
+  "efl": {
+   "name": "EFL",
+   "channel": "UCCmo_NIuQR5eU4AvBa6sEQQ",
+   "extended": true
+  }
+ },
+ "short": [
+  "club"
+ ],
+ "long": [
+  "ext",
+  "efl"
+ ],
+ "found": {
+  "2027-01-01": {
+   "club": "U9cnm9DjKVk"
+  },
+  "2026-12-29": {
+   "club": "bF6_mIUF1QE",
+   "ext": "C07Mi93Dsbw",
+   "efl": "ZsNx84qCCCw"
+  },
+  "2026-12-26": {
+   "club": "ATti1b9sibU",
+   "ext": "-7Gs9x6xu54"
+  },
+  "2026-12-19": {
+   "club": "WQnRVqtnbII",
+   "ext": "CAfwittFl24",
+   "efl": "NlnQsjP5NbE"
+  },
+  "2026-12-12": {
+   "club": "riIIjKldNFw",
+   "ext": "qmqm-W6Dlz4"
+  },
+  "2026-12-08": {
+   "club": "iUM43jns2TI"
+  },
+  "2026-12-05": {
+   "ext": "RwH1CtUVhdg",
+   "efl": "5FgiT2_m4Rg"
+  }
+ }
 }

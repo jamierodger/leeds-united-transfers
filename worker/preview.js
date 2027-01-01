@@ -5,15 +5,17 @@ import { vote } from './votes.js';
 import { league } from './league.js';
 export { Votes } from './votes.js';
 export { League } from './league.js';
-// Boro is not in the live app yet, so its news comes from the branch where it is being built.
-const RAW = 'https://raw.githubusercontent.com/jamierodger/leeds-united-transfers/', NEWS = { '/data.json': RAW + 'main/public/data.json', '/boro/data.json': RAW + 'boro/public/boro/data.json' };
+const RAW = 'https://raw.githubusercontent.com/jamierodger/leeds-united-transfers/', NEWS = { '/data.json': RAW + 'main/public/data.json', '/boro/data.json': RAW + 'main/public/boro/data.json' };
 const off = () => Response.json({ error: 'Switched off in the test version' }, { status: 503, headers: { 'cache-control': 'no-store' } });
 export function preview(env, get = fetch) {
   const news = async at => {
     const r = await get(NEWS[at], { cf: { cacheTtl: 120, cacheEverything: true } }).catch(() => null);
     // Anything new that the live copy does not have yet comes from this version's own copy.
     const own = r?.ok && await env.ASSETS.fetch('https://assets.local' + at).then(x => x.json()).catch(() => ({}));
-    return r?.ok ? new Response(JSON.stringify({ ...own, ...await r.json() }), { headers: { 'content-type': 'application/json; charset=utf-8', 'cache-control': 'no-cache' } }) : env.ASSETS.fetch('https://assets.local' + at);
+    const live = r?.ok ? await r.json() : null;
+    if (live && own.videos?.matches?.some(m => m.short.length) && !live.videos?.matches?.some(m => m.short.length)) live.videos = own.videos;
+    if (live) for (const p of live.squad || []) p.ig ??= own.squad?.find(o => o.name === p.name)?.ig;
+    return live ? new Response(JSON.stringify({ ...own, ...live }), { headers: { 'content-type': 'application/json; charset=utf-8', 'cache-control': 'no-cache' } }) : env.ASSETS.fetch('https://assets.local' + at);
   };
   return { VOTES: env.VOTES, LEAGUE: env.LEAGUE, LEAGUE_LIMIT: env.LEAGUE_LIMIT, ASSETS: { fetch: r => { const at = new URL(r.url || r).pathname; return Object.hasOwn(NEWS, at) ? news(at) : env.ASSETS.fetch(r); } } };
 }

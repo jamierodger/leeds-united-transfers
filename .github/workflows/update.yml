@@ -31,7 +31,7 @@ jobs:
           ok=0
           for c in $CLUBS; do   # one club failing does not stop the other
             echo "== $c"
-            if [ "$c" = leeds ]; then node src/collect.mjs && ok=1; else YOUTUBE_KEY= CLUB="$c" node src/collect.mjs && ok=1; fi
+            if [ "$c" = leeds ]; then node src/collect.mjs && ok=1; else CLUB="$c" node src/collect.mjs && ok=1; fi
           done
           [ $ok = 1 ]
         env:
