@@ -58,3 +58,8 @@ test('last match: Boro facts never reach back past the missing seasons', () => {
   const out = JSON.parse(run(`import { reportView } from './src/report.mjs'; const g = (us, them) => JSON.stringify(reportView({ matchday: {} }, { id: 'x', date: '2027-01-01T15:00:00Z', comp: 'Championship', us, them, home: true }, { results: [{ date: '2027-01-01T15:00:00Z', opponent: 'Preston', home: true, us, them, comp: 'Championship' }] }).facts); console.log('[' + g(9, 0) + ',' + g(4, 0) + ']')`));
   assert.ok(!out[0].some(t => /since/.test(t)), out[0].join()); assert.match(out[1].join(), /Boro’s biggest home league win since|^$/);
 });
+test('last match page: its own tab for both clubs, with the vote on it and no scores for people hiding them', async () => {
+  const { readFileSync } = await import('node:fs'), html = readFileSync(new URL('../public/index.html', import.meta.url), 'utf8');
+  assert.match(html, /match:\['match','match','Next match'\],last:\['match','last','Last match'\]/); const at = html.indexOf('<section id="v-last"'), next = html.slice(html.indexOf('<section id="v-match"'), at), last = html.slice(at, html.indexOf('</section>', at));
+  assert.ok(!/id="motm"/.test(next) && /id="motm"/.test(last)); assert.ok(!/off:\[[^\]]*'last'/.test(html)); assert.ok(!/href="#match"><span>Man of the match/.test(html)); assert.match(html, /if\(shut\)\{set\('lteams',''\)/);
+});
