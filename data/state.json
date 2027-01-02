@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02T11:44:35.177Z",
+ "updated": "2027-01-02T11:45:40.121Z",
  "reports": [
   {
    "title": "Premier League transfer news: What every club plans to do in 2027 January window",
@@ -9167,6 +9167,18 @@
    "opinion": false,
    "players": [],
    "ai": 1
+  },
+  {
+   "title": "“Firm believer” - Sean Longstaff’s personal declaration in Leeds United victory vs Everton verdict and hope",
+   "url": "https://www.yorkshireeveningpost.co.uk/sport/football/leeds-united/leeds-united-sean-longstaff-9535967",
+   "source": "Yorkshire Evening Post",
+   "date": "2027-01-02T11:42:04.000Z",
+   "category": "Matches",
+   "unsure": true,
+   "origin": "Yorkshire Evening Post",
+   "kind": "report",
+   "opinion": false,
+   "players": []
   }
  ],
  "players": {
@@ -10298,9 +10310,9 @@
    "note": "No RSS feed, so new articles are found through its sitemap. Only this source can confirm a deal",
    "reliability": 1,
    "auto": true,
-   "status": "failed",
-   "error": "Articles could not be read (307, 1 new)",
-   "lastOk": "2027-01-02T06:10:17.453Z",
+   "status": "ok",
+   "count": 1,
+   "lastOk": "2027-01-02T11:45:40.121Z",
    "rating": 1,
    "change": 0,
    "judged": 0,
@@ -10315,7 +10327,7 @@
    "auto": true,
    "status": "ok",
    "count": 20,
-   "lastOk": "2027-01-02T11:44:35.177Z",
+   "lastOk": "2027-01-02T11:45:40.121Z",
    "rating": 0.85,
    "change": 0,
    "judged": 0,
@@ -10330,7 +10342,7 @@
    "auto": true,
    "status": "ok",
    "count": 15,
-   "lastOk": "2027-01-02T11:44:35.177Z",
+   "lastOk": "2027-01-02T11:45:40.121Z",
    "rating": 0.75,
    "change": 0,
    "judged": 0,
@@ -10345,7 +10357,7 @@
    "auto": true,
    "status": "ok",
    "count": 10,
-   "lastOk": "2027-01-02T11:44:35.177Z",
+   "lastOk": "2027-01-02T11:45:40.121Z",
    "rating": 0.5,
    "change": 0,
    "judged": 0,
@@ -10360,7 +10372,7 @@
    "auto": true,
    "status": "ok",
    "count": 84,
-   "lastOk": "2027-01-02T11:44:35.177Z",
+   "lastOk": "2027-01-02T11:45:40.121Z",
    "rating": 0.26,
    "change": -4,
    "judged": 0,
@@ -10378,7 +10390,7 @@
    "auto": true,
    "status": "ok",
    "count": 185,
-   "lastOk": "2027-01-02T11:44:35.177Z",
+   "lastOk": "2027-01-02T11:45:40.121Z",
    "rating": 0.35,
    "change": 0,
    "judged": 0,
@@ -10393,7 +10405,7 @@
    "auto": true,
    "status": "ok",
    "count": 24,
-   "lastOk": "2027-01-02T11:44:35.177Z",
+   "lastOk": "2027-01-02T11:45:40.121Z",
    "rating": 0.9,
    "change": 0,
    "judged": 0,
@@ -10407,8 +10419,8 @@
    "reliability": 0.88,
    "auto": true,
    "status": "ok",
-   "count": 11,
-   "lastOk": "2027-01-02T11:44:35.177Z",
+   "count": 12,
+   "lastOk": "2027-01-02T11:45:40.121Z",
    "rating": 0.88,
    "change": 0,
    "judged": 0,
@@ -10423,7 +10435,7 @@
    "auto": true,
    "status": "ok",
    "count": 20,
-   "lastOk": "2027-01-02T11:44:35.177Z",
+   "lastOk": "2027-01-02T11:45:40.121Z",
    "rating": 0.85,
    "change": 0,
    "judged": 0,
@@ -10438,7 +10450,7 @@
    "auto": true,
    "status": "ok",
    "count": 25,
-   "lastOk": "2027-01-02T11:44:35.177Z",
+   "lastOk": "2027-01-02T11:45:40.121Z",
    "rating": 0.6,
    "change": 0,
    "judged": 0,
@@ -10453,7 +10465,7 @@
    "auto": true,
    "status": "ok",
    "count": 100,
-   "lastOk": "2027-01-02T11:44:35.177Z",
+   "lastOk": "2027-01-02T11:45:40.121Z",
    "rating": 0.9,
    "change": 0,
    "judged": 0,
@@ -10468,7 +10480,7 @@
    "auto": true,
    "status": "ok",
    "count": 3,
-   "lastOk": "2027-01-02T11:44:35.177Z",
+   "lastOk": "2027-01-02T11:45:40.121Z",
    "rating": 0.85,
    "change": 0,
    "judged": 0,
@@ -10483,7 +10495,7 @@
    "auto": true,
    "status": "ok",
    "count": 24,
-   "lastOk": "2027-01-02T11:44:35.177Z",
+   "lastOk": "2027-01-02T11:45:40.121Z",
    "rating": 0.9,
    "change": 0,
    "judged": 0,
@@ -10498,7 +10510,7 @@
    "auto": true,
    "status": "ok",
    "count": 10,
-   "lastOk": "2027-01-02T11:44:35.177Z",
+   "lastOk": "2027-01-02T11:45:40.121Z",
    "rating": 0.7,
    "change": 0,
    "judged": 0,
@@ -10513,7 +10525,7 @@
    "auto": true,
    "status": "ok",
    "count": 10,
-   "lastOk": "2027-01-02T11:44:35.177Z",
+   "lastOk": "2027-01-02T11:45:40.121Z",
    "rating": 0.8,
    "change": 0,
    "judged": 0,
@@ -10528,7 +10540,7 @@
    "auto": true,
    "status": "ok",
    "count": 100,
-   "lastOk": "2027-01-02T11:44:35.177Z",
+   "lastOk": "2027-01-02T11:45:40.121Z",
    "rating": 0.55,
    "change": 0,
    "judged": 0,
@@ -10543,7 +10555,7 @@
    "auto": true,
    "status": "ok",
    "count": 50,
-   "lastOk": "2027-01-02T11:44:35.177Z",
+   "lastOk": "2027-01-02T11:45:40.121Z",
    "rating": 0.6,
    "change": 0,
    "judged": 0,
@@ -10558,7 +10570,7 @@
    "auto": true,
    "status": "ok",
    "count": 4,
-   "lastOk": "2027-01-02T11:44:35.177Z",
+   "lastOk": "2027-01-02T11:45:40.121Z",
    "rating": 0.75,
    "change": 0,
    "judged": 0,
@@ -12620,7 +12632,7 @@
     "tbc": false
    }
   ],
-  "fixturesAt": 1798890275177,
+  "fixturesAt": 1798890340121,
   "lastMatch": 1798840525894,
   "next": "2027-01-06T20:15:00.000ZManchester City",
   "squad": [
@@ -13798,7 +13810,8 @@
      "https://www.leeds-live.co.uk/sport/leeds-united/what-daniel-farke-david-moyes-35127774": 1,
      "https://www.leeds-live.co.uk/sport/leeds-united/dominic-calvert-lewin-sends-telling-35127758": 1,
      "https://www.yorkshireeveningpost.co.uk/sport/football/leeds-united/leeds-united-daniel-farke-everton-9535907": 0,
-     "https://www.yorkshireeveningpost.co.uk/sport/football/leeds-united/leeds-united-david-moyes-everton-9535937": 0
+     "https://www.yorkshireeveningpost.co.uk/sport/football/leeds-united/leeds-united-david-moyes-everton-9535937": 0,
+     "https://www.yorkshireeveningpost.co.uk/sport/football/leeds-united/leeds-united-sean-longstaff-9535967": 0
     },
     "quotes": [
      {
@@ -14828,7 +14841,7 @@
    "19": "down",
    "20": "down"
   },
-  "at": 1798890275177,
+  "at": 1798890340121,
   "fixtures": [
    {
     "week": 1,
@@ -17613,7 +17626,7 @@
     "date": "2027-01-03T16:30:00.000Z"
    }
   },
-  "oddsAt": 1798890275177,
+  "oddsAt": 1798890340121,
   "played": {
    "ARS_COV": "2026-08-21T19:00:00.000Z",
    "HUL_MUN": "2026-08-22T11:30:00.000Z",
@@ -19536,7 +19549,7 @@
     "r": "L"
    }
   ],
-  "at": 1798890275177
+  "at": 1798890340121
  },
  "rivalsFixed": true,
  "verdicts": [],
@@ -20551,11 +20564,12 @@
    "Hull": "UC8MRV5E-Bi5qWomGjOF0ZQg",
    "Everton": "UCtK4QAczAN2mt2ow_jlGinQ"
   },
-  "at": 1798890275177
+  "at": 1798890340121
  },
  "passed": {
   "https://www.leedsunited.com/en/news/kicking-off-2027-how-to-watch-leeds-united-vs-everton": 1798835820439,
   "https://www.leedsunited.com/en/news/bringing-2026-to-a-close-how-to-watch-hull-city-vs-leeds-united": 1798835820439,
-  "https://www.leedsunited.com/en/news/boxing-day-clash-how-to-watch-aston-villa-vs-leeds-united": 1798835820439
+  "https://www.leedsunited.com/en/news/boxing-day-clash-how-to-watch-aston-villa-vs-leeds-united": 1798835820439,
+  "https://www.leedsunited.com/en/news/hisense-player-of-the-match-everton": 1798890340121
  }
 }
