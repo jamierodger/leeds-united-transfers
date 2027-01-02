@@ -546,6 +546,16 @@
    "name": "Ekrem Konur",
    "match": "Konur",
    "reliability": 0.3
+  },
+  {
+   "name": "Sport (Spain)",
+   "match": "Diario Sport|\\b[Ss]port\\.es\\b|Spanish (?:outlet|newspaper|daily|paper) Sport\\b",
+   "reliability": 0.5
+  },
+  {
+   "name": "Tom Bogert",
+   "match": "Bogert",
+   "reliability": 0.75
   }
  ]
 }

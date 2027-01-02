@@ -1,5 +1,5 @@
 // Does the app read a story properly, or fall for the headline? The stories here are made up, but each copies a trick seen in real ones.
-import test from 'node:test'; import assert from 'node:assert/strict'; import { readFileSync } from 'node:fs';
+import test from 'node:test'; import assert from 'node:assert/strict'; import { readFileSync } from 'node:fs'; import { execFileSync } from 'node:child_process';
 import { sources, squad, setBook, norm, aboutClub as aboutLeeds, isTransferStory, setHonesty, reliability } from '../src/extract.mjs';
 import { credit, shutDown, leaving, isSpeaker } from '../src/claims.mjs';
 import { readStory } from '../src/read.mjs';
@@ -139,4 +139,34 @@ test('AI summary: a thin one gets a second try, and a fixture is not news', asyn
   assert.deepEqual(await run([two, ok(true, true), two, ok(true, true)], last('Gone')), [2, 4]); assert.deepEqual(await run([two, ok(true, true), two, ok(true, true)], last('Delta', 30)), [2, 4]);
   const S = [{ id: 1, title: 'Programmes on sale for Everton clash', source: 'Club', url: 'https://a.co/p' }, { id: 2, title: 'Alpha plan agreed', source: 'BBC', url: 'https://a.co/a' }, { id: 3, title: 'Bravo plan agreed', source: 'BBC', url: 'https://a.co/b' }];
   const b = parseBrief(JSON.stringify({ points: [{ topic: 'Other', text: 'Leeds will host Everton.', ids: [1] }, { topic: 'Club', text: 'The Alpha plan is agreed.', ids: [2] }, { topic: 'Club', text: 'The Bravo plan is agreed.', ids: [3] }] }), S, ['Everton']); assert.equal(b.points.length, 2); assert.match(b.dropped[0], /only the fixture/);
+});
+const topicAt = title => topicFor({ title, url: 'https://x.co/news/a', desc: '', body: '', tags: [] });
+test("the manager's own contract is about him, not a transfer, for both clubs", () => {
+  for (const t of ['Farke signs fresh three-year deal', 'Three coaches stay on as Farke deal finally confirmed', 'Farke pens new Elland Road contract with a message for fans']) assert.deepEqual([topicAt(t).topic, topicAt(t).sure], ['Manager and staff', true], t);
+  for (const t of ['Farke signs striker on loan', 'Okafor signs new Leeds contract']) assert.equal(topicAt(t).topic, 'Transfer talk', t);
+  const out = execFileSync(process.execPath, ['--input-type=module', '-e', `const { topicFor } = await import('./src/topics.mjs'), at = title => topicFor({ title, url: 'https://x.co/news/a', desc: '', body: '', tags: [] }).topic;
+    console.log(JSON.stringify(['Hellberg signs long-term Boro deal', 'Hellberg signs striker on loan', 'Ann Example Post Match Reaction | Hull', "Visiting boss's blunt verdict on defeat to Boro"].map(at)));`], { cwd: new URL('..', import.meta.url), env: { ...process.env, CLUB: 'boro' } });
+  assert.deepEqual(JSON.parse(out), ['Manager and staff', 'Transfer talk', 'Matches', 'Matches']);
+});
+test('scorelines, goal clips and words after a game are Matches, and a predicted XI is team news', () => {
+  for (const t of ['Leeds United 2 Hull City 0: Farke enjoys new contract in style', "Okafor doubles Leeds' lead with a header", 'Hull pull level before Okafor equalises for Leeds', 'Okafor on the team’s mentality after another win']) assert.deepEqual([topicAt(t).topic, topicAt(t).sure], ['Matches', true], t);
+  assert.equal(topicAt('Leeds predicted XI v Hull with a bold verdict on the wingers').topic, 'Injuries and team news');
+  assert.equal(topicAt('Leeds plan move for Hull winger after home defeat').topic, 'Transfer talk');
+});
+test('rumours and exploring options are transfer talk; loan form and best-ever signings are not', () => {
+  const is = title => isTransferStory({ title, url: 'https://x.co/news/a' });
+  for (const t of ['Leeds man laughs off Ajax rumours', 'Leeds defender exploring his options this winter']) assert.ok(is(t), t);
+  for (const t of ['Old boss on Okafor’s loan success at Leeds', 'Is Okafor their best ever signing?']) assert.ok(!is(t), t);
+  assert.ok(is('Leeds end loan spell early'));
+});
+test('a youngster out on loan is still ours, and a recall is not a move to the club he is at', async () => {
+  const go = async (deals, title) => { setBook(structuredClone(book)); const state = { players: {}, book, season: { deals } }, wiki = async n => /Bo Sample/.test(n) ? { id: (state.players['bo-sample'] ??= { name: n, club: 'Port Vale', parent: null }, 'bo-sample') } : null;
+    return (await readStory({ title, url: 'https://motleedsnews.com/transfers/bo-sample-port-vale-recall', desc: '', body: 'Leeds are set to recall Bo Sample from Port Vale. Bo Sample could leave on loan again.', tags: [], date: new Date('2027-01-01') }, mot, { state, wiki })).players.map(p => [p.id, p.dir, p.club]); };
+  const loan = until => [{ name: 'Bo Sample', type: 'loan-out', club: 'Port Vale', until }], title = 'Leeds youngster Bo Sample set for Port Vale loan recall';
+  assert.deepEqual(await go(loan('30 June 2027'), title), [['bo-sample', 'out', null]]);
+  assert.notEqual((await go(loan('30 June 2026'), title))[0]?.[1], 'out');
+});
+test('"told to stay" does not sell a move, so it is not marked as misleading', async () => {
+  const r = await read('Lukas Nmecha told to stay at Leeds amid Ajax links', 'lukas-nmecha-told-to-stay', 'Former striker Ted Bramley was speaking on a podcast about Lukas Nmecha. "I think Nmecha should be patient," Ted Bramley said. Ajax want Nmecha.');
+  assert.deepEqual([r.players[0].id, !!r.misleading], ['lukas-nmecha', false]);
 });

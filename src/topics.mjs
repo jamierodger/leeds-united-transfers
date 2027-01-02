@@ -1,7 +1,7 @@
 // Decides what a story is about. Clear signs are used first. Anything unclear goes to a small model that learns from
 // config/lessons.json (headlines marked by hand), from the owner's corrections, and from stories where the rules and the AI reader agreed.
 import { club, US, BOSS, GROUND, low, rx, lessonsOf } from './club.mjs';
-import { squad, clubNames, namesIn, inSquad, isTransferStory, namesClub, isRoundup } from './extract.mjs';
+import { squad, clubNames, namesIn, inSquad, isTransferStory, bossDeal, namesClub, isRoundup } from './extract.mjs';
 export const TOPICS = ['Transfer talk', 'Matches', 'Injuries and team news', 'Players', 'Manager and staff', 'Kits', 'Stadium', 'Ownership and money', 'Women and academy', 'Fans and community', 'Premier League', 'Other club news'];
 const plain = s => String(s || '').normalize('NFD').replace(/\p{M}/gu, '').toLowerCase().replace(/[’‘]/g, "'");
 const us = low(US), boss = low(BOSS), ground = low(GROUND), also = k => club.topics[k].map(w => '|' + w).join(''); // headlines are put in small letters first
@@ -19,7 +19,9 @@ const NEXT = [
   ['Manager and staff', rx()`\bex-${us} coach\b|\b${boss}\b.{0,40}\b(?:contract|future|sack(?:ed|ing)?|job|new deal|manager of the month|replacement)\b|\b(?:contract|future|sack\w*)\b.{0,30}\b${boss}\b|\bsporting director\b|\bnew coach\b|\bhead of recruitment\b|\bcoaching staff\b`]
 ];
 // Signs that leave no doubt it is about a match, whoever is named or speaking: ratings, reports, and what was said after the whistle.
-const CLEAR = /\bplayer ratings\b|\b(?:match|full-?time) report\b|\bpost-?match\b|\b[a-z]+ \d+,? (?:v |vs )?[a-z]+(?: [a-z]+)? \d+ ?[:–-]|\b\d ?[-–] ?\d (?:win|defeat|loss|draw|victory|rout|thrashing|battering|hammering)\b/;
+const CLEAR = /\bplayer ratings\b|\b(?:match|full-?time) report\b|\bpost[- ]?match\b|\bdoubles? (?:[a-z]+'? ){0,3}lead\b|\bpulls? one back\b|\bequali[sz]es\b|\bscores? against\b|\b(?:verdict|reaction|mentality)\b.{0,15}\b(?:on|after|to)\b (?:\S+ ){0,3}(?:win|defeat|loss|draw|victory)\b|\b[a-z]+ \d+,? (?:v |vs )?[a-z]+(?: [a-z]+)? \d+ ?[:–-]|\b\d ?[-–] ?\d (?:win|defeat|loss|draw|victory|rout|thrashing|battering|hammering)\b/;
+// "Leeds 3 Hull 1: ..." is always the report, and "predicted XI" is always team news, whatever else the headline mentions.
+const SCORELINE = /^[a-z'. ]+ \d+,? (?:v |vs )?[a-z'. ]+ \d+ ?[:–-]/, PREDICTED = /\bpredicted (?:[a-z]+ ){0,3}(?:xi|line-?ups?|team)\b/;
 const GENERIC = /^(?:premier league|every premier league|boxing day talking points|hits and misses|papers|transfer news live)\b|\b(?:10|ten) (?:talking points|things)\b|\bacross the (?:league|weekend)\b|\beach premier league club\b/;
 // Players and clubs are read as "a player" and "a club", so what it learns about one Hull match works for the next opponent too.
 const clubRe = new RegExp("\\b(?:" + clubNames.map(n => plain(n).replace(/[^a-z0-9' -]/g, '')).filter(n => n.length > 3).sort((a, b) => b.length - a.length).join('|') + ")\\b", 'g');
@@ -57,6 +59,9 @@ export function topicOf(item, { transfer = false, ours = true, using = model } =
   if (/\/women|womens?-|-u(?:18|21|23)s?-/.test(item.url || '') || WOMEN.test(plain(item.desc)) && !BOSSY.test(t) || [...squadless(item.title)].some(n => using.juniors.has(n))) return { topic: 'Women and academy', sure: true };
   const first = hit(ours ? SURE : SURE.filter(([k]) => k !== 'Kits')); if (first && !(transfer && first !== 'Women and academy')) return { topic: first, sure: true };
   if (transfer) return { topic: 'Transfer talk', sure: true };
+  if (SCORELINE.test(t)) return { topic: 'Matches', sure: true };
+  if (bossDeal(item)) return { topic: 'Manager and staff', sure: true };
+  if (ours && PREDICTED.test(t)) return { topic: 'Injuries and team news', sure: true };
   const next = hit(NEXT); clubRe.lastIndex = 0;
   if (GENERIC.test(t) || (!ours && next !== 'Injuries and team news' && (clubRe.test(t) || /\bpremier league\b|\b(?:efl|fa|carabao) cup\b|\bopta\b/.test(t)))) return { topic: 'Premier League', sure: GENERIC.test(t) }; if (next === 'Injuries and team news' && /\bfans\b|\bverdict\b/.test(t)) return { topic: 'Matches', sure: false }; if (CLEAR.test(t) && !/\bfans\b/.test(t) && (!next || next === 'Matches')) return { topic: 'Matches', sure: true }; if (next) return { topic: next, sure: next !== 'Matches' };
   const g = guess(using, item, t => (using.docs[t] || 0) >= 20 && t !== 'Women and academy');

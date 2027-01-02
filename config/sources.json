@@ -77,6 +77,8 @@
     {"name": "Sacha Tavolieri", "match": "Tavolieri", "reliability": 0.6},
     {"name": "RMC Sport", "match": "\\bRMC\\b", "reliability": 0.7},
     {"name": "Diario AS", "match": "\\bAS (?:report|claim|say|state)|(?:outlet|newspaper|daily|Diario) AS\\b", "reliability": 0.55},
+    {"name": "Sport (Spain)", "match": "Diario Sport|\\b[Ss]port\\.es\\b|Spanish (?:outlet|newspaper|daily|paper) Sport\\b", "reliability": 0.5},
+    {"name": "The Wednesday Word", "match": "The Wednesday Word|Joe Crann", "reliability": 0.6},
     {"name": "Mundo Deportivo", "match": "Mundo Deportivo", "reliability": 0.45},
     {"name": "Corriere dello Sport", "match": "Corriere dello Sport", "reliability": 0.55},
     {"name": "A Bola", "match": "\\bA Bola\\b", "reliability": 0.6},

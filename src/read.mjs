@@ -3,6 +3,7 @@ import { sentences, inSquad, bookEntry, subjects, clubFor, stage, doneDir, isTra
 import { credit, kindOf, shutDown, leaving, aboutCover, isSpeaker, noteFor } from './claims.mjs';
 import { topicFor } from './topics.mjs';
 import { BOSS, isUs, rx } from './club.mjs';
+import { loansOut } from './season.mjs';
 const BOSSY = rx('i')`${BOSS}`, ROLE = /\b(?:striker|winger|midfielder|defender|goalkeeper|forward|attacker|full-back|centre-back|left-back|right-back|playmaker)\b/i;
 // wiki(name) finds a footballer: { id }, null when there is none, undefined when it could not check.
 export async function readStory(it, s, { state, wiki, rivals = [], hint = null }) {
@@ -22,7 +23,9 @@ export async function readStory(it, s, { state, wiki, rivals = [], hint = null }
     if (!w && !inSquad(c.name) && isSpeaker(it, c.name, c.near)) continue;
     const id = w?.id || slug(c.name), info = state.players[id] ??= { name: c.name };
     const entry = bookEntry(info.name) || bookEntry(c.name), done = doneDir(it, c.name);
-    const own = entry ? entry.status !== 'left' : isUs(info.club) || isUs(info.parent);
+    // Youngsters out on loan are not in the squad list, and Wikipedia shows them at the other club. The season page knows they are ours.
+    const lent = loansOut(state, +new Date(it.date || Date.now())).find(d => [info.name, c.name].some(n => norm(n) === norm(d.name)));
+    const own = entry ? entry.status !== 'left' : isUs(info.club) || isUs(info.parent) || !!lent;
     if (official && !done) continue; // the club's own site reports finished deals, not links
     if (!own && !done && !wantedByUs([it.title, ...c.near])) continue;
     if (!done && isRoundup(it) && !moveProof(it, c.near)) continue;
@@ -36,7 +39,7 @@ export async function readStory(it, s, { state, wiki, rivals = [], hint = null }
       if (!leaving(it, c.near, info.name)) { about.push(id); continue; }
     }
     const from = credit(it, s, c.near), kind = done ? 'report' : kindOf(it, [...new Set([...c.near, ...wide])], from.origin, s), why = done ? null : shutDown(it, [...new Set([...c.near, ...wide])], dirIn ? 'in' : stay ? 'stay' : 'out');
-    const mention = clubFor(it, [...new Set([...c.near, ...wide])], { rivals, own, name: info.name }), club = own || done === 'out' ? mention : (info.club && !isUs(info.club) ? info.club : mention);
+    const mention = clubFor(it, [...new Set([...c.near, ...wide])], { rivals, own, name: info.name }), club = own && lent?.club === mention && /\brecall/i.test(it.title) ? null : own || done === 'out' ? mention : (info.club && !isUs(info.club) ? info.club : mention);
     if (!players.some(p => p.id === id)) players.push({ id, dir: done || (stay ? 'stay' : own ? 'out' : 'in'), club: stay ? entry.loanFrom : club, stage: why && !['Bid', 'Talks'].includes(st) ? 'Interest' : st, denied: !!why, ...(why && { why }), kind, from, ...(done && { done, loan: /\bloan\b/i.test(it.title) }) });
   }
   // If two players share a story, the club a signing comes from is not where ours is going.
@@ -50,4 +53,4 @@ export async function readStory(it, s, { state, wiki, rivals = [], hint = null }
   return { later, category: players.length || (about.length && isContract(it)) ? 'Transfer talk' : topic.topic, unsure: !players.length && !topic.sure, origin: from.origin, ...(from.vague && { vague: true }), kind, opinion: kind === 'opinion', ...(misleading && { misleading: true }), ...(note && { note }), ...(about.length && { about }), players };
 }
 const GOES = /\b(?:leave|leaving|exit|sell|sale|sold|(?:interest|offers?|bids?) from|speak to|talk to|free (?:to|transfer)|pre-?contract|wanted by|end of his (?:contract|deal))\b/i;
-const DENIES = /\b(?:no|not|den(?:y|ies|ied)|reject\w*|rubbish\w*|dismiss\w*|stay\w*|instead|miss(?:ed)? out|backfired|blow|snub\w*|ruled? out|learn outcome|only)\b|n['’]t\b/i, CHATTY = /\b(?:pundit|shares?|says?|said|claims?|warn\w*|reacts?|admission|tells?|urges?|believes?|thinks?|predict\w*|asks?)\b|: ['‘"“]/i;
+const DENIES = /\b(?:no|not|den(?:y|ies|ied)|reject\w*|rubbish\w*|dismiss\w*|stay\w*|instead|miss(?:ed)? out|backfired|blow|snub\w*|ruled? out|learn outcome|only)\b|n['’]t\b/i, CHATTY = /\b(?:pundit|shares?|says?|said|claims?|warn\w*|reacts?|admission|tells?|urges?|believes?|thinks?|predict\w*|asks?|told to stay)\b|: ['‘"“]/i;
