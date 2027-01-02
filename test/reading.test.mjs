@@ -183,5 +183,8 @@ test('a page taken down does not make the club site look broken, but a real refu
   const now = Date.parse('2027-01-02T12:00Z'), map = mod => `<urlset><url><loc>https://x.co/en/news/gone-page</loc><lastmod>${mod}</lastmod></url></urlset>`, go = (status, mod = '2027-01-01T12:00:00Z') => readSitemap(map(mod), async () => new Response('', { status }), new Set(), now);
   const a = await go(404); assert.deepEqual([a.length, a[0].skip, aboutLeeds(a[0], { leedsOnly: true })], [1, true, false]); // set aside by the collector, so it is not asked for again
   assert.deepEqual(await go(404, '2027-01-02T11:00:00Z'), []); // just listed: look again next time
+  assert.equal((await go(307))[0].skip, true); // redirects to nowhere
+  const many = '<urlset>' + ['a', 'b', 'c'].map(x => `<url><loc>https://x.co/en/news/${x}-page</loc><lastmod>2027-01-01T12:00:00Z</lastmod></url>`).join('') + '</urlset>';
+  await assert.rejects(readSitemap(many, async () => new Response('', { status: 307 }), new Set(), now), /307, 3 new/); // a refusal, not three dead pages
   await assert.rejects(go(403), /could not be read \(403, 1 new\)/);
 });
