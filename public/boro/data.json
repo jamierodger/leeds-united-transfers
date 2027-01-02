@@ -583,7 +583,7 @@
   }
  ],
  "moves": [],
- "updated": "2027-01-02T07:10:49.575Z",
+ "updated": "2027-01-02T08:10:32.212Z",
  "seeded": false,
  "players": [
   {
@@ -616,7 +616,7 @@
      "5 original sources, strongest: BBC Sport"
     ]
    },
-   "heat": 6.42,
+   "heat": 6.36,
    "trend": "hotter",
    "days": [
     0,
@@ -631,8 +631,8 @@
     1,
     0,
     3,
-    2,
-    2
+    3,
+    1
    ],
    "first": "2026-12-26T11:59:45.000Z",
    "last": "2027-01-01T11:18:10.000Z",
@@ -767,7 +767,7 @@
      "1 original source, strongest: Teesside Live"
     ]
    },
-   "heat": 0.8,
+   "heat": 0.79,
    "trend": "new",
    "days": [
     0,
@@ -831,7 +831,7 @@
      "The Hard Tackle reports no plan for this to happen"
     ]
    },
-   "heat": 0.46,
+   "heat": 0.45,
    "trend": "hotter",
    "days": [
     0,
@@ -923,7 +923,7 @@
      "2 original sources, strongest: TEAMtalk"
     ]
    },
-   "heat": 0.22,
+   "heat": 0.21,
    "trend": "colder",
    "days": [
     0,
@@ -999,8 +999,8 @@
     0,
     0,
     0,
-    0,
     1,
+    0,
     0,
     0,
     0,
@@ -1205,6 +1205,14 @@
   }
  ],
  "news": [
+  {
+   "title": "Preston boss Graham Alexander's honest verdict on defeat to 'formidable' Middlesbrough",
+   "url": "https://www.gazettelive.co.uk/sport/football/football-news/preston-boss-graham-alexanders-honest-35127588",
+   "source": "Teesside Live",
+   "origin": "Teesside Live",
+   "date": "2027-01-02T08:00:00.000Z",
+   "category": "Manager and staff"
+  },
   {
    "title": "'Cannot be blinded' - Kim Hellberg sends important transfer warning after big Middlesbrough win",
    "url": "https://www.gazettelive.co.uk/sport/football/transfer-news/cannot-blinded-kim-hellberg-sends-35127515",
@@ -2413,15 +2421,6 @@
    "origin": "The Northern Echo",
    "date": "2026-12-19T18:28:36.000Z",
    "category": "Injuries and team news"
-  },
-  {
-   "title": "What Kim Hellberg thought was 'magic' in Middlesbrough's win over Portsmouth",
-   "url": "https://www.thenorthernecho.co.uk/sport/26832728.kim-hellberg-praise-tommy-conways-boro-winner-portsmouth/?ref=rss",
-   "source": "The Northern Echo",
-   "origin": "The Northern Echo",
-   "date": "2026-12-19T18:10:14.000Z",
-   "category": "Matches",
-   "unsure": true
   }
  ],
  "sources": [
@@ -2434,7 +2433,7 @@
    "auto": true,
    "status": "ok",
    "count": 0,
-   "lastOk": "2027-01-02T07:10:49.575Z",
+   "lastOk": "2027-01-02T08:10:32.212Z",
    "rating": 1,
    "change": 0,
    "judged": 0,
@@ -2449,7 +2448,7 @@
    "auto": true,
    "status": "ok",
    "count": 200,
-   "lastOk": "2027-01-02T07:10:49.575Z",
+   "lastOk": "2027-01-02T08:10:32.212Z",
    "rating": 0.9,
    "change": 0,
    "judged": 0,
@@ -2464,7 +2463,7 @@
    "auto": true,
    "status": "ok",
    "count": 0,
-   "lastOk": "2027-01-02T07:10:49.575Z",
+   "lastOk": "2027-01-02T08:10:32.212Z",
    "rating": 0.85,
    "change": 0,
    "judged": 0,
@@ -2479,7 +2478,7 @@
    "auto": true,
    "status": "ok",
    "count": 25,
-   "lastOk": "2027-01-02T07:10:49.575Z",
+   "lastOk": "2027-01-02T08:10:32.212Z",
    "rating": 0.9,
    "change": 0,
    "judged": 0,
@@ -2494,7 +2493,7 @@
    "auto": true,
    "status": "ok",
    "count": 50,
-   "lastOk": "2027-01-02T07:10:49.575Z",
+   "lastOk": "2027-01-02T08:10:32.212Z",
    "rating": 0.8,
    "change": 0,
    "judged": 0,
@@ -2509,7 +2508,7 @@
    "auto": true,
    "status": "ok",
    "count": 20,
-   "lastOk": "2027-01-02T07:10:49.575Z",
+   "lastOk": "2027-01-02T08:10:32.212Z",
    "rating": 0.85,
    "change": 0,
    "judged": 0,
@@ -2524,7 +2523,7 @@
    "auto": true,
    "status": "ok",
    "count": 10,
-   "lastOk": "2027-01-02T07:10:49.575Z",
+   "lastOk": "2027-01-02T08:10:32.212Z",
    "rating": 0.5,
    "change": 0,
    "judged": 0,
@@ -2538,8 +2537,8 @@
    "reliability": 0.35,
    "auto": true,
    "status": "ok",
-   "count": 193,
-   "lastOk": "2027-01-02T07:10:49.575Z",
+   "count": 190,
+   "lastOk": "2027-01-02T08:10:32.212Z",
    "rating": 0.35,
    "change": 0,
    "judged": 0,
@@ -2554,7 +2553,7 @@
    "auto": true,
    "status": "ok",
    "count": 50,
-   "lastOk": "2027-01-02T07:10:49.575Z",
+   "lastOk": "2027-01-02T08:10:32.212Z",
    "rating": 0.6,
    "change": 0,
    "judged": 0,
@@ -2569,7 +2568,7 @@
    "auto": true,
    "status": "ok",
    "count": 100,
-   "lastOk": "2027-01-02T07:10:49.575Z",
+   "lastOk": "2027-01-02T08:10:32.212Z",
    "rating": 0.55,
    "change": 0,
    "judged": 0,
@@ -2584,7 +2583,7 @@
    "auto": true,
    "status": "ok",
    "count": 21,
-   "lastOk": "2027-01-02T07:10:49.575Z",
+   "lastOk": "2027-01-02T08:10:32.212Z",
    "rating": 0.9,
    "change": 0,
    "judged": 0,
@@ -2599,7 +2598,7 @@
    "auto": true,
    "status": "ok",
    "count": 10,
-   "lastOk": "2027-01-02T07:10:49.575Z",
+   "lastOk": "2027-01-02T08:10:32.212Z",
    "rating": 0.8,
    "change": 0,
    "judged": 0,
@@ -2614,7 +2613,7 @@
    "auto": true,
    "status": "ok",
    "count": 0,
-   "lastOk": "2027-01-02T07:10:49.575Z",
+   "lastOk": "2027-01-02T08:10:32.212Z",
    "rating": 0.75,
    "change": 0,
    "judged": 0,
@@ -2629,7 +2628,7 @@
    "auto": true,
    "status": "ok",
    "count": 30,
-   "lastOk": "2027-01-02T07:10:49.575Z",
+   "lastOk": "2027-01-02T08:10:32.212Z",
    "rating": 0.8,
    "change": 0,
    "judged": 0,
@@ -2644,7 +2643,7 @@
    "auto": true,
    "status": "ok",
    "count": 10,
-   "lastOk": "2027-01-02T07:10:49.575Z",
+   "lastOk": "2027-01-02T08:10:32.212Z",
    "rating": 0.45,
    "change": 0,
    "judged": 0,
@@ -2659,7 +2658,7 @@
    "auto": true,
    "status": "ok",
    "count": 10,
-   "lastOk": "2027-01-02T07:10:49.575Z",
+   "lastOk": "2027-01-02T08:10:32.212Z",
    "rating": 0.4,
    "change": 0,
    "judged": 0,
@@ -2674,7 +2673,7 @@
    "auto": true,
    "status": "ok",
    "count": 1,
-   "lastOk": "2027-01-02T07:10:49.575Z",
+   "lastOk": "2027-01-02T08:10:32.212Z",
    "rating": 0.65,
    "change": 0,
    "judged": 0,
@@ -2689,7 +2688,7 @@
    "auto": true,
    "status": "ok",
    "count": 10,
-   "lastOk": "2027-01-02T07:10:49.575Z",
+   "lastOk": "2027-01-02T08:10:32.212Z",
    "rating": 0.35,
    "change": 0,
    "judged": 0,
@@ -2704,7 +2703,7 @@
    "auto": true,
    "status": "ok",
    "count": 10,
-   "lastOk": "2027-01-02T07:10:49.575Z",
+   "lastOk": "2027-01-02T08:10:32.212Z",
    "rating": 0.3,
    "change": 0,
    "judged": 0,
@@ -2719,7 +2718,7 @@
    "auto": true,
    "status": "ok",
    "count": 10,
-   "lastOk": "2027-01-02T07:10:49.575Z",
+   "lastOk": "2027-01-02T08:10:32.212Z",
    "rating": 0.35,
    "change": 0,
    "judged": 0,
@@ -3071,7 +3070,7 @@
    "players": [],
    "from": []
   },
-  "checked": "2027-01-02T07:10:49.575Z",
+  "checked": "2027-01-02T08:10:32.212Z",
   "tvAt": "2027-01-02T07:10:49.575Z",
   "last": {
    "id": "2027-01-01-preston-north-end",
@@ -3440,8 +3439,15 @@
      },
      {
       "name": "Graham Alexander",
-      "role": "Preston North End",
-      "text": "It's disappointing because it's a big defeat after a massive victory just a few days ago.",
+      "role": "Preston North End manager",
+      "text": "I’m disappointed because obviously it's a big defeat following on from a massive victory for us three days ago.",
+      "source": "Teesside Live",
+      "url": "https://www.gazettelive.co.uk/sport/football/football-news/preston-boss-graham-alexanders-honest-35127588"
+     },
+     {
+      "name": "Graham Alexander",
+      "role": "Preston North End manager",
+      "text": "They've got the quality to score goals, which they have been doing all season.",
       "source": "Sky Sports",
       "url": "https://www.skysports.com/football/middlesbrough-vs-preston-north-end/report/7446249937764883232"
      },
@@ -4502,7 +4508,7 @@
     ]
    }
   ],
-  "at": "2027-01-02T07:10:49.575Z",
+  "at": "2027-01-02T08:10:32.212Z",
   "week": {
    "no": 26,
    "matches": [
@@ -4941,7 +4947,7 @@
     "wiki": "https://en.wikipedia.org/wiki/Sontje_Hansen"
    }
   ],
-  "at": "2027-01-02T07:10:49.575Z"
+  "at": "2027-01-02T08:10:32.212Z"
  },
  "window": {
   "name": "January 2027",
@@ -5314,12 +5320,12 @@
   ]
  },
  "brief": {
-  "at": "2027-01-02T07:10:57.098Z",
+  "at": "2027-01-02T08:10:41.532Z",
   "overall": null,
   "points": [
    {
     "topic": "Transfers",
-    "text": "Layton Campbell has extended his loan spell with Kidderminster Harriers.",
+    "text": "Layton Campbell has extended his loan at Kidderminster Harriers.",
     "from": [
      {
       "title": "Harriers extend Campbell loan and sign Saunders",
