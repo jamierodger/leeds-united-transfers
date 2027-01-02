@@ -88,7 +88,7 @@ The form in Settings needs no account. `worker/feedback.js` saves the message an
 ## Owner page
 Settings has an "Owner sign in" link at the bottom. It opens with the passphrase saved in Cloudflare as a secret called `OWNER_KEY`, and shows feedback, how many phones have alerts on, and any news sources that are failing. It can also turn on an alert for new feedback. The passphrase is checked in `worker/owner.js`, so nothing private is in the page itself. To sign out every device, change `OWNER_KEY`.
 
-Under "How stories are sorted", the green button agrees with a topic and the list changes it. Either way the story turns green, and leaves the list once a news check has run since. Both are kept as lessons, which count eight times as much as one the AI agreed with.
+Under "How stories are sorted", every story is orange until the owner taps Confirm. The list changes the topic but saves nothing by itself. A confirmed story turns green, and leaves the list once a news check has run since. Agreeing and changing are both kept as lessons, which count eight times as much as one the AI agreed with.
 
 ## Transfer window and track record
 
