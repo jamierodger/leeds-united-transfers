@@ -651,7 +651,7 @@
   }
  ],
  "moves": [],
- "updated": "2027-01-01T22:59:05.051Z",
+ "updated": "2027-01-02T00:10:14.560Z",
  "seeded": false,
  "players": [
   {
@@ -685,7 +685,7 @@
      "Repeated on 4 days over 11 days"
     ]
    },
-   "heat": 1.02,
+   "heat": 1.01,
    "trend": "hotter",
    "days": [
     0,
@@ -768,7 +768,7 @@
      "2 original sources, strongest: Sports Mole"
     ]
    },
-   "heat": 0.93,
+   "heat": 0.92,
    "trend": "steady",
    "days": [
     0,
@@ -840,7 +840,7 @@
      "Repeated on 5 days over 9 days"
     ]
    },
-   "heat": 0.66,
+   "heat": 0.65,
    "trend": "colder",
    "days": [
     0,
@@ -907,84 +907,6 @@
      "origin": "MOT Leeds News",
      "date": "2026-12-18T17:00:00.000Z",
      "kind": "opinion"
-    }
-   ]
-  },
-  {
-   "id": "conor-gallagher",
-   "name": "Conor Gallagher",
-   "done": null,
-   "dir": "in",
-   "no": null,
-   "clubs": [
-    "Tottenham Hotspur"
-   ],
-   "age": 26,
-   "nat": "English",
-   "pos": "midfielder",
-   "stats": {
-    "club": "Tottenham Hotspur",
-    "apps": 29,
-    "goals": 2
-   },
-   "wiki": "https://en.wikipedia.org/wiki/Conor_Gallagher",
-   "verified": true,
-   "stage": "Interest",
-   "firm": [
-    "Tottenham Hotspur"
-   ],
-   "cred": {
-    "score": 38,
-    "label": "Rumour",
-    "why": [
-     "2 original sources, strongest: TEAMtalk"
-    ]
-   },
-   "heat": 0.56,
-   "trend": "hotter",
-   "days": [
-    0,
-    0,
-    0,
-    0,
-    1,
-    0,
-    1,
-    0,
-    0,
-    0,
-    0,
-    1,
-    0,
-    0
-   ],
-   "first": "2026-12-23T14:03:22.000Z",
-   "last": "2026-12-30T11:36:05.000Z",
-   "reports": [
-    {
-     "title": "Tottenham transfer news: Spurs 'plan to accept' offers for out-of-favour player this January",
-     "url": "https://www.sportsmole.co.uk/football/spurs/transfer-talk/news/spurs-plan-to-accept-offers-for-midfield-outcast-in-january-window_612082.html",
-     "source": "Sports Mole",
-     "origin": "Sports Mole",
-     "date": "2026-12-30T11:36:05.000Z",
-     "note": "This is about Conor Gallagher"
-    },
-    {
-     "title": "View: Leeds have got greenlight to sign 163 PL app ace after transfer kitty reveal",
-     "url": "https://motleedsnews.com/transfers/how-leeds-united-have-got-greenlight-for-conor-gallagher-after-transfer-kitty-reveal",
-     "source": "MOT Leeds News",
-     "origin": "TEAMtalk",
-     "date": "2026-12-25T15:00:00.000Z",
-     "note": "This is about Conor Gallagher",
-     "kind": "opinion"
-    },
-    {
-     "title": "Leeds kept updated about 'priceless' midfielder with representatives on alert - report",
-     "url": "https://motleedsnews.com/transfers/conor-gallagher-representatives-on-alert-as-contact-made-with-leeds-united",
-     "source": "MOT Leeds News",
-     "origin": "TEAMtalk",
-     "date": "2026-12-23T14:03:22.000Z",
-     "note": "This is about Conor Gallagher"
     }
    ]
   },
@@ -1073,41 +995,45 @@
    ]
   },
   {
-   "id": "mo-missanga",
-   "name": "Mo Missanga",
+   "id": "conor-gallagher",
+   "name": "Conor Gallagher",
    "done": null,
    "dir": "in",
    "no": null,
    "clubs": [
-    "Oxford United"
+    "Tottenham Hotspur"
    ],
-   "age": null,
-   "nat": null,
-   "pos": null,
-   "stats": null,
-   "wiki": null,
-   "verified": false,
+   "age": 26,
+   "nat": "English",
+   "pos": "midfielder",
+   "stats": {
+    "club": "Tottenham Hotspur",
+    "apps": 29,
+    "goals": 2
+   },
+   "wiki": "https://en.wikipedia.org/wiki/Conor_Gallagher",
+   "verified": true,
    "stage": "Interest",
    "firm": [
-    "Oxford United"
+    "Tottenham Hotspur"
    ],
    "cred": {
-    "score": 35,
+    "score": 38,
     "label": "Rumour",
     "why": [
-     "1 original source, strongest: Daily Mail"
+     "2 original sources, strongest: TEAMtalk"
     ]
    },
-   "heat": 0.54,
-   "trend": "new",
+   "heat": 0.55,
+   "trend": "hotter",
    "days": [
     0,
     0,
     0,
     0,
+    1,
     0,
-    0,
-    0,
+    1,
     0,
     0,
     0,
@@ -1116,16 +1042,33 @@
     0,
     0
    ],
-   "first": "2026-12-30T17:00:00.000Z",
-   "last": "2026-12-30T17:00:00.000Z",
+   "first": "2026-12-23T14:03:22.000Z",
+   "last": "2026-12-30T11:36:05.000Z",
    "reports": [
     {
-     "title": "English club set price for 'very clinical' forward Leeds want - report",
-     "url": "https://motleedsnews.com/transfers/how-much-leeds-will-have-to-pay-for-mo-missanga-as-oxford-united-reject-bids",
+     "title": "Tottenham transfer news: Spurs 'plan to accept' offers for out-of-favour player this January",
+     "url": "https://www.sportsmole.co.uk/football/spurs/transfer-talk/news/spurs-plan-to-accept-offers-for-midfield-outcast-in-january-window_612082.html",
+     "source": "Sports Mole",
+     "origin": "Sports Mole",
+     "date": "2026-12-30T11:36:05.000Z",
+     "note": "This is about Conor Gallagher"
+    },
+    {
+     "title": "View: Leeds have got greenlight to sign 163 PL app ace after transfer kitty reveal",
+     "url": "https://motleedsnews.com/transfers/how-leeds-united-have-got-greenlight-for-conor-gallagher-after-transfer-kitty-reveal",
      "source": "MOT Leeds News",
-     "origin": "Daily Mail",
-     "date": "2026-12-30T17:00:00.000Z",
-     "note": "This is about Mo Missanga"
+     "origin": "TEAMtalk",
+     "date": "2026-12-25T15:00:00.000Z",
+     "note": "This is about Conor Gallagher",
+     "kind": "opinion"
+    },
+    {
+     "title": "Leeds kept updated about 'priceless' midfielder with representatives on alert - report",
+     "url": "https://motleedsnews.com/transfers/conor-gallagher-representatives-on-alert-as-contact-made-with-leeds-united",
+     "source": "MOT Leeds News",
+     "origin": "TEAMtalk",
+     "date": "2026-12-23T14:03:22.000Z",
+     "note": "This is about Conor Gallagher"
     }
    ]
   },
@@ -1199,6 +1142,63 @@
    ]
   },
   {
+   "id": "mo-missanga",
+   "name": "Mo Missanga",
+   "done": null,
+   "dir": "in",
+   "no": null,
+   "clubs": [
+    "Oxford United"
+   ],
+   "age": null,
+   "nat": null,
+   "pos": null,
+   "stats": null,
+   "wiki": null,
+   "verified": false,
+   "stage": "Interest",
+   "firm": [
+    "Oxford United"
+   ],
+   "cred": {
+    "score": 35,
+    "label": "Rumour",
+    "why": [
+     "1 original source, strongest: Daily Mail"
+    ]
+   },
+   "heat": 0.53,
+   "trend": "new",
+   "days": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0
+   ],
+   "first": "2026-12-30T17:00:00.000Z",
+   "last": "2026-12-30T17:00:00.000Z",
+   "reports": [
+    {
+     "title": "English club set price for 'very clinical' forward Leeds want - report",
+     "url": "https://motleedsnews.com/transfers/how-much-leeds-will-have-to-pay-for-mo-missanga-as-oxford-united-reject-bids",
+     "source": "MOT Leeds News",
+     "origin": "Daily Mail",
+     "date": "2026-12-30T17:00:00.000Z",
+     "note": "This is about Mo Missanga"
+    }
+   ]
+  },
+  {
    "id": "mateo-joseph",
    "name": "Mateo Joseph",
    "done": null,
@@ -1229,7 +1229,7 @@
      "Someone involved has denied or played it down"
     ]
    },
-   "heat": 0.48,
+   "heat": 0.47,
    "trend": "hotter",
    "days": [
     0,
@@ -1299,7 +1299,7 @@
      "2 original sources, strongest: Sports Mole"
     ]
    },
-   "heat": 0.45,
+   "heat": 0.44,
    "trend": "colder",
    "days": [
     0,
@@ -1368,7 +1368,7 @@
      "Only opinion or pundit talk, so scored low"
     ]
    },
-   "heat": 0.4,
+   "heat": 0.39,
    "trend": "colder",
    "days": [
     0,
@@ -1476,99 +1476,6 @@
    ]
   },
   {
-   "id": "lukas-nmecha",
-   "name": "Lukas Nmecha",
-   "done": null,
-   "dir": "out",
-   "no": 14,
-   "clubs": [
-    "FC Köln"
-   ],
-   "age": 28,
-   "nat": "German",
-   "pos": "forward",
-   "stats": {
-    "club": "Leeds United",
-    "apps": 31,
-    "goals": 6
-   },
-   "wiki": "https://en.wikipedia.org/wiki/Lukas_Nmecha",
-   "verified": true,
-   "stage": "Interest",
-   "firm": [
-    "FC Köln"
-   ],
-   "cred": {
-    "score": 54,
-    "label": "Credible",
-    "why": [
-     "2 original sources, strongest: Bild",
-     "Repeated on 4 days over 62 days"
-    ]
-   },
-   "heat": 0.23,
-   "trend": "quiet",
-   "days": [
-    0,
-    0,
-    0,
-    2,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0
-   ],
-   "first": "2026-10-21T12:00:00.000Z",
-   "last": "2026-12-22T12:30:00.000Z",
-   "reports": [
-    {
-     "title": "Leeds attacker wanted on loan ASAP in January - report",
-     "url": "https://motleedsnews.com/transfers/lukas-nmecha-wanted-as-soon-as-possible-as-january-exit-latest-revealed-at-leeds-united",
-     "source": "MOT Leeds News",
-     "origin": "Bild",
-     "date": "2026-12-22T12:30:00.000Z",
-     "note": "This is about Lukas Nmecha"
-    },
-    {
-     "title": "Player keen on leaving Leeds United – Whites renewal makes loan easier",
-     "url": "https://sportwitness.co.uk/player-keen-on-leaving-leeds-united-whites-renewal-gives-hope-to-club-for-january-deal/",
-     "source": "Sport Witness",
-     "origin": "Bild",
-     "date": "2026-12-22T11:37:12.000Z",
-     "note": "This is about Lukas Nmecha"
-    },
-    {
-     "title": "View: 52-app Leeds struggler deserves final chance despite possibility of ‘terrific’ replacement in Jan",
-     "url": "https://motleedsnews.com/transfers/lukas-nmecha-set-for-now-or-never-leeds-united-moment-amid-wilson-isidor-update",
-     "source": "MOT Leeds News",
-     "origin": "MOT Leeds News",
-     "date": "2026-12-18T12:00:00.000Z",
-     "kind": "opinion"
-    },
-    {
-     "title": "Bundesliga club determined over January signing as Leeds United player targeted",
-     "url": "https://sportwitness.co.uk/bundesliga-club-determined-over-january-signing-as-leeds-united-player-targeted/",
-     "source": "Sport Witness",
-     "origin": "Bild",
-     "date": "2026-12-16T11:06:04.000Z",
-     "note": "This is about Lukas Nmecha"
-    },
-    {
-     "title": "Lukas Nmecha has 'opportunities to leave' Elland Road in January",
-     "url": "https://www.sportsmole.co.uk/football/leeds-united/transfer-talk/news/january-switch-nmecha-has-opportunities-to-leave-leeds_607346.html",
-     "source": "Sports Mole",
-     "origin": "Bild",
-     "date": "2026-10-21T12:00:00.000Z"
-    }
-   ]
-  },
-  {
    "id": "ilia-gruev",
    "name": "Ilia Gruev",
    "done": null,
@@ -1629,6 +1536,99 @@
      "source": "Sky Sports",
      "origin": "Sky Sports",
      "date": "2026-12-22T13:51:00.000Z"
+    }
+   ]
+  },
+  {
+   "id": "lukas-nmecha",
+   "name": "Lukas Nmecha",
+   "done": null,
+   "dir": "out",
+   "no": 14,
+   "clubs": [
+    "FC Köln"
+   ],
+   "age": 28,
+   "nat": "German",
+   "pos": "forward",
+   "stats": {
+    "club": "Leeds United",
+    "apps": 31,
+    "goals": 6
+   },
+   "wiki": "https://en.wikipedia.org/wiki/Lukas_Nmecha",
+   "verified": true,
+   "stage": "Interest",
+   "firm": [
+    "FC Köln"
+   ],
+   "cred": {
+    "score": 54,
+    "label": "Credible",
+    "why": [
+     "2 original sources, strongest: Bild",
+     "Repeated on 4 days over 62 days"
+    ]
+   },
+   "heat": 0.22,
+   "trend": "quiet",
+   "days": [
+    0,
+    0,
+    0,
+    2,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "first": "2026-10-21T12:00:00.000Z",
+   "last": "2026-12-22T12:30:00.000Z",
+   "reports": [
+    {
+     "title": "Leeds attacker wanted on loan ASAP in January - report",
+     "url": "https://motleedsnews.com/transfers/lukas-nmecha-wanted-as-soon-as-possible-as-january-exit-latest-revealed-at-leeds-united",
+     "source": "MOT Leeds News",
+     "origin": "Bild",
+     "date": "2026-12-22T12:30:00.000Z",
+     "note": "This is about Lukas Nmecha"
+    },
+    {
+     "title": "Player keen on leaving Leeds United – Whites renewal makes loan easier",
+     "url": "https://sportwitness.co.uk/player-keen-on-leaving-leeds-united-whites-renewal-gives-hope-to-club-for-january-deal/",
+     "source": "Sport Witness",
+     "origin": "Bild",
+     "date": "2026-12-22T11:37:12.000Z",
+     "note": "This is about Lukas Nmecha"
+    },
+    {
+     "title": "View: 52-app Leeds struggler deserves final chance despite possibility of ‘terrific’ replacement in Jan",
+     "url": "https://motleedsnews.com/transfers/lukas-nmecha-set-for-now-or-never-leeds-united-moment-amid-wilson-isidor-update",
+     "source": "MOT Leeds News",
+     "origin": "MOT Leeds News",
+     "date": "2026-12-18T12:00:00.000Z",
+     "kind": "opinion"
+    },
+    {
+     "title": "Bundesliga club determined over January signing as Leeds United player targeted",
+     "url": "https://sportwitness.co.uk/bundesliga-club-determined-over-january-signing-as-leeds-united-player-targeted/",
+     "source": "Sport Witness",
+     "origin": "Bild",
+     "date": "2026-12-16T11:06:04.000Z",
+     "note": "This is about Lukas Nmecha"
+    },
+    {
+     "title": "Lukas Nmecha has 'opportunities to leave' Elland Road in January",
+     "url": "https://www.sportsmole.co.uk/football/leeds-united/transfer-talk/news/january-switch-nmecha-has-opportunities-to-leave-leeds_607346.html",
+     "source": "Sports Mole",
+     "origin": "Bild",
+     "date": "2026-10-21T12:00:00.000Z"
     }
    ]
   },
@@ -2392,6 +2392,22 @@
  ],
  "news": [
   {
+   "title": "Leeds United boss Daniel Farke delivers Dominic Calvert-Lewin assessment after exploits against Everton",
+   "url": "https://www.yorkshirepost.co.uk/sport/football/leeds-united-daniel-farke-dominic-calvert-lewin-everton-9535788",
+   "source": "Yorkshire Post",
+   "origin": "Yorkshire Post",
+   "date": "2027-01-01T23:19:44.000Z",
+   "category": "Matches"
+  },
+  {
+   "title": "Dominic Calvert-Lewin reveals how ‘death threats’ spurred on standout Leeds United showing vs Everton",
+   "url": "https://www.yorkshireeveningpost.co.uk/sport/football/leeds-united/leeds-united-dominic-calvert-lewin-everton-9535798",
+   "source": "Yorkshire Evening Post",
+   "origin": "Yorkshire Evening Post",
+   "date": "2027-01-01T23:06:09.000Z",
+   "category": "Players"
+  },
+  {
    "title": "Dominic Calvert-Lewin reveals him and his family received death threats from Everton fans after his move to Leeds in brutally honest live interview after scoring in win over former side",
    "url": "https://www.dailymail.com/sport/football/article-16406311/Dominic-Calvert-Lewin-reveals-received-death-threats-Everton-fans-Leeds-brutally-honest-live-interview-scoring-win-former-side.html?ns_mchannel=rss&ito=1490&ns_campaign=1490",
    "source": "Daily Mail",
@@ -2422,6 +2438,14 @@
    "origin": "BBC Sport",
    "date": "2027-01-01T22:39:12.000Z",
    "category": "Matches"
+  },
+  {
+   "title": "Calvert-Lewin: Scoring against Everton was about more than football",
+   "url": "https://www.skysports.com/football/news/11715/13629242/dominic-calvert-lewin-leeds-striker-says-goal-against-everton-was-about-more-than-football-after-death-threats",
+   "source": "Sky Sports",
+   "origin": "Sky Sports",
+   "date": "2027-01-01T22:17:00.000Z",
+   "category": "Fans and community"
   },
   {
    "title": "MOT View: 9/10 duo shine but 4/10 attacker gets lowest score - Leeds player ratings vs Everton",
@@ -3585,30 +3609,6 @@
    "category": "Matches"
   },
   {
-   "title": "Sky Sports pundit names 'big question mark' Leeds have in January amid 'Outstanding' verdict",
-   "url": "https://motleedsnews.com/match/lee-hendrie-names-big-question-mark-daniel-farke-now-has-amid-outstanding-leeds-united-verdict",
-   "source": "MOT Leeds News",
-   "origin": "MOT Leeds News",
-   "date": "2026-12-30T06:46:17.000Z",
-   "category": "Matches"
-  },
-  {
-   "title": "Trio exemplify impressive Leeds United trend during Hull romp that will only fuel European dreams",
-   "url": "https://www.leeds-live.co.uk/sport/leeds-united/trio-exemplify-impressive-leeds-united-35116651",
-   "source": "Leeds Live",
-   "origin": "Leeds Live",
-   "date": "2026-12-30T05:00:00.000Z",
-   "category": "Matches"
-  },
-  {
-   "title": "Tuesday's Premier League predictions including Everton vs. Man City, Tottenham vs. Brighton",
-   "url": "https://www.sportsmole.co.uk/football/man-city/premier-league-predictions/feature/will-man-city-close-gap-on-arsenal-tuesdays-premier-league-predictions_612011.html",
-   "source": "Sports Mole",
-   "origin": "Sports Mole",
-   "date": "2026-12-30T00:00:00.000Z",
-   "category": "Premier League"
-  },
-  {
    "title": "Leeds United 27-28 Home Kit Info Leaked",
    "url": "https://www.footyheadlines.com/1041303232/leeds-united-27-28-home-kit-info-leaked.html",
    "source": "Footy Headlines",
@@ -3643,7 +3643,7 @@
    "auto": true,
    "status": "ok",
    "count": 0,
-   "lastOk": "2027-01-01T22:59:05.051Z",
+   "lastOk": "2027-01-02T00:10:14.560Z",
    "rating": 1,
    "change": 0,
    "judged": 0,
@@ -3658,7 +3658,7 @@
    "auto": true,
    "status": "ok",
    "count": 20,
-   "lastOk": "2027-01-01T22:59:05.051Z",
+   "lastOk": "2027-01-02T00:10:14.560Z",
    "rating": 0.85,
    "change": 0,
    "judged": 0,
@@ -3673,7 +3673,7 @@
    "auto": true,
    "status": "ok",
    "count": 15,
-   "lastOk": "2027-01-01T22:59:05.051Z",
+   "lastOk": "2027-01-02T00:10:14.560Z",
    "rating": 0.75,
    "change": 0,
    "judged": 0,
@@ -3688,7 +3688,7 @@
    "auto": true,
    "status": "ok",
    "count": 10,
-   "lastOk": "2027-01-01T22:59:05.051Z",
+   "lastOk": "2027-01-02T00:10:14.560Z",
    "rating": 0.5,
    "change": 0,
    "judged": 0,
@@ -3703,7 +3703,7 @@
    "auto": true,
    "status": "ok",
    "count": 85,
-   "lastOk": "2027-01-01T22:59:05.051Z",
+   "lastOk": "2027-01-02T00:10:14.560Z",
    "rating": 0.2571428571428571,
    "change": -4,
    "judged": 0,
@@ -3720,8 +3720,8 @@
    "reliability": 0.35,
    "auto": true,
    "status": "ok",
-   "count": 200,
-   "lastOk": "2027-01-01T22:59:05.051Z",
+   "count": 198,
+   "lastOk": "2027-01-02T00:10:14.560Z",
    "rating": 0.35,
    "change": 0,
    "judged": 0,
@@ -3736,7 +3736,7 @@
    "auto": true,
    "status": "ok",
    "count": 23,
-   "lastOk": "2027-01-01T22:59:05.051Z",
+   "lastOk": "2027-01-02T00:10:14.560Z",
    "rating": 0.9,
    "change": 0,
    "judged": 0,
@@ -3750,8 +3750,8 @@
    "reliability": 0.88,
    "auto": true,
    "status": "ok",
-   "count": 7,
-   "lastOk": "2027-01-01T22:59:05.051Z",
+   "count": 8,
+   "lastOk": "2027-01-02T00:10:14.560Z",
    "rating": 0.88,
    "change": 0,
    "judged": 0,
@@ -3766,7 +3766,7 @@
    "auto": true,
    "status": "ok",
    "count": 20,
-   "lastOk": "2027-01-01T22:59:05.051Z",
+   "lastOk": "2027-01-02T00:10:14.560Z",
    "rating": 0.85,
    "change": 0,
    "judged": 0,
@@ -3781,7 +3781,7 @@
    "auto": true,
    "status": "ok",
    "count": 25,
-   "lastOk": "2027-01-01T22:59:05.051Z",
+   "lastOk": "2027-01-02T00:10:14.560Z",
    "rating": 0.6,
    "change": 0,
    "judged": 0,
@@ -3796,7 +3796,7 @@
    "auto": true,
    "status": "ok",
    "count": 100,
-   "lastOk": "2027-01-01T22:59:05.051Z",
+   "lastOk": "2027-01-02T00:10:14.560Z",
    "rating": 0.9,
    "change": 0,
    "judged": 0,
@@ -3810,8 +3810,8 @@
    "reliability": 0.85,
    "auto": true,
    "status": "ok",
-   "count": 2,
-   "lastOk": "2027-01-01T22:59:05.051Z",
+   "count": 3,
+   "lastOk": "2027-01-02T00:10:14.560Z",
    "rating": 0.85,
    "change": 0,
    "judged": 0,
@@ -3826,7 +3826,7 @@
    "auto": true,
    "status": "ok",
    "count": 24,
-   "lastOk": "2027-01-01T22:59:05.051Z",
+   "lastOk": "2027-01-02T00:10:14.560Z",
    "rating": 0.9,
    "change": 0,
    "judged": 0,
@@ -3841,7 +3841,7 @@
    "auto": true,
    "status": "ok",
    "count": 10,
-   "lastOk": "2027-01-01T22:59:05.051Z",
+   "lastOk": "2027-01-02T00:10:14.560Z",
    "rating": 0.7,
    "change": 0,
    "judged": 0,
@@ -3856,7 +3856,7 @@
    "auto": true,
    "status": "ok",
    "count": 10,
-   "lastOk": "2027-01-01T22:59:05.051Z",
+   "lastOk": "2027-01-02T00:10:14.560Z",
    "rating": 0.8,
    "change": 0,
    "judged": 0,
@@ -3871,7 +3871,7 @@
    "auto": true,
    "status": "ok",
    "count": 100,
-   "lastOk": "2027-01-01T22:59:05.051Z",
+   "lastOk": "2027-01-02T00:10:14.560Z",
    "rating": 0.55,
    "change": 0,
    "judged": 0,
@@ -3886,7 +3886,7 @@
    "auto": true,
    "status": "ok",
    "count": 50,
-   "lastOk": "2027-01-01T22:59:05.051Z",
+   "lastOk": "2027-01-02T00:10:14.560Z",
    "rating": 0.6,
    "change": 0,
    "judged": 0,
@@ -3901,7 +3901,7 @@
    "auto": true,
    "status": "ok",
    "count": 4,
-   "lastOk": "2027-01-01T22:59:05.051Z",
+   "lastOk": "2027-01-02T00:10:14.560Z",
    "rating": 0.75,
    "change": 0,
    "judged": 0,
@@ -4256,7 +4256,7 @@
     }
    ]
   },
-  "checked": "2027-01-01T22:59:05.051Z",
+  "checked": "2027-01-02T00:10:14.560Z",
   "tvAt": "2027-01-01T18:10:16.619Z",
   "officials": {
    "referee": "Paul Tierney",
@@ -4613,10 +4613,23 @@
     ],
     "quotes": [
      {
+      "name": "Dominic Calvert-Lewin",
+      "role": "Leeds",
+      "text": "When I left, it was difficult because my wife put out a post on Instagram supporting me - and she received a lot of backlash for that.",
+      "source": "Sky Sports",
+      "url": "https://www.skysports.com/football/news/11715/13629242/dominic-calvert-lewin-leeds-striker-says-goal-against-everton-was-about-more-than-football-after-death-threats"
+     },
+     {
       "name": "Jamie Redknapp",
       "text": "The Everton fans who have spent their money to go there will be so disappointed. You can see there's frustration there.",
       "source": "Sky Sports",
       "url": "https://www.skysports.com/football/leeds-united-vs-everton/report/4698429843558961232"
+     },
+     {
+      "name": "Jamie Redknapp",
+      "text": "That's unacceptable [the abuse his family received]. You can't have that.",
+      "source": "Sky Sports",
+      "url": "https://www.skysports.com/football/news/11715/13629242/dominic-calvert-lewin-leeds-striker-says-goal-against-everton-was-about-more-than-football-after-death-threats"
      }
     ],
     "records": []
@@ -5535,7 +5548,7 @@
     ]
    }
   ],
-  "at": "2027-01-01T22:59:05.051Z",
+  "at": "2027-01-02T00:10:14.560Z",
   "week": {
    "no": 19,
    "matches": [
@@ -6155,7 +6168,7 @@
     "until": "8 January 2027"
    }
   ],
-  "at": "2027-01-01T22:59:05.051Z"
+  "at": "2027-01-02T00:10:14.560Z"
  },
  "window": {
   "name": "January 2027",
@@ -6328,6 +6341,11 @@
       "id": "pllvH1hVEmI",
       "by": "Sky Sports",
       "secs": 180
+     },
+     {
+      "id": "iOyIJmzV5JA",
+      "by": "Leeds United",
+      "secs": 120
      }
     ],
     "bbc": "https://www.bbc.co.uk/sport/football/videos/cm9wwk4nnle5o",
@@ -6466,6 +6484,20 @@
   ],
   "club": [
    {
+    "id": "iOyIJmzV5JA",
+    "title": "Leeds United 3-1 Everton | Premier League highlights | Calvert-Lewin scores against former club",
+    "date": "2027-01-02T00:00:06Z",
+    "ch": "UCyQcJHDN4uYfPa1DHzKVSnw",
+    "secs": 120
+   },
+   {
+    "id": "NbiwlgqkIKk",
+    "title": "“It was nice to see one hit the back of the net!” | Sean Longstaff | Leeds United 3-1 Everton",
+    "date": "2027-01-02T00:00:03Z",
+    "ch": "UCyQcJHDN4uYfPa1DHzKVSnw",
+    "secs": 327
+   },
+   {
     "id": "3Ls4CBHPDP0",
     "title": "“I’m delighted - really good goals” | Daniel Farke reaction | Leeds United 3-1 Everton",
     "date": "2027-01-01T22:43:26Z",
@@ -6562,27 +6594,29 @@
     "date": "2026-12-26T12:29:22Z",
     "ch": "UCyQcJHDN4uYfPa1DHzKVSnw",
     "secs": 1870
-   },
-   {
-    "id": "3wt4F7ZiV9o",
-    "title": "Daniel Farke pre-match press conference | Aston Villa v Leeds United | Premier League",
-    "date": "2026-12-23T13:54:38Z",
-    "ch": "UCyQcJHDN4uYfPa1DHzKVSnw",
-    "secs": 1470
-   },
-   {
-    "id": "aQCK_R9-Xso",
-    "title": "The Official Leeds United Podcast: Christmas Special!",
-    "date": "2026-12-23T09:49:36Z",
-    "ch": "UCyQcJHDN4uYfPa1DHzKVSnw",
-    "secs": 1372
    }
   ]
  },
  "brief": {
-  "at": "2027-01-01T22:59:23.334Z",
+  "at": "2027-01-02T00:10:28.393Z",
   "overall": null,
   "points": [
+   {
+    "topic": "Manager",
+    "text": "Daniel Farke has signed a contract extension that will keep him at Elland Road until the summer of 2029.",
+    "from": [
+     {
+      "title": "Sam Matterface delivers reminder to Leeds fans in honest verdict on Daniel Farke's new contract",
+      "url": "https://motleedsnews.com/next-manager/sam-matterface-delivers-reminder-to-leeds-fans-in-honest-verdict-on-daniel-farkes-new-contract",
+      "source": "MOT Leeds News"
+     },
+     {
+      "title": "Henry Winter shares two-word reaction to Daniel Farke contract news at Leeds",
+      "url": "https://motleedsnews.com/match/henry-winter-shares-two-word-reaction-to-daniel-farke-contract-news-at-leeds",
+      "source": "MOT Leeds News"
+     }
+    ]
+   },
    {
     "topic": "Transfers",
     "text": "Harry Gray is reportedly set to be recalled from his loan spell at Sheffield Wednesday.",
@@ -6602,22 +6636,6 @@
       "title": "Reuben Lopata-White extends Altrincham loan",
       "url": "https://www.leedsunited.com/en/news/reuben-lopata-white-extends-altrincham-loan",
       "source": "Leeds United (official)"
-     }
-    ]
-   },
-   {
-    "topic": "Manager",
-    "text": "Daniel Farke has committed to a two-year contract extension, keeping him at the club until the summer of 2029.",
-    "from": [
-     {
-      "title": "Sam Matterface delivers reminder to Leeds fans in honest verdict on Daniel Farke's new contract",
-      "url": "https://motleedsnews.com/next-manager/sam-matterface-delivers-reminder-to-leeds-fans-in-honest-verdict-on-daniel-farkes-new-contract",
-      "source": "MOT Leeds News"
-     },
-     {
-      "title": "Henry Winter shares two-word reaction to Daniel Farke contract news at Leeds",
-      "url": "https://motleedsnews.com/match/henry-winter-shares-two-word-reaction-to-daniel-farke-contract-news-at-leeds",
-      "source": "MOT Leeds News"
      }
     ]
    },
@@ -6644,6 +6662,6 @@
     ]
    }
   ],
-  "stories": 23
+  "stories": 25
  }
 }

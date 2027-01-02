@@ -2900,6 +2900,18 @@
    "kind": "report",
    "opinion": false,
    "players": []
+  },
+  {
+   "title": "Highlights: Boro 7 Preston 1",
+   "url": "https://www.mfc.co.uk/news/2027/january/02/highlights--boro-7-preston-1/",
+   "source": "Middlesbrough (official)",
+   "date": "2027-01-02T00:10:35.032Z",
+   "category": "Matches",
+   "origin": "Middlesbrough (official)",
+   "kind": "report",
+   "opinion": false,
+   "players": [],
+   "ai": 1
   }
  ],
  "players": {
@@ -4397,7 +4409,7 @@
     "r": "L"
    }
   ],
-  "at": 1798844368720
+  "at": 1798848635032
  },
  "detailsAt": 1798839640012,
  "details": 2,
@@ -5682,7 +5694,7 @@
    "23": "down",
    "24": "down"
   },
-  "at": 1798844368720,
+  "at": 1798848635032,
   "played": {
    "WOL_BLB": "2026-08-14T19:00:00.000Z",
    "BOL_PNE": "2026-08-15T11:30:00.000Z",
@@ -10431,7 +10443,7 @@
     "date": "2027-01-01T17:30:00.000Z"
    }
   },
-  "oddsAt": 1798844368720,
+  "oddsAt": 1798848635032,
   "past": {
    "v": 2,
    "done": [
@@ -12368,7 +12380,7 @@
     "tbc": true
    }
   ],
-  "fixturesAt": 1798844368720,
+  "fixturesAt": 1798848635032,
   "lastMatch": 1798827037908,
   "next": "2027-01-09T12:15:00.000ZSunderland",
   "squad": [
@@ -13217,7 +13229,8 @@
      "https://www.independent.co.uk/sport/football/preston-middlesbrough-goals-result-championship-b3111144.html": 1,
      "https://www.skysports.com/football/middlesbrough-vs-preston-north-end/report/7446249937764883232": 1,
      "https://www.thenorthernecho.co.uk/sport/26859922.kim-hellberg-thought-massive-boro-win-preston/?ref=rss": 1,
-     "https://www.gazettelive.co.uk/sport/football/football-news/its-massive-day-everyone-middlesbrough-35127418": 1
+     "https://www.gazettelive.co.uk/sport/football/football-news/its-massive-day-everyone-middlesbrough-35127418": 1,
+     "https://www.mfc.co.uk/news/2027/january/02/highlights--boro-7-preston-1/": 1
     },
     "quotes": [
      {
@@ -13453,7 +13466,8 @@
    "2027-01-01": {
     "ids": {
      "club": "U9cnm9DjKVk",
-     "efl": "iW-YKq3yqVk"
+     "efl": "iW-YKq3yqVk",
+     "ext": "C8x_xv8QzwQ"
     },
     "tried": {
      "efl": 1798841458954
@@ -13678,15 +13692,15 @@
     "secs": 752,
     "uk": true
    },
-   "Bz83RS5SG-8": {
-    "at": 1798827845115,
-    "ok": true,
-    "embed": true,
-    "secs": 836,
-    "uk": true
-   },
    "iW-YKq3yqVk": {
     "at": 1798841458954,
+    "ok": true,
+    "embed": true,
+    "secs": 763,
+    "uk": true
+   },
+   "C8x_xv8QzwQ": {
+    "at": 1798848635032,
     "ok": true,
     "embed": true,
     "secs": 763,
@@ -13694,6 +13708,12 @@
    }
   },
   "club": [
+   {
+    "id": "C8x_xv8QzwQ",
+    "title": "Extended Highlights | Boro 7 Preston 1 | Matchday 25",
+    "date": "2027-01-02T00:00:04Z",
+    "ch": "UCdXWsJhkXzx5hFJGcxjy_5Q"
+   },
    {
     "id": "dO4C60gjUeY",
     "title": "Aidan and Kim | Post Match Reaction | Preston North End",
@@ -13867,16 +13887,10 @@
     "title": "Inside Matchday Extra | Derby County",
     "date": "2026-12-07T14:45:49Z",
     "ch": "UCdXWsJhkXzx5hFJGcxjy_5Q"
-   },
-   {
-    "id": "Bz83RS5SG-8",
-    "title": "Press Conference | West Ham United",
-    "date": "2026-12-07T14:45:09Z",
-    "ch": "UCdXWsJhkXzx5hFJGcxjy_5Q"
    }
   ],
   "key": true,
-  "at": 1798844368720
+  "at": 1798848635032
  },
  "tv": {
   "list": [
@@ -13939,8 +13953,8 @@
    "reliability": 1,
    "auto": true,
    "status": "ok",
-   "count": 0,
-   "lastOk": "2027-01-01T22:59:28.720Z",
+   "count": 1,
+   "lastOk": "2027-01-02T00:10:35.032Z",
    "rating": 1,
    "change": 0,
    "judged": 0,
@@ -13955,7 +13969,7 @@
    "auto": true,
    "status": "ok",
    "count": 200,
-   "lastOk": "2027-01-01T22:59:28.720Z",
+   "lastOk": "2027-01-02T00:10:35.032Z",
    "rating": 0.9,
    "change": 0,
    "judged": 0,
@@ -13970,7 +13984,7 @@
    "auto": true,
    "status": "ok",
    "count": 0,
-   "lastOk": "2027-01-01T22:59:28.720Z",
+   "lastOk": "2027-01-02T00:10:35.032Z",
    "rating": 0.85,
    "change": 0,
    "judged": 0,
@@ -13985,7 +13999,7 @@
    "auto": true,
    "status": "ok",
    "count": 25,
-   "lastOk": "2027-01-01T22:59:28.720Z",
+   "lastOk": "2027-01-02T00:10:35.032Z",
    "rating": 0.9,
    "change": 0,
    "judged": 0,
@@ -14000,7 +14014,7 @@
    "auto": true,
    "status": "ok",
    "count": 50,
-   "lastOk": "2027-01-01T22:59:28.720Z",
+   "lastOk": "2027-01-02T00:10:35.032Z",
    "rating": 0.8,
    "change": 0,
    "judged": 0,
@@ -14015,7 +14029,7 @@
    "auto": true,
    "status": "ok",
    "count": 20,
-   "lastOk": "2027-01-01T22:59:28.720Z",
+   "lastOk": "2027-01-02T00:10:35.032Z",
    "rating": 0.85,
    "change": 0,
    "judged": 0,
@@ -14030,7 +14044,7 @@
    "auto": true,
    "status": "ok",
    "count": 10,
-   "lastOk": "2027-01-01T22:59:28.720Z",
+   "lastOk": "2027-01-02T00:10:35.032Z",
    "rating": 0.5,
    "change": 0,
    "judged": 0,
@@ -14044,8 +14058,8 @@
    "reliability": 0.35,
    "auto": true,
    "status": "ok",
-   "count": 200,
-   "lastOk": "2027-01-01T22:59:28.720Z",
+   "count": 198,
+   "lastOk": "2027-01-02T00:10:35.032Z",
    "rating": 0.35,
    "change": 0,
    "judged": 0,
@@ -14060,7 +14074,7 @@
    "auto": true,
    "status": "ok",
    "count": 50,
-   "lastOk": "2027-01-01T22:59:28.720Z",
+   "lastOk": "2027-01-02T00:10:35.032Z",
    "rating": 0.6,
    "change": 0,
    "judged": 0,
@@ -14075,7 +14089,7 @@
    "auto": true,
    "status": "ok",
    "count": 100,
-   "lastOk": "2027-01-01T22:59:28.720Z",
+   "lastOk": "2027-01-02T00:10:35.032Z",
    "rating": 0.55,
    "change": 0,
    "judged": 0,
@@ -14090,7 +14104,7 @@
    "auto": true,
    "status": "ok",
    "count": 21,
-   "lastOk": "2027-01-01T22:59:28.720Z",
+   "lastOk": "2027-01-02T00:10:35.032Z",
    "rating": 0.9,
    "change": 0,
    "judged": 0,
@@ -14105,7 +14119,7 @@
    "auto": true,
    "status": "ok",
    "count": 10,
-   "lastOk": "2027-01-01T22:59:28.720Z",
+   "lastOk": "2027-01-02T00:10:35.032Z",
    "rating": 0.8,
    "change": 0,
    "judged": 0,
@@ -14120,7 +14134,7 @@
    "auto": true,
    "status": "ok",
    "count": 0,
-   "lastOk": "2027-01-01T22:59:28.720Z",
+   "lastOk": "2027-01-02T00:10:35.032Z",
    "rating": 0.75,
    "change": 0,
    "judged": 0,
@@ -14135,7 +14149,7 @@
    "auto": true,
    "status": "ok",
    "count": 30,
-   "lastOk": "2027-01-01T22:59:28.720Z",
+   "lastOk": "2027-01-02T00:10:35.032Z",
    "rating": 0.8,
    "change": 0,
    "judged": 0,
@@ -14150,7 +14164,7 @@
    "auto": true,
    "status": "ok",
    "count": 10,
-   "lastOk": "2027-01-01T22:59:28.720Z",
+   "lastOk": "2027-01-02T00:10:35.032Z",
    "rating": 0.45,
    "change": 0,
    "judged": 0,
@@ -14165,7 +14179,7 @@
    "auto": true,
    "status": "ok",
    "count": 10,
-   "lastOk": "2027-01-01T22:59:28.720Z",
+   "lastOk": "2027-01-02T00:10:35.032Z",
    "rating": 0.4,
    "change": 0,
    "judged": 0,
@@ -14180,7 +14194,7 @@
    "auto": true,
    "status": "ok",
    "count": 1,
-   "lastOk": "2027-01-01T22:59:28.720Z",
+   "lastOk": "2027-01-02T00:10:35.032Z",
    "rating": 0.65,
    "change": 0,
    "judged": 0,
@@ -14195,7 +14209,7 @@
    "auto": true,
    "status": "ok",
    "count": 10,
-   "lastOk": "2027-01-01T22:59:28.720Z",
+   "lastOk": "2027-01-02T00:10:35.032Z",
    "rating": 0.35,
    "change": 0,
    "judged": 0,
@@ -14210,7 +14224,7 @@
    "auto": true,
    "status": "ok",
    "count": 10,
-   "lastOk": "2027-01-01T22:59:28.720Z",
+   "lastOk": "2027-01-02T00:10:35.032Z",
    "rating": 0.3,
    "change": 0,
    "judged": 0,
@@ -14225,7 +14239,7 @@
    "auto": true,
    "status": "ok",
    "count": 10,
-   "lastOk": "2027-01-01T22:59:28.720Z",
+   "lastOk": "2027-01-02T00:10:35.032Z",
    "rating": 0.35,
    "change": 0,
    "judged": 0,
@@ -14267,9 +14281,14 @@
    "right": 0
   }
  ],
- "updated": "2027-01-01T22:59:28.720Z",
+ "updated": "2027-01-02T00:10:35.032Z",
  "rivalsFixed": true,
  "lessons": [
+  {
+   "title": "Highlights: Boro 7 Preston 1",
+   "topic": "Matches",
+   "by": "ai"
+  },
   {
    "title": "Match Review: Boro 3 Bolton Wanderers 2",
    "topic": "Matches",
