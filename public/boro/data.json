@@ -583,7 +583,7 @@
   }
  ],
  "moves": [],
- "updated": "2027-01-02T09:10:30.174Z",
+ "updated": "2027-01-02T10:10:38.341Z",
  "seeded": false,
  "players": [
   {
@@ -616,7 +616,7 @@
      "5 original sources, strongest: BBC Sport"
     ]
    },
-   "heat": 6.3,
+   "heat": 6.24,
    "trend": "hotter",
    "days": [
     0,
@@ -629,8 +629,8 @@
     5,
     2,
     0,
-    0,
-    3,
+    1,
+    2,
     3,
     1
    ],
@@ -767,7 +767,7 @@
      "1 original source, strongest: Teesside Live"
     ]
    },
-   "heat": 0.79,
+   "heat": 0.78,
    "trend": "new",
    "days": [
     0,
@@ -831,7 +831,7 @@
      "The Hard Tackle reports no plan for this to happen"
     ]
    },
-   "heat": 0.45,
+   "heat": 0.44,
    "trend": "hotter",
    "days": [
     0,
@@ -2433,7 +2433,7 @@
    "auto": true,
    "status": "ok",
    "count": 0,
-   "lastOk": "2027-01-02T09:10:30.174Z",
+   "lastOk": "2027-01-02T10:10:38.341Z",
    "rating": 1,
    "change": 0,
    "judged": 0,
@@ -2448,7 +2448,7 @@
    "auto": true,
    "status": "ok",
    "count": 200,
-   "lastOk": "2027-01-02T09:10:30.174Z",
+   "lastOk": "2027-01-02T10:10:38.341Z",
    "rating": 0.9,
    "change": 0,
    "judged": 0,
@@ -2463,7 +2463,7 @@
    "auto": true,
    "status": "ok",
    "count": 0,
-   "lastOk": "2027-01-02T09:10:30.174Z",
+   "lastOk": "2027-01-02T10:10:38.341Z",
    "rating": 0.85,
    "change": 0,
    "judged": 0,
@@ -2478,7 +2478,7 @@
    "auto": true,
    "status": "ok",
    "count": 25,
-   "lastOk": "2027-01-02T09:10:30.174Z",
+   "lastOk": "2027-01-02T10:10:38.341Z",
    "rating": 0.9,
    "change": 0,
    "judged": 0,
@@ -2493,7 +2493,7 @@
    "auto": true,
    "status": "ok",
    "count": 50,
-   "lastOk": "2027-01-02T09:10:30.174Z",
+   "lastOk": "2027-01-02T10:10:38.341Z",
    "rating": 0.8,
    "change": 0,
    "judged": 0,
@@ -2508,7 +2508,7 @@
    "auto": true,
    "status": "ok",
    "count": 20,
-   "lastOk": "2027-01-02T09:10:30.174Z",
+   "lastOk": "2027-01-02T10:10:38.341Z",
    "rating": 0.85,
    "change": 0,
    "judged": 0,
@@ -2523,7 +2523,7 @@
    "auto": true,
    "status": "ok",
    "count": 10,
-   "lastOk": "2027-01-02T09:10:30.174Z",
+   "lastOk": "2027-01-02T10:10:38.341Z",
    "rating": 0.5,
    "change": 0,
    "judged": 0,
@@ -2537,8 +2537,8 @@
    "reliability": 0.35,
    "auto": true,
    "status": "ok",
-   "count": 188,
-   "lastOk": "2027-01-02T09:10:30.174Z",
+   "count": 186,
+   "lastOk": "2027-01-02T10:10:38.341Z",
    "rating": 0.35,
    "change": 0,
    "judged": 0,
@@ -2553,7 +2553,7 @@
    "auto": true,
    "status": "ok",
    "count": 50,
-   "lastOk": "2027-01-02T09:10:30.174Z",
+   "lastOk": "2027-01-02T10:10:38.341Z",
    "rating": 0.6,
    "change": 0,
    "judged": 0,
@@ -2568,7 +2568,7 @@
    "auto": true,
    "status": "ok",
    "count": 100,
-   "lastOk": "2027-01-02T09:10:30.174Z",
+   "lastOk": "2027-01-02T10:10:38.341Z",
    "rating": 0.55,
    "change": 0,
    "judged": 0,
@@ -2583,7 +2583,7 @@
    "auto": true,
    "status": "ok",
    "count": 21,
-   "lastOk": "2027-01-02T09:10:30.174Z",
+   "lastOk": "2027-01-02T10:10:38.341Z",
    "rating": 0.9,
    "change": 0,
    "judged": 0,
@@ -2598,7 +2598,7 @@
    "auto": true,
    "status": "ok",
    "count": 10,
-   "lastOk": "2027-01-02T09:10:30.174Z",
+   "lastOk": "2027-01-02T10:10:38.341Z",
    "rating": 0.8,
    "change": 0,
    "judged": 0,
@@ -2613,7 +2613,7 @@
    "auto": true,
    "status": "ok",
    "count": 0,
-   "lastOk": "2027-01-02T09:10:30.174Z",
+   "lastOk": "2027-01-02T10:10:38.341Z",
    "rating": 0.75,
    "change": 0,
    "judged": 0,
@@ -2628,7 +2628,7 @@
    "auto": true,
    "status": "ok",
    "count": 30,
-   "lastOk": "2027-01-02T09:10:30.174Z",
+   "lastOk": "2027-01-02T10:10:38.341Z",
    "rating": 0.8,
    "change": 0,
    "judged": 0,
@@ -2643,7 +2643,7 @@
    "auto": true,
    "status": "ok",
    "count": 10,
-   "lastOk": "2027-01-02T09:10:30.174Z",
+   "lastOk": "2027-01-02T10:10:38.341Z",
    "rating": 0.45,
    "change": 0,
    "judged": 0,
@@ -2658,7 +2658,7 @@
    "auto": true,
    "status": "ok",
    "count": 10,
-   "lastOk": "2027-01-02T09:10:30.174Z",
+   "lastOk": "2027-01-02T10:10:38.341Z",
    "rating": 0.4,
    "change": 0,
    "judged": 0,
@@ -2673,7 +2673,7 @@
    "auto": true,
    "status": "ok",
    "count": 1,
-   "lastOk": "2027-01-02T09:10:30.174Z",
+   "lastOk": "2027-01-02T10:10:38.341Z",
    "rating": 0.65,
    "change": 0,
    "judged": 0,
@@ -2688,7 +2688,7 @@
    "auto": true,
    "status": "ok",
    "count": 10,
-   "lastOk": "2027-01-02T09:10:30.174Z",
+   "lastOk": "2027-01-02T10:10:38.341Z",
    "rating": 0.35,
    "change": 0,
    "judged": 0,
@@ -2703,7 +2703,7 @@
    "auto": true,
    "status": "ok",
    "count": 10,
-   "lastOk": "2027-01-02T09:10:30.174Z",
+   "lastOk": "2027-01-02T10:10:38.341Z",
    "rating": 0.3,
    "change": 0,
    "judged": 0,
@@ -2718,7 +2718,7 @@
    "auto": true,
    "status": "ok",
    "count": 10,
-   "lastOk": "2027-01-02T09:10:30.174Z",
+   "lastOk": "2027-01-02T10:10:38.341Z",
    "rating": 0.35,
    "change": 0,
    "judged": 0,
@@ -3070,7 +3070,7 @@
    "players": [],
    "from": []
   },
-  "checked": "2027-01-02T09:10:30.174Z",
+  "checked": "2027-01-02T10:10:38.341Z",
   "tvAt": "2027-01-02T07:10:49.575Z",
   "last": {
    "id": "2027-01-01-preston-north-end",
@@ -4508,7 +4508,7 @@
     ]
    }
   ],
-  "at": "2027-01-02T09:10:30.174Z",
+  "at": "2027-01-02T10:10:38.341Z",
   "week": {
    "no": 26,
    "matches": [
@@ -4947,7 +4947,7 @@
     "wiki": "https://en.wikipedia.org/wiki/Sontje_Hansen"
    }
   ],
-  "at": "2027-01-02T09:10:30.174Z"
+  "at": "2027-01-02T10:10:38.341Z"
  },
  "window": {
   "name": "January 2027",
