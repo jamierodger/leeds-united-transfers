@@ -39,7 +39,7 @@ test('owner: puts a story in the right topic, and the collector can read the fix
   const { go, env } = setup(), fix = { url: 'https://m.co/a', title: 'A headline', topic: 'Players' }; assert.deepEqual(await lessons(env), []); assert.deepEqual([...SORTS].sort(), [...TOPICS].sort());
   assert.equal((await go('sort', fix)).status, 401); const c = await enter(go);
   for (const bad of [{ ...fix, topic: 'Nonsense' }, { ...fix, url: 'javascript:alert(1)' }, { ...fix, title: '' }, { url: fix.url, title: 'x', flag: 'drop' }]) assert.equal((await go('sort', bad, c)).status, 400);
-  assert.deepEqual((await (await go('sort', fix, c)).json()).fixed, { 'https://m.co/a': { topic: 'Players', flag: null } });
+  const saved = (await (await go('sort', fix, c)).json()).fixed['https://m.co/a']; assert.deepEqual([saved.topic, saved.flag], ['Players', null]); assert.ok(Date.now() - new Date(saved.at) < 6e4); // the page needs the time, to know when a news check has read it
   await go('sort', { url: fix.url, title: fix.title, flag: 'misleading' }, c); const l = await lessons(env); assert.deepEqual([l.length, l[0].topic, l[0].flag, Object.keys(l[0]).join()], [1, 'Players', 'misleading', 'url,title,topic,flag,at']);
 });
 test('owner: nicknames for both clubs, and removing one never touches the other club', async () => {

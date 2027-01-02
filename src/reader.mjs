@@ -61,9 +61,9 @@ export async function secondRead(state, { ask, texts, reread, now = Date.now(), 
 export function applyCorrections(state, list, log = console.log) {
   let n = 0;
   for (const c of list || []) {
-    const r = state.reports.find(x => x.url === c.url); if (typeof c.title !== 'string') continue;
+    const r = state.reports.find(x => x.url === c.url); if (!r || typeof c.title !== 'string') continue; // one list serves both clubs, so a story this club does not have is not a lesson for it
     if (TOPICS.includes(c.topic)) learnTopic(state, { title: c.title, topic: c.topic, by: 'owner' });
-    if (!r || r.fixed === c.at) continue; n++;
+    if (r.fixed === c.at) continue; n++;
     if (TOPICS.includes(c.topic)) { r.category = c.topic; delete r.unsure; if (c.topic !== 'Transfer talk') r.players = []; }
     if (c.flag === 'notlink') r.players = [];
     if (c.flag === 'misleading') { if (!r.misleading) noteHeadline(state, r.source, true); r.misleading = true; r.kind = 'if'; r.note = 'The headline does not match the story'; }

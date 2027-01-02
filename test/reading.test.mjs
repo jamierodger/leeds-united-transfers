@@ -170,3 +170,8 @@ test('"told to stay" does not sell a move, so it is not marked as misleading', a
   const r = await read('Lukas Nmecha told to stay at Leeds amid Ajax links', 'lukas-nmecha-told-to-stay', 'Former striker Ted Bramley was speaking on a podcast about Lukas Nmecha. "I think Nmecha should be patient," Ted Bramley said. Ajax want Nmecha.');
   assert.deepEqual([r.players[0].id, !!r.misleading], ['lukas-nmecha', false]);
 });
+test('agreeing with a topic teaches the app too, but only the club whose story it is', () => {
+  const c = { url: 'https://x.co/a', title: 'Duo open new cafe', topic: 'Players', at: 'x' }, ours = { reports: [{ title: c.title, url: c.url, category: 'Players', unsure: true, source: 'BBC Sport', players: [] }], players: {} }, theirs = { reports: [], players: {} };
+  applyCorrections(ours, [c], () => {}); applyCorrections(theirs, [c], () => {});
+  assert.deepEqual([ours.reports[0].category, ours.reports[0].unsure, ours.lessons.map(l => l.by), theirs.lessons ?? []], ['Players', undefined, ['owner'], []]);
+});

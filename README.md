@@ -88,6 +88,8 @@ The form in Settings needs no account. `worker/feedback.js` saves the message an
 ## Owner page
 Settings has an "Owner sign in" link at the bottom. It opens with the passphrase saved in Cloudflare as a secret called `OWNER_KEY`, and shows feedback, how many phones have alerts on, and any news sources that are failing. It can also turn on an alert for new feedback. The passphrase is checked in `worker/owner.js`, so nothing private is in the page itself. To sign out every device, change `OWNER_KEY`.
 
+Under "How stories are sorted", the green button agrees with a topic and the list changes it. Either way the story turns green, and leaves the list once a news check has run since. Both are kept as lessons, which count eight times as much as one the AI agreed with.
+
 ## Transfer window and track record
 
 Window dates are in `config/windows.json`: add the next window there when the Premier League confirms it. Outlets are marked right when a linked move happens, and wrong if it has not happened when the window shuts or after 60 quiet days.
