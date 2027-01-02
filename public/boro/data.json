@@ -583,7 +583,7 @@
   }
  ],
  "moves": [],
- "updated": "2027-01-02T11:36:23.466Z",
+ "updated": "2027-01-02T12:12:07.162Z",
  "seeded": false,
  "players": [
   {
@@ -616,7 +616,7 @@
      "5 original sources, strongest: BBC Sport"
     ]
    },
-   "heat": 6.16,
+   "heat": 6.12,
    "trend": "steady",
    "days": [
     0,
@@ -625,13 +625,13 @@
     0,
     0,
     0,
-    0,
-    6,
+    1,
+    5,
     1,
     0,
     2,
-    1,
-    4,
+    2,
+    3,
     0
    ],
    "first": "2026-12-26T11:59:45.000Z",
@@ -767,7 +767,7 @@
      "1 original source, strongest: Teesside Live"
     ]
    },
-   "heat": 0.77,
+   "heat": 0.76,
    "trend": "new",
    "days": [
     0,
@@ -831,7 +831,7 @@
      "The Hard Tackle reports no plan for this to happen"
     ]
    },
-   "heat": 0.44,
+   "heat": 0.43,
    "trend": "hotter",
    "days": [
     0,
@@ -1206,6 +1206,14 @@
  ],
  "news": [
   {
+   "title": "Big Middlesbrough win won't change January transfer plans but does emphasise one thing",
+   "url": "https://www.gazettelive.co.uk/sport/football/transfer-news/big-middlesbrough-win-wont-change-35127678",
+   "source": "Teesside Live",
+   "origin": "Teesside Live",
+   "date": "2027-01-02T12:00:04.000Z",
+   "category": "Transfer talk"
+  },
+  {
    "title": "Middlesbrough 7-1 Preston: Report and Player Ratings as league leaders run riot",
    "url": "https://thehardtackle.com/round-up/2027/01/02/middlesbrough-7-1-preston-report-and-player-ratings-as-league-leaders-run-riot/",
    "source": "The Hard Tackle",
@@ -1251,7 +1259,7 @@
    "source": "The Northern Echo",
    "origin": "The Northern Echo",
    "date": "2027-01-02T06:00:00.000Z",
-   "category": "Injuries and team news"
+   "category": "Transfer talk"
   },
   {
    "title": "Highlights: Boro 7 Preston 1",
@@ -2411,14 +2419,6 @@
    "origin": "The Northern Echo",
    "date": "2026-12-20T11:54:00.000Z",
    "category": "Premier League"
-  },
-  {
-   "title": "What Kim Hellberg did after full-time to make Boro's Pompey win even more special",
-   "url": "https://www.thenorthernecho.co.uk/sport/26833236.kim-hellbergs-santa-hat-celebration-boros-win-portsmouth/?ref=rss",
-   "source": "The Northern Echo",
-   "origin": "The Northern Echo",
-   "date": "2026-12-20T11:50:16.000Z",
-   "category": "Matches"
   }
  ],
  "sources": [
@@ -2431,7 +2431,7 @@
    "auto": true,
    "status": "ok",
    "count": 0,
-   "lastOk": "2027-01-02T11:36:23.466Z",
+   "lastOk": "2027-01-02T12:12:07.162Z",
    "rating": 1,
    "change": 0,
    "judged": 0,
@@ -2446,7 +2446,7 @@
    "auto": true,
    "status": "ok",
    "count": 200,
-   "lastOk": "2027-01-02T11:36:23.466Z",
+   "lastOk": "2027-01-02T12:12:07.162Z",
    "rating": 0.9,
    "change": 0,
    "judged": 0,
@@ -2461,7 +2461,7 @@
    "auto": true,
    "status": "ok",
    "count": 0,
-   "lastOk": "2027-01-02T11:36:23.466Z",
+   "lastOk": "2027-01-02T12:12:07.162Z",
    "rating": 0.85,
    "change": 0,
    "judged": 0,
@@ -2476,7 +2476,7 @@
    "auto": true,
    "status": "ok",
    "count": 25,
-   "lastOk": "2027-01-02T11:36:23.466Z",
+   "lastOk": "2027-01-02T12:12:07.162Z",
    "rating": 0.9,
    "change": 0,
    "judged": 0,
@@ -2491,7 +2491,7 @@
    "auto": true,
    "status": "ok",
    "count": 50,
-   "lastOk": "2027-01-02T11:36:23.466Z",
+   "lastOk": "2027-01-02T12:12:07.162Z",
    "rating": 0.8,
    "change": 0,
    "judged": 0,
@@ -2506,7 +2506,7 @@
    "auto": true,
    "status": "ok",
    "count": 20,
-   "lastOk": "2027-01-02T11:36:23.466Z",
+   "lastOk": "2027-01-02T12:12:07.162Z",
    "rating": 0.85,
    "change": 0,
    "judged": 0,
@@ -2521,7 +2521,7 @@
    "auto": true,
    "status": "ok",
    "count": 10,
-   "lastOk": "2027-01-02T11:36:23.466Z",
+   "lastOk": "2027-01-02T12:12:07.162Z",
    "rating": 0.5,
    "change": 0,
    "judged": 0,
@@ -2536,7 +2536,7 @@
    "auto": true,
    "status": "ok",
    "count": 185,
-   "lastOk": "2027-01-02T11:36:23.466Z",
+   "lastOk": "2027-01-02T12:12:07.162Z",
    "rating": 0.35,
    "change": 0,
    "judged": 0,
@@ -2551,7 +2551,7 @@
    "auto": true,
    "status": "ok",
    "count": 50,
-   "lastOk": "2027-01-02T11:36:23.466Z",
+   "lastOk": "2027-01-02T12:12:07.162Z",
    "rating": 0.6,
    "change": 0,
    "judged": 0,
@@ -2566,7 +2566,7 @@
    "auto": true,
    "status": "ok",
    "count": 100,
-   "lastOk": "2027-01-02T11:36:23.466Z",
+   "lastOk": "2027-01-02T12:12:07.162Z",
    "rating": 0.55,
    "change": 0,
    "judged": 0,
@@ -2581,7 +2581,7 @@
    "auto": true,
    "status": "ok",
    "count": 21,
-   "lastOk": "2027-01-02T11:36:23.466Z",
+   "lastOk": "2027-01-02T12:12:07.162Z",
    "rating": 0.9,
    "change": 0,
    "judged": 0,
@@ -2596,7 +2596,7 @@
    "auto": true,
    "status": "ok",
    "count": 10,
-   "lastOk": "2027-01-02T11:36:23.466Z",
+   "lastOk": "2027-01-02T12:12:07.162Z",
    "rating": 0.8,
    "change": 0,
    "judged": 0,
@@ -2611,7 +2611,7 @@
    "auto": true,
    "status": "ok",
    "count": 0,
-   "lastOk": "2027-01-02T11:36:23.466Z",
+   "lastOk": "2027-01-02T12:12:07.162Z",
    "rating": 0.75,
    "change": 0,
    "judged": 0,
@@ -2625,8 +2625,8 @@
    "reliability": 0.8,
    "auto": true,
    "status": "ok",
-   "count": 30,
-   "lastOk": "2027-01-02T11:36:23.466Z",
+   "count": 31,
+   "lastOk": "2027-01-02T12:12:07.162Z",
    "rating": 0.8,
    "change": 0,
    "judged": 0,
@@ -2641,7 +2641,7 @@
    "auto": true,
    "status": "ok",
    "count": 10,
-   "lastOk": "2027-01-02T11:36:23.466Z",
+   "lastOk": "2027-01-02T12:12:07.162Z",
    "rating": 0.45,
    "change": 0,
    "judged": 0,
@@ -2656,7 +2656,7 @@
    "auto": true,
    "status": "ok",
    "count": 10,
-   "lastOk": "2027-01-02T11:36:23.466Z",
+   "lastOk": "2027-01-02T12:12:07.162Z",
    "rating": 0.4,
    "change": 0,
    "judged": 0,
@@ -2671,7 +2671,7 @@
    "auto": true,
    "status": "ok",
    "count": 1,
-   "lastOk": "2027-01-02T11:36:23.466Z",
+   "lastOk": "2027-01-02T12:12:07.162Z",
    "rating": 0.65,
    "change": 0,
    "judged": 0,
@@ -2686,7 +2686,7 @@
    "auto": true,
    "status": "ok",
    "count": 10,
-   "lastOk": "2027-01-02T11:36:23.466Z",
+   "lastOk": "2027-01-02T12:12:07.162Z",
    "rating": 0.35,
    "change": 0,
    "judged": 0,
@@ -2701,7 +2701,7 @@
    "auto": true,
    "status": "ok",
    "count": 10,
-   "lastOk": "2027-01-02T11:36:23.466Z",
+   "lastOk": "2027-01-02T12:12:07.162Z",
    "rating": 0.3,
    "change": 0,
    "judged": 0,
@@ -2716,7 +2716,7 @@
    "auto": true,
    "status": "ok",
    "count": 10,
-   "lastOk": "2027-01-02T11:36:23.466Z",
+   "lastOk": "2027-01-02T12:12:07.162Z",
    "rating": 0.35,
    "change": 0,
    "judged": 0,
@@ -2832,9 +2832,12 @@
     "home": false,
     "venue": "",
     "comp": "Championship",
-    "date": "2027-02-06T15:00:00.000Z",
-    "tbc": true,
-    "id": "2027-02-06-bristol-city"
+    "date": "2027-02-05T20:00:00.000Z",
+    "tbc": false,
+    "id": "2027-02-05-bristol-city",
+    "tv": [
+     "Sky Sports Football"
+    ]
    },
    {
     "opponent": "Norwich City",
@@ -2850,18 +2853,24 @@
     "home": true,
     "venue": "Riverside Stadium",
     "comp": "Championship",
-    "date": "2027-02-17T15:00:00.000Z",
-    "tbc": true,
-    "id": "2027-02-17-stoke-city"
+    "date": "2027-02-16T19:45:00.000Z",
+    "tbc": false,
+    "id": "2027-02-16-stoke-city",
+    "tv": [
+     "Sky Sports+"
+    ]
    },
    {
     "opponent": "Birmingham City",
     "home": true,
     "venue": "Riverside Stadium",
     "comp": "Championship",
-    "date": "2027-02-20T15:00:00.000Z",
-    "tbc": true,
-    "id": "2027-02-20-birmingham-city"
+    "date": "2027-02-19T20:00:00.000Z",
+    "tbc": false,
+    "id": "2027-02-19-birmingham-city",
+    "tv": [
+     "Sky Sports Football"
+    ]
    },
    {
     "opponent": "Wolverhampton Wanderers",
@@ -2877,8 +2886,8 @@
     "home": true,
     "venue": "Riverside Stadium",
     "comp": "Championship",
-    "date": "2027-03-02T15:00:00.000Z",
-    "tbc": true,
+    "date": "2027-03-02T19:45:00.000Z",
+    "tbc": false,
     "id": "2027-03-02-blackburn-rovers",
     "tv": [
      "Sky Sports+"
@@ -3068,7 +3077,7 @@
    "players": [],
    "from": []
   },
-  "checked": "2027-01-02T11:36:23.466Z",
+  "checked": "2027-01-02T12:12:07.162Z",
   "tvAt": "2027-01-02T07:10:49.575Z",
   "last": {
    "id": "2027-01-01-preston-north-end",
@@ -4506,7 +4515,7 @@
     ]
    }
   ],
-  "at": "2027-01-02T11:36:23.466Z",
+  "at": "2027-01-02T12:12:07.162Z",
   "week": {
    "no": 26,
    "matches": [
@@ -4945,7 +4954,7 @@
     "wiki": "https://en.wikipedia.org/wiki/Sontje_Hansen"
    }
   ],
-  "at": "2027-01-02T11:36:23.466Z"
+  "at": "2027-01-02T12:12:07.162Z"
  },
  "window": {
   "name": "January 2027",
@@ -5318,32 +5327,27 @@
   ]
  },
  "brief": {
-  "at": "2027-01-02T11:36:33.766Z",
-  "overall": "David Strelec has officially left Middlesbrough to join Viktoria Plzen, while other transfer activity and club news continue.",
+  "at": "2027-01-02T12:12:13.570Z",
+  "overall": null,
   "points": [
    {
     "topic": "Transfers",
-    "text": "Striker David Strelec has left Middlesbrough to join Viktoria Plzen for an undisclosed fee. A transfer agreement was confirmed for the January window.",
+    "text": "Striker David Strelec has left Middlesbrough to join Viktoria Plzen for an undisclosed fee.",
     "from": [
+     {
+      "title": "'He had nothing to do' - David Strelec's dad reveals truth behind Middlesbrough exit",
+      "url": "https://footballleagueworld.co.uk/he-had-nothing-to-do-david-strelecs-dad-reveals-truth-behind-middlesbrough-exit/",
+      "source": "Football League World"
+     },
+     {
+      "title": "David Strelec's dad pinpoints striker's Middlesbrough 'turning point' after transfer",
+      "url": "https://www.thenorthernecho.co.uk/sport/26858904.david-strelecs-dad-reacts-strikers-middlesbrough-transfer/?ref=rss",
+      "source": "The Northern Echo"
+     },
      {
       "title": "Strelec departs Middlesbrough for Viktoria Plzen",
       "url": "https://www.bbc.co.uk/sport/football/articles/c6kgg1m89yndo?at_medium=RSS&at_campaign=rss",
       "source": "BBC Sport"
-     },
-     {
-      "title": "David Strelec's first words as Middlesbrough transfer exit is officially confirmed",
-      "url": "https://www.gazettelive.co.uk/sport/football/transfer-news/david-strelecs-first-words-middlesbrough-35122274",
-      "source": "Teesside Live"
-     },
-     {
-      "title": "David Strelec Transfer Deal Agreed",
-      "url": "https://www.mfc.co.uk/news/2026/december/31/david-strelec-transfer-deal-agreed/",
-      "source": "Middlesbrough (official)"
-     },
-     {
-      "title": "David Strelec plan revealed after Middlesbrough confirm January transfer agreement",
-      "url": "https://www.thenorthernecho.co.uk/sport/26857411.middlesbrough-confirm-david-strelec-plan-transfer-agreement/?ref=rss",
-      "source": "The Northern Echo"
      }
     ]
    },
@@ -5359,6 +5363,17 @@
     ]
    },
    {
+    "topic": "Manager",
+    "text": "Kim Hellberg has made a pledge regarding attacking moves during the January transfer window.",
+    "from": [
+     {
+      "title": "The Boro attacking moves underway as Kim Hellberg makes January transfer pledge",
+      "url": "https://www.thenorthernecho.co.uk/sport/26859992.kim-hellbergs-january-window-transfer-pledge-middlesbrough/?ref=rss",
+      "source": "The Northern Echo"
+     }
+    ]
+   },
+   {
     "topic": "Transfers",
     "text": "Bolton's manager has commented on the success of Amario Cozier-Duberry's loan.",
     "from": [
@@ -5368,19 +5383,8 @@
       "source": "Teesside Live"
      }
     ]
-   },
-   {
-    "topic": "Other",
-    "text": "Tickets for the match against Sunderland have sold out.",
-    "from": [
-     {
-      "title": "Sunderland Tickets Sold Out",
-      "url": "https://www.mfc.co.uk/news/2026/december/31/sunderland-tickets-sold-out/",
-      "source": "Middlesbrough (official)"
-     }
-    ]
    }
   ],
-  "stories": 25
+  "stories": 21
  }
 }
