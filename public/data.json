@@ -651,9 +651,70 @@
   }
  ],
  "moves": [],
- "updated": "2027-01-02T08:10:14.340Z",
+ "updated": "2027-01-02T09:10:13.682Z",
  "seeded": false,
  "players": [
+  {
+   "id": "harvey-elliott",
+   "name": "Harvey Elliott",
+   "done": null,
+   "dir": "in",
+   "no": null,
+   "clubs": [
+    "Valencia"
+   ],
+   "age": 23,
+   "nat": "English",
+   "pos": "attacking midfielder",
+   "stats": {
+    "club": "Valencia",
+    "apps": 6,
+    "goals": 0
+   },
+   "wiki": "https://en.wikipedia.org/wiki/Harvey_Elliott",
+   "verified": true,
+   "stage": "Interest",
+   "firm": [
+    "Valencia"
+   ],
+   "cred": {
+    "score": 39,
+    "label": "Rumour",
+    "why": [
+     "1 original source, strongest: Marca"
+    ]
+   },
+   "heat": 0.94,
+   "trend": "new",
+   "days": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1
+   ],
+   "first": "2027-01-02T08:00:00.000Z",
+   "last": "2027-01-02T08:00:00.000Z",
+   "reports": [
+    {
+     "title": "Leeds want to sign Liverpool attacker on loan - report",
+     "url": "https://motleedsnews.com/transfers/leeds-want-to-sign-harvey-elliott-with-liverpool-termination-on-the-cards",
+     "source": "MOT Leeds News",
+     "origin": "Marca",
+     "date": "2027-01-02T08:00:00.000Z",
+     "note": "This is about Harvey Elliott"
+    }
+   ]
+  },
   {
    "id": "bilal-el-khannouss",
    "name": "Bilal El Khannouss",
@@ -685,7 +746,7 @@
      "Repeated on 4 days over 11 days"
     ]
    },
-   "heat": 0.94,
+   "heat": 0.93,
    "trend": "hotter",
    "days": [
     0,
@@ -768,7 +829,7 @@
      "2 original sources, strongest: Sports Mole"
     ]
    },
-   "heat": 0.85,
+   "heat": 0.84,
    "trend": "steady",
    "days": [
     0,
@@ -840,7 +901,7 @@
      "Repeated on 5 days over 9 days"
     ]
    },
-   "heat": 0.61,
+   "heat": 0.6,
    "trend": "colder",
    "days": [
     0,
@@ -907,90 +968,6 @@
      "origin": "MOT Leeds News",
      "date": "2026-12-18T17:00:00.000Z",
      "kind": "opinion"
-    }
-   ]
-  },
-  {
-   "id": "camilo-duran",
-   "name": "Camilo Durán",
-   "done": null,
-   "dir": "in",
-   "no": null,
-   "clubs": [
-    "Celtic"
-   ],
-   "age": 24,
-   "nat": "Colombian",
-   "pos": "forward",
-   "stats": {
-    "club": "Celtic",
-    "apps": 20,
-    "goals": 15
-   },
-   "wiki": "https://en.wikipedia.org/wiki/Camilo_Dur%C3%A1n",
-   "verified": true,
-   "stage": "Interest",
-   "firm": [
-    "Celtic"
-   ],
-   "cred": {
-    "score": 62,
-    "label": "Credible",
-    "why": [
-     "3 original sources, strongest: Daily Mail",
-     "Repeated on 4 days over 30 days"
-    ]
-   },
-   "heat": 0.51,
-   "trend": "hotter",
-   "days": [
-    0,
-    0,
-    1,
-    0,
-    0,
-    0,
-    1,
-    0,
-    0,
-    0,
-    0,
-    1,
-    0,
-    0
-   ],
-   "first": "2026-11-30T12:00:00.000Z",
-   "last": "2026-12-30T11:13:54.000Z",
-   "reports": [
-    {
-     "title": "Man Utd, Tottenham 'closely monitoring' Leeds United-linked attacker ahead of January transfer window",
-     "url": "https://www.sportsmole.co.uk/football/celtic/transfer-talk/news/man-utd-tottenham-monitoring-leeds-linked-attacker-ahead-of-january-window_612080.html",
-     "source": "Sports Mole",
-     "origin": "Sports Mole",
-     "date": "2026-12-30T11:13:54.000Z",
-     "note": "This is about Camilo Durán"
-    },
-    {
-     "title": "‘Decisive’ conditions for Leeds to seal record-breaking deal for £30m striker - report",
-     "url": "https://motleedsnews.com/transfers/what-could-be-decisive-for-leeds-to-seal-record-breaking-camilo-duran-transfer-from-celtic",
-     "source": "MOT Leeds News",
-     "origin": "MOT Leeds News",
-     "date": "2026-12-25T10:00:00.000Z",
-     "note": "This is about Camilo Durán"
-    },
-    {
-     "title": "Leeds may now be tempted to sign summer targets they've already identified in January - report",
-     "url": "https://motleedsnews.com/transfers/leeds-may-want-to-trigger-early-bilal-el-khannouss-or-camilo-duran-transfer-for-special-feat",
-     "source": "MOT Leeds News",
-     "origin": "Daily Mail",
-     "date": "2026-12-21T12:00:00.000Z"
-    },
-    {
-     "title": "‘Finished’ £25m Elland Road player could leave in January",
-     "url": "https://www.sportsmole.co.uk/football/leeds-united/transfer-talk/news/finished-elland-roads-gbp25m-leeds-star-could-leave-in-january_610196.html",
-     "source": "Sports Mole",
-     "origin": "Sports Mole",
-     "date": "2026-11-30T12:00:00.000Z"
     }
    ]
   },
@@ -1073,71 +1050,86 @@
    ]
   },
   {
-   "id": "louis-page",
-   "name": "Louis Page",
+   "id": "camilo-duran",
+   "name": "Camilo Durán",
    "done": null,
    "dir": "in",
    "no": null,
    "clubs": [
-    "Leicester City"
+    "Celtic"
    ],
-   "age": 18,
-   "nat": "English",
-   "pos": "midfielder",
+   "age": 24,
+   "nat": "Colombian",
+   "pos": "forward",
    "stats": {
-    "club": "Leicester City",
-    "apps": 37,
-    "goals": 2
+    "club": "Celtic",
+    "apps": 20,
+    "goals": 15
    },
-   "wiki": "https://en.wikipedia.org/wiki/Louis_Page_(footballer%2C_born_2008)",
+   "wiki": "https://en.wikipedia.org/wiki/Camilo_Dur%C3%A1n",
    "verified": true,
-   "stage": "Talks",
+   "stage": "Interest",
    "firm": [
-    "Leicester City"
+    "Celtic"
    ],
    "cred": {
-    "score": 56,
+    "score": 62,
     "label": "Credible",
     "why": [
-     "2 original sources, strongest: Leicestershire Live"
+     "3 original sources, strongest: Daily Mail",
+     "Repeated on 4 days over 30 days"
     ]
    },
-   "heat": 0.49,
-   "trend": "colder",
+   "heat": 0.5,
+   "trend": "hotter",
    "days": [
     0,
     0,
+    1,
+    0,
+    0,
+    0,
+    1,
     0,
     0,
     0,
     0,
-    0,
-    0,
-    2,
-    0,
-    0,
-    0,
+    1,
     0,
     0
    ],
-   "first": "2026-12-27T17:00:00.000Z",
-   "last": "2026-12-27T22:31:40.000Z",
+   "first": "2026-11-30T12:00:00.000Z",
+   "last": "2026-12-30T11:13:54.000Z",
    "reports": [
     {
-     "title": "Leeds United transfer news: Whites 'prepare move' for Leicester City youngster",
-     "url": "https://www.sportsmole.co.uk/football/leeds-united/transfer-talk/news/leeds-prepare-move-for-man-utd-liverpool-linked-youngster_611927.html",
+     "title": "Man Utd, Tottenham 'closely monitoring' Leeds United-linked attacker ahead of January transfer window",
+     "url": "https://www.sportsmole.co.uk/football/celtic/transfer-talk/news/man-utd-tottenham-monitoring-leeds-linked-attacker-ahead-of-january-window_612080.html",
      "source": "Sports Mole",
      "origin": "Sports Mole",
-     "date": "2026-12-27T22:31:40.000Z",
-     "note": "This is about Louis Page"
+     "date": "2026-12-30T11:13:54.000Z",
+     "note": "This is about Camilo Durán"
     },
     {
-     "title": "Leeds have green light to open talks for new January signing, bid ready - report",
-     "url": "https://motleedsnews.com/transfers/leeds-united-prepare-move-for-teenage-sensation-louis-page-as-leicesters-sale-stance-emerges",
+     "title": "‘Decisive’ conditions for Leeds to seal record-breaking deal for £30m striker - report",
+     "url": "https://motleedsnews.com/transfers/what-could-be-decisive-for-leeds-to-seal-record-breaking-camilo-duran-transfer-from-celtic",
      "source": "MOT Leeds News",
-     "origin": "Leicestershire Live",
-     "date": "2026-12-27T17:00:00.000Z",
-     "note": "This is about Louis Page"
+     "origin": "MOT Leeds News",
+     "date": "2026-12-25T10:00:00.000Z",
+     "note": "This is about Camilo Durán"
+    },
+    {
+     "title": "Leeds may now be tempted to sign summer targets they've already identified in January - report",
+     "url": "https://motleedsnews.com/transfers/leeds-may-want-to-trigger-early-bilal-el-khannouss-or-camilo-duran-transfer-for-special-feat",
+     "source": "MOT Leeds News",
+     "origin": "Daily Mail",
+     "date": "2026-12-21T12:00:00.000Z"
+    },
+    {
+     "title": "‘Finished’ £25m Elland Road player could leave in January",
+     "url": "https://www.sportsmole.co.uk/football/leeds-united/transfer-talk/news/finished-elland-roads-gbp25m-leeds-star-could-leave-in-january_610196.html",
+     "source": "Sports Mole",
+     "origin": "Sports Mole",
+     "date": "2026-11-30T12:00:00.000Z"
     }
    ]
   },
@@ -1199,6 +1191,75 @@
    ]
   },
   {
+   "id": "louis-page",
+   "name": "Louis Page",
+   "done": null,
+   "dir": "in",
+   "no": null,
+   "clubs": [
+    "Leicester City"
+   ],
+   "age": 18,
+   "nat": "English",
+   "pos": "midfielder",
+   "stats": {
+    "club": "Leicester City",
+    "apps": 37,
+    "goals": 2
+   },
+   "wiki": "https://en.wikipedia.org/wiki/Louis_Page_(footballer%2C_born_2008)",
+   "verified": true,
+   "stage": "Talks",
+   "firm": [
+    "Leicester City"
+   ],
+   "cred": {
+    "score": 56,
+    "label": "Credible",
+    "why": [
+     "2 original sources, strongest: Leicestershire Live"
+    ]
+   },
+   "heat": 0.48,
+   "trend": "colder",
+   "days": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    2,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "first": "2026-12-27T17:00:00.000Z",
+   "last": "2026-12-27T22:31:40.000Z",
+   "reports": [
+    {
+     "title": "Leeds United transfer news: Whites 'prepare move' for Leicester City youngster",
+     "url": "https://www.sportsmole.co.uk/football/leeds-united/transfer-talk/news/leeds-prepare-move-for-man-utd-liverpool-linked-youngster_611927.html",
+     "source": "Sports Mole",
+     "origin": "Sports Mole",
+     "date": "2026-12-27T22:31:40.000Z",
+     "note": "This is about Louis Page"
+    },
+    {
+     "title": "Leeds have green light to open talks for new January signing, bid ready - report",
+     "url": "https://motleedsnews.com/transfers/leeds-united-prepare-move-for-teenage-sensation-louis-page-as-leicesters-sale-stance-emerges",
+     "source": "MOT Leeds News",
+     "origin": "Leicestershire Live",
+     "date": "2026-12-27T17:00:00.000Z",
+     "note": "This is about Louis Page"
+    }
+   ]
+  },
+  {
    "id": "mateo-joseph",
    "name": "Mateo Joseph",
    "done": null,
@@ -1229,7 +1290,7 @@
      "Someone involved has denied or played it down"
     ]
    },
-   "heat": 0.44,
+   "heat": 0.43,
    "trend": "hotter",
    "days": [
     0,
@@ -1673,8 +1734,8 @@
     0,
     0,
     0,
-    0,
     1,
+    0,
     0,
     0,
     0,
@@ -1790,8 +1851,8 @@
     0,
     0,
     0,
-    0,
     1,
+    0,
     0,
     0,
     0,
@@ -1850,8 +1911,8 @@
     0,
     0,
     0,
-    0,
     1,
+    0,
     0,
     0,
     0,
@@ -2391,6 +2452,14 @@
   }
  ],
  "news": [
+  {
+   "title": "''It's just routine at this point!'' - Leeds fan on Everton win",
+   "url": "https://www.bbc.co.uk/sport/football/videos/c6lyyz1ym88no?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Sport",
+   "origin": "BBC Sport",
+   "date": "2027-01-02T09:09:14.000Z",
+   "category": "Matches"
+  },
   {
    "title": "It is time to kill the fear of talking up Leeds United’s European chances - this is why",
    "url": "https://www.leeds-live.co.uk/sport/leeds-united/time-kill-fear-talking-up-35127760",
@@ -3606,14 +3675,6 @@
    "category": "Matches"
   },
   {
-   "title": "Stuart Dallas joins veterans for Christmas dinner at Elland Road",
-   "url": "https://www.leedsunited.com/en/news/stuart-dallas-joins-veterans-for-christmas-dinner-at-elland-road",
-   "source": "Leeds United (official)",
-   "origin": "Leeds United (official)",
-   "date": "2026-12-30T12:00:00.000Z",
-   "category": "Players"
-  },
-  {
    "title": "Leeds United 27-28 Home Kit Info Leaked",
    "url": "https://www.footyheadlines.com/1041303232/leeds-united-27-28-home-kit-info-leaked.html",
    "source": "Footy Headlines",
@@ -3663,7 +3724,7 @@
    "auto": true,
    "status": "ok",
    "count": 20,
-   "lastOk": "2027-01-02T08:10:14.340Z",
+   "lastOk": "2027-01-02T09:10:13.682Z",
    "rating": 0.85,
    "change": 0,
    "judged": 0,
@@ -3678,7 +3739,7 @@
    "auto": true,
    "status": "ok",
    "count": 15,
-   "lastOk": "2027-01-02T08:10:14.340Z",
+   "lastOk": "2027-01-02T09:10:13.682Z",
    "rating": 0.75,
    "change": 0,
    "judged": 0,
@@ -3693,7 +3754,7 @@
    "auto": true,
    "status": "ok",
    "count": 10,
-   "lastOk": "2027-01-02T08:10:14.340Z",
+   "lastOk": "2027-01-02T09:10:13.682Z",
    "rating": 0.5,
    "change": 0,
    "judged": 0,
@@ -3707,13 +3768,13 @@
    "reliability": 0.3,
    "auto": true,
    "status": "ok",
-   "count": 84,
-   "lastOk": "2027-01-02T08:10:14.340Z",
-   "rating": 0.2571428571428571,
+   "count": 83,
+   "lastOk": "2027-01-02T09:10:13.682Z",
+   "rating": 0.2586206896551724,
    "change": -4,
    "judged": 0,
    "right": 0,
-   "headlines": 20,
+   "headlines": 21,
    "misleading": 3,
    "lost": 4
   },
@@ -3725,8 +3786,8 @@
    "reliability": 0.35,
    "auto": true,
    "status": "ok",
-   "count": 190,
-   "lastOk": "2027-01-02T08:10:14.340Z",
+   "count": 188,
+   "lastOk": "2027-01-02T09:10:13.682Z",
    "rating": 0.35,
    "change": 0,
    "judged": 0,
@@ -3740,8 +3801,8 @@
    "reliability": 0.9,
    "auto": true,
    "status": "ok",
-   "count": 23,
-   "lastOk": "2027-01-02T08:10:14.340Z",
+   "count": 24,
+   "lastOk": "2027-01-02T09:10:13.682Z",
    "rating": 0.9,
    "change": 0,
    "judged": 0,
@@ -3756,7 +3817,7 @@
    "auto": true,
    "status": "ok",
    "count": 9,
-   "lastOk": "2027-01-02T08:10:14.340Z",
+   "lastOk": "2027-01-02T09:10:13.682Z",
    "rating": 0.88,
    "change": 0,
    "judged": 0,
@@ -3771,7 +3832,7 @@
    "auto": true,
    "status": "ok",
    "count": 20,
-   "lastOk": "2027-01-02T08:10:14.340Z",
+   "lastOk": "2027-01-02T09:10:13.682Z",
    "rating": 0.85,
    "change": 0,
    "judged": 0,
@@ -3786,7 +3847,7 @@
    "auto": true,
    "status": "ok",
    "count": 25,
-   "lastOk": "2027-01-02T08:10:14.340Z",
+   "lastOk": "2027-01-02T09:10:13.682Z",
    "rating": 0.6,
    "change": 0,
    "judged": 0,
@@ -3801,7 +3862,7 @@
    "auto": true,
    "status": "ok",
    "count": 100,
-   "lastOk": "2027-01-02T08:10:14.340Z",
+   "lastOk": "2027-01-02T09:10:13.682Z",
    "rating": 0.9,
    "change": 0,
    "judged": 0,
@@ -3816,7 +3877,7 @@
    "auto": true,
    "status": "ok",
    "count": 3,
-   "lastOk": "2027-01-02T08:10:14.340Z",
+   "lastOk": "2027-01-02T09:10:13.682Z",
    "rating": 0.85,
    "change": 0,
    "judged": 0,
@@ -3831,7 +3892,7 @@
    "auto": true,
    "status": "ok",
    "count": 24,
-   "lastOk": "2027-01-02T08:10:14.340Z",
+   "lastOk": "2027-01-02T09:10:13.682Z",
    "rating": 0.9,
    "change": 0,
    "judged": 0,
@@ -3846,7 +3907,7 @@
    "auto": true,
    "status": "ok",
    "count": 10,
-   "lastOk": "2027-01-02T08:10:14.340Z",
+   "lastOk": "2027-01-02T09:10:13.682Z",
    "rating": 0.7,
    "change": 0,
    "judged": 0,
@@ -3861,7 +3922,7 @@
    "auto": true,
    "status": "ok",
    "count": 10,
-   "lastOk": "2027-01-02T08:10:14.340Z",
+   "lastOk": "2027-01-02T09:10:13.682Z",
    "rating": 0.8,
    "change": 0,
    "judged": 0,
@@ -3876,7 +3937,7 @@
    "auto": true,
    "status": "ok",
    "count": 100,
-   "lastOk": "2027-01-02T08:10:14.340Z",
+   "lastOk": "2027-01-02T09:10:13.682Z",
    "rating": 0.55,
    "change": 0,
    "judged": 0,
@@ -3891,7 +3952,7 @@
    "auto": true,
    "status": "ok",
    "count": 50,
-   "lastOk": "2027-01-02T08:10:14.340Z",
+   "lastOk": "2027-01-02T09:10:13.682Z",
    "rating": 0.6,
    "change": 0,
    "judged": 0,
@@ -3906,7 +3967,7 @@
    "auto": true,
    "status": "ok",
    "count": 4,
-   "lastOk": "2027-01-02T08:10:14.340Z",
+   "lastOk": "2027-01-02T09:10:13.682Z",
    "rating": 0.75,
    "change": 0,
    "judged": 0,
@@ -4261,7 +4322,7 @@
     }
    ]
   },
-  "checked": "2027-01-02T08:10:14.340Z",
+  "checked": "2027-01-02T09:10:13.682Z",
   "tvAt": "2027-01-02T07:10:29.892Z",
   "officials": {
    "referee": "Paul Tierney",
@@ -5574,7 +5635,7 @@
     ]
    }
   ],
-  "at": "2027-01-02T08:10:14.340Z",
+  "at": "2027-01-02T09:10:13.682Z",
   "week": {
    "no": 19,
    "matches": [
@@ -6194,7 +6255,7 @@
     "until": "8 January 2027"
    }
   ],
-  "at": "2027-01-02T08:10:14.340Z"
+  "at": "2027-01-02T09:10:13.682Z"
  },
  "window": {
   "name": "January 2027",
@@ -6309,6 +6370,13 @@
    },
    {
     "name": "Leeds Live",
+    "right": 0,
+    "judged": 0,
+    "open": 1,
+    "rating": 60
+   },
+   {
+    "name": "Marca",
     "right": 0,
     "judged": 0,
     "open": 1,
@@ -6624,13 +6692,18 @@
   ]
  },
  "brief": {
-  "at": "2027-01-02T08:10:21.302Z",
+  "at": "2027-01-02T09:10:24.013Z",
   "overall": null,
   "points": [
    {
     "topic": "Transfers",
-    "text": "Reuben Lopata-White has extended his loan move to Altrincham.",
+    "text": "Harry Gray is reportedly set to be recalled from his loan at Sheffield Wednesday. Reuben Lopata-White has extended his loan at Altrincham.",
     "from": [
+     {
+      "title": "Leeds player in loan club's squad today set for recall as next step lined up - report",
+      "url": "https://motleedsnews.com/transfers/what-leeds-united-now-have-planned-for-harry-gray-as-sheffield-wednesday-recall-imminent",
+      "source": "MOT Leeds News"
+     },
      {
       "title": "Reuben Lopata-White extends Altrincham loan",
       "url": "https://www.leedsunited.com/en/news/reuben-lopata-white-extends-altrincham-loan",
@@ -6643,29 +6716,8 @@
     "text": "Daniel Farke has signed a two-year contract extension, committing his future to Elland Road until the summer of 2029.",
     "from": [
      {
-      "title": "Leeds United 3 Everton 1: Daniel Farke celebrates new deal in style as Whites carry intensity into 2027",
-      "url": "https://www.yorkshirepost.co.uk/sport/football/leeds-united-3-everton-1-daniel-farke-9535717",
-      "source": "Yorkshire Post"
-     },
-     {
       "title": "Sam Matterface delivers reminder to Leeds fans in honest verdict on Daniel Farke's new contract",
       "url": "https://motleedsnews.com/next-manager/sam-matterface-delivers-reminder-to-leeds-fans-in-honest-verdict-on-daniel-farkes-new-contract",
-      "source": "MOT Leeds News"
-     }
-    ]
-   },
-   {
-    "topic": "Transfers",
-    "text": "Harry Gray is reportedly set to be recalled from his loan spell at Sheffield Wednesday.",
-    "from": [
-     {
-      "title": "Sheffield Wednesday confirm January transfer decision on Leeds United youngster Harry Gray",
-      "url": "https://www.yorkshireeveningpost.co.uk/sport/football/leeds-united/leeds-united-transfers-harry-gray-sheffield-wednesday-9535711",
-      "source": "Yorkshire Evening Post"
-     },
-     {
-      "title": "Leeds player in loan club's squad today set for recall as next step lined up - report",
-      "url": "https://motleedsnews.com/transfers/what-leeds-united-now-have-planned-for-harry-gray-as-sheffield-wednesday-recall-imminent",
       "source": "MOT Leeds News"
      }
     ]
@@ -6693,6 +6745,6 @@
     ]
    }
   ],
-  "stories": 27
+  "stories": 28
  }
 }
