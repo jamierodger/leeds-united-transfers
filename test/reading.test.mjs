@@ -6,7 +6,7 @@ import { readStory } from '../src/read.mjs';
 import { train, topicOf, topicFor, lessons, setLessons } from '../src/topics.mjs';
 import { parseReader, applyReader, applyCorrections, applyLessons, secondRead } from '../src/reader.mjs';
 import { credibility, build } from '../src/score.mjs'; import { run } from '../src/collect.mjs';
-import { updateSquad } from '../src/squad.mjs';
+import { updateSquad } from '../src/squad.mjs'; import { mendLoans } from '../src/season.mjs'; import { readSitemap } from '../src/feeds.mjs';
 const src = id => sources.feeds.find(s => s.id === id), mot = src('mot'), book = Object.fromEntries([['Jaka Bijol'], ['Ethan Ampadu'], ['Lukas Nmecha'], ['James Trafford'], ['Ilia Gruev'], ['Dominic Calvert-Lewin']].map(([name]) => [norm(name), { name, status: 'here' }]));
 const read = async (title, slug, body, more = {}) => { setBook(structuredClone(book)); const state = { players: {}, book }, wiki = async n => /Gloukh|Sanusi|Page|Nmecha|Bijol|Ampadu|Trafford|Gruev|Yamal/.test(n) ? { id: (state.players[norm(n).replace(/ /g, '-')] ??= { name: n, club: /Gloukh/.test(n) ? 'Ajax' : /Sanusi/.test(n) ? 'FC Porto' : null }, norm(n).replace(/ /g, '-')) } : null;
   return readStory({ title, url: 'https://motleedsnews.com/transfers/' + slug, desc: '', body, tags: [], date: new Date('2026-12-27'), ...more }, more.src || mot, { state, wiki }); };
@@ -174,4 +174,14 @@ test('agreeing with a topic teaches the app too, but only the club whose story i
   const c = { url: 'https://x.co/a', title: 'Duo open new cafe', topic: 'Players', at: 'x' }, ours = { reports: [{ title: c.title, url: c.url, category: 'Players', unsure: true, source: 'BBC Sport', players: [] }], players: {} }, theirs = { reports: [], players: {} };
   applyCorrections(ours, [c], () => {}); applyCorrections(theirs, [c], () => {});
   assert.deepEqual([ours.reports[0].category, ours.reports[0].unsure, ours.lessons.map(l => l.by), theirs.lessons ?? []], ['Players', undefined, ['owner'], []]);
+});
+test('a saved link that has our own loan player joining us is put right, and nobody else is touched', () => {
+  const now = Date.parse('2027-01-02'), link = (id, club, x) => ({ id, dir: 'in', club, ...x }), state = { players: { bo: { name: 'Bo Sample' }, al: { name: 'Al Best' } }, season: { deals: [{ name: 'Bo Sample', type: 'loan-out', club: 'Port Vale', until: '30 June 2027' }] }, reports: [{ players: [link('bo', 'Port Vale'), link('al', 'Port Vale')] }] };
+  mendLoans(state, now); assert.deepEqual(state.reports[0].players, [{ id: 'bo', dir: 'out', club: null }, link('al', 'Port Vale')]);
+});
+test('a page taken down does not make the club site look broken, but a real refusal still does, and says why', async () => {
+  const now = Date.parse('2027-01-02T12:00Z'), map = mod => `<urlset><url><loc>https://x.co/en/news/gone-page</loc><lastmod>${mod}</lastmod></url></urlset>`, go = (status, mod = '2027-01-01T12:00:00Z') => readSitemap(map(mod), async () => new Response('', { status }), new Set(), now);
+  const a = await go(404); assert.deepEqual([a.length, a[0].skip, aboutLeeds(a[0], { leedsOnly: true })], [1, true, false]); // set aside by the collector, so it is not asked for again
+  assert.deepEqual(await go(404, '2027-01-02T11:00:00Z'), []); // just listed: look again next time
+  await assert.rejects(go(403), /could not be read \(403, 1 new\)/);
 });

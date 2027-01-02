@@ -69,6 +69,11 @@ export async function updateSeason(state, { f = fetch, now = Date.now(), log = (
   } catch (e) { log(`✗ Season page: ${e.message}. Keeping the last copy`); }
 }
 export const loansOut = (state, now) => (state.season?.deals || []).filter(d => d.type === 'loan-out' && (!d.until || +new Date(d.until + ' 23:59 UTC') > now) && !Object.values(state.book || {}).some(e => norm(e.name) === norm(d.name) && e.status !== 'loan-out'));
+// Our own youngsters out on loan, saved as joining us before the app knew they were ours, are put right. They are coming back or moving on, and not to the club they are already at.
+export function mendLoans(state, now, log = () => {}) {
+  let n = 0; for (const d of loansOut(state, now)) for (const r of state.reports) for (const p of r.players) if (p.dir === 'in' && !p.done && norm(state.players[p.id]?.name ?? p.id) === norm(d.name)) { p.dir = 'out'; if (p.club && norm(p.club) === norm(d.club)) p.club = null; n++; }
+  if (n) log(`✓ ${n} links put right for our own players out on loan`);
+}
 const KIND = { joined: 'in', left: 'out', loaned: 'loan-out', returned: 'returned' };
 export function seasonView(state, now) {
   const deals = (state.season?.deals || []).map(({ page, ...d }) => ({ ...d, by: 'Wikipedia' }));
