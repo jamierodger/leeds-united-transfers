@@ -651,7 +651,7 @@
   }
  ],
  "moves": [],
- "updated": "2027-01-02T10:10:14.978Z",
+ "updated": "2027-01-02T11:01:35.364Z",
  "seeded": false,
  "players": [
   {
@@ -684,7 +684,7 @@
      "1 original source, strongest: Marca"
     ]
    },
-   "heat": 0.93,
+   "heat": 0.92,
    "trend": "new",
    "days": [
     0,
@@ -746,7 +746,7 @@
      "Repeated on 4 days over 11 days"
     ]
    },
-   "heat": 0.92,
+   "heat": 0.91,
    "trend": "hotter",
    "days": [
     0,
@@ -829,7 +829,7 @@
      "2 original sources, strongest: Sports Mole"
     ]
    },
-   "heat": 0.84,
+   "heat": 0.83,
    "trend": "steady",
    "days": [
     0,
@@ -898,7 +898,7 @@
      "1 original source, strongest: MOT Leeds News"
     ]
    },
-   "heat": 0.66,
+   "heat": 0.65,
    "trend": "new",
    "days": [
     0,
@@ -1033,90 +1033,6 @@
    ]
   },
   {
-   "id": "camilo-duran",
-   "name": "Camilo Durán",
-   "done": null,
-   "dir": "in",
-   "no": null,
-   "clubs": [
-    "Celtic"
-   ],
-   "age": 24,
-   "nat": "Colombian",
-   "pos": "forward",
-   "stats": {
-    "club": "Celtic",
-    "apps": 20,
-    "goals": 15
-   },
-   "wiki": "https://en.wikipedia.org/wiki/Camilo_Dur%C3%A1n",
-   "verified": true,
-   "stage": "Interest",
-   "firm": [
-    "Celtic"
-   ],
-   "cred": {
-    "score": 62,
-    "label": "Credible",
-    "why": [
-     "3 original sources, strongest: Daily Mail",
-     "Repeated on 4 days over 30 days"
-    ]
-   },
-   "heat": 0.5,
-   "trend": "hotter",
-   "days": [
-    0,
-    0,
-    1,
-    0,
-    0,
-    1,
-    0,
-    0,
-    0,
-    0,
-    0,
-    1,
-    0,
-    0
-   ],
-   "first": "2026-11-30T12:00:00.000Z",
-   "last": "2026-12-30T11:13:54.000Z",
-   "reports": [
-    {
-     "title": "Man Utd, Tottenham 'closely monitoring' Leeds United-linked attacker ahead of January transfer window",
-     "url": "https://www.sportsmole.co.uk/football/celtic/transfer-talk/news/man-utd-tottenham-monitoring-leeds-linked-attacker-ahead-of-january-window_612080.html",
-     "source": "Sports Mole",
-     "origin": "Sports Mole",
-     "date": "2026-12-30T11:13:54.000Z",
-     "note": "This is about Camilo Durán"
-    },
-    {
-     "title": "‘Decisive’ conditions for Leeds to seal record-breaking deal for £30m striker - report",
-     "url": "https://motleedsnews.com/transfers/what-could-be-decisive-for-leeds-to-seal-record-breaking-camilo-duran-transfer-from-celtic",
-     "source": "MOT Leeds News",
-     "origin": "MOT Leeds News",
-     "date": "2026-12-25T10:00:00.000Z",
-     "note": "This is about Camilo Durán"
-    },
-    {
-     "title": "Leeds may now be tempted to sign summer targets they've already identified in January - report",
-     "url": "https://motleedsnews.com/transfers/leeds-may-want-to-trigger-early-bilal-el-khannouss-or-camilo-duran-transfer-for-special-feat",
-     "source": "MOT Leeds News",
-     "origin": "Daily Mail",
-     "date": "2026-12-21T12:00:00.000Z"
-    },
-    {
-     "title": "‘Finished’ £25m Elland Road player could leave in January",
-     "url": "https://www.sportsmole.co.uk/football/leeds-united/transfer-talk/news/finished-elland-roads-gbp25m-leeds-star-could-leave-in-january_610196.html",
-     "source": "Sports Mole",
-     "origin": "Sports Mole",
-     "date": "2026-11-30T12:00:00.000Z"
-    }
-   ]
-  },
-  {
    "id": "conor-gallagher",
    "name": "Conor Gallagher",
    "done": null,
@@ -1195,71 +1111,86 @@
    ]
   },
   {
-   "id": "louis-page",
-   "name": "Louis Page",
+   "id": "camilo-duran",
+   "name": "Camilo Durán",
    "done": null,
    "dir": "in",
    "no": null,
    "clubs": [
-    "Leicester City"
+    "Celtic"
    ],
-   "age": 18,
-   "nat": "English",
-   "pos": "midfielder",
+   "age": 24,
+   "nat": "Colombian",
+   "pos": "forward",
    "stats": {
-    "club": "Leicester City",
-    "apps": 37,
-    "goals": 2
+    "club": "Celtic",
+    "apps": 20,
+    "goals": 15
    },
-   "wiki": "https://en.wikipedia.org/wiki/Louis_Page_(footballer%2C_born_2008)",
+   "wiki": "https://en.wikipedia.org/wiki/Camilo_Dur%C3%A1n",
    "verified": true,
-   "stage": "Talks",
+   "stage": "Interest",
    "firm": [
-    "Leicester City"
+    "Celtic"
    ],
    "cred": {
-    "score": 56,
+    "score": 62,
     "label": "Credible",
     "why": [
-     "2 original sources, strongest: Leicestershire Live"
+     "3 original sources, strongest: Daily Mail",
+     "Repeated on 4 days over 30 days"
     ]
    },
-   "heat": 0.48,
-   "trend": "colder",
+   "heat": 0.49,
+   "trend": "hotter",
    "days": [
     0,
     0,
+    1,
+    0,
+    0,
+    1,
     0,
     0,
     0,
     0,
     0,
-    0,
-    2,
-    0,
-    0,
-    0,
+    1,
     0,
     0
    ],
-   "first": "2026-12-27T17:00:00.000Z",
-   "last": "2026-12-27T22:31:40.000Z",
+   "first": "2026-11-30T12:00:00.000Z",
+   "last": "2026-12-30T11:13:54.000Z",
    "reports": [
     {
-     "title": "Leeds United transfer news: Whites 'prepare move' for Leicester City youngster",
-     "url": "https://www.sportsmole.co.uk/football/leeds-united/transfer-talk/news/leeds-prepare-move-for-man-utd-liverpool-linked-youngster_611927.html",
+     "title": "Man Utd, Tottenham 'closely monitoring' Leeds United-linked attacker ahead of January transfer window",
+     "url": "https://www.sportsmole.co.uk/football/celtic/transfer-talk/news/man-utd-tottenham-monitoring-leeds-linked-attacker-ahead-of-january-window_612080.html",
      "source": "Sports Mole",
      "origin": "Sports Mole",
-     "date": "2026-12-27T22:31:40.000Z",
-     "note": "This is about Louis Page"
+     "date": "2026-12-30T11:13:54.000Z",
+     "note": "This is about Camilo Durán"
     },
     {
-     "title": "Leeds have green light to open talks for new January signing, bid ready - report",
-     "url": "https://motleedsnews.com/transfers/leeds-united-prepare-move-for-teenage-sensation-louis-page-as-leicesters-sale-stance-emerges",
+     "title": "‘Decisive’ conditions for Leeds to seal record-breaking deal for £30m striker - report",
+     "url": "https://motleedsnews.com/transfers/what-could-be-decisive-for-leeds-to-seal-record-breaking-camilo-duran-transfer-from-celtic",
      "source": "MOT Leeds News",
-     "origin": "Leicestershire Live",
-     "date": "2026-12-27T17:00:00.000Z",
-     "note": "This is about Louis Page"
+     "origin": "MOT Leeds News",
+     "date": "2026-12-25T10:00:00.000Z",
+     "note": "This is about Camilo Durán"
+    },
+    {
+     "title": "Leeds may now be tempted to sign summer targets they've already identified in January - report",
+     "url": "https://motleedsnews.com/transfers/leeds-may-want-to-trigger-early-bilal-el-khannouss-or-camilo-duran-transfer-for-special-feat",
+     "source": "MOT Leeds News",
+     "origin": "Daily Mail",
+     "date": "2026-12-21T12:00:00.000Z"
+    },
+    {
+     "title": "‘Finished’ £25m Elland Road player could leave in January",
+     "url": "https://www.sportsmole.co.uk/football/leeds-united/transfer-talk/news/finished-elland-roads-gbp25m-leeds-star-could-leave-in-january_610196.html",
+     "source": "Sports Mole",
+     "origin": "Sports Mole",
+     "date": "2026-11-30T12:00:00.000Z"
     }
    ]
   },
@@ -1321,6 +1252,75 @@
    ]
   },
   {
+   "id": "louis-page",
+   "name": "Louis Page",
+   "done": null,
+   "dir": "in",
+   "no": null,
+   "clubs": [
+    "Leicester City"
+   ],
+   "age": 18,
+   "nat": "English",
+   "pos": "midfielder",
+   "stats": {
+    "club": "Leicester City",
+    "apps": 37,
+    "goals": 2
+   },
+   "wiki": "https://en.wikipedia.org/wiki/Louis_Page_(footballer%2C_born_2008)",
+   "verified": true,
+   "stage": "Talks",
+   "firm": [
+    "Leicester City"
+   ],
+   "cred": {
+    "score": 56,
+    "label": "Credible",
+    "why": [
+     "2 original sources, strongest: Leicestershire Live"
+    ]
+   },
+   "heat": 0.47,
+   "trend": "colder",
+   "days": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    2,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "first": "2026-12-27T17:00:00.000Z",
+   "last": "2026-12-27T22:31:40.000Z",
+   "reports": [
+    {
+     "title": "Leeds United transfer news: Whites 'prepare move' for Leicester City youngster",
+     "url": "https://www.sportsmole.co.uk/football/leeds-united/transfer-talk/news/leeds-prepare-move-for-man-utd-liverpool-linked-youngster_611927.html",
+     "source": "Sports Mole",
+     "origin": "Sports Mole",
+     "date": "2026-12-27T22:31:40.000Z",
+     "note": "This is about Louis Page"
+    },
+    {
+     "title": "Leeds have green light to open talks for new January signing, bid ready - report",
+     "url": "https://motleedsnews.com/transfers/leeds-united-prepare-move-for-teenage-sensation-louis-page-as-leicesters-sale-stance-emerges",
+     "source": "MOT Leeds News",
+     "origin": "Leicestershire Live",
+     "date": "2026-12-27T17:00:00.000Z",
+     "note": "This is about Louis Page"
+    }
+   ]
+  },
+  {
    "id": "mateo-joseph",
    "name": "Mateo Joseph",
    "done": null,
@@ -1351,7 +1351,7 @@
      "Someone involved has denied or played it down"
     ]
    },
-   "heat": 0.43,
+   "heat": 0.42,
    "trend": "hotter",
    "days": [
     0,
@@ -1490,7 +1490,7 @@
      "Only opinion or pundit talk, so scored low"
     ]
    },
-   "heat": 0.36,
+   "heat": 0.35,
    "trend": "colder",
    "days": [
     0,
@@ -2514,6 +2514,14 @@
  ],
  "news": [
   {
+   "title": "David Moyes defeat at Leeds United verdict with goal issue but frank admission from Everton boss",
+   "url": "https://www.yorkshireeveningpost.co.uk/sport/football/leeds-united/leeds-united-david-moyes-everton-9535937",
+   "source": "Yorkshire Evening Post",
+   "origin": "Yorkshire Evening Post",
+   "date": "2027-01-02T10:37:42.000Z",
+   "category": "Manager and staff"
+  },
+  {
    "title": "“Wake up call” - Daniel Farke’s Leeds United v Everton fear in victory verdict and small “not necessary” gripe",
    "url": "https://www.yorkshireeveningpost.co.uk/sport/football/leeds-united/leeds-united-daniel-farke-everton-9535907",
    "source": "Yorkshire Evening Post",
@@ -2610,7 +2618,7 @@
    "source": "Daily Mail",
    "origin": "Daily Mail",
    "date": "2027-01-01T22:59:04.000Z",
-   "category": "Fans and community"
+   "category": "Players"
   },
   {
    "title": "I'm happy to have Calvert-Lewin - Farke",
@@ -2626,7 +2634,7 @@
    "source": "BBC Sport",
    "origin": "BBC Sport",
    "date": "2027-01-01T22:44:00.000Z",
-   "category": "Fans and community"
+   "category": "Players"
   },
   {
    "title": "Leeds beat struggling Everton to jump into top four",
@@ -2642,7 +2650,7 @@
    "source": "Sky Sports",
    "origin": "Sky Sports",
    "date": "2027-01-01T22:17:00.000Z",
-   "category": "Fans and community"
+   "category": "Players"
   },
   {
    "title": "MOT View: 9/10 duo shine but 4/10 attacker gets lowest score - Leeds player ratings vs Everton",
@@ -2738,7 +2746,7 @@
    "source": "Yorkshire Post",
    "origin": "Yorkshire Post",
    "date": "2027-01-01T21:54:20.000Z",
-   "category": "Manager and staff",
+   "category": "Matches",
    "contract": true
   },
   {
@@ -2755,7 +2763,7 @@
    "source": "Sky Sports",
    "origin": "Sky Sports",
    "date": "2027-01-01T21:45:00.000Z",
-   "category": "Premier League"
+   "category": "Matches"
   },
   {
    "title": "IT'S THREE! Calvert-Lewin scores against former club Everton",
@@ -2763,7 +2771,7 @@
    "source": "Sky Sports",
    "origin": "Sky Sports",
    "date": "2027-01-01T20:55:00.000Z",
-   "category": "Premier League"
+   "category": "Matches"
   },
   {
    "title": "Leeds fans taunt Jordan Pickford with chant after 'brilliant' scenes vs Everton",
@@ -2779,7 +2787,7 @@
    "source": "Sky Sports",
    "origin": "Sky Sports",
    "date": "2027-01-01T20:33:00.000Z",
-   "category": "Premier League"
+   "category": "Matches"
   },
   {
    "title": "Okafor sends Elland Road wild with early opener against Everton",
@@ -2964,7 +2972,7 @@
    "source": "Leeds United (official)",
    "origin": "Leeds United (official)",
    "date": "2027-01-01T12:00:00.000Z",
-   "category": "Players"
+   "category": "Matches"
   },
   {
    "title": "‘Happy New Year’ - Everton win the perfect start to 2027 says Noah Okafor",
@@ -2972,7 +2980,7 @@
    "source": "Leeds United (official)",
    "origin": "Leeds United (official)",
    "date": "2027-01-01T12:00:00.000Z",
-   "category": "Premier League"
+   "category": "Matches"
   },
   {
    "title": "Farke on Leeds United performance and Calvert-Lewin's 'fire' against former club Everton",
@@ -2980,7 +2988,7 @@
    "source": "Leeds United (official)",
    "origin": "Leeds United (official)",
    "date": "2027-01-01T12:00:00.000Z",
-   "category": "Manager and staff"
+   "category": "Matches"
   },
   {
    "title": "Full-time report as Leeds United blow Everton away in stellar first half",
@@ -2996,8 +3004,7 @@
    "source": "Leeds United (official)",
    "origin": "Leeds United (official)",
    "date": "2027-01-01T12:00:00.000Z",
-   "category": "Injuries and team news",
-   "unsure": true,
+   "category": "Manager and staff",
    "contract": true
   },
   {
@@ -3038,7 +3045,7 @@
    "source": "Yorkshire Evening Post",
    "origin": "Yorkshire Evening Post",
    "date": "2027-01-01T10:01:30.000Z",
-   "category": "Other club news"
+   "category": "Fans and community"
   },
   {
    "title": "Chris Sutton predicts what's 'written in the stars' for Leeds ace vs Everton tonight",
@@ -3135,7 +3142,7 @@
    "source": "Sports Mole",
    "origin": "Sports Mole",
    "date": "2026-12-31T18:28:28.000Z",
-   "category": "Transfer talk",
+   "category": "Manager and staff",
    "contract": true
   },
   {
@@ -3144,8 +3151,7 @@
    "source": "Sport Witness",
    "origin": "Sport Witness",
    "date": "2026-12-31T18:25:40.000Z",
-   "category": "Other club news",
-   "unsure": true
+   "category": "Transfer talk"
   },
   {
    "title": "Leeds hit five, Chelsea score four and Man United show bite. Who won the Premier League gameweek?",
@@ -3169,7 +3175,7 @@
    "source": "Yorkshire Evening Post",
    "origin": "Yorkshire Evening Post",
    "date": "2026-12-31T16:29:51.000Z",
-   "category": "Matches"
+   "category": "Injuries and team news"
   },
   {
    "title": "Gary Neville in one-word agreement as Leeds hailed on his own podcast",
@@ -3210,7 +3216,7 @@
    "source": "Leeds Live",
    "origin": "Leeds Live",
    "date": "2026-12-31T14:25:00.000Z",
-   "category": "Transfer talk",
+   "category": "Manager and staff",
    "contract": true
   },
   {
@@ -3219,7 +3225,7 @@
    "source": "MOT Leeds News",
    "origin": "MOT Leeds News",
    "date": "2026-12-31T14:16:33.000Z",
-   "category": "Matches",
+   "category": "Manager and staff",
    "contract": true
   },
   {
@@ -3228,7 +3234,7 @@
    "source": "The Guardian",
    "origin": "The Guardian",
    "date": "2026-12-31T14:06:04.000Z",
-   "category": "Other club news"
+   "category": "Players"
   },
   {
    "title": "Farke signs new Leeds contract",
@@ -3236,7 +3242,7 @@
    "source": "Sky Sports",
    "origin": "Sky Sports",
    "date": "2026-12-31T14:00:00.000Z",
-   "category": "Transfer talk",
+   "category": "Manager and staff",
    "contract": true
   },
   {
@@ -3245,7 +3251,7 @@
    "source": "Leeds Live",
    "origin": "Leeds Live",
    "date": "2026-12-31T14:00:00.000Z",
-   "category": "Transfer talk"
+   "category": "Manager and staff"
   },
   {
    "title": "Farke signs new Leeds deal until 2029",
@@ -3253,7 +3259,7 @@
    "source": "BBC Sport",
    "origin": "BBC Sport",
    "date": "2026-12-31T13:59:50.000Z",
-   "category": "Transfer talk"
+   "category": "Manager and staff"
   },
   {
    "title": "Daniel Farke’s new Leeds United contract length confirmed as Whites boss speaks out on new deal",
@@ -3279,7 +3285,7 @@
    "source": "Sport Witness",
    "origin": "Sport Witness",
    "date": "2026-12-31T12:34:07.000Z",
-   "category": "Other club news"
+   "category": "Transfer talk"
   },
   {
    "title": "Matchday programmes on sale for Everton clash",
@@ -3728,14 +3734,6 @@
    "category": "Fans and community"
   },
   {
-   "title": "Officials appointed for Everton clash",
-   "url": "https://www.leedsunited.com/en/news/officials-appointed-for-everton-clash",
-   "source": "Leeds United (official)",
-   "origin": "Leeds United (official)",
-   "date": "2026-12-30T12:00:00.000Z",
-   "category": "Matches"
-  },
-  {
    "title": "Leeds United 27-28 Home Kit Info Leaked",
    "url": "https://www.footyheadlines.com/1041303232/leeds-united-27-28-home-kit-info-leaked.html",
    "source": "Footy Headlines",
@@ -3785,7 +3783,7 @@
    "auto": true,
    "status": "ok",
    "count": 20,
-   "lastOk": "2027-01-02T10:10:14.978Z",
+   "lastOk": "2027-01-02T11:01:35.364Z",
    "rating": 0.85,
    "change": 0,
    "judged": 0,
@@ -3800,7 +3798,7 @@
    "auto": true,
    "status": "ok",
    "count": 15,
-   "lastOk": "2027-01-02T10:10:14.978Z",
+   "lastOk": "2027-01-02T11:01:35.364Z",
    "rating": 0.75,
    "change": 0,
    "judged": 0,
@@ -3815,7 +3813,7 @@
    "auto": true,
    "status": "ok",
    "count": 10,
-   "lastOk": "2027-01-02T10:10:14.978Z",
+   "lastOk": "2027-01-02T11:01:35.364Z",
    "rating": 0.5,
    "change": 0,
    "judged": 0,
@@ -3830,7 +3828,7 @@
    "auto": true,
    "status": "ok",
    "count": 84,
-   "lastOk": "2027-01-02T10:10:14.978Z",
+   "lastOk": "2027-01-02T11:01:35.364Z",
    "rating": 0.26,
    "change": -4,
    "judged": 0,
@@ -3848,7 +3846,7 @@
    "auto": true,
    "status": "ok",
    "count": 186,
-   "lastOk": "2027-01-02T10:10:14.978Z",
+   "lastOk": "2027-01-02T11:01:35.364Z",
    "rating": 0.35,
    "change": 0,
    "judged": 0,
@@ -3863,7 +3861,7 @@
    "auto": true,
    "status": "ok",
    "count": 24,
-   "lastOk": "2027-01-02T10:10:14.978Z",
+   "lastOk": "2027-01-02T11:01:35.364Z",
    "rating": 0.9,
    "change": 0,
    "judged": 0,
@@ -3877,8 +3875,8 @@
    "reliability": 0.88,
    "auto": true,
    "status": "ok",
-   "count": 9,
-   "lastOk": "2027-01-02T10:10:14.978Z",
+   "count": 10,
+   "lastOk": "2027-01-02T11:01:35.364Z",
    "rating": 0.88,
    "change": 0,
    "judged": 0,
@@ -3893,7 +3891,7 @@
    "auto": true,
    "status": "ok",
    "count": 20,
-   "lastOk": "2027-01-02T10:10:14.978Z",
+   "lastOk": "2027-01-02T11:01:35.364Z",
    "rating": 0.85,
    "change": 0,
    "judged": 0,
@@ -3908,7 +3906,7 @@
    "auto": true,
    "status": "ok",
    "count": 25,
-   "lastOk": "2027-01-02T10:10:14.978Z",
+   "lastOk": "2027-01-02T11:01:35.364Z",
    "rating": 0.6,
    "change": 0,
    "judged": 0,
@@ -3923,7 +3921,7 @@
    "auto": true,
    "status": "ok",
    "count": 100,
-   "lastOk": "2027-01-02T10:10:14.978Z",
+   "lastOk": "2027-01-02T11:01:35.364Z",
    "rating": 0.9,
    "change": 0,
    "judged": 0,
@@ -3938,7 +3936,7 @@
    "auto": true,
    "status": "ok",
    "count": 3,
-   "lastOk": "2027-01-02T10:10:14.978Z",
+   "lastOk": "2027-01-02T11:01:35.364Z",
    "rating": 0.85,
    "change": 0,
    "judged": 0,
@@ -3953,7 +3951,7 @@
    "auto": true,
    "status": "ok",
    "count": 24,
-   "lastOk": "2027-01-02T10:10:14.978Z",
+   "lastOk": "2027-01-02T11:01:35.364Z",
    "rating": 0.9,
    "change": 0,
    "judged": 0,
@@ -3968,7 +3966,7 @@
    "auto": true,
    "status": "ok",
    "count": 10,
-   "lastOk": "2027-01-02T10:10:14.978Z",
+   "lastOk": "2027-01-02T11:01:35.364Z",
    "rating": 0.7,
    "change": 0,
    "judged": 0,
@@ -3983,7 +3981,7 @@
    "auto": true,
    "status": "ok",
    "count": 10,
-   "lastOk": "2027-01-02T10:10:14.978Z",
+   "lastOk": "2027-01-02T11:01:35.364Z",
    "rating": 0.8,
    "change": 0,
    "judged": 0,
@@ -3998,7 +3996,7 @@
    "auto": true,
    "status": "ok",
    "count": 100,
-   "lastOk": "2027-01-02T10:10:14.978Z",
+   "lastOk": "2027-01-02T11:01:35.364Z",
    "rating": 0.55,
    "change": 0,
    "judged": 0,
@@ -4013,7 +4011,7 @@
    "auto": true,
    "status": "ok",
    "count": 50,
-   "lastOk": "2027-01-02T10:10:14.978Z",
+   "lastOk": "2027-01-02T11:01:35.364Z",
    "rating": 0.6,
    "change": 0,
    "judged": 0,
@@ -4028,7 +4026,7 @@
    "auto": true,
    "status": "ok",
    "count": 4,
-   "lastOk": "2027-01-02T10:10:14.978Z",
+   "lastOk": "2027-01-02T11:01:35.364Z",
    "rating": 0.75,
    "change": 0,
    "judged": 0,
@@ -4383,7 +4381,7 @@
     }
    ]
   },
-  "checked": "2027-01-02T10:10:14.978Z",
+  "checked": "2027-01-02T11:01:35.364Z",
   "tvAt": "2027-01-02T07:10:29.892Z",
   "officials": {
    "referee": "Paul Tierney",
@@ -5696,7 +5694,7 @@
     ]
    }
   ],
-  "at": "2027-01-02T10:10:14.978Z",
+  "at": "2027-01-02T11:01:35.364Z",
   "week": {
    "no": 19,
    "matches": [
@@ -6316,7 +6314,7 @@
     "until": "8 January 2027"
    }
   ],
-  "at": "2027-01-02T10:10:14.978Z"
+  "at": "2027-01-02T11:01:35.364Z"
  },
  "window": {
   "name": "January 2027",
@@ -6753,9 +6751,20 @@
   ]
  },
  "brief": {
-  "at": "2027-01-02T10:10:30.758Z",
+  "at": "2027-01-02T11:01:45.856Z",
   "overall": null,
   "points": [
+   {
+    "topic": "Manager",
+    "text": "Daniel Farke has signed a two-year contract extension, committing his future to Elland Road until the summer of 2029.",
+    "from": [
+     {
+      "title": "Sam Matterface delivers reminder to Leeds fans in honest verdict on Daniel Farke's new contract",
+      "url": "https://motleedsnews.com/next-manager/sam-matterface-delivers-reminder-to-leeds-fans-in-honest-verdict-on-daniel-farkes-new-contract",
+      "source": "MOT Leeds News"
+     }
+    ]
+   },
    {
     "topic": "Transfers",
     "text": "Reuben Lopata-White has extended his loan move with Altrincham.",
@@ -6764,22 +6773,6 @@
       "title": "Reuben Lopata-White extends Altrincham loan",
       "url": "https://www.leedsunited.com/en/news/reuben-lopata-white-extends-altrincham-loan",
       "source": "Leeds United (official)"
-     }
-    ]
-   },
-   {
-    "topic": "Manager",
-    "text": "Daniel Farke has signed a two-year contract extension, committing his future to Elland Road until the summer of 2029.",
-    "from": [
-     {
-      "title": "Leeds United 3 Everton 1: Daniel Farke celebrates new deal in style as Whites carry intensity into 2027",
-      "url": "https://www.yorkshirepost.co.uk/sport/football/leeds-united-3-everton-1-daniel-farke-9535717",
-      "source": "Yorkshire Post"
-     },
-     {
-      "title": "Sam Matterface delivers reminder to Leeds fans in honest verdict on Daniel Farke's new contract",
-      "url": "https://motleedsnews.com/next-manager/sam-matterface-delivers-reminder-to-leeds-fans-in-honest-verdict-on-daniel-farkes-new-contract",
-      "source": "MOT Leeds News"
      }
     ]
    },
@@ -6795,6 +6788,6 @@
     ]
    }
   ],
-  "stories": 28
+  "stories": 26
  }
 }
