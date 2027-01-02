@@ -99,18 +99,19 @@ export async function readSitemap(xml, f, seen, now, paths = '/en/news/[^/]+/?$'
   const fits = new RegExp(paths), twice = new Set();
   const list = [...xml.matchAll(/<url>([\s\S]*?)<\/url>/gi)].map(([, x]) => ({ url: safeUrl(clean(tag(x, 'loc'))), mod: new Date(clean(tag(x, 'lastmod'))) }))
     .filter(x => x.url && fits.test(x.url) && !twice.has(x.url) && twice.add(x.url) && now - x.mod < 14 * 864e5 && !seen.has(x.url)).sort((a, b) => b.mod - a.mod).slice(0, 20);
-  const out = [], why = []; let failed = 0;
+  const out = [], dead = [], why = []; let failed = 0;
   for (const x of list) {
     const r = await get(x.url, f).catch(e => { why.push(e.name === 'TimeoutError' ? 'timed out' : 'no answer'); return null; });
-    // A page taken down can stay in the sitemap. It is set aside for good, so one dead page does not make the whole site look broken. A very new one may just not be up yet.
-    if ([404, 410].includes(r?.status)) { if (now - x.mod > 6 * 36e5) out.push({ skip: true, title: '', url: x.url, date: new Date(now), desc: '', body: '', tags: [] }); continue; }
+    // A page taken down, or one that redirects to nowhere, can stay in the sitemap. It is set aside for good, so one dead page does not make the whole site look broken. A very new one may just not be up yet.
+    if (r && (r.status === 404 || r.status === 410 || (r.status >= 300 && r.status < 400))) { why.push(r.status); if (now - x.mod > 6 * 36e5) dead.push({ skip: true, title: '', url: x.url, date: new Date(now), desc: '', body: '', tags: [] }); continue; }
     if (!r?.ok) { if (r) why.push(r.status); failed++; continue; }
     const a = parseArticle(await r.text(), x.url); if (!a.title) { why.push('no headline'); failed++; continue; }
     if (isNaN(a.date)) a.date = now - x.mod < 864e5 && x.mod.toISOString().endsWith('T00:00:00.000Z') ? new Date(now) : x.mod; // no publish date on the page, so use when it last changed. Some sites give only the day
     if (+a.date > now) a.date = new Date(now); out.push(a);
   }
+  if (!out.length && dead.length > 2) { failed += dead.length; dead.length = 0; } // several at once, and nothing opened: more like a refusal, so nothing is set aside
   if (list.length && failed === list.length) throw new Error(`Articles could not be read (${[...new Set(why)].join(', ')}, ${failed} new)`);
-  return out;
+  return [...out, ...dead];
 }
 
 // For a site whose news page lists its stories but has no feed: read each new story's headline and date. paths says which links are stories.

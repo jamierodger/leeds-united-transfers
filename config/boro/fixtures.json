@@ -1,5 +1,5 @@
 {
- "_help": "Typed by hand, as the club's own fixture page cannot be read. Cup ties go here, and league games whose time has been announced but is not in the league's list yet. Times are UK times. Checked 1 January 2027 on ESPN and live TV listings.",
+ "_help": "Typed by hand, as the club's own fixture page cannot be read. Cup ties go here, and league games whose time has been announced but is not in the league's list yet. Times are UK times. Checked 2 January 2027 on live TV listings.",
  "games": [
   {
    "date": "2027-01-01",
@@ -41,6 +41,34 @@
    "date": "2027-01-30",
    "time": "15:00",
    "opponent": "Watford",
+   "home": true,
+   "comp": "Championship"
+  },
+  {
+   "date": "2027-02-05",
+   "time": "20:00",
+   "opponent": "Bristol City",
+   "home": false,
+   "comp": "Championship"
+  },
+  {
+   "date": "2027-02-16",
+   "time": "19:45",
+   "opponent": "Stoke City",
+   "home": true,
+   "comp": "Championship"
+  },
+  {
+   "date": "2027-02-19",
+   "time": "20:00",
+   "opponent": "Birmingham City",
+   "home": true,
+   "comp": "Championship"
+  },
+  {
+   "date": "2027-03-02",
+   "time": "19:45",
+   "opponent": "Blackburn Rovers",
    "home": true,
    "comp": "Championship"
   }
