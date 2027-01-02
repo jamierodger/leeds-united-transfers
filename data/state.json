@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02T11:35:59.994Z",
+ "updated": "2027-01-02T11:44:35.177Z",
  "reports": [
   {
    "title": "Premier League transfer news: What every club plans to do in 2027 January window",
@@ -9123,8 +9123,8 @@
    "players": [
     {
      "id": "harry-gray",
-     "dir": "in",
-     "club": "Sheffield Wednesday",
+     "dir": "out",
+     "club": null,
      "stage": "Interest",
      "denied": false
     }
@@ -10299,7 +10299,7 @@
    "reliability": 1,
    "auto": true,
    "status": "failed",
-   "error": "Articles could not be read",
+   "error": "Articles could not be read (307, 1 new)",
    "lastOk": "2027-01-02T06:10:17.453Z",
    "rating": 1,
    "change": 0,
@@ -10315,7 +10315,7 @@
    "auto": true,
    "status": "ok",
    "count": 20,
-   "lastOk": "2027-01-02T11:35:59.994Z",
+   "lastOk": "2027-01-02T11:44:35.177Z",
    "rating": 0.85,
    "change": 0,
    "judged": 0,
@@ -10330,7 +10330,7 @@
    "auto": true,
    "status": "ok",
    "count": 15,
-   "lastOk": "2027-01-02T11:35:59.994Z",
+   "lastOk": "2027-01-02T11:44:35.177Z",
    "rating": 0.75,
    "change": 0,
    "judged": 0,
@@ -10345,7 +10345,7 @@
    "auto": true,
    "status": "ok",
    "count": 10,
-   "lastOk": "2027-01-02T11:35:59.994Z",
+   "lastOk": "2027-01-02T11:44:35.177Z",
    "rating": 0.5,
    "change": 0,
    "judged": 0,
@@ -10360,7 +10360,7 @@
    "auto": true,
    "status": "ok",
    "count": 84,
-   "lastOk": "2027-01-02T11:35:59.994Z",
+   "lastOk": "2027-01-02T11:44:35.177Z",
    "rating": 0.26,
    "change": -4,
    "judged": 0,
@@ -10378,7 +10378,7 @@
    "auto": true,
    "status": "ok",
    "count": 185,
-   "lastOk": "2027-01-02T11:35:59.994Z",
+   "lastOk": "2027-01-02T11:44:35.177Z",
    "rating": 0.35,
    "change": 0,
    "judged": 0,
@@ -10393,7 +10393,7 @@
    "auto": true,
    "status": "ok",
    "count": 24,
-   "lastOk": "2027-01-02T11:35:59.994Z",
+   "lastOk": "2027-01-02T11:44:35.177Z",
    "rating": 0.9,
    "change": 0,
    "judged": 0,
@@ -10408,7 +10408,7 @@
    "auto": true,
    "status": "ok",
    "count": 11,
-   "lastOk": "2027-01-02T11:35:59.994Z",
+   "lastOk": "2027-01-02T11:44:35.177Z",
    "rating": 0.88,
    "change": 0,
    "judged": 0,
@@ -10423,7 +10423,7 @@
    "auto": true,
    "status": "ok",
    "count": 20,
-   "lastOk": "2027-01-02T11:35:59.994Z",
+   "lastOk": "2027-01-02T11:44:35.177Z",
    "rating": 0.85,
    "change": 0,
    "judged": 0,
@@ -10438,7 +10438,7 @@
    "auto": true,
    "status": "ok",
    "count": 25,
-   "lastOk": "2027-01-02T11:35:59.994Z",
+   "lastOk": "2027-01-02T11:44:35.177Z",
    "rating": 0.6,
    "change": 0,
    "judged": 0,
@@ -10453,7 +10453,7 @@
    "auto": true,
    "status": "ok",
    "count": 100,
-   "lastOk": "2027-01-02T11:35:59.994Z",
+   "lastOk": "2027-01-02T11:44:35.177Z",
    "rating": 0.9,
    "change": 0,
    "judged": 0,
@@ -10468,7 +10468,7 @@
    "auto": true,
    "status": "ok",
    "count": 3,
-   "lastOk": "2027-01-02T11:35:59.994Z",
+   "lastOk": "2027-01-02T11:44:35.177Z",
    "rating": 0.85,
    "change": 0,
    "judged": 0,
@@ -10483,7 +10483,7 @@
    "auto": true,
    "status": "ok",
    "count": 24,
-   "lastOk": "2027-01-02T11:35:59.994Z",
+   "lastOk": "2027-01-02T11:44:35.177Z",
    "rating": 0.9,
    "change": 0,
    "judged": 0,
@@ -10498,7 +10498,7 @@
    "auto": true,
    "status": "ok",
    "count": 10,
-   "lastOk": "2027-01-02T11:35:59.994Z",
+   "lastOk": "2027-01-02T11:44:35.177Z",
    "rating": 0.7,
    "change": 0,
    "judged": 0,
@@ -10513,7 +10513,7 @@
    "auto": true,
    "status": "ok",
    "count": 10,
-   "lastOk": "2027-01-02T11:35:59.994Z",
+   "lastOk": "2027-01-02T11:44:35.177Z",
    "rating": 0.8,
    "change": 0,
    "judged": 0,
@@ -10528,7 +10528,7 @@
    "auto": true,
    "status": "ok",
    "count": 100,
-   "lastOk": "2027-01-02T11:35:59.994Z",
+   "lastOk": "2027-01-02T11:44:35.177Z",
    "rating": 0.55,
    "change": 0,
    "judged": 0,
@@ -10543,7 +10543,7 @@
    "auto": true,
    "status": "ok",
    "count": 50,
-   "lastOk": "2027-01-02T11:35:59.994Z",
+   "lastOk": "2027-01-02T11:44:35.177Z",
    "rating": 0.6,
    "change": 0,
    "judged": 0,
@@ -10558,7 +10558,7 @@
    "auto": true,
    "status": "ok",
    "count": 4,
-   "lastOk": "2027-01-02T11:35:59.994Z",
+   "lastOk": "2027-01-02T11:44:35.177Z",
    "rating": 0.75,
    "change": 0,
    "judged": 0,
@@ -12620,7 +12620,7 @@
     "tbc": false
    }
   ],
-  "fixturesAt": 1798889759994,
+  "fixturesAt": 1798890275177,
   "lastMatch": 1798840525894,
   "next": "2027-01-06T20:15:00.000ZManchester City",
   "squad": [
@@ -14828,7 +14828,7 @@
    "19": "down",
    "20": "down"
   },
-  "at": 1798889759994,
+  "at": 1798890275177,
   "fixtures": [
    {
     "week": 1,
@@ -17613,7 +17613,7 @@
     "date": "2027-01-03T16:30:00.000Z"
    }
   },
-  "oddsAt": 1798889759994,
+  "oddsAt": 1798890275177,
   "played": {
    "ARS_COV": "2026-08-21T19:00:00.000Z",
    "HUL_MUN": "2026-08-22T11:30:00.000Z",
@@ -19536,7 +19536,7 @@
     "r": "L"
    }
   ],
-  "at": 1798889759994
+  "at": 1798890275177
  },
  "rivalsFixed": true,
  "verdicts": [],
@@ -20551,7 +20551,7 @@
    "Hull": "UC8MRV5E-Bi5qWomGjOF0ZQg",
    "Everton": "UCtK4QAczAN2mt2ow_jlGinQ"
   },
-  "at": 1798889759994
+  "at": 1798890275177
  },
  "passed": {
   "https://www.leedsunited.com/en/news/kicking-off-2027-how-to-watch-leeds-united-vs-everton": 1798835820439,
