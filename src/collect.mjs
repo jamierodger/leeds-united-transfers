@@ -6,7 +6,7 @@ import { lookup, lookupPages } from './players.mjs';
 import { build } from './score.mjs';
 import { updateMatchday, matchdayView } from './matchday.mjs';
 import { updateLeague, leagueView } from './league.mjs';
-import { updateSeason, seasonView, loansOut } from './season.mjs';
+import { updateSeason, seasonView, loansOut, mendLoans } from './season.mjs';
 import { updateDetails, addDetails } from './details.mjs';
 import { updateSheets } from './teams.mjs';
 import { updateReport } from './report.mjs';
@@ -54,6 +54,7 @@ export async function run(state, { f = fetch, now = Date.now(), log = console.lo
   updateSquad(state, { page, wiki: wikiSquad, now, log });
   learnResults(state, now); useFoundOutlets(state, now); useHonesty(state); setLessons(state.lessons);
   await updateSeason(state, { f, now, log });
+  mendLoans(state, now, log);
   // Refresh the whole squad and everyone being talked about in one or two requests, once a day.
   const live = new Set(state.reports.filter(r => now - new Date(r.date) < 30 * DAY).flatMap(r => r.players.map(p => p.id)));
   const lent = loansOut(state, now).filter(d => d.page);
