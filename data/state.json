@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02T04:10:14.790Z",
+ "updated": "2027-01-02T05:10:30.798Z",
  "reports": [
   {
    "title": "Premier League transfer news: What every club plans to do in 2027 January window",
@@ -8965,6 +8965,30 @@
    "opinion": false,
    "players": [],
    "ai": 1
+  },
+  {
+   "title": "Chris O’Connor: Leeds United are flying high in 2027 - now they must heed three cautionary tales",
+   "url": "https://www.yorkshireeveningpost.co.uk/sport/football/leeds-united/leeds-are-flying-high-now-they-must-heed-three-cautionary-tales-9535085",
+   "source": "Yorkshire Evening Post",
+   "date": "2027-01-02T04:30:46.000Z",
+   "category": "Other club news",
+   "origin": "Yorkshire Evening Post",
+   "kind": "report",
+   "opinion": false,
+   "players": [],
+   "ai": 1
+  },
+  {
+   "title": "What Daniel Farke, David Moyes and Sean Longstaff said on Dominic Calvert-Lewin death threat comments",
+   "url": "https://www.leeds-live.co.uk/sport/leeds-united/what-daniel-farke-david-moyes-35127774",
+   "source": "Leeds Live",
+   "date": "2027-01-02T05:00:00.000Z",
+   "category": "Injuries and team news",
+   "unsure": false,
+   "origin": "Leeds Live",
+   "kind": "report",
+   "opinion": false,
+   "players": []
   }
  ],
  "players": {
@@ -10075,7 +10099,7 @@
    "auto": true,
    "status": "ok",
    "count": 0,
-   "lastOk": "2027-01-02T04:10:14.790Z",
+   "lastOk": "2027-01-02T05:10:30.798Z",
    "rating": 1,
    "change": 0,
    "judged": 0,
@@ -10090,7 +10114,7 @@
    "auto": true,
    "status": "ok",
    "count": 20,
-   "lastOk": "2027-01-02T04:10:14.790Z",
+   "lastOk": "2027-01-02T05:10:30.798Z",
    "rating": 0.85,
    "change": 0,
    "judged": 0,
@@ -10105,7 +10129,7 @@
    "auto": true,
    "status": "ok",
    "count": 15,
-   "lastOk": "2027-01-02T04:10:14.790Z",
+   "lastOk": "2027-01-02T05:10:30.798Z",
    "rating": 0.75,
    "change": 0,
    "judged": 0,
@@ -10120,7 +10144,7 @@
    "auto": true,
    "status": "ok",
    "count": 10,
-   "lastOk": "2027-01-02T04:10:14.790Z",
+   "lastOk": "2027-01-02T05:10:30.798Z",
    "rating": 0.5,
    "change": 0,
    "judged": 0,
@@ -10135,7 +10159,7 @@
    "auto": true,
    "status": "ok",
    "count": 85,
-   "lastOk": "2027-01-02T04:10:14.790Z",
+   "lastOk": "2027-01-02T05:10:30.798Z",
    "rating": 0.2571428571428571,
    "change": -4,
    "judged": 0,
@@ -10152,8 +10176,8 @@
    "reliability": 0.35,
    "auto": true,
    "status": "ok",
-   "count": 200,
-   "lastOk": "2027-01-02T04:10:14.790Z",
+   "count": 199,
+   "lastOk": "2027-01-02T05:10:30.798Z",
    "rating": 0.35,
    "change": 0,
    "judged": 0,
@@ -10168,7 +10192,7 @@
    "auto": true,
    "status": "ok",
    "count": 23,
-   "lastOk": "2027-01-02T04:10:14.790Z",
+   "lastOk": "2027-01-02T05:10:30.798Z",
    "rating": 0.9,
    "change": 0,
    "judged": 0,
@@ -10182,8 +10206,8 @@
    "reliability": 0.88,
    "auto": true,
    "status": "ok",
-   "count": 8,
-   "lastOk": "2027-01-02T04:10:14.790Z",
+   "count": 9,
+   "lastOk": "2027-01-02T05:10:30.798Z",
    "rating": 0.88,
    "change": 0,
    "judged": 0,
@@ -10198,7 +10222,7 @@
    "auto": true,
    "status": "ok",
    "count": 20,
-   "lastOk": "2027-01-02T04:10:14.790Z",
+   "lastOk": "2027-01-02T05:10:30.798Z",
    "rating": 0.85,
    "change": 0,
    "judged": 0,
@@ -10213,7 +10237,7 @@
    "auto": true,
    "status": "ok",
    "count": 25,
-   "lastOk": "2027-01-02T04:10:14.790Z",
+   "lastOk": "2027-01-02T05:10:30.798Z",
    "rating": 0.6,
    "change": 0,
    "judged": 0,
@@ -10228,7 +10252,7 @@
    "auto": true,
    "status": "ok",
    "count": 100,
-   "lastOk": "2027-01-02T04:10:14.790Z",
+   "lastOk": "2027-01-02T05:10:30.798Z",
    "rating": 0.9,
    "change": 0,
    "judged": 0,
@@ -10243,7 +10267,7 @@
    "auto": true,
    "status": "ok",
    "count": 3,
-   "lastOk": "2027-01-02T04:10:14.790Z",
+   "lastOk": "2027-01-02T05:10:30.798Z",
    "rating": 0.85,
    "change": 0,
    "judged": 0,
@@ -10258,7 +10282,7 @@
    "auto": true,
    "status": "ok",
    "count": 24,
-   "lastOk": "2027-01-02T04:10:14.790Z",
+   "lastOk": "2027-01-02T05:10:30.798Z",
    "rating": 0.9,
    "change": 0,
    "judged": 0,
@@ -10273,7 +10297,7 @@
    "auto": true,
    "status": "ok",
    "count": 10,
-   "lastOk": "2027-01-02T04:10:14.790Z",
+   "lastOk": "2027-01-02T05:10:30.798Z",
    "rating": 0.7,
    "change": 0,
    "judged": 0,
@@ -10288,7 +10312,7 @@
    "auto": true,
    "status": "ok",
    "count": 10,
-   "lastOk": "2027-01-02T04:10:14.790Z",
+   "lastOk": "2027-01-02T05:10:30.798Z",
    "rating": 0.8,
    "change": 0,
    "judged": 0,
@@ -10303,7 +10327,7 @@
    "auto": true,
    "status": "ok",
    "count": 100,
-   "lastOk": "2027-01-02T04:10:14.790Z",
+   "lastOk": "2027-01-02T05:10:30.798Z",
    "rating": 0.55,
    "change": 0,
    "judged": 0,
@@ -10318,7 +10342,7 @@
    "auto": true,
    "status": "ok",
    "count": 50,
-   "lastOk": "2027-01-02T04:10:14.790Z",
+   "lastOk": "2027-01-02T05:10:30.798Z",
    "rating": 0.6,
    "change": 0,
    "judged": 0,
@@ -10333,7 +10357,7 @@
    "auto": true,
    "status": "ok",
    "count": 4,
-   "lastOk": "2027-01-02T04:10:14.790Z",
+   "lastOk": "2027-01-02T05:10:30.798Z",
    "rating": 0.75,
    "change": 0,
    "judged": 0,
@@ -12395,7 +12419,7 @@
     "tbc": false
    }
   ],
-  "fixturesAt": 1798863014790,
+  "fixturesAt": 1798866630798,
   "lastMatch": 1798840525894,
   "next": "2027-01-06T20:15:00.000ZManchester City",
   "squad": [
@@ -13569,7 +13593,8 @@
      "https://www.yorkshirepost.co.uk/sport/football/leeds-united-daniel-farke-dominic-calvert-lewin-everton-9535788": 0,
      "https://www.yorkshireeveningpost.co.uk/sport/football/leeds-united/leeds-united-dominic-calvert-lewin-everton-9535798": 0,
      "https://www.skysports.com/football/news/11715/13629242/dominic-calvert-lewin-leeds-striker-says-goal-against-everton-was-about-more-than-football-after-death-threats": 1,
-     "https://thesquareball.net/leeds-united/the-match-ball-leeds-united-3-1-everton-2nd-january-2027/": 0
+     "https://thesquareball.net/leeds-united/the-match-ball-leeds-united-3-1-everton-2nd-january-2027/": 0,
+     "https://www.leeds-live.co.uk/sport/leeds-united/what-daniel-farke-david-moyes-35127774": 1
     },
     "quotes": [
      {
@@ -13611,6 +13636,38 @@
       "score": 2,
       "source": "Sky Sports",
       "url": "https://www.skysports.com/football/news/11715/13629242/dominic-calvert-lewin-leeds-striker-says-goal-against-everton-was-about-more-than-football-after-death-threats"
+     },
+     {
+      "name": "Daniel Farke",
+      "role": "Leeds manager",
+      "text": "He's always fired up and wants to represent this white shirt in the best possible way, and always highly motivated.",
+      "score": 3,
+      "source": "Leeds Live",
+      "url": "https://www.leeds-live.co.uk/sport/leeds-united/what-daniel-farke-david-moyes-35127774"
+     },
+     {
+      "name": "Daniel Farke",
+      "role": "Leeds manager",
+      "text": "And of course, when you have a special ending not in the way that you wanted it to end, then of course it causes some emotions.",
+      "score": 3,
+      "source": "Leeds Live",
+      "url": "https://www.leeds-live.co.uk/sport/leeds-united/what-daniel-farke-david-moyes-35127774"
+     },
+     {
+      "name": "Dominic Calvert-Lewin",
+      "role": "Leeds",
+      "text": "When I left it was difficult because my wife put out a post on Instagram supporting me and she received a lot of backlash for that.",
+      "score": 2,
+      "source": "Leeds Live",
+      "url": "https://www.leeds-live.co.uk/sport/leeds-united/what-daniel-farke-david-moyes-35127774"
+     },
+     {
+      "name": "Dominic Calvert-Lewin",
+      "role": "Leeds",
+      "text": "I play for the badge on the front but also for the name on the back and today I was representing the Calvert-Lewin household.",
+      "score": 2,
+      "source": "Leeds Live",
+      "url": "https://www.leeds-live.co.uk/sport/leeds-united/what-daniel-farke-david-moyes-35127774"
      }
     ],
     "records": [],
@@ -13717,14 +13774,15 @@
     "crowd": "37,060",
     "url": "https://www.skysports.com/football/leeds-united-vs-everton/stats/4698429843558961232",
     "at": 1798848614560,
-    "final": true
+    "final": true,
+    "boss": "David Moyes"
    }
   }
  },
  "brief": {
-  "key": "v11|Leeds eye scoring sensation who's just enjoyed an 'astonishing' 2026 - report|Dominic Calvert-Lewin reveals how ‘death threats’ spurred on standout Leeds United showing vs Everton|Dominic Calvert-Lewin reveals him and his family received death threats from Everton fans after his move to Leeds in brutally honest live interview after scoring in win over former side|I'm happy to have Calvert-Lewin - Farke|My family received death threats - Calvert-Lewin|Calvert-Lewin: Scoring against Everton was about more than football|Calvert-Lewin describes win over Everton as 'more than football'|Leeds United 3 Everton 1: Daniel Farke celebrates new deal in style as Whites carry intensity into 2027|Leeds fans taunt Jordan Pickford with chant after 'brilliant' scenes vs Everton|Sheffield Wednesday confirm January transfer decision on Leeds United youngster Harry Gray|Sam Matterface delivers reminder to Leeds fans in honest verdict on Daniel Farke's new contract|Troy Deeney delivers 'Unbelievable' verdict on Leeds ace after what he's seen elsewhere|How important is Calvert-Lewin for Leeds and can they make Europe this season?|Leeds player in loan club's squad today set for recall as next step lined up - report|'Wow' - Shearer & Richards share same reaction to mad Lineker reveal on Leeds|Leeds star reigns supreme he ranks ahead of Ballon d'Or winner in stat reveal|Abbie Graham donates Christmas presents to Healthy Holidays children|Leeds United players set to be joined by mascots with a difference as club says thank you to fans|Reuben Lopata-White extends Altrincham loan|‘Great to be part of’ - Sean Longstaff on the group’s mentality after latest win|Farke on Leeds United performance and Calvert-Lewin's 'fire' against former club Everton|Ticket Information revealed for Chelsea clash|Leeds United fans on Hull City ‘demolition’, Anton Stach hope & Everton predictions|Henry Winter shares two-word reaction to Daniel Farke contract news at Leeds|Everything Daniel Farke has said on January transfer window amid Leeds United outlook|Leeds United new signings January 2027: Full list of confirmed transfers in and out, plus net spend|Why Leeds' rotations have been a Premier League revelation this season|Daniel Farke explains why is playing down Leeds United’s Europe talk with candid remarks",
-  "at": "2027-01-02T01:10:31.987Z",
-  "overall": "Leeds United have secured a new contract for Daniel Farke and are monitoring several players during the January transfer window.",
+  "key": "v11|Leeds eye scoring sensation who's just enjoyed an 'astonishing' 2026 - report|Chris O’Connor: Leeds United are flying high in 2027 - now they must heed three cautionary tales|Dominic Calvert-Lewin reveals how ‘death threats’ spurred on standout Leeds United showing vs Everton|Dominic Calvert-Lewin reveals him and his family received death threats from Everton fans after his move to Leeds in brutally honest live interview after scoring in win over former side|I'm happy to have Calvert-Lewin - Farke|My family received death threats - Calvert-Lewin|Calvert-Lewin: Scoring against Everton was about more than football|Calvert-Lewin describes win over Everton as 'more than football'|Leeds United 3 Everton 1: Daniel Farke celebrates new deal in style as Whites carry intensity into 2027|Leeds fans taunt Jordan Pickford with chant after 'brilliant' scenes vs Everton|Sheffield Wednesday confirm January transfer decision on Leeds United youngster Harry Gray|Sam Matterface delivers reminder to Leeds fans in honest verdict on Daniel Farke's new contract|Troy Deeney delivers 'Unbelievable' verdict on Leeds ace after what he's seen elsewhere|How important is Calvert-Lewin for Leeds and can they make Europe this season?|Leeds player in loan club's squad today set for recall as next step lined up - report|'Wow' - Shearer & Richards share same reaction to mad Lineker reveal on Leeds|Leeds star reigns supreme he ranks ahead of Ballon d'Or winner in stat reveal|Abbie Graham donates Christmas presents to Healthy Holidays children|Leeds United players set to be joined by mascots with a difference as club says thank you to fans|Reuben Lopata-White extends Altrincham loan|‘Great to be part of’ - Sean Longstaff on the group’s mentality after latest win|Farke on Leeds United performance and Calvert-Lewin's 'fire' against former club Everton|Ticket Information revealed for Chelsea clash|Leeds United fans on Hull City ‘demolition’, Anton Stach hope & Everton predictions|Henry Winter shares two-word reaction to Daniel Farke contract news at Leeds|Everything Daniel Farke has said on January transfer window amid Leeds United outlook|Leeds United new signings January 2027: Full list of confirmed transfers in and out, plus net spend",
+  "at": "2027-01-02T05:10:49.022Z",
+  "overall": null,
   "points": [
    {
     "topic": "Transfers",
@@ -13739,7 +13797,7 @@
    },
    {
     "topic": "Transfers",
-    "text": "Reuben Lopata-White has extended his loan move to Altrincham.",
+    "text": "Reuben Lopata-White has extended his loan move at Altrincham.",
     "from": [
      {
       "title": "Reuben Lopata-White extends Altrincham loan",
@@ -13750,7 +13808,7 @@
    },
    {
     "topic": "Manager",
-    "text": "Daniel Farke has signed a contract extension that will keep him at Elland Road until the summer of 2029.",
+    "text": "Daniel Farke has signed a contract extension that keeps him at Elland Road until the summer of 2029.",
     "from": [
      {
       "title": "Sam Matterface delivers reminder to Leeds fans in honest verdict on Daniel Farke's new contract",
@@ -13787,7 +13845,7 @@
     ]
    }
   ],
-  "stories": 28
+  "stories": 27
  },
  "league": {
   "season": "2026-27",
@@ -14550,7 +14608,7 @@
    "19": "down",
    "20": "down"
   },
-  "at": 1798863014790,
+  "at": 1798866630798,
   "fixtures": [
    {
     "week": 1,
@@ -17335,7 +17393,7 @@
     "date": "2027-01-03T16:30:00.000Z"
    }
   },
-  "oddsAt": 1798863014790,
+  "oddsAt": 1798866630798,
   "played": {
    "ARS_COV": "2026-08-21T19:00:00.000Z",
    "HUL_MUN": "2026-08-22T11:30:00.000Z",
@@ -19258,7 +19316,7 @@
     "r": "L"
    }
   ],
-  "at": 1798863014790
+  "at": 1798866630798
  },
  "rivalsFixed": true,
  "verdicts": [],
@@ -19733,7 +19791,7 @@
     "tried": {
      "sky": 1798579942783,
      "nbc": 1798584139471,
-     "them": 1798852217800
+     "them": 1798866630798
     },
     "bbc": "https://www.bbc.co.uk/sport/football/videos/ck879wwwl4gpo"
    },
@@ -19746,7 +19804,7 @@
     "tried": {
      "sky": 1798840525894,
      "nbc": 1798844345051,
-     "them": 1798863014790
+     "them": 1798866630798
     },
     "bbc": "https://www.bbc.co.uk/sport/football/videos/cm9wwk4nnle5o"
    }
@@ -20238,7 +20296,7 @@
    "Hull": "UC8MRV5E-Bi5qWomGjOF0ZQg",
    "Everton": "UCtK4QAczAN2mt2ow_jlGinQ"
   },
-  "at": 1798863014790
+  "at": 1798866630798
  },
  "passed": {
   "https://www.leedsunited.com/en/news/kicking-off-2027-how-to-watch-leeds-united-vs-everton": 1798835820439,
